@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-key",
+  "level": "A1",
+  "topic": "A chave reserva",
+  "objective": "Seu desafio é indicar onde está uma chave, dar duas instruções e agradecer.",
+  "words": 16,
+  "questions": [
+    "O que você precisa dizer para indicar onde está uma chave?",
+    "Que detalhe ajuda a dar duas instruções?",
+    "Como você pode agradecer em uma frase curta?"
+  ],
+  "vocabulary": [
+    "key · chave",
+    "lock · trancar"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Indicar onde está uma chave",
+    "Dar duas instruções",
+    "Agradecer"
+  ],
+  "starters": [
+    "The …",
+    "Open …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-key-model",
+    "en": "The key is in the blue box. Open the gate, then lock it again. Thank you!",
+    "pt": "A chave está na caixa azul. Abra o portão e depois tranque-o de novo. Obrigado!",
+    "intro": "In situa a chave dentro da caixa. Blue identifica a caixa certa.",
+    "development": "Then evita que o leitor inverta a ordem das ações.",
+    "ending": "O agradecimento reconhece o favor de quem vai trancar o portão.",
+    "grammar": "Open e lock começam instruções. It retoma gate.",
+    "rewrite": "Troque o portão pela porta."
+  }
+}

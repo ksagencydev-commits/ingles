@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-birthday",
+  "level": "A1",
+  "topic": "Convite de aniversário",
+  "objective": "Seu desafio é anunciar a festa, indicar hora e lugar e convidar um colega.",
+  "words": 20,
+  "questions": [
+    "O que você precisa dizer para anunciar a festa?",
+    "Que detalhe ajuda a indicar hora e lugar?",
+    "Como você pode convidar um colega em uma frase curta?"
+  ],
+  "vocabulary": [
+    "party · festa",
+    "Saturday · sábado"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Anunciar a festa",
+    "Indicar hora e lugar",
+    "Convidar um colega"
+  ],
+  "starters": [
+    "My …",
+    "It …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-birthday-model",
+    "en": "My birthday party is on Saturday. It starts at six and the address is 10 Park Road. Can you come?",
+    "pt": "Minha festa de aniversário é no sábado. Começa às seis e o endereço é Park Road, número 10. Você pode vir?",
+    "intro": "My identifica o anfitrião e Saturday reserva o dia.",
+    "development": "And une os dois dados práticos que faltavam, hora e endereço.",
+    "ending": "Can you come convida o colega a responder.",
+    "grammar": "On introduz o dia e at marca a hora.",
+    "rewrite": "Passe a festa para domingo de manhã."
+  }
+}

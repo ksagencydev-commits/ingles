@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-lamp",
+  "title": "My Reading Light",
+  "level": "A1",
+  "version": 1,
+  "genre": "Tecnologia",
+  "synopsis": "Um objeto útil à noite.",
+  "en": "My lamp has two buttons. The green button turns it on. The white button changes the light. At night I use a soft light. My sister sleeps in the same room.",
+  "pt": "Minha luminária tem dois botões. O botão verde a liga. O branco muda a luz. À noite uso uma luz suave. Minha irmã dorme no mesmo quarto.",
+  "minutes": 1,
+  "vocabulary": [
+    "button=botão",
+    "soft=suave"
+  ],
+  "question": "Qual botão liga a luz?",
+  "answer": {
+    "id": "a1-reading-lamp-detail",
+    "version": 1,
+    "value": "O verde",
+    "why": "O branco ajusta a luz.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que usar pouca luz?",
+    "answer": {
+      "id": "a1-reading-lamp-infer",
+      "version": 1,
+      "value": "Para evitar acordar a irmã que divide o quarto.",
+      "why": "Para evitar acordar a irmã que divide o quarto.",
+      "variants": []
+    }
+  }
+}

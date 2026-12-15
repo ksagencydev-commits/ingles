@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-screen",
+  "title": "Tela apagada",
+  "level": "A1",
+  "version": 1,
+  "context": "Uma colega de suporte recebe sua ligação.",
+  "objective": "Descreva o problema.",
+  "nodes": [
+    {
+      "id": "a1-conversation-screen-start",
+      "version": 1,
+      "speaker": "Rita",
+      "en": "What is wrong with your computer?",
+      "pt": "Qual o problema do seu computador?",
+      "next": [
+        "a1-conversation-screen-a",
+        "a1-conversation-screen-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-screen-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "The screen is black.",
+      "pt": "A tela está preta.",
+      "next": [
+        "a1-conversation-screen-aend"
+      ],
+      "why": "Screen designa a tela."
+    },
+    {
+      "id": "a1-conversation-screen-aend",
+      "version": 1,
+      "speaker": "Rita",
+      "en": "Is the monitor on?",
+      "pt": "O monitor está ligado?",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-screen-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "I can't hear the video.",
+      "pt": "Não consigo ouvir o vídeo.",
+      "next": [
+        "a1-conversation-screen-bend"
+      ],
+      "why": "Can't expressa uma dificuldade."
+    },
+    {
+      "id": "a1-conversation-screen-bend",
+      "version": 1,
+      "speaker": "Rita",
+      "en": "Let's check the sound.",
+      "pt": "Vamos verificar o som.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "Screen designa a tela.",
+    "Can't expressa uma dificuldade."
+  ]
+}

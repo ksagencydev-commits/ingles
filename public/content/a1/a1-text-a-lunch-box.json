@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-a-lunch-box",
+  "version": 1,
+  "level": "A1",
+  "name": "A Lunch Box",
+  "theme": "Alimentação",
+  "size": "Muito curto",
+  "counts": [
+    12,
+    11
+  ],
+  "title": "A Lunch Box",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 12,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-lunch-box-opening",
+        "en": "Dad makes my lunch today.",
+        "pt": "Papai prepara meu almoço hoje.",
+        "alternatives": [
+          "Hoje meu pai faz meu almoço."
+        ],
+        "english": [
+          "Dad prepares my lunch today."
+        ],
+        "synonyms": [
+          [
+            "lunch",
+            "almoço"
+          ]
+        ],
+        "required": [
+          "lunch"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Makes recebe s por causa de Dad."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-lunch-box-ending",
+        "en": "There is an apple in my bag.",
+        "pt": "Há uma maçã na minha bolsa.",
+        "alternatives": [
+          "Tem uma maçã na minha bolsa."
+        ],
+        "english": [
+          "There's an apple in my bag."
+        ],
+        "synonyms": [
+          [
+            "apple",
+            "maçã"
+          ]
+        ],
+        "required": [
+          "apple"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "There is apresenta um item."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "lunch · almoço",
+    "apple · maçã"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-lunch-box-question",
+      "version": 1,
+      "prompt": "Quem prepara o almoço?",
+      "value": "O pai.",
+      "variants": [],
+      "why": "Papai prepara meu almoço hoje. Há uma maçã na minha bolsa."
+    }
+  ]
+}

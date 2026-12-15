@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resposta-espontanea-bebida",
+  "title": "Resposta espontânea · Bebida",
+  "level": "A1",
+  "version": 1,
+  "en": "No coffee for me, thanks. Can I have apple juice?",
+  "pt": "Para mim, nada de café, obrigado. Posso tomar suco de maçã?",
+  "prompt": "Recuse café com educação e peça outra bebida.",
+  "seconds": 20,
+  "vocabulary": [
+    "thanks = obrigado",
+    "juice = suco"
+  ],
+  "criteria": [
+    "Recusei sem ser ríspido?",
+    "Nomeei outra bebida?"
+  ]
+}

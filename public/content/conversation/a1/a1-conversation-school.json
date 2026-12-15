@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-school",
+  "title": "Primeiro dia",
+  "level": "A1",
+  "version": 1,
+  "context": "Uma colega se apresenta na escola.",
+  "objective": "Diga seu nome ou apresente um amigo.",
+  "nodes": [
+    {
+      "id": "a1-conversation-school-start",
+      "version": 1,
+      "speaker": "Mia",
+      "en": "Hi, I'm Mia. What's your name?",
+      "pt": "Oi, sou Mia. Como você se chama?",
+      "next": [
+        "a1-conversation-school-a",
+        "a1-conversation-school-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-school-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "I'm Jo. Nice to meet you!",
+      "pt": "Sou Jo. Prazer!",
+      "next": [
+        "a1-conversation-school-aend"
+      ],
+      "why": "Nice to meet you indica um primeiro encontro."
+    },
+    {
+      "id": "a1-conversation-school-aend",
+      "version": 1,
+      "speaker": "Mia",
+      "en": "Nice to meet you, too!",
+      "pt": "O prazer é meu!",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-school-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "I'm Jo. This is my friend Max.",
+      "pt": "Sou Jo. Este é meu amigo Max.",
+      "next": [
+        "a1-conversation-school-bend"
+      ],
+      "why": "This is apresenta outra pessoa."
+    },
+    {
+      "id": "a1-conversation-school-bend",
+      "version": 1,
+      "speaker": "Mia",
+      "en": "Hi, Max! Are you in our class?",
+      "pt": "Oi, Max! Você é da nossa turma?",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "Nice to meet you indica um primeiro encontro.",
+    "This is apresenta outra pessoa."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resposta-espontanea-na-loja",
+  "title": "Resposta espontânea · Na loja",
+  "level": "A1",
+  "version": 1,
+  "en": "A medium, please. Do you have this in green?",
+  "pt": "Tamanho médio, por favor. Vocês têm este em verde?",
+  "prompt": "Responda a What size do you need? e pergunte por uma cor.",
+  "seconds": 20,
+  "vocabulary": [
+    "size = tamanho",
+    "medium = médio"
+  ],
+  "criteria": [
+    "Disse um tamanho?",
+    "Perguntei pela cor desejada?"
+  ]
+}

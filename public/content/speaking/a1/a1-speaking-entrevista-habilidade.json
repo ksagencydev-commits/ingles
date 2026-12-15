@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-entrevista-habilidade",
+  "title": "Entrevista · Habilidade",
+  "level": "A1",
+  "version": 1,
+  "en": "Can you cook? Yes, I can. I make soup and pasta for my family.",
+  "pt": "Você sabe cozinhar? Sim. Faço sopa e macarrão para minha família.",
+  "prompt": "Faça e responda uma pergunta sobre uma habilidade.",
+  "seconds": 30,
+  "vocabulary": [
+    "can = saber fazer",
+    "pasta = macarrão"
+  ],
+  "criteria": [
+    "Usei can na pergunta e na resposta?",
+    "Dei um exemplo?"
+  ]
+}

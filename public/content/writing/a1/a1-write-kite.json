@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-kite",
+  "level": "A1",
+  "topic": "Uma pipa na árvore",
+  "objective": "Seu desafio é apresentar a brincadeira, descrever um problema e dar uma solução.",
+  "words": 20,
+  "questions": [
+    "O que você precisa dizer para apresentar a brincadeira?",
+    "Que detalhe ajuda a descrever um problema?",
+    "Como você pode dar uma solução em uma frase curta?"
+  ],
+  "vocabulary": [
+    "kite · pipa",
+    "tree · árvore"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar a brincadeira",
+    "Descrever um problema",
+    "Dar uma solução"
+  ],
+  "starters": [
+    "We …",
+    "The …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-kite-model",
+    "en": "We flew a kite yesterday. The wind was strong and the kite got stuck in a tree. Dad helped us.",
+    "pt": "Soltamos uma pipa ontem. O vento estava forte e a pipa ficou presa numa árvore. Papai nos ajudou.",
+    "intro": "Yesterday indica que a brincadeira já aconteceu.",
+    "development": "And aproxima a força do vento do problema na árvore.",
+    "ending": "Dad introduz quem ajudou a resolver a situação.",
+    "grammar": "Flew é o passado de fly. Got stuck indica que algo ficou preso.",
+    "rewrite": "Diga como era a pipa."
+  }
+}

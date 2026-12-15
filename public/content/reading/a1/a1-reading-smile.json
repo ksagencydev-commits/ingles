@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-smile",
+  "title": "Photo Day",
+  "level": "A1",
+  "version": 1,
+  "genre": "Humor",
+  "synopsis": "Uma tentativa de foto de família.",
+  "en": "We stand in a line for a family photo. Everyone smiles except the baby. Dad puts a banana on his head. The baby laughs. Now nobody can stand still.",
+  "pt": "Ficamos em fila para uma foto de família. Todos sorriem menos o bebê. Papai põe uma banana na cabeça. O bebê ri. Agora ninguém consegue ficar parado.",
+  "minutes": 1,
+  "vocabulary": [
+    "except=exceto",
+    "laughs=ri"
+  ],
+  "question": "Quem não sorri no início?",
+  "answer": {
+    "id": "a1-reading-smile-detail",
+    "version": 1,
+    "value": "O bebê é a única exceção.",
+    "why": "O bebê é a única exceção.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O plano do pai funciona?",
+    "answer": {
+      "id": "a1-reading-smile-infer",
+      "version": 1,
+      "value": "Ele faz o bebê rir, mas a agitação dificulta a foto.",
+      "why": "Ele faz o bebê rir, mas a agitação dificulta a foto.",
+      "variants": []
+    }
+  }
+}

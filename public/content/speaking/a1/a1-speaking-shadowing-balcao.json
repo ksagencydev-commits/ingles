@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-shadowing-balcao",
+  "title": "Shadowing · Balcão",
+  "level": "A1",
+  "version": 1,
+  "en": "Can I help you? Yes, please. I'm looking for a blue jacket.",
+  "pt": "Posso ajudar? Sim, por favor. Estou procurando uma jaqueta azul.",
+  "prompt": "Acompanhe a fala e alterne os papéis com uma pausa curta.",
+  "seconds": 30,
+  "vocabulary": [
+    "looking for = procurando",
+    "jacket = jaqueta"
+  ],
+  "criteria": [
+    "Separei pergunta de resposta?",
+    "Mantive blue junto de jacket?"
+  ]
+}

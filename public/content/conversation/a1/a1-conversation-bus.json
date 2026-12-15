@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-bus",
+  "title": "Rumo ao centro",
+  "level": "A1",
+  "version": 1,
+  "context": "O ônibus para perto do hotel.",
+  "objective": "Confirme o destino ou o preço.",
+  "nodes": [
+    {
+      "id": "a1-conversation-bus-start",
+      "version": 1,
+      "speaker": "Dan",
+      "en": "Are you going downtown?",
+      "pt": "Vai ao centro?",
+      "next": [
+        "a1-conversation-bus-a",
+        "a1-conversation-bus-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-bus-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes. Does this bus stop at the bank?",
+      "pt": "Sim. Este ônibus para no banco?",
+      "next": [
+        "a1-conversation-bus-aend"
+      ],
+      "why": "Does inicia uma pergunta sobre o trajeto."
+    },
+    {
+      "id": "a1-conversation-bus-aend",
+      "version": 1,
+      "speaker": "Dan",
+      "en": "Yes, right outside.",
+      "pt": "Sim, bem em frente.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-bus-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes. How much is a ticket?",
+      "pt": "Sim. Quanto custa a passagem?",
+      "next": [
+        "a1-conversation-bus-bend"
+      ],
+      "why": "How much pergunta o preço."
+    },
+    {
+      "id": "a1-conversation-bus-bend",
+      "version": 1,
+      "speaker": "Dan",
+      "en": "It's three dollars.",
+      "pt": "Custa três dólares.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "Does inicia uma pergunta sobre o trajeto.",
+    "How much pergunta o preço."
+  ]
+}

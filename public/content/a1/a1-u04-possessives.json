@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a1-u04-possessives",
+  "level": "A1",
+  "unit": "a1-u04",
+  "title": "Meet My Family",
+  "pt": "Adjetivos possessivos",
+  "objectives": [
+    "Relacionar pessoas e objetos aos seus donos",
+    "Apresentar familiares"
+  ],
+  "requires": [
+    "a1-u03-pointing"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-8dc0218b22094618",
+      "title": "Para que serve",
+      "body": "Ao mostrar uma foto, você pode apontar e dizer This is my dad (Este é meu pai). My acompanha dad e mostra a relação entre vocês. Em inglês, palavras como my são chamadas de adjetivos possessivos em muitos cursos. Elas aparecem antes do substantivo e também podem indicar vínculos com lugares e grupos, como em our school (nossa escola)."
+    },
+    {
+      "version": 1,
+      "id": "r-7c7d40385ebb4f7d",
+      "title": "Como usar",
+      "body": "Comece por identificar o dono ou a pessoa de referência. Se eu falo de mim, escolho my. Se falo com você sobre algo seu, uso your. Se falo sobre Carlos, que usa he, digo his sister. Se falo sobre Eva, que usa she, digo her brother. O gênero do parente apresentado não decide a escolha. Carlos continua sendo a referência tanto em his sister quanto em his brother."
+    },
+    {
+      "version": 1,
+      "id": "r-d71edefbda384a44",
+      "title": "Compare e pratique",
+      "body": "Não mude o possessivo quando a quantidade de objetos mudar. Compare our house e our houses. Para dois donos, use their mesmo que haja um único objeto em their car. Para um objeto ou animal referido por it, a forma é its. Em Is this your book?, o grupo your book fica junto. Em This is not my book, a negativa fica depois de is. Não coloque the antes de my."
+    }
+  ],
+  "table": [
+    [
+      "I e you",
+      "my e your"
+    ],
+    [
+      "He e she",
+      "his e her"
+    ],
+    [
+      "It",
+      "its"
+    ],
+    [
+      "We e they",
+      "our e their"
+    ]
+  ],
+  "summary": "Procure a pessoa de referência e coloque o possessivo antes do substantivo.",
+  "mistakes": [
+    "Não diga the my family. My já identifica a família.",
+    "Its indica posse. It's pode ser a forma curta de it is."
+  ],
+  "expressions": [
+    "Meet my family.",
+    "What's your name?",
+    "This is our house."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9fe18856ac49469c",
+      "en": "My parents live here.",
+      "pt": "Meus pais moram aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-0728934880ed4599",
+      "en": "Is this your brother?",
+      "pt": "Este é seu irmão?"
+    },
+    {
+      "version": 1,
+      "id": "r-f966dbddc9d84faf",
+      "en": "Dan is with his sister.",
+      "pt": "Dan está com a irmã dele."
+    },
+    {
+      "version": 1,
+      "id": "r-df2f5144bb4242b7",
+      "en": "Bea calls her father.",
+      "pt": "Bea liga para o pai dela."
+    },
+    {
+      "version": 1,
+      "id": "r-32faae0419d744ca",
+      "en": "Look at the dog. Its name is Rex.",
+      "pt": "Olhe o cachorro. O nome dele é Rex."
+    },
+    {
+      "version": 1,
+      "id": "r-fc46d5a8c9fc4967",
+      "en": "Our home is small.",
+      "pt": "Nossa casa é pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-4f33eb2b288a4d3c",
+      "en": "Ana and Beto love their son.",
+      "pt": "Ana e Beto amam o filho deles."
+    },
+    {
+      "version": 1,
+      "id": "r-576ef3b6ca9b4a97",
+      "en": "Her parents are teachers.",
+      "pt": "Os pais dela são professores."
+    },
+    {
+      "version": 1,
+      "id": "r-98a5fab76d3d4efa",
+      "en": "My older brother is Pedro.",
+      "pt": "Meu irmão mais velho é Pedro."
+    },
+    {
+      "version": 1,
+      "id": "r-936455986df24a41",
+      "en": "Our little sister is eight.",
+      "pt": "Nossa irmãzinha tem oito anos."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-edde280ea2bd48a5",
+      "level": "A1",
+      "en": "my",
+      "pt": "meu ou minha",
+      "definition": "Indica relação com quem fala.",
+      "pronunciation": "mái",
+      "ipa": "/maɪ/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-9fe18856ac49469c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "my"
+      ],
+      "collocation": "my family",
+      "usage": "Indica relação com quem fala.",
+      "error": "Não acrescente s antes de parentes no plural.",
+      "tts": "my"
+    },
+    {
+      "version": 1,
+      "id": "r-b2954c5dc9b04e35",
+      "level": "A1",
+      "en": "your",
+      "pt": "seu ou sua",
+      "definition": "Refere-se a quem ouve.",
+      "pronunciation": "iúr",
+      "ipa": "/jʊr/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-0728934880ed4599",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "your"
+      ],
+      "collocation": "your brother",
+      "usage": "Refere-se a quem ouve.",
+      "error": "You're já contém um verbo.",
+      "tts": "your"
+    },
+    {
+      "version": 1,
+      "id": "r-58f83ec01d8b4341",
+      "level": "A1",
+      "en": "his",
+      "pt": "dele",
+      "definition": "Relaciona algo a uma pessoa indicada por he.",
+      "pronunciation": "híz",
+      "ipa": "/hɪz/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-f966dbddc9d84faf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "his"
+      ],
+      "collocation": "his sister",
+      "usage": "Relaciona algo a uma pessoa indicada por he.",
+      "error": "A palavra sister não exige her se o irmão é a referência.",
+      "tts": "his"
+    },
+    {
+      "version": 1,
+      "id": "r-266bd51abbab42bd",
+      "level": "A1",
+      "en": "her",
+      "pt": "dela",
+      "definition": "Aponta uma relação com uma pessoa indicada por she.",
+      "pronunciation": "hâr",
+      "ipa": "/hɝ/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-df2f5144bb4242b7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "her"
+      ],
+      "collocation": "her father",
+      "usage": "Aponta uma relação com uma pessoa indicada por she.",
+      "error": "Não escolha his apenas porque father é masculino.",
+      "tts": "her"
+    },
+    {
+      "version": 1,
+      "id": "r-98b6e608db9f476e",
+      "level": "A1",
+      "en": "its",
+      "pt": "dele ou dela",
+      "definition": "Relaciona algo a um ser referido por it.",
+      "pronunciation": "its",
+      "ipa": "/ɪts/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-32faae0419d744ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "its"
+      ],
+      "collocation": "its name",
+      "usage": "Relaciona algo a um ser referido por it.",
+      "error": "Não leva apóstrofo.",
+      "tts": "its"
+    },
+    {
+      "version": 1,
+      "id": "r-cf92cf13a3994682",
+      "level": "A1",
+      "en": "our",
+      "pt": "nosso ou nossa",
+      "definition": "Inclui a pessoa que fala no grupo.",
+      "pronunciation": "áur",
+      "ipa": "/aʊr/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-fc46d5a8c9fc4967",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "our"
+      ],
+      "collocation": "our home",
+      "usage": "Inclui a pessoa que fala no grupo.",
+      "error": "Our não muda diante de uma palavra feminina.",
+      "tts": "our"
+    },
+    {
+      "version": 1,
+      "id": "r-81ecec099b034f9f",
+      "level": "A1",
+      "en": "their",
+      "pt": "deles ou delas",
+      "definition": "Expressa vínculo com um grupo mencionado.",
+      "pronunciation": "dhér",
+      "ipa": "/ðɛr/",
+      "pos": "determinante",
+      "category": "Meet My Family",
+      "example": "r-4f33eb2b288a4d3c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "their"
+      ],
+      "collocation": "their son",
+      "usage": "Expressa vínculo com um grupo mencionado.",
+      "error": "Não confunda com there, que pode indicar lugar.",
+      "tts": "their"
+    },
+    {
+      "version": 1,
+      "id": "r-32480528f10c4ab2",
+      "level": "A1",
+      "en": "parents",
+      "pt": "pais",
+      "definition": "Pessoas que exercem o papel de pai ou mãe.",
+      "pronunciation": "pé-rents",
+      "ipa": "/ˈpɛrənts/",
+      "pos": "substantivo",
+      "category": "Meet My Family",
+      "example": "r-576ef3b6ca9b4a97",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "parents"
+      ],
+      "collocation": "my parents",
+      "usage": "Pessoas que exercem o papel de pai ou mãe.",
+      "error": "Parentes em geral são relatives.",
+      "tts": "parents"
+    },
+    {
+      "version": 1,
+      "id": "r-0098b743d862486d",
+      "level": "A1",
+      "en": "brother",
+      "pt": "irmão",
+      "definition": "Filho dos mesmos pais ou de um deles.",
+      "pronunciation": "brâ-dher",
+      "ipa": "/ˈbrʌðər/",
+      "pos": "substantivo",
+      "category": "Meet My Family",
+      "example": "r-98a5fab76d3d4efa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "brother"
+      ],
+      "collocation": "older brother",
+      "usage": "Filho dos mesmos pais ou de um deles.",
+      "error": "Para irmã use sister.",
+      "tts": "brother"
+    },
+    {
+      "version": 1,
+      "id": "r-823986c2ba9f484d",
+      "level": "A1",
+      "en": "sister",
+      "pt": "irmã",
+      "definition": "Irmã em uma família.",
+      "pronunciation": "sís-ter",
+      "ipa": "/ˈsɪstər/",
+      "pos": "substantivo",
+      "category": "Meet My Family",
+      "example": "r-936455986df24a41",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sister"
+      ],
+      "collocation": "little sister",
+      "usage": "Irmã em uma família.",
+      "error": "Sister não indica idade por si só.",
+      "tts": "sister"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-a765610115d848fa",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-edde280ea2bd48a5",
+      "example": "r-9fe18856ac49469c",
+      "front": "my",
+      "back": "meu ou minha",
+      "category": "Meet My Family",
+      "why": "Indica relação com quem fala."
+    },
+    {
+      "version": 1,
+      "id": "r-6fa28f0743644a22",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-b2954c5dc9b04e35",
+      "example": "r-0728934880ed4599",
+      "front": "your",
+      "back": "seu ou sua",
+      "category": "Meet My Family",
+      "why": "Refere-se a quem ouve."
+    },
+    {
+      "version": 1,
+      "id": "r-270ac885a5764be4",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-58f83ec01d8b4341",
+      "example": "r-f966dbddc9d84faf",
+      "front": "his",
+      "back": "dele",
+      "category": "Meet My Family",
+      "why": "Relaciona algo a uma pessoa indicada por he."
+    },
+    {
+      "version": 1,
+      "id": "r-e8383652580742dc",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-266bd51abbab42bd",
+      "example": "r-df2f5144bb4242b7",
+      "front": "her",
+      "back": "dela",
+      "category": "Meet My Family",
+      "why": "Aponta uma relação com uma pessoa indicada por she."
+    },
+    {
+      "version": 1,
+      "id": "r-c52b784d5937412e",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-98b6e608db9f476e",
+      "example": "r-32faae0419d744ca",
+      "front": "its",
+      "back": "dele ou dela",
+      "category": "Meet My Family",
+      "why": "Relaciona algo a um ser referido por it."
+    },
+    {
+      "version": 1,
+      "id": "r-89293879fdf84436",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-cf92cf13a3994682",
+      "example": "r-fc46d5a8c9fc4967",
+      "front": "our",
+      "back": "nosso ou nossa",
+      "category": "Meet My Family",
+      "why": "Inclui a pessoa que fala no grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-0e38779c859744d3",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-81ecec099b034f9f",
+      "example": "r-4f33eb2b288a4d3c",
+      "front": "their",
+      "back": "deles ou delas",
+      "category": "Meet My Family",
+      "why": "Expressa vínculo com um grupo mencionado."
+    },
+    {
+      "version": 1,
+      "id": "r-3e678aff12664523",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-32480528f10c4ab2",
+      "example": "r-576ef3b6ca9b4a97",
+      "front": "parents",
+      "back": "pais",
+      "category": "Meet My Family",
+      "why": "Pessoas que exercem o papel de pai ou mãe."
+    },
+    {
+      "version": 1,
+      "id": "r-7462e26f91704933",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-0098b743d862486d",
+      "example": "r-98a5fab76d3d4efa",
+      "front": "brother",
+      "back": "irmão",
+      "category": "Meet My Family",
+      "why": "Filho dos mesmos pais ou de um deles."
+    },
+    {
+      "version": 1,
+      "id": "r-2b9e944c4bbb4fe7",
+      "level": "A1",
+      "lesson": "a1-u04-possessives",
+      "word": "r-823986c2ba9f484d",
+      "example": "r-936455986df24a41",
+      "front": "sister",
+      "back": "irmã",
+      "category": "Meet My Family",
+      "why": "Irmã em uma família."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d9c8c6354e954338",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escolha",
+      "prompt": "Leo fala da própria mãe. O que ele diz?",
+      "difficulty": 1,
+      "options": [
+        "his mother",
+        "my mother",
+        "her mother"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-09d5f0623afe4143",
+        "value": "my mother",
+        "variants": [],
+        "why": "Leo fala em primeira pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possessives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a7abd02bd704010",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escolha",
+      "prompt": "Eva tem um filho. Como dizer o filho dela?",
+      "difficulty": 1,
+      "options": [
+        "her son",
+        "his son",
+        "your son"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-72d712e35f55420b",
+        "value": "her son",
+        "variants": [],
+        "why": "A referência é Eva."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possessives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1406991b58374bed",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escolha",
+      "prompt": "O carro pertence a dois vizinhos. Como dizer o carro deles?",
+      "difficulty": 1,
+      "options": [
+        "our car",
+        "his car",
+        "their car"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-af00cc6cb9ea4012",
+        "value": "their car",
+        "variants": [],
+        "why": "They corresponde a their."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possessives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-77b1f8869fb4422d",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escolha",
+      "prompt": "Qual grupo significa nossa escola?",
+      "difficulty": 1,
+      "options": [
+        "your school",
+        "our school",
+        "their school"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-888a001d6e9645de",
+        "value": "our school",
+        "variants": [],
+        "why": "Our inclui quem fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possessives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-58e80a0282ae4667",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escolha",
+      "prompt": "Como indicar o nome de um barco referido por it?",
+      "difficulty": 1,
+      "options": [
+        "its name",
+        "it's name",
+        "it name"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ab81c44dfab543b9",
+        "value": "its name",
+        "variants": [],
+        "why": "Its é a forma possessiva."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possessives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-272d710ceded4adb",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Lacuna",
+      "prompt": "Use o possessivo de he. This is ___ aunt.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a67afbed9aca427c",
+        "value": "his",
+        "variants": [],
+        "why": "A tia está ligada à pessoa indicada por he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possessives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df02ec83185840fd",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Lacuna",
+      "prompt": "Complete com o possessivo de you. Is this ___ desk?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-23d318934dfb447a",
+        "value": "your",
+        "variants": [],
+        "why": "Your acompanha o objeto desk."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possessives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2170a103a039456e",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Lacuna",
+      "prompt": "Use o possessivo de we. ___ friends are here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c13de34ff834565",
+        "value": "Our",
+        "variants": [],
+        "why": "We inclui quem está falando."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possessives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-83542e889a794fb4",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Lacuna",
+      "prompt": "Complete com minha. This is ___ sister.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bee4ca473a4f42b9",
+        "value": "my",
+        "variants": [],
+        "why": "My acompanha sister sem artigo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possessives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e29e2a0973f4fea",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escrita",
+      "prompt": "Retire a palavra extra. The my mother is here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a4d1092dc524a70",
+        "value": "My mother is here.",
+        "variants": [],
+        "why": "O possessivo ocupa o lugar do artigo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possessives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ac9f6760f5734d9d",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escrita",
+      "prompt": "Organize. are / parents / teachers / her",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3ea19f9e02de49c9",
+        "value": "Her parents are teachers.",
+        "variants": [],
+        "why": "Her vem antes de parents e o verbo fica no plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possessives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-429ba639053e44c4",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Escrita",
+      "prompt": "Troque o sujeito por meu irmão. Tom is ten.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-03d88975e16e474a",
+        "value": "My brother is ten.",
+        "variants": [],
+        "why": "My brother substitui o nome da pessoa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possessives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-769e932e83384842",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Tradução",
+      "prompt": "Traduza. Their house is blue.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-722fe329a1464d8e",
+        "value": "A casa deles é azul.",
+        "variants": [
+          "A casa delas é azul.",
+          "A casa deles é azul"
+        ],
+        "why": "Their identifica os donos sem marcar gênero."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possessives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dd911df75bb44ab6",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Tradução",
+      "prompt": "Traduza usando our. Nosso filho está em casa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-97473b7ca07b461e",
+        "value": "Our son is at home.",
+        "variants": [
+          "Our son is home."
+        ],
+        "why": "Our son é singular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possessives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-781953c0505b4de7",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-possessives",
+      "kind": "Tradução",
+      "prompt": "Traduza. Esta é a mãe dele.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-63b381e7bdcb4e61",
+        "value": "This is his mother.",
+        "variants": [
+          "This is his mom.",
+          "This is his mum."
+        ],
+        "why": "His indica a quem a mãe está ligada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possessives",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-99f95030ca994d02",
+    "en": "Meet my family. This is my brother and this is his son. Our parents live in Recife.",
+    "pt": "Conheça minha família. Este é meu irmão e este é o filho dele. Nossos pais moram em Recife."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-fc3c8ad50ca14cc5",
+    "level": "A1",
+    "title": "A family lunch",
+    "en": "Mia and Tom are at our house. Their daughter is in the kitchen. My sister is there too. They make lunch together.",
+    "pt": "Mia e Tom estão em nossa casa. A filha deles está na cozinha. Minha irmã também está lá. Elas fazem o almoço juntas.",
+    "question": "De quem é a filha mencionada?",
+    "answer": {
+      "version": 1,
+      "id": "r-12c9e55fa753449b",
+      "value": "Mia e Tom",
+      "variants": [
+        "de Mia e Tom"
+      ],
+      "why": "Their retoma o casal apresentado no início."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Their retoma o casal apresentado no início.",
+    "minutes": 1,
+    "vocabulary": [
+      "my",
+      "your",
+      "his",
+      "her",
+      "its",
+      "our",
+      "their",
+      "parents",
+      "brother",
+      "sister"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-ff9aee8711924c76",
+    "level": "A1",
+    "en": "Here is my sister. Her name is Emma. Our dog is with her.",
+    "pt": "Aqui está minha irmã. O nome dela é Emma. Nosso cachorro está com ela.",
+    "question": "Qual é o nome da irmã?",
+    "answer": {
+      "version": 1,
+      "id": "r-c38cbc27e5be45ed",
+      "value": "Emma",
+      "variants": [],
+      "why": "Her name introduz o nome dela."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-11c1d55f30844eb4",
+    "level": "A1",
+    "prompt": "Apresente uma pessoa e fale de um parente dela.",
+    "en": "This is my friend Ana. Her dad is a cook.",
+    "pt": "Esta é minha amiga Ana. O pai dela é cozinheiro.",
+    "criteria": [
+      "Usei my para minha relação?",
+      "Escolhi her para Ana?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "my",
+      "your",
+      "his",
+      "her",
+      "its",
+      "our",
+      "their",
+      "parents",
+      "brother",
+      "sister"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f7db0b1408ce43fa",
+    "level": "A1",
+    "context": "No portão da escola",
+    "objective": "Relacionar pessoas e objetos aos seus donos;Apresentar familiares",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c3e03d61ddf5445d",
+        "en": "Is that your dad?",
+        "pt": "Aquele é seu pai?",
+        "speaker": "A",
+        "next": [
+          "r-93c7388a333c43e0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-93c7388a333c43e0",
+        "en": "No, that is my uncle.",
+        "pt": "Não, aquele é meu tio.",
+        "speaker": "B",
+        "next": [
+          "r-31b87518a5094e2f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-31b87518a5094e2f",
+        "en": "Where is your dad?",
+        "pt": "Onde está seu pai?",
+        "speaker": "A",
+        "next": [
+          "r-5297a37ee7b34645"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5297a37ee7b34645",
+        "en": "He is at work.",
+        "pt": "Ele está no trabalho.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u04-possessives-exam",
+    "level": "A1",
+    "target": "a1-u04-possessives",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-e8b15157a5054aa3",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o possessivo de they. ___ baby is asleep.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a563cd329d824780",
+          "value": "Their",
+          "variants": [],
+          "why": "O bebê é singular, mas o grupo de referência é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-aae31c46dd18491a",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra em inglês significa pais?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bb36dfe9921f4ece",
+          "value": "parents",
+          "variants": [],
+          "why": "Parents indica os responsáveis parentais."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eb4760e9bc3c4e69",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben is here. His sister is at school. Quem está na escola?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0433134b96ef4949",
+          "value": "a irmã de Ben",
+          "variants": [
+            "irmã de Ben",
+            "his sister"
+          ],
+          "why": "His sister é o sujeito da segunda frase."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7efe46043032420a",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva um familiar e mencione o nome dele com possessivo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-aec9299477a3410e",
+          "value": "This is my sister. Her name is Rita.",
+          "variants": [],
+          "why": "Confira my e a referência de her."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-323eba6e1c084bdd",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Meu pai é professor.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3adb1c1b7c564f99",
+          "value": "My father is a teacher.",
+          "variants": [
+            "My dad is a teacher."
+          ],
+          "why": "My vem antes do parentesco e a introduz a profissão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d790714b6c734bcd",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual familiar está com a mãe?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-735433ea8027411c",
+          "value": "irmão",
+          "variants": [
+            "meu irmão",
+            "brother",
+            "my brother"
+          ],
+          "why": "My brother é a pessoa que acompanha a mãe."
+        },
+        "source": "My brother is with Mom. My sister is with Dad."
+      },
+      {
+        "version": 1,
+        "id": "r-cc2a024a8c1a4a17",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale de uma casa compartilhada e de seus moradores.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b207b79ef7394d31",
+          "value": "This is our house. My parents live here.",
+          "variants": [],
+          "why": "Use our para a casa e my para apresentar seus pais."
+        }
+      }
+    ]
+  }
+}

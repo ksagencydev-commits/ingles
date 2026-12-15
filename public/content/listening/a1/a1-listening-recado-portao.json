@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-recado-portao",
+  "title": "Recado · Portão",
+  "level": "A1",
+  "version": 1,
+  "en": "The front gate is broken. Please use the little gate on the left.",
+  "pt": "O portão da frente está quebrado. Use o portão pequeno à esquerda, por favor.",
+  "seconds": 9,
+  "difficulty": "Em progresso",
+  "question": "Qual entrada usar?",
+  "answer": {
+    "id": "a1-listening-recado-portao-answer",
+    "version": 1,
+    "value": "O portão pequeno à esquerda.",
+    "variants": [],
+    "why": "Front gate é o portão com problema."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-a-little-music",
+  "version": 1,
+  "level": "A1",
+  "name": "A Little Music",
+  "theme": "Romance",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    9
+  ],
+  "title": "A Little Music",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-little-music-opening",
+        "en": "Ben plays a song for me.",
+        "pt": "Ben toca uma música para mim.",
+        "alternatives": [
+          "Ben toca uma canção para mim."
+        ],
+        "english": [
+          "Ben plays me a song."
+        ],
+        "synonyms": [
+          [
+            "song",
+            "música",
+            "canção"
+          ]
+        ],
+        "required": [
+          "song"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "For me indica o beneficiário."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-little-music-ending",
+        "en": "I smile at him.",
+        "pt": "Sorrio para ele.",
+        "alternatives": [
+          "Eu sorrio para ele."
+        ],
+        "english": [
+          "I give him a smile."
+        ],
+        "synonyms": [
+          [
+            "smile",
+            "sorrio"
+          ]
+        ],
+        "required": [
+          "smile"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Smile at indica a pessoa que recebe o sorriso."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "song · música · canção",
+    "smile · sorrio"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-little-music-question",
+      "version": 1,
+      "prompt": "Como as duas pessoas se comunicam?",
+      "value": "Com música e um sorriso.",
+      "variants": [],
+      "why": "Ben toca uma música para mim. Sorrio para ele."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-toy",
+  "title": "A Robot at Home",
+  "level": "A1",
+  "version": 1,
+  "genre": "Robótica",
+  "synopsis": "Um robô encontra um obstáculo.",
+  "en": "Our little robot cleans the floor. It moves under the sofa and stops. I look under the sofa. A long sock is around one wheel. The other sock is there, too.",
+  "pt": "Nosso pequeno robô limpa o chão. Ele passa debaixo do sofá e para. Olho debaixo do sofá. Uma meia comprida está enrolada em uma roda. A outra meia também está lá.",
+  "minutes": 1,
+  "vocabulary": [
+    "sock=meia",
+    "wheel=roda"
+  ],
+  "question": "Onde estão as meias?",
+  "answer": {
+    "id": "a1-reading-toy-detail",
+    "version": 1,
+    "value": "Debaixo do sofá, junto ao robô.",
+    "why": "Debaixo do sofá, junto ao robô.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que o robô provavelmente parou?",
+    "answer": {
+      "id": "a1-reading-toy-infer",
+      "version": 1,
+      "value": "Uma meia pode estar bloqueando o movimento da roda.",
+      "why": "Uma meia pode estar bloqueando o movimento da roda.",
+      "variants": []
+    }
+  }
+}

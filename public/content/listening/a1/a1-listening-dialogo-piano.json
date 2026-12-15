@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-piano",
+  "title": "Diálogo · Piano",
+  "level": "A1",
+  "version": 1,
+  "en": "Do you play every day? No, only at weekends.",
+  "pt": "Você toca todos os dias? Não, só nos fins de semana.",
+  "seconds": 6,
+  "difficulty": "Em progresso",
+  "question": "Com que frequência a pessoa toca?",
+  "answer": {
+    "id": "a1-listening-dialogo-piano-answer",
+    "version": 1,
+    "value": "Apenas nos fins de semana.",
+    "variants": [],
+    "why": "Only restringe o tempo a weekends."
+  }
+}

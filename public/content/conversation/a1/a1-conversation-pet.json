@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-pet",
+  "title": "Cuidando do gato",
+  "level": "A1",
+  "version": 1,
+  "context": "Uma vizinha vai viajar.",
+  "objective": "Decida como ajudar.",
+  "nodes": [
+    {
+      "id": "a1-conversation-pet-start",
+      "version": 1,
+      "speaker": "Ana",
+      "en": "Can you feed my cat on Sunday?",
+      "pt": "Pode alimentar meu gato no domingo?",
+      "next": [
+        "a1-conversation-pet-a",
+        "a1-conversation-pet-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-pet-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes. Where is the food?",
+      "pt": "Sim. Onde está a comida?",
+      "next": [
+        "a1-conversation-pet-aend"
+      ],
+      "why": "Food é a comida, feed é alimentar."
+    },
+    {
+      "id": "a1-conversation-pet-aend",
+      "version": 1,
+      "speaker": "Ana",
+      "en": "In the kitchen, by the door.",
+      "pt": "Na cozinha, perto da porta.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-pet-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Only in the morning.",
+      "pt": "Só de manhã.",
+      "next": [
+        "a1-conversation-pet-bend"
+      ],
+      "why": "Only limita o horário disponível."
+    },
+    {
+      "id": "a1-conversation-pet-bend",
+      "version": 1,
+      "speaker": "Ana",
+      "en": "That's fine. He eats at eight.",
+      "pt": "Tudo bem. Ele come às oito.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "Food é a comida, feed é alimentar.",
+    "Only limita o horário disponível."
+  ]
+}

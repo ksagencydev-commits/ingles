@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-dog",
+  "level": "A1",
+  "topic": "Passeio com cachorro",
+  "objective": "Seu desafio é apresentar um cachorro, contar o que ele faz e indicar a volta.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para apresentar um cachorro?",
+    "Que detalhe ajuda a contar o que ele faz?",
+    "Como você pode indicar a volta em uma frase curta?"
+  ],
+  "vocabulary": [
+    "walk · passeio",
+    "ball · bola"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Apresentar um cachorro",
+    "Contar o que ele faz",
+    "Indicar a volta"
+  ],
+  "starters": [
+    "I …",
+    "He …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-dog-model",
+    "en": "I take Max for a walk. He runs after a ball, then he drinks water. We go home together.",
+    "pt": "Levo Max para passear. Ele corre atrás de uma bola e depois bebe água. Voltamos para casa juntos.",
+    "intro": "Take Max for a walk identifica o animal e a atividade.",
+    "development": "Then coloca a pausa para beber depois da corrida.",
+    "ending": "Together reúne os dois participantes na volta.",
+    "grammar": "Go home indica destino sem a preposição to.",
+    "rewrite": "Indique quanto tempo dura o passeio."
+  }
+}

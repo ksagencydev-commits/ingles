@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "a1-u03-exam",
+  "level": "A1",
+  "target": "a1-u03",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-0121845387214ff7",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete com a ou an. This is ___ empty basket.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ac0333b1aa014abc",
+        "value": "an",
+        "variants": [],
+        "why": "O primeiro som de empty pede an."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7404506a74bb4bb7",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual é o plural de child?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a3535266a6cf4127",
+        "value": "children",
+        "variants": [],
+        "why": "É uma forma irregular sem s adicional."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e829a27e56ca45bd",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I see a big blue bus and a small red car. The car is empty. Qual veículo está vazio?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5af85f730e5041e6",
+        "value": "carro",
+        "variants": [
+          "o carro",
+          "car",
+          "the car"
+        ],
+        "why": "The car retoma o segundo veículo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-479951a77a69451f",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva sobre um objeto novo e retome o mesmo objeto na frase seguinte.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-cb4728c8cfd044d3",
+        "value": "I have a new watch. The watch is black.",
+        "variants": [],
+        "why": "Observe a posição de new e a mudança para the."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-32ad9a8d80404eb0",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza. Aqueles ônibus são grandes.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-89d50e2e749a4965",
+        "value": "Those buses are big.",
+        "variants": [
+          "Those buses are large."
+        ],
+        "why": "Those indica distância. Buses recebe es e o adjetivo fica invariável."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-51d8c0e271c4489b",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quantos guarda-chuvas estão perto de quem fala?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ef7998aa7ffd4b38",
+        "value": "dois",
+        "variants": [
+          "two",
+          "2"
+        ],
+        "why": "These indica proximidade e two indica quantidade."
+      },
+      "source": "These two umbrellas are mine. That one is yours."
+    },
+    {
+      "version": 1,
+      "id": "r-d195180e58c84ccd",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Mostre uma coisa próxima e várias distantes. Descreva uma cor.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-bed6bdedd68b4749",
+        "value": "This is a yellow cup. Those are plates.",
+        "variants": [],
+        "why": "Confira se alternou this is e those are e colocou a cor antes do nome."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "a1-u03-pointing",
+  "level": "A1",
+  "unit": "a1-u03",
+  "title": "This or That?",
+  "pt": "This, That, These e Those",
+  "objectives": [
+    "Apontar para pessoas e coisas de acordo com distância e quantidade"
+  ],
+  "requires": [
+    "a1-u03-adjectives"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7073102182d54255",
+      "title": "Para que serve",
+      "body": "Imagine uma banca de frutas. Você tem uma maçã na mão e vê outra no fundo da banca. Use this apple para a que está perto de você e that apple para a que está mais longe. A distância é relativa. Ao telefone, você também pode dizer This is Ana para se apresentar, mesmo sem apontar fisicamente."
+    },
+    {
+      "version": 1,
+      "id": "r-0b343dead93d4ad7",
+      "title": "Como usar",
+      "body": "Primeiro conte. Com um objeto, escolha this ou that e use is. Com mais de um, escolha these para os próximos e those para os distantes. Diga These oranges are sweet e Those oranges are green. A palavra que aponta já identifica o objeto. Não acrescente a ou the entre ela e o nome."
+    },
+    {
+      "version": 1,
+      "id": "r-b4c8fdda0b934b6d",
+      "title": "Compare e pratique",
+      "body": "Você pode omitir o nome quando o objeto estiver claro. Compare This bag is heavy e This is heavy. Em This is a bag, a informação depois de is identifica o objeto e aceita o artigo. Para perguntar, mova is ou are para a frente. Is that your bag? Are these your shoes? Na resposta curta, use it para um objeto e they para vários."
+    }
+  ],
+  "table": [
+    [
+      "Um perto",
+      "this pen"
+    ],
+    [
+      "Um longe",
+      "that pen"
+    ],
+    [
+      "Vários perto",
+      "these pens"
+    ],
+    [
+      "Vários longe",
+      "those pens"
+    ]
+  ],
+  "summary": "Escolha entre singular e plural. Depois avalie se o objeto está perto ou longe de quem fala.",
+  "mistakes": [
+    "Evite these is. Use these are.",
+    "Não diga this the book. Use this book ou this is the book, conforme a intenção."
+  ],
+  "expressions": [
+    "How much is this?",
+    "What are those?",
+    "Are these yours?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ebf859bfdb47452b",
+      "en": "This pen is mine.",
+      "pt": "Esta caneta é minha."
+    },
+    {
+      "version": 1,
+      "id": "r-250e8c6e2a104ba9",
+      "en": "That house is yellow.",
+      "pt": "Aquela casa é amarela."
+    },
+    {
+      "version": 1,
+      "id": "r-fe981eb661654bfb",
+      "en": "These apples are sweet.",
+      "pt": "Estas maçãs são doces."
+    },
+    {
+      "version": 1,
+      "id": "r-0d7ba584b0f6456a",
+      "en": "Those people are my friends.",
+      "pt": "Aquelas pessoas são minhas amigas."
+    },
+    {
+      "version": 1,
+      "id": "r-c2d5b8617267479e",
+      "en": "Is this box heavy?",
+      "pt": "Esta caixa é pesada?"
+    },
+    {
+      "version": 1,
+      "id": "r-c74fb968c2194f31",
+      "en": "That bag is light.",
+      "pt": "Aquela bolsa é leve."
+    },
+    {
+      "version": 1,
+      "id": "r-d6ade1e35b214167",
+      "en": "Are those pears sweet?",
+      "pt": "Aquelas peras são doces?"
+    },
+    {
+      "version": 1,
+      "id": "r-2d452279c793402c",
+      "en": "These lemons are sour.",
+      "pt": "Estes limões são azedos."
+    },
+    {
+      "version": 1,
+      "id": "r-9b55c812aec3427e",
+      "en": "Are those your pens?",
+      "pt": "Aquelas canetas são suas?"
+    },
+    {
+      "version": 1,
+      "id": "r-20a6a49fed764539",
+      "en": "This shoe is too small.",
+      "pt": "Este sapato é pequeno demais."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-757ac21268114928",
+      "level": "A1",
+      "en": "this",
+      "pt": "este ou esta",
+      "definition": "Aponta para uma coisa próxima ou para o período atual.",
+      "pronunciation": "dhis",
+      "ipa": "/ðɪs/",
+      "pos": "determinante",
+      "category": "This or That?",
+      "example": "r-ebf859bfdb47452b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "this"
+      ],
+      "collocation": "this week",
+      "usage": "Aponta para uma coisa próxima ou para o período atual.",
+      "error": "Não use antes de plural.",
+      "tts": "this"
+    },
+    {
+      "version": 1,
+      "id": "r-f3d4f50bae66446c",
+      "level": "A1",
+      "en": "that",
+      "pt": "aquele ou aquela",
+      "definition": "Aponta para um item mais distante.",
+      "pronunciation": "dhét",
+      "ipa": "/ðæt/",
+      "pos": "determinante",
+      "category": "This or That?",
+      "example": "r-250e8c6e2a104ba9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "that"
+      ],
+      "collocation": "that house",
+      "usage": "Aponta para um item mais distante.",
+      "error": "That pede is ao identificar um objeto.",
+      "tts": "that"
+    },
+    {
+      "version": 1,
+      "id": "r-b2ef801eb1e241eb",
+      "level": "A1",
+      "en": "these",
+      "pt": "estes ou estas",
+      "definition": "Indica vários itens próximos.",
+      "pronunciation": "dhiiz",
+      "ipa": "/ðiz/",
+      "pos": "determinante",
+      "category": "This or That?",
+      "example": "r-fe981eb661654bfb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "these"
+      ],
+      "collocation": "these days",
+      "usage": "Indica vários itens próximos.",
+      "error": "O final soa como z.",
+      "tts": "these"
+    },
+    {
+      "version": 1,
+      "id": "r-3d2465ffc7034d04",
+      "level": "A1",
+      "en": "those",
+      "pt": "aqueles ou aquelas",
+      "definition": "Indica vários itens distantes.",
+      "pronunciation": "dhôuz",
+      "ipa": "/ðoʊz/",
+      "pos": "determinante",
+      "category": "This or That?",
+      "example": "r-0d7ba584b0f6456a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "those"
+      ],
+      "collocation": "those people",
+      "usage": "Indica vários itens distantes.",
+      "error": "Use antes de um nome plural.",
+      "tts": "those"
+    },
+    {
+      "version": 1,
+      "id": "r-2eaae717e3384045",
+      "level": "A1",
+      "en": "heavy",
+      "pt": "pesado",
+      "definition": "Com muito peso.",
+      "pronunciation": "hé-vi",
+      "ipa": "/ˈhɛvi/",
+      "pos": "adjetivo",
+      "category": "This or That?",
+      "example": "r-c2d5b8617267479e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "heavy"
+      ],
+      "collocation": "heavy bag",
+      "usage": "Com muito peso.",
+      "error": "Não confunda com big, que indica tamanho.",
+      "tts": "heavy"
+    },
+    {
+      "version": 1,
+      "id": "r-9571dd21faf540bc",
+      "level": "A1",
+      "en": "light",
+      "pt": "leve",
+      "definition": "Com pouco peso.",
+      "pronunciation": "láit",
+      "ipa": "/laɪt/",
+      "pos": "adjetivo",
+      "category": "This or That?",
+      "example": "r-c74fb968c2194f31",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "light"
+      ],
+      "collocation": "light jacket",
+      "usage": "Com pouco peso.",
+      "error": "Também pode indicar cor clara.",
+      "tts": "light"
+    },
+    {
+      "version": 1,
+      "id": "r-f7144c13c31641c3",
+      "level": "A1",
+      "en": "sweet",
+      "pt": "doce",
+      "definition": "Com sabor semelhante ao açúcar.",
+      "pronunciation": "suít",
+      "ipa": "/swit/",
+      "pos": "adjetivo",
+      "category": "This or That?",
+      "example": "r-d6ade1e35b214167",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sweet"
+      ],
+      "collocation": "sweet fruit",
+      "usage": "Com sabor semelhante ao açúcar.",
+      "error": "Não confunda com sweat, suor.",
+      "tts": "sweet"
+    },
+    {
+      "version": 1,
+      "id": "r-183c9253f74b4354",
+      "level": "A1",
+      "en": "sour",
+      "pt": "azedo",
+      "definition": "Com sabor ácido.",
+      "pronunciation": "sáu-er",
+      "ipa": "/saʊər/",
+      "pos": "adjetivo",
+      "category": "This or That?",
+      "example": "r-2d452279c793402c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sour"
+      ],
+      "collocation": "sour grapes",
+      "usage": "Com sabor ácido.",
+      "error": "Bitter indica amargo.",
+      "tts": "sour"
+    },
+    {
+      "version": 1,
+      "id": "r-8b2b8fe7946e47fc",
+      "level": "A1",
+      "en": "pen",
+      "pt": "caneta",
+      "definition": "Objeto que escreve com tinta.",
+      "pronunciation": "pén",
+      "ipa": "/pɛn/",
+      "pos": "substantivo",
+      "category": "This or That?",
+      "example": "r-9b55c812aec3427e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pen"
+      ],
+      "collocation": "blue pen",
+      "usage": "Objeto que escreve com tinta.",
+      "error": "Pencil é lápis.",
+      "tts": "pen"
+    },
+    {
+      "version": 1,
+      "id": "r-e5fc7f635d804fe4",
+      "level": "A1",
+      "en": "shoe",
+      "pt": "sapato",
+      "definition": "Calçado que cobre o pé.",
+      "pronunciation": "chú",
+      "ipa": "/ʃu/",
+      "pos": "substantivo",
+      "category": "This or That?",
+      "example": "r-20a6a49fed764539",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shoe"
+      ],
+      "collocation": "a pair of shoes",
+      "usage": "Calçado que cobre o pé.",
+      "error": "O par contém dois shoes.",
+      "tts": "shoe"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b6d24f19fa1745ae",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-757ac21268114928",
+      "example": "r-ebf859bfdb47452b",
+      "front": "this",
+      "back": "este ou esta",
+      "category": "This or That?",
+      "why": "Aponta para uma coisa próxima ou para o período atual."
+    },
+    {
+      "version": 1,
+      "id": "r-c7945f4d363648e7",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-f3d4f50bae66446c",
+      "example": "r-250e8c6e2a104ba9",
+      "front": "that",
+      "back": "aquele ou aquela",
+      "category": "This or That?",
+      "why": "Aponta para um item mais distante."
+    },
+    {
+      "version": 1,
+      "id": "r-cade69c2b4cf4c96",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-b2ef801eb1e241eb",
+      "example": "r-fe981eb661654bfb",
+      "front": "these",
+      "back": "estes ou estas",
+      "category": "This or That?",
+      "why": "Indica vários itens próximos."
+    },
+    {
+      "version": 1,
+      "id": "r-2a7eabeb444e4014",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-3d2465ffc7034d04",
+      "example": "r-0d7ba584b0f6456a",
+      "front": "those",
+      "back": "aqueles ou aquelas",
+      "category": "This or That?",
+      "why": "Indica vários itens distantes."
+    },
+    {
+      "version": 1,
+      "id": "r-8b85b518e0c84e1d",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-2eaae717e3384045",
+      "example": "r-c2d5b8617267479e",
+      "front": "heavy",
+      "back": "pesado",
+      "category": "This or That?",
+      "why": "Com muito peso."
+    },
+    {
+      "version": 1,
+      "id": "r-4f7e866ca1d547bb",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-9571dd21faf540bc",
+      "example": "r-c74fb968c2194f31",
+      "front": "light",
+      "back": "leve",
+      "category": "This or That?",
+      "why": "Com pouco peso."
+    },
+    {
+      "version": 1,
+      "id": "r-90aba6f5387345d4",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-f7144c13c31641c3",
+      "example": "r-d6ade1e35b214167",
+      "front": "sweet",
+      "back": "doce",
+      "category": "This or That?",
+      "why": "Com sabor semelhante ao açúcar."
+    },
+    {
+      "version": 1,
+      "id": "r-baa3688554dc4e18",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-183c9253f74b4354",
+      "example": "r-2d452279c793402c",
+      "front": "sour",
+      "back": "azedo",
+      "category": "This or That?",
+      "why": "Com sabor ácido."
+    },
+    {
+      "version": 1,
+      "id": "r-93e1ce01298e4708",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-8b2b8fe7946e47fc",
+      "example": "r-9b55c812aec3427e",
+      "front": "pen",
+      "back": "caneta",
+      "category": "This or That?",
+      "why": "Objeto que escreve com tinta."
+    },
+    {
+      "version": 1,
+      "id": "r-7d42082220f34f9c",
+      "level": "A1",
+      "lesson": "a1-u03-pointing",
+      "word": "r-e5fc7f635d804fe4",
+      "example": "r-20a6a49fed764539",
+      "front": "shoe",
+      "back": "sapato",
+      "category": "This or That?",
+      "why": "Calçado que cobre o pé."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-42de66d9b2fd47fc",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escolha",
+      "prompt": "Você segura uma caneta. Como indica esta caneta?",
+      "difficulty": 1,
+      "options": [
+        "those pens",
+        "that pen",
+        "this pen"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-385883217263465f",
+        "value": "this pen",
+        "variants": [],
+        "why": "Um objeto próximo pede this."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "pointing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4f34e15c996446a2",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escolha",
+      "prompt": "Que forma indica várias casas lá longe?",
+      "difficulty": 1,
+      "options": [
+        "those houses",
+        "these houses",
+        "that house"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4a36a3529c064ffd",
+        "value": "those houses",
+        "variants": [],
+        "why": "Plural distante pede those."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "pointing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7dd8ad16d7c044a9",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta combina com duas chaves em sua mão?",
+      "difficulty": 1,
+      "options": [
+        "Is this your key?",
+        "Are these your keys?",
+        "Is these your keys?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5406fdc301454186",
+        "value": "Are these your keys?",
+        "variants": [],
+        "why": "These e are concordam no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "pointing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-97787535334b47a8",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escolha",
+      "prompt": "Qual frase apresenta uma amiga ao seu lado?",
+      "difficulty": 1,
+      "options": [
+        "These is my friend.",
+        "This my friend is.",
+        "This is my friend."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f966e4cf0a424372",
+        "value": "This is my friend.",
+        "variants": [],
+        "why": "This is apresenta a pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "pointing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a396b106e67b48b1",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escolha",
+      "prompt": "Escolha a resposta curta para Are those your shoes?",
+      "difficulty": 1,
+      "options": [
+        "Yes, they are.",
+        "Yes, it is.",
+        "Yes, those is."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-07fe064aea6849a4",
+        "value": "Yes, they are.",
+        "variants": [],
+        "why": "Shoes é plural e pede they."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "pointing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-50fd9af4d5a64ceb",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Lacuna",
+      "prompt": "Use este. ___ book is heavy.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a3986d0c7fe74773",
+        "value": "This",
+        "variants": [],
+        "why": "Book é singular e está perto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "pointing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b23c867e83694463",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Lacuna",
+      "prompt": "Use aquelas. ___ trees are tall.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ec7c13db1364b39",
+        "value": "Those",
+        "variants": [],
+        "why": "O plural distante corresponde a those."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "pointing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e35c7b438572474b",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Lacuna",
+      "prompt": "Complete com is ou are. ___ that your bike?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2771004fe0bc4cc5",
+        "value": "Is",
+        "variants": [],
+        "why": "That aponta para uma bicicleta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "pointing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3dd0643d4cd943db",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Lacuna",
+      "prompt": "Use estas. ___ boxes are light.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a5d5f7ca6bb4417a",
+        "value": "These",
+        "variants": [],
+        "why": "As caixas são próximas e estão no plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "pointing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-881eda27fd974f3a",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escrita",
+      "prompt": "Passe ao plural. This cup is red.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b44d2715da334fbc",
+        "value": "These cups are red.",
+        "variants": [],
+        "why": "Mude demonstrativo, substantivo e verbo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "pointing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-315258f8290c46b1",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escrita",
+      "prompt": "Passe ao singular. Those pens are blue.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-681601dcae8746b1",
+        "value": "That pen is blue.",
+        "variants": [],
+        "why": "Those vira that e are vira is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "pointing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b0c24f64e817434b",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Escrita",
+      "prompt": "Organize a pergunta. are / what / these",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2d6f56d7fb34033",
+        "value": "What are these?",
+        "variants": [],
+        "why": "What vem antes de are e do sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "pointing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-16eca7717ebc4d5d",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Tradução",
+      "prompt": "Traduza com those. Aquelas maçãs são doces.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57265a7e6518488c",
+        "value": "Those apples are sweet.",
+        "variants": [],
+        "why": "Those aponta para o plural distante."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "pointing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-495b626a4bbe431c",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Tradução",
+      "prompt": "Traduza. Is this your bag?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2966311a7eaf46bd",
+        "value": "Esta é sua bolsa?",
+        "variants": [
+          "Esta é a sua bolsa?",
+          "Essa é sua bolsa?",
+          "Essa é a sua bolsa?"
+        ],
+        "why": "This indica algo próximo do falante."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "pointing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1407468322a741ad",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-pointing",
+      "kind": "Tradução",
+      "prompt": "Traduza. Aquele sapato é preto.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ab657d0fc5e45f1",
+        "value": "That shoe is black.",
+        "variants": [],
+        "why": "That acompanha shoe no singular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "pointing",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5a53a2ec820e4312",
+    "en": "This box is light. Those boxes by the door are heavy. Please take this one.",
+    "pt": "Esta caixa é leve. Aquelas caixas perto da porta são pesadas. Por favor, leve esta aqui."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-77e1434788f74a24",
+    "level": "A1",
+    "title": "At the fruit stand",
+    "en": "I hold two pears. “Are these sweet?” I ask. The seller says, “No, those are sour. Try these apples here.” I buy the apples.",
+    "pt": "Seguro duas peras. “Estas são doces?”, pergunto. O vendedor diz “Não, essas são azedas. Experimente estas maçãs aqui”. Compro as maçãs.",
+    "question": "Quem está segurando as peras, cliente ou vendedor?",
+    "answer": {
+      "version": 1,
+      "id": "r-bb8dd430637c4357",
+      "value": "cliente",
+      "variants": [
+        "o cliente",
+        "a cliente"
+      ],
+      "why": "A primeira frase mostra que a pessoa que pergunta está com as peras."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A primeira frase mostra que a pessoa que pergunta está com as peras.",
+    "minutes": 1,
+    "vocabulary": [
+      "this",
+      "that",
+      "these",
+      "those",
+      "heavy",
+      "light",
+      "sweet",
+      "sour",
+      "pen",
+      "shoe"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-998565839c8c4747",
+    "level": "A1",
+    "en": "This shirt is white. Those shirts over there are green.",
+    "pt": "Esta camisa é branca. Aquelas camisas ali são verdes.",
+    "question": "Qual é a cor da camisa próxima?",
+    "answer": {
+      "version": 1,
+      "id": "r-53a13f682005466c",
+      "value": "branca",
+      "variants": [
+        "branco",
+        "white"
+      ],
+      "why": "This identifica a camisa próxima de quem fala."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-f7a01ddc49d94599",
+    "level": "A1",
+    "prompt": "Aponte para um objeto perto de você e dois mais distantes.",
+    "en": "This is my pen. Those are your books.",
+    "pt": "Esta é minha caneta. Aqueles são seus livros.",
+    "criteria": [
+      "Combinei this com is?",
+      "Combinei those com are?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "this",
+      "that",
+      "these",
+      "those",
+      "heavy",
+      "light",
+      "sweet",
+      "sour",
+      "pen",
+      "shoe"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-bb97bf6deb2446c4",
+    "level": "A1",
+    "context": "Na entrada de casa",
+    "objective": "Apontar para pessoas e coisas de acordo com distância e quantidade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-693e06c58ffb4409",
+        "en": "Are these your shoes?",
+        "pt": "Estes sapatos são seus?",
+        "speaker": "A",
+        "next": [
+          "r-17d7ad70d79a4362"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-17d7ad70d79a4362",
+        "en": "No, they aren't.",
+        "pt": "Não, não são.",
+        "speaker": "B",
+        "next": [
+          "r-77139c01d4df4544"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-77139c01d4df4544",
+        "en": "What about those by the door?",
+        "pt": "E aqueles perto da porta?",
+        "speaker": "A",
+        "next": [
+          "r-944903d39a664ebb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-944903d39a664ebb",
+        "en": "Yes, those are mine.",
+        "pt": "Sim, aqueles são meus.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u03-pointing-exam",
+    "level": "A1",
+    "target": "a1-u03-pointing",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-19fa4a12805547fb",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com are ou is. These oranges ___ sour.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6ede960552f041f3",
+          "value": "are",
+          "variants": [],
+          "why": "These indica plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4e0185de0d184fc8",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o contrário de heavy ao comparar peso?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1cb0a6897fec4982",
+          "value": "light",
+          "variants": [],
+          "why": "Light indica pouco peso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3e25f22823f84782",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "This bag is mine. That bag is yours. A bolsa de quem fala está perto ou longe dessa pessoa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-eeffcce9fa5c4267",
+          "value": "perto",
+          "variants": [
+            "próxima"
+          ],
+          "why": "This indica proximidade do falante."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-582991de72554728",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas etiquetas para um livro próximo e dois livros distantes.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-de2ec65f0ca442d4",
+          "value": "This book. Those books.",
+          "variants": [],
+          "why": "Verifique distância e quantidade em cada etiqueta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dc9df418eae74475",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Estas canetas são novas.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d2afffd660f8449d",
+          "value": "These pens are new.",
+          "variants": [],
+          "why": "These pede plural de pen e are."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-82d5002eeebb48c4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual grupo está perto, maçãs ou bananas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0a53062f61ff413c",
+          "value": "bananas",
+          "variants": [
+            "as bananas"
+          ],
+          "why": "These acompanha bananas."
+        },
+        "source": "Those apples are red. These bananas are yellow."
+      },
+      {
+        "version": 1,
+        "id": "r-a2f00917ce4e4832",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte sobre uma cadeira distante e responda que é sua.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-09884994465d48e4",
+          "value": "Is that your chair? Yes, it is.",
+          "variants": [],
+          "why": "Use that para a cadeira e it na resposta."
+        }
+      }
+    ]
+  }
+}

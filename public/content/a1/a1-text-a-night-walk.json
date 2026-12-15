@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-a-night-walk",
+  "version": 1,
+  "level": "A1",
+  "name": "A Night Walk",
+  "theme": "Suspense",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    13
+  ],
+  "title": "A Night Walk",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-night-walk-opening",
+        "en": "I walk home at night.",
+        "pt": "Volto a pé para casa à noite.",
+        "alternatives": [
+          "Eu vou a pé para casa à noite."
+        ],
+        "english": [
+          "At night I walk home."
+        ],
+        "synonyms": [
+          [
+            "walk",
+            "a pé"
+          ]
+        ],
+        "required": [
+          "walk"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Home como destino dispensa to."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-night-walk-ending",
+        "en": "Someone is right behind me.",
+        "pt": "Alguém está bem atrás de mim.",
+        "alternatives": [
+          "Tem alguém logo atrás de mim."
+        ],
+        "english": [
+          "There is someone right behind me."
+        ],
+        "synonyms": [
+          [
+            "behind",
+            "atrás de"
+          ]
+        ],
+        "required": [
+          "behind"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Someone pede is."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "walk · a pé",
+    "behind · atrás de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-night-walk-question",
+      "version": 1,
+      "prompt": "Quem está atrás de quem fala?",
+      "value": "O texto não revela.",
+      "variants": [],
+      "why": "Volto a pé para casa à noite. Alguém está bem atrás de mim."
+    }
+  ]
+}

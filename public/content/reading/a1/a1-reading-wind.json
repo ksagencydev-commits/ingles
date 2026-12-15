@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-wind",
+  "title": "Wind Power",
+  "level": "A1",
+  "version": 1,
+  "genre": "Tecnologia",
+  "synopsis": "Um brinquedo mostra uma ideia.",
+  "en": "Our toy car has no motor. It has four wheels and a paper sail. We put it in front of a fan. The car moves across the floor.",
+  "pt": "Nosso carrinho não tem motor. Tem quatro rodas e uma vela de papel. Colocamos o carrinho na frente de um ventilador. Ele atravessa o chão.",
+  "minutes": 1,
+  "vocabulary": [
+    "wheels=rodas",
+    "sail=vela de barco"
+  ],
+  "question": "Quantas rodas há?",
+  "answer": {
+    "id": "a1-reading-wind-detail",
+    "version": 1,
+    "value": "Quatro, como indica four wheels.",
+    "why": "Quatro, como indica four wheels.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que move o carrinho?",
+    "answer": {
+      "id": "a1-reading-wind-infer",
+      "version": 1,
+      "value": "O ar do ventilador empurra a vela de papel.",
+      "why": "O ar do ventilador empurra a vela de papel.",
+      "variants": []
+    }
+  }
+}

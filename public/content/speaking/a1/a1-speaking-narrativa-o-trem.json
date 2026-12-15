@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-narrativa-o-trem",
+  "title": "Narrativa · O trem",
+  "level": "A1",
+  "version": 1,
+  "en": "I arrive at the station. The train is late. I sit down and read a comic.",
+  "pt": "Chego à estação. O trem está atrasado. Sento e leio uma revista em quadrinhos.",
+  "prompt": "Explique como passa o tempo durante um atraso.",
+  "seconds": 30,
+  "vocabulary": [
+    "arrive = chegar",
+    "comic = quadrinhos"
+  ],
+  "criteria": [
+    "Deixei claro o que atrasou?",
+    "Incluí uma atividade de espera?"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-badge",
+  "level": "A1",
+  "topic": "Meu crachá",
+  "objective": "Seu desafio é dizer seu nome, indicar sua cidade e profissão e cumprimentar a equipe.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para dizer seu nome?",
+    "Que detalhe ajuda a indicar sua cidade e profissão?",
+    "Como você pode cumprimentar a equipe em uma frase curta?"
+  ],
+  "vocabulary": [
+    "name · nome",
+    "nurse · enfermeira"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Dizer seu nome",
+    "Indicar sua cidade e profissão",
+    "Cumprimentar a equipe"
+  ],
+  "starters": [
+    "My …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-badge-model",
+    "en": "My name is Rosa. I live in Manaus and I am a nurse. Nice to meet you all!",
+    "pt": "Meu nome é Rosa. Moro em Manaus e sou enfermeira. Prazer em conhecer todos vocês!",
+    "intro": "My name is identifica quem fala antes de qualquer detalhe.",
+    "development": "O mesmo I liga moradia e trabalho por meio de and.",
+    "ending": "All inclui toda a equipe no cumprimento.",
+    "grammar": "A profissão singular pede a em a nurse.",
+    "rewrite": "Troque a profissão por artist e confira o artigo."
+  }
+}

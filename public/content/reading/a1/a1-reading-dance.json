@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-dance",
+  "title": "A Dance Lesson",
+  "level": "A1",
+  "version": 1,
+  "genre": "Família",
+  "synopsis": "Duas gerações trocam conhecimentos.",
+  "en": "Grandpa teaches me a dance from his town. We move slowly in a circle. Then I show him a dance from my school. Now he can jump higher than me!",
+  "pt": "Vovô me ensina uma dança da cidade dele. Nós nos movemos devagar em círculo. Depois mostro a ele uma dança da minha escola. Agora ele consegue pular mais alto do que eu!",
+  "minutes": 1,
+  "vocabulary": [
+    "circle=círculo",
+    "jump=pular"
+  ],
+  "question": "Quem ensina a primeira dança?",
+  "answer": {
+    "id": "a1-reading-dance-detail",
+    "version": 1,
+    "value": "O avô ensina a dança de sua cidade.",
+    "why": "O avô ensina a dança de sua cidade.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como os papéis mudam?",
+    "answer": {
+      "id": "a1-reading-dance-infer",
+      "version": 1,
+      "value": "O avô passa de professor a aluno quando aprende a dança da escola.",
+      "why": "O avô passa de professor a aluno quando aprende a dança da escola.",
+      "variants": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-rain",
+  "level": "A1",
+  "topic": "Chuva no recreio",
+  "objective": "Seu desafio é descrever o tempo, explicar uma mudança de plano e escolher uma brincadeira.",
+  "words": 15,
+  "questions": [
+    "O que você precisa dizer para descrever o tempo?",
+    "Que detalhe ajuda a explicar uma mudança de plano?",
+    "Como você pode escolher uma brincadeira em uma frase curta?"
+  ],
+  "vocabulary": [
+    "rain · chuva",
+    "inside · dentro"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Descrever o tempo",
+    "Explicar uma mudança de plano",
+    "Escolher uma brincadeira"
+  ],
+  "starters": [
+    "It …",
+    "The …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-rain-model",
+    "en": "It is raining today. The grass is wet, so we stay inside. We play cards.",
+    "pt": "Hoje está chovendo. A grama está molhada, então ficamos dentro de casa. Jogamos cartas.",
+    "intro": "Raining apresenta uma condição que afeta o recreio.",
+    "development": "So liga a grama molhada à mudança de lugar.",
+    "ending": "Cards mostra que ainda é possível brincar.",
+    "grammar": "It is raining apresenta uma ação em curso. So introduz a consequência.",
+    "rewrite": "Escolha outra atividade para um dia de chuva."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-family",
+  "level": "A1",
+  "topic": "Uma foto antiga",
+  "objective": "Seu desafio é situar uma foto, identificar duas pessoas e localizar quem escreve.",
+  "words": 23,
+  "questions": [
+    "O que você precisa dizer para situar uma foto?",
+    "Que detalhe ajuda a identificar duas pessoas?",
+    "Como você pode localizar quem escreve em uma frase curta?"
+  ],
+  "vocabulary": [
+    "left · esquerda",
+    "right · direita"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Situar uma foto",
+    "Identificar duas pessoas",
+    "Localizar quem escreve"
+  ],
+  "starters": [
+    "This …",
+    "Dad …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-family-model",
+    "en": "This is a photo of our farm. Dad is on the left and Mom is on the right. I am in the middle.",
+    "pt": "Esta é uma foto da nossa fazenda. Papai está à esquerda e mamãe à direita. Estou no meio.",
+    "intro": "This aproxima a foto de quem lê. Our apresenta o vínculo familiar.",
+    "development": "Left e right criam dois pontos de referência na imagem.",
+    "ending": "In the middle faz sentido porque os dois lados já foram descritos.",
+    "grammar": "Use on para cada lado e in para o meio.",
+    "rewrite": "Descreva outra ordem na foto."
+  }
+}

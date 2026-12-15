@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-moon",
+  "title": "Moon Mail",
+  "level": "A1",
+  "version": 1,
+  "genre": "Ficção científica",
+  "synopsis": "Uma entrega no espaço.",
+  "en": "I work on the moon. Every Friday a rocket brings letters from Earth. Today I open a small box. There is sand inside. I remember the beach near my house.",
+  "pt": "Trabalho na Lua. Toda sexta-feira um foguete traz cartas da Terra. Hoje abro uma caixinha. Há areia dentro. Lembro da praia perto da minha casa.",
+  "minutes": 1,
+  "vocabulary": [
+    "rocket=foguete",
+    "sand=areia"
+  ],
+  "question": "Quando chegam cartas?",
+  "answer": {
+    "id": "a1-reading-moon-detail",
+    "version": 1,
+    "value": "Às sextas, com o foguete.",
+    "why": "Às sextas, com o foguete.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Que valor tem a areia?",
+    "answer": {
+      "id": "a1-reading-moon-infer",
+      "version": 1,
+      "value": "É uma lembrança de casa",
+      "why": "Ela faz a pessoa pensar na praia.",
+      "variants": []
+    }
+  }
+}

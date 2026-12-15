@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resumo-oral-animal-perdido",
+  "title": "Resumo oral · Animal perdido",
+  "level": "A1",
+  "version": 1,
+  "en": "A small black dog is missing. It has a red collar. Call Ana, please.",
+  "pt": "Um cachorrinho preto sumiu. Ele tem coleira vermelha. Ligue para Ana, por favor.",
+  "prompt": "Faça um aviso a partir de pistas. Cachorro pequeno preto, perdido, coleira vermelha, ligar para Ana.",
+  "seconds": 30,
+  "vocabulary": [
+    "missing = desaparecido",
+    "collar = coleira"
+  ],
+  "criteria": [
+    "Descrevi o cachorro?",
+    "Incluí o contato sem dados reais?"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-recado-banho",
+  "title": "Recado · Banho",
+  "level": "A1",
+  "version": 1,
+  "en": "The baby is asleep. Please sing in the shower later, not now!",
+  "pt": "O bebê está dormindo. Por favor, cante no banho mais tarde, agora não!",
+  "seconds": 8,
+  "difficulty": "Em progresso",
+  "question": "O que o recado pede para adiar?",
+  "answer": {
+    "id": "a1-listening-recado-banho-answer",
+    "version": 1,
+    "value": "Cantar no banho.",
+    "variants": [],
+    "why": "Later contrasta com now porque o bebê dorme."
+  }
+}

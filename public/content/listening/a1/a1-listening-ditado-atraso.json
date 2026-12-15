@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-ditado-atraso",
+  "title": "Ditado · Atraso",
+  "level": "A1",
+  "version": 1,
+  "en": "We are ten minutes late.",
+  "pt": "Estamos dez minutos atrasados.",
+  "seconds": 3,
+  "difficulty": "Inicial",
+  "question": "Escreva a frase sem algarismos.",
+  "answer": {
+    "id": "a1-listening-ditado-atraso-answer",
+    "version": 1,
+    "value": "We are ten minutes late.",
+    "variants": [],
+    "why": "Minutes é plural depois de ten. Late vem no fim."
+  }
+}

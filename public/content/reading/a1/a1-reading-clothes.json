@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-clothes",
+  "title": "A Smaller Coat",
+  "level": "A1",
+  "version": 1,
+  "genre": "Rotina",
+  "synopsis": "Um casaco deixa de servir.",
+  "en": "Last winter my coat was long. Now my hands are outside the sleeves. Dad looks at the marks on my bedroom wall. “You are ten centimeters taller!” he says.",
+  "pt": "No inverno passado meu casaco era comprido. Agora minhas mãos ficam fora das mangas. Papai olha as marcas na parede do meu quarto. “Você cresceu dez centímetros!”, ele diz.",
+  "minutes": 1,
+  "vocabulary": [
+    "coat=casaco",
+    "sleeves=mangas"
+  ],
+  "question": "Quanto a criança cresceu?",
+  "answer": {
+    "id": "a1-reading-clothes-detail",
+    "version": 1,
+    "value": "Dez centímetros, segundo o pai.",
+    "why": "Dez centímetros, segundo o pai.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O casaco realmente encolheu?",
+    "answer": {
+      "id": "a1-reading-clothes-infer",
+      "version": 1,
+      "value": "O crescimento da criança explica por que parece menor",
+      "why": "Não há indicação de que tenha encolhido.",
+      "variants": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-parcel",
+  "level": "A1",
+  "topic": "Uma entrega",
+  "objective": "Seu desafio é avisar sobre a encomenda, dizer onde deixá-la e pedir cuidado.",
+  "words": 17,
+  "questions": [
+    "O que você precisa dizer para avisar sobre a encomenda?",
+    "Que detalhe ajuda a dizer onde deixá-la?",
+    "Como você pode pedir cuidado em uma frase curta?"
+  ],
+  "vocabulary": [
+    "parcel · encomenda",
+    "glass · vidro"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Avisar sobre a encomenda",
+    "Dizer onde deixá-la",
+    "Pedir cuidado"
+  ],
+  "starters": [
+    "A …",
+    "Please …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-parcel-model",
+    "en": "A parcel is coming today. Please leave it with Ana. Be careful because there is glass inside.",
+    "pt": "Uma encomenda chega hoje. Por favor, deixe-a com Ana. Tenha cuidado porque há vidro dentro.",
+    "intro": "Coming today mostra por que o recado precisa ser lido logo.",
+    "development": "It retoma o pacote e with Ana indica a pessoa responsável.",
+    "ending": "Because revela o risco e justifica o cuidado.",
+    "grammar": "Is coming apresenta um acontecimento esperado para hoje.",
+    "rewrite": "Diga em qual apartamento Ana mora."
+  }
+}

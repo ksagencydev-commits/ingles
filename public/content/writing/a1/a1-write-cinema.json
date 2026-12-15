@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-cinema",
+  "level": "A1",
+  "topic": "Escolha de filme",
+  "objective": "Seu desafio é apresentar dois gêneros, defender uma escolha e consultar o grupo.",
+  "words": 21,
+  "questions": [
+    "O que você precisa dizer para apresentar dois gêneros?",
+    "Que detalhe ajuda a defender uma escolha?",
+    "Como você pode consultar o grupo em uma frase curta?"
+  ],
+  "vocabulary": [
+    "film · filme",
+    "funny · engraçado"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Apresentar dois gêneros",
+    "Defender uma escolha",
+    "Consultar o grupo"
+  ],
+  "starters": [
+    "We …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-cinema-model",
+    "en": "We can watch a drama or a comedy. I want a comedy because I like funny films. What do you think?",
+    "pt": "Podemos ver um drama ou uma comédia. Quero uma comédia porque gosto de filmes engraçados. O que vocês acham?",
+    "intro": "Can watch apresenta duas possibilidades para o grupo.",
+    "development": "Because liga a escolha ao gosto pessoal do autor.",
+    "ending": "A pergunta abre espaço para uma opinião diferente.",
+    "grammar": "Because apresenta o motivo de uma preferência.",
+    "rewrite": "Defenda o outro gênero."
+  }
+}

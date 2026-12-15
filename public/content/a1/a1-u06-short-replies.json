@@ -1,0 +1,1084 @@
+{
+  "version": 1,
+  "id": "a1-u06-short-replies",
+  "level": "A1",
+  "unit": "a1-u06",
+  "title": "Yes, We Do!",
+  "pt": "Respostas curtas com Do e Does",
+  "objectives": [
+    "Responder perguntas sobre hábitos sem repetir o verbo principal"
+  ],
+  "requires": [
+    "a1-u06-routine-questions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-064179ffbd184630",
+      "title": "Para que serve",
+      "body": "Quando alguém pergunta Do you like music?, você pode dizer Yes, I do em vez de repetir I like music. O auxiliar substitui a parte da pergunta que já está clara. Na negativa diga No, I don't. Se preferir dar mais detalhes, conclua a resposta curta e acrescente outra frase. No, I don't. I like sports."
+    },
+    {
+      "version": 1,
+      "id": "r-c0e5e737e88542e6",
+      "title": "Como usar",
+      "body": "Comece com yes ou no, escolha o pronome da resposta e repita o auxiliar correspondente. A pessoa que ouve Do you...? responde I se estiver sozinha ou we se falar pelo grupo. Em Does Eva cook?, retome Eva com she se esse for o pronome dela. Responda Yes, she does ou No, she doesn't. Para vários objetos, use they. Para um único objeto, use it."
+    },
+    {
+      "version": 1,
+      "id": "r-556e1313bae04a38",
+      "title": "Compare e pratique",
+      "body": "Observe como começa a pergunta. A Do you work here? responda Yes, I do. A Are you busy? responda Yes, I am. A Can you help? responda Yes, I can. A tradução de todas pode ser simplesmente sim, mas a forma inglesa conserva o auxiliar ou o verbo be. Para dar ênfase, a resposta negativa pode ser por extenso em No, I do not."
+    }
+  ],
+  "table": [
+    [
+      "Do you sing?",
+      "Yes, I do."
+    ],
+    [
+      "Do we need this?",
+      "No, we don't."
+    ],
+    [
+      "Does the bus stop?",
+      "Yes, it does."
+    ],
+    [
+      "Do the shops open?",
+      "No, they don't."
+    ]
+  ],
+  "summary": "Responda pela perspectiva de quem fala. Confira o auxiliar e marque a negativa apenas quando necessário.",
+  "mistakes": [
+    "Não responda Yes, I like sem objeto. Use Yes, I do.",
+    "Evite No, she don't. Use No, she doesn't."
+  ],
+  "expressions": [
+    "Yes, we do.",
+    "No, it doesn't.",
+    "Yes, they do."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-6381cfccd0a94740",
+      "en": "Do you agree? Yes, I do.",
+      "pt": "Você concorda? Sim."
+    },
+    {
+      "version": 1,
+      "id": "r-f01bb46cce2841b3",
+      "en": "Does he remember me? Yes, he does.",
+      "pt": "Ele se lembra de mim? Sim."
+    },
+    {
+      "version": 1,
+      "id": "r-3a1c9ce633a9419d",
+      "en": "Do you prefer tea? No, I don't.",
+      "pt": "Prefere chá? Não."
+    },
+    {
+      "version": 1,
+      "id": "r-4b4e95fa9b7e485b",
+      "en": "Does it belong to Leo? No, it doesn't.",
+      "pt": "É do Leo? Não."
+    },
+    {
+      "version": 1,
+      "id": "r-e60093bd392141a3",
+      "en": "Do they sell bread? Yes, they do.",
+      "pt": "Vendem pão? Sim."
+    },
+    {
+      "version": 1,
+      "id": "r-2c322f2d65e74e87",
+      "en": "Does the café accept cards? Yes, it does.",
+      "pt": "O café aceita cartões? Sim."
+    },
+    {
+      "version": 1,
+      "id": "r-d3e0cb26a5f24873",
+      "en": "Do the shoes fit? No, they don't.",
+      "pt": "Os sapatos servem? Não."
+    },
+    {
+      "version": 1,
+      "id": "r-913452d77f2649a5",
+      "en": "Do you deliver? Yes, we do.",
+      "pt": "Vocês fazem entregas? Sim."
+    },
+    {
+      "version": 1,
+      "id": "r-dbcbae418f26495d",
+      "en": "Does the store close early? No, it doesn't.",
+      "pt": "A loja fecha cedo? Não."
+    },
+    {
+      "version": 1,
+      "id": "r-b5020ea4067c4755",
+      "en": "Does that sound good? Yes, it does.",
+      "pt": "Parece bom? Sim."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-9fe510d4bcd2421a",
+      "level": "A1",
+      "en": "agree",
+      "pt": "concordar",
+      "definition": "Compartilhar uma opinião.",
+      "pronunciation": "a-grí",
+      "ipa": "/əˈɡri/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-6381cfccd0a94740",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "agree"
+      ],
+      "collocation": "agree with me",
+      "usage": "Compartilhar uma opinião.",
+      "error": "Não use am antes de agree.",
+      "tts": "agree"
+    },
+    {
+      "version": 1,
+      "id": "r-f09bd470f8b5459f",
+      "level": "A1",
+      "en": "remember",
+      "pt": "lembrar",
+      "definition": "Trazer uma informação à memória.",
+      "pronunciation": "ri-mém-ber",
+      "ipa": "/rɪˈmɛmbər/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-f01bb46cce2841b3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "remember"
+      ],
+      "collocation": "remember a name",
+      "usage": "Trazer uma informação à memória.",
+      "error": "Dispensa of antes do objeto.",
+      "tts": "remember"
+    },
+    {
+      "version": 1,
+      "id": "r-5b09fd93fe1c4823",
+      "level": "A1",
+      "en": "prefer",
+      "pt": "preferir",
+      "definition": "Gostar mais de uma opção.",
+      "pronunciation": "pri-fâr",
+      "ipa": "/prɪˈfɝ/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-3a1c9ce633a9419d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "prefer"
+      ],
+      "collocation": "prefer tea",
+      "usage": "Gostar mais de uma opção.",
+      "error": "A sílaba forte é a segunda.",
+      "tts": "prefer"
+    },
+    {
+      "version": 1,
+      "id": "r-00795578860e4461",
+      "level": "A1",
+      "en": "belong",
+      "pt": "pertencer",
+      "definition": "Ser propriedade de alguém.",
+      "pronunciation": "bi-lón",
+      "ipa": "/bɪˈlɔŋ/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-4b4e95fa9b7e485b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "belong"
+      ],
+      "collocation": "belong to",
+      "usage": "Ser propriedade de alguém.",
+      "error": "Use to antes do dono.",
+      "tts": "belong"
+    },
+    {
+      "version": 1,
+      "id": "r-2030fd67df1b4bf5",
+      "level": "A1",
+      "en": "sell",
+      "pt": "vender",
+      "definition": "Oferecer produtos por dinheiro.",
+      "pronunciation": "sél",
+      "ipa": "/sɛl/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-e60093bd392141a3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sell"
+      ],
+      "collocation": "sell fruit",
+      "usage": "Oferecer produtos por dinheiro.",
+      "error": "Não confunda com sale, venda.",
+      "tts": "sell"
+    },
+    {
+      "version": 1,
+      "id": "r-f27a097f30c2409c",
+      "level": "A1",
+      "en": "accept",
+      "pt": "aceitar",
+      "definition": "Concordar em receber algo.",
+      "pronunciation": "ak-sépt",
+      "ipa": "/əkˈsɛpt/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-2c322f2d65e74e87",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accept"
+      ],
+      "collocation": "accept cards",
+      "usage": "Concordar em receber algo.",
+      "error": "Except significa exceto.",
+      "tts": "accept"
+    },
+    {
+      "version": 1,
+      "id": "r-cdcfb63a367d4bdd",
+      "level": "A1",
+      "en": "fit",
+      "pt": "servir",
+      "definition": "Ser do tamanho adequado.",
+      "pronunciation": "fit",
+      "ipa": "/fɪt/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-d3e0cb26a5f24873",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fit"
+      ],
+      "collocation": "fit well",
+      "usage": "Ser do tamanho adequado.",
+      "error": "O sujeito pode ser a própria roupa.",
+      "tts": "fit"
+    },
+    {
+      "version": 1,
+      "id": "r-52bff9342c144d7d",
+      "level": "A1",
+      "en": "deliver",
+      "pt": "entregar",
+      "definition": "Levar um pedido ao destino.",
+      "pronunciation": "di-lí-ver",
+      "ipa": "/dɪˈlɪvər/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-913452d77f2649a5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deliver"
+      ],
+      "collocation": "deliver food",
+      "usage": "Levar um pedido ao destino.",
+      "error": "Delivery é o substantivo entrega.",
+      "tts": "deliver"
+    },
+    {
+      "version": 1,
+      "id": "r-838b466bfdc6407e",
+      "level": "A1",
+      "en": "close",
+      "pt": "fechar",
+      "definition": "Encerrar o funcionamento.",
+      "pronunciation": "clôuz",
+      "ipa": "/kloʊz/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-dbcbae418f26495d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "close"
+      ],
+      "collocation": "close early",
+      "usage": "Encerrar o funcionamento.",
+      "error": "O verbo termina com som de z.",
+      "tts": "close"
+    },
+    {
+      "version": 1,
+      "id": "r-39e498528c694b4f",
+      "level": "A1",
+      "en": "sound",
+      "pt": "soar",
+      "definition": "Produzir uma impressão ao ouvir.",
+      "pronunciation": "sáund",
+      "ipa": "/saʊnd/",
+      "pos": "verbo",
+      "category": "Yes, We Do!",
+      "example": "r-b5020ea4067c4755",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sound"
+      ],
+      "collocation": "sound good",
+      "usage": "Produzir uma impressão ao ouvir.",
+      "error": "Não acrescente is antes de sound.",
+      "tts": "sound"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2a345daab13143f2",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-9fe510d4bcd2421a",
+      "example": "r-6381cfccd0a94740",
+      "front": "agree",
+      "back": "concordar",
+      "category": "Yes, We Do!",
+      "why": "Compartilhar uma opinião."
+    },
+    {
+      "version": 1,
+      "id": "r-0633191a0521471f",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-f09bd470f8b5459f",
+      "example": "r-f01bb46cce2841b3",
+      "front": "remember",
+      "back": "lembrar",
+      "category": "Yes, We Do!",
+      "why": "Trazer uma informação à memória."
+    },
+    {
+      "version": 1,
+      "id": "r-0f5720f4cc784599",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-5b09fd93fe1c4823",
+      "example": "r-3a1c9ce633a9419d",
+      "front": "prefer",
+      "back": "preferir",
+      "category": "Yes, We Do!",
+      "why": "Gostar mais de uma opção."
+    },
+    {
+      "version": 1,
+      "id": "r-5f8d4fb49ecb48ce",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-00795578860e4461",
+      "example": "r-4b4e95fa9b7e485b",
+      "front": "belong",
+      "back": "pertencer",
+      "category": "Yes, We Do!",
+      "why": "Ser propriedade de alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-b5a61462b61d4c6c",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-2030fd67df1b4bf5",
+      "example": "r-e60093bd392141a3",
+      "front": "sell",
+      "back": "vender",
+      "category": "Yes, We Do!",
+      "why": "Oferecer produtos por dinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-8b54609adb6c4e23",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-f27a097f30c2409c",
+      "example": "r-2c322f2d65e74e87",
+      "front": "accept",
+      "back": "aceitar",
+      "category": "Yes, We Do!",
+      "why": "Concordar em receber algo."
+    },
+    {
+      "version": 1,
+      "id": "r-cedfaef9f55243d1",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-cdcfb63a367d4bdd",
+      "example": "r-d3e0cb26a5f24873",
+      "front": "fit",
+      "back": "servir",
+      "category": "Yes, We Do!",
+      "why": "Ser do tamanho adequado."
+    },
+    {
+      "version": 1,
+      "id": "r-0a61ebffe5304827",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-52bff9342c144d7d",
+      "example": "r-913452d77f2649a5",
+      "front": "deliver",
+      "back": "entregar",
+      "category": "Yes, We Do!",
+      "why": "Levar um pedido ao destino."
+    },
+    {
+      "version": 1,
+      "id": "r-a50ccc9bf5df4369",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-838b466bfdc6407e",
+      "example": "r-dbcbae418f26495d",
+      "front": "close",
+      "back": "fechar",
+      "category": "Yes, We Do!",
+      "why": "Encerrar o funcionamento."
+    },
+    {
+      "version": 1,
+      "id": "r-ce885660c7644637",
+      "level": "A1",
+      "lesson": "a1-u06-short-replies",
+      "word": "r-39e498528c694b4f",
+      "example": "r-b5020ea4067c4755",
+      "front": "sound",
+      "back": "soar",
+      "category": "Yes, We Do!",
+      "why": "Produzir uma impressão ao ouvir."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-82c0093083204a3a",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escolha",
+      "prompt": "Responda sozinho a Do you agree? afirmativamente.",
+      "difficulty": 1,
+      "options": [
+        "Yes, you do.",
+        "Yes, I do.",
+        "Yes, I am."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f41c42c235034b72",
+        "value": "Yes, I do.",
+        "variants": [],
+        "why": "I indica que você responde por si."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "short-replies",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b40c83d0e4b54465",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escolha",
+      "prompt": "Negue. Does it work?",
+      "difficulty": 1,
+      "options": [
+        "No, it doesn't.",
+        "No, they don't.",
+        "No, it isn't."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0807e32c7ee0468f",
+        "value": "No, it doesn't.",
+        "variants": [],
+        "why": "A resposta conserva it e nega does."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "short-replies",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e82ac4ff7bf44ef3",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escolha",
+      "prompt": "Qual resposta retoma the shoes em Do the shoes fit?",
+      "difficulty": 1,
+      "options": [
+        "Yes, it does.",
+        "Yes, they are.",
+        "Yes, they do."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f75dc9a8c90c4538",
+        "value": "Yes, they do.",
+        "variants": [],
+        "why": "Shoes equivale a they."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "short-replies",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3483e2691c374753",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escolha",
+      "prompt": "Como responder por sua equipe a Do you deliver?",
+      "difficulty": 1,
+      "options": [
+        "Yes, you do.",
+        "Yes, we do.",
+        "Yes, she does."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6e7dc96a0b46432c",
+        "value": "Yes, we do.",
+        "variants": [],
+        "why": "We inclui os membros da equipe."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "short-replies",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-094749d1cd3f4898",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta combina com No, she doesn't?",
+      "difficulty": 1,
+      "options": [
+        "Does Eva run?",
+        "Is Eva here?",
+        "Do Eva and Leo run?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c488e7138b1e4ea1",
+        "value": "Does Eva run?",
+        "variants": [],
+        "why": "A pergunta pede does e retoma Eva."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "short-replies",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bec4084895145c5",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Lacuna",
+      "prompt": "Do they accept cash? Yes, they ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1df946d7014b4e53",
+        "value": "do",
+        "variants": [],
+        "why": "They pede do na confirmação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "short-replies",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-092518f7505e46d3",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Lacuna",
+      "prompt": "Does it belong to you? No, it ___. Use contração.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-475043fb490d47aa",
+        "value": "doesn't",
+        "variants": [],
+        "why": "Doesn't nega does."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "short-replies",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea3b7aeed23d46d2",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Lacuna",
+      "prompt": "Do you like apples? No, I ___. Use contração.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6730a273479f492c",
+        "value": "don't",
+        "variants": [],
+        "why": "Don't corresponde a do not."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "short-replies",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54e0fba6ce55486b",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Lacuna",
+      "prompt": "Does your uncle work here? Yes, ___ does.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1a64eece525a4e27",
+        "value": "he",
+        "variants": [],
+        "why": "He retoma o tio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "short-replies",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d1e7043d67040bb",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escrita",
+      "prompt": "Corrija a resposta. Does she sing? Yes, she do.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-806f42c98596481c",
+        "value": "Yes, she does.",
+        "variants": [],
+        "why": "Does concorda com she."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "short-replies",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-edc1287f74504ce4",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escrita",
+      "prompt": "Responda negativamente com contração. Do your parents swim?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7e2e819a466b494c",
+        "value": "No, they don't.",
+        "variants": [],
+        "why": "Parents é plural e requer they."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "short-replies",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ceb0bab396a4c30",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Escrita",
+      "prompt": "Escreva por extenso. No, he doesn't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-544b6063dc794c45",
+        "value": "No, he does not.",
+        "variants": [],
+        "why": "O apóstrofo indica a letra omitida de not."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "short-replies",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d87498bab67d4208",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Tradução",
+      "prompt": "Traduza a resposta curta a Do you teach? Sim, ensino.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-297606ae2b6543fc",
+        "value": "Yes, I do.",
+        "variants": [],
+        "why": "O auxiliar retoma teach."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "short-replies",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-617fef6532cf4972",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Tradução",
+      "prompt": "Traduza para português a resposta a Does he drive? No, he doesn't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e68baef86ef4f5f",
+        "value": "Não, ele não dirige.",
+        "variants": [
+          "Não.",
+          "Não, não dirige."
+        ],
+        "why": "O verbo dirigir é recuperado da pergunta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "short-replies",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9581796b0dc425d",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-short-replies",
+      "kind": "Tradução",
+      "prompt": "Responda em inglês a Does your dog bite? com Sim, morde. Use it.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-868f59a63d8542f8",
+        "value": "Yes, it does.",
+        "variants": [],
+        "why": "It recebe does em resposta positiva."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "short-replies",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-9946e80fec004213",
+    "en": "Do you live near the river? Yes, I do. Does your house have a garden? No, it doesn't.",
+    "pt": "Você mora perto do rio? Sim. Sua casa tem jardim? Não."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b1f746941ab041b4",
+    "level": "A1",
+    "title": "A phone order",
+    "en": "I call a shop. “Do you sell flowers?” “Yes, we do.” “Do you deliver on Sundays?” “No, we don't. We deliver on Saturdays.” I order roses for Saturday.",
+    "pt": "Ligo para uma loja. “Vocês vendem flores?” “Sim.” “Fazem entregas aos domingos?” “Não. Entregamos aos sábados.” Encomendo rosas para sábado.",
+    "question": "Que serviço não está disponível no domingo?",
+    "answer": {
+      "version": 1,
+      "id": "r-0288c17038f74989",
+      "value": "Entrega.",
+      "variants": [],
+      "why": "No, we don't retoma deliver on Sundays, não sell flowers."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "No, we don't retoma deliver on Sundays, não sell flowers.",
+    "minutes": 1,
+    "vocabulary": [
+      "agree",
+      "remember",
+      "prefer",
+      "belong",
+      "sell",
+      "accept",
+      "fit",
+      "deliver",
+      "close",
+      "sound"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-70b4e048747a4b27",
+    "level": "A1",
+    "en": "Does this bus stop at the park? No, it doesn't. Does it stop at the bank? Yes, it does.",
+    "pt": "Este ônibus para no parque? Não. Para no banco? Sim.",
+    "question": "Em qual lugar o ônibus para?",
+    "answer": {
+      "version": 1,
+      "id": "r-c54909b636c9469b",
+      "value": "No banco.",
+      "variants": [],
+      "why": "A última resposta confirma a segunda parada."
+    },
+    "seconds": 12,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-21377cb4f7f94433",
+    "level": "A1",
+    "prompt": "Pergunte se uma loja aceita cartões e responda com uma negativa curta.",
+    "en": "Does the shop accept cards? No, it doesn't.",
+    "pt": "A loja aceita cartões? Não.",
+    "criteria": [
+      "Usei it para loja?",
+      "Mantive a negativa?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "agree",
+      "remember",
+      "prefer",
+      "belong",
+      "sell",
+      "accept",
+      "fit",
+      "deliver",
+      "close",
+      "sound"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-28fd60362a4f48dd",
+    "level": "A1",
+    "context": "No provador",
+    "objective": "Responder perguntas sobre hábitos sem repetir o verbo principal",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6a918dfc3fd54072",
+        "en": "Do the jeans fit?",
+        "pt": "A calça jeans serve?",
+        "speaker": "A",
+        "next": [
+          "r-fdc4c8bf68db41c0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fdc4c8bf68db41c0",
+        "en": "Yes, they do.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": [
+          "r-b7625f3e9b404e93"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b7625f3e9b404e93",
+        "en": "Does the jacket fit too?",
+        "pt": "A jaqueta também serve?",
+        "speaker": "A",
+        "next": [
+          "r-c953968d4baa4333"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c953968d4baa4333",
+        "en": "No, it doesn't.",
+        "pt": "Não.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u06-short-replies-exam",
+    "level": "A1",
+    "target": "a1-u06-short-replies",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-163d35ba414149ae",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Does the clock work? Yes, it ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b51b4469e05f41f1",
+          "value": "does",
+          "variants": [],
+          "why": "Clock é singular e a resposta é afirmativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88d0d37e2eda487c",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo significa entregar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b5879efdd602422d",
+          "value": "deliver",
+          "variants": [],
+          "why": "Deliver indica levar a encomenda ao destino."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a009fe4cd6b641e0",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Do you sell hats? No, we don't. We sell bags. O que vendem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-45ed582b12d34b16",
+          "value": "bolsas",
+          "variants": [
+            "bags"
+          ],
+          "why": "A negativa exclui os chapéus."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-98306d73170247bf",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Crie uma pergunta com Does e uma resposta afirmativa sobre uma bicicleta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e928ea5c62524c31",
+          "value": "Does the bike work? Yes, it does.",
+          "variants": [],
+          "why": "Use it e does para a bicicleta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-db6e6e9ba94c4157",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Responda a Do they study? com Sim, estudam.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-eb3a8965545f467c",
+          "value": "Yes, they do.",
+          "variants": [],
+          "why": "Repita o auxiliar do."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-12770daf39c845b2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "A pessoa prefere café?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-31692d7f96994c1a",
+          "value": "não",
+          "variants": [
+            "no"
+          ],
+          "why": "No responde a prefer coffee."
+        },
+        "source": "Do you prefer coffee? No, I don't. Tea, please."
+      },
+      {
+        "version": 1,
+        "id": "r-6d33d6b47da74eb3",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Responda por sua família a Do you eat together? e explique quando.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-19193ea8910446e3",
+          "value": "Yes, we do. We eat together at night.",
+          "variants": [],
+          "why": "Use we e dê um período do dia."
+        }
+      }
+    ]
+  }
+}

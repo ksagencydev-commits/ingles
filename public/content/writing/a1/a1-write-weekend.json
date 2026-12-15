@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-weekend",
+  "level": "A1",
+  "topic": "Dois dias livres",
+  "objective": "Seu desafio é narrar o sábado, contrastar o domingo e escolher o melhor dia.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para narrar o sábado?",
+    "Que detalhe ajuda a contrastar o domingo?",
+    "Como você pode escolher o melhor dia em uma frase curta?"
+  ],
+  "vocabulary": [
+    "busy · ocupado",
+    "rest · descansar"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Narrar o sábado",
+    "Contrastar o domingo",
+    "Escolher o melhor dia"
+  ],
+  "starters": [
+    "On …",
+    "Saturday …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-weekend-model",
+    "en": "On Saturday I clean the house. Saturday is busy, but on Sunday I rest. Sunday is my favorite day.",
+    "pt": "No sábado limpo a casa. Sábado é corrido, mas no domingo descanso. Domingo é meu dia favorito.",
+    "intro": "Saturday abre o relato com uma tarefa concreta.",
+    "development": "But opõe o trabalho de um dia ao descanso do outro.",
+    "ending": "Favorite transforma a comparação em preferência pessoal.",
+    "grammar": "On aparece antes dos dias usados como expressões de tempo.",
+    "rewrite": "Acrescente a razão da escolha."
+  }
+}

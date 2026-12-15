@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-apresentacao-time-de-futebol",
+  "title": "Apresentação · Time de futebol",
+  "level": "A1",
+  "version": 1,
+  "en": "I'm Alex. I play soccer on Sundays. I'm the goalkeeper.",
+  "pt": "Sou Alex. Jogo futebol aos domingos. Sou o goleiro.",
+  "prompt": "Apresente-se como integrante de um time e diga sua função.",
+  "seconds": 20,
+  "vocabulary": [
+    "goalkeeper = goleiro",
+    "team = equipe"
+  ],
+  "criteria": [
+    "Mencionei quando jogo?",
+    "Disse minha função no time?"
+  ]
+}

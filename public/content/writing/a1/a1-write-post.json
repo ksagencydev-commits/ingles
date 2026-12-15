@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-post",
+  "level": "A1",
+  "topic": "Carta a um colega",
+  "objective": "Seu desafio é cumprimentar um colega distante, dar uma notícia e pedir uma resposta.",
+  "words": 21,
+  "questions": [
+    "O que você precisa dizer para cumprimentar um colega distante?",
+    "Que detalhe ajuda a dar uma notícia?",
+    "Como você pode pedir uma resposta em uma frase curta?"
+  ],
+  "vocabulary": [
+    "moved · mudei",
+    "write · escrever"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Cumprimentar um colega distante",
+    "Dar uma notícia",
+    "Pedir uma resposta"
+  ],
+  "starters": [
+    "Dear …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-post-model",
+    "en": "Dear Alex, how are you? I moved to a new town and I have a new school. Please write back soon.",
+    "pt": "Querido Alex, como vai? Mudei para uma cidade nova e estou em outra escola. Por favor, responda logo.",
+    "intro": "Dear Alex dá um tom pessoal à pergunta de abertura.",
+    "development": "And liga a mudança de cidade à mudança de escola.",
+    "ending": "Write back convida o destinatário a continuar a troca.",
+    "grammar": "Moved situa a mudança no passado. Have descreve a situação atual.",
+    "rewrite": "Adicione uma pergunta sobre a cidade de Alex."
+  }
+}

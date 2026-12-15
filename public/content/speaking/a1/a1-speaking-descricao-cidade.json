@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-cidade",
+  "title": "Descrição · Cidade",
+  "level": "A1",
+  "version": 1,
+  "en": "My town is small and quiet. There are two schools but no cinema.",
+  "pt": "Minha cidade é pequena e tranquila. Há duas escolas, mas nenhum cinema.",
+  "prompt": "Use dois adjetivos e indique algo que falta na cidade.",
+  "seconds": 20,
+  "vocabulary": [
+    "quiet = tranquila",
+    "but = mas"
+  ],
+  "criteria": [
+    "Os dois adjetivos descrevem a cidade?",
+    "Usei no para indicar ausência?"
+  ]
+}

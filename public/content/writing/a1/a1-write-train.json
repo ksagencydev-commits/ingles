@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-train",
+  "level": "A1",
+  "topic": "Chegada de trem",
+  "objective": "Seu desafio é informar a chegada, descrever a roupa e combinar um encontro.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para informar a chegada?",
+    "Que detalhe ajuda a descrever a roupa?",
+    "Como você pode combinar um encontro em uma frase curta?"
+  ],
+  "vocabulary": [
+    "coat · casaco",
+    "clock · relógio"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Informar a chegada",
+    "Descrever a roupa",
+    "Combinar um encontro"
+  ],
+  "starters": [
+    "My …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-train-model",
+    "en": "My train arrives at noon. I am wearing a red coat and jeans. Meet me under the clock.",
+    "pt": "Meu trem chega ao meio-dia. Estou usando um casaco vermelho e jeans. Encontre-me embaixo do relógio.",
+    "intro": "At noon situa a chegada do trem em um horário preciso.",
+    "development": "A cor do casaco ajuda a reconhecer o viajante de longe.",
+    "ending": "Under the clock escolhe um ponto de encontro visível.",
+    "grammar": "Am wearing descreve a roupa usada naquele momento.",
+    "rewrite": "Mude o ponto de encontro para a entrada."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-train",
+  "title": "A Quiet Trip",
+  "level": "A1",
+  "version": 1,
+  "genre": "Viagem",
+  "synopsis": "Dois passageiros se entendem.",
+  "en": "On the train I sit next to a woman. We do not speak the same language. She draws a cat in her book. I draw a mouse. Soon we have a whole story.",
+  "pt": "No trem sento ao lado de uma mulher. Não falamos a mesma língua. Ela desenha um gato no livro dela. Eu desenho um rato. Logo temos uma história inteira.",
+  "minutes": 1,
+  "vocabulary": [
+    "mouse=rato",
+    "story=história"
+  ],
+  "question": "Quem desenha o gato?",
+  "answer": {
+    "id": "a1-reading-train-detail",
+    "version": 1,
+    "value": "A mulher começa o desenho com um gato.",
+    "why": "A mulher começa o desenho com um gato.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como criam uma história sem conversar?",
+    "answer": {
+      "id": "a1-reading-train-infer",
+      "version": 1,
+      "value": "Cada pessoa acrescenta desenhos à sequência, usando imagens em lugar de palavras.",
+      "why": "Cada pessoa acrescenta desenhos à sequência, usando imagens em lugar de palavras.",
+      "variants": []
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-an-hour-without-lights",
+  "version": 1,
+  "level": "A1",
+  "name": "An Hour Without Lights",
+  "theme": "Sociedade",
+  "size": "Curto",
+  "counts": [
+    28,
+    28
+  ],
+  "title": "An Hour Without Lights",
+  "genre": "Notícia simulada",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 28,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-an-hour-without-lights-5bee219b",
+        "version": 1,
+        "en": "The lights go out at seven in our town. Families come out into the street.",
+        "pt": "As luzes se apagam às sete na nossa cidade. As famílias saem para a rua.",
+        "alternatives": [
+          "Na nossa cidade as luzes apagam às sete. As famílias vão para a rua."
+        ],
+        "english": [
+          "In our town the lights go out at seven. Families come out into the street."
+        ],
+        "synonyms": [
+          [
+            "go out",
+            "se apagam"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "seven"
+        ],
+        "weight": 50,
+        "why": "Go out com lights indica que as luzes se apagam."
+      },
+      {
+        "id": "a1-text-an-hour-without-lights-a52b457c",
+        "version": 1,
+        "en": "At eight the lights come back on, but people stay outside to talk.",
+        "pt": "Às oito as luzes voltam, mas as pessoas ficam lá fora para conversar.",
+        "alternatives": [
+          "A luz volta às oito, mas as pessoas continuam do lado de fora para conversar."
+        ],
+        "english": [
+          "The lights come back on at eight, but people stay outside to talk."
+        ],
+        "synonyms": [
+          [
+            "outside",
+            "lá fora",
+            "do lado de fora"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "eight"
+        ],
+        "weight": 50,
+        "why": "To talk explica a finalidade de ficar fora."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "go out · se apagam",
+    "outside · lá fora · do lado de fora"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-an-hour-without-lights-question",
+      "version": 1,
+      "prompt": "Onde as famílias passam parte da noite?",
+      "value": "Na rua.",
+      "variants": [],
+      "why": "As famílias saem para conversar."
+    }
+  ]
+}

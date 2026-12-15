@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-leitura-em-voz-alta-cartao",
+  "title": "Leitura em voz alta · Cartão",
+  "level": "A1",
+  "version": 1,
+  "en": "Dear Sam, have a great birthday! Enjoy the party and save some cake for me!",
+  "pt": "Querido Sam, tenha um ótimo aniversário! Aproveite a festa e guarde um pouco de bolo para mim!",
+  "prompt": "Leia com alegria e faça uma pausa após o nome.",
+  "seconds": 30,
+  "vocabulary": [
+    "enjoy = aproveitar",
+    "save = guardar"
+  ],
+  "criteria": [
+    "Cumprimentei Sam?",
+    "Transmiti o pedido final?"
+  ]
+}

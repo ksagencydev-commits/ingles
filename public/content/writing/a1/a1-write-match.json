@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-match",
+  "level": "A1",
+  "topic": "Uma partida curta",
+  "objective": "Seu desafio é apresentar os jogadores, informar o resultado e comentar a amizade.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para apresentar os jogadores?",
+    "Que detalhe ajuda a informar o resultado?",
+    "Como você pode comentar a amizade em uma frase curta?"
+  ],
+  "vocabulary": [
+    "won · venceu",
+    "game · jogo"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Apresentar os jogadores",
+    "Informar o resultado",
+    "Comentar a amizade"
+  ],
+  "starters": [
+    "My …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-match-model",
+    "en": "My friend and I played tennis. I won, but the game was close. We are still good friends.",
+    "pt": "Meu amigo e eu jogamos tênis. Ganhei, mas o jogo foi apertado. Ainda somos bons amigos.",
+    "intro": "My friend and I identifica os dois participantes.",
+    "development": "But destaca que a vitória veio em um jogo equilibrado.",
+    "ending": "Still mostra que a amizade permanece depois da disputa.",
+    "grammar": "Played indica passado regular e won é o passado de win.",
+    "rewrite": "Conte a partida pela perspectiva do amigo."
+  }
+}

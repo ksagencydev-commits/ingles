@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "a1-u04-independent",
+  "level": "A1",
+  "unit": "a1-u04",
+  "title": "Is It Yours?",
+  "pt": "Pronomes possessivos",
+  "objectives": [
+    "Identificar pertences sem repetir o substantivo"
+  ],
+  "requires": [
+    "a1-u04-possessives"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-2b81eda7f5994a48",
+      "title": "Para que serve",
+      "body": "Imagine duas mochilas iguais. Para indicar uma delas, diga This is my bag. Quando todos já sabem que se trata de uma mochila, você pode dizer This is mine. Mine representa my bag por inteiro. Em português, dizemos Esta é minha. Em inglês, o contexto indica qual objeto está sendo substituído."
+    },
+    {
+      "version": 1,
+      "id": "r-ba8093ef68ba4ce8",
+      "title": "Como usar",
+      "body": "Antes do nome, escolha my, your, his, her, our ou their. Sem o nome, use mine, yours, his, hers, ours ou theirs. Só his mantém exatamente a mesma forma nesses dois grupos. Compare his bike e The bike is his. Não existe uma forma independente comum equivalente a its. Prefira repetir o nome do objeto ou do dono nesses casos."
+    },
+    {
+      "version": 1,
+      "id": "r-8dba4cd41e424b08",
+      "title": "Compare e pratique",
+      "body": "Pergunte Is it yours? para uma coisa e Are they yours? para várias. Na resposta negativa, diga No, they are not mine. A quantidade muda o sujeito e o verbo, mas o pronome possessivo permanece igual. Em Whose phone is this? (De quem é este telefone?), uma resposta curta possível é Mine. A mesma palavra pode iniciar uma frase em Mine is black."
+    }
+  ],
+  "table": [
+    [
+      "my coat",
+      "mine"
+    ],
+    [
+      "your coat",
+      "yours"
+    ],
+    [
+      "his coat e her coat",
+      "his e hers"
+    ],
+    [
+      "our coat e their coat",
+      "ours e theirs"
+    ]
+  ],
+  "summary": "Quando o objeto já estiver claro, substitua o conjunto possessivo e substantivo por uma só palavra.",
+  "mistakes": [
+    "Não escreva her's ou our's. Os pronomes não têm apóstrofo.",
+    "Não diga mine pen. Use my pen ou apenas mine."
+  ],
+  "expressions": [
+    "Whose is it?",
+    "It's mine.",
+    "Are these yours?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8577bf2cb66c4e69",
+      "en": "The blue coat is mine.",
+      "pt": "O casaco azul é meu."
+    },
+    {
+      "version": 1,
+      "id": "r-53be2d552e20402c",
+      "en": "Is she a friend of yours?",
+      "pt": "Ela é sua amiga?"
+    },
+    {
+      "version": 1,
+      "id": "r-841c6fd343664875",
+      "en": "This red book is his.",
+      "pt": "Este livro vermelho é dele."
+    },
+    {
+      "version": 1,
+      "id": "r-f503133eb57f46b6",
+      "en": "The green pen is hers.",
+      "pt": "A caneta verde é dela."
+    },
+    {
+      "version": 1,
+      "id": "r-40216581120641cc",
+      "en": "The tent is ours.",
+      "pt": "A barraca é nossa."
+    },
+    {
+      "version": 1,
+      "id": "r-00c7a03ea5924829",
+      "en": "The yellow bags are theirs.",
+      "pt": "As bolsas amarelas são deles."
+    },
+    {
+      "version": 1,
+      "id": "r-6bc6d55424e44f52",
+      "en": "Whose coat is this?",
+      "pt": "De quem é este casaco?"
+    },
+    {
+      "version": 1,
+      "id": "r-ff061a011e264a21",
+      "en": "Are these gloves yours?",
+      "pt": "Estas luvas são suas?"
+    },
+    {
+      "version": 1,
+      "id": "r-e0187312fed34dcd",
+      "en": "My scarf is white. Hers is pink.",
+      "pt": "Meu cachecol é branco. O dela é rosa."
+    },
+    {
+      "version": 1,
+      "id": "r-f895dc8647bd4210",
+      "en": "Our tent is big. Theirs is small.",
+      "pt": "Nossa barraca é grande. A deles é pequena."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-9376c887935648d9",
+      "level": "A1",
+      "en": "mine",
+      "pt": "meu ou minha",
+      "definition": "Indica algo ligado à pessoa que fala sem repetir o nome.",
+      "pronunciation": "máin",
+      "ipa": "/maɪn/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-8577bf2cb66c4e69",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mine"
+      ],
+      "collocation": "a friend of mine",
+      "usage": "Indica algo ligado à pessoa que fala sem repetir o nome.",
+      "error": "Não use mine antes de book.",
+      "tts": "mine"
+    },
+    {
+      "version": 1,
+      "id": "r-6cbb3f5c65db4af2",
+      "level": "A1",
+      "en": "yours",
+      "pt": "seu ou sua",
+      "definition": "Substitui um grupo como your friend.",
+      "pronunciation": "iúrz",
+      "ipa": "/jʊrz/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-53be2d552e20402c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "yours"
+      ],
+      "collocation": "a friend of yours",
+      "usage": "Substitui um grupo como your friend.",
+      "error": "Não escreva yours friend.",
+      "tts": "yours"
+    },
+    {
+      "version": 1,
+      "id": "r-00052cbfcf54466d",
+      "level": "A1",
+      "en": "his",
+      "pt": "o dele",
+      "definition": "Aqui substitui o grupo his book.",
+      "pronunciation": "híz",
+      "ipa": "/hɪz/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-841c6fd343664875",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "his"
+      ],
+      "collocation": "a book of his",
+      "usage": "Aqui substitui o grupo his book.",
+      "error": "A forma independente também é his, sem outro s.",
+      "tts": "his"
+    },
+    {
+      "version": 1,
+      "id": "r-aef4c335539345d3",
+      "level": "A1",
+      "en": "hers",
+      "pt": "o dela ou a dela",
+      "definition": "Substitui um objeto associado a ela.",
+      "pronunciation": "hârz",
+      "ipa": "/hɝz/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-f503133eb57f46b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hers"
+      ],
+      "collocation": "a pen of hers",
+      "usage": "Substitui um objeto associado a ela.",
+      "error": "Não use hers pen.",
+      "tts": "hers"
+    },
+    {
+      "version": 1,
+      "id": "r-eba813beb71e4897",
+      "level": "A1",
+      "en": "ours",
+      "pt": "nosso ou nossa",
+      "definition": "Marca relação com o grupo de quem fala.",
+      "pronunciation": "áurz",
+      "ipa": "/aʊrz/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-40216581120641cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ours"
+      ],
+      "collocation": "a neighbor of ours",
+      "usage": "Marca relação com o grupo de quem fala.",
+      "error": "O s final permanece para um único objeto.",
+      "tts": "ours"
+    },
+    {
+      "version": 1,
+      "id": "r-e5ce30236e18450d",
+      "level": "A1",
+      "en": "theirs",
+      "pt": "deles ou delas",
+      "definition": "Aponta para o grupo de outras pessoas.",
+      "pronunciation": "dhérz",
+      "ipa": "/ðɛrz/",
+      "pos": "pronome",
+      "category": "Is It Yours?",
+      "example": "r-00c7a03ea5924829",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "theirs"
+      ],
+      "collocation": "a cousin of theirs",
+      "usage": "Aponta para o grupo de outras pessoas.",
+      "error": "Não confunda com there's, que inclui verbo.",
+      "tts": "theirs"
+    },
+    {
+      "version": 1,
+      "id": "r-3bdbedfc3e1b4f98",
+      "level": "A1",
+      "en": "whose",
+      "pt": "de quem",
+      "definition": "Introduz uma pergunta sobre a posse.",
+      "pronunciation": "húuz",
+      "ipa": "/huz/",
+      "pos": "determinante",
+      "category": "Is It Yours?",
+      "example": "r-6bc6d55424e44f52",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "whose"
+      ],
+      "collocation": "whose coat",
+      "usage": "Introduz uma pergunta sobre a posse.",
+      "error": "Who's significa who is ou who has.",
+      "tts": "whose"
+    },
+    {
+      "version": 1,
+      "id": "r-a441e815eb734a9b",
+      "level": "A1",
+      "en": "gloves",
+      "pt": "luvas",
+      "definition": "Peças que cobrem as mãos.",
+      "pronunciation": "glâvz",
+      "ipa": "/ɡlʌvz/",
+      "pos": "substantivo",
+      "category": "Is It Yours?",
+      "example": "r-ff061a011e264a21",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gloves"
+      ],
+      "collocation": "a pair of gloves",
+      "usage": "Peças que cobrem as mãos.",
+      "error": "Para as duas peças use o plural.",
+      "tts": "gloves"
+    },
+    {
+      "version": 1,
+      "id": "r-7069c9f811ff49ab",
+      "level": "A1",
+      "en": "scarf",
+      "pt": "cachecol",
+      "definition": "Peça usada em volta do pescoço.",
+      "pronunciation": "scárf",
+      "ipa": "/skɑrf/",
+      "pos": "substantivo",
+      "category": "Is It Yours?",
+      "example": "r-e0187312fed34dcd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scarf"
+      ],
+      "collocation": "a wool scarf",
+      "usage": "Peça usada em volta do pescoço.",
+      "error": "Não acrescente vogal antes de s.",
+      "tts": "scarf"
+    },
+    {
+      "version": 1,
+      "id": "r-ec0edd91077e4ad4",
+      "level": "A1",
+      "en": "tent",
+      "pt": "barraca",
+      "definition": "Abrigo de tecido para acampar.",
+      "pronunciation": "tént",
+      "ipa": "/tɛnt/",
+      "pos": "substantivo",
+      "category": "Is It Yours?",
+      "example": "r-f895dc8647bd4210",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tent"
+      ],
+      "collocation": "a small tent",
+      "usage": "Abrigo de tecido para acampar.",
+      "error": "Não confunda com ten, dez.",
+      "tts": "tent"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-cd618f50021a424d",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-9376c887935648d9",
+      "example": "r-8577bf2cb66c4e69",
+      "front": "mine",
+      "back": "meu ou minha",
+      "category": "Is It Yours?",
+      "why": "Indica algo ligado à pessoa que fala sem repetir o nome."
+    },
+    {
+      "version": 1,
+      "id": "r-35df2a89dc984474",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-6cbb3f5c65db4af2",
+      "example": "r-53be2d552e20402c",
+      "front": "yours",
+      "back": "seu ou sua",
+      "category": "Is It Yours?",
+      "why": "Substitui um grupo como your friend."
+    },
+    {
+      "version": 1,
+      "id": "r-854ae705eecc4d3a",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-00052cbfcf54466d",
+      "example": "r-841c6fd343664875",
+      "front": "his",
+      "back": "o dele",
+      "category": "Is It Yours?",
+      "why": "Aqui substitui o grupo his book."
+    },
+    {
+      "version": 1,
+      "id": "r-2da181211a6f4278",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-aef4c335539345d3",
+      "example": "r-f503133eb57f46b6",
+      "front": "hers",
+      "back": "o dela ou a dela",
+      "category": "Is It Yours?",
+      "why": "Substitui um objeto associado a ela."
+    },
+    {
+      "version": 1,
+      "id": "r-718a32f67de44270",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-eba813beb71e4897",
+      "example": "r-40216581120641cc",
+      "front": "ours",
+      "back": "nosso ou nossa",
+      "category": "Is It Yours?",
+      "why": "Marca relação com o grupo de quem fala."
+    },
+    {
+      "version": 1,
+      "id": "r-3db491a0f621441d",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-e5ce30236e18450d",
+      "example": "r-00c7a03ea5924829",
+      "front": "theirs",
+      "back": "deles ou delas",
+      "category": "Is It Yours?",
+      "why": "Aponta para o grupo de outras pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-0bd24b773bd1476c",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-3bdbedfc3e1b4f98",
+      "example": "r-6bc6d55424e44f52",
+      "front": "whose",
+      "back": "de quem",
+      "category": "Is It Yours?",
+      "why": "Introduz uma pergunta sobre a posse."
+    },
+    {
+      "version": 1,
+      "id": "r-376e05cdb5214f0f",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-a441e815eb734a9b",
+      "example": "r-ff061a011e264a21",
+      "front": "gloves",
+      "back": "luvas",
+      "category": "Is It Yours?",
+      "why": "Peças que cobrem as mãos."
+    },
+    {
+      "version": 1,
+      "id": "r-0af012efea704839",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-7069c9f811ff49ab",
+      "example": "r-e0187312fed34dcd",
+      "front": "scarf",
+      "back": "cachecol",
+      "category": "Is It Yours?",
+      "why": "Peça usada em volta do pescoço."
+    },
+    {
+      "version": 1,
+      "id": "r-f0956fbc989c4e36",
+      "level": "A1",
+      "lesson": "a1-u04-independent",
+      "word": "r-ec0edd91077e4ad4",
+      "example": "r-f895dc8647bd4210",
+      "front": "tent",
+      "back": "barraca",
+      "category": "Is It Yours?",
+      "why": "Abrigo de tecido para acampar."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d48ef4896f224ba1",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escolha",
+      "prompt": "Complete sem repetir coat. This is my coat. It is ___.",
+      "difficulty": 1,
+      "options": [
+        "my",
+        "me",
+        "mine"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b03f5922331c4ced",
+        "value": "mine",
+        "variants": [],
+        "why": "Mine equivale a my coat."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "independent",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cf00992e04f1435b",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escolha",
+      "prompt": "Qual opção equivale a her bag sozinha?",
+      "difficulty": 1,
+      "options": [
+        "hers",
+        "her",
+        "she"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-826ec9b2c19c416d",
+        "value": "hers",
+        "variants": [],
+        "why": "Hers dispensa o substantivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "independent",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-559350572a4e40c0",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta significa De quem é isso?",
+      "difficulty": 1,
+      "options": [
+        "Who is this?",
+        "Whose is this?",
+        "Where is this?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e61bd33eb1344dee",
+        "value": "Whose is this?",
+        "variants": [],
+        "why": "Whose pergunta pela posse."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "independent",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cebb0beeed3a4a5a",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escolha",
+      "prompt": "O objeto é do meu grupo. O que digo?",
+      "difficulty": 1,
+      "options": [
+        "It is theirs.",
+        "It is yours.",
+        "It is ours."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fe675502697b47ba",
+        "value": "It is ours.",
+        "variants": [],
+        "why": "Ours inclui quem fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "independent",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07e3651bdef246ee",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica que os livros são dele?",
+      "difficulty": 1,
+      "options": [
+        "The books are him.",
+        "The books are his.",
+        "The books are he."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3acd7531076248cd",
+        "value": "The books are his.",
+        "variants": [],
+        "why": "His mantém sua forma sem o substantivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "independent",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d89f021d3d234dfb",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Lacuna",
+      "prompt": "Substitua your keys. Are these ___?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a70951a78a154079",
+        "value": "yours",
+        "variants": [],
+        "why": "Yours representa as chaves da outra pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "independent",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6620a035c53347c2",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Lacuna",
+      "prompt": "Use o pronome para delas. The bikes are ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0dfcaab864f249dd",
+        "value": "theirs",
+        "variants": [],
+        "why": "Theirs representa their bikes."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "independent",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c215994532c14251",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Lacuna",
+      "prompt": "Complete com o equivalente a her scarf. ___ is red.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ea2c98a24a9f4d94",
+        "value": "Hers",
+        "variants": [],
+        "why": "O pronome funciona como sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "independent",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2c69b84c0471472a",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Lacuna",
+      "prompt": "Complete com de quem. ___ shoes are these?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1cb1bcd8e17c4155",
+        "value": "Whose",
+        "variants": [],
+        "why": "Whose antes de shoes pergunta pelos donos."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "independent",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11ec0984a9834e41",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escrita",
+      "prompt": "Elimine a repetição em This tent is our tent.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc82d6e24c654ec0",
+        "value": "This tent is ours.",
+        "variants": [],
+        "why": "Ours evita repetir tent."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "independent",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-64d0c7ac27774de2",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escrita",
+      "prompt": "Corrija a forma independente. The hat is my.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc7cd9e2bc804c75",
+        "value": "The hat is mine.",
+        "variants": [],
+        "why": "My precisa acompanhar um substantivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "independent",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f43ebd5ac7af4e42",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Escrita",
+      "prompt": "Organize. yours / gloves / these / are",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2d328be0dc2b4786",
+        "value": "Are these gloves yours?",
+        "variants": [],
+        "why": "Are abre a pergunta no plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "independent",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a653eca9d4bb4f4c",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Tradução",
+      "prompt": "Traduza usando mine. Essas chaves são minhas.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-367f9db891e8429f",
+        "value": "Those keys are mine.",
+        "variants": [
+          "These keys are mine."
+        ],
+        "why": "Mine vale para uma chave ou várias."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "independent",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b503c62750f4059",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Tradução",
+      "prompt": "Traduza. Is this scarf yours?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e97435e4981492d",
+        "value": "Este cachecol é seu?",
+        "variants": [
+          "Esse cachecol é seu?",
+          "Este cachecol é teu?"
+        ],
+        "why": "Yours aponta para quem ouve."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "independent",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6abf398222154008",
+      "level": "A1",
+      "unit": "a1-u04",
+      "lesson": "a1-u04-independent",
+      "kind": "Tradução",
+      "prompt": "Traduza usando hers. A bicicleta é dela.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e363cf71c3634b86",
+        "value": "The bike is hers.",
+        "variants": [
+          "The bicycle is hers."
+        ],
+        "why": "Hers funciona sem repetir bike."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "independent",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-9e351f1912174a47",
+    "en": "My coat is gray. Yours is black. The red one is not mine. Is it hers?",
+    "pt": "Meu casaco é cinza. O seu é preto. O vermelho não é meu. É dela?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a26266c2688649de",
+    "level": "A1",
+    "title": "Two tents",
+    "en": "There are two tents by the lake. Ours is near the tree. Sara and Josh have a dog. The dog is in their tent. Theirs is near the water.",
+    "pt": "Há duas barracas perto do lago. A nossa fica perto da árvore. Sara e Josh têm um cachorro. O cachorro está na barraca deles. A deles fica perto da água.",
+    "question": "De quem é a barraca perto da água?",
+    "answer": {
+      "version": 1,
+      "id": "r-40a5ddb4fcb34554",
+      "value": "Sara e Josh",
+      "variants": [
+        "de Sara e Josh"
+      ],
+      "why": "Theirs retoma a barraca do casal mencionado."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Theirs retoma a barraca do casal mencionado.",
+    "minutes": 1,
+    "vocabulary": [
+      "mine",
+      "yours",
+      "his",
+      "hers",
+      "ours",
+      "theirs",
+      "whose",
+      "gloves",
+      "scarf",
+      "tent"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-46ecf81d9dee4134",
+    "level": "A1",
+    "en": "Those gloves are not mine. Mine are in my coat.",
+    "pt": "Aquelas luvas não são minhas. As minhas estão no meu casaco.",
+    "question": "Onde estão as luvas da pessoa?",
+    "answer": {
+      "version": 1,
+      "id": "r-f65424bd4f9e479e",
+      "value": "no casaco",
+      "variants": [
+        "no meu casaco",
+        "in my coat"
+      ],
+      "why": "Mine retoma gloves na segunda frase."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4b3f8ff0d6244e1c",
+    "level": "A1",
+    "prompt": "Compare as cores de dois objetos sem repetir o nome.",
+    "en": "My pen is black. Yours is blue.",
+    "pt": "Minha caneta é preta. A sua é azul.",
+    "criteria": [
+      "Apresentei o objeto antes?",
+      "Usei yours sem outro nome?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "mine",
+      "yours",
+      "his",
+      "hers",
+      "ours",
+      "theirs",
+      "whose",
+      "gloves",
+      "scarf",
+      "tent"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-171dd518ee194e35",
+    "level": "A1",
+    "context": "Depois da aula",
+    "objective": "Identificar pertences sem repetir o substantivo",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4c959ab9ff3a4ba0",
+        "en": "Whose pencil is this?",
+        "pt": "De quem é este lápis?",
+        "speaker": "A",
+        "next": [
+          "r-fe68261e4a5b44ac"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fe68261e4a5b44ac",
+        "en": "It is mine. Thanks!",
+        "pt": "É meu. Obrigado!",
+        "speaker": "B",
+        "next": [
+          "r-36db5ee75ef041ab"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-36db5ee75ef041ab",
+        "en": "And these books?",
+        "pt": "E estes livros?",
+        "speaker": "A",
+        "next": [
+          "r-b6a8e82d1f6a4b86"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b6a8e82d1f6a4b86",
+        "en": "They are hers.",
+        "pt": "São dela.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u04-independent-exam",
+    "level": "A1",
+    "target": "a1-u04-independent",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d1d51c51e824444e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Substitua their car. This car is ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fbd8037d20f94a3d",
+          "value": "theirs",
+          "variants": [],
+          "why": "Theirs encerra a frase sem repetir car."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5c28515b53834839",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra inglesa significa luvas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e25e0cc99efd4ba3",
+          "value": "gloves",
+          "variants": [],
+          "why": "O s indica o par de peças."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f57c3e9ef154402f",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "My cap is old. Yours is new. Qual boné é novo, o meu ou o seu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cbf4e346cdf247a5",
+          "value": "o seu",
+          "variants": [
+            "seu",
+            "yours"
+          ],
+          "why": "Yours substitui your cap."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2f55ffde5fe544a1",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Negue que um objeto seja seu e indique que é dele.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ca4277ebe3154631",
+          "value": "This radio is not mine. It is his.",
+          "variants": [],
+          "why": "Compare mine e his depois de be."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e37c82e16624084",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. O cachorro é nosso.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f0f6eda9a76e4a2a",
+          "value": "The dog is ours.",
+          "variants": [],
+          "why": "Ours não exige nome depois dele."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3228efbb505d4526",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é a cor da bolsa de quem fala?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-771df487cf5340ef",
+          "value": "verde",
+          "variants": [
+            "green"
+          ],
+          "why": "Mine indica a bolsa de quem fala."
+        },
+        "source": "Your bag is yellow. Mine is green."
+      },
+      {
+        "version": 1,
+        "id": "r-86c40e57e6f645c5",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se um cachecol pertence ao colega e responda como ele.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2ce807a7da8e424b",
+          "value": "Is this scarf yours? Yes, it is mine.",
+          "variants": [],
+          "why": "Passe de yours a mine quando mudar de falante."
+        }
+      }
+    ]
+  }
+}

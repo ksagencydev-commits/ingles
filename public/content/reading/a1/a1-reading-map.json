@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-map",
+  "title": "The Secret Map",
+  "level": "A1",
+  "version": 1,
+  "genre": "Mistério",
+  "synopsis": "Há um mapa dentro de um livro.",
+  "en": "A map falls out of my library book. A red star marks a table near the stairs. Under that table I find a box. Inside are more maps!",
+  "pt": "Um mapa cai do meu livro da biblioteca. Uma estrela vermelha marca uma mesa perto da escada. Sob a mesa encontro uma caixa. Dentro há mais mapas!",
+  "minutes": 1,
+  "vocabulary": [
+    "stairs=escada",
+    "under=debaixo de"
+  ],
+  "question": "O que marca a mesa?",
+  "answer": {
+    "id": "a1-reading-map-detail",
+    "version": 1,
+    "value": "Uma estrela vermelha no mapa.",
+    "why": "Uma estrela vermelha no mapa.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que a busca pode continuar?",
+    "answer": {
+      "id": "a1-reading-map-infer",
+      "version": 1,
+      "value": "Os novos mapas podem indicar outros locais.",
+      "why": "Os novos mapas podem indicar outros locais.",
+      "variants": []
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-phone",
+  "title": "Ligação para casa",
+  "level": "A1",
+  "version": 1,
+  "context": "Um parente atende o telefone.",
+  "objective": "Deixe um recado ou combine outra ligação.",
+  "nodes": [
+    {
+      "id": "a1-conversation-phone-start",
+      "version": 1,
+      "speaker": "Mel",
+      "en": "Dad isn't here. Can I take a message?",
+      "pt": "Papai não está. Quer deixar recado?",
+      "next": [
+        "a1-conversation-phone-a",
+        "a1-conversation-phone-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-phone-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Please tell him I'm at school.",
+      "pt": "Diga a ele que estou na escola, por favor.",
+      "next": [
+        "a1-conversation-phone-aend"
+      ],
+      "why": "Tell him indica quem recebe o recado."
+    },
+    {
+      "id": "a1-conversation-phone-aend",
+      "version": 1,
+      "speaker": "Mel",
+      "en": "Okay, I'll tell him.",
+      "pt": "Certo, vou avisar.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-phone-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "No, thanks. I'll call back later.",
+      "pt": "Não, obrigada. Vou ligar de novo depois.",
+      "next": [
+        "a1-conversation-phone-bend"
+      ],
+      "why": "Call back indica ligar de novo."
+    },
+    {
+      "id": "a1-conversation-phone-bend",
+      "version": 1,
+      "speaker": "Mel",
+      "en": "Try after dinner.",
+      "pt": "Tente depois do jantar.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "Tell him indica quem recebe o recado.",
+    "Call back indica ligar de novo."
+  ]
+}

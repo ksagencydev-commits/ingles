@@ -1,0 +1,63 @@
+{
+  "id": "a1-conversation-party",
+  "title": "Convite de aniversário",
+  "level": "A1",
+  "version": 1,
+  "context": "Um amigo vai comemorar no sábado.",
+  "objective": "Peça detalhes da festa.",
+  "nodes": [
+    {
+      "id": "a1-conversation-party-start",
+      "version": 1,
+      "speaker": "Leo",
+      "en": "Can you come to my party?",
+      "pt": "Pode vir à minha festa?",
+      "next": [
+        "a1-conversation-party-a",
+        "a1-conversation-party-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-party-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes! What time does it start?",
+      "pt": "Sim! A que horas começa?",
+      "next": [
+        "a1-conversation-party-aend"
+      ],
+      "why": "What time pede a hora."
+    },
+    {
+      "id": "a1-conversation-party-aend",
+      "version": 1,
+      "speaker": "Leo",
+      "en": "At five. Don't be late!",
+      "pt": "Às cinco. Não se atrase!",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-party-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Maybe. Where is it?",
+      "pt": "Talvez. Onde vai ser?",
+      "next": [
+        "a1-conversation-party-bend"
+      ],
+      "why": "Maybe deixa a decisão em aberto."
+    },
+    {
+      "id": "a1-conversation-party-bend",
+      "version": 1,
+      "speaker": "Leo",
+      "en": "At my house, near the lake.",
+      "pt": "Na minha casa, perto do lago.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "What time pede a hora.",
+    "Maybe deixa a decisão em aberto."
+  ]
+}

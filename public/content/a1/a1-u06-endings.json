@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "a1-u06-endings",
+  "level": "A1",
+  "unit": "a1-u06",
+  "title": "Her Busy Day",
+  "pt": "Terceira pessoa com S, ES e IES",
+  "objectives": [
+    "Escolher a terminação do verbo na afirmativa com he, she e it"
+  ],
+  "requires": [
+    "a1-u06-habits"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-bc654a9f259e46e4",
+      "title": "Para que serve",
+      "body": "Quando descreve a rotina de outra pessoa, verifique primeiro quem pratica a ação. My sister equivale a she e pede a forma especial do presente simples. I work muda para she works. My sisters equivale a they e mantém work. O s do verbo marca a terceira pessoa do singular na afirmativa. Ele tem função diferente do s que marca plural nos nomes."
+    },
+    {
+      "version": 1,
+      "id": "r-94a36a248a794d1d",
+      "title": "Como usar",
+      "body": "Para a maioria dos verbos, acrescente s. Se o verbo termina em s, ss, sh, ch com som de tch, x ou z, normalmente acrescente es. Wash vira washes, watch vira watches e fix vira fixes. Em study, a letra antes do y é uma consoante. Troque y por ies. Em play, antes do y há uma vogal. Conserve o y e acrescente apenas s."
+    },
+    {
+      "version": 1,
+      "id": "r-1cd52dd642cf4184",
+      "title": "Compare e pratique",
+      "body": "Aprenda alguns casos frequentes como pares. Go vira goes, do vira does e have vira has. Não escreva haves para dizer tem. O verbo be segue outro padrão, como em she is. Se houver duas ações ligadas por and, observe ambas. Em Leo studies and plays, cada verbo se ajusta a Leo. Depois de can, porém, use a base em Leo can play."
+    }
+  ],
+  "table": [
+    [
+      "Regra geral",
+      "read → reads"
+    ],
+    [
+      "Som final de sh ou tch",
+      "wash → washes, watch → watches"
+    ],
+    [
+      "Consoante antes de y",
+      "try → tries"
+    ],
+    [
+      "Vogal antes de y",
+      "play → plays"
+    ],
+    [
+      "Forma irregular",
+      "have → has"
+    ]
+  ],
+  "summary": "Identifique o sujeito, examine o final do verbo e confira se é uma exceção.",
+  "mistakes": [
+    "Evite she studys. Troque y por ies em studies.",
+    "Em he enjoys, o y vem depois de vogal e permanece."
+  ],
+  "expressions": [
+    "She goes to work.",
+    "He has lunch.",
+    "It starts at noon."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9c8fec2efc9444a4",
+      "en": "She washes the cups.",
+      "pt": "Ela lava as xícaras."
+    },
+    {
+      "version": 1,
+      "id": "r-db2b48784706450c",
+      "en": "He watches TV at night.",
+      "pt": "Ele assiste à TV à noite."
+    },
+    {
+      "version": 1,
+      "id": "r-b127c3811e294ace",
+      "en": "My dad fixes bikes.",
+      "pt": "Meu pai conserta bicicletas."
+    },
+    {
+      "version": 1,
+      "id": "r-e8d408b627214bf3",
+      "en": "Nina studies music.",
+      "pt": "Nina estuda música."
+    },
+    {
+      "version": 1,
+      "id": "r-64eb05a907c14d42",
+      "en": "He tries again.",
+      "pt": "Ele tenta novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-60c3c3d02c73468a",
+      "en": "My cousin plays chess.",
+      "pt": "Minha prima joga xadrez."
+    },
+    {
+      "version": 1,
+      "id": "r-4ac2a5bc8de64aa2",
+      "en": "She enjoys the music.",
+      "pt": "Ela gosta da música."
+    },
+    {
+      "version": 1,
+      "id": "r-8daddcd0f31642d9",
+      "en": "He carries a small bag.",
+      "pt": "Ele carrega uma bolsa pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-bc64562512924bef",
+      "en": "Eva finishes work at four.",
+      "pt": "Eva termina o trabalho às quatro."
+    },
+    {
+      "version": 1,
+      "id": "r-89b63f8d31ec4c0d",
+      "en": "The class starts now.",
+      "pt": "A aula começa agora."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-eb4245f153fe4ecb",
+      "level": "A1",
+      "en": "wash",
+      "pt": "lavar",
+      "definition": "Limpar com água.",
+      "pronunciation": "uóch",
+      "ipa": "/wɑʃ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-9c8fec2efc9444a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wash"
+      ],
+      "collocation": "wash the dishes",
+      "usage": "Limpar com água.",
+      "error": "Com she escreva washes.",
+      "tts": "wash"
+    },
+    {
+      "version": 1,
+      "id": "r-6cd524a690a14333",
+      "level": "A1",
+      "en": "watch",
+      "pt": "assistir",
+      "definition": "Acompanhar algo com atenção.",
+      "pronunciation": "uótch",
+      "ipa": "/wɑtʃ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-db2b48784706450c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watch"
+      ],
+      "collocation": "watch TV",
+      "usage": "Acompanhar algo com atenção.",
+      "error": "Não coloque to antes de TV.",
+      "tts": "watch"
+    },
+    {
+      "version": 1,
+      "id": "r-33112670686143c0",
+      "level": "A1",
+      "en": "fix",
+      "pt": "consertar",
+      "definition": "Fazer algo funcionar novamente.",
+      "pronunciation": "fíks",
+      "ipa": "/fɪks/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-b127c3811e294ace",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fix"
+      ],
+      "collocation": "fix bikes",
+      "usage": "Fazer algo funcionar novamente.",
+      "error": "Fix recebe es depois do x.",
+      "tts": "fix"
+    },
+    {
+      "version": 1,
+      "id": "r-b6455a84fcfb433a",
+      "level": "A1",
+      "en": "study",
+      "pt": "estudar",
+      "definition": "Dedicar tempo ao aprendizado.",
+      "pronunciation": "stâ-di",
+      "ipa": "/ˈstʌdi/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-e8d408b627214bf3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "study"
+      ],
+      "collocation": "study English",
+      "usage": "Dedicar tempo ao aprendizado.",
+      "error": "Na forma studies o y sai.",
+      "tts": "study"
+    },
+    {
+      "version": 1,
+      "id": "r-27ec2a085aaa4223",
+      "level": "A1",
+      "en": "try",
+      "pt": "tentar",
+      "definition": "Fazer uma tentativa.",
+      "pronunciation": "trái",
+      "ipa": "/traɪ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-64eb05a907c14d42",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "try"
+      ],
+      "collocation": "try again",
+      "usage": "Fazer uma tentativa.",
+      "error": "O singular com he é tries.",
+      "tts": "try"
+    },
+    {
+      "version": 1,
+      "id": "r-2d2bfaebe3b4458f",
+      "level": "A1",
+      "en": "play",
+      "pt": "jogar",
+      "definition": "Participar de um jogo.",
+      "pronunciation": "plêi",
+      "ipa": "/pleɪ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-60c3c3d02c73468a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "play"
+      ],
+      "collocation": "play chess",
+      "usage": "Participar de um jogo.",
+      "error": "Play recebe apenas s com she.",
+      "tts": "play"
+    },
+    {
+      "version": 1,
+      "id": "r-d37693e620a3401c",
+      "level": "A1",
+      "en": "enjoy",
+      "pt": "gostar de",
+      "definition": "Ter prazer em algo.",
+      "pronunciation": "in-djói",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-4ac2a5bc8de64aa2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enjoy"
+      ],
+      "collocation": "enjoy music",
+      "usage": "Ter prazer em algo.",
+      "error": "Dispensa of antes do objeto.",
+      "tts": "enjoy"
+    },
+    {
+      "version": 1,
+      "id": "r-5ed6ad681d504950",
+      "level": "A1",
+      "en": "carry",
+      "pt": "carregar",
+      "definition": "Levar algo consigo.",
+      "pronunciation": "ké-ri",
+      "ipa": "/ˈkæri/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-8daddcd0f31642d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carry"
+      ],
+      "collocation": "carry a bag",
+      "usage": "Levar algo consigo.",
+      "error": "Não confunda carries com cars.",
+      "tts": "carry"
+    },
+    {
+      "version": 1,
+      "id": "r-b2ee1e013ecc4e37",
+      "level": "A1",
+      "en": "finish",
+      "pt": "terminar",
+      "definition": "Chegar ao fim de uma tarefa.",
+      "pronunciation": "fí-nich",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-bc64562512924bef",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "finish"
+      ],
+      "collocation": "finish work",
+      "usage": "Chegar ao fim de uma tarefa.",
+      "error": "Em finishes o final es acrescenta uma sílaba.",
+      "tts": "finish"
+    },
+    {
+      "version": 1,
+      "id": "r-f0df55ddf87444c3",
+      "level": "A1",
+      "en": "start",
+      "pt": "começar",
+      "definition": "Dar início a uma atividade.",
+      "pronunciation": "stárt",
+      "ipa": "/stɑrt/",
+      "pos": "verbo",
+      "category": "Her Busy Day",
+      "example": "r-89b63f8d31ec4c0d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "start"
+      ],
+      "collocation": "start school",
+      "usage": "Dar início a uma atividade.",
+      "error": "Não acrescente e antes de start.",
+      "tts": "start"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-079e7541d0ac4c6f",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-eb4245f153fe4ecb",
+      "example": "r-9c8fec2efc9444a4",
+      "front": "wash",
+      "back": "lavar",
+      "category": "Her Busy Day",
+      "why": "Limpar com água."
+    },
+    {
+      "version": 1,
+      "id": "r-5fd4d3a0534e4fdc",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-6cd524a690a14333",
+      "example": "r-db2b48784706450c",
+      "front": "watch",
+      "back": "assistir",
+      "category": "Her Busy Day",
+      "why": "Acompanhar algo com atenção."
+    },
+    {
+      "version": 1,
+      "id": "r-01765f6899224eda",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-33112670686143c0",
+      "example": "r-b127c3811e294ace",
+      "front": "fix",
+      "back": "consertar",
+      "category": "Her Busy Day",
+      "why": "Fazer algo funcionar novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-cc8a9dfaa4d14e85",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-b6455a84fcfb433a",
+      "example": "r-e8d408b627214bf3",
+      "front": "study",
+      "back": "estudar",
+      "category": "Her Busy Day",
+      "why": "Dedicar tempo ao aprendizado."
+    },
+    {
+      "version": 1,
+      "id": "r-7b14600a70c94beb",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-27ec2a085aaa4223",
+      "example": "r-64eb05a907c14d42",
+      "front": "try",
+      "back": "tentar",
+      "category": "Her Busy Day",
+      "why": "Fazer uma tentativa."
+    },
+    {
+      "version": 1,
+      "id": "r-3f0951c135e14226",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-2d2bfaebe3b4458f",
+      "example": "r-60c3c3d02c73468a",
+      "front": "play",
+      "back": "jogar",
+      "category": "Her Busy Day",
+      "why": "Participar de um jogo."
+    },
+    {
+      "version": 1,
+      "id": "r-a3de036c405d457d",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-d37693e620a3401c",
+      "example": "r-4ac2a5bc8de64aa2",
+      "front": "enjoy",
+      "back": "gostar de",
+      "category": "Her Busy Day",
+      "why": "Ter prazer em algo."
+    },
+    {
+      "version": 1,
+      "id": "r-316b23623a424ed4",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-5ed6ad681d504950",
+      "example": "r-8daddcd0f31642d9",
+      "front": "carry",
+      "back": "carregar",
+      "category": "Her Busy Day",
+      "why": "Levar algo consigo."
+    },
+    {
+      "version": 1,
+      "id": "r-acb7e9c0f9154a43",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-b2ee1e013ecc4e37",
+      "example": "r-bc64562512924bef",
+      "front": "finish",
+      "back": "terminar",
+      "category": "Her Busy Day",
+      "why": "Chegar ao fim de uma tarefa."
+    },
+    {
+      "version": 1,
+      "id": "r-aa481efdd9df403c",
+      "level": "A1",
+      "lesson": "a1-u06-endings",
+      "word": "r-f0df55ddf87444c3",
+      "example": "r-89b63f8d31ec4c0d",
+      "front": "start",
+      "back": "começar",
+      "category": "Her Busy Day",
+      "why": "Dar início a uma atividade."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-5101d86050e04316",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escolha",
+      "prompt": "Qual verbo completa She ___ French?",
+      "difficulty": 1,
+      "options": [
+        "studys",
+        "studies",
+        "study"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-82ab8beb59b14445",
+        "value": "studies",
+        "variants": [],
+        "why": "Em study há consoante antes de y."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "endings",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f272701f09b0428c",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma de play em Tim ___ tennis?",
+      "difficulty": 1,
+      "options": [
+        "plays",
+        "plaies",
+        "playes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2bc80ec3128944ab",
+        "value": "plays",
+        "variants": [],
+        "why": "A vogal a mantém o y."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "endings",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-05574daf36d54b10",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escolha",
+      "prompt": "Qual sujeito combina com fixes?",
+      "difficulty": 1,
+      "options": [
+        "My parents",
+        "You",
+        "My uncle"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7f7a210e0d614d7e",
+        "value": "My uncle",
+        "variants": [],
+        "why": "O tio corresponde a he."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "endings",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8060f54f75674b1c",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escolha",
+      "prompt": "Qual frase apresenta posse corretamente?",
+      "difficulty": 1,
+      "options": [
+        "She haves a bike.",
+        "She has a bike.",
+        "She have a bike."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2570daea37b24582",
+        "value": "She has a bike.",
+        "variants": [],
+        "why": "Has é a forma especial de have."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "endings",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3809c119a56044f6",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escolha",
+      "prompt": "Em qual frase os dois verbos concordam?",
+      "difficulty": 1,
+      "options": [
+        "He reads and write.",
+        "He read and writes.",
+        "He reads and writes."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fca5553432b04b18",
+        "value": "He reads and writes.",
+        "variants": [],
+        "why": "As duas ações têm he como sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "endings",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-48c3b23ebd5f480e",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Lacuna",
+      "prompt": "Use wash. Leo ___ his hands.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c7bc6231624d48dc",
+        "value": "washes",
+        "variants": [],
+        "why": "Wash termina em sh e recebe es."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "endings",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-306c261552724c98",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Lacuna",
+      "prompt": "Use go. My aunt ___ to work by train.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e87395f74a06409b",
+        "value": "goes",
+        "variants": [],
+        "why": "Go tem a forma goes na terceira pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "endings",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f7dfca94b074c27",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Lacuna",
+      "prompt": "Use carry. The dog ___ a ball.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c7d9c06cba514581",
+        "value": "carries",
+        "variants": [],
+        "why": "Consoante antes de y exige a troca por ies."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "endings",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c8fb75f0349a4a23",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Lacuna",
+      "prompt": "Use do. Ben ___ his homework after lunch.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d19c9ee2aba34159",
+        "value": "does",
+        "variants": [],
+        "why": "Does é o verbo fazer com Ben como sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "endings",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-717177cdfabc4dea",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escrita",
+      "prompt": "Troque I por she em I watch movies.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2aa3fdea0c4a4027",
+        "value": "She watches movies.",
+        "variants": [],
+        "why": "Watch recebe es depois de ch."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "endings",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fbe62cb9ad13415e",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escrita",
+      "prompt": "Corrija a grafia. He enjoies art.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82868309c12e46b4",
+        "value": "He enjoys art.",
+        "variants": [],
+        "why": "A vogal o mantém o y de enjoy."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "endings",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81b64fc70ac24714",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Escrita",
+      "prompt": "Troque he por they em He tries hard.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-41cb155c72234670",
+        "value": "They try hard.",
+        "variants": [],
+        "why": "They pede a forma básica try."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "endings",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-562a53ccf7e7487a",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Tradução",
+      "prompt": "Traduza com finish. Ela termina às cinco.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-413b0de6ccc54682",
+        "value": "She finishes at five.",
+        "variants": [
+          "She finishes at five o'clock."
+        ],
+        "why": "Finish recebe es e at indica a hora."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "endings",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8967f4b35b09498b",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Tradução",
+      "prompt": "Traduza. The bus stops here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3f854bf4fb9b4147",
+        "value": "O ônibus para aqui.",
+        "variants": [
+          "O ônibus faz uma parada aqui."
+        ],
+        "why": "Stops descreve o que o ônibus faz."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "endings",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7b4e2e8c06b4dbd",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-endings",
+      "kind": "Tradução",
+      "prompt": "Traduza usando make. Meu pai faz o jantar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86ea3b59b01a4c2e",
+        "value": "My father makes dinner.",
+        "variants": [
+          "My dad makes dinner."
+        ],
+        "why": "My father equivale a he."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "endings",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-84cd096fdf3b4c90",
+    "en": "Max studies in the morning. He plays soccer after lunch and watches TV at night.",
+    "pt": "Max estuda de manhã. Ele joga futebol depois do almoço e assiste à TV à noite."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-4afe0d8c8d9945f6",
+    "level": "A1",
+    "title": "At the garage",
+    "en": "I work with my aunt. She fixes cars. I wash the windows. At noon she buys lunch and we eat together.",
+    "pt": "Trabalho com minha tia. Ela conserta carros. Lavo os vidros. Ao meio-dia ela compra almoço e comemos juntos.",
+    "question": "Quem compra o almoço?",
+    "answer": {
+      "version": 1,
+      "id": "r-af6a57ffab6241b1",
+      "value": "A tia.",
+      "variants": [],
+      "why": "She retoma my aunt. We inclui as duas pessoas na refeição."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "She retoma my aunt. We inclui as duas pessoas na refeição.",
+    "minutes": 1,
+    "vocabulary": [
+      "wash",
+      "watch",
+      "fix",
+      "study",
+      "try",
+      "play",
+      "enjoy",
+      "carry",
+      "finish",
+      "start"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0e98bd0539744e40",
+    "level": "A1",
+    "en": "My sister takes a bus to school. She walks home and stops at the market.",
+    "pt": "Minha irmã vai de ônibus para a escola. Ela volta a pé e para no mercado.",
+    "question": "Como ela volta para casa?",
+    "answer": {
+      "version": 1,
+      "id": "r-8b91cb78add44999",
+      "value": "A pé.",
+      "variants": [],
+      "why": "Walks home descreve a volta. O ônibus aparece na ida."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-df1b1b25b09245f8",
+    "level": "A1",
+    "prompt": "Descreva uma rotina com um verbo terminado em y e outro em sh.",
+    "en": "He studies math and washes the dishes.",
+    "pt": "Ele estuda matemática e lava a louça.",
+    "criteria": [
+      "Usei studies com ies?",
+      "Pronunciei a sílaba final de washes?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "wash",
+      "watch",
+      "fix",
+      "study",
+      "try",
+      "play",
+      "enjoy",
+      "carry",
+      "finish",
+      "start"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-9aa83ce4be64448e",
+    "level": "A1",
+    "context": "Na loja",
+    "objective": "Escolher a terminação do verbo na afirmativa com he, she e it",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-a3b3572176c84c07",
+        "en": "Who opens the shop?",
+        "pt": "Quem abre a loja?",
+        "speaker": "A",
+        "next": [
+          "r-e2f92785c60a4720"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e2f92785c60a4720",
+        "en": "Rita opens it at nine.",
+        "pt": "Rita abre às nove.",
+        "speaker": "B",
+        "next": [
+          "r-b407a8206c0640b2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b407a8206c0640b2",
+        "en": "And who closes it?",
+        "pt": "E quem fecha?",
+        "speaker": "A",
+        "next": [
+          "r-ecde8c4bf91b4738"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ecde8c4bf91b4738",
+        "en": "Her son closes it at six.",
+        "pt": "O filho dela fecha às seis.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u06-endings-exam",
+    "level": "A1",
+    "target": "a1-u06-endings",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-e88d7c60fff74472",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Use fly. The bird ___ home.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-43ed46239a844e33",
+          "value": "flies",
+          "variants": [],
+          "why": "L antes do y exige ies."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-465801508bf84dc7",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo significa consertar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1261fcd893894b5a",
+          "value": "fix",
+          "variants": [],
+          "why": "Fix descreve um reparo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5256685d2480414b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Mia runs. Her friends ride bikes. Quem corre?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-761b0e2a6e704dc5",
+          "value": "Mia",
+          "variants": [],
+          "why": "Runs concorda com Mia e ride descreve os amigos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e8bafdfcad5411b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva duas ações de um colega com go e study.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-39951e46d29e460d",
+          "value": "He goes to school and studies science.",
+          "variants": [],
+          "why": "Confira as terminações goes e studies."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-639b7e51915d47b0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Ela joga xadrez.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-54d3667baccd4bd7",
+          "value": "She plays chess.",
+          "variants": [],
+          "why": "O y permanece em plays."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c74d4c951d454c08",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que atividade ele faz primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0c60acbf237f4053",
+          "value": "lê",
+          "variants": [
+            "read",
+            "reads",
+            "leitura"
+          ],
+          "why": "Reads vem antes da sequência com then."
+        },
+        "source": "He reads a book. Then he plays a game."
+      },
+      {
+        "version": 1,
+        "id": "r-7c833b91214a41ba",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale de uma aula indicando começo e fim.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6a0d2ff12f494820",
+          "value": "It starts at eight and finishes at ten.",
+          "variants": [],
+          "why": "Verifique as terminações s e es."
+        }
+      }
+    ]
+  }
+}

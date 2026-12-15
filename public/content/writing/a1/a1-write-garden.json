@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-garden",
+  "level": "A1",
+  "topic": "Horta na varanda",
+  "objective": "Seu desafio é apresentar a horta, nomear duas plantas e dizer quem cuida delas.",
+  "words": 16,
+  "questions": [
+    "O que você precisa dizer para apresentar a horta?",
+    "Que detalhe ajuda a nomear duas plantas?",
+    "Como você pode dizer quem cuida delas em uma frase curta?"
+  ],
+  "vocabulary": [
+    "balcony · varanda",
+    "mint · hortelã"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar a horta",
+    "Nomear duas plantas",
+    "Dizer quem cuida delas"
+  ],
+  "starters": [
+    "We …",
+    "We …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-garden-model",
+    "en": "We have a garden on our balcony. We grow mint and tomatoes. My brother waters them.",
+    "pt": "Temos uma horta na varanda. Cultivamos hortelã e tomates. Meu irmão rega as plantas.",
+    "intro": "On our balcony localiza a horta em um espaço doméstico.",
+    "development": "Grow permite reunir ervas e frutos no mesmo cultivo.",
+    "ending": "Them retoma as duas plantas regadas pelo irmão.",
+    "grammar": "Waters funciona como verbo. Them representa as plantas.",
+    "rewrite": "Informe o horário da rega."
+  }
+}

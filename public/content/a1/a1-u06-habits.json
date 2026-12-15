@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a1-u06-habits",
+  "level": "A1",
+  "unit": "a1-u06",
+  "title": "A Day in My Life",
+  "pt": "Simple Present afirmativo",
+  "objectives": [
+    "Contar hábitos em ordem",
+    "Distinguir rotina de ação em andamento"
+  ],
+  "requires": [
+    "a1-u05-dates"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-312b4904f78b400c",
+      "title": "Para que serve",
+      "body": "O presente simples descreve padrões. Quando digo I walk to work, conto como costumo ir ao trabalho, mesmo se agora estou sentado em casa. Também posso falar de fatos gerais, como Birds have wings (Aves têm asas), e de situações estáveis, como We live here (Moramos aqui). Expressões como every day ajudam a identificar a rotina, mas nem sempre são necessárias."
+    },
+    {
+      "version": 1,
+      "id": "r-9780affcca714418",
+      "title": "Como usar",
+      "body": "Com I, you, we e they, comece pelo sujeito e use a forma básica do verbo, sem to. Acrescente a informação que completa a ação. Em We eat lunch at noon, we é quem age, eat é a ação, lunch é a refeição e at noon indica o horário. Para ligar dois hábitos do mesmo sujeito, use and. I get up and take a shower significa que faço as duas coisas."
+    },
+    {
+      "version": 1,
+      "id": "r-39cecb779d854bd9",
+      "title": "Compare e pratique",
+      "body": "Em português dizemos estudo de manhã sem mencionar eu. Em inglês diga I study in the morning. Não acrescente am antes de study para falar do hábito. I am studying descreve uma ação em andamento, como estou estudando agora. Com os sujeitos he, she e it a forma afirmativa muda. Compare I read com she reads. A próxima aula explica como fazer essa mudança."
+    }
+  ],
+  "table": [
+    [
+      "Sujeito + verbo + complemento",
+      "We make breakfast."
+    ],
+    [
+      "Horário",
+      "I leave at seven."
+    ],
+    [
+      "Período",
+      "They work in the afternoon."
+    ],
+    [
+      "Sequência",
+      "I eat and then I study."
+    ]
+  ],
+  "summary": "Identifique quem age e diga a ação habitual. Use at com a hora e in the com morning ou afternoon.",
+  "mistakes": [
+    "Evite I am work para falar do seu emprego. Use I work.",
+    "Escreva every day em duas palavras para indicar todos os dias."
+  ],
+  "expressions": [
+    "Every morning",
+    "After work",
+    "Then I go home."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-45d54fe2acc04617",
+      "en": "I wake up at six.",
+      "pt": "Acordo às seis."
+    },
+    {
+      "version": 1,
+      "id": "r-32fe9df2bea94574",
+      "en": "We get up at seven.",
+      "pt": "Levantamos às sete."
+    },
+    {
+      "version": 1,
+      "id": "r-a19841ba51ca4923",
+      "en": "I take a shower before work.",
+      "pt": "Tomo banho antes do trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-5ca71ed76964473c",
+      "en": "I brush my teeth after breakfast.",
+      "pt": "Escovo os dentes depois do café da manhã."
+    },
+    {
+      "version": 1,
+      "id": "r-047e0af74ec0439b",
+      "en": "They have breakfast outside.",
+      "pt": "Eles tomam café da manhã lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-d836a8a2eb9e4c91",
+      "en": "You leave home early.",
+      "pt": "Você sai de casa cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-eee04a70ac044b65",
+      "en": "We walk to the station.",
+      "pt": "Vamos a pé até a estação."
+    },
+    {
+      "version": 1,
+      "id": "r-a3b9e5b9ee594803",
+      "en": "We eat lunch at noon.",
+      "pt": "Almoçamos ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-b3f3d4307abc4643",
+      "en": "Then I check my email.",
+      "pt": "Depois verifico meu e-mail."
+    },
+    {
+      "version": 1,
+      "id": "r-066572f85ea340ef",
+      "en": "I go to bed at ten.",
+      "pt": "Vou dormir às dez."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-523b895a6d9c4f40",
+      "level": "A1",
+      "en": "wake up",
+      "pt": "acordar",
+      "definition": "Deixar de dormir.",
+      "pronunciation": "uêik âp",
+      "ipa": "/weɪk ʌp/",
+      "pos": "verbo",
+      "category": "A Day in My Life",
+      "example": "r-45d54fe2acc04617",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wake up"
+      ],
+      "collocation": "wake up early",
+      "usage": "Deixar de dormir.",
+      "error": "É possível acordar sem levantar.",
+      "tts": "wake up"
+    },
+    {
+      "version": 1,
+      "id": "r-6a069ab627dc4a90",
+      "level": "A1",
+      "en": "get up",
+      "pt": "levantar-se",
+      "definition": "Sair da cama.",
+      "pronunciation": "guét âp",
+      "ipa": "/ɡɛt ʌp/",
+      "pos": "verbo",
+      "category": "A Day in My Life",
+      "example": "r-32fe9df2bea94574",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get up"
+      ],
+      "collocation": "get up late",
+      "usage": "Sair da cama.",
+      "error": "Não confunda com go to bed, deitar-se.",
+      "tts": "get up"
+    },
+    {
+      "version": 1,
+      "id": "r-315b63952249420e",
+      "level": "A1",
+      "en": "shower",
+      "pt": "banho de chuveiro",
+      "definition": "Banho sob água corrente.",
+      "pronunciation": "cháu-er",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "substantivo",
+      "category": "A Day in My Life",
+      "example": "r-a19841ba51ca4923",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shower"
+      ],
+      "collocation": "take a shower",
+      "usage": "Banho sob água corrente.",
+      "error": "Em take a shower mantenha o artigo a.",
+      "tts": "shower"
+    },
+    {
+      "version": 1,
+      "id": "r-383a7b25944648a6",
+      "level": "A1",
+      "en": "brush",
+      "pt": "escovar",
+      "definition": "Limpar com escova.",
+      "pronunciation": "brâch",
+      "ipa": "/brʌʃ/",
+      "pos": "verbo",
+      "category": "A Day in My Life",
+      "example": "r-5ca71ed76964473c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "brush"
+      ],
+      "collocation": "brush my teeth",
+      "usage": "Limpar com escova.",
+      "error": "Use my para indicar seus próprios dentes.",
+      "tts": "brush"
+    },
+    {
+      "version": 1,
+      "id": "r-8459e4a3e75b4969",
+      "level": "A1",
+      "en": "breakfast",
+      "pt": "café da manhã",
+      "definition": "Primeira refeição do dia.",
+      "pronunciation": "brék-fast",
+      "ipa": "/ˈbrɛkfəst/",
+      "pos": "substantivo",
+      "category": "A Day in My Life",
+      "example": "r-047e0af74ec0439b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "breakfast"
+      ],
+      "collocation": "have breakfast",
+      "usage": "Primeira refeição do dia.",
+      "error": "Coffee é a bebida, não a refeição.",
+      "tts": "breakfast"
+    },
+    {
+      "version": 1,
+      "id": "r-122c0908f8eb4558",
+      "level": "A1",
+      "en": "leave",
+      "pt": "sair",
+      "definition": "Partir de um lugar.",
+      "pronunciation": "liiv",
+      "ipa": "/liv/",
+      "pos": "verbo",
+      "category": "A Day in My Life",
+      "example": "r-d836a8a2eb9e4c91",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "leave"
+      ],
+      "collocation": "leave home",
+      "usage": "Partir de um lugar.",
+      "error": "Não confunda com live, morar.",
+      "tts": "leave"
+    },
+    {
+      "version": 1,
+      "id": "r-1ba33176e1794fc2",
+      "level": "A1",
+      "en": "walk",
+      "pt": "ir a pé",
+      "definition": "Deslocar-se andando.",
+      "pronunciation": "uók",
+      "ipa": "/wɔk/",
+      "pos": "verbo",
+      "category": "A Day in My Life",
+      "example": "r-eee04a70ac044b65",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "walk"
+      ],
+      "collocation": "walk to school",
+      "usage": "Deslocar-se andando.",
+      "error": "O l não é pronunciado nesta palavra.",
+      "tts": "walk"
+    },
+    {
+      "version": 1,
+      "id": "r-fb141d28189141cd",
+      "level": "A1",
+      "en": "lunch",
+      "pt": "almoço",
+      "definition": "Refeição do meio do dia.",
+      "pronunciation": "lântch",
+      "ipa": "/lʌntʃ/",
+      "pos": "substantivo",
+      "category": "A Day in My Life",
+      "example": "r-a3b9e5b9ee594803",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lunch"
+      ],
+      "collocation": "eat lunch",
+      "usage": "Refeição do meio do dia.",
+      "error": "Não confunda com lanche em português.",
+      "tts": "lunch"
+    },
+    {
+      "version": 1,
+      "id": "r-58ba4ef5c8174767",
+      "level": "A1",
+      "en": "then",
+      "pt": "depois",
+      "definition": "Introduz uma ação seguinte.",
+      "pronunciation": "dhén",
+      "ipa": "/ðɛn/",
+      "pos": "advérbio",
+      "category": "A Day in My Life",
+      "example": "r-b3f3d4307abc4643",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "then"
+      ],
+      "collocation": "and then",
+      "usage": "Introduz uma ação seguinte.",
+      "error": "Than aparece em comparações, não nesta sequência.",
+      "tts": "then"
+    },
+    {
+      "version": 1,
+      "id": "r-32acc0b04abb4ef3",
+      "level": "A1",
+      "en": "go to bed",
+      "pt": "ir dormir",
+      "definition": "Deitar-se para dormir.",
+      "pronunciation": "gôu ta béd",
+      "ipa": "/ɡoʊ tə bɛd/",
+      "pos": "expressão",
+      "category": "A Day in My Life",
+      "example": "r-066572f85ea340ef",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go to bed"
+      ],
+      "collocation": "go to bed early",
+      "usage": "Deitar-se para dormir.",
+      "error": "Na expressão habitual não use the antes de bed.",
+      "tts": "go to bed"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-1ab546d8ac1b4438",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-523b895a6d9c4f40",
+      "example": "r-45d54fe2acc04617",
+      "front": "wake up",
+      "back": "acordar",
+      "category": "A Day in My Life",
+      "why": "Deixar de dormir."
+    },
+    {
+      "version": 1,
+      "id": "r-0b8c0bb4a5e141f9",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-6a069ab627dc4a90",
+      "example": "r-32fe9df2bea94574",
+      "front": "get up",
+      "back": "levantar-se",
+      "category": "A Day in My Life",
+      "why": "Sair da cama."
+    },
+    {
+      "version": 1,
+      "id": "r-7ece20f940974d4c",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-315b63952249420e",
+      "example": "r-a19841ba51ca4923",
+      "front": "shower",
+      "back": "banho de chuveiro",
+      "category": "A Day in My Life",
+      "why": "Banho sob água corrente."
+    },
+    {
+      "version": 1,
+      "id": "r-1b4924931ef74714",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-383a7b25944648a6",
+      "example": "r-5ca71ed76964473c",
+      "front": "brush",
+      "back": "escovar",
+      "category": "A Day in My Life",
+      "why": "Limpar com escova."
+    },
+    {
+      "version": 1,
+      "id": "r-7576cde235ae49fc",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-8459e4a3e75b4969",
+      "example": "r-047e0af74ec0439b",
+      "front": "breakfast",
+      "back": "café da manhã",
+      "category": "A Day in My Life",
+      "why": "Primeira refeição do dia."
+    },
+    {
+      "version": 1,
+      "id": "r-646af369c67e4e60",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-122c0908f8eb4558",
+      "example": "r-d836a8a2eb9e4c91",
+      "front": "leave",
+      "back": "sair",
+      "category": "A Day in My Life",
+      "why": "Partir de um lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-039cf773a37a4c83",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-1ba33176e1794fc2",
+      "example": "r-eee04a70ac044b65",
+      "front": "walk",
+      "back": "ir a pé",
+      "category": "A Day in My Life",
+      "why": "Deslocar-se andando."
+    },
+    {
+      "version": 1,
+      "id": "r-e93db42a4e1d4e97",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-fb141d28189141cd",
+      "example": "r-a3b9e5b9ee594803",
+      "front": "lunch",
+      "back": "almoço",
+      "category": "A Day in My Life",
+      "why": "Refeição do meio do dia."
+    },
+    {
+      "version": 1,
+      "id": "r-e27ac60bad6b46be",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-58ba4ef5c8174767",
+      "example": "r-b3f3d4307abc4643",
+      "front": "then",
+      "back": "depois",
+      "category": "A Day in My Life",
+      "why": "Introduz uma ação seguinte."
+    },
+    {
+      "version": 1,
+      "id": "r-f3a53b7edb3045af",
+      "level": "A1",
+      "lesson": "a1-u06-habits",
+      "word": "r-32acc0b04abb4ef3",
+      "example": "r-066572f85ea340ef",
+      "front": "go to bed",
+      "back": "ir dormir",
+      "category": "A Day in My Life",
+      "why": "Deitar-se para dormir."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7e0431b3282a4e32",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escolha",
+      "prompt": "Qual frase apresenta uma rotina?",
+      "difficulty": 1,
+      "options": [
+        "I am swimming now.",
+        "I swim every Friday.",
+        "I swam yesterday."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7704c74925a54548",
+        "value": "I swim every Friday.",
+        "variants": [],
+        "why": "Every Friday indica repetição semanal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "habits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e77e4744db7c4bee",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escolha",
+      "prompt": "Qual frase descreve um fato geral sobre gatos?",
+      "difficulty": 1,
+      "options": [
+        "Cats has tails.",
+        "Cats are have tails.",
+        "Cats have tails."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e72d629f1a774f33",
+        "value": "Cats have tails.",
+        "variants": [],
+        "why": "Cats no plural acompanha have."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "habits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74d1f904f8804530",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escolha",
+      "prompt": "Como dizer que você se levanta com outras pessoas às oito?",
+      "difficulty": 1,
+      "options": [
+        "We get up at eight.",
+        "They get up at eight.",
+        "We go to bed at eight."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0251e5caa1d94e55",
+        "value": "We get up at eight.",
+        "variants": [],
+        "why": "We inclui quem fala e get up indica levantar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "habits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7519e8ea72148b9",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escolha",
+      "prompt": "Qual forma completa You ___ dinner at home?",
+      "difficulty": 1,
+      "options": [
+        "eats",
+        "eat",
+        "to eat"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cae91a1b066d4cfe",
+        "value": "eat",
+        "variants": [],
+        "why": "You pede a forma básica eat."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "habits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cfbafb17cf2432c",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica o período da manhã?",
+      "difficulty": 1,
+      "options": [
+        "at noon",
+        "at night",
+        "in the morning"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b9f3a3c6b1594e36",
+        "value": "in the morning",
+        "variants": [],
+        "why": "Use in the para o período."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "habits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8229bbe567a244ff",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Lacuna",
+      "prompt": "Complete com tomar café da manhã. We ___ breakfast at home.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d572685295a141c9",
+        "value": "have",
+        "variants": [
+          "eat"
+        ],
+        "why": "Have breakfast ou eat breakfast descreve a refeição."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "habits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d003de42ab3f4a02",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Lacuna",
+      "prompt": "Insira uma preposição. I start work ___ nine.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-302e92e7c6e04ac1",
+        "value": "at",
+        "variants": [],
+        "why": "At indica uma hora exata."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "habits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ed56d8d4dd64234",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Lacuna",
+      "prompt": "Use escovar. They ___ their teeth.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9454fbcbf0e54741",
+        "value": "brush",
+        "variants": [],
+        "why": "They acompanha a forma básica brush."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "habits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-817a07282a034672",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Lacuna",
+      "prompt": "Complete com todos. I read ___ day.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-acf8dd1df4fd4d86",
+        "value": "every",
+        "variants": [],
+        "why": "Every day expressa a frequência diária."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "habits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be65559a257b4a18",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escrita",
+      "prompt": "Corrija sem mudar o sentido. I am walk to work every day.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de14c8a274204efe",
+        "value": "I walk to work every day.",
+        "variants": [],
+        "why": "Retire am para formar o hábito com walk."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "habits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d825173c2b8c4257",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escrita",
+      "prompt": "Ordene. lunch / at noon / eat / we",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82dfcdc0aae24e69",
+        "value": "We eat lunch at noon.",
+        "variants": [
+          "At noon we eat lunch."
+        ],
+        "why": "Eat vem após o sujeito e lunch completa a ação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "habits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc46e0ee6b6f4a9b",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Escrita",
+      "prompt": "Una com and sem repetir I. I wake up. I get up.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a397cc65a19a4882",
+        "value": "I wake up and get up.",
+        "variants": [],
+        "why": "As duas ações têm o mesmo sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "habits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f97435aa1a6b4d8d",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Tradução",
+      "prompt": "Traduza usando walk. Vamos a pé para a escola.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-921144176869470a",
+        "value": "We walk to school.",
+        "variants": [],
+        "why": "Walk expressa o deslocamento a pé."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "habits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0b8394b25a264fd8",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Tradução",
+      "prompt": "Traduza. They leave home after breakfast.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-21f2948f9fd14f87",
+        "value": "Eles saem de casa depois do café da manhã.",
+        "variants": [
+          "Elas saem de casa após o café da manhã.",
+          "Eles saem de casa após o café da manhã.",
+          "Elas saem de casa depois do café da manhã."
+        ],
+        "why": "After marca a ação posterior à refeição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "habits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d11b1e19069549e7",
+      "level": "A1",
+      "unit": "a1-u06",
+      "lesson": "a1-u06-habits",
+      "kind": "Tradução",
+      "prompt": "Traduza usando study. Eu estudo de manhã.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7655e7610db440d6",
+        "value": "I study in the morning.",
+        "variants": [
+          "In the morning I study."
+        ],
+        "why": "O sujeito I vem antes de study."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "habits",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-809a16c2d5a34d5b",
+    "en": "I wake up at six. I read in bed for ten minutes. Then I get up and make tea.",
+    "pt": "Acordo às seis. Leio na cama por dez minutos. Depois me levanto e preparo chá."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5e098faa059448b4",
+    "level": "A1",
+    "title": "Two routes",
+    "en": "My brother and I leave home at eight. I walk to school. My brother and his friends take the bus. We meet at the school gate.",
+    "pt": "Meu irmão e eu saímos de casa às oito. Vou a pé para a escola. Meu irmão e os amigos dele pegam o ônibus. Nós nos encontramos no portão da escola.",
+    "question": "Quem vai de ônibus?",
+    "answer": {
+      "version": 1,
+      "id": "r-e02670778ca04419",
+      "value": "O irmão e os amigos dele.",
+      "variants": [],
+      "why": "O grupo depois de My brother and é o sujeito de take the bus."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O grupo depois de My brother and é o sujeito de take the bus.",
+    "minutes": 1,
+    "vocabulary": [
+      "wake up",
+      "get up",
+      "shower",
+      "brush",
+      "breakfast",
+      "leave",
+      "walk",
+      "lunch",
+      "then",
+      "go to bed"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-29fccc61a19a4ade",
+    "level": "A1",
+    "en": "I have lunch at twelve. Then I walk in the park. I go back to work at one.",
+    "pt": "Almoço às doze. Depois caminho no parque. Volto ao trabalho à uma.",
+    "question": "Qual atividade fica entre o almoço e a volta ao trabalho?",
+    "answer": {
+      "version": 1,
+      "id": "r-9e9f0b94aa1142ea",
+      "value": "Caminhar no parque.",
+      "variants": [],
+      "why": "Then introduz a caminhada depois do almoço."
+    },
+    "seconds": 12,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4ee57bec035d41ef",
+    "level": "A1",
+    "prompt": "Conte três hábitos da manhã usando then.",
+    "en": "I wake up at seven. I take a shower. Then I make breakfast.",
+    "pt": "Acordo às sete. Tomo banho. Depois preparo o café da manhã.",
+    "criteria": [
+      "Disse I antes de cada verbo independente?",
+      "Organizei a sequência?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "wake up",
+      "get up",
+      "shower",
+      "brush",
+      "breakfast",
+      "leave",
+      "walk",
+      "lunch",
+      "then",
+      "go to bed"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-248123103a224879",
+    "level": "A1",
+    "context": "Antes da escola",
+    "objective": "Contar hábitos em ordem;Distinguir rotina de ação em andamento",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f802cd3b70e34bf5",
+        "en": "I get up at six. And you?",
+        "pt": "Levanto às seis. E você?",
+        "speaker": "A",
+        "next": [
+          "r-6a9354d13fcc419a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6a9354d13fcc419a",
+        "en": "I get up at seven.",
+        "pt": "Levanto às sete.",
+        "speaker": "B",
+        "next": [
+          "r-9f8290ca98234168"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9f8290ca98234168",
+        "en": "We leave at eight.",
+        "pt": "Saímos às oito.",
+        "speaker": "A",
+        "next": [
+          "r-8014919eb82543ae"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8014919eb82543ae",
+        "en": "Great! We can walk together.",
+        "pt": "Ótimo! Podemos ir a pé juntos.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u06-habits-exam",
+    "level": "A1",
+    "target": "a1-u06-habits",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1a67930a3e0e45f6",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com go. My friends ___ to bed early.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-baf1558a257f42d3",
+          "value": "go",
+          "variants": [],
+          "why": "My friends equivale a they."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-29f703f76c6643af",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual expressão inglesa significa acordar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5d2e14edbbbf4999",
+          "value": "wake up",
+          "variants": [],
+          "why": "Wake up é o momento em que o sono termina."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-342af73c61ac43a4",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We eat at ten and leave at eleven. O que acontece primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9d2150834c354c72",
+          "value": "a refeição",
+          "variants": [
+            "comer",
+            "comemos"
+          ],
+          "why": "Ten é anterior a eleven."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba102a316407433c",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva dois hábitos usando we e um horário.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-86b02326feed4764",
+          "value": "We exercise at six and eat at seven.",
+          "variants": [],
+          "why": "Confira se usou formas básicas e at com as horas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e0d91888d7394e01",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Eles almoçam juntos.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-97d1e53095b94560",
+          "value": "They have lunch together.",
+          "variants": [
+            "They eat lunch together."
+          ],
+          "why": "Together indica companhia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0edfa36d4ae8428e",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "A que horas a pessoa levanta da cama?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8d6cb1d2e8f046bb",
+          "value": "sete",
+          "variants": [
+            "7",
+            "às sete",
+            "seven"
+          ],
+          "why": "Get up indica levantar, depois de acordar."
+        },
+        "source": "I wake up at six but I get up at seven."
+      },
+      {
+        "version": 1,
+        "id": "r-2f9c68e65d9349d5",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Conte o que faz depois do trabalho usando duas ações.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1b9f08e9619b4ce8",
+          "value": "After work I cook and read.",
+          "variants": [],
+          "why": "Use after work e conecte ações com and."
+        }
+      }
+    ]
+  }
+}

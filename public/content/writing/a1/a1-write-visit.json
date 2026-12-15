@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-visit",
+  "level": "A1",
+  "topic": "Uma visita ao avô",
+  "objective": "Seu desafio é contar quando ocorre a visita, narrar duas atividades e expressar afeto.",
+  "words": 17,
+  "questions": [
+    "O que você precisa dizer para contar quando ocorre a visita?",
+    "Que detalhe ajuda a narrar duas atividades?",
+    "Como você pode expressar afeto em uma frase curta?"
+  ],
+  "vocabulary": [
+    "grandpa · vovô",
+    "visit · visitar"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Contar quando ocorre a visita",
+    "Narrar duas atividades",
+    "Expressar afeto"
+  ],
+  "starters": [
+    "I …",
+    "We …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-visit-model",
+    "en": "I visit Grandpa every Sunday. We cook lunch, then we sing old songs. I love our Sundays.",
+    "pt": "Visito o vovô todo domingo. Preparamos o almoço e depois cantamos músicas antigas. Adoro nossos domingos.",
+    "intro": "Every Sunday mostra que a visita é um costume.",
+    "development": "Then organiza almoço e música em ordem temporal.",
+    "ending": "Our Sundays transforma a rotina em experiência compartilhada.",
+    "grammar": "Every Sunday expressa frequência sem preposição.",
+    "rewrite": "Troque a música por uma atividade ao ar livre."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-airport",
+  "level": "A1",
+  "topic": "No aeroporto",
+  "objective": "Seu desafio é localizar o voo, anunciar uma mudança e pedir confirmação.",
+  "words": 21,
+  "questions": [
+    "O que você precisa dizer para localizar o voo?",
+    "Que detalhe ajuda a anunciar uma mudança?",
+    "Como você pode pedir confirmação em uma frase curta?"
+  ],
+  "vocabulary": [
+    "gate · portão",
+    "flight · voo"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Localizar o voo",
+    "Anunciar uma mudança",
+    "Pedir confirmação"
+  ],
+  "starters": [
+    "My …",
+    "My …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-airport-model",
+    "en": "My flight is on the screen. My ticket says gate five, but the screen says gate ten. Is gate ten correct?",
+    "pt": "Meu voo está na tela. A passagem indica o portão cinco, mas a tela indica o portão dez. O portão dez está correto?",
+    "intro": "On the screen identifica a fonte de informação disponível.",
+    "development": "But põe em contraste duas indicações de portão incompatíveis.",
+    "ending": "Repetir gate ten deixa claro qual dado precisa de confirmação.",
+    "grammar": "Says apresenta a informação escrita em cada suporte.",
+    "rewrite": "Troque o número do portão pelo horário do voo."
+  }
+}

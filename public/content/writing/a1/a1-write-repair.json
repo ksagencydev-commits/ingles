@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-repair",
+  "level": "A1",
+  "topic": "Oficina de bicicletas",
+  "objective": "Seu desafio é identificar o problema, descrever o efeito e perguntar sobre o conserto.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para identificar o problema?",
+    "Que detalhe ajuda a descrever o efeito?",
+    "Como você pode perguntar sobre o conserto em uma frase curta?"
+  ],
+  "vocabulary": [
+    "wheel · roda",
+    "fix · consertar"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Identificar o problema",
+    "Descrever o efeito",
+    "Perguntar sobre o conserto"
+  ],
+  "starters": [
+    "My …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-repair-model",
+    "en": "My front wheel is broken. I need my bike, so I am here early. Can you fix it today?",
+    "pt": "Minha roda dianteira está quebrada. Preciso da bicicleta, então estou aqui cedo. Pode consertá-la hoje?",
+    "intro": "Front indica exatamente qual roda tem o problema.",
+    "development": "So justifica a chegada cedo à oficina.",
+    "ending": "Today pede um prazo na própria pergunta.",
+    "grammar": "Can you fix pede uma ação. It retoma a bicicleta.",
+    "rewrite": "Pergunte também o preço."
+  }
+}

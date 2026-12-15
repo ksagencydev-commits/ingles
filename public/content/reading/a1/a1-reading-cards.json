@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-cards",
+  "title": "Postcards at Home",
+  "level": "A1",
+  "version": 1,
+  "genre": "Viagem",
+  "synopsis": "Uma coleção na parede.",
+  "en": "My aunt travels by train. She sends a postcard from each city. I put the cards on a map. A long line of pictures goes from north to south.",
+  "pt": "Minha tia viaja de trem. Envia um cartão-postal de cada cidade. Coloco os cartões em um mapa. Uma longa fila de imagens vai de norte a sul.",
+  "minutes": 1,
+  "vocabulary": [
+    "postcard=cartão-postal",
+    "map=mapa"
+  ],
+  "question": "Como a tia viaja?",
+  "answer": {
+    "id": "a1-reading-cards-detail",
+    "version": 1,
+    "value": "De trem, segundo a abertura.",
+    "why": "De trem, segundo a abertura.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que as figuras mostram juntas?",
+    "answer": {
+      "id": "a1-reading-cards-infer",
+      "version": 1,
+      "value": "O caminho da tia, pois cada cartão representa uma cidade visitada.",
+      "why": "O caminho da tia, pois cada cartão representa uma cidade visitada.",
+      "variants": []
+    }
+  }
+}

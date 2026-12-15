@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-week",
+  "title": "A Very Short Week",
+  "level": "A1",
+  "version": 1,
+  "genre": "Humor",
+  "synopsis": "Um calendário incomum.",
+  "en": "My little brother makes a calendar. It has Monday, Saturday and Sunday. “Where are the other days?” I ask. “I only need one school day,” he says.",
+  "pt": "Meu irmãozinho faz um calendário. Ele tem segunda, sábado e domingo. “Onde estão os outros dias?”, pergunto. “Só preciso de um dia de aula”, ele diz.",
+  "minutes": 1,
+  "vocabulary": [
+    "calendar=calendário",
+    "only=apenas"
+  ],
+  "question": "Quantos dias há no calendário?",
+  "answer": {
+    "id": "a1-reading-week-detail",
+    "version": 1,
+    "value": "Três",
+    "why": "O menino inclui uma segunda e o fim de semana.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que isso é engraçado?",
+    "answer": {
+      "id": "a1-reading-week-infer",
+      "version": 1,
+      "value": "Ele muda o calendário como se assim pudesse ter menos aulas.",
+      "why": "Ele muda o calendário como se assim pudesse ter menos aulas.",
+      "variants": []
+    }
+  }
+}

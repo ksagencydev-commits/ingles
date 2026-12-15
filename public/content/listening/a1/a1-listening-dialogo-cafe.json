@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-cafe",
+  "title": "Diálogo · Café",
+  "level": "A1",
+  "version": 1,
+  "en": "Tea or coffee? Tea, please. With sugar? No, thanks.",
+  "pt": "Chá ou café? Chá, por favor. Com açúcar? Não, obrigado.",
+  "seconds": 6,
+  "difficulty": "Em progresso",
+  "question": "Qual é o pedido final?",
+  "answer": {
+    "id": "a1-listening-dialogo-cafe-answer",
+    "version": 1,
+    "value": "Chá sem açúcar.",
+    "variants": [],
+    "why": "No recusa o açúcar oferecido na última pergunta."
+  }
+}

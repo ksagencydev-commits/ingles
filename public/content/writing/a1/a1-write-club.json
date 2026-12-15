@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-club",
+  "level": "A1",
+  "topic": "Clube de desenho",
+  "objective": "Seu desafio é apresentar o grupo, explicar a atividade e chamar novos membros.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para apresentar o grupo?",
+    "Que detalhe ajuda a explicar a atividade?",
+    "Como você pode chamar novos membros em uma frase curta?"
+  ],
+  "vocabulary": [
+    "draw · desenhar",
+    "join · participar"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar o grupo",
+    "Explicar a atividade",
+    "Chamar novos membros"
+  ],
+  "starters": [
+    "We …",
+    "We …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-club-model",
+    "en": "We are the school art club. We draw faces and paint animals on Fridays. Come and join us!",
+    "pt": "Somos o clube de arte da escola. Desenhamos rostos e pintamos animais às sextas. Venha participar!",
+    "intro": "We identifica o grupo que fala em nome do clube.",
+    "development": "On Fridays mostra quando as duas atividades acontecem.",
+    "ending": "Come and join dirige o convite diretamente ao leitor.",
+    "grammar": "Us é a forma de objeto de we depois de join.",
+    "rewrite": "Indique também o horário do clube."
+  }
+}

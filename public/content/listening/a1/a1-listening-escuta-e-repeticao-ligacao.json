@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-escuta-e-repeticao-ligacao",
+  "title": "Escuta e repetição · Ligação",
+  "level": "A1",
+  "version": 1,
+  "en": "Hello? Can you hear me? I can hear you now.",
+  "pt": "Alô? Você consegue me ouvir? Agora consigo ouvir você.",
+  "seconds": 7,
+  "difficulty": "Consolidação",
+  "question": "Repita a fala. O problema continua no final?",
+  "answer": {
+    "id": "a1-listening-escuta-e-repeticao-ligacao-answer",
+    "version": 1,
+    "value": "A pessoa que fala já consegue ouvir.",
+    "variants": [],
+    "why": "Now indica a mudança. Não sabemos se a outra pessoa também ouve."
+  }
+}

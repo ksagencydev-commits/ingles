@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-soil",
+  "title": "Beans by the Window",
+  "level": "A1",
+  "version": 1,
+  "genre": "Ciência",
+  "synopsis": "Uma turma cuida de sementes.",
+  "en": "On Monday we put beans on wet cotton. On Wednesday one bean opens. A white root comes out. By Friday there is a small green leaf.",
+  "pt": "Na segunda colocamos feijões sobre algodão molhado. Na quarta um feijão se abre. Sai uma raiz branca. Na sexta já há uma pequena folha verde.",
+  "minutes": 1,
+  "vocabulary": [
+    "bean=feijão",
+    "root=raiz"
+  ],
+  "question": "Qual parte aparece primeiro?",
+  "answer": {
+    "id": "a1-reading-soil-detail",
+    "version": 1,
+    "value": "A raiz branca aparece antes da folha.",
+    "why": "A raiz branca aparece antes da folha.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que registrar os dias?",
+    "answer": {
+      "id": "a1-reading-soil-infer",
+      "version": 1,
+      "value": "Assim é possível acompanhar a ordem e a duração das mudanças.",
+      "why": "Assim é possível acompanhar a ordem e a duração das mudanças.",
+      "variants": []
+    }
+  }
+}

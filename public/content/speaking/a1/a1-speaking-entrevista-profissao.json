@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-entrevista-profissao",
+  "title": "Entrevista · Profissão",
+  "level": "A1",
+  "version": 1,
+  "en": "Do you work alone? No, I work with three other people. We sell shoes.",
+  "pt": "Você trabalha sozinho? Não, trabalho com outras três pessoas. Vendemos sapatos.",
+  "prompt": "Simule uma pergunta sobre a equipe e explique a atividade do grupo.",
+  "seconds": 30,
+  "vocabulary": [
+    "alone = sozinho",
+    "sell = vender"
+  ],
+  "criteria": [
+    "Respondi à pergunta inicial?",
+    "Usei we para o grupo?"
+  ]
+}

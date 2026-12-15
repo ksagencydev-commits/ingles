@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-phone",
+  "level": "A1",
+  "topic": "Pausa digital",
+  "objective": "Seu desafio é dizer quando desliga o celular, explicar o motivo e dar uma alternativa.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para dizer quando desliga o celular?",
+    "Que detalhe ajuda a explicar o motivo?",
+    "Como você pode dar uma alternativa em uma frase curta?"
+  ],
+  "vocabulary": [
+    "phone · celular",
+    "sleep · dormir"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Dizer quando desliga o celular",
+    "Explicar o motivo",
+    "Dar uma alternativa"
+  ],
+  "starters": [
+    "I …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-phone-model",
+    "en": "I turn off my phone at night. I do this because I need sleep. I read a book instead.",
+    "pt": "Desligo o celular à noite. Faço isso porque preciso dormir. Em vez disso, leio um livro.",
+    "intro": "At night situa o hábito em um período recorrente.",
+    "development": "This retoma o gesto de desligar o telefone e introduz sua razão.",
+    "ending": "Instead mostra o que ocupa o tempo antes dedicado ao celular.",
+    "grammar": "Turn off significa desligar. Instead apresenta a substituição.",
+    "rewrite": "Mude o hábito para a hora do almoço."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-wish",
+  "level": "A1",
+  "topic": "Meu aniversário ideal",
+  "objective": "Seu desafio é dizer o que deseja, escolher pessoas e atividades e justificar a escolha.",
+  "words": 20,
+  "questions": [
+    "O que você precisa dizer para dizer o que deseja?",
+    "Que detalhe ajuda a escolher pessoas e atividades?",
+    "Como você pode justificar a escolha em uma frase curta?"
+  ],
+  "vocabulary": [
+    "wish · desejo",
+    "friends · amigos"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Dizer o que deseja",
+    "Escolher pessoas e atividades",
+    "Justificar a escolha"
+  ],
+  "starters": [
+    "I …",
+    "My …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-wish-model",
+    "en": "I want a small party. My friends can come and play games. I like this plan because we can talk.",
+    "pt": "Quero uma festa pequena. Meus amigos podem vir e jogar. Gosto desse plano porque podemos conversar.",
+    "intro": "Want permite declarar o desejo antes de detalhá-lo.",
+    "development": "Can apresenta atividades possíveis para os convidados.",
+    "ending": "Because relaciona o tamanho da festa ao desejo de conversar.",
+    "grammar": "Want recebe o objeto a small party. Can introduz uma possibilidade.",
+    "rewrite": "Descreva uma comemoração fora de casa."
+  }
+}

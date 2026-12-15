@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-thanks",
+  "level": "A1",
+  "topic": "Bilhete de agradecimento",
+  "objective": "Seu desafio é agradecer um presente, contar como o usa e expressar carinho.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para agradecer um presente?",
+    "Que detalhe ajuda a contar como o usa?",
+    "Como você pode expressar carinho em uma frase curta?"
+  ],
+  "vocabulary": [
+    "gift · presente",
+    "scarf · cachecol"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Agradecer um presente",
+    "Contar como o usa",
+    "Expressar carinho"
+  ],
+  "starters": [
+    "Thank …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-thanks-model",
+    "en": "Thank you for the scarf, Grandma! I wear it every day and it keeps me warm. I love you!",
+    "pt": "Obrigado pelo cachecol, vovó! Uso todos os dias e ele me mantém aquecido. Amo você!",
+    "intro": "Grandma identifica a pessoa a quem se dirige o agradecimento.",
+    "development": "Every day mostra a frequência de uso e warm explica a utilidade.",
+    "ending": "I love you encerra o bilhete com uma expressão pessoal de carinho.",
+    "grammar": "Thank you for apresenta o motivo da gratidão.",
+    "rewrite": "Escolha um presente que se usa no verão."
+  }
+}

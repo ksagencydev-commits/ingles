@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-kite",
+  "title": "A Kite for Two",
+  "level": "A1",
+  "version": 1,
+  "genre": "Conto",
+  "synopsis": "Duas crianças querem brincar.",
+  "en": "Ben has a kite but no string. Eva has a ball of string but no kite. They meet on the beach. Soon a red kite is high in the sky.",
+  "pt": "Ben tem uma pipa, mas não tem linha. Eva tem um novelo de linha, mas não tem pipa. Eles se encontram na praia. Logo uma pipa vermelha está no alto do céu.",
+  "minutes": 1,
+  "vocabulary": [
+    "kite=pipa",
+    "string=linha"
+  ],
+  "question": "Quem tem a linha?",
+  "answer": {
+    "id": "a1-reading-kite-detail",
+    "version": 1,
+    "value": "Eva",
+    "why": "Ela tem o novelo.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como a pipa sobe?",
+    "answer": {
+      "id": "a1-reading-kite-infer",
+      "version": 1,
+      "value": "Eles juntam seus materiais",
+      "why": "Cada um tem o que falta ao outro.",
+      "variants": []
+    }
+  }
+}

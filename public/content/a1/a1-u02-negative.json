@@ -1,0 +1,1127 @@
+{
+  "version": 1,
+  "id": "a1-u02-negative",
+  "level": "A1",
+  "unit": "a1-u02",
+  "title": "Not Today",
+  "pt": "Verbo to be negativo",
+  "objectives": [
+    "Negar informações e corrigir um engano"
+  ],
+  "requires": [
+    "a1-u02-positive"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c2c5b7ac6701416a",
+      "title": "Para que serve",
+      "body": "Para negar uma afirmação com am, is ou are, coloque not logo depois do verbo. Em português, dizemos não estou. Em inglês, a ordem muda para I am not. Compare I am late (Estou atrasado) com I am not late (Não estou atrasado). O restante da frase mantém a posição. Isso também vale para origem, profissão e localização."
+    },
+    {
+      "version": 1,
+      "id": "r-9c4bcad5a89b40ef",
+      "title": "Como usar",
+      "body": "Para corrigir uma informação, negue primeiro o erro e acrescente o dado certo. The train is not late. It is early. Ao falar, dê destaque a not ou à palavra corrigida. She is not a doctor mantém a antes da profissão. We are not at school mantém at antes do local. Não retire artigos e preposições ao acrescentar a negação."
+    },
+    {
+      "version": 1,
+      "id": "r-0d1c50e331dd447f",
+      "title": "Compare e pratique",
+      "body": "No pode responder sozinho a uma pergunta ou vir antes de um substantivo em no tickets (nenhum ingresso). Not é a escolha para negar be. Evite I no am e I am no ready. Com outros verbos, você verá do not mais adiante. Não misture os dois padrões. I am not a driver descreve profissão. I do not drive descreve uma ação."
+    }
+  ],
+  "table": [
+    [
+      "I am",
+      "I am not"
+    ],
+    [
+      "She is",
+      "She is not"
+    ],
+    [
+      "We are",
+      "We are not"
+    ],
+    [
+      "The door is open",
+      "The door is not open"
+    ]
+  ],
+  "summary": "Mantenha o sujeito, escolha be e insira not antes do complemento.",
+  "mistakes": [
+    "Não use don't antes de am, is ou are nas afirmações negativas desta aula.",
+    "He not here perde o verbo. Diga He is not here."
+  ],
+  "expressions": [
+    "Not today.",
+    "It is not mine.",
+    "I am not sure."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b3b8c7c24a0d459b",
+      "en": "The train is not late.",
+      "pt": "O trem não está atrasado."
+    },
+    {
+      "version": 1,
+      "id": "r-c4dee0daa4bf4852",
+      "en": "The bank is not open.",
+      "pt": "O banco não está aberto."
+    },
+    {
+      "version": 1,
+      "id": "r-e08b7cf98fa5472e",
+      "en": "The gates are not closed.",
+      "pt": "Os portões não estão fechados."
+    },
+    {
+      "version": 1,
+      "id": "r-40b2d54d25c74dec",
+      "en": "This is not my train.",
+      "pt": "Este não é meu trem."
+    },
+    {
+      "version": 1,
+      "id": "r-af330b20f1d44d8e",
+      "en": "My ticket is not here.",
+      "pt": "Minha passagem não está aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-b88a773be7af44cf",
+      "en": "I am not the driver.",
+      "pt": "Não sou o motorista."
+    },
+    {
+      "version": 1,
+      "id": "r-90f3b1a99cd1472a",
+      "en": "We are not busy today.",
+      "pt": "Não estamos ocupados hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-9cc44dd7dd0949d1",
+      "en": "I am not sure.",
+      "pt": "Não tenho certeza."
+    },
+    {
+      "version": 1,
+      "id": "r-eea747cd307a4505",
+      "en": "She is not free tonight.",
+      "pt": "Ela não está livre hoje à noite."
+    },
+    {
+      "version": 1,
+      "id": "r-ec5684086fcd4c63",
+      "en": "The bus is not empty.",
+      "pt": "O ônibus não está vazio."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-fd5ec3f215da449b",
+      "level": "A1",
+      "en": "late",
+      "pt": "atrasado",
+      "definition": "Depois do horário previsto.",
+      "ipa": "/leɪt/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-b3b8c7c24a0d459b",
+      "synonyms": [],
+      "antonyms": [
+        "early"
+      ],
+      "family": [
+        "late"
+      ],
+      "collocation": "be late",
+      "usage": "Combinação frequente em contexto: be late.",
+      "error": "Não use delayed para toda pessoa que chega tarde.",
+      "tts": "late",
+      "pronunciation": "lêit"
+    },
+    {
+      "version": 1,
+      "id": "r-e0eed46af5d344f3",
+      "level": "A1",
+      "en": "open",
+      "pt": "aberto",
+      "definition": "Em funcionamento ou sem fechar.",
+      "ipa": "/ˈoʊpən/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-c4dee0daa4bf4852",
+      "synonyms": [],
+      "antonyms": [
+        "closed"
+      ],
+      "family": [
+        "open",
+        "opening"
+      ],
+      "collocation": "be open",
+      "usage": "Combinação frequente em contexto: be open.",
+      "error": "Como adjetivo de estado, use open em vez de opened.",
+      "tts": "open",
+      "pronunciation": "ôu-pen"
+    },
+    {
+      "version": 1,
+      "id": "r-194fc6b9cc8e4dc8",
+      "level": "A1",
+      "en": "closed",
+      "pt": "fechado",
+      "definition": "Sem acesso ou sem atendimento.",
+      "ipa": "/kloʊzd/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-e08b7cf98fa5472e",
+      "synonyms": [],
+      "antonyms": [
+        "open"
+      ],
+      "family": [
+        "closed",
+        "close"
+      ],
+      "collocation": "remain closed",
+      "usage": "Combinação frequente em contexto: remain closed.",
+      "error": "Close sem d não é fechado.",
+      "tts": "closed",
+      "pronunciation": "clôuzd"
+    },
+    {
+      "version": 1,
+      "id": "r-8f417bf4ae584974",
+      "level": "A1",
+      "en": "train",
+      "pt": "trem",
+      "definition": "Transporte que circula em trilhos.",
+      "ipa": "/treɪn/",
+      "pos": "substantivo",
+      "category": "Not Today",
+      "example": "r-40b2d54d25c74dec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "train"
+      ],
+      "collocation": "take a train",
+      "usage": "Combinação frequente em contexto: take a train.",
+      "error": "Train também pode ser treinar. Observe o artigo.",
+      "tts": "train",
+      "pronunciation": "trêin"
+    },
+    {
+      "version": 1,
+      "id": "r-7f49154c65a4450e",
+      "level": "A1",
+      "en": "ticket",
+      "pt": "passagem",
+      "definition": "Documento para viajar ou entrar.",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "substantivo",
+      "category": "Not Today",
+      "example": "r-af330b20f1d44d8e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ticket"
+      ],
+      "collocation": "train ticket",
+      "usage": "Combinação frequente em contexto: train ticket.",
+      "error": "Ticket pode ser ingresso em outros contextos.",
+      "tts": "ticket",
+      "pronunciation": "tí-kit"
+    },
+    {
+      "version": 1,
+      "id": "r-2f9ced89e6684cfe",
+      "level": "A1",
+      "en": "driver",
+      "pt": "motorista",
+      "definition": "Pessoa que dirige.",
+      "ipa": "/ˈdraɪvər/",
+      "pos": "substantivo",
+      "category": "Not Today",
+      "example": "r-b88a773be7af44cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "driver",
+        "drive",
+        "driving"
+      ],
+      "collocation": "bus driver",
+      "usage": "Combinação frequente em contexto: bus driver.",
+      "error": "Drive é o verbo dirigir.",
+      "tts": "driver",
+      "pronunciation": "drái-ver"
+    },
+    {
+      "version": 1,
+      "id": "r-53cb0a247561414b",
+      "level": "A1",
+      "en": "today",
+      "pt": "hoje",
+      "definition": "Indica o dia atual.",
+      "ipa": "/təˈdeɪ/",
+      "pos": "advérbio",
+      "category": "Not Today",
+      "example": "r-90f3b1a99cd1472a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "today"
+      ],
+      "collocation": "not today",
+      "usage": "Combinação frequente em contexto: not today.",
+      "error": "Não use on antes de today.",
+      "tts": "today",
+      "pronunciation": "tu-dêi"
+    },
+    {
+      "version": 1,
+      "id": "r-940109dda3ea45bf",
+      "level": "A1",
+      "en": "sure",
+      "pt": "certo",
+      "definition": "Sentir certeza de algo.",
+      "ipa": "/ʃʊr/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-9cc44dd7dd0949d1",
+      "synonyms": [
+        "certain"
+      ],
+      "antonyms": [
+        "unsure"
+      ],
+      "family": [
+        "sure"
+      ],
+      "collocation": "be sure",
+      "usage": "Combinação frequente em contexto: be sure.",
+      "error": "Aqui sure indica certeza, não uma resposta a um pedido.",
+      "tts": "sure",
+      "pronunciation": "chur"
+    },
+    {
+      "version": 1,
+      "id": "r-8af026ac8247450c",
+      "level": "A1",
+      "en": "free",
+      "pt": "livre",
+      "definition": "Disponível, sem compromisso.",
+      "ipa": "/fri/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-eea747cd307a4505",
+      "synonyms": [],
+      "antonyms": [
+        "busy"
+      ],
+      "family": [
+        "free",
+        "freedom"
+      ],
+      "collocation": "free time",
+      "usage": "Combinação frequente em contexto: free time.",
+      "error": "Também pode significar gratuito. Confira o contexto.",
+      "tts": "free",
+      "pronunciation": "frii"
+    },
+    {
+      "version": 1,
+      "id": "r-a6543afa28934c3f",
+      "level": "A1",
+      "en": "empty",
+      "pt": "vazio",
+      "definition": "Sem conteúdo ou ocupante.",
+      "ipa": "/ˈɛmpti/",
+      "pos": "adjetivo",
+      "category": "Not Today",
+      "example": "r-ec5684086fcd4c63",
+      "synonyms": [],
+      "antonyms": [
+        "full"
+      ],
+      "family": [
+        "empty",
+        "emptiness"
+      ],
+      "collocation": "empty seat",
+      "usage": "Combinação frequente em contexto: empty seat.",
+      "error": "Não confunda com full, cheio.",
+      "tts": "empty",
+      "pronunciation": "émp-ti"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2eba0bd3813a446a",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-fd5ec3f215da449b",
+      "example": "r-b3b8c7c24a0d459b",
+      "front": "late",
+      "back": "atrasado",
+      "category": "Not Today",
+      "why": "Depois do horário previsto."
+    },
+    {
+      "version": 1,
+      "id": "r-ba1a1f11acc14384",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-e0eed46af5d344f3",
+      "example": "r-c4dee0daa4bf4852",
+      "front": "open",
+      "back": "aberto",
+      "category": "Not Today",
+      "why": "Em funcionamento ou sem fechar."
+    },
+    {
+      "version": 1,
+      "id": "r-cec1e65ac6214d55",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-194fc6b9cc8e4dc8",
+      "example": "r-e08b7cf98fa5472e",
+      "front": "closed",
+      "back": "fechado",
+      "category": "Not Today",
+      "why": "Sem acesso ou sem atendimento."
+    },
+    {
+      "version": 1,
+      "id": "r-3ef1798d888d4665",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-8f417bf4ae584974",
+      "example": "r-40b2d54d25c74dec",
+      "front": "train",
+      "back": "trem",
+      "category": "Not Today",
+      "why": "Transporte que circula em trilhos."
+    },
+    {
+      "version": 1,
+      "id": "r-9226581231854a4f",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-7f49154c65a4450e",
+      "example": "r-af330b20f1d44d8e",
+      "front": "ticket",
+      "back": "passagem",
+      "category": "Not Today",
+      "why": "Documento para viajar ou entrar."
+    },
+    {
+      "version": 1,
+      "id": "r-910046120e4e4176",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-2f9ced89e6684cfe",
+      "example": "r-b88a773be7af44cf",
+      "front": "driver",
+      "back": "motorista",
+      "category": "Not Today",
+      "why": "Pessoa que dirige."
+    },
+    {
+      "version": 1,
+      "id": "r-dcf0acb7d1c94aef",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-53cb0a247561414b",
+      "example": "r-90f3b1a99cd1472a",
+      "front": "today",
+      "back": "hoje",
+      "category": "Not Today",
+      "why": "Indica o dia atual."
+    },
+    {
+      "version": 1,
+      "id": "r-7253ec4876194198",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-940109dda3ea45bf",
+      "example": "r-9cc44dd7dd0949d1",
+      "front": "sure",
+      "back": "certo",
+      "category": "Not Today",
+      "why": "Sentir certeza de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-173771b83ecc4594",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-8af026ac8247450c",
+      "example": "r-eea747cd307a4505",
+      "front": "free",
+      "back": "livre",
+      "category": "Not Today",
+      "why": "Disponível, sem compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-ad59f5d80f1348a7",
+      "level": "A1",
+      "lesson": "a1-u02-negative",
+      "word": "r-a6543afa28934c3f",
+      "example": "r-ec5684086fcd4c63",
+      "front": "empty",
+      "back": "vazio",
+      "category": "Not Today",
+      "why": "Sem conteúdo ou ocupante."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-09ba1b7e1c23401b",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escolha",
+      "prompt": "Escolha a negação de I am ready.",
+      "difficulty": 1,
+      "options": [
+        "I not am ready.",
+        "I am not ready.",
+        "I no ready."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c97a9afa1a0549f1",
+        "value": "I am not ready.",
+        "variants": [],
+        "why": "Not vem depois de am."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b19a0acf6894b5c",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escolha",
+      "prompt": "Qual frase corrige a informação sobre o local?",
+      "difficulty": 1,
+      "options": [
+        "We are not in Lima. We are in Cusco.",
+        "We are in Lima today.",
+        "We are not late in Lima."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f3a98fe28cce4e4e",
+        "value": "We are not in Lima. We are in Cusco.",
+        "variants": [],
+        "why": "As duas frases falam da cidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61a363e984994003",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escolha",
+      "prompt": "Qual frase mantém o artigo da profissão?",
+      "difficulty": 1,
+      "options": [
+        "He not a driver.",
+        "He is not driver.",
+        "He is not a driver."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f614de36b4aa470d",
+        "value": "He is not a driver.",
+        "variants": [],
+        "why": "O substantivo singular pede a."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-536a9205d90544f0",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escolha",
+      "prompt": "Qual palavra nega are nesta frase? They are ___ here.",
+      "difficulty": 1,
+      "options": [
+        "no",
+        "not",
+        "don't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a12328d8e43d4d52",
+        "value": "not",
+        "variants": [],
+        "why": "Not nega o verbo be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c04d4f1e037c4562",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escolha",
+      "prompt": "Qual frase diz que a loja não está aberta?",
+      "difficulty": 1,
+      "options": [
+        "The shop is not open.",
+        "The shop is not closed.",
+        "The shop is open."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c536fb65b3034f29",
+        "value": "The shop is not open.",
+        "variants": [],
+        "why": "Not nega open."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-361cae2a569b455e",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Lacuna",
+      "prompt": "Negue com uma palavra. I am ___ hungry.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b20c2fda32d64c4e",
+        "value": "not",
+        "variants": [],
+        "why": "A posição é logo após am."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61a9c7ab58be4f94",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Lacuna",
+      "prompt": "My ticket ___ not in my bag.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-856688c991b24817",
+        "value": "is",
+        "variants": [],
+        "why": "Ticket é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-63556ff8fd24493a",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Lacuna",
+      "prompt": "We ___ not at home.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-69863650c58d4d0f",
+        "value": "are",
+        "variants": [],
+        "why": "We combina com are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19ef41d826fd4396",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Lacuna",
+      "prompt": "I ___ not a doctor.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a313ac04c97c4323",
+        "value": "am",
+        "variants": [],
+        "why": "A negação não muda a forma de be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61f4adc5693d46fe",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escrita",
+      "prompt": "Negue sem contrair. The door is closed.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be017da82d4e4b86",
+        "value": "The door is not closed.",
+        "variants": [],
+        "why": "Insira not depois de is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a4d81351cdf4beb",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escrita",
+      "prompt": "Corrija mantendo a negativa. They don't are late.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c9c21275048d4599",
+        "value": "They are not late.",
+        "variants": [
+          "They aren't late.",
+          "They're not late."
+        ],
+        "why": "Be não precisa de do na negativa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3fc87fec77e42da",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Escrita",
+      "prompt": "Reordene. today / not / is / free / Ella",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47a3feb125f44c48",
+        "value": "Ella is not free today.",
+        "variants": [
+          "Today Ella is not free."
+        ],
+        "why": "Not segue is. Today pode abrir ou fechar a frase."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e71802b1a00d42ed",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza. I am not sure.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e6e26abbd95c4f4a",
+        "value": "Não tenho certeza.",
+        "variants": [
+          "Eu não tenho certeza.",
+          "Não estou certo.",
+          "Não estou certa."
+        ],
+        "why": "Em português usamos ter certeza."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-090c2350e8104591",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza. O ônibus não está vazio.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-009317afd5674ecd",
+        "value": "The bus is not empty.",
+        "variants": [
+          "The bus isn't empty."
+        ],
+        "why": "Bus é singular e pede is."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f1a8f08eff104447",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza. Não somos estudantes.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91cf29aec09d49d3",
+        "value": "We are not students.",
+        "variants": [
+          "We aren't students.",
+          "We're not students."
+        ],
+        "why": "Students acompanha o plural we."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-58f301593157496d",
+    "en": "This is not our bus. Our bus is blue. We are not late. There is time for coffee.",
+    "pt": "Este não é nosso ônibus. Nosso ônibus é azul. Não estamos atrasados. Há tempo para um café."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b271a3b4c6c94d1c",
+    "level": "A1",
+    "title": "The wrong day",
+    "en": "My ticket is for Friday. Today is Thursday. The train is here, but my name is not on the list. I go home.",
+    "pt": "Minha passagem é para sexta-feira. Hoje é quinta-feira. O trem está aqui, mas meu nome não está na lista. Vou para casa.",
+    "question": "Para qual dia é a passagem?",
+    "answer": {
+      "version": 1,
+      "id": "r-b71ea9fccabd4b26",
+      "value": "sexta-feira",
+      "variants": [
+        "sexta",
+        "Friday"
+      ],
+      "why": "O dia indicado na passagem é posterior a hoje."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O dia indicado na passagem é posterior a hoje.",
+    "minutes": 1,
+    "vocabulary": [
+      "late",
+      "open",
+      "closed",
+      "train",
+      "ticket",
+      "driver",
+      "today",
+      "sure",
+      "free",
+      "empty"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6dd1e97688504b0a",
+    "level": "A1",
+    "en": "The library is not open today. The café is open.",
+    "pt": "A biblioteca não está aberta hoje. O café está aberto.",
+    "question": "Qual local está aberto?",
+    "answer": {
+      "version": 1,
+      "id": "r-0fe3bd40ff064400",
+      "value": "café",
+      "variants": [
+        "o café",
+        "cafe",
+        "the café"
+      ],
+      "why": "A negação vale apenas para a biblioteca."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e3680f8c82844813",
+    "level": "A1",
+    "prompt": "Corrija um engano sobre o seu horário.",
+    "en": "I am not late. I am early.",
+    "pt": "Não estou atrasado. Estou adiantado.",
+    "criteria": [
+      "Not veio após am?",
+      "Dei a informação correta?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "late",
+      "open",
+      "closed",
+      "train",
+      "ticket",
+      "driver",
+      "today",
+      "sure",
+      "free",
+      "empty"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-846cbe3b8c8443f1",
+    "level": "A1",
+    "context": "No terminal",
+    "objective": "Negar informações e corrigir um engano",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7cf37a1f2ff4456a",
+        "en": "Is this our bus?",
+        "pt": "Este é nosso ônibus?",
+        "speaker": "A",
+        "next": [
+          "r-debc84ec83104858"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-debc84ec83104858",
+        "en": "No, it is not our bus.",
+        "pt": "Não, este não é nosso ônibus.",
+        "speaker": "B",
+        "next": [
+          "r-d5faeca4f37448db"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d5faeca4f37448db",
+        "en": "Are you sure?",
+        "pt": "Tem certeza?",
+        "speaker": "A",
+        "next": [
+          "r-150f6fc5fc2b48ed"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-150f6fc5fc2b48ed",
+        "en": "Yes, our bus is green.",
+        "pt": "Sim, nosso ônibus é verde.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u02-negative-exam",
+    "level": "A1",
+    "target": "a1-u02-negative",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-099693debdc546b0",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Negue sem contrair. We are early.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0cfbe1afdc64e77",
+          "value": "We are not early.",
+          "variants": [],
+          "why": "Not segue are."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-16ec0c67e3f4477c",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o oposto de closed para uma loja?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6046052949bf42c8",
+          "value": "open",
+          "variants": [],
+          "why": "Open indica atendimento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a3fe54d569c14156",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The red gate is not open. The blue gate is open. Qual cor indica a entrada disponível?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c16ab5705cdb4485",
+          "value": "azul",
+          "variants": [
+            "blue"
+          ],
+          "why": "O portão vermelho está fechado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bccc5545f4b047db",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Corrija a ideia de que hoje é segunda. Diga que é terça.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-16597b4249db4921",
+          "value": "Today is not Monday. It is Tuesday.",
+          "variants": [],
+          "why": "Confira se a negação afeta Monday."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-328938bc861041e5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Ela não está aqui.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9757e8b231fe4d68",
+          "value": "She is not here.",
+          "variants": [
+            "She isn't here.",
+            "She's not here."
+          ],
+          "why": "Use is not antes de here."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d96ed935bf104f8a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual objeto não está na mesa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-72bc25dbff8248ca",
+          "value": "passagem",
+          "variants": [
+            "ticket",
+            "a passagem",
+            "the ticket"
+          ],
+          "why": "Not nega a localização da passagem."
+        },
+        "source": "The bag is on the table. The ticket is not on the table."
+      },
+      {
+        "version": 1,
+        "id": "r-e6ae3f6f300a4ad4",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Negue uma profissão e informe a correta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-677d1c3df21149d2",
+          "value": "I am not a doctor. I am a teacher.",
+          "variants": [],
+          "why": "Mantenha os artigos nas duas profissões."
+        }
+      }
+    ]
+  }
+}

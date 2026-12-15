@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-penpal",
+  "level": "A1",
+  "topic": "Uma troca de idiomas",
+  "objective": "Seu desafio é apresentar sua língua, explicar o que estuda e oferecer uma troca.",
+  "words": 16,
+  "questions": [
+    "O que você precisa dizer para apresentar sua língua?",
+    "Que detalhe ajuda a explicar o que estuda?",
+    "Como você pode oferecer uma troca em uma frase curta?"
+  ],
+  "vocabulary": [
+    "speak · falar",
+    "learn · aprender"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar sua língua",
+    "Explicar o que estuda",
+    "Oferecer uma troca"
+  ],
+  "starters": [
+    "I …",
+    "I …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-penpal-model",
+    "en": "I speak Portuguese. I am learning English and I need practice. Can we help each other?",
+    "pt": "Falo português. Estou aprendendo inglês e preciso praticar. Podemos nos ajudar?",
+    "intro": "Speak apresenta uma habilidade que a pessoa pode compartilhar.",
+    "development": "Am learning indica o aprendizado em curso e need aponta a dificuldade.",
+    "ending": "Each other transforma o pedido em proposta de benefício mútuo.",
+    "grammar": "Each other expressa uma ação recíproca.",
+    "rewrite": "Sugira um dia da semana para conversar."
+  }
+}

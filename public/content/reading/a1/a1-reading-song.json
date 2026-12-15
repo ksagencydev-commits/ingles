@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-song",
+  "title": "A Song for May",
+  "level": "A1",
+  "version": 1,
+  "genre": "Romance",
+  "synopsis": "Uma canção acompanha o café da manhã.",
+  "en": "Every morning May buys coffee at my café. I know her favorite song. Today I play it when she comes in. She smiles and writes her number on a napkin.",
+  "pt": "Toda manhã May compra café na minha cafeteria. Conheço a música favorita dela. Hoje a coloco para tocar quando ela entra. Ela sorri e escreve seu número em um guardanapo.",
+  "minutes": 1,
+  "vocabulary": [
+    "song=música",
+    "napkin=guardanapo"
+  ],
+  "question": "Quando a música começa?",
+  "answer": {
+    "id": "a1-reading-song-detail",
+    "version": 1,
+    "value": "Quando May entra na cafeteria.",
+    "why": "Quando May entra na cafeteria.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que sugere o número no guardanapo?",
+    "answer": {
+      "id": "a1-reading-song-infer",
+      "version": 1,
+      "value": "Ela parece querer manter contato, pois sorri e deixa o telefone.",
+      "why": "Ela parece querer manter contato, pois sorri e deixa o telefone.",
+      "variants": []
+    }
+  }
+}

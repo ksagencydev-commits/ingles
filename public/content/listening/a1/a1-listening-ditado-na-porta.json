@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-ditado-na-porta",
+  "title": "Ditado · Na porta",
+  "level": "A1",
+  "version": 1,
+  "en": "Come in, please.",
+  "pt": "Entre, por favor.",
+  "seconds": 2,
+  "difficulty": "Inicial",
+  "question": "Transcreva o convite.",
+  "answer": {
+    "id": "a1-listening-ditado-na-porta-answer",
+    "version": 1,
+    "value": "Come in, please.",
+    "variants": [],
+    "why": "Come in convida a entrar. A pausa precede please."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-clock",
+  "title": "The Slow Clock",
+  "level": "A1",
+  "version": 1,
+  "genre": "Rotina",
+  "synopsis": "Dois relógios discordam.",
+  "en": "My watch says eight. The kitchen clock says seven. I eat breakfast and wash my cup. The kitchen clock still says seven. I look for a battery.",
+  "pt": "Meu relógio de pulso marca oito. O relógio da cozinha marca sete. Tomo café da manhã e lavo minha xícara. O relógio da cozinha ainda marca sete. Procuro uma pilha.",
+  "minutes": 1,
+  "vocabulary": [
+    "watch=relógio de pulso",
+    "battery=pilha"
+  ],
+  "question": "Qual relógio marca oito?",
+  "answer": {
+    "id": "a1-reading-clock-detail",
+    "version": 1,
+    "value": "O de pulso, identificado por watch.",
+    "why": "O de pulso, identificado por watch.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que buscar uma pilha?",
+    "answer": {
+      "id": "a1-reading-clock-infer",
+      "version": 1,
+      "value": "O relógio da cozinha parece parado",
+      "why": "A hora não mudou após o café.",
+      "variants": []
+    }
+  }
+}

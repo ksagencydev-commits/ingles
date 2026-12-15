@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-repeticao-letras-vizinhas",
+  "title": "Repetição · Letras vizinhas",
+  "level": "A1",
+  "version": 1,
+  "en": "B for ball. P for park.",
+  "pt": "B de bola. P de parque.",
+  "prompt": "Dê duas pistas de soletração. Solte um pouco mais de ar no p.",
+  "seconds": 10,
+  "vocabulary": [
+    "ball = bola",
+    "park = parque"
+  ],
+  "criteria": [
+    "Associei cada letra ao exemplo certo?",
+    "Diferenciei B de P?"
+  ]
+}

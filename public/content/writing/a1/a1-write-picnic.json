@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-picnic",
+  "level": "A1",
+  "topic": "Mudança de encontro",
+  "objective": "Seu desafio é cancelar o piquenique, indicar uma alternativa e confirmar o horário.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para cancelar o piquenique?",
+    "Que detalhe ajuda a indicar uma alternativa?",
+    "Como você pode confirmar o horário em uma frase curta?"
+  ],
+  "vocabulary": [
+    "windy · ventando",
+    "café · cafeteria"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Cancelar o piquenique",
+    "Indicar uma alternativa",
+    "Confirmar o horário"
+  ],
+  "starters": [
+    "It …",
+    "Let's …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-picnic-model",
+    "en": "It is windy, so the picnic is off. Let's meet at the café instead. Is three o'clock OK?",
+    "pt": "Está ventando, então o piquenique foi cancelado. Vamos nos encontrar na cafeteria em vez disso. Três horas está bom?",
+    "intro": "So anuncia o cancelamento como efeito do vento.",
+    "development": "Let's envolve o grupo na proposta de mudança.",
+    "ending": "A pergunta deixa o novo horário aberto à confirmação.",
+    "grammar": "Let's seguido de meet apresenta uma proposta ao grupo.",
+    "rewrite": "Ofereça duas opções de horário."
+  }
+}

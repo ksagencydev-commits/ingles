@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-robot",
+  "level": "A1",
+  "topic": "Meu robô doméstico",
+  "objective": "Seu desafio é dar um nome ao robô, descrever duas tarefas e avaliar sua ajuda.",
+  "words": 17,
+  "questions": [
+    "O que você precisa dizer para dar um nome ao robô?",
+    "Que detalhe ajuda a descrever duas tarefas?",
+    "Como você pode avaliar sua ajuda em uma frase curta?"
+  ],
+  "vocabulary": [
+    "robot · robô",
+    "cleans · limpa"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Dar um nome ao robô",
+    "Descrever duas tarefas",
+    "Avaliar sua ajuda"
+  ],
+  "starters": [
+    "My …",
+    "It …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-robot-model",
+    "en": "My robot is called Dot. It cleans the floor and feeds the cat. It saves me time.",
+    "pt": "Meu robô se chama Dot. Ele limpa o chão e alimenta o gato. Ele me poupa tempo.",
+    "intro": "Called Dot apresenta o robô pelo nome.",
+    "development": "Os verbos cleans e feeds mostram utilidade em duas tarefas concretas.",
+    "ending": "Saves me time resume a vantagem para o autor.",
+    "grammar": "Cleans e feeds concordam com it.",
+    "rewrite": "Acrescente uma tarefa que o robô não realiza."
+  }
+}

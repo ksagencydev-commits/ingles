@@ -1,0 +1,1113 @@
+{
+  "version": 1,
+  "id": "a1-u01-essentials",
+  "level": "A1",
+  "unit": "a1-u01",
+  "title": "Can You Help Me?",
+  "pt": "Expressões essenciais",
+  "objectives": [
+    "Pedir ajuda, esclarecer dúvidas e agradecer com cortesia"
+  ],
+  "requires": [
+    "a1-u01-greetings"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-acc05e26124f4023",
+      "title": "Para que serve",
+      "body": "Ao chamar alguém que ainda não está olhando para você, comece com Excuse me. Use a mesma expressão para pedir passagem. Se já esbarrou na pessoa ou cometeu um erro, Sorry reconhece o incômodo. Em português, com licença e desculpe às vezes se misturam. Em inglês, pense se está pedindo atenção ou reparando algo que aconteceu."
+    },
+    {
+      "version": 1,
+      "id": "r-2a2afb17c32948b1",
+      "title": "Como usar",
+      "body": "Para pedir uma ação, combine Can you com o verbo sem to. Can you help me, please? pede ajuda. Could you help me? suaviza o pedido e funciona bem com desconhecidos. Nesses pedidos, could não indica necessariamente passado. Para pedir algo para você, use Can I have ...? seguido do objeto. Please pode vir no fim ou antes do verbo principal em Can you please repeat that?"
+    },
+    {
+      "version": 1,
+      "id": "r-bd7a18f93274448a",
+      "title": "Compare e pratique",
+      "body": "Se perdeu parte da fala, diga Sorry, can you say that again? Se ouviu tudo, mas não conhece uma palavra, pergunte What does it mean? A primeira pergunta pede repetição. A segunda pede sentido. Para agradecer, use Thank you ou Thanks. Se alguém agradecer a você, responda You're welcome. Se a pessoa apenas pediu ajuda, Sure (Claro) é uma resposta mais apropriada."
+    }
+  ],
+  "table": [
+    [
+      "Chamar",
+      "Excuse me."
+    ],
+    [
+      "Reparar",
+      "I'm sorry."
+    ],
+    [
+      "Pedir",
+      "Could you + verbo ...?"
+    ],
+    [
+      "Agradecer",
+      "Thank you."
+    ]
+  ],
+  "summary": "Escolha a expressão pela ação que deseja realizar e indique o que precisa.",
+  "mistakes": [
+    "Evite Can you to help. O verbo vem sem to.",
+    "Please não é a resposta usual a Thank you. Use You're welcome."
+  ],
+  "expressions": [
+    "Excuse me.",
+    "What does it mean?",
+    "You're welcome."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-7a4c42f8e8984563",
+      "en": "Water, please.",
+      "pt": "Água, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-3fb947c08d77455e",
+      "en": "Can you help me?",
+      "pt": "Pode me ajudar?"
+    },
+    {
+      "version": 1,
+      "id": "r-47f907c204a241a6",
+      "en": "I'm sorry I'm late.",
+      "pt": "Desculpe pelo atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-ed211c16118f43ec",
+      "en": "Excuse me, is this your seat?",
+      "pt": "Com licença, este lugar é seu?"
+    },
+    {
+      "version": 1,
+      "id": "r-22ca963ebdae47d1",
+      "en": "Please repeat the question.",
+      "pt": "Por favor, repita a pergunta."
+    },
+    {
+      "version": 1,
+      "id": "r-063c4a969d944b31",
+      "en": "I don't understand.",
+      "pt": "Não entendo."
+    },
+    {
+      "version": 1,
+      "id": "r-586c73cdecab4e8e",
+      "en": "What does this mean?",
+      "pt": "O que isto significa?"
+    },
+    {
+      "version": 1,
+      "id": "r-09d5b9e8a6f14cf3",
+      "en": "Sure, I can help.",
+      "pt": "Claro, posso ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-c27cc549a5074b18",
+      "en": "Can I have some water?",
+      "pt": "Posso tomar um pouco de água?"
+    },
+    {
+      "version": 1,
+      "id": "r-33eea93512454bb8",
+      "en": "I have a question.",
+      "pt": "Tenho uma pergunta."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c86eea9aca2f4700",
+      "level": "A1",
+      "en": "please",
+      "pt": "por favor",
+      "definition": "Suaviza pedidos ou aceita ofertas.",
+      "ipa": "/pliz/",
+      "pos": "advérbio",
+      "category": "Can You Help Me?",
+      "example": "r-7a4c42f8e8984563",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "please"
+      ],
+      "collocation": "yes, please",
+      "usage": "Combinação frequente em contexto: yes, please.",
+      "error": "Não use como resposta a um agradecimento.",
+      "tts": "please",
+      "pronunciation": "plíz"
+    },
+    {
+      "version": 1,
+      "id": "r-4b49a08c0ac34e85",
+      "level": "A1",
+      "en": "help",
+      "pt": "ajudar",
+      "definition": "Dar assistência a alguém.",
+      "ipa": "/hɛlp/",
+      "pos": "verbo",
+      "category": "Can You Help Me?",
+      "example": "r-3fb947c08d77455e",
+      "synonyms": [
+        "assist"
+      ],
+      "antonyms": [],
+      "family": [
+        "help",
+        "helpful",
+        "helper"
+      ],
+      "collocation": "help me",
+      "usage": "Combinação frequente em contexto: help me.",
+      "error": "Use me e não I como objeto.",
+      "tts": "help",
+      "pronunciation": "hélp"
+    },
+    {
+      "version": 1,
+      "id": "r-07c279c7300442a3",
+      "level": "A1",
+      "en": "sorry",
+      "pt": "desculpe",
+      "definition": "Expressa pesar ou reconhece um problema.",
+      "ipa": "/ˈsɑri/",
+      "pos": "adjetivo",
+      "category": "Can You Help Me?",
+      "example": "r-47f907c204a241a6",
+      "synonyms": [
+        "apologetic"
+      ],
+      "antonyms": [],
+      "family": [
+        "sorry"
+      ],
+      "collocation": "I'm sorry",
+      "usage": "Combinação frequente em contexto: I'm sorry.",
+      "error": "Não use I sorry sem am.",
+      "tts": "sorry",
+      "pronunciation": "só-ri"
+    },
+    {
+      "version": 1,
+      "id": "r-2fa27e3347a5433a",
+      "level": "A1",
+      "en": "excuse me",
+      "pt": "com licença",
+      "definition": "Chama a atenção com educação.",
+      "ipa": "/ɪkˈskjuz mi/",
+      "pos": "expressão",
+      "category": "Can You Help Me?",
+      "example": "r-ed211c16118f43ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "excuse me"
+      ],
+      "collocation": "excuse me, please",
+      "usage": "Combinação frequente em contexto: excuse me, please.",
+      "error": "O s de excuse tem som de z aqui.",
+      "tts": "excuse me",
+      "pronunciation": "eks-kiúz-mi"
+    },
+    {
+      "version": 1,
+      "id": "r-8af9168b9759432e",
+      "level": "A1",
+      "en": "repeat",
+      "pt": "repetir",
+      "definition": "Dizer a mesma coisa outra vez.",
+      "ipa": "/rɪˈpit/",
+      "pos": "verbo",
+      "category": "Can You Help Me?",
+      "example": "r-22ca963ebdae47d1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "repeat",
+        "repetition"
+      ],
+      "collocation": "repeat a question",
+      "usage": "Combinação frequente em contexto: repeat a question.",
+      "error": "Evite repetir a ideia com repeat again.",
+      "tts": "repeat",
+      "pronunciation": "ri-pít"
+    },
+    {
+      "version": 1,
+      "id": "r-92184523095c4daa",
+      "level": "A1",
+      "en": "understand",
+      "pt": "entender",
+      "definition": "Compreender o sentido.",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "verbo",
+      "category": "Can You Help Me?",
+      "example": "r-063c4a969d944b31",
+      "synonyms": [
+        "follow"
+      ],
+      "antonyms": [],
+      "family": [
+        "understand",
+        "understanding"
+      ],
+      "collocation": "understand a word",
+      "usage": "Combinação frequente em contexto: understand a word.",
+      "error": "Não use I am understand.",
+      "tts": "understand",
+      "pronunciation": "ân-der-sténd"
+    },
+    {
+      "version": 1,
+      "id": "r-f4abf3eb4948412f",
+      "level": "A1",
+      "en": "mean",
+      "pt": "significar",
+      "definition": "Indica o sentido de algo.",
+      "ipa": "/min/",
+      "pos": "verbo",
+      "category": "Can You Help Me?",
+      "example": "r-586c73cdecab4e8e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mean",
+        "meaning"
+      ],
+      "collocation": "what does it mean",
+      "usage": "Combinação frequente em contexto: what does it mean.",
+      "error": "Depois de does, não acrescente s a mean.",
+      "tts": "mean",
+      "pronunciation": "mín"
+    },
+    {
+      "version": 1,
+      "id": "r-1f0cfd923d5b4da3",
+      "level": "A1",
+      "en": "sure",
+      "pt": "claro",
+      "definition": "Em resposta a pedidos, sinaliza concordância.",
+      "ipa": "/ʃʊr/",
+      "pos": "adjetivo",
+      "category": "Can You Help Me?",
+      "example": "r-09d5b9e8a6f14cf3",
+      "synonyms": [
+        "of course"
+      ],
+      "antonyms": [],
+      "family": [
+        "sure"
+      ],
+      "collocation": "sure thing",
+      "usage": "Combinação frequente em contexto: sure thing.",
+      "error": "Não confunda com sorry, que expressa pesar.",
+      "tts": "sure",
+      "pronunciation": "chur"
+    },
+    {
+      "version": 1,
+      "id": "r-4da82fa31d7c4c1f",
+      "level": "A1",
+      "en": "water",
+      "pt": "água",
+      "definition": "Líquido pedido em copos ou garrafas.",
+      "ipa": "/ˈwɔtər/",
+      "pos": "substantivo",
+      "category": "Can You Help Me?",
+      "example": "r-c27cc549a5074b18",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "water"
+      ],
+      "collocation": "a glass of water",
+      "usage": "Combinação frequente em contexto: a glass of water.",
+      "error": "Para pedir um copo, diga a glass of water.",
+      "tts": "water",
+      "pronunciation": "uó-ter"
+    },
+    {
+      "version": 1,
+      "id": "r-3d71d44e730c40fa",
+      "level": "A1",
+      "en": "question",
+      "pt": "pergunta",
+      "definition": "Pedido de informação.",
+      "ipa": "/ˈkwɛstʃən/",
+      "pos": "substantivo",
+      "category": "Can You Help Me?",
+      "example": "r-33eea93512454bb8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "question",
+        "questioning"
+      ],
+      "collocation": "ask a question",
+      "usage": "Combinação frequente em contexto: ask a question.",
+      "error": "Em inglês, use ask em vez de make a question.",
+      "tts": "question",
+      "pronunciation": "kués-tchan"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0318ca4b83ac4858",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-c86eea9aca2f4700",
+      "example": "r-7a4c42f8e8984563",
+      "front": "please",
+      "back": "por favor",
+      "category": "Can You Help Me?",
+      "why": "Suaviza pedidos ou aceita ofertas."
+    },
+    {
+      "version": 1,
+      "id": "r-776450fec5054def",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-4b49a08c0ac34e85",
+      "example": "r-3fb947c08d77455e",
+      "front": "help",
+      "back": "ajudar",
+      "category": "Can You Help Me?",
+      "why": "Dar assistência a alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-9681884404ef4b23",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-07c279c7300442a3",
+      "example": "r-47f907c204a241a6",
+      "front": "sorry",
+      "back": "desculpe",
+      "category": "Can You Help Me?",
+      "why": "Expressa pesar ou reconhece um problema."
+    },
+    {
+      "version": 1,
+      "id": "r-dd79306577834962",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-2fa27e3347a5433a",
+      "example": "r-ed211c16118f43ec",
+      "front": "excuse me",
+      "back": "com licença",
+      "category": "Can You Help Me?",
+      "why": "Chama a atenção com educação."
+    },
+    {
+      "version": 1,
+      "id": "r-fddbfa049ea54e39",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-8af9168b9759432e",
+      "example": "r-22ca963ebdae47d1",
+      "front": "repeat",
+      "back": "repetir",
+      "category": "Can You Help Me?",
+      "why": "Dizer a mesma coisa outra vez."
+    },
+    {
+      "version": 1,
+      "id": "r-9b6bd8ed17774d08",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-92184523095c4daa",
+      "example": "r-063c4a969d944b31",
+      "front": "understand",
+      "back": "entender",
+      "category": "Can You Help Me?",
+      "why": "Compreender o sentido."
+    },
+    {
+      "version": 1,
+      "id": "r-6ca6f29fa2f24243",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-f4abf3eb4948412f",
+      "example": "r-586c73cdecab4e8e",
+      "front": "mean",
+      "back": "significar",
+      "category": "Can You Help Me?",
+      "why": "Indica o sentido de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-076509032db84216",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-1f0cfd923d5b4da3",
+      "example": "r-09d5b9e8a6f14cf3",
+      "front": "sure",
+      "back": "claro",
+      "category": "Can You Help Me?",
+      "why": "Em resposta a pedidos, sinaliza concordância."
+    },
+    {
+      "version": 1,
+      "id": "r-48a16c4e4ff84086",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-4da82fa31d7c4c1f",
+      "example": "r-c27cc549a5074b18",
+      "front": "water",
+      "back": "água",
+      "category": "Can You Help Me?",
+      "why": "Líquido pedido em copos ou garrafas."
+    },
+    {
+      "version": 1,
+      "id": "r-c83060f10a724cc5",
+      "level": "A1",
+      "lesson": "a1-u01-essentials",
+      "word": "r-3d71d44e730c40fa",
+      "example": "r-33eea93512454bb8",
+      "front": "question",
+      "back": "pergunta",
+      "category": "Can You Help Me?",
+      "why": "Pedido de informação."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-82936b3674854d2d",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escolha",
+      "prompt": "Você precisa passar entre duas pessoas. O que diz?",
+      "difficulty": 1,
+      "options": [
+        "Thank you.",
+        "Excuse me.",
+        "You're welcome."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-86f9e2d71bd84a7b",
+        "value": "Excuse me.",
+        "variants": [],
+        "why": "É um pedido de passagem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "essentials",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-761e8ff7be7b47b9",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escolha",
+      "prompt": "Alguém agradece sua ajuda. Como responder?",
+      "difficulty": 1,
+      "options": [
+        "Yes, please.",
+        "Thank you.",
+        "You're welcome."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-93ed13a095c648ed",
+        "value": "You're welcome.",
+        "variants": [],
+        "why": "Reconhece o agradecimento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "essentials",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e82fe262d28416a",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escolha",
+      "prompt": "Que pedido preserva o verbo na forma básica?",
+      "difficulty": 1,
+      "options": [
+        "Could you wait?",
+        "Could you to wait?",
+        "Could you waiting?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cca0dd30eb6d492b",
+        "value": "Could you wait?",
+        "variants": [],
+        "why": "Depois de could you, use wait sem to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "essentials",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aa4f26f8982d4bf4",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escolha",
+      "prompt": "Você ouviu a palavra e quer saber o significado. O que pergunta?",
+      "difficulty": 1,
+      "options": [
+        "How do you spell it?",
+        "What does it mean?",
+        "Can you say it again?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1e1d8de31e834804",
+        "value": "What does it mean?",
+        "variants": [],
+        "why": "Mean pede sentido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "essentials",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-929caf7adeab44a3",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escolha",
+      "prompt": "Você derrubou o lápis de outra pessoa. Qual expressão reconhece o erro?",
+      "difficulty": 1,
+      "options": [
+        "I'm sorry.",
+        "Sure.",
+        "Please."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b42876cd78944bd4",
+        "value": "I'm sorry.",
+        "variants": [],
+        "why": "Sorry indica arrependimento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "essentials",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-85bd45207ea64c1a",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Lacuna",
+      "prompt": "Complete com ajudar. Can you ___ us?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4117f5782d094c31",
+        "value": "help",
+        "variants": [],
+        "why": "Us indica quem recebe ajuda."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "essentials",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-885c2d5bad094021",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Lacuna",
+      "prompt": "Complete com favor. A cup of tea, ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4481cd8035f94662",
+        "value": "please",
+        "variants": [],
+        "why": "Please suaviza o pedido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "essentials",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fecb13bc4f3948cc",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Lacuna",
+      "prompt": "Complete com o verbo auxiliar. What ___ this mean?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-248c317aa5b44bf3",
+        "value": "does",
+        "variants": [],
+        "why": "This pede does no presente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "essentials",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ca2cc383126425b",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Lacuna",
+      "prompt": "Complete a resposta a Thanks. You're ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3391fc22d17d47db",
+        "value": "welcome",
+        "variants": [],
+        "why": "A expressão inteira equivale a de nada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "essentials",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-252edd6c8cbe4f8e",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escrita",
+      "prompt": "Reordene. you / could / repeat / that",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f539200ddcd4a2f",
+        "value": "Could you repeat that?",
+        "variants": [],
+        "why": "Could inicia a pergunta e repeat vem após you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "essentials",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-afd983ccbc4b4502",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escrita",
+      "prompt": "Corrija retirando uma palavra. Can you to help me?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d58c47718bad444c",
+        "value": "Can you help me?",
+        "variants": [],
+        "why": "O modal dispensa to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "essentials",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29059fd89c284a1d",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Escrita",
+      "prompt": "Escreva a negativa de I understand usando don't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d7051513be494854",
+        "value": "I don't understand.",
+        "variants": [],
+        "why": "Don't antecede understand."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "essentials",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c806655c18ec4318",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Tradução",
+      "prompt": "Traduza. I have a question.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c28aa3b80a3a46b6",
+        "value": "Tenho uma pergunta.",
+        "variants": [
+          "Eu tenho uma pergunta.",
+          "Tenho uma dúvida."
+        ],
+        "why": "Question expressa um pedido de informação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "essentials",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-845dfab9349a43dc",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Tradução",
+      "prompt": "Traduza usando Excuse. Com licença, posso entrar?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c3835523aa254eba",
+        "value": "Excuse me, can I come in?",
+        "variants": [
+          "Excuse me, may I come in?"
+        ],
+        "why": "Can I pede permissão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "essentials",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-84d8cff6d74b4285",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-essentials",
+      "kind": "Tradução",
+      "prompt": "Traduza. Could you speak slowly, please?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0a1fbe72d0a74db9",
+        "value": "Você poderia falar devagar, por favor?",
+        "variants": [
+          "Poderia falar devagar, por favor?",
+          "Você poderia falar lentamente, por favor?"
+        ],
+        "why": "Could you torna o pedido mais cortês."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "essentials",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b7a273d60437431f",
+    "en": "Excuse me. I don't understand this word. Can you help me? Thank you!",
+    "pt": "Com licença. Não entendo esta palavra. Pode me ajudar? Obrigado!"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-54d6c293bab04da9",
+    "level": "A1",
+    "title": "A quiet class",
+    "en": "The teacher asks a question. I hear the first word. A bus goes by. I can't hear the rest. I ask the teacher to repeat it.",
+    "pt": "A professora faz uma pergunta. Ouço a primeira palavra. Um ônibus passa. Não ouço o resto. Peço à professora que repita.",
+    "question": "Qual veículo passou?",
+    "answer": {
+      "version": 1,
+      "id": "r-c49c460f6c754102",
+      "value": "ônibus",
+      "variants": [
+        "um ônibus",
+        "a bus",
+        "bus"
+      ],
+      "why": "O barulho ocorre quando o ônibus passa."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O barulho ocorre quando o ônibus passa.",
+    "minutes": 1,
+    "vocabulary": [
+      "please",
+      "help",
+      "sorry",
+      "excuse me",
+      "repeat",
+      "understand",
+      "mean",
+      "sure",
+      "water",
+      "question"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a49bbef3add94fe6",
+    "level": "A1",
+    "en": "Excuse me, could I have a glass of water, please?",
+    "pt": "Com licença, eu poderia tomar um copo de água, por favor?",
+    "question": "Qual bebida foi pedida?",
+    "answer": {
+      "version": 1,
+      "id": "r-6e6e4b8b0c404ff2",
+      "value": "água",
+      "variants": [
+        "water"
+      ],
+      "why": "Water é a bebida. Glass indica o recipiente."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-dd3d1b4d8c604170",
+    "level": "A1",
+    "prompt": "Você não ouviu uma pergunta. Peça que a repitam.",
+    "en": "Sorry, can you repeat the question?",
+    "pt": "Desculpe, pode repetir a pergunta?",
+    "criteria": [
+      "Expliquei o que repetir?",
+      "Usei o verbo sem to?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "please",
+      "help",
+      "sorry",
+      "excuse me",
+      "repeat",
+      "understand",
+      "mean",
+      "sure",
+      "water",
+      "question"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-16069c2fcc904376",
+    "level": "A1",
+    "context": "Na estação",
+    "objective": "Pedir ajuda, esclarecer dúvidas e agradecer com cortesia",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-80ed78b904bd4b6b",
+        "en": "Excuse me. Can you help me?",
+        "pt": "Com licença. Pode me ajudar?",
+        "speaker": "A",
+        "next": [
+          "r-62b3994dc4414ba3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-62b3994dc4414ba3",
+        "en": "Sure. What's wrong?",
+        "pt": "Claro. Qual é o problema?",
+        "speaker": "B",
+        "next": [
+          "r-940c21c6a6fc4afb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-940c21c6a6fc4afb",
+        "en": "I can't read this sign.",
+        "pt": "Não consigo ler esta placa.",
+        "speaker": "A",
+        "next": [
+          "r-7191276618d94611"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7191276618d94611",
+        "en": "It says Exit.",
+        "pt": "Está escrito Saída.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u01-essentials-exam",
+    "level": "A1",
+    "target": "a1-u01-essentials",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b487d04f5d2b42e7",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o pronome adequado. Can you help ___? (a mim)",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-823ff85cecbd4c89",
+          "value": "me",
+          "variants": [],
+          "why": "Me recebe a ação de help."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-47df7651d9c54658",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo em inglês significa entender?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3ddb3fd6c79c44f6",
+          "value": "understand",
+          "variants": [],
+          "why": "Understand indica compreensão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c9e7b472ef39447c",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I know the word. I can't hear you. A pessoa precisa de significado ou repetição?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb2ee07830814323",
+          "value": "repetição",
+          "variants": [
+            "repetir"
+          ],
+          "why": "Ela conhece a palavra e não ouviu a fala."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c05af5543bdb4986",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça um chá com educação.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9388ce4c380a4faa",
+          "value": "Can I have some tea, please?",
+          "variants": [],
+          "why": "Confira se nomeou a bebida e usou uma forma cortês."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3ef6c3c8846c41c1",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. De nada.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9c8b65d2201246e6",
+          "value": "You're welcome.",
+          "variants": [
+            "You are welcome."
+          ],
+          "why": "A forma completa também é válida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-541fd2bce454410d",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que ação a pessoa pede em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-39c759bb4e734c4b",
+          "value": "write",
+          "variants": [
+            "write it down",
+            "escrever",
+            "anotar"
+          ],
+          "why": "Write down indica registro por escrito."
+        },
+        "source": "Sorry, could you write it down?"
+      },
+      {
+        "version": 1,
+        "id": "r-079bb3424fbd40e4",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça ajuda a uma pessoa desconhecida e agradeça.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0cc2699179054418",
+          "value": "Excuse me. Could you help me? Thank you.",
+          "variants": [],
+          "why": "Chame a atenção antes do pedido e agradeça no fim."
+        }
+      }
+    ]
+  }
+}

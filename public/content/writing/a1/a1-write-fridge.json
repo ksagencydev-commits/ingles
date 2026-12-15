@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-fridge",
+  "level": "A1",
+  "topic": "Aviso na geladeira",
+  "objective": "Seu desafio é nomear uma sobra, explicar como servir e reservar uma parte.",
+  "words": 18,
+  "questions": [
+    "O que você precisa dizer para nomear uma sobra?",
+    "Que detalhe ajuda a explicar como servir?",
+    "Como você pode reservar uma parte em uma frase curta?"
+  ],
+  "vocabulary": [
+    "soup · sopa",
+    "bowl · tigela"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Nomear uma sobra",
+    "Explicar como servir",
+    "Reservar uma parte"
+  ],
+  "starters": [
+    "There …",
+    "Heat …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-fridge-model",
+    "en": "There is soup in the fridge. Heat it, then add some salt. Please save a bowl for Dad.",
+    "pt": "Há sopa na geladeira. Esquente e depois acrescente um pouco de sal. Por favor, guarde uma tigela para o papai.",
+    "intro": "There is anuncia que há comida disponível e informa onde encontrá-la.",
+    "development": "Then coloca o sal depois do aquecimento.",
+    "ending": "For Dad identifica para quem guardar a porção.",
+    "grammar": "Some acompanha uma quantidade indefinida de sal.",
+    "rewrite": "Substitua a sopa por arroz."
+  }
+}

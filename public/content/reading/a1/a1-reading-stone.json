@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-stone",
+  "title": "A Stone in My Pocket",
+  "level": "A1",
+  "version": 1,
+  "genre": "Drama",
+  "synopsis": "Uma viagem começa.",
+  "en": "On my last day in town, my best friend gives me a small stone. It has our names on it. On the bus to my new home, I hold it all the way.",
+  "pt": "No meu último dia na cidade, meu melhor amigo me dá uma pedrinha. Nela estão nossos nomes. No ônibus para minha casa nova, seguro a pedra durante todo o caminho.",
+  "minutes": 1,
+  "vocabulary": [
+    "stone=pedra",
+    "hold=segurar"
+  ],
+  "question": "O que está escrito na pedra?",
+  "answer": {
+    "id": "a1-reading-stone-detail",
+    "version": 1,
+    "value": "Os nomes dos dois amigos.",
+    "why": "Os nomes dos dois amigos.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Que sentimento o gesto sugere?",
+    "answer": {
+      "id": "a1-reading-stone-infer",
+      "version": 1,
+      "value": "Saudade ou carinho",
+      "why": "A pessoa segura a lembrança durante a viagem.",
+      "variants": []
+    }
+  }
+}

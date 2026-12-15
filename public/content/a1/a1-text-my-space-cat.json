@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-my-space-cat",
+  "version": 1,
+  "level": "A1",
+  "name": "My Space Cat",
+  "theme": "Ficção científica",
+  "size": "Muito curto",
+  "counts": [
+    11,
+    11
+  ],
+  "title": "My Space Cat",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 11,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-my-space-cat-opening",
+        "en": "My cat lives on a spaceship.",
+        "pt": "Minha gata mora numa nave espacial.",
+        "alternatives": [
+          "Minha gata vive em uma nave espacial."
+        ],
+        "english": [
+          "My cat lives aboard a spaceship."
+        ],
+        "synonyms": [
+          [
+            "spaceship",
+            "nave espacial"
+          ]
+        ],
+        "required": [
+          "spaceship"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "On indica estar a bordo."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-my-space-cat-ending",
+        "en": "She sleeps near the moon.",
+        "pt": "Ela dorme perto da Lua.",
+        "alternatives": [
+          "Ela dorme próximo da Lua."
+        ],
+        "english": [
+          "She sleeps close to the moon."
+        ],
+        "synonyms": [
+          [
+            "moon",
+            "Lua"
+          ]
+        ],
+        "required": [
+          "moon"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "She retoma a gata."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "spaceship · nave espacial",
+    "moon · Lua"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-my-space-cat-question",
+      "version": 1,
+      "prompt": "Onde vive o gato?",
+      "value": "Em uma nave espacial.",
+      "variants": [],
+      "why": "Minha gata mora numa nave espacial. Ela dorme perto da Lua."
+    }
+  ]
+}

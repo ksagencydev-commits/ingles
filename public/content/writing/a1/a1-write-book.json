@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-book",
+  "level": "A1",
+  "topic": "Uma leitura para recomendar",
+  "objective": "Seu desafio é identificar um livro inventado, resumir a história e recomendar a leitura.",
+  "words": 22,
+  "questions": [
+    "O que você precisa dizer para identificar um livro inventado?",
+    "Que detalhe ajuda a resumir a história?",
+    "Como você pode recomendar a leitura em uma frase curta?"
+  ],
+  "vocabulary": [
+    "book · livro",
+    "story · história"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Identificar um livro inventado",
+    "Resumir a história",
+    "Recomendar a leitura"
+  ],
+  "starters": [
+    "My …",
+    "It …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-book-model",
+    "en": "My new book is called Blue Island. It is about a girl and her boat. Read it because the story is fun!",
+    "pt": "Meu livro novo se chama Ilha Azul. É sobre uma menina e seu barco. Leia porque a história é divertida!",
+    "intro": "O título Blue Island identifica a obra que será recomendada.",
+    "development": "About introduz a personagem e um objeto sem contar o final.",
+    "ending": "Because explica por que o leitor pode gostar da obra.",
+    "grammar": "About introduz o assunto e because explica o conselho.",
+    "rewrite": "Diga para quem o livro é indicado."
+  }
+}

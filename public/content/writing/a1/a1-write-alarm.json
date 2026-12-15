@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-alarm",
+  "level": "A1",
+  "topic": "Um despertador atrasado",
+  "objective": "Seu desafio é dizer a hora atual, explicar a pressa e indicar a saída.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para dizer a hora atual?",
+    "Que detalhe ajuda a explicar a pressa?",
+    "Como você pode indicar a saída em uma frase curta?"
+  ],
+  "vocabulary": [
+    "late · atrasado",
+    "bus · ônibus"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Dizer a hora atual",
+    "Explicar a pressa",
+    "Indicar a saída"
+  ],
+  "starters": [
+    "It …",
+    "My …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-alarm-model",
+    "en": "It is seven forty. My bus leaves at eight, so I eat fast. I leave home at seven fifty.",
+    "pt": "São sete e quarenta. Meu ônibus sai às oito, então como rápido. Saio de casa às sete e cinquenta.",
+    "intro": "Seven forty inicia uma contagem de tempo até a saída do ônibus.",
+    "development": "So relaciona o horário apertado à pressa para comer.",
+    "ending": "Seven fifty permite calcular o tempo que ainda resta.",
+    "grammar": "At introduz o horário de saída. Leaves acompanha bus no singular.",
+    "rewrite": "Dê mais tempo para o café da manhã."
+  }
+}

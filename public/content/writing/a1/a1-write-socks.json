@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-socks",
+  "level": "A1",
+  "topic": "Meias trocadas",
+  "objective": "Seu desafio é contar o problema, comparar duas meias e pedir ajuda.",
+  "words": 19,
+  "questions": [
+    "O que você precisa dizer para contar o problema?",
+    "Que detalhe ajuda a comparar duas meias?",
+    "Como você pode pedir ajuda em uma frase curta?"
+  ],
+  "vocabulary": [
+    "sock · meia",
+    "other · outra"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Contar o problema",
+    "Comparar duas meias",
+    "Pedir ajuda"
+  ],
+  "starters": [
+    "My …",
+    "One …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-socks-model",
+    "en": "My socks do not match. One is green, but the other is yellow. Can you find my green sock?",
+    "pt": "Minhas meias não combinam. Uma é verde, mas a outra é amarela. Pode achar minha meia verde?",
+    "intro": "Do not match anuncia o problema antes de explicar as cores.",
+    "development": "One e the other isolam cada meia do par.",
+    "ending": "Green sock identifica a peça exata que falta.",
+    "grammar": "One e the other distinguem duas peças sem repetir sock.",
+    "rewrite": "Descreva duas luvas de cores diferentes."
+  }
+}

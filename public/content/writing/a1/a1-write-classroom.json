@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-classroom",
+  "level": "A1",
+  "topic": "Mapa da sala",
+  "objective": "Seu desafio é situar a janela, localizar dois móveis e indicar seu lugar.",
+  "words": 20,
+  "questions": [
+    "O que você precisa dizer para situar a janela?",
+    "Que detalhe ajuda a localizar dois móveis?",
+    "Como você pode indicar seu lugar em uma frase curta?"
+  ],
+  "vocabulary": [
+    "wall · parede",
+    "chair · cadeira"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Situar a janela",
+    "Localizar dois móveis",
+    "Indicar seu lugar"
+  ],
+  "starters": [
+    "The …",
+    "A …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-classroom-model",
+    "en": "The window is on the back wall. A desk and a chair are near it. I sit by the door.",
+    "pt": "A janela fica na parede dos fundos. Uma mesa e uma cadeira ficam perto dela. Eu me sento junto à porta.",
+    "intro": "Back wall estabelece o primeiro ponto de referência da sala.",
+    "development": "Near it usa a janela para situar dois móveis.",
+    "ending": "By the door coloca o narrador no mapa da sala.",
+    "grammar": "Dois móveis ligados por and pedem are.",
+    "rewrite": "Descreva a sala vista do lado oposto."
+  }
+}

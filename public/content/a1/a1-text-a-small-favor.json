@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-a-small-favor",
+  "version": 1,
+  "level": "A1",
+  "name": "A Small Favor",
+  "theme": "Rotina",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    9
+  ],
+  "title": "A Small Favor",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-small-favor-opening",
+        "en": "Can I use your pen?",
+        "pt": "Posso usar sua caneta?",
+        "alternatives": [
+          "Posso usar a sua caneta?"
+        ],
+        "english": [
+          "May I use your pen?"
+        ],
+        "synonyms": [
+          [
+            "pen",
+            "caneta"
+          ]
+        ],
+        "required": [
+          "pen"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Can I pede permissão."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-small-favor-ending",
+        "en": "My pen is at home.",
+        "pt": "Minha caneta está em casa.",
+        "alternatives": [
+          "A minha caneta está em casa."
+        ],
+        "english": [
+          "My pen's at home."
+        ],
+        "synonyms": [
+          [
+            "at home",
+            "em casa"
+          ]
+        ],
+        "required": [
+          "at home"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "At home dispensa artigo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "pen · caneta",
+    "at home · em casa"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-small-favor-question",
+      "version": 1,
+      "prompt": "O que a pessoa quer emprestado?",
+      "value": "Uma caneta.",
+      "variants": [],
+      "why": "Posso usar sua caneta? Minha caneta está em casa."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a1-write-market",
+  "level": "A1",
+  "topic": "Lista para o mercado",
+  "objective": "Seu desafio é explicar o plano para o jantar, pedir ingredientes e indicar o que já existe.",
+  "words": 16,
+  "questions": [
+    "O que você precisa dizer para explicar o plano para o jantar?",
+    "Que detalhe ajuda a pedir ingredientes?",
+    "Como você pode indicar o que já existe em uma frase curta?"
+  ],
+  "vocabulary": [
+    "onions · cebolas",
+    "eggs · ovos"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Explicar o plano para o jantar",
+    "Pedir ingredientes",
+    "Indicar o que já existe"
+  ],
+  "starters": [
+    "We …",
+    "Please …"
+  ],
+  "criteria": [
+    "As três ideias estão claras e seguem uma ordem lógica?",
+    "Cada frase tem verbo e pontuação final?",
+    "O sujeito combina com a forma do verbo?",
+    "O detalhe que você deu sustenta sua mensagem?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-market-model",
+    "en": "We are making dinner at home. Please buy onions and six eggs. We already have rice.",
+    "pt": "Estamos preparando o jantar em casa. Por favor, compre cebolas e seis ovos. Já temos arroz.",
+    "intro": "At home esclarece para que servirão as compras.",
+    "development": "Six determina a quantidade exata de ovos.",
+    "ending": "Already evita a compra desnecessária de arroz.",
+    "grammar": "Already aparece antes de have para indicar que o arroz já está disponível.",
+    "rewrite": "Inclua uma bebida e sua quantidade."
+  }
+}

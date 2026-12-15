@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-cave",
+  "title": "A Voice in the Cave",
+  "level": "A1",
+  "version": 1,
+  "genre": "Ciência",
+  "synopsis": "Um som volta de longe.",
+  "en": "Inside a cave, Leo calls my name. A second voice says the same thing. I call his name. The voice copies me, too. We laugh and hear more laughter.",
+  "pt": "Dentro de uma caverna, Leo chama meu nome. Uma segunda voz diz a mesma coisa. Chamo o nome dele. A voz também me imita. Rimos e ouvimos mais risadas.",
+  "minutes": 1,
+  "vocabulary": [
+    "cave=caverna",
+    "laughter=risadas"
+  ],
+  "question": "Quem chama primeiro?",
+  "answer": {
+    "id": "a1-reading-cave-detail",
+    "version": 1,
+    "value": "Leo inicia a experiência.",
+    "why": "Leo inicia a experiência.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que pode ser a outra voz?",
+    "answer": {
+      "id": "a1-reading-cave-infer",
+      "version": 1,
+      "value": "Um eco",
+      "why": "Ela repete nomes e até as risadas.",
+      "variants": []
+    }
+  }
+}

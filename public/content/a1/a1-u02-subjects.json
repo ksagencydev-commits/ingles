@@ -1,0 +1,1102 @@
+{
+  "version": 1,
+  "id": "a1-u02-subjects",
+  "level": "A1",
+  "unit": "a1-u02",
+  "title": "Who Does It?",
+  "pt": "Pronomes pessoais",
+  "objectives": [
+    "Retomar pessoas e coisas sem repetir seus nomes"
+  ],
+  "requires": [
+    "a1-u01-introductions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-a00259ecf0b842dc",
+      "title": "Para que serve",
+      "body": "Um pronome pessoal de sujeito indica de quem ou de que se fala antes do verbo. Em Ana sings. She sings well (Ana canta. Ela canta bem), she retoma Ana. Em português podemos omitir o sujeito em Moro aqui. Em inglês, uma afirmação comum precisa dele. Diga I live here. Uma ordem é diferente. Em Come here (Venha aqui), you fica implícito."
+    },
+    {
+      "version": 1,
+      "id": "r-f484fe3109d14f1c",
+      "title": "Como usar",
+      "body": "Use I para quem fala, you para uma ou mais pessoas com quem fala e we para um grupo que inclui quem fala. Para falar de outras pessoas, use he, she ou they conforme o pronome que elas usam. They pode indicar uma pessoa quando não sabemos seu gênero. Mesmo nesse caso, diga they are. Quando você fala diretamente com alguém, use you, mesmo que use he ou she ao falar sobre essa pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-d6adc82f925d46f6",
+      "title": "Compare e pratique",
+      "body": "It retoma um objeto singular ou um animal quando não identificamos seu sexo. Um tutor pode preferir he ou she para seu animal. Em inglês, a palavra para mesa não é feminina. Para falar de uma mesa, diga It is big. Para várias, diga They are big. It também aparece em frases de tempo como It is cold. Não use it para se referir normalmente a uma pessoa."
+    }
+  ],
+  "table": [
+    [
+      "Eu e nós",
+      "I e we"
+    ],
+    [
+      "Você e vocês",
+      "you"
+    ],
+    [
+      "Ele e ela",
+      "he e she"
+    ],
+    [
+      "Objeto singular",
+      "it"
+    ],
+    [
+      "Plural ou pessoa sem gênero especificado",
+      "they"
+    ]
+  ],
+  "summary": "Descubra quem fala, com quem fala e sobre quem fala. Escolha o pronome antes do verbo.",
+  "mistakes": [
+    "Escreva I em maiúscula até no meio da frase.",
+    "Me não funciona como sujeito de Me live here. Use I live here."
+  ],
+  "expressions": [
+    "Here we are.",
+    "It is cold.",
+    "They are here."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ceb23fbaa7e7421b",
+      "en": "Today I work at home.",
+      "pt": "Hoje trabalho em casa."
+    },
+    {
+      "version": 1,
+      "id": "r-34ec993f4121434d",
+      "en": "You are all welcome.",
+      "pt": "Todos vocês são bem-vindos."
+    },
+    {
+      "version": 1,
+      "id": "r-9548c707dcab401b",
+      "en": "Dan is here. He is early.",
+      "pt": "Dan está aqui. Ele chegou cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-9281f8e8e47c4ab1",
+      "en": "Mia is kind. She helps me.",
+      "pt": "Mia é gentil. Ela me ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-3846d91a13b54db9",
+      "en": "I have a bike. It is red.",
+      "pt": "Tenho uma bicicleta. Ela é vermelha."
+    },
+    {
+      "version": 1,
+      "id": "r-d3ec7194759a4e36",
+      "en": "Jo and I live here. We are neighbors.",
+      "pt": "Jo e eu moramos aqui. Somos vizinhos."
+    },
+    {
+      "version": 1,
+      "id": "r-9cb0e6e17f8548c6",
+      "en": "The books are old. They are blue.",
+      "pt": "Os livros são velhos. Eles são azuis."
+    },
+    {
+      "version": 1,
+      "id": "r-18c7db91e33d4a34",
+      "en": "We study together.",
+      "pt": "Estudamos juntos."
+    },
+    {
+      "version": 1,
+      "id": "r-5502a9a7f3644f98",
+      "en": "She is alone in the room.",
+      "pt": "Ela está sozinha na sala."
+    },
+    {
+      "version": 1,
+      "id": "r-bcb368ee2906465b",
+      "en": "Are they here?",
+      "pt": "Eles estão aqui?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7702c680757945cc",
+      "level": "A1",
+      "en": "I",
+      "pt": "eu",
+      "definition": "Identifica quem fala.",
+      "ipa": "/aɪ/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-ceb23fbaa7e7421b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "I"
+      ],
+      "collocation": "I am",
+      "usage": "Combinação frequente em contexto: I think.",
+      "error": "Nunca escreva i minúsculo como pronome.",
+      "tts": "I",
+      "pronunciation": "ái"
+    },
+    {
+      "version": 1,
+      "id": "r-bc54924ce35e4bf8",
+      "level": "A1",
+      "en": "you",
+      "pt": "você ou vocês",
+      "definition": "Identifica quem ouve.",
+      "ipa": "/ju/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-34ec993f4121434d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "you"
+      ],
+      "collocation": "you and I",
+      "usage": "Combinação frequente em contexto: you and I.",
+      "error": "Não adicione s para falar com um grupo.",
+      "tts": "you",
+      "pronunciation": "iú"
+    },
+    {
+      "version": 1,
+      "id": "r-58b5e80e6e6547ae",
+      "level": "A1",
+      "en": "he",
+      "pt": "ele",
+      "definition": "Retoma uma pessoa que usa esse pronome.",
+      "ipa": "/hi/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-9548c707dcab401b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "he"
+      ],
+      "collocation": "he is",
+      "usage": "Combinação frequente em contexto: he is.",
+      "error": "Não use he só porque o objeto é masculino em português.",
+      "tts": "he",
+      "pronunciation": "híi"
+    },
+    {
+      "version": 1,
+      "id": "r-a7088f037d5b4966",
+      "level": "A1",
+      "en": "she",
+      "pt": "ela",
+      "definition": "Retoma uma pessoa que usa esse pronome.",
+      "ipa": "/ʃi/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-9281f8e8e47c4ab1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "she"
+      ],
+      "collocation": "she works",
+      "usage": "Combinação frequente em contexto: she works.",
+      "error": "Não use she para uma cadeira.",
+      "tts": "she",
+      "pronunciation": "chíi"
+    },
+    {
+      "version": 1,
+      "id": "r-c684abb710e94cec",
+      "level": "A1",
+      "en": "it",
+      "pt": "isso",
+      "definition": "Retoma uma coisa singular.",
+      "ipa": "/ɪt/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-3846d91a13b54db9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "it"
+      ],
+      "collocation": "it works",
+      "usage": "Combinação frequente em contexto: it works.",
+      "error": "Não use it para duas coisas.",
+      "tts": "it",
+      "pronunciation": "it"
+    },
+    {
+      "version": 1,
+      "id": "r-71d2d7d60b3c452d",
+      "level": "A1",
+      "en": "we",
+      "pt": "nós",
+      "definition": "Inclui quem está falando.",
+      "ipa": "/wi/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-d3ec7194759a4e36",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "we"
+      ],
+      "collocation": "we both",
+      "usage": "Combinação frequente em contexto: we both.",
+      "error": "Não troque por us antes do verbo.",
+      "tts": "we",
+      "pronunciation": "uí"
+    },
+    {
+      "version": 1,
+      "id": "r-70d2ffa2470647d3",
+      "level": "A1",
+      "en": "they",
+      "pt": "eles ou elas",
+      "definition": "Retoma um grupo ou uma pessoa de gênero não informado.",
+      "ipa": "/ðeɪ/",
+      "pos": "pronome",
+      "category": "Who Does It?",
+      "example": "r-9cb0e6e17f8548c6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "they"
+      ],
+      "collocation": "they are",
+      "usage": "Combinação frequente em contexto: they are.",
+      "error": "Evite they is.",
+      "tts": "they",
+      "pronunciation": "dhêi"
+    },
+    {
+      "version": 1,
+      "id": "r-79299926587a43f3",
+      "level": "A1",
+      "en": "together",
+      "pt": "juntos",
+      "definition": "Indica ação em conjunto.",
+      "ipa": "/təˈɡɛðər/",
+      "pos": "advérbio",
+      "category": "Who Does It?",
+      "example": "r-18c7db91e33d4a34",
+      "synonyms": [],
+      "antonyms": [
+        "alone"
+      ],
+      "family": [
+        "together"
+      ],
+      "collocation": "work together",
+      "usage": "Combinação frequente em contexto: work together.",
+      "error": "Não flexione no plural.",
+      "tts": "together",
+      "pronunciation": "tu-gué-dher"
+    },
+    {
+      "version": 1,
+      "id": "r-ee09e24d3fe449b4",
+      "level": "A1",
+      "en": "alone",
+      "pt": "sozinho",
+      "definition": "Indica ausência de companhia.",
+      "ipa": "/əˈloʊn/",
+      "pos": "adjetivo",
+      "category": "Who Does It?",
+      "example": "r-5502a9a7f3644f98",
+      "synonyms": [
+        "by oneself"
+      ],
+      "antonyms": [
+        "together"
+      ],
+      "family": [
+        "alone"
+      ],
+      "collocation": "be alone",
+      "usage": "Combinação frequente em contexto: be alone.",
+      "error": "Não implica necessariamente tristeza.",
+      "tts": "alone",
+      "pronunciation": "a-lôun"
+    },
+    {
+      "version": 1,
+      "id": "r-453e525f29544961",
+      "level": "A1",
+      "en": "here",
+      "pt": "aqui",
+      "definition": "Aponta para o lugar de quem fala.",
+      "ipa": "/hɪr/",
+      "pos": "advérbio",
+      "category": "Who Does It?",
+      "example": "r-bcb368ee2906465b",
+      "synonyms": [],
+      "antonyms": [
+        "there"
+      ],
+      "family": [
+        "here"
+      ],
+      "collocation": "come here",
+      "usage": "Combinação frequente em contexto: come here.",
+      "error": "Não use in antes de here.",
+      "tts": "here",
+      "pronunciation": "hír"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2fb59ab0dde54cfd",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-7702c680757945cc",
+      "example": "r-ceb23fbaa7e7421b",
+      "front": "I",
+      "back": "eu",
+      "category": "Who Does It?",
+      "why": "Identifica quem fala."
+    },
+    {
+      "version": 1,
+      "id": "r-88f4f19c690e458a",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-bc54924ce35e4bf8",
+      "example": "r-34ec993f4121434d",
+      "front": "you",
+      "back": "você ou vocês",
+      "category": "Who Does It?",
+      "why": "Identifica quem ouve."
+    },
+    {
+      "version": 1,
+      "id": "r-a91a9b7cc35842ec",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-58b5e80e6e6547ae",
+      "example": "r-9548c707dcab401b",
+      "front": "he",
+      "back": "ele",
+      "category": "Who Does It?",
+      "why": "Retoma uma pessoa que usa esse pronome."
+    },
+    {
+      "version": 1,
+      "id": "r-5c589ad2f19c42ff",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-a7088f037d5b4966",
+      "example": "r-9281f8e8e47c4ab1",
+      "front": "she",
+      "back": "ela",
+      "category": "Who Does It?",
+      "why": "Retoma uma pessoa que usa esse pronome."
+    },
+    {
+      "version": 1,
+      "id": "r-816abd5946404cb9",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-c684abb710e94cec",
+      "example": "r-3846d91a13b54db9",
+      "front": "it",
+      "back": "isso",
+      "category": "Who Does It?",
+      "why": "Retoma uma coisa singular."
+    },
+    {
+      "version": 1,
+      "id": "r-dc08a657e97e4d74",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-71d2d7d60b3c452d",
+      "example": "r-d3ec7194759a4e36",
+      "front": "we",
+      "back": "nós",
+      "category": "Who Does It?",
+      "why": "Inclui quem está falando."
+    },
+    {
+      "version": 1,
+      "id": "r-13475733867940ab",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-70d2ffa2470647d3",
+      "example": "r-9cb0e6e17f8548c6",
+      "front": "they",
+      "back": "eles ou elas",
+      "category": "Who Does It?",
+      "why": "Retoma um grupo ou uma pessoa de gênero não informado."
+    },
+    {
+      "version": 1,
+      "id": "r-54d214e88af840ce",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-79299926587a43f3",
+      "example": "r-18c7db91e33d4a34",
+      "front": "together",
+      "back": "juntos",
+      "category": "Who Does It?",
+      "why": "Indica ação em conjunto."
+    },
+    {
+      "version": 1,
+      "id": "r-3cb2eccb37a9423d",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-ee09e24d3fe449b4",
+      "example": "r-5502a9a7f3644f98",
+      "front": "alone",
+      "back": "sozinho",
+      "category": "Who Does It?",
+      "why": "Indica ausência de companhia."
+    },
+    {
+      "version": 1,
+      "id": "r-1b3b157bd9a94bbc",
+      "level": "A1",
+      "lesson": "a1-u02-subjects",
+      "word": "r-453e525f29544961",
+      "example": "r-bcb368ee2906465b",
+      "front": "here",
+      "back": "aqui",
+      "category": "Who Does It?",
+      "why": "Aponta para o lugar de quem fala."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f3f47662a7e641dc",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escolha",
+      "prompt": "Qual pronome substitui Sam and I como sujeito?",
+      "difficulty": 1,
+      "options": [
+        "they",
+        "we",
+        "you"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3a0fbdb8bad8447c",
+        "value": "we",
+        "variants": [],
+        "why": "O grupo inclui quem fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "subjects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe43b16f184d4d19",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escolha",
+      "prompt": "Você fala com duas colegas. Que pronome usa para se dirigir às duas?",
+      "difficulty": 1,
+      "options": [
+        "you",
+        "we",
+        "they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a46079049a8e43dc",
+        "value": "you",
+        "variants": [],
+        "why": "You também é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "subjects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17ccafa3f20f40d5",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escolha",
+      "prompt": "Como retomar the chairs?",
+      "difficulty": 1,
+      "options": [
+        "it",
+        "we",
+        "they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e84313d7fdaf4acc",
+        "value": "they",
+        "variants": [],
+        "why": "Chairs está no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "subjects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-28df42fbabd64ee2",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escolha",
+      "prompt": "Qual pronome substitui a expressão my phone como sujeito?",
+      "difficulty": 1,
+      "options": [
+        "he",
+        "it",
+        "they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-09249812877a4a68",
+        "value": "it",
+        "variants": [],
+        "why": "Phone é uma coisa singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "subjects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0202bcc2f6194e56",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escolha",
+      "prompt": "Em qual frase a grafia do pronome está correta?",
+      "difficulty": 1,
+      "options": [
+        "Today i study.",
+        "Today me study.",
+        "Today I study."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c1cbcef65ce94377",
+        "value": "Today I study.",
+        "variants": [],
+        "why": "I é sempre maiúsculo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "subjects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-261e93e663c24ee2",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Lacuna",
+      "prompt": "Substitua My brother por ele. ___ works here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9a040c8cbb6412d",
+        "value": "He",
+        "variants": [],
+        "why": "O pronome masculino de sujeito é he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "subjects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25b29191216f4779",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Lacuna",
+      "prompt": "Substitua My aunt por ela. ___ lives in Brazil.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8fdbd0d295434f20",
+        "value": "She",
+        "variants": [],
+        "why": "She retoma a tia."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "subjects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d84b5721424f4f45",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Lacuna",
+      "prompt": "Complete a frase sobre o clima. ___ is hot today.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a7fc4ab76fdf4498",
+        "value": "It",
+        "variants": [],
+        "why": "O inglês usa it para indicar o clima."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "subjects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f30e57e9b7aa4ba5",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Lacuna",
+      "prompt": "Use o pronome de nós. ___ play together.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-845aac4e38214691",
+        "value": "We",
+        "variants": [],
+        "why": "We inclui o falante."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "subjects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8668573887dd4d76",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escrita",
+      "prompt": "Substitua Lia and Ben por um pronome em Lia and Ben read.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e3549a008f7348e6",
+        "value": "They read.",
+        "variants": [],
+        "why": "Duas outras pessoas formam they."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "subjects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-acd5ca81be4a4a92",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escrita",
+      "prompt": "Corrija o sujeito. Me study English.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-59d92eeba4554e44",
+        "value": "I study English.",
+        "variants": [],
+        "why": "Me é forma de objeto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "subjects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d49fd46a41bd4115",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Escrita",
+      "prompt": "Use it no lugar de The car em The car is new.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f6cbe6420ae34570",
+        "value": "It is new.",
+        "variants": [
+          "It's new."
+        ],
+        "why": "O gênero de carro em português não muda o pronome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "subjects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f6dcd4904bf74285",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Tradução",
+      "prompt": "Traduza. You are here. (várias pessoas)",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88eb3df0876143e5",
+        "value": "Vocês estão aqui.",
+        "variants": [],
+        "why": "A indicação de plural resolve a ambiguidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "subjects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f427908132e54c36",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Tradução",
+      "prompt": "Traduza usando together. Nós trabalhamos juntos.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a44ad3c1d4864af9",
+        "value": "We work together.",
+        "variants": [],
+        "why": "Together aparece depois do verbo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "subjects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b9ae1d3c077d4091",
+      "level": "A1",
+      "unit": "a1-u02",
+      "lesson": "a1-u02-subjects",
+      "kind": "Tradução",
+      "prompt": "Traduza. Ela está sozinha.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5b97a529364f4de1",
+        "value": "She is alone.",
+        "variants": [
+          "She's alone."
+        ],
+        "why": "Alone descreve o estado de estar sem companhia."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "subjects",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-35b08da5cf154c34",
+    "en": "I have a dog. It is small. My friends love it. We play together.",
+    "pt": "Tenho um cachorro. Ele é pequeno. Meus amigos o adoram. Brincamos juntos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-396b0d8648004f82",
+    "level": "A1",
+    "title": "The red bus",
+    "en": "Tom and I wait for a bus. It is late. Two girls sit near us. They have a map. We ask for help.",
+    "pt": "Tom e eu esperamos um ônibus. Ele está atrasado. Duas meninas se sentam perto de nós. Elas têm um mapa. Pedimos ajuda.",
+    "question": "Quem tem um mapa?",
+    "answer": {
+      "version": 1,
+      "id": "r-41cf7457be7340bf",
+      "value": "as meninas",
+      "variants": [
+        "as duas meninas",
+        "duas meninas",
+        "the girls"
+      ],
+      "why": "They retoma two girls."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "They retoma two girls.",
+    "minutes": 1,
+    "vocabulary": [
+      "I",
+      "you",
+      "he",
+      "she",
+      "it",
+      "we",
+      "they",
+      "together",
+      "alone",
+      "here"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b240f6a770404fa5",
+    "level": "A1",
+    "en": "My sister has a camera. She loves it. We take photos together.",
+    "pt": "Minha irmã tem uma câmera. Ela adora a câmera. Tiramos fotos juntos.",
+    "question": "A que objeto it se refere?",
+    "answer": {
+      "version": 1,
+      "id": "r-ca53b635e7c4425e",
+      "value": "câmera",
+      "variants": [
+        "a câmera",
+        "camera"
+      ],
+      "why": "It retoma a câmera da irmã."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-033260fc91234853",
+    "level": "A1",
+    "prompt": "Fale de você, de outra pessoa e de algo que fazem juntos.",
+    "en": "I sing. She plays the piano. We practice together.",
+    "pt": "Eu canto. Ela toca piano. Praticamos juntos.",
+    "criteria": [
+      "Usei três sujeitos?",
+      "We inclui quem fala?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "I",
+      "you",
+      "he",
+      "she",
+      "it",
+      "we",
+      "they",
+      "together",
+      "alone",
+      "here"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-516a5be9a9024c5d",
+    "level": "A1",
+    "context": "A caminho da aula",
+    "objective": "Retomar pessoas e coisas sem repetir seus nomes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-bdb6459a91cb4e23",
+        "en": "Where are the boys?",
+        "pt": "Onde estão os meninos?",
+        "speaker": "A",
+        "next": [
+          "r-a86623a3c8c54e9f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a86623a3c8c54e9f",
+        "en": "They are here.",
+        "pt": "Eles estão aqui.",
+        "speaker": "B",
+        "next": [
+          "r-b1d4fc1286294497"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b1d4fc1286294497",
+        "en": "Are we late?",
+        "pt": "Estamos atrasados?",
+        "speaker": "A",
+        "next": [
+          "r-3eaea54b3ccb4ac2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3eaea54b3ccb4ac2",
+        "en": "No, we are early.",
+        "pt": "Não, chegamos cedo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u02-subjects-exam",
+    "level": "A1",
+    "target": "a1-u02-subjects",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ebbd366584974888",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Substitua the clock. ___ is on the wall.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f869b3e6b0b14a56",
+          "value": "It",
+          "variants": [],
+          "why": "Um relógio é objeto singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0da9f707c9634cbe",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual pronome inglês corresponde a vocês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-58a83d2259104d0c",
+          "value": "you",
+          "variants": [],
+          "why": "A forma é igual no singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-01ef9041cf1c4f4e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ana and I run. They watch us. O narrador corre ou observa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e8479cc3533e4251",
+          "value": "corre",
+          "variants": [],
+          "why": "O narrador faz parte de Ana and I."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-40e9441b4d8840eb",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas frases. Apresente um objeto e retome-o com pronome.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fdeae6782ff74341",
+          "value": "I have a pen. It is black.",
+          "variants": [],
+          "why": "Verifique se it retoma apenas um objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5944c339e79c4a0e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Eles moram aqui.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ee0c9aee5e5f45ce",
+          "value": "They live here.",
+          "variants": [],
+          "why": "They indica outras pessoas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3a4dac3ebbe9498c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem cozinha, eu ou nós?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2da270537945472c",
+          "value": "nós",
+          "variants": [
+            "we"
+          ],
+          "why": "We inclui os dois."
+        },
+        "source": "I wash the dishes. My dad and I cook. We cook together."
+      },
+      {
+        "version": 1,
+        "id": "r-8169eeb2c1db49df",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale de dois amigos usando they.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2040bd8b7e2b4d83",
+          "value": "My friends are here. They like music.",
+          "variants": [],
+          "why": "Depois de apresentar o grupo, retome-o no plural."
+        }
+      }
+    ]
+  }
+}

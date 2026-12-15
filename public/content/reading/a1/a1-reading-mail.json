@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-mail",
+  "title": "Wrong Address",
+  "level": "A1",
+  "version": 1,
+  "genre": "Mistério",
+  "synopsis": "Uma carta chega à casa errada.",
+  "en": "A letter for Mr. Green arrives at my house. Our number is eighteen. The number on the letter is eighty. I take a walk down the street.",
+  "pt": "Uma carta para o senhor Green chega à minha casa. Nosso número é dezoito. O número na carta é oitenta. Vou caminhar pela rua.",
+  "minutes": 1,
+  "vocabulary": [
+    "eighteen=dezoito",
+    "eighty=oitenta"
+  ],
+  "question": "Qual número aparece na carta?",
+  "answer": {
+    "id": "a1-reading-mail-detail",
+    "version": 1,
+    "value": "Oitenta",
+    "why": "Dezoito é o número da casa do narrador.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Qual o destino provável da caminhada?",
+    "answer": {
+      "id": "a1-reading-mail-infer",
+      "version": 1,
+      "value": "A casa de número oitenta, para entregar a carta.",
+      "why": "A casa de número oitenta, para entregar a carta.",
+      "variants": []
+    }
+  }
+}

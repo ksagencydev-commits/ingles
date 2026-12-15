@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-troca",
+  "title": "Diálogo · Troca",
+  "level": "A1",
+  "version": 1,
+  "en": "Does this shirt fit? No, it's too big. Try a small.",
+  "pt": "Esta camisa serve? Não, é grande demais. Experimente uma pequena.",
+  "seconds": 8,
+  "difficulty": "Em progresso",
+  "question": "A pessoa precisa de qual mudança?",
+  "answer": {
+    "id": "a1-listening-dialogo-troca-answer",
+    "version": 1,
+    "value": "Um tamanho menor.",
+    "variants": [],
+    "why": "Too big significa grande demais."
+  }
+}
