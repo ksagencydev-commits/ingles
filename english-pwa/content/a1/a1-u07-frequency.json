@@ -1,0 +1,1175 @@
+{
+  "version": 1,
+  "id": "a1-u07-frequency",
+  "level": "A1",
+  "unit": "a1-u07",
+  "title": "My Weekly Habits",
+  "pt": "Advérbios de frequência",
+  "objectives": [
+    "Distinguir hábitos constantes e ocasionais",
+    "Posicionar advérbios em afirmações"
+  ],
+  "requires": [
+    "a1-u07-how"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e9ba1d82fc784be7",
+      "title": "Para que serve",
+      "body": "Para descrever hábitos sem contar dias exatos, use uma escala de frequência. Always indica que algo acontece sempre. Usually aponta o costume mais comum. Often indica muitas ocasiões. Sometimes quer dizer às vezes. Rarely expressa pouca frequência e never exclui a ação. Esses termos não precisam de porcentagens."
+    },
+    {
+      "version": 1,
+      "id": "r-bc826599795c442c",
+      "title": "Como usar",
+      "body": "Com a maioria dos verbos de ação, coloque o advérbio antes do verbo principal. Compare I often read e She often reads. A presença de often não muda a terminação de reads. Com am, is ou are como verbo principal, faça o contrário. Em She is often busy, o advérbio vem depois de is."
+    },
+    {
+      "version": 1,
+      "id": "r-1561488ba68745fd",
+      "title": "Compare e pratique",
+      "body": "Sometimes também pode abrir uma frase. Sometimes we cook e We sometimes cook expressam o mesmo hábito. Never já traz a ideia negativa. I never skip lunch significa Nunca pulo o almoço. Para perguntar por esse hábito, use Do you ever skip lunch? Ever aqui significa alguma vez. A resposta pode ser No, never."
+    }
+  ],
+  "table": [
+    [
+      "Ação",
+      "We usually cook."
+    ],
+    [
+      "Estado",
+      "We are usually busy."
+    ],
+    [
+      "Nunca",
+      "I never run."
+    ],
+    [
+      "Variação",
+      "Sometimes I walk."
+    ]
+  ],
+  "summary": "Localize o verbo antes de posicionar o advérbio. Use never sem outra negativa.",
+  "mistakes": [
+    "Evite I don't never. Use I never neste padrão.",
+    "Não perca o s de she works ao incluir often."
+  ],
+  "expressions": [
+    "Almost always.",
+    "Not very often.",
+    "Sometimes I do."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-20d269c2086a48d0",
+      "en": "I always bring a pen.",
+      "pt": "Sempre trago uma caneta."
+    },
+    {
+      "version": 1,
+      "id": "r-327e7243ed3c4d6f",
+      "en": "We usually eat together.",
+      "pt": "Geralmente comemos juntos."
+    },
+    {
+      "version": 1,
+      "id": "r-21f3ca37aa984c30",
+      "en": "She often reads comics.",
+      "pt": "Ela lê quadrinhos com frequência."
+    },
+    {
+      "version": 1,
+      "id": "r-ae92c13312ca419e",
+      "en": "Sometimes I cook.",
+      "pt": "Às vezes cozinho."
+    },
+    {
+      "version": 1,
+      "id": "r-384fafd8508d497d",
+      "en": "He is rarely late.",
+      "pt": "Ele raramente se atrasa."
+    },
+    {
+      "version": 1,
+      "id": "r-cd3e2714e0da4c7e",
+      "en": "I never forget my keys.",
+      "pt": "Nunca esqueço minhas chaves."
+    },
+    {
+      "version": 1,
+      "id": "r-c3ecb1e839634395",
+      "en": "Do you ever dance?",
+      "pt": "Você dança alguma vez?"
+    },
+    {
+      "version": 1,
+      "id": "r-d7ef298551bd49d5",
+      "en": "I rarely skip lunch.",
+      "pt": "Raramente pulo o almoço."
+    },
+    {
+      "version": 1,
+      "id": "r-f3886ae1af58491a",
+      "en": "He sometimes forgets names.",
+      "pt": "Às vezes ele esquece nomes."
+    },
+    {
+      "version": 1,
+      "id": "r-d79e916e62354a2d",
+      "en": "We almost always walk.",
+      "pt": "Quase sempre caminhamos."
+    },
+    {
+      "id": "r-bb65297b582b4e3d",
+      "version": 1,
+      "en": "We meet from time to time.",
+      "pt": "Nós nos encontramos de vez em quando."
+    },
+    {
+      "id": "r-88bdc9f718544b9e",
+      "version": 1,
+      "en": "They hardly ever eat out.",
+      "pt": "Eles quase nunca comem fora."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-496855ee92c44bc3",
+      "level": "A1",
+      "en": "always",
+      "pt": "sempre",
+      "definition": "Em todas as ocasiões relevantes.",
+      "pronunciation": "ól-uêiz",
+      "ipa": "/ˈɔlweɪz/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-20d269c2086a48d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "always"
+      ],
+      "collocation": "always ready",
+      "usage": "Em todas as ocasiões relevantes.",
+      "error": "O s já faz parte da palavra.",
+      "tts": "always"
+    },
+    {
+      "version": 1,
+      "id": "r-535ecad9ba6e4ced",
+      "level": "A1",
+      "en": "usually",
+      "pt": "geralmente",
+      "definition": "Indica o hábito mais comum.",
+      "pronunciation": "iú-ju-a-li",
+      "ipa": "/ˈjuʒuəli/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-327e7243ed3c4d6f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "usually"
+      ],
+      "collocation": "usually eat",
+      "usage": "Indica o hábito mais comum.",
+      "error": "Não significa que não existem exceções.",
+      "tts": "usually"
+    },
+    {
+      "version": 1,
+      "id": "r-6f5f143671184c02",
+      "level": "A1",
+      "en": "often",
+      "pt": "frequentemente",
+      "definition": "Em muitas ocasiões.",
+      "pronunciation": "ó-fan",
+      "ipa": "/ˈɔfən/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-21f3ca37aa984c30",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "often"
+      ],
+      "collocation": "often read",
+      "usage": "Em muitas ocasiões.",
+      "error": "A pronúncia com t também existe.",
+      "tts": "often"
+    },
+    {
+      "version": 1,
+      "id": "r-073cda7d423b4a1d",
+      "level": "A1",
+      "en": "sometimes",
+      "pt": "às vezes",
+      "definition": "Em algumas ocasiões.",
+      "pronunciation": "sâm-táimz",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-ae92c13312ca419e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sometimes"
+      ],
+      "collocation": "sometimes cook",
+      "usage": "Em algumas ocasiões.",
+      "error": "Sometime sem s pode indicar um momento indefinido.",
+      "tts": "sometimes"
+    },
+    {
+      "version": 1,
+      "id": "r-e9569775277a4cf7",
+      "level": "A1",
+      "en": "rarely",
+      "pt": "raramente",
+      "definition": "Em poucas ocasiões.",
+      "pronunciation": "rér-li",
+      "ipa": "/ˈrɛrli/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-384fafd8508d497d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rarely"
+      ],
+      "collocation": "rarely late",
+      "usage": "Em poucas ocasiões.",
+      "error": "Rarely não significa nunca.",
+      "tts": "rarely"
+    },
+    {
+      "version": 1,
+      "id": "r-4d0db6c021194b84",
+      "level": "A1",
+      "en": "never",
+      "pt": "nunca",
+      "definition": "Em nenhuma ocasião.",
+      "pronunciation": "né-ver",
+      "ipa": "/ˈnɛvər/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-cd3e2714e0da4c7e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "never"
+      ],
+      "collocation": "never forget",
+      "usage": "Em nenhuma ocasião.",
+      "error": "Não combine never e don't neste padrão.",
+      "tts": "never"
+    },
+    {
+      "version": 1,
+      "id": "r-1efa4fb98a3046f0",
+      "level": "A1",
+      "en": "ever",
+      "pt": "alguma vez",
+      "definition": "Pergunta se algo acontece em algum momento.",
+      "pronunciation": "é-ver",
+      "ipa": "/ˈɛvər/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-c3ecb1e839634395",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ever"
+      ],
+      "collocation": "do you ever",
+      "usage": "Pergunta se algo acontece em algum momento.",
+      "error": "Não confunda com every, cada.",
+      "tts": "ever"
+    },
+    {
+      "version": 1,
+      "id": "r-6bda859e2a53482b",
+      "level": "A1",
+      "en": "skip",
+      "pt": "pular",
+      "definition": "Deixar de fazer uma atividade prevista.",
+      "pronunciation": "skip",
+      "ipa": "/skɪp/",
+      "pos": "verbo",
+      "category": "My Weekly Habits",
+      "example": "r-d7ef298551bd49d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "skip"
+      ],
+      "collocation": "skip a meal",
+      "usage": "Deixar de fazer uma atividade prevista.",
+      "error": "Não acrescente e no início.",
+      "tts": "skip"
+    },
+    {
+      "version": 1,
+      "id": "r-c4030d72d6bf470f",
+      "level": "A1",
+      "en": "forget",
+      "pt": "esquecer",
+      "definition": "Deixar de lembrar algo.",
+      "pronunciation": "fer-guét",
+      "ipa": "/fərˈɡɛt/",
+      "pos": "verbo",
+      "category": "My Weekly Habits",
+      "example": "r-f3886ae1af58491a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forget"
+      ],
+      "collocation": "forget a name",
+      "usage": "Deixar de lembrar algo.",
+      "error": "Com he use forgets no presente.",
+      "tts": "forget"
+    },
+    {
+      "version": 1,
+      "id": "r-26ddffc6ee704599",
+      "level": "A1",
+      "en": "almost",
+      "pt": "quase",
+      "definition": "Indica proximidade de um limite.",
+      "pronunciation": "ól-môust",
+      "ipa": "/ˈɔlmoʊst/",
+      "pos": "advérbio",
+      "category": "My Weekly Habits",
+      "example": "r-d79e916e62354a2d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "almost"
+      ],
+      "collocation": "almost always",
+      "usage": "Indica proximidade de um limite.",
+      "error": "Almost always admite exceções.",
+      "tts": "almost"
+    },
+    {
+      "id": "r-e28478f0148e4b28",
+      "version": 1,
+      "en": "from time to time",
+      "pt": "de vez em quando",
+      "ipa": "/frəm taɪm tə taɪm/",
+      "pronunciation": "fram táim ta táim",
+      "pos": "expressão",
+      "collocation": "meet from time to time",
+      "usage": "Algo acontece ocasionalmente.",
+      "definition": "Algo acontece ocasionalmente.",
+      "error": "Não troque a segunda preposição por for.",
+      "level": "A1",
+      "category": "My Weekly Habits",
+      "tts": "from time to time",
+      "example": "r-bb65297b582b4e3d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "from time to time"
+      ]
+    },
+    {
+      "id": "r-f6fc37a1c9e547c2",
+      "version": 1,
+      "en": "hardly ever",
+      "pt": "quase nunca",
+      "ipa": "/ˈhɑrdli ˈɛvər/",
+      "pronunciation": "hárd-li é-ver",
+      "pos": "expressão",
+      "collocation": "hardly ever go",
+      "usage": "Expressa frequência muito baixa.",
+      "definition": "Expressa frequência muito baixa.",
+      "error": "Evite acrescentar don't, pois a ideia já é negativa.",
+      "level": "A1",
+      "category": "My Weekly Habits",
+      "tts": "hardly ever",
+      "example": "r-88bdc9f718544b9e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hardly ever"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-e61e6fcbd1094385",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-496855ee92c44bc3",
+      "example": "r-20d269c2086a48d0",
+      "front": "always",
+      "back": "sempre",
+      "category": "My Weekly Habits",
+      "why": "Em todas as ocasiões relevantes."
+    },
+    {
+      "version": 1,
+      "id": "r-64b01e2d09084656",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-535ecad9ba6e4ced",
+      "example": "r-327e7243ed3c4d6f",
+      "front": "usually",
+      "back": "geralmente",
+      "category": "My Weekly Habits",
+      "why": "Indica o hábito mais comum."
+    },
+    {
+      "version": 1,
+      "id": "r-f81a68de41c44874",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-6f5f143671184c02",
+      "example": "r-21f3ca37aa984c30",
+      "front": "often",
+      "back": "frequentemente",
+      "category": "My Weekly Habits",
+      "why": "Em muitas ocasiões."
+    },
+    {
+      "version": 1,
+      "id": "r-489b685385064cf7",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-073cda7d423b4a1d",
+      "example": "r-ae92c13312ca419e",
+      "front": "sometimes",
+      "back": "às vezes",
+      "category": "My Weekly Habits",
+      "why": "Em algumas ocasiões."
+    },
+    {
+      "version": 1,
+      "id": "r-644e330831cc45a2",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-e9569775277a4cf7",
+      "example": "r-384fafd8508d497d",
+      "front": "rarely",
+      "back": "raramente",
+      "category": "My Weekly Habits",
+      "why": "Em poucas ocasiões."
+    },
+    {
+      "version": 1,
+      "id": "r-050670ae28d24bca",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-4d0db6c021194b84",
+      "example": "r-cd3e2714e0da4c7e",
+      "front": "never",
+      "back": "nunca",
+      "category": "My Weekly Habits",
+      "why": "Em nenhuma ocasião."
+    },
+    {
+      "version": 1,
+      "id": "r-ae8a26ba03e545cb",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-1efa4fb98a3046f0",
+      "example": "r-c3ecb1e839634395",
+      "front": "ever",
+      "back": "alguma vez",
+      "category": "My Weekly Habits",
+      "why": "Pergunta se algo acontece em algum momento."
+    },
+    {
+      "version": 1,
+      "id": "r-522870d14db14190",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-6bda859e2a53482b",
+      "example": "r-d7ef298551bd49d5",
+      "front": "skip",
+      "back": "pular",
+      "category": "My Weekly Habits",
+      "why": "Deixar de fazer uma atividade prevista."
+    },
+    {
+      "version": 1,
+      "id": "r-df1f882987c34e70",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-c4030d72d6bf470f",
+      "example": "r-f3886ae1af58491a",
+      "front": "forget",
+      "back": "esquecer",
+      "category": "My Weekly Habits",
+      "why": "Deixar de lembrar algo."
+    },
+    {
+      "version": 1,
+      "id": "r-24c6956001b8433a",
+      "level": "A1",
+      "lesson": "a1-u07-frequency",
+      "word": "r-26ddffc6ee704599",
+      "example": "r-d79e916e62354a2d",
+      "front": "almost",
+      "back": "quase",
+      "category": "My Weekly Habits",
+      "why": "Indica proximidade de um limite."
+    },
+    {
+      "id": "r-770f712d680341d6",
+      "version": 1,
+      "lesson": "a1-u07-frequency",
+      "word": "r-e28478f0148e4b28",
+      "example": "r-bb65297b582b4e3d",
+      "front": "from time to time",
+      "back": "de vez em quando",
+      "category": "My Weekly Habits",
+      "level": "A1",
+      "why": "Algo acontece ocasionalmente."
+    },
+    {
+      "id": "r-e59aaea5cf524cce",
+      "version": 1,
+      "lesson": "a1-u07-frequency",
+      "word": "r-f6fc37a1c9e547c2",
+      "example": "r-88bdc9f718544b9e",
+      "front": "hardly ever",
+      "back": "quase nunca",
+      "category": "My Weekly Habits",
+      "level": "A1",
+      "why": "Expressa frequência muito baixa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9083ae60159449c7",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escolha",
+      "prompt": "Qual palavra exclui uma ação?",
+      "difficulty": 1,
+      "options": [
+        "rarely",
+        "never",
+        "sometimes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b0175d30e3b44616",
+        "value": "never",
+        "variants": [],
+        "why": "Never indica nenhuma ocorrência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "frequency",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0282b00440d4b09",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escolha",
+      "prompt": "Qual ordem é usual com be?",
+      "difficulty": 1,
+      "options": [
+        "He always ready is.",
+        "He ready always is.",
+        "He is always ready."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0e7c5c0feb2d40a6",
+        "value": "He is always ready.",
+        "variants": [],
+        "why": "O advérbio segue is."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "frequency",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e5c6482c6b9475f",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escolha",
+      "prompt": "Qual frase corresponde a Ela lê com frequência?",
+      "difficulty": 1,
+      "options": [
+        "She often reads.",
+        "She often read.",
+        "She reads often books."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-46146bc56b5044c3",
+        "value": "She often reads.",
+        "variants": [],
+        "why": "Often vem antes de reads."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "frequency",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fee3afecc7fc4810",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escolha",
+      "prompt": "Como expressar poucas ocasiões sem dizer nunca?",
+      "difficulty": 1,
+      "options": [
+        "always",
+        "rarely",
+        "never"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-068925e33f054162",
+        "value": "rarely",
+        "variants": [],
+        "why": "Rarely permite algumas ocorrências."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "frequency",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ab2959b8db7b4281",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta usa ever de forma natural?",
+      "difficulty": 1,
+      "options": [
+        "Ever you swim do?",
+        "You do swim ever?",
+        "Do you ever swim?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-746fcab27e764c0c",
+        "value": "Do you ever swim?",
+        "variants": [],
+        "why": "Ever aparece depois de you."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "frequency",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb617aa76aab4990",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Lacuna",
+      "prompt": "Complete com sempre. We ___ take the bus.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7eb131d71e0b4fcc",
+        "value": "always",
+        "variants": [],
+        "why": "Always indica todas as ocasiões."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "frequency",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8d72ec1e7e04573",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Lacuna",
+      "prompt": "Use nunca. I ___ drink coffee.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-662ef3703c2048e4",
+        "value": "never",
+        "variants": [],
+        "why": "Never já nega o hábito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "frequency",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-edb93220146d42fd",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Lacuna",
+      "prompt": "Complete com geralmente. They are ___ busy.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d37f880d6044d34",
+        "value": "usually",
+        "variants": [],
+        "why": "O advérbio vem depois de are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "frequency",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb70f88ce3a34674",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Lacuna",
+      "prompt": "Complete com às vezes em uma palavra. ___ I sing.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8bb5ea0d6eac4f6b",
+        "value": "Sometimes",
+        "variants": [],
+        "why": "Sometimes pode iniciar a frase."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "frequency",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-399ed39d38524a2d",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escrita",
+      "prompt": "Insira often antes de cooks. Leo cooks.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22dd77760a1e4cbe",
+        "value": "Leo often cooks.",
+        "variants": [],
+        "why": "Cooks mantém o s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "frequency",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9af8e4844754f37",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escrita",
+      "prompt": "Organize. is / late / never / Ana",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff09e941cce7469f",
+        "value": "Ana is never late.",
+        "variants": [],
+        "why": "Never segue is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "frequency",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bfb57ce66184773",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Escrita",
+      "prompt": "Corrija a dupla negativa mantendo never. I don't never run.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-204f00c119db4059",
+        "value": "I never run.",
+        "variants": [],
+        "why": "Retire don't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "frequency",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a172ee21f69148ba",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Tradução",
+      "prompt": "Traduza. We rarely travel.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-654d187114384688",
+        "value": "Raramente viajamos.",
+        "variants": [
+          "Nós raramente viajamos.",
+          "Nós viajamos raramente."
+        ],
+        "why": "Rarely indica baixa frequência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "frequency",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b43fa453406476b",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Tradução",
+      "prompt": "Traduza usando sometimes antes do verbo. Eu às vezes desenho.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3623e9f2462e4cd1",
+        "value": "I sometimes draw.",
+        "variants": [],
+        "why": "O advérbio vem entre I e draw."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "frequency",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-296e0fecd7f3401c",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-frequency",
+      "kind": "Tradução",
+      "prompt": "Traduza. Ela está sempre ocupada.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-843d833d106f48f3",
+        "value": "She is always busy.",
+        "variants": [
+          "She's always busy."
+        ],
+        "why": "Always segue be."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "frequency",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-893ac9e454fd4633",
+    "en": "We usually eat at home. Sometimes we eat in the park. Dad always brings a big basket.",
+    "pt": "Geralmente comemos em casa. Às vezes comemos no parque. Papai sempre traz uma cesta grande."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e98c3c26c46d4d42",
+    "level": "A1",
+    "title": "The quiet reader",
+    "en": "Rita often reads in the garden. She sometimes reads on the bus. She never reads at dinner. Her family talks about the day at the table.",
+    "pt": "Rita costuma ler no jardim. Às vezes lê no ônibus. Nunca lê durante o jantar. A família conversa sobre o dia à mesa.",
+    "question": "Quando Rita nunca lê?",
+    "answer": {
+      "version": 1,
+      "id": "r-4322b21f5d33470f",
+      "value": "no jantar",
+      "variants": [
+        "durante o jantar",
+        "at dinner"
+      ],
+      "why": "Never está ligado ao jantar."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Never está ligado ao jantar.",
+    "minutes": 1,
+    "vocabulary": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "rarely",
+      "never",
+      "ever",
+      "skip",
+      "forget",
+      "almost"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-445b44ea57fe44f6",
+    "level": "A1",
+    "en": "I always have breakfast. I rarely drink tea. I usually drink milk.",
+    "pt": "Sempre tomo café da manhã. Raramente bebo chá. Geralmente bebo leite.",
+    "question": "Qual bebida é mais comum?",
+    "answer": {
+      "version": 1,
+      "id": "r-b2459ce62c694b61",
+      "value": "leite",
+      "variants": [
+        "milk"
+      ],
+      "why": "Usually indica o hábito predominante."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4d2ee73035034b7f",
+    "level": "A1",
+    "prompt": "Compare dois hábitos seus usando always e sometimes.",
+    "en": "I always study at home. I sometimes study with friends.",
+    "pt": "Sempre estudo em casa. Às vezes estudo com amigos.",
+    "criteria": [
+      "Distingui as frequências?",
+      "Posicionei os advérbios antes de study?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "rarely",
+      "never",
+      "ever",
+      "skip",
+      "forget",
+      "almost"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-95d829d8d4fe4048",
+    "level": "A1",
+    "context": "Na cozinha",
+    "objective": "Distinguir hábitos constantes e ocasionais;Posicionar advérbios em afirmações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-863b0f81a0c347aa",
+        "en": "Do you ever make soup?",
+        "pt": "Você faz sopa alguma vez?",
+        "speaker": "A",
+        "next": [
+          "r-a0e180438e764aa7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a0e180438e764aa7",
+        "en": "Yes, I often make soup.",
+        "pt": "Sim, faço sopa com frequência.",
+        "speaker": "B",
+        "next": [
+          "r-539e1d4fcd824e12"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-539e1d4fcd824e12",
+        "en": "Is it always hot?",
+        "pt": "Ela está sempre quente?",
+        "speaker": "A",
+        "next": [
+          "r-f4448ff6555b41c0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f4448ff6555b41c0",
+        "en": "No, sometimes it is cold.",
+        "pt": "Não, às vezes está fria.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u07-frequency-exam",
+    "level": "A1",
+    "target": "a1-u07-frequency",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d6ac717196684ccb",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com be. I ___ usually early.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9e8d25bbc1c6456f",
+          "value": "am",
+          "variants": [],
+          "why": "Am antecede usually."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bb07de2a70404a2d",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa quase?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0932c2efaf08451c",
+          "value": "almost",
+          "variants": [],
+          "why": "Almost reduz a força de always."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-43d33d9ee993435b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben usually walks. He rarely drives. Qual atividade é mais comum?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d9a2a69d1b92448b",
+          "value": "caminhar",
+          "variants": [
+            "andar a pé",
+            "walk",
+            "walking"
+          ],
+          "why": "Usually marca a atividade mais habitual."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-57bcea6d586446e8",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva um hábito frequente e algo que nunca faz.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-90ef1f8f49e246df",
+          "value": "I often dance. I never sing.",
+          "variants": [],
+          "why": "Use dois advérbios diferentes e não negue duas vezes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-28fcaad6f1f040a5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando rarely. Eles raramente cozinham.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-20c8fd75a70e4879",
+          "value": "They rarely cook.",
+          "variants": [],
+          "why": "Rarely vem antes de cook."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-54f7a7af589643e2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que ela nunca esquece?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9da15e6578704bcf",
+          "value": "chaves",
+          "variants": [
+            "as chaves",
+            "keys"
+          ],
+          "why": "Never forget aponta para keys."
+        },
+        "source": "I sometimes forget names but I never forget my keys."
+      },
+      {
+        "version": 1,
+        "id": "r-83d5d8af381149c9",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga que alguém quase sempre está em casa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8fd9d66eb20d4d4b",
+          "value": "She is almost always at home.",
+          "variants": [],
+          "why": "Mantenha almost antes de always."
+        }
+      }
+    ]
+  }
+}

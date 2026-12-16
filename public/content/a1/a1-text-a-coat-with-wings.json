@@ -1,0 +1,110 @@
+{
+  "id": "a1-text-a-coat-with-wings",
+  "version": 1,
+  "level": "A1",
+  "name": "A Coat with Wings",
+  "theme": "Fantasia",
+  "size": "Médio",
+  "counts": [
+    53,
+    54
+  ],
+  "title": "A Coat with Wings",
+  "genre": "Conto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 53,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-coat-with-wings-3e7b433a",
+        "version": 1,
+        "en": "Mila finds a purple coat in the attic. It has two big buttons and a pair of white wings.",
+        "pt": "Mila encontra um casaco roxo no sótão. Ele tem dois botões grandes e um par de asas brancas.",
+        "alternatives": [
+          "Mila acha um casaco roxo no sótão. Ele tem dois botões grandes e um par de asas brancas."
+        ],
+        "english": [
+          "Mila finds a purple coat in the attic. It has two large buttons and a pair of white wings."
+        ],
+        "synonyms": [
+          [
+            "wings",
+            "asas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 33,
+        "why": "A pair of indica dois elementos que formam um par."
+      },
+      {
+        "id": "a1-text-a-coat-with-wings-7acad6fd",
+        "version": 1,
+        "en": "She puts it on and opens the buttons. Her feet leave the floor. She can see the garden below.",
+        "pt": "Ela veste o casaco e abre os botões. Seus pés saem do chão. Ela consegue ver o jardim lá embaixo.",
+        "alternatives": [
+          "Ela veste o casaco e abre os botões. Seus pés saem do chão. Ela pode ver o jardim lá embaixo."
+        ],
+        "english": [
+          "She puts it on and undoes the buttons. Her feet leave the floor. She can see the garden below."
+        ],
+        "synonyms": [
+          [
+            "puts it on",
+            "veste"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "O pronome it fica entre puts e on."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-coat-with-wings-b39bb73f",
+        "version": 1,
+        "en": "Mila closes the coat. The wings stop moving and she lands softly on the grass.",
+        "pt": "Mila fecha o casaco. As asas param de se mexer e ela pousa suavemente na grama.",
+        "alternatives": [
+          "Mila fecha o casaco. As asas param de se mover e ela pousa suavemente na grama."
+        ],
+        "english": [
+          "Mila closes the coat. The wings stop moving and she lands gently on the grass."
+        ],
+        "synonyms": [
+          [
+            "grass",
+            "grama"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Stop seguido de moving expressa o fim da ação."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "wings · asas",
+    "puts it on · veste",
+    "grass · grama"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-coat-with-wings-question",
+      "version": 1,
+      "prompt": "Como a menina volta ao chão?",
+      "value": "Fechando o casaco.",
+      "variants": [],
+      "why": "Os botões controlam as asas."
+    }
+  ]
+}

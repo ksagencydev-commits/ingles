@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-fox",
+  "title": "Tracks in the Snow",
+  "level": "A1",
+  "version": 1,
+  "genre": "Aventura",
+  "synopsis": "Um caminho inesperado.",
+  "en": "We follow small tracks in the snow. They go past a rock and under a fence. A red tail moves behind a tree. We stand still and take a photo.",
+  "pt": "Seguimos pequenas pegadas na neve. Elas passam por uma pedra e por baixo de uma cerca. Uma cauda vermelha se move atrás de uma árvore. Ficamos imóveis e tiramos uma foto.",
+  "minutes": 1,
+  "vocabulary": [
+    "tracks=pegadas",
+    "tail=cauda"
+  ],
+  "question": "O que se move atrás da árvore?",
+  "answer": {
+    "id": "a1-reading-fox-detail",
+    "version": 1,
+    "value": "Uma cauda vermelha",
+    "why": "O animal inteiro não aparece.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que ficam imóveis?",
+    "answer": {
+      "id": "a1-reading-fox-infer",
+      "version": 1,
+      "value": "Para conseguir uma foto sem assustar o animal que deixou as pegadas",
+      "why": "O animal ainda está atrás de uma árvore. O silêncio e a imobilidade podem evitar que ele fuja.",
+      "variants": []
+    }
+  }
+}

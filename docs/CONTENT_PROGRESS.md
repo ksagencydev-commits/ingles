@@ -35,16 +35,48 @@ Unidade 3 validada com 5 aulas. Total de 15 aulas, 225 exercícios, 150 fichas e
 
 - a1-u06 · My Daily Routine publicada. Teste offline das duas abas orais passou. 55 traduções A1 (25 muito curtas e 30 curtas). Dicionário indexado por grafia, com consultas em português e inglês.
 
+
+- a1-u07 · Unidade 7 importada na sequência. Validados os 5 blocos, referências e gabaritos. Banco de tradução com 10 textos médios adicionais.
+
+
+- a1-u08 · Unidade 8 importada na sequência. Validados os 5 blocos, referências e gabaritos. Banco de tradução com 10 textos médios adicionais.
+
+
+- a1-u09 · Food and Drinks validada. Banco de tradução com 25 muito curtos, 30 curtos e 25 médios. Faltam 20 longos de A1.
+
+
+- a1-u10 · Adicionada unidade 10 com avaliação própria. Arquivos e referências verificados. 85 traduções no catálogo.
+
+
+- a1-u11 · Adicionada unidade 11 com avaliação própria. Arquivos e referências verificados. 85 traduções no catálogo.
+
+
+- a1-u12 · Unidade 12 publicada. Incluídas 45 novas fichas e cartões nas unidades 1 a 5. Cinco grafias repetidas foram descartadas.
+
+
+- a1-u13 · Unidade 13 aprovada na auditoria do conteúdo. Incorporadas 18 oficinas de oito áreas, uma prova de nível com 14 questões e cinco traduções longas adicionais.
+
+
+- a1-u14 · Unidade 14 aprovada na auditoria do conteúdo. Incorporadas 18 oficinas de oito áreas, uma prova de nível com 14 questões e cinco traduções longas adicionais.
+
+
+- a1-u15 · Beginner Challenge importado. 15 unidades completas na trilha. Bancos e prova final aguardam auditoria integral do A1. Restam cinco traduções longas.
+
+
+- a1-u15 · A1 validado. 100 traduções, 15 práticas de pronúncia, 18 oficinas e uma prova de nível com 14 questões. npm run audit -- a1, tipos, lint, build e npm test passaram. A automação abriu as 75 aulas offline em 320 px e conferiu as abas em cinco larguras. Próximo A2, unidade 1.
+
 ## Quadro atualizado
 
-Última unidade validada — A1 · My Daily Routine
+Última unidade validada — A1 · Beginner Challenge
 
-Próxima unidade curricular — A1 · Asking Questions · What, Who e Where. Completar e revisar os bancos do nível atual primeiro.
+Próxima unidade curricular — A2 · Stories from the Past · Simple Past com verbos regulares. Completar e revisar os bancos do nível atual primeiro.
 
-Unidades 6/120. Aulas 30/600. Exercícios 450/9000. Fichas 300/12300. Cartões 300. Avaliações de aula e unidade 36.
+Unidades 15/120. Aulas 75/600. Exercícios 1125/9000. Fichas 893/12300. Cartões 893. Avaliações de aula e unidade 90.
 
-Traduções, leituras, diálogos, escutas e produções orais internos — 30 de cada, separados dos bancos.
+Grafias distintas no curso — 815. As fichas incluem aplicações de uma mesma palavra em contextos diferentes.
 
-Bancos independentes — translations 55/1350, writing 60/1050, conversation 20/355, reading 50/950, listening 120/1890, speaking 80/1250.
+Traduções, leituras, diálogos, escutas e produções orais internos — 75 de cada, separados dos bancos.
+
+Bancos independentes — translations 100/1350, writing 60/1050, conversation 20/355, reading 50/950, listening 120/1890, speaking 80/1250.
 
 Auditoria npm run content aprovada. Seguem pendentes as metas restantes, revisão pedagógica e validação integral do nível antes da passagem ao próximo.

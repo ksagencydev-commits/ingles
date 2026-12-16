@@ -124,6 +124,18 @@
       "id": "r-89b63f8d31ec4c0d",
       "en": "The class starts now.",
       "pt": "A aula começa agora."
+    },
+    {
+      "id": "r-30a90ba2af154ba3",
+      "version": 1,
+      "en": "She tidies up after lunch.",
+      "pt": "Ela arruma tudo depois do almoço."
+    },
+    {
+      "id": "r-5d5dc625633940a5",
+      "version": 1,
+      "en": "He hurries home after work.",
+      "pt": "Ele volta correndo para casa depois do trabalho."
     }
   ],
   "words": [
@@ -346,6 +358,50 @@
       "usage": "Dar início a uma atividade.",
       "error": "Não acrescente e antes de start.",
       "tts": "start"
+    },
+    {
+      "id": "r-fec8e94ce61946ab",
+      "version": 1,
+      "en": "tidy up",
+      "pt": "arrumar",
+      "ipa": "/ˈtaɪdi ʌp/",
+      "pronunciation": "tái-di âp",
+      "pos": "expressão",
+      "collocation": "tidy up the room",
+      "usage": "Pôr objetos em ordem.",
+      "definition": "Pôr objetos em ordem.",
+      "error": "Na terceira pessoa, tidy vira tidies.",
+      "level": "A1",
+      "category": "Her Busy Day",
+      "tts": "tidy up",
+      "example": "r-30a90ba2af154ba3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tidy up"
+      ]
+    },
+    {
+      "id": "r-4b4806b6a27b4f27",
+      "version": 1,
+      "en": "hurry",
+      "pt": "apressar-se",
+      "ipa": "/ˈhɝi/",
+      "pronunciation": "hâ-ri",
+      "pos": "verbo",
+      "collocation": "hurry home",
+      "usage": "Agir rápido para chegar a tempo.",
+      "definition": "Agir rápido para chegar a tempo.",
+      "error": "O y muda para ies com he.",
+      "level": "A1",
+      "category": "Her Busy Day",
+      "tts": "hurry",
+      "example": "r-5d5dc625633940a5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hurry"
+      ]
     }
   ],
   "cards": [
@@ -468,6 +524,30 @@
       "back": "começar",
       "category": "Her Busy Day",
       "why": "Dar início a uma atividade."
+    },
+    {
+      "id": "r-4d0b431c657a4f33",
+      "version": 1,
+      "lesson": "a1-u06-endings",
+      "word": "r-fec8e94ce61946ab",
+      "example": "r-30a90ba2af154ba3",
+      "front": "tidy up",
+      "back": "arrumar",
+      "category": "Her Busy Day",
+      "level": "A1",
+      "why": "Pôr objetos em ordem."
+    },
+    {
+      "id": "r-ed1a05f7b9fd4445",
+      "version": 1,
+      "lesson": "a1-u06-endings",
+      "word": "r-4b4806b6a27b4f27",
+      "example": "r-5d5dc625633940a5",
+      "front": "hurry",
+      "back": "apressar-se",
+      "category": "Her Busy Day",
+      "level": "A1",
+      "why": "Agir rápido para chegar a tempo."
     }
   ],
   "exercises": [

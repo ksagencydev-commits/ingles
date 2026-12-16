@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-door-detail",
     "version": 1,
-    "value": "Manteiga para o dia seguinte.",
-    "why": "Manteiga para o dia seguinte.",
+    "value": "Manteiga para o dia seguinte",
+    "why": "Tomorrow indica quando o pedido de manteiga deve ser atendido.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-door-infer",
       "version": 1,
-      "value": "O pão desaparece e surge um pedido escrito.",
-      "why": "O pão desaparece e surge um pedido escrito.",
+      "value": "O pão desaparece e surge um pedido escrito",
+      "why": "A portinha sozinha não prova que há habitantes. O bilhete é a pista mais forte.",
       "variants": []
     }
   }

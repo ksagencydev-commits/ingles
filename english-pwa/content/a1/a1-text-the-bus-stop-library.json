@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-the-bus-stop-library",
+  "version": 1,
+  "level": "A1",
+  "name": "The Bus Stop Library",
+  "theme": "Sociedade",
+  "size": "Médio",
+  "counts": [
+    53,
+    52
+  ],
+  "title": "The Bus Stop Library",
+  "genre": "Notícia simulada",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 53,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-bus-stop-library-fb32f2d9",
+        "version": 1,
+        "en": "There is a new shelf at the bus stop on King Street. It has books for adults and children.",
+        "pt": "Há uma prateleira nova no ponto de ônibus da rua King. Ela tem livros para adultos e crianças.",
+        "alternatives": [
+          "Tem uma prateleira nova no ponto de ônibus da rua King. Ela tem livros para adultos e crianças."
+        ],
+        "english": [
+          "There's a new shelf at the bus stop on King Street. It has books for adults and children."
+        ],
+        "synonyms": [
+          [
+            "shelf",
+            "prateleira"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "There is apresenta a novidade no singular."
+      },
+      {
+        "id": "a1-text-the-bus-stop-library-d6bd713e",
+        "version": 1,
+        "en": "You can take a book home. When you finish it, bring it back or leave a different book.",
+        "pt": "Você pode levar um livro para casa. Quando terminar de ler, devolva ou deixe outro livro.",
+        "alternatives": [
+          "Você pode levar um livro para casa. Quando terminar de ler, devolva ou deixe um livro diferente."
+        ],
+        "english": [
+          "You can take a book home. When you finish it, return it or leave a different book."
+        ],
+        "synonyms": [
+          [
+            "bring back",
+            "devolver"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Or oferece duas possibilidades de colaboração."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-bus-stop-library-131af9d4",
+        "version": 1,
+        "en": "A local teacher checks the shelf every week. She keeps the books dry on rainy days.",
+        "pt": "Uma professora da região confere a prateleira toda semana. Ela mantém os livros secos em dias de chuva.",
+        "alternatives": [
+          "Uma professora da região confere a prateleira semanalmente. Ela mantém os livros secos em dias de chuva."
+        ],
+        "english": [
+          "A local teacher checks the shelf each week. She keeps the books dry on rainy days."
+        ],
+        "synonyms": [
+          [
+            "dry",
+            "secos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Keep com objeto e adjetivo indica manter um estado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "shelf · prateleira",
+    "bring back · devolver",
+    "dry · secos"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-bus-stop-library-question",
+      "version": 1,
+      "prompt": "Como uma pessoa pode colaborar?",
+      "value": "Deixando outro livro na prateleira.",
+      "variants": [],
+      "why": "A troca permite que outras pessoas encontrem novas leituras."
+    }
+  ]
+}

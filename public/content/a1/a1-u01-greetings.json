@@ -120,6 +120,18 @@
       "id": "r-5213a0fb47174b0a",
       "en": "See you tomorrow!",
       "pt": "Até amanhã!"
+    },
+    {
+      "id": "r-b64c67019d224a4a",
+      "version": 1,
+      "en": "We say goodbye at the gate.",
+      "pt": "Nós nos despedimos no portão."
+    },
+    {
+      "id": "r-199985a214c049d0",
+      "version": 1,
+      "en": "See you soon, Ana!",
+      "pt": "Até breve, Ana!"
     }
   ],
   "words": [
@@ -356,6 +368,50 @@
       "error": "Escreva um m e dois erres.",
       "tts": "tomorrow",
       "pronunciation": "tu-mó-rou"
+    },
+    {
+      "id": "r-9e59866c2cc8407d",
+      "version": 1,
+      "en": "goodbye",
+      "pt": "adeus",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "pronunciation": "gud-bái",
+      "pos": "interjeição",
+      "collocation": "say goodbye",
+      "usage": "Fórmula de despedida.",
+      "definition": "Fórmula de despedida.",
+      "error": "Não use quando chegar.",
+      "level": "A1",
+      "category": "Hello and Goodbye",
+      "tts": "goodbye",
+      "example": "r-b64c67019d224a4a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "goodbye"
+      ]
+    },
+    {
+      "id": "r-f347980a27e64f98",
+      "version": 1,
+      "en": "see you soon",
+      "pt": "até breve",
+      "ipa": "/si ju sun/",
+      "pronunciation": "sí iu sún",
+      "pos": "expressão",
+      "collocation": "see you soon, friends",
+      "usage": "Despedida que sugere reencontro próximo.",
+      "definition": "Despedida que sugere reencontro próximo.",
+      "error": "Soon não indica uma data precisa.",
+      "level": "A1",
+      "category": "Hello and Goodbye",
+      "tts": "see you soon",
+      "example": "r-199985a214c049d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "see you soon"
+      ]
     }
   ],
   "cards": [
@@ -478,6 +534,30 @@
       "back": "amanhã",
       "category": "Hello and Goodbye",
       "why": "Indica o próximo dia."
+    },
+    {
+      "id": "r-e3311302831548f1",
+      "version": 1,
+      "lesson": "a1-u01-greetings",
+      "word": "r-9e59866c2cc8407d",
+      "example": "r-b64c67019d224a4a",
+      "front": "goodbye",
+      "back": "adeus",
+      "category": "Hello and Goodbye",
+      "level": "A1",
+      "why": "Fórmula de despedida."
+    },
+    {
+      "id": "r-c79ba812e82f4e2f",
+      "version": 1,
+      "lesson": "a1-u01-greetings",
+      "word": "r-f347980a27e64f98",
+      "example": "r-199985a214c049d0",
+      "front": "see you soon",
+      "back": "até breve",
+      "category": "Hello and Goodbye",
+      "level": "A1",
+      "why": "Despedida que sugere reencontro próximo."
     }
   ],
   "exercises": [

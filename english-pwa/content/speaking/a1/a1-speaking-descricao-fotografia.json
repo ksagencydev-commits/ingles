@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-fotografia",
+  "title": "Descrição · Fotografia",
+  "level": "A1",
+  "version": 1,
+  "en": "In this photo, Dad is cooking. My sister is washing the dishes.",
+  "pt": "Nesta foto, papai está cozinhando. Minha irmã está lavando a louça.",
+  "prompt": "Imagine uma cena na cozinha e conte o que duas pessoas estão fazendo.",
+  "seconds": 20,
+  "vocabulary": [
+    "cooking = cozinhando",
+    "dishes = louça"
+  ],
+  "criteria": [
+    "Usei is antes das ações?",
+    "Descrevi tarefas diferentes?"
+  ]
+}

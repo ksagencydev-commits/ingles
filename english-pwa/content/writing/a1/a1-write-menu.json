@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-menu",
+  "level": "A1",
+  "topic": "O almoço do dia",
+  "objective": "Seu desafio é anunciar o prato, oferecer duas bebidas e informar o preço.",
+  "words": 16,
+  "questions": [
+    "Qual é o prato do dia?",
+    "Quais bebidas podem acompanhar a comida?",
+    "Quanto custa a refeição?"
+  ],
+  "vocabulary": [
+    "rice · arroz",
+    "beans · feijão"
+  ],
+  "connectors": [
+    "or"
+  ],
+  "outline": [
+    "Anunciar o prato",
+    "Oferecer duas bebidas",
+    "Informar o preço"
+  ],
+  "starters": [
+    "Today we have …",
+    "You can choose …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como or?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-menu-model",
+    "en": "Today we have rice and beans. You can have water or juice. Lunch is ten dollars.",
+    "pt": "Hoje temos arroz e feijão. Você pode tomar água ou suco. O almoço custa dez dólares.",
+    "intro": "Today limita a oferta ao cardápio do dia.",
+    "development": "Or oferece uma escolha real entre água e suco.",
+    "ending": "O preço aparece depois que o cliente conhece a refeição.",
+    "grammar": "Can have apresenta uma possibilidade de escolha.",
+    "rewrite": "Crie um menu vegetariano diferente."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "a1-conversation-lost",
-  "title": "A mochila sumiu",
+  "title": "A bolsa sumiu",
   "level": "A1",
   "version": 1,
   "context": "Um funcionário procura sua mochila.",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "With introduz detalhes.",
-    "On indica uma inscrição na superfície."
+    "bag=bolsa",
+    "stars=estrelas"
+  ],
+  "expressions": [
+    "Is this the one?=É esta aqui?",
+    "How do you spell your name?=Como se soletra seu nome?"
+  ],
+  "characters": [
+    "Ian",
+    "Você"
   ]
 }

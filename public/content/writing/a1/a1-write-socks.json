@@ -6,9 +6,9 @@
   "objective": "Seu desafio é contar o problema, comparar duas meias e pedir ajuda.",
   "words": 19,
   "questions": [
-    "O que você precisa dizer para contar o problema?",
-    "Que detalhe ajuda a comparar duas meias?",
-    "Como você pode pedir ajuda em uma frase curta?"
+    "Por que o par parece errado?",
+    "De que cor é cada peça?",
+    "Qual meia precisa encontrar?"
   ],
   "vocabulary": [
     "sock · meia",
@@ -23,14 +23,15 @@
     "Pedir ajuda"
   ],
   "starters": [
-    "My …",
-    "One …"
+    "My socks are …",
+    "Can you find …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
   ],
   "model": {
     "version": 1,

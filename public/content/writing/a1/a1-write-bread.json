@@ -6,9 +6,9 @@
   "objective": "Seu desafio é localizar a padaria, contrastar dois produtos e indicar o que comprar.",
   "words": 19,
   "questions": [
-    "O que você precisa dizer para localizar a padaria?",
-    "Que detalhe ajuda a contrastar dois produtos?",
-    "Como você pode indicar o que comprar em uma frase curta?"
+    "Onde fica a padaria?",
+    "O que você gostou e o que mudaria?",
+    "Qual produto vale a compra?"
   ],
   "vocabulary": [
     "bakery · padaria",
@@ -23,20 +23,21 @@
     "Indicar o que comprar"
   ],
   "starters": [
-    "The …",
-    "The …"
+    "Near my house …",
+    "I recommend …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
   ],
   "model": {
     "version": 1,
     "id": "a1-write-bread-model",
     "en": "The bakery is near my house. The bread is good, but the cake is too sweet. Try the bread.",
-    "pt": "A padaria fica perto da minha casa. O pão é bom, mas o bolo é doce demais. Experimente o pão.",
+    "pt": "A padaria fica perto da minha casa. O pão é saboroso, mas o bolo é doce demais. Experimente o pão.",
     "intro": "Near my house dá um ponto de referência ao leitor.",
     "development": "But separa uma impressão positiva de uma crítica ao excesso de açúcar.",
     "ending": "A recomendação favorece o produto avaliado positivamente.",

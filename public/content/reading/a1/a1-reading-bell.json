@@ -5,7 +5,7 @@
   "version": 1,
   "genre": "Humor",
   "synopsis": "O cachorro aprende um horário.",
-  "en": "At noon the school bell rings. The children run to the lunch room. Our dog runs to his bowl. On Saturday the bell is quiet. The dog barks at noon.",
+  "en": "At noon the school bell rings. The children run to the lunchroom. Our dog runs to his bowl. On Saturday the bell is quiet. The dog barks at noon.",
   "pt": "Ao meio-dia o sino da escola toca. As crianças correm para o refeitório. Nosso cachorro corre para a tigela. No sábado o sino fica em silêncio. O cachorro late ao meio-dia.",
   "minutes": 1,
   "vocabulary": [
@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-bell-detail",
     "version": 1,
-    "value": "No sábado ao meio-dia.",
-    "why": "No sábado ao meio-dia.",
+    "value": "No sábado ao meio-dia",
+    "why": "On Saturday informa o dia e at noon indica a hora.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-bell-infer",
       "version": 1,
-      "value": "O próprio cachorro parece substituir o sino para anunciar o almoço.",
-      "why": "O próprio cachorro parece substituir o sino para anunciar o almoço.",
+      "value": "O próprio cachorro parece substituir o sino para anunciar o almoço",
+      "why": "Mesmo sem o sino da escola, o cão reage no horário habitual da refeição.",
       "variants": []
     }
   }

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-an-unexpected-refund",
+  "version": 1,
+  "level": "A2",
+  "name": "An Unexpected Refund",
+  "theme": "Negócios",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    24
+  ],
+  "title": "An Unexpected Refund",
+  "genre": "E-mail",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-an-unexpected-refund-828affab",
+        "version": 1,
+        "en": "Dear Mia, we charged you twice for your order last week. We are sorry about the mistake.",
+        "pt": "Prezada Mia, cobramos duas vezes pelo seu pedido na semana passada. Pedimos desculpas pelo erro.",
+        "alternatives": [
+          "Cara Mia, cobramos duas vezes pelo seu pedido na semana passada. Pedimos desculpas pelo erro."
+        ],
+        "english": [
+          "Dear Mia, we charged you twice for your order last week. We're sorry about the mistake."
+        ],
+        "synonyms": [
+          [
+            "charged",
+            "cobramos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Twice indica duas cobranças para o mesmo pedido."
+      },
+      {
+        "id": "a2-text-an-unexpected-refund-c04357d7",
+        "version": 1,
+        "en": "We have just returned the extra payment to your account.",
+        "pt": "Acabamos de devolver o pagamento extra à sua conta.",
+        "alternatives": [
+          "Acabamos de devolver o pagamento adicional à sua conta."
+        ],
+        "english": [
+          "We've just returned the extra payment to your account."
+        ],
+        "synonyms": [
+          [
+            "just",
+            "acabar de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Have just returned indica uma ação recente com efeito agora."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "charged · cobramos",
+    "just · acabar de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-an-unexpected-refund-question",
+      "version": 1,
+      "prompt": "Que erro a loja corrigiu?",
+      "value": "Uma cobrança duplicada.",
+      "variants": [],
+      "why": "A segunda cobrança foi devolvida."
+    }
+  ]
+}

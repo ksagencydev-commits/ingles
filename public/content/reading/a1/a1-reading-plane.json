@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-plane-detail",
     "version": 1,
-    "value": "No tapete, dentro da casa.",
-    "why": "No tapete, dentro da casa.",
+    "value": "No tapete, dentro da casa",
+    "why": "His plane retoma o avião maior feito pelo irmão.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-plane-infer",
       "version": 1,
-      "value": "O pequeno, pois atravessa a porta e chega ao jardim.",
-      "why": "O pequeno, pois atravessa a porta e chega ao jardim.",
+      "value": "O pequeno, pois atravessa a porta e chega ao jardim",
+      "why": "O maior termina no tapete, enquanto o menor chega até o jardim.",
       "variants": []
     }
   }

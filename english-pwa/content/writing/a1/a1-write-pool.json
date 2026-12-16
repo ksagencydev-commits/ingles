@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-pool",
+  "level": "A1",
+  "topic": "Aula de natação",
+  "objective": "Seu desafio é anunciar uma aula, indicar local e horário e lembrar um item.",
+  "words": 18,
+  "questions": [
+    "Quando será a próxima aula?",
+    "Onde o grupo se encontra?",
+    "Que objeto ninguém pode esquecer?"
+  ],
+  "vocabulary": [
+    "pool · piscina",
+    "towel · toalha"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Anunciar uma aula",
+    "Indicar local e horário",
+    "Lembrar um item"
+  ],
+  "starters": [
+    "Our class starts …",
+    "Please bring …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-pool-model",
+    "en": "Our swimming class is tomorrow. It starts at nine and we meet at the pool. Bring a towel!",
+    "pt": "Nossa aula de natação é amanhã. Começa às nove e nos encontramos na piscina. Traga uma toalha!",
+    "intro": "Tomorrow situa a aula em relação ao dia da mensagem.",
+    "development": "It retoma a aula e we apresenta os participantes.",
+    "ending": "Bring dá ao colega uma tarefa para antes de sair.",
+    "grammar": "O presente simples em starts indica um horário programado.",
+    "rewrite": "Especifique a cor da toalha."
+  }
+}

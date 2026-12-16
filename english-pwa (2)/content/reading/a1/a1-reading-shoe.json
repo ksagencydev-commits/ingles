@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-shoe",
+  "title": "One Red Shoe",
+  "level": "A1",
+  "version": 1,
+  "genre": "Conto",
+  "synopsis": "Um par se separa.",
+  "en": "My baby takes off a red shoe at the market. At home I find only one shoe. The next day a red shoe sits on a box of oranges at the market.",
+  "pt": "Meu bebê tira um sapato vermelho na feira. Em casa encontro só um sapato. No dia seguinte, um sapato vermelho está sobre uma caixa de laranjas na feira.",
+  "minutes": 1,
+  "vocabulary": [
+    "shoe=sapato",
+    "takes off=tira"
+  ],
+  "question": "Onde reaparece o sapato?",
+  "answer": {
+    "id": "a1-reading-shoe-detail",
+    "version": 1,
+    "value": "Sobre uma caixa de laranjas na feira",
+    "why": "On a box of oranges indica o ponto exato na feira.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que alguém o deixou em cima da caixa?",
+    "answer": {
+      "id": "a1-reading-shoe-infer",
+      "version": 1,
+      "value": "Talvez para que a família o visse ao voltar",
+      "why": "A caixa deixa o sapato visível. A intenção de quem o colocou ali não é confirmada.",
+      "variants": []
+    }
+  }
+}

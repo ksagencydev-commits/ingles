@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-open-the-box",
+  "version": 1,
+  "level": "A1",
+  "name": "Open the Box",
+  "theme": "Robótica",
+  "size": "Médio",
+  "counts": [
+    47,
+    47
+  ],
+  "title": "Open the Box",
+  "genre": "Manual",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 47,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-open-the-box-ef271aef",
+        "version": 1,
+        "en": "Take the toy robot out of the box. Put it on a clean table with its face toward you.",
+        "pt": "Tire o robô de brinquedo da caixa. Coloque-o sobre uma mesa limpa com o rosto virado para você.",
+        "alternatives": [
+          "Tire o robô de brinquedo da caixa. Coloque-o em uma mesa limpa com o rosto virado para você."
+        ],
+        "english": [
+          "Take the toy robot out of the box. Put it on a clean table with its face towards you."
+        ],
+        "synonyms": [
+          [
+            "face",
+            "rosto"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Its indica uma parte do robô."
+      },
+      {
+        "id": "a1-text-open-the-box-8747193d",
+        "version": 1,
+        "en": "Press the round button once. Wait for the light to change from yellow to green.",
+        "pt": "Aperte o botão redondo uma vez. Espere a luz mudar de amarelo para verde.",
+        "alternatives": [
+          "Pressione o botão redondo uma vez. Espere a luz mudar de amarelo para verde."
+        ],
+        "english": [
+          "Press the circular button once. Wait for the light to change from yellow to green."
+        ],
+        "synonyms": [
+          [
+            "once",
+            "uma vez"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "From e to descrevem o início e o fim da mudança."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-open-the-box-bec1518d",
+        "version": 1,
+        "en": "Now the robot is ready. Say hello and watch its left hand move.",
+        "pt": "Agora o robô está pronto. Diga olá e veja a mão esquerda dele se mexer.",
+        "alternatives": [
+          "Agora o robô está pronto. Diga olá e veja a mão esquerda dele se mover."
+        ],
+        "english": [
+          "The robot is ready now. Say hello and watch its left hand move."
+        ],
+        "synonyms": [
+          [
+            "left",
+            "esquerda"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Depois de watch e do objeto, move aparece sem to."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "face · rosto",
+    "once · uma vez",
+    "left · esquerda"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-open-the-box-question",
+      "version": 1,
+      "prompt": "O que indica que o robô está pronto?",
+      "value": "Uma luz verde.",
+      "variants": [],
+      "why": "A luz muda quando o robô termina a preparação."
+    }
+  ]
+}

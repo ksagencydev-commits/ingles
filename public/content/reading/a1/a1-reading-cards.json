@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-cards-detail",
     "version": 1,
-    "value": "De trem, segundo a abertura.",
-    "why": "De trem, segundo a abertura.",
+    "value": "De trem, segundo a abertura",
+    "why": "By train identifica o transporte da tia.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-cards-infer",
       "version": 1,
-      "value": "O caminho da tia, pois cada cartão representa uma cidade visitada.",
-      "why": "O caminho da tia, pois cada cartão representa uma cidade visitada.",
+      "value": "O caminho da tia, pois cada cartão representa uma cidade visitada",
+      "why": "A sequência de imagens no mapa acompanha os lugares de onde vieram os cartões.",
       "variants": []
     }
   }

@@ -1,0 +1,83 @@
+{
+  "id": "a1-text-no-more-paper",
+  "version": 1,
+  "level": "A1",
+  "name": "No More Paper",
+  "theme": "Escola",
+  "size": "Curto",
+  "counts": [
+    25,
+    22
+  ],
+  "title": "No More Paper",
+  "genre": "Aviso",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-no-more-paper-73f590f3",
+        "version": 1,
+        "en": "There is no paper in the printer. The questions are on the board.",
+        "pt": "Não há papel na impressora. As perguntas estão no quadro.",
+        "alternatives": [
+          "A impressora está sem papel. As questões estão na lousa."
+        ],
+        "english": [
+          "The printer has no paper. The questions are on the board."
+        ],
+        "synonyms": [
+          [
+            "board",
+            "quadro",
+            "lousa"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "There is no indica ausência."
+      },
+      {
+        "id": "a1-text-no-more-paper-24a65469",
+        "version": 1,
+        "en": "Write your answers in your notebook and bring it to class tomorrow.",
+        "pt": "Escreva as respostas no seu caderno e traga-o para a aula amanhã.",
+        "alternatives": [
+          "Anote suas respostas no caderno e traga o caderno para a aula amanhã."
+        ],
+        "english": [
+          "Put your answers in your notebook and bring it to class tomorrow."
+        ],
+        "synonyms": [
+          [
+            "notebook",
+            "caderno"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "It retoma notebook, um só objeto."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "board · quadro · lousa",
+    "notebook · caderno"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-no-more-paper-question",
+      "version": 1,
+      "prompt": "Onde os alunos devem escrever?",
+      "value": "No caderno.",
+      "variants": [],
+      "why": "O quadro mostra as perguntas, não as respostas."
+    }
+  ]
+}

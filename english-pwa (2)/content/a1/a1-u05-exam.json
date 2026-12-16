@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a1-u05-exam",
+  "level": "A1",
+  "target": "a1-u05",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-7db7fe95c17f491d",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete. The museum opens ___ nine on Fridays.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c866b5c8ccdb4518",
+        "value": "at",
+        "variants": [],
+        "why": "A hora exige at, enquanto o dia recebe on."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ed49ca73dcbd40c9",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Escreva 30º em inglês por extenso.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-cd42e00142264c54",
+        "value": "thirtieth",
+        "variants": [],
+        "why": "Thirty troca o y por ieth."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0c24eab03d6644ce",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The fair is on Saturday at noon. We arrive at eleven. Quantas horas antes chegamos?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-90bf73b9e5bc4475",
+        "value": "1",
+        "variants": [
+          "uma",
+          "uma hora",
+          "one"
+        ],
+        "why": "Meio-dia vem uma hora depois das onze."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9b72713104db465f",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva um convite com dia da semana, mês, dia do mês e hora.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-c5a7f10882fc48c9",
+        "value": "Come to our picnic on Saturday, May 10, at two.",
+        "variants": [],
+        "why": "Verifique a ordem dos dados, as maiúsculas e o uso de on e at."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5c600affa3f341a6",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza usando palavras. Tenho quinze minutos.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-59c8b5f5900c431f",
+        "value": "I have fifteen minutes.",
+        "variants": [
+          "I've got fifteen minutes."
+        ],
+        "why": "Fifteen é quinze. Use minutes no plural."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-dd68847b685a482d",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual o número do dia de dezembro? Use algarismos.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-94f39b8f07594a60",
+        "value": "31",
+        "variants": [],
+        "why": "Thirty-first indica o último dia de dezembro."
+      },
+      "source": "The concert is on December thirty-first at half past seven."
+    },
+    {
+      "version": 1,
+      "id": "r-0b81e301c9664e71",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Diga quando é seu aniversário e descreva a estação nesse mês onde mora.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-55e5799d9f374888",
+        "value": "My birthday is on February second. It's summer here in Brazil.",
+        "variants": [],
+        "why": "Inclua o mês, o ordinal e uma estação compatível com o lugar escolhido."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-noticia-simulada-agua",
+  "title": "Notícia simulada · Água",
+  "level": "A1",
+  "version": 1,
+  "en": "Town news. There is no water at the sports center this morning. The showers are closed until noon.",
+  "pt": "Notícias da cidade. Não há água no centro esportivo esta manhã. Os chuveiros ficam fechados até o meio-dia.",
+  "seconds": 12,
+  "difficulty": "Consolidação",
+  "question": "Que serviço está indisponível?",
+  "answer": {
+    "id": "a1-listening-noticia-simulada-agua-answer",
+    "version": 1,
+    "value": "Os chuveiros.",
+    "variants": [],
+    "why": "A notícia especifica showers, sem afirmar que todo o centro fechou."
+  }
+}

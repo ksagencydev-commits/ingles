@@ -1,0 +1,160 @@
+{
+  "id": "a1-text-a-seat-at-the-family-table",
+  "version": 1,
+  "level": "A1",
+  "name": "A Seat at the Family Table",
+  "theme": "Família",
+  "size": "Longo",
+  "counts": [
+    98,
+    96
+  ],
+  "title": "A Seat at the Family Table",
+  "genre": "Memória",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 98,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-seat-at-the-family-table-c49061bb",
+        "version": 1,
+        "en": "On Sundays my grandmother puts a big table in the yard. She counts the people in our family and brings one extra chair.",
+        "pt": "Aos domingos minha avó põe uma mesa grande no quintal. Ela conta as pessoas da nossa família e traz uma cadeira a mais.",
+        "alternatives": [
+          "Aos domingos minha avó coloca uma mesa grande no quintal. Ela conta as pessoas da nossa família e traz uma cadeira a mais."
+        ],
+        "english": [
+          "Every Sunday my grandmother puts a big table in the yard. She counts the people in our family and brings one extra chair."
+        ],
+        "synonyms": [
+          [
+            "extra",
+            "a mais"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 20,
+        "why": "Extra aparece antes de chair e indica uma unidade além da conta."
+      },
+      {
+        "id": "a1-text-a-seat-at-the-family-table-cdfd93bc",
+        "version": 1,
+        "en": "I always ask the same question. “Who is that chair for?” Grandma smiles and says, “Wait and see.”",
+        "pt": "Sempre faço a mesma pergunta. “Para quem é aquela cadeira?” Vovó sorri e diz “Espere para ver”.",
+        "alternatives": [
+          "Eu sempre faço a mesma pergunta. “Para quem é aquela cadeira?” Vovó sorri e diz “Espere para ver”."
+        ],
+        "english": [
+          "I always ask the same question. “Who is that chair for?” My grandmother smiles and says, “Wait and see.”"
+        ],
+        "synonyms": [
+          [
+            "wait and see",
+            "espere para ver"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Who aparece no começo da pergunta. A preposição for fica no fim."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-seat-at-the-family-table-72348079",
+        "version": 1,
+        "en": "Today a new neighbor walks past our gate with a little dog. She stops to smell the fresh bread.",
+        "pt": "Hoje uma vizinha nova passa pelo nosso portão com um cachorrinho. Ela para para sentir o cheiro do pão fresco.",
+        "alternatives": [
+          "Hoje uma vizinha nova passa pelo nosso portão com um cão pequeno. Ela para para sentir o cheiro do pão fresco."
+        ],
+        "english": [
+          "Today a new neighbor walks past our gate with a small dog. She stops to smell the fresh bread."
+        ],
+        "synonyms": [
+          [
+            "walks past",
+            "passa por"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "To smell explica o motivo da parada."
+      },
+      {
+        "id": "a1-text-a-seat-at-the-family-table-eb7f24a0",
+        "version": 1,
+        "en": "My grandmother opens the gate. “Come and sit with us,” she says. Our neighbor sits down and tells us her name.",
+        "pt": "Minha avó abre o portão. “Venha se sentar com a gente”, diz ela. Nossa vizinha se senta e diz seu nome.",
+        "alternatives": [
+          "Minha avó abre o portão. “Venha se sentar conosco”, diz ela. Nossa vizinha se senta e diz seu nome."
+        ],
+        "english": [
+          "My grandmother opens the gate. “Come sit with us,” she says. Our neighbor sits down and tells us her name."
+        ],
+        "synonyms": [
+          [
+            "sit down",
+            "sentar-se"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Us inclui a avó e a família."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-seat-at-the-family-table-76d517b7",
+        "version": 1,
+        "en": "I bring a bowl of water for the dog. Now everyone has a place at our table.",
+        "pt": "Trago uma tigela de água para o cachorro. Agora todos têm lugar à nossa mesa.",
+        "alternatives": [
+          "Eu trago uma tigela de água para o cachorro. Agora todos têm lugar à nossa mesa."
+        ],
+        "english": [
+          "I bring a bowl of water for the dog. Now everybody has a place at our table."
+        ],
+        "synonyms": [
+          [
+            "bowl",
+            "tigela"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Everyone inclui o grupo inteiro, mas recebe o verbo singular has."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "extra · a mais",
+    "wait and see · espere para ver",
+    "walks past · passa por",
+    "sit down · sentar-se",
+    "bowl · tigela"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-seat-at-the-family-table-question",
+      "version": 1,
+      "prompt": "Por que a cadeira vazia tem importância?",
+      "value": "Ela permite acolher uma visita inesperada.",
+      "variants": [],
+      "why": "A avó deixa o lugar disponível e convida a nova vizinha."
+    }
+  ]
+}

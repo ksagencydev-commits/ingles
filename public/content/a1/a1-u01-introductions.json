@@ -121,6 +121,18 @@
       "id": "r-318dd88e72bf451f",
       "en": "I'm from Brazil, too.",
       "pt": "Também sou do Brasil."
+    },
+    {
+      "id": "r-6ae8d602b75f420e",
+      "version": 1,
+      "en": "My hometown is near Recife.",
+      "pt": "Minha cidade natal fica perto de Recife."
+    },
+    {
+      "id": "r-7d3e0d9d1cfd442c",
+      "version": 1,
+      "en": "Mia is my classmate.",
+      "pt": "Mia é minha colega de turma."
     }
   ],
   "words": [
@@ -354,6 +366,50 @@
       "error": "Não confunda too com two, o número dois.",
       "tts": "too",
       "pronunciation": "tú"
+    },
+    {
+      "id": "r-fe80d3d905b84d87",
+      "version": 1,
+      "en": "hometown",
+      "pt": "cidade natal",
+      "ipa": "/ˈhoʊmtaʊn/",
+      "pronunciation": "hôum-taun",
+      "pos": "substantivo",
+      "collocation": "my hometown",
+      "usage": "Cidade onde a pessoa nasceu ou cresceu.",
+      "definition": "Cidade onde a pessoa nasceu ou cresceu.",
+      "error": "Pode ser diferente da cidade atual.",
+      "level": "A1",
+      "category": "Nice to Meet You",
+      "tts": "hometown",
+      "example": "r-6ae8d602b75f420e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hometown"
+      ]
+    },
+    {
+      "id": "r-93390cdda7774965",
+      "version": 1,
+      "en": "classmate",
+      "pt": "colega de turma",
+      "ipa": "/ˈklæsmeɪt/",
+      "pronunciation": "clés-mêit",
+      "pos": "substantivo",
+      "collocation": "a new classmate",
+      "usage": "Pessoa que estuda na mesma turma.",
+      "definition": "Pessoa que estuda na mesma turma.",
+      "error": "Não confunda com colega de trabalho, coworker.",
+      "level": "A1",
+      "category": "Nice to Meet You",
+      "tts": "classmate",
+      "example": "r-7d3e0d9d1cfd442c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "classmate"
+      ]
     }
   ],
   "cards": [
@@ -476,6 +532,30 @@
       "back": "também",
       "category": "Nice to Meet You",
       "why": "Acrescenta uma informação igual à anterior."
+    },
+    {
+      "id": "r-fd28e658edef4d72",
+      "version": 1,
+      "lesson": "a1-u01-introductions",
+      "word": "r-fe80d3d905b84d87",
+      "example": "r-6ae8d602b75f420e",
+      "front": "hometown",
+      "back": "cidade natal",
+      "category": "Nice to Meet You",
+      "level": "A1",
+      "why": "Cidade onde a pessoa nasceu ou cresceu."
+    },
+    {
+      "id": "r-0b0dc08bfff34d15",
+      "version": 1,
+      "lesson": "a1-u01-introductions",
+      "word": "r-93390cdda7774965",
+      "example": "r-7d3e0d9d1cfd442c",
+      "front": "classmate",
+      "back": "colega de turma",
+      "category": "Nice to Meet You",
+      "level": "A1",
+      "why": "Pessoa que estuda na mesma turma."
     }
   ],
   "exercises": [

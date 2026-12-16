@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-sala-nova",
+  "title": "Diálogo · Sala nova",
+  "level": "A1",
+  "version": 1,
+  "en": "Can I sit here? Sorry, that's Mia's seat. This one is free.",
+  "pt": "Posso sentar aqui? Desculpe, esse é o lugar da Mia. Este está livre.",
+  "seconds": 8,
+  "difficulty": "Em progresso",
+  "question": "O primeiro lugar está disponível?",
+  "answer": {
+    "id": "a1-listening-dialogo-sala-nova-answer",
+    "version": 1,
+    "value": "Não, é da Mia.",
+    "variants": [],
+    "why": "Mia's indica posse. A alternativa aparece depois."
+  }
+}

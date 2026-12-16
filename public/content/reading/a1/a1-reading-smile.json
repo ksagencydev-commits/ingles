@@ -5,8 +5,8 @@
   "version": 1,
   "genre": "Humor",
   "synopsis": "Uma tentativa de foto de família.",
-  "en": "We stand in a line for a family photo. Everyone smiles except the baby. Dad puts a banana on his head. The baby laughs. Now nobody can stand still.",
-  "pt": "Ficamos em fila para uma foto de família. Todos sorriem menos o bebê. Papai põe uma banana na cabeça. O bebê ri. Agora ninguém consegue ficar parado.",
+  "en": "We stand in a line for a family photo. Everyone smiles except the baby. Dad puts a banana on his head. The baby laughs. We all laugh. Now nobody can stand still.",
+  "pt": "Ficamos em fila para uma foto de família. Todos sorriem menos o bebê. Papai põe uma banana na cabeça. O bebê ri. Todos rimos. Agora ninguém consegue ficar parado.",
   "minutes": 1,
   "vocabulary": [
     "except=exceto",
@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-smile-detail",
     "version": 1,
-    "value": "O bebê é a única exceção.",
-    "why": "O bebê é a única exceção.",
+    "value": "O bebê é a única exceção",
+    "why": "Except separa o bebê do grupo que já estava sorrindo.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-smile-infer",
       "version": 1,
-      "value": "Ele faz o bebê rir, mas a agitação dificulta a foto.",
-      "why": "Ele faz o bebê rir, mas a agitação dificulta a foto.",
+      "value": "Ele faz o bebê rir, mas a agitação dificulta a foto",
+      "why": "O objetivo era fazer o bebê sorrir, mas a banana também provoca movimento no restante da família.",
       "variants": []
     }
   }

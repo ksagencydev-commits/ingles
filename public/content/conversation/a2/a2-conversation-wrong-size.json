@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-wrong-size",
+  "title": "Uma troca na loja",
+  "level": "A2",
+  "context": "Você trouxe uma jaqueta que não serviu.",
+  "objective": "Escolha uma numeração maior ou peça para experimentar outro modelo.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-wrong-size-start",
+      "speaker": "Vendedora",
+      "en": "What's wrong with the jacket?",
+      "pt": "Qual é o problema com a jaqueta?",
+      "next": [
+        "a2-conversation-wrong-size-a",
+        "a2-conversation-wrong-size-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-wrong-size-a",
+      "speaker": "Você",
+      "en": "It's too tight. Can I exchange it for a larger size?",
+      "pt": "Está apertada demais. Posso trocar por um tamanho maior?",
+      "next": [
+        "a2-conversation-wrong-size-aend"
+      ],
+      "why": "Too tight indica que a peça não serve. Larger estabelece a comparação."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-wrong-size-aend",
+      "speaker": "Vendedora",
+      "en": "Let me check if we have a large one.",
+      "pt": "Vou verificar se temos uma grande.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-wrong-size-b",
+      "speaker": "Você",
+      "en": "The sleeves are too long. May I try that blue one?",
+      "pt": "As mangas estão compridas demais. Posso experimentar aquela azul?",
+      "next": [
+        "a2-conversation-wrong-size-bend"
+      ],
+      "why": "One evita repetir jacket e May I torna o pedido educado."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-wrong-size-bend",
+      "speaker": "Vendedora",
+      "en": "Yes, the fitting room is on your right.",
+      "pt": "Sim, o provador fica à sua direita.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Vendedora",
+    "Você"
+  ],
+  "vocabulary": [
+    "tight=apertado",
+    "exchange=trocar"
+  ],
+  "expressions": [
+    "It's too tight. Can I exchange it for a larger size?=Está apertada demais. Posso trocar por um tamanho maior?",
+    "The sleeves are too long. May I try that blue one?=As mangas estão compridas demais. Posso experimentar aquela azul?"
+  ]
+}

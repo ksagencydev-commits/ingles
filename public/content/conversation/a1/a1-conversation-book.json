@@ -11,7 +11,7 @@
       "version": 1,
       "speaker": "Ivy",
       "en": "Do you like the ending?",
-      "pt": "Gostou do final?",
+      "pt": "Você gosta do final?",
       "next": [
         "a1-conversation-book-a",
         "a1-conversation-book-b"
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Funny indica humor.",
-    "For me apresenta uma opinião pessoal."
+    "ending=final",
+    "joke=piada"
+  ],
+  "expressions": [
+    "too sad for me=triste demais para mim",
+    "I understand.=Entendo."
+  ],
+  "characters": [
+    "Ivy",
+    "Você"
   ]
 }

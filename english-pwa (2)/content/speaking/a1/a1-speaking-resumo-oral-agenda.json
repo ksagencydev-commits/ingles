@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resumo-oral-agenda",
+  "title": "Resumo oral · Agenda",
+  "level": "A1",
+  "version": 1,
+  "en": "Leo has English at nine and lunch at noon. He is free after lunch.",
+  "pt": "Leo tem inglês às nove e almoço ao meio-dia. Ele está livre depois do almoço.",
+  "prompt": "Resuma a agenda de Leo. Inglês às nove, almoço ao meio-dia, tarde livre.",
+  "seconds": 30,
+  "vocabulary": [
+    "noon = meio-dia",
+    "after = depois"
+  ],
+  "criteria": [
+    "Usei at com horas?",
+    "Resumi a disponibilidade?"
+  ]
+}

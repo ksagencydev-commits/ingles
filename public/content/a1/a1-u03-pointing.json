@@ -120,6 +120,18 @@
       "id": "r-20a6a49fed764539",
       "en": "This shoe is too small.",
       "pt": "Este sapato é pequeno demais."
+    },
+    {
+      "id": "r-909b5e3b460e40b1",
+      "version": 1,
+      "en": "Those chairs over there are free.",
+      "pt": "Aquelas cadeiras ali estão livres."
+    },
+    {
+      "id": "r-7cf3cb815c4a4260",
+      "version": 1,
+      "en": "Put these boxes right here.",
+      "pt": "Coloque estas caixas bem aqui."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Calçado que cobre o pé.",
       "error": "O par contém dois shoes.",
       "tts": "shoe"
+    },
+    {
+      "id": "r-edec248dad594347",
+      "version": 1,
+      "en": "over there",
+      "pt": "ali adiante",
+      "ipa": "/ˈoʊvər ðɛr/",
+      "pronunciation": "ôu-ver dhér",
+      "pos": "expressão",
+      "collocation": "look over there",
+      "usage": "Indica um ponto afastado.",
+      "definition": "Indica um ponto afastado.",
+      "error": "Here aponta para perto.",
+      "level": "A1",
+      "category": "This or That?",
+      "tts": "over there",
+      "example": "r-909b5e3b460e40b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "over there"
+      ]
+    },
+    {
+      "id": "r-fc702850f2444f29",
+      "version": 1,
+      "en": "right here",
+      "pt": "bem aqui",
+      "ipa": "/raɪt hɪr/",
+      "pronunciation": "ráit hír",
+      "pos": "expressão",
+      "collocation": "sit right here",
+      "usage": "Destaca uma posição próxima e exata.",
+      "definition": "Destaca uma posição próxima e exata.",
+      "error": "Right não indica direita aqui.",
+      "level": "A1",
+      "category": "This or That?",
+      "tts": "right here",
+      "example": "r-7cf3cb815c4a4260",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "right here"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "sapato",
       "category": "This or That?",
       "why": "Calçado que cobre o pé."
+    },
+    {
+      "id": "r-6f3bfbfcfa304835",
+      "version": 1,
+      "lesson": "a1-u03-pointing",
+      "word": "r-edec248dad594347",
+      "example": "r-909b5e3b460e40b1",
+      "front": "over there",
+      "back": "ali adiante",
+      "category": "This or That?",
+      "level": "A1",
+      "why": "Indica um ponto afastado."
+    },
+    {
+      "id": "r-f8f01f6ecc394db1",
+      "version": 1,
+      "lesson": "a1-u03-pointing",
+      "word": "r-fc702850f2444f29",
+      "example": "r-7cf3cb815c4a4260",
+      "front": "right here",
+      "back": "bem aqui",
+      "category": "This or That?",
+      "level": "A1",
+      "why": "Destaca uma posição próxima e exata."
     }
   ],
   "exercises": [

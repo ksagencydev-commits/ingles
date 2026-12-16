@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-o-onibus",
+  "title": "Diálogo · O ônibus",
+  "level": "A1",
+  "version": 1,
+  "en": "Is this the bus to the zoo? No, take number nine.",
+  "pt": "Este é o ônibus para o zoológico? Não, pegue o número nove.",
+  "seconds": 7,
+  "difficulty": "Em progresso",
+  "question": "Qual número leva ao zoológico?",
+  "answer": {
+    "id": "a1-listening-dialogo-o-onibus-answer",
+    "version": 1,
+    "value": "9",
+    "variants": [],
+    "why": "Take number nine dá a instrução correta."
+  }
+}

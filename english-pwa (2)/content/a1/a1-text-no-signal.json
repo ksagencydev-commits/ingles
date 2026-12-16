@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-no-signal",
+  "version": 1,
+  "level": "A1",
+  "name": "No Signal",
+  "theme": "Viagem",
+  "size": "Curto",
+  "counts": [
+    25,
+    25
+  ],
+  "title": "No Signal",
+  "genre": "Mensagem",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-no-signal-6e778bc8",
+        "version": 1,
+        "en": "My phone has no signal at the airport. I cannot call you.",
+        "pt": "Meu celular está sem sinal no aeroporto. Não consigo ligar para você.",
+        "alternatives": [
+          "Meu telefone não tem sinal no aeroporto. Não posso te ligar."
+        ],
+        "english": [
+          "My phone has no signal at the airport. I can't call you."
+        ],
+        "synonyms": [
+          [
+            "signal",
+            "sinal"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "Cannot indica que a ligação não é possível."
+      },
+      {
+        "id": "a1-text-no-signal-c2bab832",
+        "version": 1,
+        "en": "Wait by the exit with a sign. Write my name in big letters.",
+        "pt": "Espere perto da saída com uma placa. Escreva meu nome em letras grandes.",
+        "alternatives": [
+          "Aguarde junto à saída com uma placa. Escreva o meu nome com letras grandes."
+        ],
+        "english": [
+          "Wait near the exit with a sign. Write my name in large letters."
+        ],
+        "synonyms": [
+          [
+            "exit",
+            "saída"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "By localiza a pessoa perto da saída."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "signal · sinal",
+    "exit · saída"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-no-signal-question",
+      "version": 1,
+      "prompt": "Como a pessoa vai encontrar o amigo?",
+      "value": "Por uma placa com seu nome.",
+      "variants": [],
+      "why": "A placa substitui a ligação que não funciona."
+    }
+  ]
+}

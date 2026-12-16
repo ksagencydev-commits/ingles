@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-roll-detail",
     "version": 1,
-    "value": "Às nove, segundo a placa.",
-    "why": "Às nove, segundo a placa.",
+    "value": "Às nove, segundo a placa",
+    "why": "At nine marca a nova fornada. Às oito o pão já tinha acabado.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-roll-infer",
       "version": 1,
-      "value": "Para os clientes saberem quando voltar depois que o pão acaba.",
-      "why": "Para os clientes saberem quando voltar depois que o pão acaba.",
+      "value": "Para os clientes saberem quando voltar depois que o pão acaba",
+      "why": "A placa dá uma hora para a próxima fornada a quem chegou tarde para a anterior.",
       "variants": []
     }
   }

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-dog",
+  "level": "A1",
+  "topic": "Passeio com cachorro",
+  "objective": "Seu desafio é apresentar um cachorro, contar o que ele faz e indicar a volta.",
+  "words": 19,
+  "questions": [
+    "Qual é o nome do cachorro?",
+    "O que ele costuma fazer antes de beber água?",
+    "Como termina o passeio?"
+  ],
+  "vocabulary": [
+    "walk · passeio",
+    "ball · bola"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Apresentar um cachorro",
+    "Contar o que ele faz",
+    "Indicar a volta"
+  ],
+  "starters": [
+    "I take …",
+    "After the walk …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como then?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-dog-model",
+    "en": "I take Max for a walk. He runs after a ball, then he drinks water. We go home together.",
+    "pt": "Levo Max para passear. Ele corre atrás de uma bola e depois bebe água. Voltamos para casa juntos.",
+    "intro": "Take Max for a walk identifica o animal e a atividade.",
+    "development": "Then coloca a pausa para beber depois da corrida.",
+    "ending": "Together reúne os dois participantes na volta.",
+    "grammar": "Go home indica destino sem a preposição to.",
+    "rewrite": "Indique quanto tempo dura o passeio."
+  }
+}

@@ -120,6 +120,18 @@
       "id": "r-01ea975c38654e35",
       "en": "The team is busy.",
       "pt": "A equipe está ocupada."
+    },
+    {
+      "id": "r-140706a5d6b34aa3",
+      "version": 1,
+      "en": "I am thirsty after class.",
+      "pt": "Estou com sede depois da aula."
+    },
+    {
+      "id": "r-4eebc0d302384fc1",
+      "version": 1,
+      "en": "We are cold outside.",
+      "pt": "Estamos com frio lá fora."
     }
   ],
   "words": [
@@ -367,6 +379,50 @@
       "error": "O s soa como z.",
       "tts": "busy",
       "pronunciation": "bí-zi"
+    },
+    {
+      "id": "r-4da1d0bfacb74184",
+      "version": 1,
+      "en": "thirsty",
+      "pt": "com sede",
+      "ipa": "/ˈθɝsti/",
+      "pronunciation": "thârs-ti",
+      "pos": "adjetivo",
+      "collocation": "be thirsty",
+      "usage": "Com vontade de beber água.",
+      "definition": "Com vontade de beber água.",
+      "error": "Combine com be, não have.",
+      "level": "A1",
+      "category": "I Am, You Are",
+      "tts": "thirsty",
+      "example": "r-140706a5d6b34aa3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "thirsty"
+      ]
+    },
+    {
+      "id": "r-2bf4a91f0f9c4ff1",
+      "version": 1,
+      "en": "cold",
+      "pt": "com frio",
+      "ipa": "/koʊld/",
+      "pronunciation": "côuld",
+      "pos": "adjetivo",
+      "collocation": "feel cold",
+      "usage": "Descreve a sensação de frio.",
+      "definition": "Descreve a sensação de frio.",
+      "error": "I have a cold indica resfriado.",
+      "level": "A1",
+      "category": "I Am, You Are",
+      "tts": "cold",
+      "example": "r-4eebc0d302384fc1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cold"
+      ]
     }
   ],
   "cards": [
@@ -489,6 +545,30 @@
       "back": "ocupado",
       "category": "I Am, You Are",
       "why": "Com muitas tarefas."
+    },
+    {
+      "id": "r-713e1c2d9c874e9c",
+      "version": 1,
+      "lesson": "a1-u02-positive",
+      "word": "r-4da1d0bfacb74184",
+      "example": "r-140706a5d6b34aa3",
+      "front": "thirsty",
+      "back": "com sede",
+      "category": "I Am, You Are",
+      "level": "A1",
+      "why": "Com vontade de beber água."
+    },
+    {
+      "id": "r-cc6d56858b7e4208",
+      "version": 1,
+      "lesson": "a1-u02-positive",
+      "word": "r-2bf4a91f0f9c4ff1",
+      "example": "r-4eebc0d302384fc1",
+      "front": "cold",
+      "back": "com frio",
+      "category": "I Am, You Are",
+      "level": "A1",
+      "why": "Descreve a sensação de frio."
     }
   ],
   "exercises": [

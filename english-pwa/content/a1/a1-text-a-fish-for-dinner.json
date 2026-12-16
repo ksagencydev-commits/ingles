@@ -1,0 +1,113 @@
+{
+  "id": "a1-text-a-fish-for-dinner",
+  "version": 1,
+  "level": "A1",
+  "name": "A Fish for Dinner",
+  "theme": "Economia",
+  "size": "Médio",
+  "counts": [
+    46,
+    44
+  ],
+  "title": "A Fish for Dinner",
+  "genre": "Diálogo",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 46,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-fish-for-dinner-e7d71f6f",
+        "version": 1,
+        "en": "“Good evening. How much is that fish?” “It is eight reais. It is fresh from the river.”",
+        "pt": "“Boa noite. Quanto custa aquele peixe?” “Custa oito reais. É um peixe fresco do rio.”",
+        "alternatives": [
+          "“Boa noite. Quanto é aquele peixe?” “Custa oito reais. É um peixe fresco do rio.”"
+        ],
+        "english": [
+          "“Good evening. How much is that fish?” “It's eight reais. It is fresh from the river.”"
+        ],
+        "synonyms": [
+          [
+            "how much",
+            "quanto"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "eight"
+        ],
+        "weight": 33,
+        "why": "How much pergunta o preço de um item."
+      },
+      {
+        "id": "a1-text-a-fish-for-dinner-0456a8b5",
+        "version": 1,
+        "en": "“I have ten reais. Is that enough for the fish and a lemon?” “A lemon costs three reais today.”",
+        "pt": "“Tenho dez reais. Isso dá para comprar o peixe e um limão?” “Um limão custa três reais hoje.”",
+        "alternatives": [
+          "“Eu tenho dez reais. Isso dá para comprar o peixe e um limão?” “Um limão custa três reais hoje.”"
+        ],
+        "english": [
+          "“I have ten reais. Is that enough for the fish and a lemon?” “A lemon is three reais today.”"
+        ],
+        "synonyms": [
+          [
+            "enough",
+            "suficiente"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "ten",
+          "three"
+        ],
+        "weight": 33,
+        "why": "Enough for relaciona o valor disponível aos itens."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-fish-for-dinner-09075065",
+        "version": 1,
+        "en": "“Just the fish, then. I have some salt at home.”",
+        "pt": "“Então só o peixe. Tenho um pouco de sal em casa.”",
+        "alternatives": [
+          "“Então apenas o peixe. Tenho um pouco de sal em casa.”"
+        ],
+        "english": [
+          "“Then just the fish. I have some salt at home.”"
+        ],
+        "synonyms": [
+          [
+            "just",
+            "apenas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Just limita o pedido ao peixe."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "how much · quanto",
+    "enough · suficiente",
+    "just · apenas"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-fish-for-dinner-question",
+      "version": 1,
+      "prompt": "Quanto sobra depois da compra?",
+      "value": "Dois reais.",
+      "variants": [],
+      "why": "O preço é oito reais e a pessoa tem dez."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-old-camera",
+  "version": 1,
+  "level": "A2",
+  "name": "The Old Camera",
+  "theme": "Família",
+  "size": "Muito curto",
+  "counts": [
+    31,
+    27
+  ],
+  "title": "The Old Camera",
+  "genre": "Entrevista",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 31,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-old-camera-31a2cad3",
+        "version": 1,
+        "en": "“How long have you had this camera?” “I have had it for fifteen years. My aunt gave it to me.”",
+        "pt": "“Há quanto tempo você tem esta câmera?” “Tenho há quinze anos. Minha tia me deu de presente.”",
+        "alternatives": [
+          "“Há quanto tempo você tem essa câmera?” “Tenho há quinze anos. Minha tia me deu de presente.”"
+        ],
+        "english": [
+          "“How long have you had this camera?” “I've had it for fifteen years. My aunt gave it to me.”"
+        ],
+        "synonyms": [
+          [
+            "how long",
+            "há quanto tempo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Have had expressa posse que começou antes e continua hoje."
+      },
+      {
+        "id": "a2-text-the-old-camera-a440401f",
+        "version": 1,
+        "en": "“Does it still work?” “Yes, but it needs a new battery.”",
+        "pt": "“Ela ainda funciona?” “Sim, mas precisa de uma bateria nova.”",
+        "alternatives": [
+          "“Ela ainda funciona?” “Sim, mas precisa de uma nova bateria.”"
+        ],
+        "english": [
+          "“Does it still work?” “Yes, but the camera needs a new battery.”"
+        ],
+        "synonyms": [
+          [
+            "still",
+            "ainda"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Still indica continuidade."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "how long · há quanto tempo",
+    "still · ainda"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-old-camera-question",
+      "version": 1,
+      "prompt": "Há quanto tempo a pessoa tem a câmera?",
+      "value": "Há quinze anos.",
+      "variants": [],
+      "why": "For indica duração."
+    }
+  ]
+}

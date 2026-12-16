@@ -120,6 +120,18 @@
       "id": "r-19c717304c424a3e",
       "en": "A hundred people are here.",
       "pt": "Cem pessoas estão aqui."
+    },
+    {
+      "id": "r-2b028cbd06524a14",
+      "version": 1,
+      "en": "Buy half a dozen eggs.",
+      "pt": "Compre meia dúzia de ovos."
+    },
+    {
+      "id": "r-0c762f64696b4c87",
+      "version": 1,
+      "en": "I have one pair of boots.",
+      "pt": "Tenho um par de botas."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Dez dezenas.",
       "error": "Mantenha a forma depois de three.",
       "tts": "hundred"
+    },
+    {
+      "id": "r-ffbac370d3ad47c3",
+      "version": 1,
+      "en": "half a dozen",
+      "pt": "meia dúzia",
+      "ipa": "/hæf ə ˈdʌzən/",
+      "pronunciation": "héf a dâ-zan",
+      "pos": "expressão",
+      "collocation": "half a dozen eggs",
+      "usage": "Grupo de seis unidades.",
+      "definition": "Grupo de seis unidades.",
+      "error": "Não confunda com uma dúzia inteira.",
+      "level": "A1",
+      "category": "How Many? Which One?",
+      "tts": "half a dozen",
+      "example": "r-2b028cbd06524a14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "half a dozen"
+      ]
+    },
+    {
+      "id": "r-f3fea84027154788",
+      "version": 1,
+      "en": "pair",
+      "pt": "par",
+      "ipa": "/pɛr/",
+      "pronunciation": "pér",
+      "pos": "substantivo",
+      "collocation": "a pair of socks",
+      "usage": "Conjunto de dois itens usados juntos.",
+      "definition": "Conjunto de dois itens usados juntos.",
+      "error": "Use of antes dos itens.",
+      "level": "A1",
+      "category": "How Many? Which One?",
+      "tts": "pair",
+      "example": "r-0c762f64696b4c87",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pair"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "cem",
       "category": "How Many? Which One?",
       "why": "Dez dezenas."
+    },
+    {
+      "id": "r-77e86c97085548b5",
+      "version": 1,
+      "lesson": "a1-u05-numbers",
+      "word": "r-ffbac370d3ad47c3",
+      "example": "r-2b028cbd06524a14",
+      "front": "half a dozen",
+      "back": "meia dúzia",
+      "category": "How Many? Which One?",
+      "level": "A1",
+      "why": "Grupo de seis unidades."
+    },
+    {
+      "id": "r-ce5d190862b54c78",
+      "version": 1,
+      "lesson": "a1-u05-numbers",
+      "word": "r-f3fea84027154788",
+      "example": "r-0c762f64696b4c87",
+      "front": "pair",
+      "back": "par",
+      "category": "How Many? Which One?",
+      "level": "A1",
+      "why": "Conjunto de dois itens usados juntos."
     }
   ],
   "exercises": [

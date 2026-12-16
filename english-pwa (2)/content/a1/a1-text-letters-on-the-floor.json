@@ -1,0 +1,160 @@
+{
+  "id": "a1-text-letters-on-the-floor",
+  "version": 1,
+  "level": "A1",
+  "name": "Letters on the Floor",
+  "theme": "Literatura",
+  "size": "Longo",
+  "counts": [
+    112,
+    103
+  ],
+  "title": "Letters on the Floor",
+  "genre": "Conto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 112,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-letters-on-the-floor-4232c432",
+        "version": 1,
+        "en": "My father makes letters from pieces of wood. He paints them in bright colors and puts them in an old shoe box. The box is for my little brother.",
+        "pt": "Meu pai faz letras com pedaços de madeira. Ele as pinta com cores vivas e as coloca em uma caixa de sapatos velha. A caixa é para meu irmãozinho.",
+        "alternatives": [
+          "Meu pai faz letras com pedaços de madeira. Ele as pinta com cores vivas e as coloca em uma caixa de sapatos velha. A caixa é para meu irmão mais novo."
+        ],
+        "english": [
+          "My father makes letters from pieces of wood. He paints them in bright colors and puts them in an old shoe box. The box is for my younger brother."
+        ],
+        "synonyms": [
+          [
+            "wood",
+            "madeira"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "From indica a matéria-prima das letras."
+      },
+      {
+        "id": "a1-text-letters-on-the-floor-e1060311",
+        "version": 1,
+        "en": "Every evening we sit on the floor. I choose a letter. My brother looks for something in the room with the same first letter.",
+        "pt": "Toda noite nos sentamos no chão. Escolho uma letra. Meu irmão procura algo na sala com a mesma letra inicial.",
+        "alternatives": [
+          "Toda noite nos sentamos no chão. Escolho uma letra. Meu irmão procura alguma coisa na sala com a mesma letra inicial."
+        ],
+        "english": [
+          "Every evening we sit on the floor. I pick a letter. My brother looks for something in the room with the same first letter."
+        ],
+        "synonyms": [
+          [
+            "look for",
+            "procurar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Look for expressa a busca. Find indica o resultado."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-letters-on-the-floor-bad24231",
+        "version": 1,
+        "en": "Today I choose B. He points at a book, a ball and a brown bear on the sofa. Then he gives me a difficult letter.",
+        "pt": "Hoje escolho B. Ele aponta para um livro, uma bola e um urso marrom no sofá. Depois me dá uma letra difícil.",
+        "alternatives": [
+          "Hoje escolho B. Ele aponta para um livro, uma bola e um urso marrom no sofá. Em seguida me dá uma letra difícil."
+        ],
+        "english": [
+          "Today I choose B. He points to a book, a ball and a brown bear on the sofa. Then he gives me a difficult letter."
+        ],
+        "synonyms": [
+          [
+            "bear",
+            "urso"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "A aliteração de book, ball e bear aparece no inglês."
+      },
+      {
+        "id": "a1-text-letters-on-the-floor-15efcaf9",
+        "version": 1,
+        "en": "It is H. I look around and see nothing. Dad puts three more letters on the table after the H. They are O, M and E.",
+        "pt": "É o H. Olho ao redor e não vejo nada. Papai põe mais três letras na mesa depois do H. São O, M e E.",
+        "alternatives": [
+          "É o H. Olho ao redor e não vejo nada. Papai coloca mais três letras na mesa depois do H. São O, M e E."
+        ],
+        "english": [
+          "It is H. I look around and see nothing. Dad puts three extra letters on the table after the H. They are O, M and E."
+        ],
+        "synonyms": [
+          [
+            "nothing",
+            "nada"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "three"
+        ],
+        "weight": 20,
+        "why": "Nothing já expressa negação em inglês."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-letters-on-the-floor-b2d92787",
+        "version": 1,
+        "en": "My brother laughs. “We are inside the answer!”",
+        "pt": "Meu irmão ri. “Estamos dentro da resposta!”",
+        "alternatives": [
+          "Meu irmão ri. “Nós estamos dentro da resposta!”"
+        ],
+        "english": [
+          "My brother laughs. “We're inside the answer!”"
+        ],
+        "synonyms": [
+          [
+            "inside",
+            "dentro de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "A resposta é o lugar onde a família está."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "wood · madeira",
+    "look for · procurar",
+    "bear · urso",
+    "nothing · nada",
+    "inside · dentro de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-letters-on-the-floor-question",
+      "version": 1,
+      "prompt": "Que palavra o pai forma no fim?",
+      "value": "Home.",
+      "variants": [],
+      "why": "As quatro letras na mesa correspondem à palavra casa em inglês."
+    }
+  ]
+}

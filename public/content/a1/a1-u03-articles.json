@@ -121,6 +121,12 @@
       "id": "r-8a72c37178834270",
       "en": "Wait a minute.",
       "pt": "Espere um minuto."
+    },
+    {
+      "id": "r-baaebdb780a14394",
+      "version": 1,
+      "en": "It is an island.",
+      "pt": "É uma ilha."
     }
   ],
   "words": [
@@ -343,6 +349,28 @@
       "usage": "Período de sessenta segundos.",
       "error": "Não leia o final como em cute.",
       "tts": "minute"
+    },
+    {
+      "id": "r-38e522248fbd4d4a",
+      "version": 1,
+      "en": "island",
+      "pt": "ilha",
+      "ipa": "/ˈaɪlənd/",
+      "pronunciation": "ái-land",
+      "pos": "substantivo",
+      "collocation": "a small island",
+      "usage": "Terra cercada de água.",
+      "definition": "Terra cercada de água.",
+      "error": "O s não tem som.",
+      "level": "A1",
+      "category": "A or An?",
+      "tts": "island",
+      "example": "r-baaebdb780a14394",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "island"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +493,18 @@
       "back": "minuto",
       "category": "A or An?",
       "why": "Período de sessenta segundos."
+    },
+    {
+      "id": "r-060a5a000b6049dd",
+      "version": 1,
+      "lesson": "a1-u03-articles",
+      "word": "r-38e522248fbd4d4a",
+      "example": "r-baaebdb780a14394",
+      "front": "island",
+      "back": "ilha",
+      "category": "A or An?",
+      "level": "A1",
+      "why": "Terra cercada de água."
     }
   ],
   "exercises": [

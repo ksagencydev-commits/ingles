@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-alarm",
+  "level": "A1",
+  "topic": "Um despertador atrasado",
+  "objective": "Seu desafio é dizer a hora atual, explicar a pressa e indicar a saída.",
+  "words": 19,
+  "questions": [
+    "Quanto tempo resta até o ônibus sair?",
+    "Que atividade precisa acelerar?",
+    "A que horas consegue sair?"
+  ],
+  "vocabulary": [
+    "fast · rapidamente",
+    "bus · ônibus"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Dizer a hora atual",
+    "Explicar a pressa",
+    "Indicar a saída"
+  ],
+  "starters": [
+    "It is now …",
+    "My bus leaves …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como so?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-alarm-model",
+    "en": "It is seven forty. My bus leaves at eight, so I eat fast. I leave home at seven fifty.",
+    "pt": "São sete e quarenta. Meu ônibus sai às oito, então como rápido. Saio de casa às sete e cinquenta.",
+    "intro": "Seven forty inicia uma contagem de tempo até a saída do ônibus.",
+    "development": "So relaciona o horário apertado à pressa para comer.",
+    "ending": "Seven fifty permite calcular o tempo que ainda resta.",
+    "grammar": "At introduz o horário de saída. Leaves acompanha bus no singular.",
+    "rewrite": "Dê mais tempo para o café da manhã."
+  }
+}

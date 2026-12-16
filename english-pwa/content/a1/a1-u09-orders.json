@@ -1,0 +1,1171 @@
+{
+  "version": 1,
+  "id": "a1-u09-orders",
+  "level": "A1",
+  "unit": "a1-u09",
+  "title": "I'd Like a Salad",
+  "pt": "Would Like e pedidos educados",
+  "objectives": [
+    "Fazer pedidos no restaurante",
+    "Aceitar ou recusar uma oferta"
+  ],
+  "requires": [
+    "a1-u09-preferences"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-fcf74ecf1ce64c1c",
+      "title": "Para que serve",
+      "body": "Para pedir um prato, diga I would like seguido do alimento. I would like a salad, please equivale a Eu gostaria de uma salada, por favor. Na conversa, junte I e would em I'd. A forma curta continua educada. I want a salad também expressa desejo, mas pode soar direta demais quando você está falando com quem atende."
+    },
+    {
+      "version": 1,
+      "id": "r-ed9a9946cc4e477a",
+      "title": "Como usar",
+      "body": "Quando o pedido inclui uma ação, use would like to antes do verbo. Compare I'd like a table com I'd like to sit outside. A primeira frase pede uma mesa. A segunda indica a ação desejada. Não coloque to antes do objeto em I'd like a table. Com he ou she, would permanece igual e like fica sem s."
+    },
+    {
+      "version": 1,
+      "id": "r-18f5e8a866d248a1",
+      "title": "Compare e pratique",
+      "body": "Para oferecer, coloque would antes do sujeito. Would you like some tea? pergunta se a pessoa quer chá agora. Do you like tea? investiga o gosto habitual. Aceite com Yes, please ou recuse com No, thank you. Se quiser outra coisa, acrescente o pedido depois da recusa. No, thanks. I'd like some water."
+    }
+  ],
+  "table": [
+    [
+      "Pedido",
+      "I'd like a salad."
+    ],
+    [
+      "Ação",
+      "I'd like to order."
+    ],
+    [
+      "Oferta",
+      "Would you like dessert?"
+    ],
+    [
+      "Recusa",
+      "No, thank you."
+    ]
+  ],
+  "summary": "Escolha entre nome do item e to seguido de ação. Para oferecer, leve would ao início.",
+  "mistakes": [
+    "Evite I'd like to a sandwich. Diga I'd like a sandwich.",
+    "Não confunda I like com I'd like. A segunda forma inclui would."
+  ],
+  "expressions": [
+    "A table for two, please.",
+    "I'd like to pay.",
+    "Yes, please."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-fd4bf85b662342cd",
+      "en": "I'd like to see the menu.",
+      "pt": "Gostaria de ver o cardápio."
+    },
+    {
+      "version": 1,
+      "id": "r-4af8692b382e4e26",
+      "en": "I'd like a green salad.",
+      "pt": "Gostaria de uma salada verde."
+    },
+    {
+      "version": 1,
+      "id": "r-aabd560bf70c4fd8",
+      "en": "Would you like dessert?",
+      "pt": "Aceita sobremesa?"
+    },
+    {
+      "version": 1,
+      "id": "r-0594224cf04d463d",
+      "en": "The bill, please.",
+      "pt": "A conta, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-dfa22eedef9e44ce",
+      "en": "We'd like to order now.",
+      "pt": "Gostaríamos de pedir agora."
+    },
+    {
+      "version": 1,
+      "id": "r-62dbe607bc7e4fa4",
+      "en": "I'd like to pay by card.",
+      "pt": "Gostaria de pagar com cartão."
+    },
+    {
+      "version": 1,
+      "id": "r-db10609b1fd34368",
+      "en": "Can I have a fork?",
+      "pt": "Pode me dar um garfo?"
+    },
+    {
+      "version": 1,
+      "id": "r-c5116a79a94c4e10",
+      "en": "I'd like a napkin, please.",
+      "pt": "Gostaria de um guardanapo, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-7e40376cce594e28",
+      "en": "I'd like water without ice.",
+      "pt": "Gostaria de água sem gelo."
+    },
+    {
+      "version": 1,
+      "id": "r-5e1011b1983a4ca1",
+      "en": "Would you like extra cheese?",
+      "pt": "Quer queijo extra?"
+    },
+    {
+      "id": "r-ab84f71dc6fa4da7",
+      "version": 1,
+      "en": "I'd like fish for my main course.",
+      "pt": "Gostaria de peixe como prato principal."
+    },
+    {
+      "id": "r-39d1786370054f2e",
+      "version": 1,
+      "en": "Could I have some still water?",
+      "pt": "Pode me trazer água sem gás?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-be39772e42ba40f7",
+      "level": "A1",
+      "en": "menu",
+      "pt": "cardápio",
+      "definition": "Lista de pratos disponíveis.",
+      "pronunciation": "mén-iu",
+      "ipa": "/ˈmɛnju/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-fd4bf85b662342cd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "menu"
+      ],
+      "collocation": "see the menu",
+      "usage": "Lista de pratos disponíveis.",
+      "error": "Em inglês o início soa como men.",
+      "tts": "menu"
+    },
+    {
+      "version": 1,
+      "id": "r-7eaeb1ace63f4268",
+      "level": "A1",
+      "en": "salad",
+      "pt": "salada",
+      "definition": "Prato de vegetais ou outros ingredientes misturados.",
+      "pronunciation": "sé-lad",
+      "ipa": "/ˈsæləd/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-4af8692b382e4e26",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "salad"
+      ],
+      "collocation": "green salad",
+      "usage": "Prato de vegetais ou outros ingredientes misturados.",
+      "error": "Use a para uma porção individual.",
+      "tts": "salad"
+    },
+    {
+      "version": 1,
+      "id": "r-7f4a74a1507f4ba9",
+      "level": "A1",
+      "en": "dessert",
+      "pt": "sobremesa",
+      "definition": "Prato doce após a refeição.",
+      "pronunciation": "di-zârt",
+      "ipa": "/dɪˈzɝt/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-aabd560bf70c4fd8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dessert"
+      ],
+      "collocation": "order dessert",
+      "usage": "Prato doce após a refeição.",
+      "error": "Não confunda com desert, deserto.",
+      "tts": "dessert"
+    },
+    {
+      "version": 1,
+      "id": "r-27c1de754cff4664",
+      "level": "A1",
+      "en": "bill",
+      "pt": "conta",
+      "definition": "Valor a pagar após a refeição.",
+      "pronunciation": "bil",
+      "ipa": "/bɪl/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-0594224cf04d463d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bill"
+      ],
+      "collocation": "ask for the bill",
+      "usage": "Valor a pagar após a refeição.",
+      "error": "Check também é usado nos Estados Unidos.",
+      "tts": "bill"
+    },
+    {
+      "version": 1,
+      "id": "r-ef3b07c076e44dcd",
+      "level": "A1",
+      "en": "order",
+      "pt": "pedir",
+      "definition": "Solicitar comida ou bebida.",
+      "pronunciation": "ór-der",
+      "ipa": "/ˈɔrdər/",
+      "pos": "verbo",
+      "category": "I'd Like a Salad",
+      "example": "r-dfa22eedef9e44ce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "order"
+      ],
+      "collocation": "order lunch",
+      "usage": "Solicitar comida ou bebida.",
+      "error": "Para pedir comida use order em vez de ask a food.",
+      "tts": "order"
+    },
+    {
+      "version": 1,
+      "id": "r-a70889232bb4409e",
+      "level": "A1",
+      "en": "pay",
+      "pt": "pagar",
+      "definition": "Entregar o valor devido.",
+      "pronunciation": "pêi",
+      "ipa": "/peɪ/",
+      "pos": "verbo",
+      "category": "I'd Like a Salad",
+      "example": "r-62dbe607bc7e4fa4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pay"
+      ],
+      "collocation": "pay by card",
+      "usage": "Entregar o valor devido.",
+      "error": "Use pay for antes do produto comprado.",
+      "tts": "pay"
+    },
+    {
+      "version": 1,
+      "id": "r-4afc27fca2664c5f",
+      "level": "A1",
+      "en": "fork",
+      "pt": "garfo",
+      "definition": "Talher com pontas.",
+      "pronunciation": "fórk",
+      "ipa": "/fɔrk/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-db10609b1fd34368",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fork"
+      ],
+      "collocation": "a clean fork",
+      "usage": "Talher com pontas.",
+      "error": "Não acrescente vogal após k.",
+      "tts": "fork"
+    },
+    {
+      "version": 1,
+      "id": "r-b2bb8437de79454a",
+      "level": "A1",
+      "en": "napkin",
+      "pt": "guardanapo",
+      "definition": "Papel ou tecido usado à mesa.",
+      "pronunciation": "nép-kin",
+      "ipa": "/ˈnæpkɪn/",
+      "pos": "substantivo",
+      "category": "I'd Like a Salad",
+      "example": "r-c5116a79a94c4e10",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "napkin"
+      ],
+      "collocation": "paper napkin",
+      "usage": "Papel ou tecido usado à mesa.",
+      "error": "Não confunda com towel, toalha.",
+      "tts": "napkin"
+    },
+    {
+      "version": 1,
+      "id": "r-1a73030fdc344933",
+      "level": "A1",
+      "en": "without",
+      "pt": "sem",
+      "definition": "Indica ausência de um ingrediente.",
+      "pronunciation": "ui-dháut",
+      "ipa": "/wɪˈðaʊt/",
+      "pos": "preposição",
+      "category": "I'd Like a Salad",
+      "example": "r-7e40376cce594e28",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "without"
+      ],
+      "collocation": "without ice",
+      "usage": "Indica ausência de um ingrediente.",
+      "error": "Não acrescente no depois de without.",
+      "tts": "without"
+    },
+    {
+      "version": 1,
+      "id": "r-3dcd76482dcf4cf4",
+      "level": "A1",
+      "en": "extra",
+      "pt": "adicional",
+      "definition": "Quantidade além da habitual.",
+      "pronunciation": "éks-tra",
+      "ipa": "/ˈɛkstrə/",
+      "pos": "adjetivo",
+      "category": "I'd Like a Salad",
+      "example": "r-5e1011b1983a4ca1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "extra"
+      ],
+      "collocation": "extra cheese",
+      "usage": "Quantidade além da habitual.",
+      "error": "Extra vem antes do alimento.",
+      "tts": "extra"
+    },
+    {
+      "id": "r-f29a9e931bac41a3",
+      "version": 1,
+      "en": "main course",
+      "pt": "prato principal",
+      "ipa": "/meɪn kɔrs/",
+      "pronunciation": "mêin córs",
+      "pos": "expressão",
+      "collocation": "order a main course",
+      "usage": "Parte principal de uma refeição.",
+      "definition": "Parte principal de uma refeição.",
+      "error": "Course nesta expressão não significa curso escolar.",
+      "level": "A1",
+      "category": "I'd Like a Salad",
+      "tts": "main course",
+      "example": "r-ab84f71dc6fa4da7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "main course"
+      ]
+    },
+    {
+      "id": "r-a8339b2f90f14a60",
+      "version": 1,
+      "en": "still water",
+      "pt": "água sem gás",
+      "ipa": "/stɪl ˈwɔtər/",
+      "pronunciation": "stil uó-ter",
+      "pos": "expressão",
+      "collocation": "a glass of still water",
+      "usage": "Água sem bolhas de gás.",
+      "definition": "Água sem bolhas de gás.",
+      "error": "Sparkling water é água com gás.",
+      "level": "A1",
+      "category": "I'd Like a Salad",
+      "tts": "still water",
+      "example": "r-39d1786370054f2e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "still water"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-aae1f96588564709",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-be39772e42ba40f7",
+      "example": "r-fd4bf85b662342cd",
+      "front": "menu",
+      "back": "cardápio",
+      "category": "I'd Like a Salad",
+      "why": "Lista de pratos disponíveis."
+    },
+    {
+      "version": 1,
+      "id": "r-bca61ee62fec4ec6",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-7eaeb1ace63f4268",
+      "example": "r-4af8692b382e4e26",
+      "front": "salad",
+      "back": "salada",
+      "category": "I'd Like a Salad",
+      "why": "Prato de vegetais ou outros ingredientes misturados."
+    },
+    {
+      "version": 1,
+      "id": "r-c7cca55c46e3496b",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-7f4a74a1507f4ba9",
+      "example": "r-aabd560bf70c4fd8",
+      "front": "dessert",
+      "back": "sobremesa",
+      "category": "I'd Like a Salad",
+      "why": "Prato doce após a refeição."
+    },
+    {
+      "version": 1,
+      "id": "r-8c4850832de44175",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-27c1de754cff4664",
+      "example": "r-0594224cf04d463d",
+      "front": "bill",
+      "back": "conta",
+      "category": "I'd Like a Salad",
+      "why": "Valor a pagar após a refeição."
+    },
+    {
+      "version": 1,
+      "id": "r-f5036dd4e1334eed",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-ef3b07c076e44dcd",
+      "example": "r-dfa22eedef9e44ce",
+      "front": "order",
+      "back": "pedir",
+      "category": "I'd Like a Salad",
+      "why": "Solicitar comida ou bebida."
+    },
+    {
+      "version": 1,
+      "id": "r-21a43136d2f446a2",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-a70889232bb4409e",
+      "example": "r-62dbe607bc7e4fa4",
+      "front": "pay",
+      "back": "pagar",
+      "category": "I'd Like a Salad",
+      "why": "Entregar o valor devido."
+    },
+    {
+      "version": 1,
+      "id": "r-c97cab5ad8af44fc",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-4afc27fca2664c5f",
+      "example": "r-db10609b1fd34368",
+      "front": "fork",
+      "back": "garfo",
+      "category": "I'd Like a Salad",
+      "why": "Talher com pontas."
+    },
+    {
+      "version": 1,
+      "id": "r-c5bd8a25d29f42c6",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-b2bb8437de79454a",
+      "example": "r-c5116a79a94c4e10",
+      "front": "napkin",
+      "back": "guardanapo",
+      "category": "I'd Like a Salad",
+      "why": "Papel ou tecido usado à mesa."
+    },
+    {
+      "version": 1,
+      "id": "r-7e66558201654547",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-1a73030fdc344933",
+      "example": "r-7e40376cce594e28",
+      "front": "without",
+      "back": "sem",
+      "category": "I'd Like a Salad",
+      "why": "Indica ausência de um ingrediente."
+    },
+    {
+      "version": 1,
+      "id": "r-5eb7967f491245e5",
+      "level": "A1",
+      "lesson": "a1-u09-orders",
+      "word": "r-3dcd76482dcf4cf4",
+      "example": "r-5e1011b1983a4ca1",
+      "front": "extra",
+      "back": "adicional",
+      "category": "I'd Like a Salad",
+      "why": "Quantidade além da habitual."
+    },
+    {
+      "id": "r-23cdc6e1d80144d0",
+      "version": 1,
+      "lesson": "a1-u09-orders",
+      "word": "r-f29a9e931bac41a3",
+      "example": "r-ab84f71dc6fa4da7",
+      "front": "main course",
+      "back": "prato principal",
+      "category": "I'd Like a Salad",
+      "level": "A1",
+      "why": "Parte principal de uma refeição."
+    },
+    {
+      "id": "r-bff2c6c58d134aeb",
+      "version": 1,
+      "lesson": "a1-u09-orders",
+      "word": "r-a8339b2f90f14a60",
+      "example": "r-39d1786370054f2e",
+      "front": "still water",
+      "back": "água sem gás",
+      "category": "I'd Like a Salad",
+      "level": "A1",
+      "why": "Água sem bolhas de gás."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-35a49a7874734920",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escolha",
+      "prompt": "Qual frase faz um pedido agora?",
+      "difficulty": 1,
+      "options": [
+        "I like soup.",
+        "I'd like soup, please.",
+        "I make soup."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dc08442c3bab4cc2",
+        "value": "I'd like soup, please.",
+        "variants": [],
+        "why": "Would like expressa o desejo atual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "orders",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-506a2865bde548d9",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escolha",
+      "prompt": "Qual frase oferece sobremesa?",
+      "difficulty": 1,
+      "options": [
+        "Would you like dessert?",
+        "Do you like dessert?",
+        "I would like dessert."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1151f861518b41d6",
+        "value": "Would you like dessert?",
+        "variants": [],
+        "why": "Would you like inicia a oferta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "orders",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-09136996ac4c471b",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escolha",
+      "prompt": "Qual complemento indica uma ação?",
+      "difficulty": 1,
+      "options": [
+        "a salad",
+        "some rice",
+        "to pay"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ab8ae9a6dbf743ec",
+        "value": "to pay",
+        "variants": [],
+        "why": "To introduz o verbo pay."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "orders",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cde517fa5d4d4f80",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escolha",
+      "prompt": "Como recusar uma bebida educadamente?",
+      "difficulty": 1,
+      "options": [
+        "Yes, please.",
+        "No, thank you.",
+        "Yes, I do."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ba2bac9ba3f240b3",
+        "value": "No, thank you.",
+        "variants": [],
+        "why": "No recusa e thank you agradece."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "orders",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c822c144c8524da6",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma completa de I'd like?",
+      "difficulty": 1,
+      "options": [
+        "I would like",
+        "I do like",
+        "I will like"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-16ee22ba8eb645bc",
+        "value": "I would like",
+        "variants": [],
+        "why": "Neste pedido, d representa would."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "orders",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5be3d8fd055e47f6",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Lacuna",
+      "prompt": "I'd like ___ order now.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-32762935c10b4792",
+        "value": "to",
+        "variants": [],
+        "why": "Order é a ação desejada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "orders",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb4aa5a0e03e458c",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Lacuna",
+      "prompt": "Complete a oferta com would. ___ you like some soup?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22b92b3dd5014cda",
+        "value": "Would",
+        "variants": [],
+        "why": "Would antecede you na pergunta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "orders",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2c063e869074edf",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Lacuna",
+      "prompt": "Use like. She would ___ a sandwich.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eed4ea08728046b1",
+        "value": "like",
+        "variants": [],
+        "why": "Would exige verbo básico."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "orders",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17950d4bbf2c4d34",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Lacuna",
+      "prompt": "Complete com sem. Tea ___ sugar, please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fa0797af369b4821",
+        "value": "without",
+        "variants": [],
+        "why": "Without exclui um ingrediente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "orders",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-920343fda1b846c2",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escrita",
+      "prompt": "Contraia. I would like a napkin.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86256d7490164bff",
+        "value": "I'd like a napkin.",
+        "variants": [],
+        "why": "O apóstrofo marca a forma curta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "orders",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54855f2e678d40a0",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escrita",
+      "prompt": "Organize. like / would / coffee / you / some",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-976e3bfbe2624c2f",
+        "value": "Would you like some coffee?",
+        "variants": [],
+        "why": "Would abre a oferta e some antecede coffee."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "orders",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e179d5f8cbe74836",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Escrita",
+      "prompt": "Retire o termo extra. I'd like to a fork.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-286a45ff9ef94910",
+        "value": "I'd like a fork.",
+        "variants": [],
+        "why": "Fork é substantivo, não ação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "orders",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f82f6914f7914840",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Tradução",
+      "prompt": "Traduza com would like. Gostaria de pagar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-afe099e86b814ed2",
+        "value": "I would like to pay.",
+        "variants": [
+          "I'd like to pay."
+        ],
+        "why": "To pay indica ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "orders",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dbba5699a9fd455b",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Tradução",
+      "prompt": "Traduza. Would you like extra cheese?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d7111cc52914a3b",
+        "value": "Gostaria de queijo extra?",
+        "variants": [
+          "Quer queijo extra?",
+          "Você gostaria de queijo extra?"
+        ],
+        "why": "Extra indica uma quantidade adicional."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "orders",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d65bdce74574814",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-orders",
+      "kind": "Tradução",
+      "prompt": "Traduza usando bill. A conta, por favor.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cf2621357b0c48ae",
+        "value": "The bill, please.",
+        "variants": [],
+        "why": "The aponta para a conta da mesa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "orders",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-16afaf7da42e47df",
+    "en": "I'd like a salad without onions and some water. My friend would like a bowl of soup. No dessert, thank you.",
+    "pt": "Gostaria de uma salada sem cebola e um pouco de água. Meu amigo gostaria de uma tigela de sopa. Sem sobremesa, obrigado."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-595ca986fbee4288",
+    "level": "A1",
+    "title": "At the counter",
+    "en": "Jo likes coffee, but it is hot today. She says, “I'd like cold tea without sugar.” The waiter brings tea and a small lemon.",
+    "pt": "Jo gosta de café, mas está quente hoje. Ela diz “Gostaria de chá gelado sem açúcar.” O garçom traz chá e um limão pequeno.",
+    "question": "Qual bebida Jo pede hoje?",
+    "answer": {
+      "version": 1,
+      "id": "r-68140ea6683a4b6f",
+      "value": "Chá gelado sem açúcar.",
+      "variants": [],
+      "why": "Likes coffee indica preferência. O pedido começa com I'd like."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Likes coffee indica preferência. O pedido começa com I'd like.",
+    "minutes": 1,
+    "vocabulary": [
+      "menu",
+      "salad",
+      "dessert",
+      "bill",
+      "order",
+      "pay",
+      "fork",
+      "napkin",
+      "without",
+      "extra"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-001691d47a4b4820",
+    "level": "A1",
+    "en": "Would you like soup or salad? Salad, please. With tomatoes? Yes, please.",
+    "pt": "Aceita sopa ou salada? Salada, por favor. Com tomates? Sim, por favor.",
+    "question": "Qual é a escolha final?",
+    "answer": {
+      "version": 1,
+      "id": "r-c19937f874c04ac8",
+      "value": "Salada com tomates.",
+      "variants": [],
+      "why": "Yes aceita o ingrediente oferecido."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e24c6bf179034048",
+    "level": "A1",
+    "prompt": "Peça um prato e uma bebida sem gelo.",
+    "en": "I'd like a sandwich and juice without ice, please.",
+    "pt": "Gostaria de um sanduíche e suco sem gelo, por favor.",
+    "criteria": [
+      "Usei would like?",
+      "Especifiquei sem gelo?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "menu",
+      "salad",
+      "dessert",
+      "bill",
+      "order",
+      "pay",
+      "fork",
+      "napkin",
+      "without",
+      "extra"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-06d819e939504bea",
+    "level": "A1",
+    "context": "No restaurante",
+    "objective": "Fazer pedidos no restaurante;Aceitar ou recusar uma oferta",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7b714950ced54d43",
+        "en": "Are you ready to order?",
+        "pt": "Já podem pedir?",
+        "speaker": "A",
+        "next": [
+          "r-2cb0b6e1ff784306"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2cb0b6e1ff784306",
+        "en": "Yes, I'd like the fish.",
+        "pt": "Sim, gostaria do peixe.",
+        "speaker": "B",
+        "next": [
+          "r-b9a90656278a47c3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b9a90656278a47c3",
+        "en": "Would you like rice with that?",
+        "pt": "Quer arroz para acompanhar?",
+        "speaker": "A",
+        "next": [
+          "r-8b258f4771b84bac"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8b258f4771b84bac",
+        "en": "Yes, please.",
+        "pt": "Sim, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u09-orders-exam",
+    "level": "A1",
+    "target": "a1-u09-orders",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-23dcb94ebd6b4718",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. We'd like ___ sit outside.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1454173da7504c3b",
+          "value": "to",
+          "variants": [],
+          "why": "Sit descreve uma ação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-318d5c78d2594cff",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz guardanapo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7a6448f6885042e2",
+          "value": "napkin",
+          "variants": [],
+          "why": "Napkin é o item de mesa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-87a8db4e847648ab",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben loves ice cream. Today he'd like fruit. Qual é o pedido de hoje?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bcf300935aef4103",
+          "value": "fruta",
+          "variants": [
+            "frutas",
+            "fruit"
+          ],
+          "why": "He'd like indica o pedido atual."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d852dc02319d47b5",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Faça um pedido retirando um ingrediente.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ce09d8ec733e49e7",
+          "value": "I'd like a sandwich without butter.",
+          "variants": [],
+          "why": "Confira se usou without e nomeou o ingrediente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-77157c98fa9745d8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando would. Aceita chá?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-08a4fd2065084b7d",
+          "value": "Would you like tea?",
+          "variants": [
+            "Would you like some tea?"
+          ],
+          "why": "Would you like introduz a oferta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d9e2b625ce9d461f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Como será feito o pagamento?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7319e0147fbe4064",
+          "value": "cartão",
+          "variants": [
+            "com cartão",
+            "by card"
+          ],
+          "why": "By card indica o meio de pagamento."
+        },
+        "source": "The bill, please. I'd like to pay by card."
+      },
+      {
+        "version": 1,
+        "id": "r-09e5868638184aee",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Ofereça uma bebida e responda recusando com cortesia.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e987848b850242ff",
+          "value": "Would you like juice? No, thank you.",
+          "variants": [],
+          "why": "Agradeça mesmo ao recusar."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-team",
+  "level": "A1",
+  "topic": "Convite ao time",
+  "objective": "Seu desafio é apresentar o time, explicar o que falta e chamar alguém para treinar.",
+  "words": 20,
+  "questions": [
+    "Como se chama o time?",
+    "Qual vaga precisa preencher?",
+    "Quando acontece o próximo treino?"
+  ],
+  "vocabulary": [
+    "player · jogador",
+    "practice · treino"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar o time",
+    "Explicar o que falta",
+    "Chamar alguém para treinar"
+  ],
+  "starters": [
+    "Our team is …",
+    "Come to …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-team-model",
+    "en": "We are the Green Stars. We have a coach and we need one more player. Come to practice on Monday!",
+    "pt": "Somos as Estrelas Verdes. Temos um treinador e precisamos de mais um jogador. Venha ao treino na segunda-feira!",
+    "intro": "We are introduz o grupo pelo nome coletivo.",
+    "development": "One more destaca a vaga que ainda existe no time.",
+    "ending": "On Monday transforma o convite em uma ação com data.",
+    "grammar": "One more indica uma unidade adicional.",
+    "rewrite": "Acrescente a modalidade esportiva."
+  }
+}

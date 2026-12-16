@@ -22,6 +22,14 @@ export function Index({ levels, s, update }: Props & { levels: Level[] }) {
           placeholder="Unidade ou assunto"
         />
       </label>
+      {level.units.every((u) => u.lessons.length === 5) && (
+        <button
+          className="primary"
+          onClick={() => nav("/estudo/" + level.id + "-exam")}
+        >
+          Avaliação de nível {level.level}
+        </button>
+      )}
       {level.units.map((u, j) => {
         if (
           ![u.title, ...u.topics]
@@ -139,6 +147,14 @@ function Quiz({ data, s, update, exit }: QuizProps) {
         ))}
         <button
           onClick={() => {
+            update(
+              Object.fromEntries(
+                qs.flatMap((q) => [
+                  ["draft:" + q.id, ""],
+                  ["result:" + q.id, ""],
+                ]),
+              ),
+            );
             step(0);
             window.scrollTo(0, 0);
           }}
@@ -188,7 +204,7 @@ function Quiz({ data, s, update, exit }: QuizProps) {
       {"source" in q && q.source && (
         <AudioLab key={q.id} text={q.source} speaking={false} />
       )}
-      {"options" in q && q.options.length ? (
+      {q.options?.length ? (
         q.options.map((o) => (
           <button
             key={o}
@@ -528,7 +544,11 @@ export function Study({ id, ...props }: Props & { id: string }) {
     <Material {...props} l={data} />
   ) : (
     <>
-      <h1>Avaliação da unidade</h1>
+      <h1>
+        {data.scope === "level"
+          ? "Avaliação interna · " + data.level
+          : "Avaliação da unidade"}
+      </h1>
       <Quiz {...props} data={data} exit={() => nav("/curso")} />
     </>
   );

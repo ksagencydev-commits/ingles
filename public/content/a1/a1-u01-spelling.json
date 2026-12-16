@@ -206,6 +206,18 @@
       "id": "r-3db34b3c5cca4ca9",
       "en": "Yes, that's right.",
       "pt": "Sim, está certo."
+    },
+    {
+      "id": "r-afef2bf64c44401d",
+      "version": 1,
+      "en": "My nickname is Jo.",
+      "pt": "Meu apelido é Jo."
+    },
+    {
+      "id": "r-b0501b547cbb4f9c",
+      "version": 1,
+      "en": "Use a capital letter for Lima.",
+      "pt": "Use uma letra maiúscula em Lima."
     }
   ],
   "words": [
@@ -448,6 +460,50 @@
       "error": "Em uma confirmação, não indica direção.",
       "tts": "right",
       "pronunciation": "ráit"
+    },
+    {
+      "id": "r-2f17f3faab594892",
+      "version": 1,
+      "en": "nickname",
+      "pt": "apelido",
+      "ipa": "/ˈnɪkneɪm/",
+      "pronunciation": "ník-nêim",
+      "pos": "substantivo",
+      "collocation": "a short nickname",
+      "usage": "Nome informal usado por amigos.",
+      "definition": "Nome informal usado por amigos.",
+      "error": "Last name é sobrenome.",
+      "level": "A1",
+      "category": "The Alphabet",
+      "tts": "nickname",
+      "example": "r-afef2bf64c44401d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nickname"
+      ]
+    },
+    {
+      "id": "r-5580033ce8224be4",
+      "version": 1,
+      "en": "capital letter",
+      "pt": "letra maiúscula",
+      "ipa": "/ˈkæpɪtəl ˈlɛtər/",
+      "pronunciation": "ké-pi-tol lé-ter",
+      "pos": "expressão",
+      "collocation": "start with a capital letter",
+      "usage": "Forma usada para iniciar nomes próprios.",
+      "definition": "Forma usada para iniciar nomes próprios.",
+      "error": "Capital aqui não indica uma cidade.",
+      "level": "A1",
+      "category": "The Alphabet",
+      "tts": "capital letter",
+      "example": "r-b0501b547cbb4f9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "capital letter"
+      ]
     }
   ],
   "cards": [
@@ -570,6 +626,30 @@
       "back": "correto",
       "category": "The Alphabet",
       "why": "Confirma a exatidão de uma informação."
+    },
+    {
+      "id": "r-914cc23663534aef",
+      "version": 1,
+      "lesson": "a1-u01-spelling",
+      "word": "r-2f17f3faab594892",
+      "example": "r-afef2bf64c44401d",
+      "front": "nickname",
+      "back": "apelido",
+      "category": "The Alphabet",
+      "level": "A1",
+      "why": "Nome informal usado por amigos."
+    },
+    {
+      "id": "r-a6d88b6402ba40e7",
+      "version": 1,
+      "lesson": "a1-u01-spelling",
+      "word": "r-5580033ce8224be4",
+      "example": "r-b0501b547cbb4f9c",
+      "front": "capital letter",
+      "back": "letra maiúscula",
+      "category": "The Alphabet",
+      "level": "A1",
+      "why": "Forma usada para iniciar nomes próprios."
     }
   ],
   "exercises": [

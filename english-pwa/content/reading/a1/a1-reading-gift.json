@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-gift",
+  "title": "A Gift of Time",
+  "level": "A1",
+  "version": 1,
+  "genre": "Família",
+  "synopsis": "Um aniversário sem compras.",
+  "en": "I have no money for a birthday gift. I write “One free morning” on a card for Mom. While she reads in bed, I wash the dishes and clean the kitchen.",
+  "pt": "Não tenho dinheiro para um presente de aniversário. Escrevo “Uma manhã livre” em um cartão para mamãe. Enquanto ela lê na cama, lavo a louça e limpo a cozinha.",
+  "minutes": 1,
+  "vocabulary": [
+    "gift=presente",
+    "dishes=louça"
+  ],
+  "question": "Como a mãe passa a manhã?",
+  "answer": {
+    "id": "a1-reading-gift-detail",
+    "version": 1,
+    "value": "Ela lê na cama enquanto a cozinha é limpa",
+    "why": "While liga duas ações ao mesmo tempo, a leitura da mãe e o trabalho de quem oferece o presente.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que o cartão promete?",
+    "answer": {
+      "id": "a1-reading-gift-infer",
+      "version": 1,
+      "value": "Tempo de descanso, oferecido por quem assume as tarefas domésticas",
+      "why": "O cartão não contém dinheiro. O presente se concretiza quando o narrador assume o trabalho da manhã.",
+      "variants": []
+    }
+  }
+}

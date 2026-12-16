@@ -1,0 +1,1166 @@
+{
+  "version": 1,
+  "id": "a1-u10-objects",
+  "level": "A1",
+  "unit": "a1-u10",
+  "title": "Can You Help Us?",
+  "pt": "Object Pronouns",
+  "objectives": [
+    "Escolher o pronome que recebe a ação"
+  ],
+  "requires": [
+    "a1-u10-movement"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-da29f47b7df34c77",
+      "title": "Para que serve",
+      "body": "Em I help Ben, quem ajuda é I e quem recebe ajuda é Ben. Após apresentar Ben, posso dizer I help him. A palavra him ocupa a posição de objeto do verbo. Para inverter os papéis, diga He helps me. Compare com o português Ele me ajuda. Em inglês, o pronome objeto normalmente vem depois do verbo."
+    },
+    {
+      "version": 1,
+      "id": "r-209b5369d31449dc",
+      "title": "Como usar",
+      "body": "As formas mudam de I para me, he para him, she para her, we para us e they para them. You e it mantêm a grafia. Para uma mala, diga Carry it, please. Para duas, diga Carry them, please. A escolha depende da pessoa ou coisa retomada e não de quem pratica a ação."
+    },
+    {
+      "version": 1,
+      "id": "r-ff2e7b2b36974164",
+      "title": "Compare e pratique",
+      "body": "Também use essas formas depois de preposições, como em with me, for her e to them. Na pergunta Can you come with us?, you é o sujeito e us aparece depois de with. Em She doesn't know him, a negação muda o verbo auxiliar sem alterar o pronome. Não use he depois de know nessa frase."
+    }
+  ],
+  "table": [
+    [
+      "I e we",
+      "me e us"
+    ],
+    [
+      "He e she",
+      "him e her"
+    ],
+    [
+      "They",
+      "them"
+    ],
+    [
+      "You e it",
+      "you e it"
+    ]
+  ],
+  "summary": "Localize quem age e quem recebe a ação. Use a forma de objeto também após preposição.",
+  "mistakes": [
+    "Evite Help I. Diga Help me.",
+    "Não traduza comigo como with I. Use with me."
+  ],
+  "expressions": [
+    "Come with us.",
+    "Ask him.",
+    "Give it to her."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-41553087cbf04a62",
+      "en": "Can you hear me?",
+      "pt": "Você consegue me ouvir?"
+    },
+    {
+      "version": 1,
+      "id": "r-6538f5fad52b4afd",
+      "en": "I walk with him.",
+      "pt": "Caminho com ele."
+    },
+    {
+      "version": 1,
+      "id": "r-2ef80197ff514689",
+      "en": "We know her.",
+      "pt": "Nós a conhecemos."
+    },
+    {
+      "version": 1,
+      "id": "r-c0488d896eee45bc",
+      "en": "The guide helps us.",
+      "pt": "O guia nos ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-3d4ee57ccd1d478d",
+      "en": "I buy food for them.",
+      "pt": "Compro comida para eles."
+    },
+    {
+      "version": 1,
+      "id": "r-9dff67ae0dd94bf0",
+      "en": "Stay with me.",
+      "pt": "Fique comigo."
+    },
+    {
+      "version": 1,
+      "id": "r-c80af72d1dc240fd",
+      "en": "This map is for you.",
+      "pt": "Este mapa é para você."
+    },
+    {
+      "version": 1,
+      "id": "r-379db92f5e204600",
+      "en": "Ask the guide about it.",
+      "pt": "Pergunte ao guia sobre isso."
+    },
+    {
+      "version": 1,
+      "id": "r-aa108dc2c7854e1f",
+      "en": "Can they hear us?",
+      "pt": "Eles conseguem nos ouvir?"
+    },
+    {
+      "version": 1,
+      "id": "r-63421503af3e48db",
+      "en": "Do you know him?",
+      "pt": "Você o conhece?"
+    },
+    {
+      "id": "r-7aa2aff9a8ea4e5f",
+      "version": 1,
+      "en": "Can you pick us up at the station?",
+      "pt": "Pode nos buscar na estação?"
+    },
+    {
+      "id": "r-44a3b4a06ad34251",
+      "version": 1,
+      "en": "Please give him a ride home.",
+      "pt": "Por favor, dê uma carona para ele até em casa."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-3ce64ca1d06145b9",
+      "level": "A1",
+      "en": "me",
+      "pt": "me ou mim",
+      "definition": "Retoma quem fala como objeto.",
+      "pronunciation": "mii",
+      "ipa": "/mi/",
+      "pos": "pronome",
+      "category": "Can You Help Us?",
+      "example": "r-41553087cbf04a62",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "me"
+      ],
+      "collocation": "help me",
+      "usage": "Retoma quem fala como objeto.",
+      "error": "Não use me no lugar do sujeito I.",
+      "tts": "me"
+    },
+    {
+      "version": 1,
+      "id": "r-c1cd53dfceba4679",
+      "level": "A1",
+      "en": "him",
+      "pt": "ele ou o",
+      "definition": "Retoma uma pessoa referida por he.",
+      "pronunciation": "hím",
+      "ipa": "/hɪm/",
+      "pos": "pronome",
+      "category": "Can You Help Us?",
+      "example": "r-6538f5fad52b4afd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "him"
+      ],
+      "collocation": "call him",
+      "usage": "Retoma uma pessoa referida por he.",
+      "error": "Não use he depois de with.",
+      "tts": "him"
+    },
+    {
+      "version": 1,
+      "id": "r-d375e0b6d95c4d81",
+      "level": "A1",
+      "en": "her",
+      "pt": "ela ou a",
+      "definition": "Aqui funciona como objeto de um verbo.",
+      "pronunciation": "hâr",
+      "ipa": "/hɝ/",
+      "pos": "pronome",
+      "category": "Can You Help Us?",
+      "example": "r-2ef80197ff514689",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "her"
+      ],
+      "collocation": "help her",
+      "usage": "Aqui funciona como objeto de um verbo.",
+      "error": "Em her book acompanha o nome como possessivo.",
+      "tts": "her"
+    },
+    {
+      "version": 1,
+      "id": "r-dbf497af4dc44a13",
+      "level": "A1",
+      "en": "us",
+      "pt": "nos ou nós",
+      "definition": "Inclui quem fala como parte do grupo que recebe a ação.",
+      "pronunciation": "âs",
+      "ipa": "/ʌs/",
+      "pos": "pronome",
+      "category": "Can You Help Us?",
+      "example": "r-c0488d896eee45bc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "us"
+      ],
+      "collocation": "join us",
+      "usage": "Inclui quem fala como parte do grupo que recebe a ação.",
+      "error": "Não confunda com we, sujeito.",
+      "tts": "us"
+    },
+    {
+      "version": 1,
+      "id": "r-27327e49073a488f",
+      "level": "A1",
+      "en": "them",
+      "pt": "eles ou elas",
+      "definition": "Retoma pessoas ou coisas no plural como objeto.",
+      "pronunciation": "dhém",
+      "ipa": "/ðɛm/",
+      "pos": "pronome",
+      "category": "Can You Help Us?",
+      "example": "r-3d4ee57ccd1d478d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "them"
+      ],
+      "collocation": "visit them",
+      "usage": "Retoma pessoas ou coisas no plural como objeto.",
+      "error": "Não escreva they após for.",
+      "tts": "them"
+    },
+    {
+      "version": 1,
+      "id": "r-8ef3e4cf981c415a",
+      "level": "A1",
+      "en": "with",
+      "pt": "com",
+      "definition": "Indica companhia.",
+      "pronunciation": "uídh",
+      "ipa": "/wɪð/",
+      "pos": "preposição",
+      "category": "Can You Help Us?",
+      "example": "r-9dff67ae0dd94bf0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "with"
+      ],
+      "collocation": "with you",
+      "usage": "Indica companhia.",
+      "error": "Depois de with use a forma objeto.",
+      "tts": "with"
+    },
+    {
+      "version": 1,
+      "id": "r-2b0e44c04b374c58",
+      "level": "A1",
+      "en": "for",
+      "pt": "para",
+      "definition": "Indica o beneficiário.",
+      "pronunciation": "fór",
+      "ipa": "/fɔr/",
+      "pos": "preposição",
+      "category": "Can You Help Us?",
+      "example": "r-c80af72d1dc240fd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "for"
+      ],
+      "collocation": "for us",
+      "usage": "Indica o beneficiário.",
+      "error": "Evite for we.",
+      "tts": "for"
+    },
+    {
+      "version": 1,
+      "id": "r-4f09d8db481e45b2",
+      "level": "A1",
+      "en": "guide",
+      "pt": "guia",
+      "definition": "Pessoa que orienta visitantes.",
+      "pronunciation": "gáid",
+      "ipa": "/ɡaɪd/",
+      "pos": "substantivo",
+      "category": "Can You Help Us?",
+      "example": "r-379db92f5e204600",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guide"
+      ],
+      "collocation": "tour guide",
+      "usage": "Pessoa que orienta visitantes.",
+      "error": "O u não forma uma sílaba própria.",
+      "tts": "guide"
+    },
+    {
+      "version": 1,
+      "id": "r-7d2c3e40209f45c6",
+      "level": "A1",
+      "en": "hear",
+      "pt": "ouvir",
+      "definition": "Perceber um som.",
+      "pronunciation": "hír",
+      "ipa": "/hɪr/",
+      "pos": "verbo",
+      "category": "Can You Help Us?",
+      "example": "r-aa108dc2c7854e1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hear"
+      ],
+      "collocation": "hear a voice",
+      "usage": "Perceber um som.",
+      "error": "Here indica lugar e soa igual.",
+      "tts": "hear"
+    },
+    {
+      "version": 1,
+      "id": "r-e2770c7500d749ab",
+      "level": "A1",
+      "en": "know",
+      "pt": "conhecer",
+      "definition": "Ter familiaridade com alguém.",
+      "pronunciation": "nôu",
+      "ipa": "/noʊ/",
+      "pos": "verbo",
+      "category": "Can You Help Us?",
+      "example": "r-63421503af3e48db",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "know"
+      ],
+      "collocation": "know a person",
+      "usage": "Ter familiaridade com alguém.",
+      "error": "O k inicial não é pronunciado.",
+      "tts": "know"
+    },
+    {
+      "id": "r-f11576ce878642f5",
+      "version": 1,
+      "en": "pick someone up",
+      "pt": "buscar alguém",
+      "ipa": "/pɪk ˈsʌmwʌn ʌp/",
+      "pronunciation": "pik sâm-uân âp",
+      "pos": "expressão",
+      "collocation": "pick me up",
+      "usage": "Ir ao encontro de alguém para dar carona.",
+      "definition": "Ir ao encontro de alguém para dar carona.",
+      "error": "Coloque o pronome entre pick e up.",
+      "level": "A1",
+      "category": "Can You Help Us?",
+      "tts": "pick someone up",
+      "example": "r-7aa2aff9a8ea4e5f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pick someone up"
+      ]
+    },
+    {
+      "id": "r-7dad0d780e2c435f",
+      "version": 1,
+      "en": "give someone a ride",
+      "pt": "dar carona a alguém",
+      "ipa": "/ɡɪv ˈsʌmwʌn ə raɪd/",
+      "pronunciation": "guiv sâm-uân a ráid",
+      "pos": "expressão",
+      "collocation": "give her a ride",
+      "usage": "Transportar outra pessoa no veículo.",
+      "definition": "Transportar outra pessoa no veículo.",
+      "error": "Use o pronome de objeto, como him.",
+      "level": "A1",
+      "category": "Can You Help Us?",
+      "tts": "give someone a ride",
+      "example": "r-44a3b4a06ad34251",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "give someone a ride"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9a11b9c054a84d40",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-3ce64ca1d06145b9",
+      "example": "r-41553087cbf04a62",
+      "front": "me",
+      "back": "me ou mim",
+      "category": "Can You Help Us?",
+      "why": "Retoma quem fala como objeto."
+    },
+    {
+      "version": 1,
+      "id": "r-2edde8ecb4d14f0d",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-c1cd53dfceba4679",
+      "example": "r-6538f5fad52b4afd",
+      "front": "him",
+      "back": "ele ou o",
+      "category": "Can You Help Us?",
+      "why": "Retoma uma pessoa referida por he."
+    },
+    {
+      "version": 1,
+      "id": "r-33a53876100a487a",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-d375e0b6d95c4d81",
+      "example": "r-2ef80197ff514689",
+      "front": "her",
+      "back": "ela ou a",
+      "category": "Can You Help Us?",
+      "why": "Aqui funciona como objeto de um verbo."
+    },
+    {
+      "version": 1,
+      "id": "r-17d4ddb5051049b2",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-dbf497af4dc44a13",
+      "example": "r-c0488d896eee45bc",
+      "front": "us",
+      "back": "nos ou nós",
+      "category": "Can You Help Us?",
+      "why": "Inclui quem fala como parte do grupo que recebe a ação."
+    },
+    {
+      "version": 1,
+      "id": "r-8824000b75194dd7",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-27327e49073a488f",
+      "example": "r-3d4ee57ccd1d478d",
+      "front": "them",
+      "back": "eles ou elas",
+      "category": "Can You Help Us?",
+      "why": "Retoma pessoas ou coisas no plural como objeto."
+    },
+    {
+      "version": 1,
+      "id": "r-e9ad01afea454d02",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-8ef3e4cf981c415a",
+      "example": "r-9dff67ae0dd94bf0",
+      "front": "with",
+      "back": "com",
+      "category": "Can You Help Us?",
+      "why": "Indica companhia."
+    },
+    {
+      "version": 1,
+      "id": "r-8930eb9cf0854835",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-2b0e44c04b374c58",
+      "example": "r-c80af72d1dc240fd",
+      "front": "for",
+      "back": "para",
+      "category": "Can You Help Us?",
+      "why": "Indica o beneficiário."
+    },
+    {
+      "version": 1,
+      "id": "r-6f2db52fcf9c4979",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-4f09d8db481e45b2",
+      "example": "r-379db92f5e204600",
+      "front": "guide",
+      "back": "guia",
+      "category": "Can You Help Us?",
+      "why": "Pessoa que orienta visitantes."
+    },
+    {
+      "version": 1,
+      "id": "r-ad73b2fa4e634866",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-7d2c3e40209f45c6",
+      "example": "r-aa108dc2c7854e1f",
+      "front": "hear",
+      "back": "ouvir",
+      "category": "Can You Help Us?",
+      "why": "Perceber um som."
+    },
+    {
+      "version": 1,
+      "id": "r-4cad577368f94c90",
+      "level": "A1",
+      "lesson": "a1-u10-objects",
+      "word": "r-e2770c7500d749ab",
+      "example": "r-63421503af3e48db",
+      "front": "know",
+      "back": "conhecer",
+      "category": "Can You Help Us?",
+      "why": "Ter familiaridade com alguém."
+    },
+    {
+      "id": "r-66e0ea119ac24e19",
+      "version": 1,
+      "lesson": "a1-u10-objects",
+      "word": "r-f11576ce878642f5",
+      "example": "r-7aa2aff9a8ea4e5f",
+      "front": "pick someone up",
+      "back": "buscar alguém",
+      "category": "Can You Help Us?",
+      "level": "A1",
+      "why": "Ir ao encontro de alguém para dar carona."
+    },
+    {
+      "id": "r-4704d1507aca4035",
+      "version": 1,
+      "lesson": "a1-u10-objects",
+      "word": "r-7dad0d780e2c435f",
+      "example": "r-44a3b4a06ad34251",
+      "front": "give someone a ride",
+      "back": "dar carona a alguém",
+      "category": "Can You Help Us?",
+      "level": "A1",
+      "why": "Transportar outra pessoa no veículo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c4e398347d884ae0",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escolha",
+      "prompt": "Substitua Leo em I see Leo.",
+      "difficulty": 1,
+      "options": [
+        "I see he.",
+        "I see him.",
+        "I see his."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eea1d59f32c64594",
+        "value": "I see him.",
+        "variants": [],
+        "why": "Him recebe a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-28749168df454287",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escolha",
+      "prompt": "Qual frase significa Venha conosco?",
+      "difficulty": 1,
+      "options": [
+        "Come with us.",
+        "Come with we.",
+        "Come with our."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-05511bd241ca4646",
+        "value": "Come with us.",
+        "variants": [],
+        "why": "Us aparece após with."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92f5f1cdd5654bd4",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escolha",
+      "prompt": "Como retomar duas malas em Carry the bags?",
+      "difficulty": 1,
+      "options": [
+        "Carry it.",
+        "Carry they.",
+        "Carry them."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-10d40f8b3ccb45ec",
+        "value": "Carry them.",
+        "variants": [],
+        "why": "Them substitui o plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b2b3aa1627f04d03",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escolha",
+      "prompt": "Qual forma completa Help ___ com a ideia de me ajude?",
+      "difficulty": 1,
+      "options": [
+        "I",
+        "me",
+        "my"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-582c97da6b314404",
+        "value": "me",
+        "variants": [],
+        "why": "Me recebe a ajuda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-755c1e018cb44ee9",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escolha",
+      "prompt": "Qual pronome mantém a forma como sujeito e objeto?",
+      "difficulty": 1,
+      "options": [
+        "you",
+        "he",
+        "we"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bf1c617351c94400",
+        "value": "you",
+        "variants": [],
+        "why": "You serve às duas funções."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fc8edfa89cea4395",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Lacuna",
+      "prompt": "Substitua Ana. I know ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cd1026da641a46fd",
+        "value": "her",
+        "variants": [],
+        "why": "Her é a forma objeto de she."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3186df9c041a4a4f",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Lacuna",
+      "prompt": "Use o objeto de they. Wait for ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-219619f68d1c4b50",
+        "value": "them",
+        "variants": [],
+        "why": "For antecede o pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e08e82fdffe4dd7",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Lacuna",
+      "prompt": "Retome uma bicicleta. I ride ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7ea5cf8595d64383",
+        "value": "it",
+        "variants": [],
+        "why": "It retoma uma coisa singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-868cdff888f046a9",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Lacuna",
+      "prompt": "Use o objeto de we. Can you see ___?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-871db2f970ee47ca",
+        "value": "us",
+        "variants": [],
+        "why": "Us representa o grupo que fala."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-628824e82f5c45e9",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escrita",
+      "prompt": "Corrija. We visit he.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-997fdb9e2d9a4012",
+        "value": "We visit him.",
+        "variants": [],
+        "why": "O objeto de visit é him."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a24309217ebd4999",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escrita",
+      "prompt": "Organize. me / with / come",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e8e71c6f19a74b8a",
+        "value": "Come with me.",
+        "variants": [],
+        "why": "Me segue with."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6bec7a8a363c4da4",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Escrita",
+      "prompt": "Substitua my friends por um pronome. I call my friends.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-51ff7385bac3498a",
+        "value": "I call them.",
+        "variants": [],
+        "why": "Them retoma várias pessoas."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ab6e562474744dbf",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza usando help. Ela nos ajuda.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9c6f609921e438f",
+        "value": "She helps us.",
+        "variants": [],
+        "why": "Us recebe a ajuda."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-773c25d665ae434f",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza. This is for him.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c701b6544b554c8b",
+        "value": "Isto é para ele.",
+        "variants": [
+          "Isso é para ele.",
+          "É para ele."
+        ],
+        "why": "For him indica o destinatário."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-392242c37ce344e3",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza usando know. Você a conhece?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90573e79ec464694",
+        "value": "Do you know her?",
+        "variants": [],
+        "why": "Her vem após know."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-21117607207c4cdd",
+    "en": "My friends are at the station. I call them. They wait for me and the guide takes us to the hotel.",
+    "pt": "Meus amigos estão na estação. Ligo para eles. Eles me esperam e o guia nos leva ao hotel."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f8f09d32a5f14f35",
+    "level": "A1",
+    "title": "A small gift",
+    "en": "Lily buys a map for Ed. She gives it to him at the café. Ed thanks her. They use it to find the zoo.",
+    "pt": "Lily compra um mapa para Ed. Ela o entrega a ele na cafeteria. Ed agradece a ela. Eles usam o mapa para encontrar o zoológico.",
+    "question": "O que it retoma?",
+    "answer": {
+      "version": 1,
+      "id": "r-fe7229cb3e7f4d11",
+      "value": "mapa",
+      "variants": [
+        "o mapa",
+        "map"
+      ],
+      "why": "O mapa é o objeto comprado e usado."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O mapa é o objeto comprado e usado.",
+    "minutes": 1,
+    "vocabulary": [
+      "me",
+      "him",
+      "her",
+      "us",
+      "them",
+      "with",
+      "for",
+      "guide",
+      "hear",
+      "know"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-161d7049645c4abd",
+    "level": "A1",
+    "en": "We see two tourists. They ask us for help. We give them a map.",
+    "pt": "Vemos dois turistas. Eles nos pedem ajuda. Damos um mapa a eles.",
+    "question": "Quem recebe o mapa?",
+    "answer": {
+      "version": 1,
+      "id": "r-f0ddc78baf62497b",
+      "value": "turistas",
+      "variants": [
+        "os turistas",
+        "tourists"
+      ],
+      "why": "Them retoma os turistas."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-f1c3cb48867b4245",
+    "level": "A1",
+    "prompt": "Ofereça companhia e peça ajuda.",
+    "en": "Come with me. Can you help me?",
+    "pt": "Venha comigo. Pode me ajudar?",
+    "criteria": [
+      "Usei me depois de with?",
+      "Usei me depois de help?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "me",
+      "him",
+      "her",
+      "us",
+      "them",
+      "with",
+      "for",
+      "guide",
+      "hear",
+      "know"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-95741f3ca4284e84",
+    "level": "A1",
+    "context": "Na entrada do museu",
+    "objective": "Escolher o pronome que recebe a ação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8bf6f3953db249bb",
+        "en": "Do you know the guide?",
+        "pt": "Você conhece a guia?",
+        "speaker": "A",
+        "next": [
+          "r-6764cf7437ce4225"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6764cf7437ce4225",
+        "en": "Yes, I know her.",
+        "pt": "Sim, eu a conheço.",
+        "speaker": "B",
+        "next": [
+          "r-9b8191ff59984dca"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9b8191ff59984dca",
+        "en": "Can she help us?",
+        "pt": "Ela pode nos ajudar?",
+        "speaker": "A",
+        "next": [
+          "r-67a7c0ac30a44767"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-67a7c0ac30a44767",
+        "en": "Let's ask her.",
+        "pt": "Vamos perguntar a ela.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u10-objects-exam",
+    "level": "A1",
+    "target": "a1-u10-objects",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-eb3310dc41b44eed",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o objeto de he. Tell ___ the news.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-65d060c193194323",
+          "value": "him",
+          "variants": [],
+          "why": "Him vem depois de tell."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cf5448ce757c4294",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo inglês indica ouvir um som naturalmente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-01e78ba4c0c14352",
+          "value": "hear",
+          "variants": [],
+          "why": "Hear indica percepção auditiva."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08ad4389bdbf480d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Rosa calls Dan. He visits her. Quem recebe a visita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fc7e8191a2434dbc",
+          "value": "Rosa",
+          "variants": [],
+          "why": "Her retoma Rosa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4aeaeacc52fe41f0",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas frases sobre colegas e substitua os nomes por them na segunda.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8385b337e8854fa9",
+          "value": "Jo and Ed are here. I see them.",
+          "variants": [],
+          "why": "Confira se them retoma o grupo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9ba799f75fb644b5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando with. Fique com ela.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ec0d0a72567b44ff",
+          "value": "Stay with her.",
+          "variants": [],
+          "why": "Her vem depois de with."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e179fba3c02c42ec",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem a pessoa conhece?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-43f8da7812f94018",
+          "value": "Ben",
+          "variants": [],
+          "why": "Him retoma Ben."
+        },
+        "source": "That is Ben. I know him from school."
+      },
+      {
+        "version": 1,
+        "id": "r-d2b412958fe74b8c",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça a um colega que espere por vocês usando wait.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0e98622e4f7f4558",
+          "value": "Please wait for us.",
+          "variants": [],
+          "why": "For pede us, não we."
+        }
+      }
+    ]
+  }
+}

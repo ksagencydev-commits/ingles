@@ -1,0 +1,84 @@
+{
+  "id": "a1-text-the-city-of-numbers",
+  "version": 1,
+  "level": "A1",
+  "name": "The City of Numbers",
+  "theme": "Distopia",
+  "size": "Curto",
+  "counts": [
+    23,
+    21
+  ],
+  "title": "The City of Numbers",
+  "genre": "Ficção",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 23,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-city-of-numbers-7daccc98",
+        "version": 1,
+        "en": "At school we have numbers, not names. I am number nine.",
+        "pt": "Na escola temos números, não nomes. Sou o número nove.",
+        "alternatives": [
+          "Na escola temos números em vez de nomes. Eu sou o número nove."
+        ],
+        "english": [
+          "We have numbers instead of names at school. I'm number nine."
+        ],
+        "synonyms": [
+          [
+            "numbers",
+            "números"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "nine"
+        ],
+        "weight": 50,
+        "why": "Not destaca a informação excluída."
+      },
+      {
+        "id": "a1-text-the-city-of-numbers-531d6e4e",
+        "version": 1,
+        "en": "At home I write my name under my bed. It is Eva.",
+        "pt": "Em casa escrevo meu nome embaixo da minha cama. É Eva.",
+        "alternatives": [
+          "Em casa escrevo o meu nome debaixo da cama. Meu nome é Eva."
+        ],
+        "english": [
+          "At home I write my name beneath my bed. My name is Eva."
+        ],
+        "synonyms": [
+          [
+            "under",
+            "debaixo de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "It retoma o nome, e não a cama."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "numbers · números",
+    "under · debaixo de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-city-of-numbers-question",
+      "version": 1,
+      "prompt": "O que a menina preserva em segredo?",
+      "value": "Seu nome.",
+      "variants": [],
+      "why": "Na escola todos usam números, mas em casa ela escreve o próprio nome."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-cloud",
+  "level": "A1",
+  "topic": "Um desenho no céu",
+  "objective": "Seu desafio é descrever uma nuvem, comparar duas interpretações e explicar uma forma.",
+  "words": 19,
+  "questions": [
+    "Para qual parte do céu você aponta?",
+    "Quais animais cada pessoa enxerga?",
+    "Qual detalhe da nuvem lembra um animal?"
+  ],
+  "vocabulary": [
+    "cloud · nuvem",
+    "ears · orelhas"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Descrever uma nuvem",
+    "Comparar duas interpretações",
+    "Explicar uma forma"
+  ],
+  "starters": [
+    "Look at that …",
+    "I can see …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-cloud-model",
+    "en": "Look at that cloud! I see a rabbit, but my sister sees a dog. The ears are very long.",
+    "pt": "Olhe aquela nuvem! Vejo um coelho, mas minha irmã vê um cachorro. As orelhas são muito compridas.",
+    "intro": "Look at chama a atenção para algo que os dois podem observar.",
+    "development": "But distingue a interpretação de cada pessoa.",
+    "ending": "As orelhas compridas dão uma pista visual para a comparação.",
+    "grammar": "See acompanha I e sees acompanha my sister.",
+    "rewrite": "Escolha duas formas diferentes e explique sua escolha."
+  }
+}

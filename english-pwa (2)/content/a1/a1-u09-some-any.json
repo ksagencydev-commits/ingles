@@ -1,0 +1,1170 @@
+{
+  "version": 1,
+  "id": "a1-u09-some-any",
+  "level": "A1",
+  "unit": "a1-u09",
+  "title": "A Look in the Fridge",
+  "pt": "Some e Any",
+  "objectives": [
+    "Oferecer alimentos e verificar o que falta com some e any"
+  ],
+  "requires": [
+    "a1-u09-countable"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-de86aadf8a284234",
+      "title": "Para que serve",
+      "body": "Ao abrir a geladeira, você pode perceber que há leite sem saber quanto. Diga There is some milk. Se houver uvas, diga There are some grapes. Some indica uma quantidade indefinida. O substantivo seguinte continua determinando a concordância. Milk exige is e grapes exige are."
+    },
+    {
+      "version": 1,
+      "id": "r-ccefefee14904a36",
+      "title": "Como usar",
+      "body": "Em negativas, use any para dizer que não há determinada coisa. We don't have any butter significa que não temos manteiga. A negação já está no verbo. Para perguntar sem presumir a resposta, use Do we have any butter? O mesmo ocorre em Are there any grapes? Em português, às vezes omitimos uma palavra equivalente a any. Traduzimos simplesmente por Tem uvas?"
+    },
+    {
+      "version": 1,
+      "id": "r-2027f4e23f344dca",
+      "title": "Compare e pratique",
+      "body": "Em ofertas e pedidos, some é muito comum porque há uma quantidade em mente. Would you like some juice? oferece suco. Can I have some juice? pede suco. Já Is there any juice? verifica se existe suco. Em frases afirmativas como Choose any fruit, any pode significar qualquer. Use o contexto para distinguir a escolha livre da verificação de estoque."
+    }
+  ],
+  "table": [
+    [
+      "Afirmação",
+      "We have some milk."
+    ],
+    [
+      "Negativa",
+      "We don't have any milk."
+    ],
+    [
+      "Pergunta aberta",
+      "Do we have any milk?"
+    ],
+    [
+      "Oferta",
+      "Would you like some milk?"
+    ]
+  ],
+  "summary": "Use some para quantidade indefinida em afirmações e ofertas. Escolha any ao investigar ou negar disponibilidade.",
+  "mistakes": [
+    "Não negue duas vezes com don't have no. Prefira don't have any.",
+    "Evite some grape ao falar de várias uvas. Use some grapes."
+  ],
+  "expressions": [
+    "Some juice, please.",
+    "Any questions?",
+    "Is there any left?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-d8aa783c304b4bd5",
+      "en": "There is some milk in the fridge.",
+      "pt": "Tem leite na geladeira."
+    },
+    {
+      "version": 1,
+      "id": "r-183c7b51d66c4910",
+      "en": "We don't have any milk.",
+      "pt": "Não temos leite."
+    },
+    {
+      "version": 1,
+      "id": "r-8d831a353e954c04",
+      "en": "I want some grapes.",
+      "pt": "Quero algumas uvas."
+    },
+    {
+      "version": 1,
+      "id": "r-6a197532c15240e3",
+      "en": "Is there any butter?",
+      "pt": "Tem manteiga?"
+    },
+    {
+      "version": 1,
+      "id": "r-53fe85035cc74e3b",
+      "en": "Would you like some orange juice?",
+      "pt": "Quer um pouco de suco de laranja?"
+    },
+    {
+      "version": 1,
+      "id": "r-d7acc204e9a44655",
+      "en": "Can I have some sugar?",
+      "pt": "Pode me dar um pouco de açúcar?"
+    },
+    {
+      "version": 1,
+      "id": "r-f069f6277a55407d",
+      "en": "There isn't any salt in this soup.",
+      "pt": "Não há sal nesta sopa."
+    },
+    {
+      "version": 1,
+      "id": "r-bb0d84b773ee4336",
+      "en": "We have some black beans.",
+      "pt": "Temos feijão preto."
+    },
+    {
+      "version": 1,
+      "id": "r-c067080e8ef1408e",
+      "en": "Do we need any flour?",
+      "pt": "Precisamos de farinha?"
+    },
+    {
+      "version": 1,
+      "id": "r-a56f27e4c31b4180",
+      "en": "Add some olive oil.",
+      "pt": "Acrescente um pouco de azeite."
+    },
+    {
+      "id": "r-3641d8a0369d4ac9",
+      "version": 1,
+      "en": "Is there any lettuce left?",
+      "pt": "Ainda tem alface?"
+    },
+    {
+      "id": "r-cdd4c25f0e594a5e",
+      "version": 1,
+      "en": "We don't have any cooking oil.",
+      "pt": "Não temos óleo de cozinha."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-3e2397d96e9b4890",
+      "level": "A1",
+      "en": "fridge",
+      "pt": "geladeira",
+      "definition": "Aparelho para manter alimentos frios.",
+      "pronunciation": "frídj",
+      "ipa": "/frɪdʒ/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-d8aa783c304b4bd5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fridge"
+      ],
+      "collocation": "in the fridge",
+      "usage": "Aparelho para manter alimentos frios.",
+      "error": "Fridge tem d na grafia.",
+      "tts": "fridge"
+    },
+    {
+      "version": 1,
+      "id": "r-b9e30bc8a3854173",
+      "level": "A1",
+      "en": "milk",
+      "pt": "leite",
+      "definition": "Bebida normalmente tratada como não contável.",
+      "pronunciation": "mílk",
+      "ipa": "/mɪlk/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-183c7b51d66c4910",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "milk"
+      ],
+      "collocation": "cold milk",
+      "usage": "Bebida normalmente tratada como não contável.",
+      "error": "Use is antes de some milk em there is.",
+      "tts": "milk"
+    },
+    {
+      "version": 1,
+      "id": "r-c710140aee8c4539",
+      "level": "A1",
+      "en": "grape",
+      "pt": "uva",
+      "definition": "Fruta pequena vendida em cachos.",
+      "pronunciation": "grêip",
+      "ipa": "/ɡreɪp/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-8d831a353e954c04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grape"
+      ],
+      "collocation": "green grapes",
+      "usage": "Fruta pequena vendida em cachos.",
+      "error": "Some grapes exige plural quando são várias uvas.",
+      "tts": "grape"
+    },
+    {
+      "version": 1,
+      "id": "r-9031b921169e4c03",
+      "level": "A1",
+      "en": "butter",
+      "pt": "manteiga",
+      "definition": "Produto geralmente passado no pão.",
+      "pronunciation": "bâ-ter",
+      "ipa": "/ˈbʌtər/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-6a197532c15240e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "butter"
+      ],
+      "collocation": "salted butter",
+      "usage": "Produto geralmente passado no pão.",
+      "error": "Use a piece of butter para um pedaço.",
+      "tts": "butter"
+    },
+    {
+      "version": 1,
+      "id": "r-1fa7b16543bf49e5",
+      "level": "A1",
+      "en": "juice",
+      "pt": "suco",
+      "definition": "Bebida de frutas.",
+      "pronunciation": "djuus",
+      "ipa": "/dʒus/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-53fe85035cc74e3b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "juice"
+      ],
+      "collocation": "orange juice",
+      "usage": "Bebida de frutas.",
+      "error": "A fruta vem antes de juice em inglês.",
+      "tts": "juice"
+    },
+    {
+      "version": 1,
+      "id": "r-c614535589414dc9",
+      "level": "A1",
+      "en": "sugar",
+      "pt": "açúcar",
+      "definition": "Ingrediente usado para adoçar.",
+      "pronunciation": "chú-gar",
+      "ipa": "/ˈʃʊɡər/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-d7acc204e9a44655",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sugar"
+      ],
+      "collocation": "brown sugar",
+      "usage": "Ingrediente usado para adoçar.",
+      "error": "O s inicial tem som de ch.",
+      "tts": "sugar"
+    },
+    {
+      "version": 1,
+      "id": "r-26a7941b58b5458e",
+      "level": "A1",
+      "en": "salt",
+      "pt": "sal",
+      "definition": "Tempero que torna a comida salgada.",
+      "pronunciation": "sólt",
+      "ipa": "/sɔlt/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-f069f6277a55407d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "salt"
+      ],
+      "collocation": "a little salt",
+      "usage": "Tempero que torna a comida salgada.",
+      "error": "Salty é o adjetivo salgado.",
+      "tts": "salt"
+    },
+    {
+      "version": 1,
+      "id": "r-ff1d0c87d1c944dd",
+      "level": "A1",
+      "en": "bean",
+      "pt": "feijão",
+      "definition": "Grão usado em diversas refeições.",
+      "pronunciation": "biin",
+      "ipa": "/bin/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-bb0d84b773ee4336",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bean"
+      ],
+      "collocation": "black beans",
+      "usage": "Grão usado em diversas refeições.",
+      "error": "Para o prato de feijão use geralmente beans.",
+      "tts": "bean"
+    },
+    {
+      "version": 1,
+      "id": "r-201d2343f21448df",
+      "level": "A1",
+      "en": "flour",
+      "pt": "farinha",
+      "definition": "Ingrediente em pó usado para massas.",
+      "pronunciation": "fláu-er",
+      "ipa": "/flaʊər/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-c067080e8ef1408e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flour"
+      ],
+      "collocation": "wheat flour",
+      "usage": "Ingrediente em pó usado para massas.",
+      "error": "Flower tem o mesmo som e significa flor.",
+      "tts": "flour"
+    },
+    {
+      "version": 1,
+      "id": "r-80dcf42842c04dfe",
+      "level": "A1",
+      "en": "oil",
+      "pt": "óleo",
+      "definition": "Gordura líquida usada na cozinha.",
+      "pronunciation": "óil",
+      "ipa": "/ɔɪl/",
+      "pos": "substantivo",
+      "category": "A Look in the Fridge",
+      "example": "r-a56f27e4c31b4180",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "oil"
+      ],
+      "collocation": "olive oil",
+      "usage": "Gordura líquida usada na cozinha.",
+      "error": "Olive oil significa azeite.",
+      "tts": "oil"
+    },
+    {
+      "id": "r-7a2de82632204bf0",
+      "version": 1,
+      "en": "lettuce",
+      "pt": "alface",
+      "ipa": "/ˈlɛtɪs/",
+      "pronunciation": "lé-tis",
+      "pos": "substantivo",
+      "collocation": "some lettuce",
+      "usage": "Verdura de folhas usada em saladas.",
+      "definition": "Verdura de folhas usada em saladas.",
+      "error": "Para contar pés inteiros, use heads of lettuce.",
+      "level": "A1",
+      "category": "A Look in the Fridge",
+      "tts": "lettuce",
+      "example": "r-3641d8a0369d4ac9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lettuce"
+      ]
+    },
+    {
+      "id": "r-27bce6e8eb0041f8",
+      "version": 1,
+      "en": "cooking oil",
+      "pt": "óleo de cozinha",
+      "ipa": "/ˈkʊkɪŋ ɔɪl/",
+      "pronunciation": "cú-king óil",
+      "pos": "expressão",
+      "collocation": "buy some cooking oil",
+      "usage": "Óleo usado para preparar alimentos.",
+      "definition": "Óleo usado para preparar alimentos.",
+      "error": "O nome principal é oil.",
+      "level": "A1",
+      "category": "A Look in the Fridge",
+      "tts": "cooking oil",
+      "example": "r-cdd4c25f0e594a5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cooking oil"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f31117b52c1a4136",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-3e2397d96e9b4890",
+      "example": "r-d8aa783c304b4bd5",
+      "front": "fridge",
+      "back": "geladeira",
+      "category": "A Look in the Fridge",
+      "why": "Aparelho para manter alimentos frios."
+    },
+    {
+      "version": 1,
+      "id": "r-3ddf2700ecc0487a",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-b9e30bc8a3854173",
+      "example": "r-183c7b51d66c4910",
+      "front": "milk",
+      "back": "leite",
+      "category": "A Look in the Fridge",
+      "why": "Bebida normalmente tratada como não contável."
+    },
+    {
+      "version": 1,
+      "id": "r-c4a4900e42b54eba",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-c710140aee8c4539",
+      "example": "r-8d831a353e954c04",
+      "front": "grape",
+      "back": "uva",
+      "category": "A Look in the Fridge",
+      "why": "Fruta pequena vendida em cachos."
+    },
+    {
+      "version": 1,
+      "id": "r-84bbeb5f1aa146b2",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-9031b921169e4c03",
+      "example": "r-6a197532c15240e3",
+      "front": "butter",
+      "back": "manteiga",
+      "category": "A Look in the Fridge",
+      "why": "Produto geralmente passado no pão."
+    },
+    {
+      "version": 1,
+      "id": "r-4dbc6243499045ad",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-1fa7b16543bf49e5",
+      "example": "r-53fe85035cc74e3b",
+      "front": "juice",
+      "back": "suco",
+      "category": "A Look in the Fridge",
+      "why": "Bebida de frutas."
+    },
+    {
+      "version": 1,
+      "id": "r-70cbdbbb3ae14f26",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-c614535589414dc9",
+      "example": "r-d7acc204e9a44655",
+      "front": "sugar",
+      "back": "açúcar",
+      "category": "A Look in the Fridge",
+      "why": "Ingrediente usado para adoçar."
+    },
+    {
+      "version": 1,
+      "id": "r-fc178733d79a43c9",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-26a7941b58b5458e",
+      "example": "r-f069f6277a55407d",
+      "front": "salt",
+      "back": "sal",
+      "category": "A Look in the Fridge",
+      "why": "Tempero que torna a comida salgada."
+    },
+    {
+      "version": 1,
+      "id": "r-850429ff75634cf7",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-ff1d0c87d1c944dd",
+      "example": "r-bb0d84b773ee4336",
+      "front": "bean",
+      "back": "feijão",
+      "category": "A Look in the Fridge",
+      "why": "Grão usado em diversas refeições."
+    },
+    {
+      "version": 1,
+      "id": "r-d98a75e8dcf946a7",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-201d2343f21448df",
+      "example": "r-c067080e8ef1408e",
+      "front": "flour",
+      "back": "farinha",
+      "category": "A Look in the Fridge",
+      "why": "Ingrediente em pó usado para massas."
+    },
+    {
+      "version": 1,
+      "id": "r-b28e07a1f6f649a2",
+      "level": "A1",
+      "lesson": "a1-u09-some-any",
+      "word": "r-80dcf42842c04dfe",
+      "example": "r-a56f27e4c31b4180",
+      "front": "oil",
+      "back": "óleo",
+      "category": "A Look in the Fridge",
+      "why": "Gordura líquida usada na cozinha."
+    },
+    {
+      "id": "r-61cfe01c2e274b16",
+      "version": 1,
+      "lesson": "a1-u09-some-any",
+      "word": "r-7a2de82632204bf0",
+      "example": "r-3641d8a0369d4ac9",
+      "front": "lettuce",
+      "back": "alface",
+      "category": "A Look in the Fridge",
+      "level": "A1",
+      "why": "Verdura de folhas usada em saladas."
+    },
+    {
+      "id": "r-82e4bd082ffa4edb",
+      "version": 1,
+      "lesson": "a1-u09-some-any",
+      "word": "r-27bce6e8eb0041f8",
+      "example": "r-cdd4c25f0e594a5e",
+      "front": "cooking oil",
+      "back": "óleo de cozinha",
+      "category": "A Look in the Fridge",
+      "level": "A1",
+      "why": "Óleo usado para preparar alimentos."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4ba6c4de72374b74",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escolha",
+      "prompt": "Qual frase declara que há uvas em quantidade indefinida?",
+      "difficulty": 1,
+      "options": [
+        "We have any grapes.",
+        "We have some grapes.",
+        "We have a grapes."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d355ba82c6234690",
+        "value": "We have some grapes.",
+        "variants": [],
+        "why": "Some vem antes do plural grapes."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "some-any",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be37705fd3024a32",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta neutra verifica se há leite?",
+      "difficulty": 1,
+      "options": [
+        "Is there any milk?",
+        "Are there any milk?",
+        "Is there a milk in general?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dd245819c89043b5",
+        "value": "Is there any milk?",
+        "variants": [],
+        "why": "Any verifica disponibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "some-any",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-664d826d05ea4fc5",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escolha",
+      "prompt": "Qual frase oferece bebida a outra pessoa?",
+      "difficulty": 1,
+      "options": [
+        "Can I have some juice?",
+        "Do we need any juice?",
+        "Would you like some juice?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa7e11e6d3da4bd1",
+        "value": "Would you like some juice?",
+        "variants": [],
+        "why": "Would you like oferece algo ao ouvinte."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "some-any",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d0767d783b214acb",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escolha",
+      "prompt": "Como negar que há farinha?",
+      "difficulty": 1,
+      "options": [
+        "There aren't any flour.",
+        "There isn't any flour.",
+        "There is any flour."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17efdc5ef2234452",
+        "value": "There isn't any flour.",
+        "variants": [],
+        "why": "Flour exige singular e a negativa combina com any."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "some-any",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2b57c2960f7c4948",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escolha",
+      "prompt": "Em Choose any fruit, qual o sentido de any?",
+      "difficulty": 1,
+      "options": [
+        "qualquer",
+        "nenhuma",
+        "pouca"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-886d5ec6e9284fc0",
+        "value": "qualquer",
+        "variants": [],
+        "why": "A pessoa pode escolher livremente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "some-any",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ee114cb7067b4486",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Lacuna",
+      "prompt": "Use some ou any. We have ___ butter for breakfast.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fb2ab8e78ce04506",
+        "value": "some",
+        "variants": [],
+        "why": "A frase afirma disponibilidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "some-any",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bacbd2244397483b",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Lacuna",
+      "prompt": "Complete com some ou any. I don't want ___ sugar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-574e670f98d74b30",
+        "value": "any",
+        "variants": [],
+        "why": "Don't já expressa negação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "some-any",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d4d770b1e4414f85",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Lacuna",
+      "prompt": "Use o verbo be. There ___ some beans in the pot.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-09efc741671047b2",
+        "value": "are",
+        "variants": [],
+        "why": "Beans é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "some-any",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-58a30a3501804364",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Lacuna",
+      "prompt": "Escolha some ou a para oferecer chá em quantidade indefinida. Would you like ___ tea?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01c99bbf73fa418a",
+        "value": "some",
+        "variants": [],
+        "why": "Some é comum ao oferecer uma bebida."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "some-any",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-90cb4ca273ee47ba",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escrita",
+      "prompt": "Negue usando any. We have some oil.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f0cfa1a4a2fd4714",
+        "value": "We don't have any oil.",
+        "variants": [
+          "We do not have any oil."
+        ],
+        "why": "O auxiliar negativo acompanha any."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "some-any",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4bad8f51fe7349c9",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escrita",
+      "prompt": "Faça uma pergunta neutra. There are some grapes.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eee997c75d8d4814",
+        "value": "Are there any grapes?",
+        "variants": [],
+        "why": "Inverta are e there e troque some por any."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "some-any",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-48de39daae5c41e9",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Escrita",
+      "prompt": "Organize o pedido. I / can / butter / some / have",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e5644ce93e14bdb",
+        "value": "Can I have some butter?",
+        "variants": [],
+        "why": "Can I have inicia o pedido."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "some-any",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f8b783a9c20e48a1",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Tradução",
+      "prompt": "Traduza usando some. Temos leite.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fde2fae60d5b46cd",
+        "value": "We have some milk.",
+        "variants": [
+          "We've got some milk."
+        ],
+        "why": "Some acompanha uma quantidade não especificada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "some-any",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b1cae6651704b43",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Tradução",
+      "prompt": "Traduza. Is there any salt in the kitchen?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-879765ae1cd54289",
+        "value": "Tem sal na cozinha?",
+        "variants": [
+          "Há sal na cozinha?",
+          "Existe sal na cozinha?"
+        ],
+        "why": "Em português não é preciso traduzir any isoladamente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "some-any",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eedacedba7034afd",
+      "level": "A1",
+      "unit": "a1-u09",
+      "lesson": "a1-u09-some-any",
+      "kind": "Tradução",
+      "prompt": "Traduza usando any. Eles não têm feijão.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-84fc35529e5b4612",
+        "value": "They don't have any beans.",
+        "variants": [
+          "They do not have any beans."
+        ],
+        "why": "Beans é o plural usual para o alimento."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "some-any",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-d00add667dff4350",
+    "en": "We have some flour and some sugar. We don't have any butter. Can you buy some butter today?",
+    "pt": "Temos farinha e açúcar. Não temos manteiga. Pode comprar um pouco de manteiga hoje?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-fa15a3f2fe8648a7",
+    "level": "A1",
+    "title": "A cold drink",
+    "en": "It is hot. I open the fridge. There isn't any juice, but there are some lemons. I add water and some sugar. Now we have lemonade.",
+    "pt": "Está quente. Abro a geladeira. Não há suco, mas tem limões. Acrescento água e um pouco de açúcar. Agora temos limonada.",
+    "question": "Que fruta resolve o problema?",
+    "answer": {
+      "version": 1,
+      "id": "r-0371da44f4614ed9",
+      "value": "Limão.",
+      "variants": [],
+      "why": "Some lemons indica a fruta disponível para preparar a bebida."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Some lemons indica a fruta disponível para preparar a bebida.",
+    "minutes": 1,
+    "vocabulary": [
+      "fridge",
+      "milk",
+      "grape",
+      "butter",
+      "juice",
+      "sugar",
+      "salt",
+      "bean",
+      "flour",
+      "oil"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fe73eefd07634b97",
+    "level": "A1",
+    "en": "Do we have any grapes? Yes, we do. We don't have any bananas. Please get some bananas.",
+    "pt": "Temos uvas? Sim. Não temos bananas. Compre algumas bananas, por favor.",
+    "question": "Que fruta falta?",
+    "answer": {
+      "version": 1,
+      "id": "r-bdd5616c1b214a44",
+      "value": "Banana.",
+      "variants": [],
+      "why": "A negativa vem antes de bananas."
+    },
+    "seconds": 11,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-cc87a400097b4d8f",
+    "level": "A1",
+    "prompt": "Ofereça uma bebida e pergunte se há gelo.",
+    "en": "Would you like some juice? Is there any ice?",
+    "pt": "Quer suco? Tem gelo?",
+    "criteria": [
+      "Usei some na oferta?",
+      "Usei any ao verificar a disponibilidade?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "fridge",
+      "milk",
+      "grape",
+      "butter",
+      "juice",
+      "sugar",
+      "salt",
+      "bean",
+      "flour",
+      "oil"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-84f975453f8d4e5c",
+    "level": "A1",
+    "context": "Preparando o jantar",
+    "objective": "Oferecer alimentos e verificar o que falta com some e any",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-59581848526c4769",
+        "en": "Do we have any rice?",
+        "pt": "Temos arroz?",
+        "speaker": "A",
+        "next": [
+          "r-f49e506fcb1744e9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f49e506fcb1744e9",
+        "en": "Yes, there is some in the cupboard.",
+        "pt": "Sim, tem um pouco no armário.",
+        "speaker": "B",
+        "next": [
+          "r-0b9c615a9e6741b9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0b9c615a9e6741b9",
+        "en": "Do we need any oil?",
+        "pt": "Precisamos de óleo?",
+        "speaker": "A",
+        "next": [
+          "r-b8599117b2984afc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b8599117b2984afc",
+        "en": "No, we have some.",
+        "pt": "Não, temos um pouco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u09-some-any-exam",
+    "level": "A1",
+    "target": "a1-u09-some-any",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-87d9b84cda18417e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Escolha some ou any. There aren't ___ beans left.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-626aa562e6b6478e",
+          "value": "any",
+          "variants": [],
+          "why": "Aren't já nega a existência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ab83bcd161af4eb2",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se escreve farinha em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-674efd0118f44a61",
+          "value": "flour",
+          "variants": [],
+          "why": "Flour é farinha e flower é flor."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4c48b8bbb8584a2b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We have some lemons but no sugar. O que falta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fa82816917dc4c47",
+          "value": "açúcar",
+          "variants": [
+            "sugar"
+          ],
+          "why": "No sugar significa ausência de açúcar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-890201ec5aa548ab",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Ofereça café e peça um pouco de leite.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-62a9ff563ddc457f",
+          "value": "Would you like some coffee? Can I have some milk?",
+          "variants": [],
+          "why": "Confira se o primeiro pedido é uma oferta ao outro e o segundo é para você."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-beee7a4fbcc248e8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando any. Há uvas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-76ead0a044634827",
+          "value": "Are there any grapes?",
+          "variants": [],
+          "why": "Grapes pede are there."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e6a82960f1f4926",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual item não há na geladeira?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-de56d5402d494799",
+          "value": "manteiga",
+          "variants": [
+            "butter"
+          ],
+          "why": "There isn't any nega a presença de manteiga."
+        },
+        "source": "There is some cheese in the fridge, but there isn't any butter."
+      },
+      {
+        "version": 1,
+        "id": "r-207947bba20141e8",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale de dois ingredientes que tem e de um que falta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-51637bb6770a447e",
+          "value": "I have some salt and some oil. I don't have any rice.",
+          "variants": [],
+          "why": "Use some antes dos itens disponíveis e any na negativa."
+        }
+      }
+    ]
+  }
+}

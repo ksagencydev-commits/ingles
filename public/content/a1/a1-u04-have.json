@@ -125,6 +125,12 @@
       "id": "r-6ab75664a9634f95",
       "en": "Do you have time now?",
       "pt": "Você tem tempo agora?"
+    },
+    {
+      "id": "r-64557cae0c2b4195",
+      "version": 1,
+      "en": "My dad is an only child.",
+      "pt": "Meu pai é filho único."
     }
   ],
   "words": [
@@ -347,6 +353,28 @@
       "usage": "Disponibilidade para uma atividade.",
       "error": "Em have time, não acrescente a.",
       "tts": "time"
+    },
+    {
+      "id": "r-5288181ca6124ca1",
+      "version": 1,
+      "en": "only child",
+      "pt": "filho único",
+      "ipa": "/ˈoʊnli tʃaɪld/",
+      "pronunciation": "ôun-li tcháild",
+      "pos": "expressão",
+      "collocation": "an only child",
+      "usage": "Pessoa sem irmãos.",
+      "definition": "Pessoa sem irmãos.",
+      "error": "Only começa com som vocálico.",
+      "level": "A1",
+      "category": "What Do They Have?",
+      "tts": "only child",
+      "example": "r-64557cae0c2b4195",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "only child"
+      ]
     }
   ],
   "cards": [
@@ -469,6 +497,18 @@
       "back": "tempo",
       "category": "What Do They Have?",
       "why": "Disponibilidade para uma atividade."
+    },
+    {
+      "id": "r-2f3f581e0ba34c71",
+      "version": 1,
+      "lesson": "a1-u04-have",
+      "word": "r-5288181ca6124ca1",
+      "example": "r-64557cae0c2b4195",
+      "front": "only child",
+      "back": "filho único",
+      "category": "What Do They Have?",
+      "level": "A1",
+      "why": "Pessoa sem irmãos."
     }
   ],
   "exercises": [

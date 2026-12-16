@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-door",
+  "level": "A1",
+  "topic": "Uma porta misteriosa",
+  "objective": "Seu desafio é localizar uma porta, descrever um som e terminar com uma pergunta.",
+  "words": 19,
+  "questions": [
+    "Onde surgiu uma porta inesperada?",
+    "Quais sons saem de trás dela?",
+    "Que pergunta deixa o mistério aberto?"
+  ],
+  "vocabulary": [
+    "door · porta",
+    "voice · voz"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Localizar uma porta",
+    "Descrever um som",
+    "Terminar com uma pergunta"
+  ],
+  "starters": [
+    "There is a …",
+    "I can hear …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-door-model",
+    "en": "There is a small door under my bed. I hear a bell and a quiet voice. Who is there?",
+    "pt": "Há uma porta pequena debaixo da minha cama. Ouço um sino e uma voz baixa. Quem está lá?",
+    "intro": "There is revela a existência de uma passagem inesperada.",
+    "development": "And reúne dois sons que sugerem a presença de alguém.",
+    "ending": "Who deixa a identidade em aberto para criar suspense.",
+    "grammar": "Under indica o que está acima da porta. Who pergunta pela identidade.",
+    "rewrite": "Substitua o som por uma pista visual."
+  }
+}

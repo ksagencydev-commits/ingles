@@ -121,6 +121,18 @@
       "id": "r-fd06f76f568b4640",
       "en": "Our neighbor is friendly.",
       "pt": "Nosso vizinho é simpático."
+    },
+    {
+      "id": "r-f6f73f78a07e448c",
+      "version": 1,
+      "en": "Her son is polite.",
+      "pt": "O filho dela é educado."
+    },
+    {
+      "id": "r-5c6059d4df594ef8",
+      "version": 1,
+      "en": "Our teacher is patient.",
+      "pt": "Nossa professora é paciente."
     }
   ],
   "words": [
@@ -343,6 +355,50 @@
       "usage": "Que demonstra simpatia ou acolhimento.",
       "error": "Apesar do final ly, aqui é adjetivo.",
       "tts": "friendly"
+    },
+    {
+      "id": "r-34aa0db188d54488",
+      "version": 1,
+      "en": "polite",
+      "pt": "educado",
+      "ipa": "/pəˈlaɪt/",
+      "pronunciation": "pa-láit",
+      "pos": "adjetivo",
+      "collocation": "polite answer",
+      "usage": "Que demonstra boa educação.",
+      "definition": "Que demonstra boa educação.",
+      "error": "Educated costuma descrever formação escolar.",
+      "level": "A1",
+      "category": "What Is She Like?",
+      "tts": "polite",
+      "example": "r-f6f73f78a07e448c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "polite"
+      ]
+    },
+    {
+      "id": "r-0753e01692a94974",
+      "version": 1,
+      "en": "patient",
+      "pt": "paciente",
+      "ipa": "/ˈpeɪʃənt/",
+      "pronunciation": "pêi-chant",
+      "pos": "adjetivo",
+      "collocation": "patient teacher",
+      "usage": "Que sabe esperar com calma.",
+      "definition": "Que sabe esperar com calma.",
+      "error": "Como substantivo também designa quem recebe atendimento.",
+      "level": "A1",
+      "category": "What Is She Like?",
+      "tts": "patient",
+      "example": "r-5c6059d4df594ef8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "patient"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +521,30 @@
       "back": "simpático",
       "category": "What Is She Like?",
       "why": "Que demonstra simpatia ou acolhimento."
+    },
+    {
+      "id": "r-cb752883104449cd",
+      "version": 1,
+      "lesson": "a1-u04-describing",
+      "word": "r-34aa0db188d54488",
+      "example": "r-f6f73f78a07e448c",
+      "front": "polite",
+      "back": "educado",
+      "category": "What Is She Like?",
+      "level": "A1",
+      "why": "Que demonstra boa educação."
+    },
+    {
+      "id": "r-60b740dd9bd9411c",
+      "version": 1,
+      "lesson": "a1-u04-describing",
+      "word": "r-0753e01692a94974",
+      "example": "r-5c6059d4df594ef8",
+      "front": "patient",
+      "back": "paciente",
+      "category": "What Is She Like?",
+      "level": "A1",
+      "why": "Que sabe esperar com calma."
     }
   ],
   "exercises": [

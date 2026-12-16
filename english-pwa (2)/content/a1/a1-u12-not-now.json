@@ -1,0 +1,1178 @@
+{
+  "version": 1,
+  "id": "a1-u12-not-now",
+  "level": "A1",
+  "unit": "a1-u12",
+  "title": "Not Right Now",
+  "pt": "Present Continuous negativo",
+  "objectives": [
+    "Corrigir interpretações de uma cena",
+    "Usar not depois de am, is e are"
+  ],
+  "requires": [
+    "a1-u12-ing"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-8e8cf273b3cb4a34",
+      "title": "Para que serve",
+      "body": "Se uma pessoa imagina que você está dormindo, corrija com I'm not sleeping. A negativa informa o que não está em curso naquele momento. Ela não significa que você nunca dorme. Para contrastar a impressão com a realidade, acrescente outra atividade. I'm not sleeping. I'm thinking (Estou pensando)."
+    },
+    {
+      "version": 1,
+      "id": "r-8ad6002c6857461c",
+      "title": "Como usar",
+      "body": "A estrutura é sujeito, am, is ou are, not e a ação em ing. Em We are not shopping, not fica entre are e shopping. Você pode dizer We're not shopping ou We aren't shopping. Com she, escolha She's not working ou She isn't working. Com I, a forma curta mais comum é I'm not working. A ação não perde ing."
+    },
+    {
+      "version": 1,
+      "id": "r-9cafb73f44a844d9",
+      "title": "Compare e pratique",
+      "body": "Compare He doesn't work on Fridays com He isn't working today. Na primeira, a sexta-feira é uma exceção regular na agenda. Na segunda, o foco é hoje e não sabemos como são os outros dias. Não use doesn't antes de working. Para negar duas ações, pode dizer He isn't reading or writing, que exclui as duas."
+    }
+  ],
+  "table": [
+    [
+      "Eu",
+      "I'm not sleeping."
+    ],
+    [
+      "Singular",
+      "It isn't raining."
+    ],
+    [
+      "Plural",
+      "They aren't dancing."
+    ],
+    [
+      "Correção",
+      "I'm not shopping. I'm working."
+    ]
+  ],
+  "summary": "Insira not depois de be. Mantenha a ação com ing e ajuste apenas a contração.",
+  "mistakes": [
+    "Evite I'm not sleep ao falar da ação de dormir.",
+    "Não misture don't e are na mesma negativa contínua."
+  ],
+  "expressions": [
+    "Not at the moment.",
+    "I'm not joking.",
+    "We're not leaving yet."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-786e7e9b531b48be",
+      "en": "The baby isn't sleeping.",
+      "pt": "O bebê não está dormindo."
+    },
+    {
+      "version": 1,
+      "id": "r-840ab36dce0043f5",
+      "en": "I'm not thinking about work.",
+      "pt": "Não estou pensando no trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-58bd27b809094c98",
+      "en": "I'm not joking.",
+      "pt": "Não estou brincando."
+    },
+    {
+      "version": 1,
+      "id": "r-a1219fe087af4ad2",
+      "en": "We aren't shopping online.",
+      "pt": "Não estamos fazendo compras pela internet."
+    },
+    {
+      "version": 1,
+      "id": "r-14551a24699f4f3b",
+      "en": "She isn't crying now.",
+      "pt": "Ela não está chorando agora."
+    },
+    {
+      "version": 1,
+      "id": "r-c6782e7a0f654e9a",
+      "en": "They aren't resting today.",
+      "pt": "Eles não estão descansando hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-76425191c126447c",
+      "en": "He isn't packing his bags.",
+      "pt": "Ele não está arrumando as malas."
+    },
+    {
+      "version": 1,
+      "id": "r-0d940fb233a94fbe",
+      "en": "It isn't snowing here.",
+      "pt": "Não está nevando aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-877d3a26151844bb",
+      "en": "I'm not pushing the cart.",
+      "pt": "Não estou empurrando o carrinho."
+    },
+    {
+      "version": 1,
+      "id": "r-d2acbc0803c1437a",
+      "en": "We aren't pulling the rope.",
+      "pt": "Não estamos puxando a corda."
+    },
+    {
+      "id": "r-eca3fd0c5eb947d2",
+      "version": 1,
+      "en": "We aren't taking a break now.",
+      "pt": "Não estamos fazendo uma pausa agora."
+    },
+    {
+      "id": "r-929957145b784c13",
+      "version": 1,
+      "en": "I'm not watching TV.",
+      "pt": "Não estou assistindo à televisão."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5a7c3705c89443f8",
+      "level": "A1",
+      "en": "sleep",
+      "pt": "dormir",
+      "definition": "Estar em repouso durante o sono.",
+      "pronunciation": "sliip",
+      "ipa": "/slip/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-786e7e9b531b48be",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sleep"
+      ],
+      "collocation": "sleep well",
+      "usage": "Estar em repouso durante o sono.",
+      "error": "Asleep descreve o estado e sleep é verbo.",
+      "tts": "sleep"
+    },
+    {
+      "version": 1,
+      "id": "r-8cb5306d32a4450d",
+      "level": "A1",
+      "en": "think",
+      "pt": "pensar",
+      "definition": "Considerar uma ideia neste contexto.",
+      "pronunciation": "thínk",
+      "ipa": "/θɪŋk/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-840ab36dce0043f5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "think"
+      ],
+      "collocation": "think about work",
+      "usage": "Considerar uma ideia neste contexto.",
+      "error": "Use about ao mencionar o assunto considerado.",
+      "tts": "think"
+    },
+    {
+      "version": 1,
+      "id": "r-35cb22f469874a3b",
+      "level": "A1",
+      "en": "joke",
+      "pt": "brincar em tom de piada",
+      "definition": "Falar sem intenção séria.",
+      "pronunciation": "djôuk",
+      "ipa": "/dʒoʊk/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-58bd27b809094c98",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "joke"
+      ],
+      "collocation": "only joking",
+      "usage": "Falar sem intenção séria.",
+      "error": "Playing costuma indicar brincar ou jogar, não contar uma piada.",
+      "tts": "joke"
+    },
+    {
+      "version": 1,
+      "id": "r-554f9b74f43a4ada",
+      "level": "A1",
+      "en": "shop",
+      "pt": "fazer compras",
+      "definition": "Buscar produtos para comprar.",
+      "pronunciation": "chóp",
+      "ipa": "/ʃɑp/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-a1219fe087af4ad2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shop"
+      ],
+      "collocation": "shop online",
+      "usage": "Buscar produtos para comprar.",
+      "error": "Como verbo em ing, dobre o p.",
+      "tts": "shop"
+    },
+    {
+      "version": 1,
+      "id": "r-bf88a17635134cdc",
+      "level": "A1",
+      "en": "cry",
+      "pt": "chorar",
+      "definition": "Derramar lágrimas ou gritar por ajuda, conforme o contexto.",
+      "pronunciation": "crái",
+      "ipa": "/kraɪ/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-14551a24699f4f3b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cry"
+      ],
+      "collocation": "cry for help",
+      "usage": "Derramar lágrimas ou gritar por ajuda, conforme o contexto.",
+      "error": "Mantenha o y em crying.",
+      "tts": "cry"
+    },
+    {
+      "version": 1,
+      "id": "r-2458a2d6b5674213",
+      "level": "A1",
+      "en": "rest",
+      "pt": "descansar",
+      "definition": "Interromper uma atividade para recuperar energia.",
+      "pronunciation": "rést",
+      "ipa": "/rɛst/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-c6782e7a0f654e9a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rest"
+      ],
+      "collocation": "rest at home",
+      "usage": "Interromper uma atividade para recuperar energia.",
+      "error": "Não confunda com restaurant.",
+      "tts": "rest"
+    },
+    {
+      "version": 1,
+      "id": "r-92ba57628f104431",
+      "level": "A1",
+      "en": "pack",
+      "pt": "arrumar a bagagem",
+      "definition": "Guardar objetos para uma viagem.",
+      "pronunciation": "pék",
+      "ipa": "/pæk/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-76425191c126447c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pack"
+      ],
+      "collocation": "pack a suitcase",
+      "usage": "Guardar objetos para uma viagem.",
+      "error": "Em packing não dobre o k.",
+      "tts": "pack"
+    },
+    {
+      "version": 1,
+      "id": "r-91570307324f4cc7",
+      "level": "A1",
+      "en": "snow",
+      "pt": "nevar",
+      "definition": "Cair neve.",
+      "pronunciation": "snôu",
+      "ipa": "/snoʊ/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-0d940fb233a94fbe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "snow"
+      ],
+      "collocation": "snow outside",
+      "usage": "Cair neve.",
+      "error": "Para o clima use it.",
+      "tts": "snow"
+    },
+    {
+      "version": 1,
+      "id": "r-68b294aad8044127",
+      "level": "A1",
+      "en": "push",
+      "pt": "empurrar",
+      "definition": "Mover algo para longe com força.",
+      "pronunciation": "púch",
+      "ipa": "/pʊʃ/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-877d3a26151844bb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "push"
+      ],
+      "collocation": "push a cart",
+      "usage": "Mover algo para longe com força.",
+      "error": "Não confunda com pull, puxar.",
+      "tts": "push"
+    },
+    {
+      "version": 1,
+      "id": "r-a1cd946e8b024cf0",
+      "level": "A1",
+      "en": "pull",
+      "pt": "puxar",
+      "definition": "Trazer algo na sua direção.",
+      "pronunciation": "pul",
+      "ipa": "/pʊl/",
+      "pos": "verbo",
+      "category": "Not Right Now",
+      "example": "r-d2acbc0803c1437a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pull"
+      ],
+      "collocation": "pull a rope",
+      "usage": "Trazer algo na sua direção.",
+      "error": "Pulando o segundo l você altera a grafia.",
+      "tts": "pull"
+    },
+    {
+      "id": "r-8503a6ac7d7140fd",
+      "version": 1,
+      "en": "take a break",
+      "pt": "fazer uma pausa",
+      "ipa": "/teɪk ə breɪk/",
+      "pronunciation": "têik a brêik",
+      "pos": "expressão",
+      "collocation": "take a short break",
+      "usage": "Interromper uma atividade para descansar.",
+      "definition": "Interromper uma atividade para descansar.",
+      "error": "Use take e o artigo a.",
+      "level": "A1",
+      "category": "Not Right Now",
+      "tts": "take a break",
+      "example": "r-eca3fd0c5eb947d2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take a break"
+      ]
+    },
+    {
+      "id": "r-3a3b681ec83f4222",
+      "version": 1,
+      "en": "watch TV",
+      "pt": "assistir à televisão",
+      "ipa": "/wɑtʃ ˌtiˈvi/",
+      "pronunciation": "uótch tí-ví",
+      "pos": "expressão",
+      "collocation": "watch TV together",
+      "usage": "Acompanhar um programa na televisão.",
+      "definition": "Acompanhar um programa na televisão.",
+      "error": "Dispense the quando se refere à programação.",
+      "level": "A1",
+      "category": "Not Right Now",
+      "tts": "watch TV",
+      "example": "r-929957145b784c13",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watch TV"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0130eb8c69134abd",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-5a7c3705c89443f8",
+      "example": "r-786e7e9b531b48be",
+      "front": "sleep",
+      "back": "dormir",
+      "category": "Not Right Now",
+      "why": "Estar em repouso durante o sono."
+    },
+    {
+      "version": 1,
+      "id": "r-b63b190f40564a84",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-8cb5306d32a4450d",
+      "example": "r-840ab36dce0043f5",
+      "front": "think",
+      "back": "pensar",
+      "category": "Not Right Now",
+      "why": "Considerar uma ideia neste contexto."
+    },
+    {
+      "version": 1,
+      "id": "r-5a60cac0b3b04432",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-35cb22f469874a3b",
+      "example": "r-58bd27b809094c98",
+      "front": "joke",
+      "back": "brincar em tom de piada",
+      "category": "Not Right Now",
+      "why": "Falar sem intenção séria."
+    },
+    {
+      "version": 1,
+      "id": "r-191369433ae34a39",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-554f9b74f43a4ada",
+      "example": "r-a1219fe087af4ad2",
+      "front": "shop",
+      "back": "fazer compras",
+      "category": "Not Right Now",
+      "why": "Buscar produtos para comprar."
+    },
+    {
+      "version": 1,
+      "id": "r-92378eda8bdc46e9",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-bf88a17635134cdc",
+      "example": "r-14551a24699f4f3b",
+      "front": "cry",
+      "back": "chorar",
+      "category": "Not Right Now",
+      "why": "Derramar lágrimas ou gritar por ajuda, conforme o contexto."
+    },
+    {
+      "version": 1,
+      "id": "r-7854521f33c547d4",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-2458a2d6b5674213",
+      "example": "r-c6782e7a0f654e9a",
+      "front": "rest",
+      "back": "descansar",
+      "category": "Not Right Now",
+      "why": "Interromper uma atividade para recuperar energia."
+    },
+    {
+      "version": 1,
+      "id": "r-6279c0a214e14a15",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-92ba57628f104431",
+      "example": "r-76425191c126447c",
+      "front": "pack",
+      "back": "arrumar a bagagem",
+      "category": "Not Right Now",
+      "why": "Guardar objetos para uma viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-b5d6ff7f2ec2449c",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-91570307324f4cc7",
+      "example": "r-0d940fb233a94fbe",
+      "front": "snow",
+      "back": "nevar",
+      "category": "Not Right Now",
+      "why": "Cair neve."
+    },
+    {
+      "version": 1,
+      "id": "r-0b158f3aceac47c7",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-68b294aad8044127",
+      "example": "r-877d3a26151844bb",
+      "front": "push",
+      "back": "empurrar",
+      "category": "Not Right Now",
+      "why": "Mover algo para longe com força."
+    },
+    {
+      "version": 1,
+      "id": "r-436658206ffd47e0",
+      "level": "A1",
+      "lesson": "a1-u12-not-now",
+      "word": "r-a1cd946e8b024cf0",
+      "example": "r-d2acbc0803c1437a",
+      "front": "pull",
+      "back": "puxar",
+      "category": "Not Right Now",
+      "why": "Trazer algo na sua direção."
+    },
+    {
+      "id": "r-565cd98cdaa6423e",
+      "version": 1,
+      "lesson": "a1-u12-not-now",
+      "word": "r-8503a6ac7d7140fd",
+      "example": "r-eca3fd0c5eb947d2",
+      "front": "take a break",
+      "back": "fazer uma pausa",
+      "category": "Not Right Now",
+      "level": "A1",
+      "why": "Interromper uma atividade para descansar."
+    },
+    {
+      "id": "r-d1ad7c3e88644b56",
+      "version": 1,
+      "lesson": "a1-u12-not-now",
+      "word": "r-3a3b681ec83f4222",
+      "example": "r-929957145b784c13",
+      "front": "watch TV",
+      "back": "assistir à televisão",
+      "category": "Not Right Now",
+      "level": "A1",
+      "why": "Acompanhar um programa na televisão."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4c84430d55e740ff",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escolha",
+      "prompt": "Qual frase nega uma ação de agora?",
+      "difficulty": 1,
+      "options": [
+        "She doesn't run.",
+        "She isn't running.",
+        "She can't run."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-24595dec03104ed1",
+        "value": "She isn't running.",
+        "variants": [],
+        "why": "Isn't vem antes da forma em ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "not-now",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-816bd8fe28d14b19",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escolha",
+      "prompt": "Onde entra not em I am waiting?",
+      "difficulty": 1,
+      "options": [
+        "Antes de I",
+        "Depois de waiting",
+        "Depois de am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bad5101069b1458e",
+        "value": "Depois de am",
+        "variants": [],
+        "why": "Not separa am e waiting."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "not-now",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f4e8f4ff78b54e8f",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escolha",
+      "prompt": "Qual forma equivale a They're not working?",
+      "difficulty": 1,
+      "options": [
+        "They aren't working.",
+        "They don't work.",
+        "They aren't work."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-751de64e89c1442e",
+        "value": "They aren't working.",
+        "variants": [],
+        "why": "A contração pode unir are e not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "not-now",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-30b731cdf6b947f7",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escolha",
+      "prompt": "Qual frase exclui ler e escrever agora?",
+      "difficulty": 1,
+      "options": [
+        "I'm not reading but I'm writing.",
+        "I'm not reading or writing.",
+        "I write every day."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a8ee669f38414e71",
+        "value": "I'm not reading or writing.",
+        "variants": [],
+        "why": "Or conecta as duas ações negadas."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "not-now",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cfee982737a641c9",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escolha",
+      "prompt": "Qual é uma negativa com I no contínuo?",
+      "difficulty": 1,
+      "options": [
+        "I not joking.",
+        "I don't joking.",
+        "I'm not joking."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-62da173a7c28453e",
+        "value": "I'm not joking.",
+        "variants": [],
+        "why": "I'm inclui am e recebe not depois."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "not-now",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4bb1644105a8480a",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Lacuna",
+      "prompt": "We ___ not leaving yet.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b76f34816724629",
+        "value": "are",
+        "variants": [],
+        "why": "We exige are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "not-now",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb9c0e1bc7ff4d0f",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Lacuna",
+      "prompt": "Use sleep. I am not ___ now.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1938468418494267",
+        "value": "sleeping",
+        "variants": [],
+        "why": "A negação conserva ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "not-now",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4afa5f805b884276",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Lacuna",
+      "prompt": "Contraia is not. He ___ crying.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1411665551ae443b",
+        "value": "isn't",
+        "variants": [],
+        "why": "Is e not formam isn't."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "not-now",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b9bf9ed6c9cc4b30",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Lacuna",
+      "prompt": "Use shop. They aren't ___ today.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-48ecb44246b04dfd",
+        "value": "shopping",
+        "variants": [],
+        "why": "Dobre p antes de ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "not-now",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-af713857824544d5",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escrita",
+      "prompt": "Negue sem contrair. It is snowing.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-29c90b16268647ac",
+        "value": "It is not snowing.",
+        "variants": [],
+        "why": "Insira not depois de is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "not-now",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-06a726b674594a68",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escrita",
+      "prompt": "Corrija mantendo ing. She doesn't resting.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2eaa60d5e9e41e6",
+        "value": "She isn't resting.",
+        "variants": [
+          "She is not resting.",
+          "She's not resting."
+        ],
+        "why": "O contínuo pede be."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "not-now",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07c4732a2d894816",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Escrita",
+      "prompt": "Ordene. not / I / packing / am",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-59756eb962204ac0",
+        "value": "I am not packing.",
+        "variants": [],
+        "why": "Not segue am."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "not-now",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a72a1227fe9e4a23",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Tradução",
+      "prompt": "Traduza. We aren't joking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bde45e1ad3744034",
+        "value": "Não estamos brincando.",
+        "variants": [
+          "Nós não estamos brincando.",
+          "Não estamos fazendo piada."
+        ],
+        "why": "Joking indica falta de seriedade quando afirmativo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "not-now",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0a44856f8e340b0",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Tradução",
+      "prompt": "Traduza. Não está nevando.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-51935706df0c4a6c",
+        "value": "It's not snowing.",
+        "variants": [
+          "It isn't snowing.",
+          "It is not snowing."
+        ],
+        "why": "A frase de clima usa it."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "not-now",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4719edf59ce24042",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-not-now",
+      "kind": "Tradução",
+      "prompt": "Traduza usando sleep. Ele não está dormindo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-48a6dd63a70f45a9",
+        "value": "He isn't sleeping.",
+        "variants": [
+          "He's not sleeping.",
+          "He is not sleeping."
+        ],
+        "why": "Sleeping fica depois de not."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "not-now",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a13d1ee125d3466c",
+    "en": "I'm not sleeping. I'm resting on the sofa. My eyes are closed, but I'm listening to you.",
+    "pt": "Não estou dormindo. Estou descansando no sofá. Meus olhos estão fechados, mas estou ouvindo você."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-77f9e31938c642f2",
+    "level": "A1",
+    "title": "On the bus",
+    "en": "Nina has a book in her hands. She isn't reading it. She is looking out of the window. Her friend isn't looking outside. He is sleeping.",
+    "pt": "Nina tem um livro nas mãos. Não está lendo. Está olhando pela janela. Seu amigo não está olhando para fora. Ele está dormindo.",
+    "question": "O que Nina faz apesar de ter o livro nas mãos?",
+    "answer": {
+      "version": 1,
+      "id": "r-1a84bfbf57124aea",
+      "value": "Olha pela janela.",
+      "variants": [],
+      "why": "Isn't reading corrige a impressão criada pelo livro."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Isn't reading corrige a impressão criada pelo livro.",
+    "minutes": 1,
+    "vocabulary": [
+      "sleep",
+      "think",
+      "joke",
+      "shop",
+      "cry",
+      "rest",
+      "pack",
+      "snow",
+      "push",
+      "pull"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d7f4b9e1bdb74c56",
+    "level": "A1",
+    "en": "The girls aren't dancing. They are singing. Their teacher isn't singing. She is playing the piano.",
+    "pt": "As meninas não estão dançando. Estão cantando. A professora não está cantando. Está tocando piano.",
+    "question": "Quem canta?",
+    "answer": {
+      "version": 1,
+      "id": "r-48b532a408b64b54",
+      "value": "As meninas.",
+      "variants": [],
+      "why": "They are singing retoma the girls."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2d475f920bfc4985",
+    "level": "A1",
+    "prompt": "Corrija alguém que pensa que você está chorando.",
+    "en": "I'm not crying. I'm laughing.",
+    "pt": "Não estou chorando. Estou rindo.",
+    "criteria": [
+      "Neguei a primeira ação?",
+      "Afirmei o que acontece?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "sleep",
+      "think",
+      "joke",
+      "shop",
+      "cry",
+      "rest",
+      "pack",
+      "snow",
+      "push",
+      "pull"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-43c43052c35a4f9a",
+    "level": "A1",
+    "context": "Na sala",
+    "objective": "Corrigir interpretações de uma cena;Usar not depois de am, is e are",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f1abbcf1592d4848",
+        "en": "Is Dan working?",
+        "pt": "Dan está trabalhando?",
+        "speaker": "A",
+        "next": [
+          "r-77598c21a0e84cde"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-77598c21a0e84cde",
+        "en": "No, he isn't working.",
+        "pt": "Não, ele não está trabalhando.",
+        "speaker": "B",
+        "next": [
+          "r-aeed22e8bc174dff"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-aeed22e8bc174dff",
+        "en": "Is he sleeping?",
+        "pt": "Está dormindo?",
+        "speaker": "A",
+        "next": [
+          "r-6d4f77df78a74c5c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6d4f77df78a74c5c",
+        "en": "No, he's watching a movie.",
+        "pt": "Não, está assistindo a um filme.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u12-not-now-exam",
+    "level": "A1",
+    "target": "a1-u12-not-now",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-cddc2003933844e7",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Use are not com contração. You ___ listening.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fdbfa64fdb16486e",
+          "value": "aren't",
+          "variants": [],
+          "why": "You acompanha are e not pode se unir a are."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-441a5a97e8d741fc",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o verbo inglês para empurrar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-755941f3f47642fd",
+          "value": "push",
+          "variants": [],
+          "why": "Push é o oposto de pull."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-977b1a195b8e4767",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The children are not playing. They are eating. O que fazem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-64c4b4ebc4c04771",
+          "value": "comem",
+          "variants": [
+            "estão comendo",
+            "comendo"
+          ],
+          "why": "Not nega playing e a frase seguinte confirma eating."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1349ef0c6e154167",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Corrija a impressão de que seu grupo está saindo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5ad2817e2cca4fb6",
+          "value": "We aren't leaving. We're waiting for Lee.",
+          "variants": [],
+          "why": "Use we, uma negativa e uma ação verdadeira."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-025f8aea32f34793",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando rest. Ela não está descansando.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-535440a1e37e493c",
+          "value": "She isn't resting.",
+          "variants": [
+            "She is not resting.",
+            "She's not resting."
+          ],
+          "why": "Mantenha resting após not."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4306b74fb3954c50",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Está chovendo agora?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7fa30a74e9f84cba",
+          "value": "não",
+          "variants": [
+            "no"
+          ],
+          "why": "Isn't nega raining."
+        },
+        "source": "It's cold, but it isn't raining."
+      },
+      {
+        "version": 1,
+        "id": "r-07a8e027270b4ef2",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Negue duas ações em uma frase.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a449a47ad7f34a4c",
+          "value": "I'm not singing or dancing.",
+          "variants": [],
+          "why": "Use or entre as ações negadas."
+        }
+      }
+    ]
+  }
+}

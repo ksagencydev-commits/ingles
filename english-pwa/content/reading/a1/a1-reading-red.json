@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-red",
+  "title": "A Red Planet",
+  "level": "A1",
+  "version": 1,
+  "genre": "Ficção científica",
+  "synopsis": "Dois viajantes chegam a outro planeta.",
+  "en": "Our ship lands on a red planet. There are no trees and no houses. A small green light moves under a rock. A metal hand waves at us.",
+  "pt": "Nossa nave pousa em um planeta vermelho. Não há árvores nem casas. Uma pequena luz verde se move sob uma pedra. Uma mão de metal acena para nós.",
+  "minutes": 1,
+  "vocabulary": [
+    "lands=pousa",
+    "waves=acena"
+  ],
+  "question": "Qual é a cor da luz?",
+  "answer": {
+    "id": "a1-reading-red-detail",
+    "version": 1,
+    "value": "Verde",
+    "why": "Vermelho é o planeta.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Quem pode estar acenando?",
+    "answer": {
+      "id": "a1-reading-red-infer",
+      "version": 1,
+      "value": "Talvez um robô, pois a mão é de metal",
+      "why": "O texto não confirma.",
+      "variants": []
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "a1-text-music-on-the-stairs",
+  "version": 1,
+  "level": "A1",
+  "name": "Music on the Stairs",
+  "theme": "Cultura",
+  "size": "Médio",
+  "counts": [
+    48,
+    44
+  ],
+  "title": "Music on the Stairs",
+  "genre": "Entrevista",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 48,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-music-on-the-stairs-a8d1562d",
+        "version": 1,
+        "en": "“Where do you practice, Kim?” “On the stairs in my building. I go there after breakfast.”",
+        "pt": "“Onde você pratica, Kim?” “Na escada do meu prédio. Vou lá depois do café da manhã.”",
+        "alternatives": [
+          "“Onde você pratica, Kim?” “Na escada do meu prédio. Eu vou lá depois do café da manhã.”"
+        ],
+        "english": [
+          "“Where do you practice, Kim?” “On the stairs in my building. I go to the stairs after breakfast.”"
+        ],
+        "synonyms": [
+          [
+            "stairs",
+            "escada"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Where pede um lugar."
+      },
+      {
+        "id": "a1-text-music-on-the-stairs-4f0c40b4",
+        "version": 1,
+        "en": "“Why the stairs?” “I can hear my voice twice. I sing a word and it comes back to me.”",
+        "pt": "“Por que a escada?” “Ouço minha voz duas vezes. Canto uma palavra e ela volta para mim.”",
+        "alternatives": [
+          "“Por que a escada?” “Consigo ouvir minha voz duas vezes. Canto uma palavra e ela volta para mim.”"
+        ],
+        "english": [
+          "“Why the stairs?” “I can hear my voice two times. I sing a word and it comes back to me.”"
+        ],
+        "synonyms": [
+          [
+            "comes back",
+            "volta"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "O pronome it retoma a palavra cantada."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-music-on-the-stairs-55952406",
+        "version": 1,
+        "en": "“Do the neighbors like it?” “One of them brings a guitar every Tuesday.”",
+        "pt": "“Os vizinhos gostam disso?” “Um deles traz um violão toda terça-feira.”",
+        "alternatives": [
+          "“Os vizinhos gostam disso?” “Um deles traz um violão às terças-feiras.”"
+        ],
+        "english": [
+          "“Do the neighbors like it?” “One of them brings a guitar on Tuesdays.”"
+        ],
+        "synonyms": [
+          [
+            "one of them",
+            "um deles"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 34,
+        "why": "One é singular, por isso o verbo é brings."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "stairs · escada",
+    "comes back · volta",
+    "one of them · um deles"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-music-on-the-stairs-question",
+      "version": 1,
+      "prompt": "Por que a cantora escolhe a escada?",
+      "value": "Ela gosta de ouvir a própria voz voltar.",
+      "variants": [],
+      "why": "O som se repete no espaço."
+    }
+  ]
+}

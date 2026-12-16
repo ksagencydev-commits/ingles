@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-field-detail",
     "version": 1,
-    "value": "O treinador, identificado por coach.",
-    "why": "O treinador, identificado por coach.",
+    "value": "O treinador, identificado por coach",
+    "why": "O treinador é o sujeito de takes us, que descreve a mudança de lugar.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-field-infer",
       "version": 1,
-      "value": "O campo alagado dificulta a partida ao ar livre.",
-      "why": "O campo alagado dificulta a partida ao ar livre.",
+      "value": "O campo alagado dificulta a partida ao ar livre",
+      "why": "A chuva enche o campo de água antes da decisão do treinador.",
       "variants": []
     }
   }

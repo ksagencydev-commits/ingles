@@ -1,0 +1,132 @@
+{
+  "id": "a1-text-the-sound-under-the-floor",
+  "version": 1,
+  "level": "A1",
+  "name": "The Sound Under the Floor",
+  "theme": "Mistério",
+  "size": "Longo",
+  "counts": [
+    86,
+    75
+  ],
+  "title": "The Sound Under the Floor",
+  "genre": "Conto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 86,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-sound-under-the-floor-c14be9bb",
+        "version": 1,
+        "en": "At night I hear music in my bedroom. It is always the same song. My sister sleeps in the next room.",
+        "pt": "À noite ouço música no meu quarto. É sempre a mesma canção. Minha irmã dorme no quarto ao lado.",
+        "alternatives": [
+          "À noite ouço música no meu quarto. É sempre a mesma música. Minha irmã dorme no quarto ao lado."
+        ],
+        "english": [
+          "At night I hear music in my room. It is always the same song. My sister sleeps in the next room."
+        ],
+        "synonyms": [
+          [
+            "song",
+            "canção"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Always mostra que a música se repete."
+      },
+      {
+        "id": "a1-text-the-sound-under-the-floor-8b5c284c",
+        "version": 1,
+        "en": "I ask my sister about the music. She has no radio. We put our ears to the floor and listen.",
+        "pt": "Pergunto à minha irmã sobre a música. Ela não tem rádio. Encostamos os ouvidos no chão e escutamos.",
+        "alternatives": [
+          "Pergunto à minha irmã sobre a música. Ela não tem um rádio. Encostamos os ouvidos no chão e escutamos."
+        ],
+        "english": [
+          "I ask my sister about the music. She does not have a radio. We put our ears to the floor and listen."
+        ],
+        "synonyms": [
+          [
+            "floor",
+            "chão"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 25,
+        "why": "Our ears indica que as duas pessoas escutam."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-sound-under-the-floor-81771d0f",
+        "version": 1,
+        "en": "The sound comes from the basement. Dad goes downstairs with us. We see a light behind some old books.",
+        "pt": "O som vem do porão. Papai desce conosco. Vemos uma luz atrás de alguns livros velhos.",
+        "alternatives": [
+          "O som vem do porão. Papai desce com a gente. Vemos uma luz atrás de alguns livros velhos."
+        ],
+        "english": [
+          "The sound comes from the basement. Dad goes down the stairs with us. We see a light behind some old books."
+        ],
+        "synonyms": [
+          [
+            "basement",
+            "porão"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "From mostra a origem do som."
+      },
+      {
+        "id": "a1-text-the-sound-under-the-floor-e9fe6baa",
+        "version": 1,
+        "en": "There is a radio on a shelf. It is small and green. Dad turns it off and the music stops. Now we can sleep in peace.",
+        "pt": "Há um rádio em uma prateleira. É pequeno e verde. Papai o desliga e a música para. Agora podemos dormir em paz.",
+        "alternatives": [
+          "Há um rádio em uma prateleira. É pequeno e verde. Papai desliga o rádio e a música para. Agora podemos dormir em paz."
+        ],
+        "english": [
+          "There is a radio on a shelf. It is small and green. Dad switches it off and the music stops. Now we can sleep in peace."
+        ],
+        "synonyms": [
+          [
+            "turns off",
+            "desliga"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Em turns it off, o pronome fica entre o verbo e off."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "song · canção",
+    "floor · chão",
+    "basement · porão",
+    "turns off · desliga"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-sound-under-the-floor-question",
+      "version": 1,
+      "prompt": "De onde vem o barulho?",
+      "value": "De um rádio no porão.",
+      "variants": [],
+      "why": "A música para quando o pai desliga o rádio."
+    }
+  ]
+}

@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "id": "a1-u13-fit",
+  "level": "A1",
+  "unit": "a1-u13",
+  "title": "Too Big or Just Right?",
+  "pt": "Adjetivos descritivos e intensificadores",
+  "objectives": [
+    "Descrever caimento e conforto",
+    "Distinguir very e too"
+  ],
+  "requires": [
+    "a1-u13-replacement"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-ccc056f3f7b0425c",
+      "title": "Para que serve",
+      "body": "Ao experimentar uma peça, diga como ela é e se funciona para você. This sweater is warm descreve a temperatura. This sweater is very warm destaca a intensidade sem dizer que existe um problema. This sweater is too warm significa que o calor passa do desejável para aquela situação."
+    },
+    {
+      "version": 1,
+      "id": "r-38c0a08120744ff8",
+      "title": "Como usar",
+      "body": "Coloque very, really ou too antes do adjetivo. Em These jeans are really comfortable, o intensificador acompanha comfortable e não muda no plural. Para diminuir a intensidade, diga a little big. A combinação a little too big indica um excesso pequeno. Para dizer que algo está na medida, use just right."
+    },
+    {
+      "version": 1,
+      "id": "r-e5005499996a4b04",
+      "title": "Compare e pratique",
+      "body": "Depois de be, o adjetivo aparece sozinho em The dress is beautiful. Antes de um nome contável singular, mantenha o artigo e coloque o intensificador antes do adjetivo em a very beautiful dress. Não confunda too antes de adjetivo com too no fim de I like it too, que significa também gosto."
+    }
+  ],
+  "table": [
+    [
+      "Descrição",
+      "It is warm."
+    ],
+    [
+      "Intensidade",
+      "It is very warm."
+    ],
+    [
+      "Excesso",
+      "It is too warm."
+    ],
+    [
+      "Medida certa",
+      "It is just right."
+    ]
+  ],
+  "summary": "Pergunte se há um problema de excesso antes de escolher too.",
+  "mistakes": [
+    "Evite very much big. Use very big.",
+    "Não acrescente s ao adjetivo em cheap shoes."
+  ],
+  "expressions": [
+    "It's a little tight.",
+    "These fit well.",
+    "That's just right."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-5a94147405be4a47",
+      "en": "These jeans are too tight.",
+      "pt": "Esta calça jeans está apertada demais."
+    },
+    {
+      "version": 1,
+      "id": "r-e9343967a7b0411c",
+      "en": "The shirt is a little loose.",
+      "pt": "A camisa está um pouco folgada."
+    },
+    {
+      "version": 1,
+      "id": "r-485ab3c81c9a43aa",
+      "en": "These socks are very cheap.",
+      "pt": "Estas meias são muito baratas."
+    },
+    {
+      "version": 1,
+      "id": "r-12e3684109a64a1c",
+      "en": "That coat is too expensive.",
+      "pt": "Aquele casaco é caro demais."
+    },
+    {
+      "version": 1,
+      "id": "r-d124d6f62e284337",
+      "en": "This cotton is very soft.",
+      "pt": "Este algodão é muito macio."
+    },
+    {
+      "version": 1,
+      "id": "r-6620957324bb460b",
+      "en": "I like this cotton dress.",
+      "pt": "Gosto deste vestido de algodão."
+    },
+    {
+      "version": 1,
+      "id": "r-c8bedb1b9f3d4fe1",
+      "en": "The dress is just right.",
+      "pt": "O vestido está na medida certa."
+    },
+    {
+      "version": 1,
+      "id": "r-1834c8a949b94d96",
+      "en": "My jeans are too long.",
+      "pt": "Minha calça jeans é comprida demais."
+    },
+    {
+      "version": 1,
+      "id": "r-c187f986c471495d",
+      "en": "The sweater is really warm.",
+      "pt": "O suéter é bem quente."
+    },
+    {
+      "version": 1,
+      "id": "r-a37ec65a064c421f",
+      "en": "The skirt fits well.",
+      "pt": "A saia serve bem."
+    },
+    {
+      "id": "r-29980cecd8db4605",
+      "version": 1,
+      "en": "These jeans are too tight.",
+      "pt": "Esta calça jeans está apertada demais."
+    },
+    {
+      "id": "r-0a08fa9f00f6428c",
+      "version": 1,
+      "en": "This jacket is just right.",
+      "pt": "Esta jaqueta está na medida certa."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-06fe7fa85943460f",
+      "level": "A1",
+      "en": "tight",
+      "pt": "apertado",
+      "definition": "Com pouco espaço para se mover.",
+      "pronunciation": "táit",
+      "ipa": "/taɪt/",
+      "pos": "adjetivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-5a94147405be4a47",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tight"
+      ],
+      "collocation": "tight jeans",
+      "usage": "Com pouco espaço para se mover.",
+      "error": "O gh não tem som.",
+      "tts": "tight"
+    },
+    {
+      "version": 1,
+      "id": "r-473aead9fb194888",
+      "level": "A1",
+      "en": "loose",
+      "pt": "folgado",
+      "definition": "Com espaço de sobra.",
+      "pronunciation": "luus",
+      "ipa": "/lus/",
+      "pos": "adjetivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-e9343967a7b0411c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "loose"
+      ],
+      "collocation": "loose shirt",
+      "usage": "Com espaço de sobra.",
+      "error": "Lose significa perder.",
+      "tts": "loose"
+    },
+    {
+      "version": 1,
+      "id": "r-077ef19386fc440c",
+      "level": "A1",
+      "en": "cheap",
+      "pt": "barato",
+      "definition": "De preço baixo.",
+      "pronunciation": "tchiip",
+      "ipa": "/tʃip/",
+      "pos": "adjetivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-485ab3c81c9a43aa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cheap"
+      ],
+      "collocation": "cheap socks",
+      "usage": "De preço baixo.",
+      "error": "Não confunda com chip, lasca ou componente.",
+      "tts": "cheap"
+    },
+    {
+      "version": 1,
+      "id": "r-8e5f9f0bcf2b4f49",
+      "level": "A1",
+      "en": "expensive",
+      "pt": "caro",
+      "definition": "De preço elevado.",
+      "pronunciation": "ik-spén-siv",
+      "ipa": "/ɪkˈspɛnsɪv/",
+      "pos": "adjetivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-12e3684109a64a1c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expensive"
+      ],
+      "collocation": "expensive coat",
+      "usage": "De preço elevado.",
+      "error": "Evite trocar por expansive, que significa expansivo.",
+      "tts": "expensive"
+    },
+    {
+      "version": 1,
+      "id": "r-e69f2854c4f8457b",
+      "level": "A1",
+      "en": "soft",
+      "pt": "macio",
+      "definition": "Agradável ao toque.",
+      "pronunciation": "sóft",
+      "ipa": "/sɔft/",
+      "pos": "adjetivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-d124d6f62e284337",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soft"
+      ],
+      "collocation": "soft cotton",
+      "usage": "Agradável ao toque.",
+      "error": "Também pode descrever um som suave.",
+      "tts": "soft"
+    },
+    {
+      "version": 1,
+      "id": "r-f457ab6a367e4518",
+      "level": "A1",
+      "en": "cotton",
+      "pt": "algodão",
+      "definition": "Fibra usada em roupas.",
+      "pronunciation": "có-ton",
+      "ipa": "/ˈkɑtən/",
+      "pos": "substantivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-6620957324bb460b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cotton"
+      ],
+      "collocation": "cotton dress",
+      "usage": "Fibra usada em roupas.",
+      "error": "Como material antes de dress fica no singular.",
+      "tts": "cotton"
+    },
+    {
+      "version": 1,
+      "id": "r-c4cd34dac3554947",
+      "level": "A1",
+      "en": "dress",
+      "pt": "vestido",
+      "definition": "Peça única de roupa.",
+      "pronunciation": "drés",
+      "ipa": "/drɛs/",
+      "pos": "substantivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-c8bedb1b9f3d4fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dress"
+      ],
+      "collocation": "summer dress",
+      "usage": "Peça única de roupa.",
+      "error": "O plural é dresses.",
+      "tts": "dress"
+    },
+    {
+      "version": 1,
+      "id": "r-761be09b36d64b61",
+      "level": "A1",
+      "en": "jeans",
+      "pt": "calça jeans",
+      "definition": "Peça de roupa tratada como plural em inglês.",
+      "pronunciation": "djiinz",
+      "ipa": "/dʒinz/",
+      "pos": "substantivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-1834c8a949b94d96",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jeans"
+      ],
+      "collocation": "a pair of jeans",
+      "usage": "Peça de roupa tratada como plural em inglês.",
+      "error": "Use jeans are mesmo para uma calça.",
+      "tts": "jeans"
+    },
+    {
+      "version": 1,
+      "id": "r-c25f25e2d0da4e8b",
+      "level": "A1",
+      "en": "sweater",
+      "pt": "suéter",
+      "definition": "Peça de malha para o tronco.",
+      "pronunciation": "sué-ter",
+      "ipa": "/ˈswɛtər/",
+      "pos": "substantivo",
+      "category": "Too Big or Just Right?",
+      "example": "r-c187f986c471495d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sweater"
+      ],
+      "collocation": "wool sweater",
+      "usage": "Peça de malha para o tronco.",
+      "error": "Não leia o grupo ea como i aqui.",
+      "tts": "sweater"
+    },
+    {
+      "version": 1,
+      "id": "r-3e1164b58ed0473b",
+      "level": "A1",
+      "en": "fit",
+      "pt": "servir",
+      "definition": "Ter o tamanho adequado.",
+      "pronunciation": "fit",
+      "ipa": "/fɪt/",
+      "pos": "verbo",
+      "category": "Too Big or Just Right?",
+      "example": "r-a37ec65a064c421f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fit"
+      ],
+      "collocation": "fit well",
+      "usage": "Ter o tamanho adequado.",
+      "error": "Uma peça singular pede fits.",
+      "tts": "fit"
+    },
+    {
+      "id": "r-f9301d728f934f40",
+      "version": 1,
+      "en": "too tight",
+      "pt": "apertado demais",
+      "ipa": "/tu taɪt/",
+      "pronunciation": "tú táit",
+      "pos": "expressão",
+      "collocation": "too tight for me",
+      "usage": "Aperto que torna o uso desconfortável.",
+      "definition": "Aperto que torna o uso desconfortável.",
+      "error": "Too indica excesso e não apenas intensidade.",
+      "level": "A1",
+      "category": "Too Big or Just Right?",
+      "tts": "too tight",
+      "example": "r-29980cecd8db4605",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "too tight"
+      ]
+    },
+    {
+      "id": "r-ff7d05918676490f",
+      "version": 1,
+      "en": "just right",
+      "pt": "na medida certa",
+      "ipa": "/dʒʌst raɪt/",
+      "pronunciation": "djâst ráit",
+      "pos": "expressão",
+      "collocation": "fit just right",
+      "usage": "Tamanho adequado para a pessoa.",
+      "definition": "Tamanho adequado para a pessoa.",
+      "error": "Right aqui não é direção.",
+      "level": "A1",
+      "category": "Too Big or Just Right?",
+      "tts": "just right",
+      "example": "r-0a08fa9f00f6428c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "just right"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5f297ec4c725446a",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-06fe7fa85943460f",
+      "example": "r-5a94147405be4a47",
+      "front": "tight",
+      "back": "apertado",
+      "category": "Too Big or Just Right?",
+      "why": "Com pouco espaço para se mover."
+    },
+    {
+      "version": 1,
+      "id": "r-9b67718ed9584230",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-473aead9fb194888",
+      "example": "r-e9343967a7b0411c",
+      "front": "loose",
+      "back": "folgado",
+      "category": "Too Big or Just Right?",
+      "why": "Com espaço de sobra."
+    },
+    {
+      "version": 1,
+      "id": "r-3fea30e4a6674d44",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-077ef19386fc440c",
+      "example": "r-485ab3c81c9a43aa",
+      "front": "cheap",
+      "back": "barato",
+      "category": "Too Big or Just Right?",
+      "why": "De preço baixo."
+    },
+    {
+      "version": 1,
+      "id": "r-e2d0e66570374a27",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-8e5f9f0bcf2b4f49",
+      "example": "r-12e3684109a64a1c",
+      "front": "expensive",
+      "back": "caro",
+      "category": "Too Big or Just Right?",
+      "why": "De preço elevado."
+    },
+    {
+      "version": 1,
+      "id": "r-90dc7c212724455c",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-e69f2854c4f8457b",
+      "example": "r-d124d6f62e284337",
+      "front": "soft",
+      "back": "macio",
+      "category": "Too Big or Just Right?",
+      "why": "Agradável ao toque."
+    },
+    {
+      "version": 1,
+      "id": "r-08635f8a61984a10",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-f457ab6a367e4518",
+      "example": "r-6620957324bb460b",
+      "front": "cotton",
+      "back": "algodão",
+      "category": "Too Big or Just Right?",
+      "why": "Fibra usada em roupas."
+    },
+    {
+      "version": 1,
+      "id": "r-788a331f9ce047f5",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-c4cd34dac3554947",
+      "example": "r-c8bedb1b9f3d4fe1",
+      "front": "dress",
+      "back": "vestido",
+      "category": "Too Big or Just Right?",
+      "why": "Peça única de roupa."
+    },
+    {
+      "version": 1,
+      "id": "r-b04ddb12b42d4d64",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-761be09b36d64b61",
+      "example": "r-1834c8a949b94d96",
+      "front": "jeans",
+      "back": "calça jeans",
+      "category": "Too Big or Just Right?",
+      "why": "Peça de roupa tratada como plural em inglês."
+    },
+    {
+      "version": 1,
+      "id": "r-0859cddf62cc48e6",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-c25f25e2d0da4e8b",
+      "example": "r-c187f986c471495d",
+      "front": "sweater",
+      "back": "suéter",
+      "category": "Too Big or Just Right?",
+      "why": "Peça de malha para o tronco."
+    },
+    {
+      "version": 1,
+      "id": "r-fa2d30aa1e0e4df2",
+      "level": "A1",
+      "lesson": "a1-u13-fit",
+      "word": "r-3e1164b58ed0473b",
+      "example": "r-a37ec65a064c421f",
+      "front": "fit",
+      "back": "servir",
+      "category": "Too Big or Just Right?",
+      "why": "Ter o tamanho adequado."
+    },
+    {
+      "id": "r-56bdf77010384750",
+      "version": 1,
+      "lesson": "a1-u13-fit",
+      "word": "r-f9301d728f934f40",
+      "example": "r-29980cecd8db4605",
+      "front": "too tight",
+      "back": "apertado demais",
+      "category": "Too Big or Just Right?",
+      "level": "A1",
+      "why": "Aperto que torna o uso desconfortável."
+    },
+    {
+      "id": "r-0d587e175c5e46d7",
+      "version": 1,
+      "lesson": "a1-u13-fit",
+      "word": "r-ff7d05918676490f",
+      "example": "r-0a08fa9f00f6428c",
+      "front": "just right",
+      "back": "na medida certa",
+      "category": "Too Big or Just Right?",
+      "level": "A1",
+      "why": "Tamanho adequado para a pessoa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-b6ab561772084d0f",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escolha",
+      "prompt": "A roupa aperta e você precisa trocar. Qual expressão indica excesso?",
+      "difficulty": 1,
+      "options": [
+        "very soft",
+        "too tight",
+        "just right"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d651497002984e06",
+        "value": "too tight",
+        "variants": [],
+        "why": "Too mostra que o limite foi ultrapassado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "fit",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-043e3eb3203a4fea",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escolha",
+      "prompt": "Como dizer muito barato sem indicar problema?",
+      "difficulty": 1,
+      "options": [
+        "very cheap",
+        "too cheap",
+        "too expensive"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8a7a8c1794d340fe",
+        "value": "very cheap",
+        "variants": [],
+        "why": "Very intensifica sem marcar excesso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "fit",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4bbf9d0069ce4358",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escolha",
+      "prompt": "Qual frase usa jeans corretamente?",
+      "difficulty": 1,
+      "options": [
+        "The jeans is loose.",
+        "The jeans are looses.",
+        "The jeans are loose."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0b81e65f421848df",
+        "value": "The jeans are loose.",
+        "variants": [],
+        "why": "Jeans pede are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "fit",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc7b941af86a415a",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escolha",
+      "prompt": "Qual expressão significa na medida certa?",
+      "difficulty": 1,
+      "options": [
+        "too small",
+        "just right",
+        "a little loose"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-382169eca4fb42f2",
+        "value": "just right",
+        "variants": [],
+        "why": "A expressão indica adequação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "fit",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9795e7c781374d43",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escolha",
+      "prompt": "Qual é o oposto de tight em roupas?",
+      "difficulty": 1,
+      "options": [
+        "loose",
+        "soft",
+        "warm"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-44274dcc144a4a36",
+        "value": "loose",
+        "variants": [],
+        "why": "Loose indica folga."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "fit",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d795fffbaccc4bb7",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Lacuna",
+      "prompt": "Use muito sem sentido de excesso. It is ___ soft.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-93e307290e294723",
+        "value": "very",
+        "variants": [
+          "really"
+        ],
+        "why": "Very aumenta a intensidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "fit",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e091681011264135",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Lacuna",
+      "prompt": "Use demais. This coat is ___ expensive for me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cf720f83a54b410d",
+        "value": "too",
+        "variants": [],
+        "why": "Too indica preço acima do limite."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "fit",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ac0f0ef9d184a91",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Lacuna",
+      "prompt": "Complete com be. My jeans ___ cheap.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae5129efba8e48a0",
+        "value": "are",
+        "variants": [],
+        "why": "Jeans funciona como plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "fit",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-98f3a1563e80434d",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Lacuna",
+      "prompt": "Complete com servir. This dress ___ well.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68f4fa247bda4957",
+        "value": "fits",
+        "variants": [],
+        "why": "Dress é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "fit",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-807d027d841640d1",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escrita",
+      "prompt": "Organize. too / are / these / tight / boots",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eb4675a8a7d7455f",
+        "value": "These boots are too tight.",
+        "variants": [],
+        "why": "Too antecede tight."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "fit",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-22c4e171ce2b482b",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escrita",
+      "prompt": "Corrija a concordância. My jeans is long.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dae74fefb4dc422d",
+        "value": "My jeans are long.",
+        "variants": [],
+        "why": "Jeans exige are."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "fit",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3fb5470a226447d",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Escrita",
+      "prompt": "Insira very antes de soft. It is a soft sweater.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a91fa979de5142a2",
+        "value": "It is a very soft sweater.",
+        "variants": [],
+        "why": "Very fica após o artigo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "fit",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-06254c941fb74595",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Tradução",
+      "prompt": "Traduza. A saia está folgada demais.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b11d915eaa2b403c",
+        "value": "The skirt is too loose.",
+        "variants": [
+          "The skirt's too loose."
+        ],
+        "why": "Too indica excesso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "fit",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18ec60b82e524ae9",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Tradução",
+      "prompt": "Traduza. These shoes fit well.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0a49962092db4743",
+        "value": "Estes sapatos servem bem.",
+        "variants": [
+          "Esses sapatos servem bem.",
+          "Estes sapatos calçam bem."
+        ],
+        "why": "Fit indica tamanho adequado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "fit",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d38505d39a04ae8",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-fit",
+      "kind": "Tradução",
+      "prompt": "Traduza usando very. O vestido é muito caro.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-15b5449fad3749b2",
+        "value": "The dress is very expensive.",
+        "variants": [],
+        "why": "Very vem antes de expensive."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "fit",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-06e2f122323940c1",
+    "en": "This sweater is soft, but it is too warm for today. My cotton shirt is just right.",
+    "pt": "Este suéter é macio, mas é quente demais para hoje. Minha camisa de algodão está na medida certa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-be4b99feae8b41be",
+    "level": "A1",
+    "title": "A good choice",
+    "en": "Lola tries two dresses. The first dress is beautiful but too tight. The second one is simple and fits well. Lola takes the second dress.",
+    "pt": "Lola experimenta dois vestidos. O primeiro é bonito, mas apertado demais. O segundo é simples e serve bem. Lola leva o segundo vestido.",
+    "question": "Qual vestido ela escolhe?",
+    "answer": {
+      "version": 1,
+      "id": "r-368762d0a64e4e2b",
+      "value": "segundo",
+      "variants": [
+        "o segundo",
+        "the second one"
+      ],
+      "why": "O segundo veste bem, apesar de ser simples."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O segundo veste bem, apesar de ser simples.",
+    "minutes": 1,
+    "vocabulary": [
+      "tight",
+      "loose",
+      "cheap",
+      "expensive",
+      "soft",
+      "cotton",
+      "dress",
+      "jeans",
+      "sweater",
+      "fit"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-50ac941468734de7",
+    "level": "A1",
+    "en": "The shirt is very nice, but it is a little too loose.",
+    "pt": "A camisa é muito bonita, mas está um pouco folgada demais.",
+    "question": "Qual é o problema?",
+    "answer": {
+      "version": 1,
+      "id": "r-f2879f663a5f43f2",
+      "value": "folgada",
+      "variants": [
+        "folgada demais",
+        "too loose"
+      ],
+      "why": "But introduz a ressalva sobre o tamanho."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b739f42dbd574b8d",
+    "level": "A1",
+    "prompt": "Elogie uma peça e explique por que não serve.",
+    "en": "The skirt is very pretty, but it is too short.",
+    "pt": "A saia é muito bonita, mas curta demais.",
+    "criteria": [
+      "Usei very para o elogio?",
+      "Mostrei excesso com too?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "tight",
+      "loose",
+      "cheap",
+      "expensive",
+      "soft",
+      "cotton",
+      "dress",
+      "jeans",
+      "sweater",
+      "fit"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4557e9d816944a25",
+    "level": "A1",
+    "context": "Na cabine",
+    "objective": "Descrever caimento e conforto;Distinguir very e too",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f98311a8506b4bff",
+        "en": "How is the dress?",
+        "pt": "Como está o vestido?",
+        "speaker": "A",
+        "next": [
+          "r-cd0b8fb3b5d9451e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-cd0b8fb3b5d9451e",
+        "en": "It is too tight.",
+        "pt": "Está apertado demais.",
+        "speaker": "B",
+        "next": [
+          "r-7308e92d15ac4564"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7308e92d15ac4564",
+        "en": "Try this one.",
+        "pt": "Experimente este.",
+        "speaker": "A",
+        "next": [
+          "r-2f7ba4f64ab14810"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2f7ba4f64ab14810",
+        "en": "It is just right!",
+        "pt": "Está na medida certa!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u13-fit-exam",
+    "level": "A1",
+    "target": "a1-u13-fit",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-70202fab869a40a2",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. These socks ___ very soft.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5990b4ac588b4bf9",
+          "value": "are",
+          "variants": [],
+          "why": "Socks pede verbo no plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9ed7a2ec17084d5a",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra em inglês significa algodão?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-471d52fd0ef64ea6",
+          "value": "cotton",
+          "variants": [],
+          "why": "Cotton é o tecido mencionado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fd62e77061ce451b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The boots are cheap but too small. Qual é o problema?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b6a8640704e347e9",
+          "value": "tamanho",
+          "variants": [
+            "pequenas demais",
+            "too small"
+          ],
+          "why": "But separa o preço bom do tamanho inadequado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8b7baa9d5fd14de9",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva uma peça usando um intensificador e uma cor.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b0b122b6b6074097",
+          "value": "My coat is very warm and blue.",
+          "variants": [],
+          "why": "Use very antes de uma qualidade graduável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ee1a276160a4d89",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza com too. Esta camisa é comprida demais.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-930f197c03b3492e",
+          "value": "This shirt is too long.",
+          "variants": [],
+          "why": "Long vem depois de too."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-28de5d15997e4145",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que é caro demais?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dcf727c4ccbe41f1",
+          "value": "suéter",
+          "variants": [
+            "sweater",
+            "o suéter"
+          ],
+          "why": "Too expensive descreve sweater."
+        },
+        "source": "The socks are cheap. The sweater is too expensive."
+      },
+      {
+        "version": 1,
+        "id": "r-9fb9dd9f8daa4583",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Apresente uma calça jeans e comente o caimento.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d6a4444be23d4ce4",
+          "value": "These jeans are loose. They fit well.",
+          "variants": [],
+          "why": "Use o plural ao falar de jeans."
+        }
+      }
+    ]
+  }
+}

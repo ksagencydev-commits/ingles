@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-moving",
+  "title": "Mudança de casa",
+  "level": "A2",
+  "context": "Sua colega precisa de ajuda para mudar de apartamento.",
+  "objective": "Ofereça uma ação concreta ou combine outro momento.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-moving-start",
+      "speaker": "Marta",
+      "en": "I'm moving on Friday, and I still have a lot to pack.",
+      "pt": "Vou me mudar na sexta e ainda tenho muita coisa para embalar.",
+      "next": [
+        "a2-conversation-moving-a",
+        "a2-conversation-moving-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-moving-a",
+      "speaker": "Você",
+      "en": "Would you like me to bring some boxes tonight?",
+      "pt": "Quer que eu leve umas caixas hoje à noite?",
+      "next": [
+        "a2-conversation-moving-aend"
+      ],
+      "why": "Would you like me to oferece uma ação a outra pessoa."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-moving-aend",
+      "speaker": "Marta",
+      "en": "That would be great. I need small ones for books.",
+      "pt": "Seria ótimo. Preciso de pequenas para os livros.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-moving-b",
+      "speaker": "Você",
+      "en": "I can't come tonight, but I could help you pack tomorrow.",
+      "pt": "Não posso ir hoje à noite, mas poderia ajudar a embalar amanhã.",
+      "next": [
+        "a2-conversation-moving-bend"
+      ],
+      "why": "Could apresenta uma alternativa de ajuda sem prometer o que não pode fazer."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-moving-bend",
+      "speaker": "Marta",
+      "en": "Tomorrow morning would be perfect.",
+      "pt": "Amanhã de manhã seria perfeito.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Marta",
+    "Você"
+  ],
+  "vocabulary": [
+    "move=mudar de casa",
+    "boxes=caixas"
+  ],
+  "expressions": [
+    "Would you like me to bring some boxes tonight?=Quer que eu leve umas caixas hoje à noite?",
+    "I can't come tonight, but I could help you pack tomorrow.=Não posso ir hoje à noite, mas poderia ajudar a embalar amanhã."
+  ]
+}

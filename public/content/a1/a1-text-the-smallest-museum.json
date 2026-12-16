@@ -1,0 +1,161 @@
+{
+  "id": "a1-text-the-smallest-museum",
+  "version": 1,
+  "level": "A1",
+  "name": "The Smallest Museum",
+  "theme": "História",
+  "size": "Longo",
+  "counts": [
+    106,
+    103
+  ],
+  "title": "The Smallest Museum",
+  "genre": "Guia de visita",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 106,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-smallest-museum-2562a99c",
+        "version": 1,
+        "en": "Welcome to our little museum. It has just one room and three tables. Each table tells a story about our street.",
+        "pt": "Bem-vindos ao nosso pequeno museu. Ele tem apenas uma sala e três mesas. Cada mesa conta uma história sobre nossa rua.",
+        "alternatives": [
+          "Bem-vindos ao nosso pequeno museu. Ele tem somente uma sala e três mesas. Cada mesa conta uma história sobre nossa rua."
+        ],
+        "english": [
+          "Welcome to our little museum. It has only one room and three tables. Each table tells a story about our street."
+        ],
+        "synonyms": [
+          [
+            "each",
+            "cada"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one",
+          "three"
+        ],
+        "weight": 20,
+        "why": "Each apresenta uma mesa por vez."
+      },
+      {
+        "id": "a1-text-the-smallest-museum-0eed0894",
+        "version": 1,
+        "en": "On the first table you can see a black and white photo. There are no cars in the street. A horse stands by the bakery.",
+        "pt": "Na primeira mesa vocês podem ver uma foto em preto e branco. Não há carros na rua. Um cavalo está perto da padaria.",
+        "alternatives": [
+          "Na primeira mesa vocês podem ver uma fotografia em preto e branco. Não há carros na rua. Um cavalo está perto da padaria."
+        ],
+        "english": [
+          "On the first table you can see a black and white photo. There are no cars in the street. A horse stands near the bakery."
+        ],
+        "synonyms": [
+          [
+            "horse",
+            "cavalo"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 20,
+        "why": "There are no mostra a ausência de carros na cena."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-smallest-museum-25c8ccf4",
+        "version": 1,
+        "en": "The second table has a school bag and a wooden ruler. My father used them when he was a boy.",
+        "pt": "A segunda mesa tem uma mochila escolar e uma régua de madeira. Meu pai usava esses objetos quando era menino.",
+        "alternatives": [
+          "A segunda mesa tem uma mochila de escola e uma régua de madeira. Meu pai usava esses objetos quando era menino."
+        ],
+        "english": [
+          "The second table has a schoolbag and a wooden ruler. My father used them when he was a boy."
+        ],
+        "synonyms": [
+          [
+            "wooden",
+            "de madeira"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Used aponta para o passado. Them reúne os dois objetos."
+      },
+      {
+        "id": "a1-text-the-smallest-museum-459dda4c",
+        "version": 1,
+        "en": "Please do not touch the photo or the school things. They are very old.",
+        "pt": "Por favor, não toquem na foto nem nos objetos escolares. Eles são muito antigos.",
+        "alternatives": [
+          "Por favor, não toquem na foto nem nos objetos escolares. Eles são muito velhos."
+        ],
+        "english": [
+          "Please don't touch the photo or the school things. They are very old."
+        ],
+        "synonyms": [
+          [
+            "touch",
+            "tocar"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 20,
+        "why": "Após a negativa, or pode ser traduzido como nem."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-smallest-museum-bd9499bc",
+        "version": 1,
+        "en": "At the last table you can pick up a green telephone. Put your finger in a hole and turn the dial. Can you call your number?",
+        "pt": "Na última mesa vocês podem pegar um telefone verde. Coloquem o dedo em um furo e girem o disco. Conseguem ligar para o próprio número?",
+        "alternatives": [
+          "Na última mesa vocês podem pegar um telefone verde. Coloquem o dedo em um dos furos e girem o disco. Conseguem ligar para o próprio número?"
+        ],
+        "english": [
+          "At the last table you can lift a green telephone. Put your finger in a hole and turn the dial. Can you call your number?"
+        ],
+        "synonyms": [
+          [
+            "dial",
+            "disco"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Turn é uma instrução para girar o disco."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "each · cada",
+    "horse · cavalo",
+    "wooden · de madeira",
+    "touch · tocar",
+    "dial · disco"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-smallest-museum-question",
+      "version": 1,
+      "prompt": "Qual peça pode ser tocada?",
+      "value": "O telefone verde.",
+      "variants": [],
+      "why": "A última parada permite segurar o telefone e experimentar o disco."
+    }
+  ]
+}

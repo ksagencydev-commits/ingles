@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-first-draft",
+  "version": 1,
+  "level": "A2",
+  "name": "The First Draft",
+  "theme": "Literatura",
+  "size": "Muito curto",
+  "counts": [
+    26,
+    29
+  ],
+  "title": "The First Draft",
+  "genre": "Conselho",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-first-draft-f0af8c48",
+        "version": 1,
+        "en": "Before you change your story, read it aloud to a friend. Ask which part sounds strange.",
+        "pt": "Antes de mudar sua história, leia o texto em voz alta para um amigo. Pergunte que parte soa estranha.",
+        "alternatives": [
+          "Antes de mudar sua história, leia o texto em voz alta para uma amiga. Pergunte que parte soa estranha."
+        ],
+        "english": [
+          "Before you change your story, read it out loud to a friend. Ask which part sounds strange."
+        ],
+        "synonyms": [
+          [
+            "aloud",
+            "em voz alta"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Before situa a leitura antes da revisão."
+      },
+      {
+        "id": "a2-text-the-first-draft-0f93603c",
+        "version": 1,
+        "en": "You might notice a word that you use too often.",
+        "pt": "Talvez você perceba uma palavra que usa com frequência demais.",
+        "alternatives": [
+          "Você talvez perceba uma palavra que usa com frequência demais."
+        ],
+        "english": [
+          "You may notice a word that you use too often."
+        ],
+        "synonyms": [
+          [
+            "too often",
+            "com frequência demais"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Might indica uma possibilidade."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "aloud · em voz alta",
+    "too often · com frequência demais"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-first-draft-question",
+      "version": 1,
+      "prompt": "Que ação vem antes de fazer alterações?",
+      "value": "Ler o texto em voz alta.",
+      "variants": [],
+      "why": "A leitura ajuda a notar repetições."
+    }
+  ]
+}

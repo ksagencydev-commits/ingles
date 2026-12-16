@@ -40,12 +40,12 @@
       "id": "a1-conversation-coffee-b",
       "version": 1,
       "speaker": "Você",
-      "en": "Can I have tea instead?",
-      "pt": "Posso pedir chá em vez disso?",
+      "en": "Can I have some tea, please?",
+      "pt": "Posso pedir um chá, por favor?",
       "next": [
         "a1-conversation-coffee-bend"
       ],
-      "why": "Instead indica substituição."
+      "why": "Can I have pede algo para você. Some acompanha uma quantidade não especificada de chá."
     },
     {
       "id": "a1-conversation-coffee-bend",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Small vem antes de coffee.",
-    "Instead indica substituição."
+    "small=pequeno",
+    "tea=chá"
+  ],
+  "expressions": [
+    "What would you like?=O que gostaria de pedir?",
+    "Here you are.=Aqui está."
+  ],
+  "characters": [
+    "Tom",
+    "Você"
   ]
 }

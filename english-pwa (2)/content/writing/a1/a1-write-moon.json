@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-moon",
+  "level": "A1",
+  "topic": "Mensagem da Lua",
+  "objective": "Seu desafio é dizer onde está, descrever a paisagem e contar do que sente falta.",
+  "words": 19,
+  "questions": [
+    "De onde envia a mensagem?",
+    "Que cores aparecem ao seu redor?",
+    "Do que sente falta na Terra?"
+  ],
+  "vocabulary": [
+    "moon · Lua",
+    "miss · sentir falta"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Dizer onde está",
+    "Descrever a paisagem",
+    "Contar do que sente falta"
+  ],
+  "starters": [
+    "I am on …",
+    "I miss …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-moon-model",
+    "en": "I am on the moon. The ground is gray and the sky is black. I miss the blue sea.",
+    "pt": "Estou na Lua. O chão é cinza e o céu é preto. Sinto falta do mar azul.",
+    "intro": "On the moon coloca o narrador longe de casa.",
+    "development": "Gray e black permitem imaginar a diferença entre chão e céu.",
+    "ending": "Blue contrasta com a paisagem anterior e reforça a saudade.",
+    "grammar": "Am, is e is ligam cada sujeito à localização ou à cor.",
+    "rewrite": "Imagine um planeta com cores diferentes."
+  }
+}

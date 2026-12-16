@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-baker",
+  "level": "A1",
+  "topic": "Retrato de uma profissão",
+  "objective": "Seu desafio é apresentar alguém que trabalha, descrever seu turno e dizer quando descansa.",
+  "words": 19,
+  "questions": [
+    "Qual é a profissão da pessoa?",
+    "Que atividade inicia o expediente?",
+    "Quando há tempo para descansar?"
+  ],
+  "vocabulary": [
+    "baker · padeiro",
+    "bread · pão"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Apresentar alguém que trabalha",
+    "Descrever seu turno",
+    "Dizer quando descansa"
+  ],
+  "starters": [
+    "My aunt works …",
+    "She starts …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-baker-model",
+    "en": "My aunt is a baker. She gets up at four and makes bread before sunrise. She rests after lunch.",
+    "pt": "Minha tia é padeira. Ela se levanta às quatro e faz pão antes do nascer do sol. Descansa após o almoço.",
+    "intro": "A baker introduz a profissão antes da descrição do trabalho.",
+    "development": "At four e before sunrise ajudam a visualizar um turno cedo.",
+    "ending": "After lunch encerra a rotina com o momento de descanso.",
+    "grammar": "Gets, makes e rests têm s porque o sujeito é she.",
+    "rewrite": "Descreva o trabalho de outra pessoa da família."
+  }
+}

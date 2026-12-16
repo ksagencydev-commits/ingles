@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-water",
+  "level": "A1",
+  "topic": "Aviso para visitantes",
+  "objective": "Seu desafio é receber visitantes, enunciar uma regra e explicar a razão.",
+  "words": 17,
+  "questions": [
+    "Quem vai ler a placa?",
+    "Por onde os visitantes devem circular?",
+    "Por que uma atividade não é permitida?"
+  ],
+  "vocabulary": [
+    "lake · lago",
+    "deep · fundo"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Receber visitantes",
+    "Enunciar uma regra",
+    "Explicar a razão"
+  ],
+  "starters": [
+    "Welcome to …",
+    "Please stay …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como because?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-water-model",
+    "en": "Welcome to our lake! Please stay on the path. Do not swim because the water is deep.",
+    "pt": "Boas-vindas ao nosso lago! Por favor, permaneçam na trilha. Não nadem porque a água é funda.",
+    "intro": "Welcome dá um tom acolhedor antes das regras.",
+    "development": "Please apresenta a orientação de modo cortês.",
+    "ending": "Because explica o motivo da restrição de banho.",
+    "grammar": "Do not seguido de swim expressa uma proibição.",
+    "rewrite": "Reescreva para um parque com flores."
+  }
+}

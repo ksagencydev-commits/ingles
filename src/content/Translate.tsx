@@ -65,7 +65,8 @@ export default function Translate({
     <>
       <h1>{text.title}</h1>
       <small>
-        {text.level} · {text.theme} · {text.genre} · {dir ? "PT → EN" : "EN → PT"}
+        {text.level} · {text.theme} · {text.genre} ·{" "}
+        {dir ? "PT → EN" : "EN → PT"}
       </small>
       <p>
         O percentual soma o peso dos trechos que coincidem com uma versão

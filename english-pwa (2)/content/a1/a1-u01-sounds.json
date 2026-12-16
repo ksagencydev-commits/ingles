@@ -1,0 +1,1163 @@
+{
+  "version": 1,
+  "id": "a1-u01-sounds",
+  "level": "A1",
+  "unit": "a1-u01",
+  "title": "First Sounds",
+  "pt": "Fonética e sons básicos",
+  "objectives": [
+    "Distinguir vogais e consoantes que mudam o sentido"
+  ],
+  "requires": [
+    "a1-u01-spelling"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-db0df8b78e754cb4",
+      "title": "Para que serve",
+      "body": "Um som pode mudar toda a mensagem. Ship significa navio e sheep significa ovelha. As duas palavras começam com o som de “ch” em chá e terminam em “p”. O que muda é a vogal. Em ship, o “i” é curto e relaxado. Em sheep, ele é mais firme e costuma durar um pouco mais."
+    },
+    {
+      "version": 1,
+      "id": "r-0868858dee3144f6",
+      "title": "Como usar",
+      "body": "Em seat (assento), mantenha a língua alta, próxima do céu da boca. Em sit (sentar), relaxe e abaixe um pouco a língua. Alterne seat e sit lentamente. Em bag (bolsa), abra mais a boca do que em bed (cama). A vogal de bag soa entre “é” e “á”. O objetivo é que o ouvinte reconheça a palavra, mesmo com sotaque brasileiro."
+    },
+    {
+      "version": 1,
+      "id": "r-af1ec1c337be41a1",
+      "title": "Compare e pratique",
+      "body": "Em fan e van, encoste os dentes superiores de leve no lábio inferior. Deixe o ar passar. Ao dizer “v”, encoste os dedos na garganta para sentir a vibração que falta em “f”. Em hat, solte ar sem raspar a garganta. Em hour, o h escrito é silencioso. Observe também o fim de cada palavra. Se acrescentar uma vogal a cup, o ouvinte poderá perceber uma sílaba extra."
+    }
+  ],
+  "table": [
+    [
+      "I relaxado e i firme",
+      "sit e seat"
+    ],
+    [
+      "É aberto e som entre é e á",
+      "bed e bag"
+    ],
+    [
+      "F sem voz e V com voz",
+      "fan e van"
+    ],
+    [
+      "H com som de ar e H mudo",
+      "hat e hour"
+    ]
+  ],
+  "summary": "Ouça, compare um par e grave sua tentativa. Confira o sentido antes de repetir.",
+  "mistakes": [
+    "Para distinguir sit de seat, mude também a posição da língua. Alongar a vogal não basta.",
+    "Em inglês, ship começa com o som de “ch”, como o início de chá."
+  ],
+  "expressions": [
+    "Take a seat.",
+    "Sit here.",
+    "Listen to me."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c401f69c2685484e",
+      "en": "The ship is here.",
+      "pt": "O navio está aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-f7c97e7fd3ea4902",
+      "en": "I see two sheep.",
+      "pt": "Vejo duas ovelhas."
+    },
+    {
+      "version": 1,
+      "id": "r-ad9ba24a1ea140b9",
+      "en": "This seat is free.",
+      "pt": "Este assento está livre."
+    },
+    {
+      "version": 1,
+      "id": "r-64b2abaf912b49ec",
+      "en": "Please sit here.",
+      "pt": "Por favor, sente-se aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-2fba36e2db584567",
+      "en": "My bag is red.",
+      "pt": "Minha bolsa é vermelha."
+    },
+    {
+      "version": 1,
+      "id": "r-7012e009ee8c4e22",
+      "en": "The cat is on the bed.",
+      "pt": "O gato está na cama."
+    },
+    {
+      "version": 1,
+      "id": "r-d5d5d825c07e44e1",
+      "en": "Turn on the fan.",
+      "pt": "Ligue o ventilador."
+    },
+    {
+      "version": 1,
+      "id": "r-c18bd0ac09714a50",
+      "en": "The van is outside.",
+      "pt": "A van está lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-33d9f348bfcf42b3",
+      "en": "Where is my hat?",
+      "pt": "Onde está meu chapéu?"
+    },
+    {
+      "version": 1,
+      "id": "r-42fdc9d1df83499e",
+      "en": "This cup is hot.",
+      "pt": "Esta xícara está quente."
+    },
+    {
+      "id": "r-9867cbb953c1432c",
+      "version": 1,
+      "en": "Touch your lower lip.",
+      "pt": "Toque no lábio inferior."
+    },
+    {
+      "id": "r-921f2f462d6f4e4a",
+      "version": 1,
+      "en": "Move your tongue slowly.",
+      "pt": "Mova a língua devagar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-281a3bdddeda4f20",
+      "level": "A1",
+      "en": "ship",
+      "pt": "navio",
+      "definition": "Embarcação de grande porte.",
+      "ipa": "/ʃɪp/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-c401f69c2685484e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ship"
+      ],
+      "collocation": "big ship",
+      "usage": "Combinação frequente em contexto: big ship.",
+      "error": "Não alongue a vogal como em sheep.",
+      "tts": "ship",
+      "pronunciation": "chip"
+    },
+    {
+      "version": 1,
+      "id": "r-1a44a3cfcf784626",
+      "level": "A1",
+      "en": "sheep",
+      "pt": "ovelha",
+      "definition": "Animal criado pela lã.",
+      "ipa": "/ʃiːp/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-f7c97e7fd3ea4902",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sheep"
+      ],
+      "collocation": "white sheep",
+      "usage": "Combinação frequente em contexto: white sheep.",
+      "error": "O plural também é sheep.",
+      "tts": "sheep",
+      "pronunciation": "chiip"
+    },
+    {
+      "version": 1,
+      "id": "r-ae69e66c263c4f13",
+      "level": "A1",
+      "en": "seat",
+      "pt": "assento",
+      "definition": "Lugar para se sentar.",
+      "ipa": "/siːt/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-ad9ba24a1ea140b9",
+      "synonyms": [
+        "place"
+      ],
+      "antonyms": [],
+      "family": [
+        "seat"
+      ],
+      "collocation": "take a seat",
+      "usage": "Combinação frequente em contexto: take a seat.",
+      "error": "Não use como o verbo sit em Sit down.",
+      "tts": "seat",
+      "pronunciation": "siit"
+    },
+    {
+      "version": 1,
+      "id": "r-2d783301449344bc",
+      "level": "A1",
+      "en": "sit",
+      "pt": "sentar-se",
+      "definition": "Assumir uma posição sentada.",
+      "ipa": "/sɪt/",
+      "pos": "verbo",
+      "category": "First Sounds",
+      "example": "r-64b2abaf912b49ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sit",
+        "sitting"
+      ],
+      "collocation": "sit down",
+      "usage": "Combinação frequente em contexto: sit down.",
+      "error": "Não escreva seat em Sit here.",
+      "tts": "sit",
+      "pronunciation": "sit"
+    },
+    {
+      "version": 1,
+      "id": "r-a648f4d7f0b242a4",
+      "level": "A1",
+      "en": "bag",
+      "pt": "bolsa",
+      "definition": "Objeto usado para carregar coisas.",
+      "ipa": "/bæɡ/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-2fba36e2db584567",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bag"
+      ],
+      "collocation": "school bag",
+      "usage": "Combinação frequente em contexto: school bag.",
+      "error": "Não acrescente i após g.",
+      "tts": "bag",
+      "pronunciation": "bég"
+    },
+    {
+      "version": 1,
+      "id": "r-401d875648cf477d",
+      "level": "A1",
+      "en": "bed",
+      "pt": "cama",
+      "definition": "Móvel para dormir.",
+      "ipa": "/bɛd/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-7012e009ee8c4e22",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bed"
+      ],
+      "collocation": "go to bed",
+      "usage": "Combinação frequente em contexto: go to bed.",
+      "error": "Termine em d sem vogal extra.",
+      "tts": "bed",
+      "pronunciation": "béd"
+    },
+    {
+      "version": 1,
+      "id": "r-1c2f1232869e4d9e",
+      "level": "A1",
+      "en": "fan",
+      "pt": "ventilador",
+      "definition": "Aparelho que movimenta o ar.",
+      "ipa": "/fæn/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-d5d5d825c07e44e1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fan"
+      ],
+      "collocation": "ceiling fan",
+      "usage": "Combinação frequente em contexto: ceiling fan.",
+      "error": "O início não vibra como van.",
+      "tts": "fan",
+      "pronunciation": "fén"
+    },
+    {
+      "version": 1,
+      "id": "r-bafb84a938344d58",
+      "level": "A1",
+      "en": "van",
+      "pt": "van",
+      "definition": "Veículo que leva pessoas ou objetos.",
+      "ipa": "/væn/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-c18bd0ac09714a50",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "van"
+      ],
+      "collocation": "blue van",
+      "usage": "Combinação frequente em contexto: blue van.",
+      "error": "Faça vibrar a voz no início.",
+      "tts": "van",
+      "pronunciation": "vén"
+    },
+    {
+      "version": 1,
+      "id": "r-dbfb7a617b69475f",
+      "level": "A1",
+      "en": "hat",
+      "pt": "chapéu",
+      "definition": "Acessório para cobrir a cabeça.",
+      "ipa": "/hæt/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-33d9f348bfcf42b3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hat"
+      ],
+      "collocation": "wear a hat",
+      "usage": "Combinação frequente em contexto: wear a hat.",
+      "error": "Solte ar no h inicial.",
+      "tts": "hat",
+      "pronunciation": "hét"
+    },
+    {
+      "version": 1,
+      "id": "r-7b64eec9d12d4ed4",
+      "level": "A1",
+      "en": "cup",
+      "pt": "xícara",
+      "definition": "Recipiente pequeno para bebidas.",
+      "ipa": "/kʌp/",
+      "pos": "substantivo",
+      "category": "First Sounds",
+      "example": "r-42fdc9d1df83499e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cup"
+      ],
+      "collocation": "a cup of tea",
+      "usage": "Combinação frequente em contexto: a cup of tea.",
+      "error": "Evite uma vogal depois de p.",
+      "tts": "cup",
+      "pronunciation": "câp"
+    },
+    {
+      "id": "r-d79da299b0a54450",
+      "version": 1,
+      "en": "lip",
+      "pt": "lábio",
+      "ipa": "/lɪp/",
+      "pronunciation": "lip",
+      "pos": "substantivo",
+      "collocation": "lower lip",
+      "usage": "Parte da boca que ajuda a formar sons.",
+      "definition": "Parte da boca que ajuda a formar sons.",
+      "error": "O plural é lips.",
+      "level": "A1",
+      "category": "First Sounds",
+      "tts": "lip",
+      "example": "r-9867cbb953c1432c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lip"
+      ]
+    },
+    {
+      "id": "r-12cc4d043f2c48ef",
+      "version": 1,
+      "en": "tongue",
+      "pt": "língua",
+      "ipa": "/tʌŋ/",
+      "pronunciation": "tâng",
+      "pos": "substantivo",
+      "collocation": "tip of the tongue",
+      "usage": "Parte da boca usada para articular sons.",
+      "definition": "Parte da boca usada para articular sons.",
+      "error": "O final escrito ue é mudo.",
+      "level": "A1",
+      "category": "First Sounds",
+      "tts": "tongue",
+      "example": "r-921f2f462d6f4e4a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tongue"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-02cf91ad18e84448",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-281a3bdddeda4f20",
+      "example": "r-c401f69c2685484e",
+      "front": "ship",
+      "back": "navio",
+      "category": "First Sounds",
+      "why": "Embarcação de grande porte."
+    },
+    {
+      "version": 1,
+      "id": "r-5418354e26b34ff8",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-1a44a3cfcf784626",
+      "example": "r-f7c97e7fd3ea4902",
+      "front": "sheep",
+      "back": "ovelha",
+      "category": "First Sounds",
+      "why": "Animal criado pela lã."
+    },
+    {
+      "version": 1,
+      "id": "r-1184ee0a87c74079",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-ae69e66c263c4f13",
+      "example": "r-ad9ba24a1ea140b9",
+      "front": "seat",
+      "back": "assento",
+      "category": "First Sounds",
+      "why": "Lugar para se sentar."
+    },
+    {
+      "version": 1,
+      "id": "r-be3cfae7fa124461",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-2d783301449344bc",
+      "example": "r-64b2abaf912b49ec",
+      "front": "sit",
+      "back": "sentar-se",
+      "category": "First Sounds",
+      "why": "Assumir uma posição sentada."
+    },
+    {
+      "version": 1,
+      "id": "r-daa7a6e7b61c4c11",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-a648f4d7f0b242a4",
+      "example": "r-2fba36e2db584567",
+      "front": "bag",
+      "back": "bolsa",
+      "category": "First Sounds",
+      "why": "Objeto usado para carregar coisas."
+    },
+    {
+      "version": 1,
+      "id": "r-74686132f5534c70",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-401d875648cf477d",
+      "example": "r-7012e009ee8c4e22",
+      "front": "bed",
+      "back": "cama",
+      "category": "First Sounds",
+      "why": "Móvel para dormir."
+    },
+    {
+      "version": 1,
+      "id": "r-7d70f4629ce34caf",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-1c2f1232869e4d9e",
+      "example": "r-d5d5d825c07e44e1",
+      "front": "fan",
+      "back": "ventilador",
+      "category": "First Sounds",
+      "why": "Aparelho que movimenta o ar."
+    },
+    {
+      "version": 1,
+      "id": "r-82555b9a4e5249b0",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-bafb84a938344d58",
+      "example": "r-c18bd0ac09714a50",
+      "front": "van",
+      "back": "van",
+      "category": "First Sounds",
+      "why": "Veículo que leva pessoas ou objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-9705d644404a4a0e",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-dbfb7a617b69475f",
+      "example": "r-33d9f348bfcf42b3",
+      "front": "hat",
+      "back": "chapéu",
+      "category": "First Sounds",
+      "why": "Acessório para cobrir a cabeça."
+    },
+    {
+      "version": 1,
+      "id": "r-55743633a24947c1",
+      "level": "A1",
+      "lesson": "a1-u01-sounds",
+      "word": "r-7b64eec9d12d4ed4",
+      "example": "r-42fdc9d1df83499e",
+      "front": "cup",
+      "back": "xícara",
+      "category": "First Sounds",
+      "why": "Recipiente pequeno para bebidas."
+    },
+    {
+      "id": "r-bbc67c429bf44d1e",
+      "version": 1,
+      "lesson": "a1-u01-sounds",
+      "word": "r-d79da299b0a54450",
+      "example": "r-9867cbb953c1432c",
+      "front": "lip",
+      "back": "lábio",
+      "category": "First Sounds",
+      "level": "A1",
+      "why": "Parte da boca que ajuda a formar sons."
+    },
+    {
+      "id": "r-eab111108a8248b5",
+      "version": 1,
+      "lesson": "a1-u01-sounds",
+      "word": "r-12cc4d043f2c48ef",
+      "example": "r-921f2f462d6f4e4a",
+      "front": "tongue",
+      "back": "língua",
+      "category": "First Sounds",
+      "level": "A1",
+      "why": "Parte da boca usada para articular sons."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9621f6fab71546cb",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escolha",
+      "prompt": "Qual palavra começa com o som de “ch” de chá e tem um “i” curto?",
+      "difficulty": 1,
+      "options": [
+        "sheep",
+        "chip",
+        "ship"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e36bfd9949d44309",
+        "value": "ship",
+        "variants": [],
+        "why": "Em ship, o “i” é curto e relaxado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sounds",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8746d94e6bd44634",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escolha",
+      "prompt": "Qual começa com vibração na garganta?",
+      "difficulty": 1,
+      "options": [
+        "fan",
+        "van",
+        "hat"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa1148ee0d754671",
+        "value": "van",
+        "variants": [],
+        "why": "V tem voz. F e H não têm."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sounds",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f84e264928549d8",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escolha",
+      "prompt": "Qual palavra tem o mesmo “i” firme de sheep?",
+      "difficulty": 1,
+      "options": [
+        "seat",
+        "sit",
+        "set"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e17bdede3d0e4e5e",
+        "value": "seat",
+        "variants": [],
+        "why": "Seat e sheep compartilham a vogal alta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sounds",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fa2ebdeebe1046d6",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escolha",
+      "prompt": "Em qual palavra o h é silencioso?",
+      "difficulty": 1,
+      "options": [
+        "hat",
+        "hot",
+        "hour"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-532fdecdc01b4478",
+        "value": "hour",
+        "variants": [],
+        "why": "Hour começa com som de vogal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sounds",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-991d4738d75849bc",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escolha",
+      "prompt": "Que palavra rima com van?",
+      "difficulty": 1,
+      "options": [
+        "fun",
+        "fan",
+        "fine"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3c495a4c6ee14ce5",
+        "value": "fan",
+        "variants": [],
+        "why": "Fan e van têm a mesma vogal e terminam em n."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sounds",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b14ab9cb25454206",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Lacuna",
+      "prompt": "Complete com assento. Take a ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-39669b0d58134350",
+        "value": "seat",
+        "variants": [],
+        "why": "O artigo a pede o substantivo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sounds",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b4f00db825d245d8",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Lacuna",
+      "prompt": "Complete com sentar. Please ___ down.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-12fbfb89c83f48e1",
+        "value": "sit",
+        "variants": [],
+        "why": "Sit down é um convite para se sentar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sounds",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d876061d4b14eb0",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Lacuna",
+      "prompt": "Falta uma letra em s_ip para formar navio. Qual?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5829b262c7324055",
+        "value": "h",
+        "variants": [],
+        "why": "O grupo sh tem o som de “ch” em chá."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sounds",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be733a1156e94bd8",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Lacuna",
+      "prompt": "Complete com o plural de sheep. Three ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6d1bc0faf56c43c7",
+        "value": "sheep",
+        "variants": [],
+        "why": "A forma de plural é invariável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sounds",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f4c90b9f84c84556",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escrita",
+      "prompt": "Escreva em inglês a palavra que significa “bolsa” e começa com b.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9fadc3ed3d20454c",
+        "value": "bag",
+        "variants": [],
+        "why": "Em bag, abra a boca para a vogal e termine no som de g, sem acrescentar um i."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sounds",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0624a80e0fe4710",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escrita",
+      "prompt": "Troque o primeiro som de fan por “v” e escreva o resultado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ebdd18c3d5f244e5",
+        "value": "van",
+        "variants": [],
+        "why": "Só muda a presença de voz no som inicial."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sounds",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbc27c74314043ff",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Escrita",
+      "prompt": "Organize uma pergunta. my / where / cup / is",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f03e1e4b40d431e",
+        "value": "Where is my cup?",
+        "variants": [],
+        "why": "Where vem antes de is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sounds",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b532397dbdf34632",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Tradução",
+      "prompt": "Traduza. The bed is here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-afab67a7f8e447d1",
+        "value": "A cama está aqui.",
+        "variants": [
+          "A cama fica aqui."
+        ],
+        "why": "Bed é o móvel e here indica aqui."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sounds",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-598d7f2ba5944d0f",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Tradução",
+      "prompt": "Traduza usando hat. Meu chapéu é azul.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2f3943901a054074",
+        "value": "My hat is blue.",
+        "variants": [],
+        "why": "Hat tem h pronunciado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sounds",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-27dac93afbfc4bd8",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-sounds",
+      "kind": "Tradução",
+      "prompt": "Traduza. I see a ship.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-889590f67de74548",
+        "value": "Eu vejo um navio.",
+        "variants": [
+          "Vejo um navio."
+        ],
+        "why": "Ship é uma embarcação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sounds",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-20f8457c008349be",
+    "en": "The van is blue. A bag is on the seat. A hat is in the bag.",
+    "pt": "A van é azul. Há uma bolsa no assento. Há um chapéu na bolsa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-6764a509aa894b69",
+    "level": "A1",
+    "title": "At the farm",
+    "en": "A sheep is by the van. A fan is in the van. The sheep is hot. I open the door.",
+    "pt": "Uma ovelha está perto da van. Há um ventilador dentro da van. A ovelha está com calor. Abro a porta.",
+    "question": "O que está dentro da van?",
+    "answer": {
+      "version": 1,
+      "id": "r-3bd8a0e3f637478f",
+      "value": "ventilador",
+      "variants": [
+        "um ventilador",
+        "fan",
+        "a fan"
+      ],
+      "why": "In indica o interior, enquanto by indica proximidade."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "In indica o interior, enquanto by indica proximidade.",
+    "minutes": 1,
+    "vocabulary": [
+      "ship",
+      "sheep",
+      "seat",
+      "sit",
+      "bag",
+      "bed",
+      "fan",
+      "van",
+      "hat",
+      "cup"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-841acdc65bfc4422",
+    "level": "A1",
+    "en": "Please sit down. Your seat is by the window.",
+    "pt": "Por favor, sente-se. Seu lugar é perto da janela.",
+    "question": "Qual palavra em inglês designa o lugar para sentar?",
+    "answer": {
+      "version": 1,
+      "id": "r-1ef7e7361ffe461c",
+      "value": "seat",
+      "variants": [],
+      "why": "Your seat indica o lugar da pessoa."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1eba2bb489454280",
+    "level": "A1",
+    "prompt": "Diga o que vê, distinguindo navio e ovelha.",
+    "en": "I see a ship. I see a sheep.",
+    "pt": "Vejo um navio. Vejo uma ovelha.",
+    "criteria": [
+      "Mudei a posição da língua?",
+      "Evitei acrescentar uma vogal após p?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "ship",
+      "sheep",
+      "seat",
+      "sit",
+      "bag",
+      "bed",
+      "fan",
+      "van",
+      "hat",
+      "cup"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-e4abdf37377547ae",
+    "level": "A1",
+    "context": "No porto",
+    "objective": "Distinguir vogais e consoantes que mudam o sentido",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-58f2051dd0b0490d",
+        "en": "Is that a sheep?",
+        "pt": "Aquilo é uma ovelha?",
+        "speaker": "A",
+        "next": [
+          "r-d024bab796d04c8e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d024bab796d04c8e",
+        "en": "No, a ship!",
+        "pt": "Não, um navio!",
+        "speaker": "B",
+        "next": [
+          "r-fe980129d5ac40cc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fe980129d5ac40cc",
+        "en": "Oh, a big ship!",
+        "pt": "Ah, um navio grande!",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u01-sounds-exam",
+    "level": "A1",
+    "target": "a1-u01-sounds",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-a1d2041bf1dc496b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete o convite com o verbo adequado. ___ here, please.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-58822af2078f4e4b",
+          "value": "Sit",
+          "variants": [],
+          "why": "O imperativo começa com o verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5f5a019fc4bb4433",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Escreva o objeto que produz vento e começa com “f”.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f016eeef20c84861",
+          "value": "fan",
+          "variants": [],
+          "why": "Em fan a consoante não vibra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b6c4ce9bdbf64629",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The hat is on my bed. My bag is empty. Onde está o chapéu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a1e258a9c11f4248",
+          "value": "na cama",
+          "variants": [
+            "na minha cama",
+            "on my bed"
+          ],
+          "why": "On my bed indica a superfície."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9630c3d6f8124091",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma frase com van e bag.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-36908129618e40cd",
+          "value": "My bag is in the van.",
+          "variants": [],
+          "why": "Confira se a frase indica uma relação clara entre os objetos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cd66d554ec3a4f50",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Two sheep.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c51e80cb48d64a71",
+          "value": "Duas ovelhas",
+          "variants": [],
+          "why": "Sheep é invariável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-86f1240f85b64628",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual objeto está quente? Responda em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5fadfe5a484c45b7",
+          "value": "cup",
+          "variants": [
+            "the cup"
+          ],
+          "why": "A última palavra identifica o objeto."
+        },
+        "source": "Be careful! That's a hot cup."
+      },
+      {
+        "version": 1,
+        "id": "r-2f5fd489ceb94134",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga duas palavras da aula que rimam com “man” (homem).",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8163d91e6c79486d",
+          "value": "Fan. Van.",
+          "variants": [],
+          "why": "Compare as consoantes mantendo a vogal."
+        }
+      }
+    ]
+  }
+}

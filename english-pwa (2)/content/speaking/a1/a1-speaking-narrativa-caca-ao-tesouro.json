@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-narrativa-caca-ao-tesouro",
+  "title": "Narrativa · Caça ao tesouro",
+  "level": "A1",
+  "version": 1,
+  "en": "I find a map under my bed. I follow the map. The treasure is a box of cookies!",
+  "pt": "Encontro um mapa debaixo da cama. Sigo o mapa. O tesouro é uma caixa de biscoitos!",
+  "prompt": "Crie uma aventura curta com um tesouro inesperado.",
+  "seconds": 30,
+  "vocabulary": [
+    "find = encontrar",
+    "treasure = tesouro"
+  ],
+  "criteria": [
+    "Localizei a pista?",
+    "Revelei o tesouro no final?"
+  ]
+}

@@ -120,6 +120,18 @@
       "id": "r-2e0a4f1a1e374ae6",
       "en": "Yes, they are.",
       "pt": "Sim, estão."
+    },
+    {
+      "id": "r-791ad180734148b5",
+      "version": 1,
+      "en": "Are you okay now?",
+      "pt": "Você está bem agora?"
+    },
+    {
+      "id": "r-dea83355e3e442b6",
+      "version": 1,
+      "en": "Is it ready? Not yet.",
+      "pt": "Está pronto? Ainda não."
     }
   ],
   "words": [
@@ -344,6 +356,50 @@
       "error": "Na escrita, separe yes da resposta com uma vírgula.",
       "tts": "yes",
       "pronunciation": "iés"
+    },
+    {
+      "id": "r-0e51032809db4257",
+      "version": 1,
+      "en": "okay",
+      "pt": "bem",
+      "ipa": "/oʊˈkeɪ/",
+      "pronunciation": "ou-kêi",
+      "pos": "adjetivo",
+      "collocation": "be okay",
+      "usage": "Em condição satisfatória.",
+      "definition": "Em condição satisfatória.",
+      "error": "Use are ao perguntar a alguém como está.",
+      "level": "A1",
+      "category": "Yes, I Am!",
+      "tts": "okay",
+      "example": "r-791ad180734148b5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "okay"
+      ]
+    },
+    {
+      "id": "r-07ef6bbba0974212",
+      "version": 1,
+      "en": "not yet",
+      "pt": "ainda não",
+      "ipa": "/nɑt jɛt/",
+      "pronunciation": "nót iét",
+      "pos": "expressão",
+      "collocation": "no, not yet",
+      "usage": "Resposta que indica que algo ainda pode acontecer.",
+      "definition": "Resposta que indica que algo ainda pode acontecer.",
+      "error": "Não confunda com never, nunca.",
+      "level": "A1",
+      "category": "Yes, I Am!",
+      "tts": "not yet",
+      "example": "r-dea83355e3e442b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "not yet"
+      ]
     }
   ],
   "cards": [
@@ -466,6 +522,30 @@
       "back": "sim",
       "category": "Yes, I Am!",
       "why": "Confirma a informação da pergunta."
+    },
+    {
+      "id": "r-1b85f658bb27478b",
+      "version": 1,
+      "lesson": "a1-u02-short-answers",
+      "word": "r-0e51032809db4257",
+      "example": "r-791ad180734148b5",
+      "front": "okay",
+      "back": "bem",
+      "category": "Yes, I Am!",
+      "level": "A1",
+      "why": "Em condição satisfatória."
+    },
+    {
+      "id": "r-012a5f18d3464638",
+      "version": 1,
+      "lesson": "a1-u02-short-answers",
+      "word": "r-07ef6bbba0974212",
+      "example": "r-dea83355e3e442b6",
+      "front": "not yet",
+      "back": "ainda não",
+      "category": "Yes, I Am!",
+      "level": "A1",
+      "why": "Resposta que indica que algo ainda pode acontecer."
     }
   ],
   "exercises": [

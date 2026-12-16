@@ -1,0 +1,1173 @@
+{
+  "version": 1,
+  "id": "a1-u15-listen-respond",
+  "level": "A1",
+  "unit": "a1-u15",
+  "title": "Listen and Respond",
+  "pt": "Listening, Speaking e Conversation",
+  "objectives": [
+    "Confirmar detalhes ouvidos",
+    "Pedir repetição e responder de forma pertinente"
+  ],
+  "requires": [
+    "a1-u15-meaning"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0772772befe948f2",
+      "title": "Para que serve",
+      "body": "Em uma conversa curta, descubra primeiro se o outro faz uma oferta, um pedido ou uma pergunta sobre você. Can I help you? oferece ajuda. Can you help me? pede ajuda. As palavras são parecidas, mas I e you trocam de lugar e mudam a ação esperada. Ouça quem vem logo depois de can antes de responder."
+    },
+    {
+      "version": 1,
+      "id": "r-453d214876b44450",
+      "title": "Como usar",
+      "body": "Se perder um detalhe, peça uma segunda tentativa com Could you say that again, please? Para isolar um número, repita a alternativa que ouviu. Did you say fifteen or fifty? significa Você disse quinze ou cinquenta? Aqui did you say é uma expressão pronta para confirmar algo já dito. Ao responder, dê o número e depois os algarismos se houver ruído."
+    },
+    {
+      "version": 1,
+      "id": "r-c7e672f0e96545d6",
+      "title": "Compare e pratique",
+      "body": "Para manter uma troca natural, responda à pergunta antes de acrescentar algo relacionado. A Where do we meet?, uma boa resposta seria At the station. I'll wait outside. A forma I'll wait significa vou esperar. Se não souber, diga I'm not sure em vez de confirmar um detalhe incerto. No fim repita horário e local para que o outro possa confirmar ou corrigir."
+    }
+  ],
+  "table": [
+    [
+      "Oferta",
+      "Can I help you?"
+    ],
+    [
+      "Pedido",
+      "Can you help me?"
+    ],
+    [
+      "Repetição",
+      "Could you say that again?"
+    ],
+    [
+      "Confirmação",
+      "At five, right?"
+    ]
+  ],
+  "summary": "Identifique a intenção, responda ao ponto central e confira os detalhes necessários.",
+  "mistakes": [
+    "Não responda apenas yes a uma pergunta que começa com where.",
+    "Fifteen acaba com som de n e fifty termina em som de i."
+  ],
+  "expressions": [
+    "One more time, please.",
+    "Did you say fifteen?",
+    "That's correct."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8cd3ff9563ee4c5e",
+      "en": "I need one detail.",
+      "pt": "Preciso de um detalhe."
+    },
+    {
+      "version": 1,
+      "id": "r-2871184cc29349b1",
+      "en": "What is your room number?",
+      "pt": "Qual é o número do seu quarto?"
+    },
+    {
+      "version": 1,
+      "id": "r-56d9a546e0c14d33",
+      "en": "The bus comes in fifteen minutes.",
+      "pt": "O ônibus chega em quinze minutos."
+    },
+    {
+      "version": 1,
+      "id": "r-2b066efc4c584a51",
+      "en": "The ticket is fifty dollars.",
+      "pt": "O ingresso custa cinquenta dólares."
+    },
+    {
+      "version": 1,
+      "id": "r-2db890a55c3a43e3",
+      "en": "Yes, that's correct.",
+      "pt": "Sim, está correto."
+    },
+    {
+      "version": 1,
+      "id": "r-633e31f726284ec8",
+      "en": "Your voice is clear now.",
+      "pt": "Sua voz está clara agora."
+    },
+    {
+      "version": 1,
+      "id": "r-de4c7d8ecd964f82",
+      "en": "I know that voice.",
+      "pt": "Conheço essa voz."
+    },
+    {
+      "version": 1,
+      "id": "r-be76122482844def",
+      "en": "The music is too loud.",
+      "pt": "A música está alta demais."
+    },
+    {
+      "version": 1,
+      "id": "r-ffd7ee9d4ed64a06",
+      "en": "We can wait outside.",
+      "pt": "Podemos esperar lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-919baa1d8d854485",
+      "en": "Can you confirm the time?",
+      "pt": "Pode confirmar o horário?"
+    },
+    {
+      "id": "r-2861a4c66ce249e3",
+      "version": 1,
+      "en": "Can you say it again?",
+      "pt": "Pode dizer de novo?"
+    },
+    {
+      "id": "r-bc9538e0b98f4cca",
+      "version": 1,
+      "en": "Could you speak up, please?",
+      "pt": "Poderia falar mais alto, por favor?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-50e061de5f35419b",
+      "level": "A1",
+      "en": "detail",
+      "pt": "detalhe",
+      "definition": "Informação específica numa mensagem.",
+      "pronunciation": "dí-tei-l",
+      "ipa": "/ˈditeɪl/",
+      "pos": "substantivo",
+      "category": "Listen and Respond",
+      "example": "r-8cd3ff9563ee4c5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "detail"
+      ],
+      "collocation": "one detail",
+      "usage": "Informação específica numa mensagem.",
+      "error": "Use details para mais de uma informação.",
+      "tts": "detail"
+    },
+    {
+      "version": 1,
+      "id": "r-04a0a921ec1d4d0c",
+      "level": "A1",
+      "en": "number",
+      "pt": "número",
+      "definition": "Sequência que identifica algo.",
+      "pronunciation": "nâm-ber",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "substantivo",
+      "category": "Listen and Respond",
+      "example": "r-2871184cc29349b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "number"
+      ],
+      "collocation": "phone number",
+      "usage": "Sequência que identifica algo.",
+      "error": "No telefone leia dígitos separadamente para esclarecer.",
+      "tts": "number"
+    },
+    {
+      "version": 1,
+      "id": "r-bfc53cd95f3b49b6",
+      "level": "A1",
+      "en": "fifteen",
+      "pt": "quinze",
+      "definition": "Quantidade entre catorze e dezesseis.",
+      "pronunciation": "fif-tíin",
+      "ipa": "/fɪfˈtin/",
+      "pos": "número",
+      "category": "Listen and Respond",
+      "example": "r-56d9a546e0c14d33",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fifteen"
+      ],
+      "collocation": "fifteen minutes",
+      "usage": "Quantidade entre catorze e dezesseis.",
+      "error": "Termina em n, diferente de fifty.",
+      "tts": "fifteen"
+    },
+    {
+      "version": 1,
+      "id": "r-beb33dfb49974031",
+      "level": "A1",
+      "en": "fifty",
+      "pt": "cinquenta",
+      "definition": "Cinco dezenas.",
+      "pronunciation": "fíf-ti",
+      "ipa": "/ˈfɪfti/",
+      "pos": "número",
+      "category": "Listen and Respond",
+      "example": "r-2b066efc4c584a51",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fifty"
+      ],
+      "collocation": "fifty dollars",
+      "usage": "Cinco dezenas.",
+      "error": "Não acrescente n no final.",
+      "tts": "fifty"
+    },
+    {
+      "version": 1,
+      "id": "r-347adcc6d5794070",
+      "level": "A1",
+      "en": "correct",
+      "pt": "correto",
+      "definition": "Que corresponde à informação certa.",
+      "pronunciation": "ca-rékt",
+      "ipa": "/kəˈrɛkt/",
+      "pos": "adjetivo",
+      "category": "Listen and Respond",
+      "example": "r-2db890a55c3a43e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "correct"
+      ],
+      "collocation": "the correct answer",
+      "usage": "Que corresponde à informação certa.",
+      "error": "Não use correctly depois de is para descrever uma resposta.",
+      "tts": "correct"
+    },
+    {
+      "version": 1,
+      "id": "r-724c55fb1a2445cc",
+      "level": "A1",
+      "en": "clear",
+      "pt": "claro",
+      "definition": "Fácil de ouvir ou entender.",
+      "pronunciation": "clír",
+      "ipa": "/klɪr/",
+      "pos": "adjetivo",
+      "category": "Listen and Respond",
+      "example": "r-633e31f726284ec8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clear"
+      ],
+      "collocation": "a clear voice",
+      "usage": "Fácil de ouvir ou entender.",
+      "error": "Uma voz clara não precisa ser alta.",
+      "tts": "clear"
+    },
+    {
+      "version": 1,
+      "id": "r-154fd6478db1464e",
+      "level": "A1",
+      "en": "voice",
+      "pt": "voz",
+      "definition": "Som produzido ao falar.",
+      "pronunciation": "vóis",
+      "ipa": "/vɔɪs/",
+      "pos": "substantivo",
+      "category": "Listen and Respond",
+      "example": "r-de4c7d8ecd964f82",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "voice"
+      ],
+      "collocation": "a soft voice",
+      "usage": "Som produzido ao falar.",
+      "error": "O som final é de s.",
+      "tts": "voice"
+    },
+    {
+      "version": 1,
+      "id": "r-3dea735c729445cc",
+      "level": "A1",
+      "en": "loud",
+      "pt": "alto",
+      "definition": "Descreve volume sonoro forte.",
+      "pronunciation": "láud",
+      "ipa": "/laʊd/",
+      "pos": "adjetivo",
+      "category": "Listen and Respond",
+      "example": "r-be76122482844def",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "loud"
+      ],
+      "collocation": "loud music",
+      "usage": "Descreve volume sonoro forte.",
+      "error": "Tall se refere a altura física.",
+      "tts": "loud"
+    },
+    {
+      "version": 1,
+      "id": "r-3d8530f3964b48ad",
+      "level": "A1",
+      "en": "outside",
+      "pt": "do lado de fora",
+      "definition": "Na área externa.",
+      "pronunciation": "áut-sáid",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "pos": "advérbio",
+      "category": "Listen and Respond",
+      "example": "r-ffd7ee9d4ed64a06",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outside"
+      ],
+      "collocation": "wait outside",
+      "usage": "Na área externa.",
+      "error": "Não use in antes de outside.",
+      "tts": "outside"
+    },
+    {
+      "version": 1,
+      "id": "r-71fc4b1f22f547b0",
+      "level": "A1",
+      "en": "confirm",
+      "pt": "confirmar",
+      "definition": "Verificar ou assegurar uma informação.",
+      "pronunciation": "can-fârm",
+      "ipa": "/kənˈfɝm/",
+      "pos": "verbo",
+      "category": "Listen and Respond",
+      "example": "r-919baa1d8d854485",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "confirm"
+      ],
+      "collocation": "confirm the time",
+      "usage": "Verificar ou assegurar uma informação.",
+      "error": "Depois de can use confirm sem s.",
+      "tts": "confirm"
+    },
+    {
+      "id": "r-37fb092ee4a94feb",
+      "version": 1,
+      "en": "say it again",
+      "pt": "dizer de novo",
+      "ipa": "/seɪ ɪt əˈɡɛn/",
+      "pronunciation": "sêi it a-guén",
+      "pos": "expressão",
+      "collocation": "please say it again",
+      "usage": "Pedido de repetição.",
+      "definition": "Pedido de repetição.",
+      "error": "Não use tell it again para repetir uma palavra isolada.",
+      "level": "A1",
+      "category": "Listen and Respond",
+      "tts": "say it again",
+      "example": "r-2861a4c66ce249e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "say it again"
+      ]
+    },
+    {
+      "id": "r-0c0863d9b3494489",
+      "version": 1,
+      "en": "speak up",
+      "pt": "falar mais alto",
+      "ipa": "/spik ʌp/",
+      "pronunciation": "spíik âp",
+      "pos": "expressão",
+      "collocation": "please speak up",
+      "usage": "Aumentar o volume de voz.",
+      "definition": "Aumentar o volume de voz.",
+      "error": "Speak up também pode significar manifestar opinião.",
+      "level": "A1",
+      "category": "Listen and Respond",
+      "tts": "speak up",
+      "example": "r-bc9538e0b98f4cca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "speak up"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-09776c65b6f34a24",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-50e061de5f35419b",
+      "example": "r-8cd3ff9563ee4c5e",
+      "front": "detail",
+      "back": "detalhe",
+      "category": "Listen and Respond",
+      "why": "Informação específica numa mensagem."
+    },
+    {
+      "version": 1,
+      "id": "r-3418a49604714b03",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-04a0a921ec1d4d0c",
+      "example": "r-2871184cc29349b1",
+      "front": "number",
+      "back": "número",
+      "category": "Listen and Respond",
+      "why": "Sequência que identifica algo."
+    },
+    {
+      "version": 1,
+      "id": "r-61542eaaa3ff4652",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-bfc53cd95f3b49b6",
+      "example": "r-56d9a546e0c14d33",
+      "front": "fifteen",
+      "back": "quinze",
+      "category": "Listen and Respond",
+      "why": "Quantidade entre catorze e dezesseis."
+    },
+    {
+      "version": 1,
+      "id": "r-b978db2fabb244c6",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-beb33dfb49974031",
+      "example": "r-2b066efc4c584a51",
+      "front": "fifty",
+      "back": "cinquenta",
+      "category": "Listen and Respond",
+      "why": "Cinco dezenas."
+    },
+    {
+      "version": 1,
+      "id": "r-1b634483672e46f7",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-347adcc6d5794070",
+      "example": "r-2db890a55c3a43e3",
+      "front": "correct",
+      "back": "correto",
+      "category": "Listen and Respond",
+      "why": "Que corresponde à informação certa."
+    },
+    {
+      "version": 1,
+      "id": "r-4d0fb843d4e14cb6",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-724c55fb1a2445cc",
+      "example": "r-633e31f726284ec8",
+      "front": "clear",
+      "back": "claro",
+      "category": "Listen and Respond",
+      "why": "Fácil de ouvir ou entender."
+    },
+    {
+      "version": 1,
+      "id": "r-fe885d0ff5614899",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-154fd6478db1464e",
+      "example": "r-de4c7d8ecd964f82",
+      "front": "voice",
+      "back": "voz",
+      "category": "Listen and Respond",
+      "why": "Som produzido ao falar."
+    },
+    {
+      "version": 1,
+      "id": "r-f30c3001e6774625",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-3dea735c729445cc",
+      "example": "r-be76122482844def",
+      "front": "loud",
+      "back": "alto",
+      "category": "Listen and Respond",
+      "why": "Descreve volume sonoro forte."
+    },
+    {
+      "version": 1,
+      "id": "r-ae57956351394dfd",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-3d8530f3964b48ad",
+      "example": "r-ffd7ee9d4ed64a06",
+      "front": "outside",
+      "back": "do lado de fora",
+      "category": "Listen and Respond",
+      "why": "Na área externa."
+    },
+    {
+      "version": 1,
+      "id": "r-a66e3046662c4ac4",
+      "level": "A1",
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-71fc4b1f22f547b0",
+      "example": "r-919baa1d8d854485",
+      "front": "confirm",
+      "back": "confirmar",
+      "category": "Listen and Respond",
+      "why": "Verificar ou assegurar uma informação."
+    },
+    {
+      "id": "r-062c289afb734b1b",
+      "version": 1,
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-37fb092ee4a94feb",
+      "example": "r-2861a4c66ce249e3",
+      "front": "say it again",
+      "back": "dizer de novo",
+      "category": "Listen and Respond",
+      "level": "A1",
+      "why": "Pedido de repetição."
+    },
+    {
+      "id": "r-c70934b13fdd4079",
+      "version": 1,
+      "lesson": "a1-u15-listen-respond",
+      "word": "r-0c0863d9b3494489",
+      "example": "r-bc9538e0b98f4cca",
+      "front": "speak up",
+      "back": "falar mais alto",
+      "category": "Listen and Respond",
+      "level": "A1",
+      "why": "Aumentar o volume de voz."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-877d19e3c3174c96",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escolha",
+      "prompt": "Can I help you? Qual é a intenção?",
+      "difficulty": 1,
+      "options": [
+        "Pedir o preço",
+        "Oferecer ajuda",
+        "Recusar ajuda"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b0bb4d04960c40c8",
+        "value": "Oferecer ajuda",
+        "variants": [],
+        "why": "I é a pessoa que oferece a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "listen-respond",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f09e81c986f4b73",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escolha",
+      "prompt": "Where do we meet? Qual resposta atende à pergunta?",
+      "difficulty": 1,
+      "options": [
+        "At the bank.",
+        "At three.",
+        "Yes, please."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e6376dabbe2442bc",
+        "value": "At the bank.",
+        "variants": [],
+        "why": "Where pede lugar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "listen-respond",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4d821dd08b74bc4",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escolha",
+      "prompt": "Qual número termina com som de n?",
+      "difficulty": 1,
+      "options": [
+        "fifty",
+        "forty",
+        "fifteen"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8bed3a8deb53490c",
+        "value": "fifteen",
+        "variants": [],
+        "why": "Fifteen termina em teen."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "listen-respond",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f28c622a56c345b6",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escolha",
+      "prompt": "Como pedir que repitam uma fala?",
+      "difficulty": 1,
+      "options": [
+        "Can I leave?",
+        "Could you say that again?",
+        "Is that correct?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4853da30477f4dc6",
+        "value": "Could you say that again?",
+        "variants": [],
+        "why": "Again pede repetição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "listen-respond",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d5ba40ca703489a",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escolha",
+      "prompt": "O horário parece ser quatro. Como confirmar?",
+      "difficulty": 1,
+      "options": [
+        "At four, right?",
+        "At home, right?",
+        "Four people, right?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6a889529603145db",
+        "value": "At four, right?",
+        "variants": [],
+        "why": "Right pede confirmação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "listen-respond",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb7e130ed9bf4455",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Lacuna",
+      "prompt": "Can ___ help me? Use você.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f40891938eb4cbf",
+        "value": "you",
+        "variants": [],
+        "why": "You é o sujeito do pedido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "listen-respond",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73f1b6c4279b4f79",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Lacuna",
+      "prompt": "Complete com correto. That's ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d3bcb8d357a44eca",
+        "value": "correct",
+        "variants": [
+          "right"
+        ],
+        "why": "A resposta confirma o detalhe."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "listen-respond",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a33dbfdb436141eb",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Lacuna",
+      "prompt": "Use o oposto de inside. Wait ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bb21a1704f954b03",
+        "value": "outside",
+        "variants": [],
+        "why": "Outside indica a área externa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "listen-respond",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10b6c90644254aa9",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Lacuna",
+      "prompt": "Use again. Say that ___, please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de92d45a34d14084",
+        "value": "again",
+        "variants": [],
+        "why": "Again indica outra vez."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "listen-respond",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5344e94b1cc54194",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escrita",
+      "prompt": "Escreva 50 por extenso em inglês.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2472a2cc0e6d41bd",
+        "value": "fifty",
+        "variants": [],
+        "why": "Fifty indica cinco dezenas."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "listen-respond",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8532dda48cf540dd",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escrita",
+      "prompt": "Faça uma pergunta com can. You can confirm the time.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c2971ef0d424d0e",
+        "value": "Can you confirm the time?",
+        "variants": [],
+        "why": "Can vai antes de you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "listen-respond",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-302682a617184d90",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Escrita",
+      "prompt": "Ordene. do / meet / when / we",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d08443bc00964142",
+        "value": "When do we meet?",
+        "variants": [],
+        "why": "When pergunta pelo momento."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "listen-respond",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ce329534d37407d",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Tradução",
+      "prompt": "Traduza. Did you say fifteen?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1115e34f16344d78",
+        "value": "Você disse quinze?",
+        "variants": [
+          "Disse quinze?",
+          "Você falou quinze?"
+        ],
+        "why": "Did you say confirma o que foi dito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "listen-respond",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a40d4dbdc13a4e54",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Tradução",
+      "prompt": "Traduza usando voice. Sua voz está clara.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8c0603467ff44f66",
+        "value": "Your voice is clear.",
+        "variants": [],
+        "why": "Your indica de quem é a voz."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "listen-respond",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-400bf568621247a4",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-listen-respond",
+      "kind": "Tradução",
+      "prompt": "Traduza. I'm not sure about the time.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-539ba54547ea4db2",
+        "value": "Não tenho certeza do horário.",
+        "variants": [
+          "Não tenho certeza da hora.",
+          "Eu não tenho certeza sobre o horário."
+        ],
+        "why": "Not sure evita uma confirmação falsa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "listen-respond",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-239152eb7a0f4643",
+    "en": "The music is loud. I can't hear your voice. Can you send me the address in a message?",
+    "pt": "A música está alta. Não consigo ouvir sua voz. Pode me enviar o endereço por mensagem?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-ac82c7bf66c743e6",
+    "level": "A1",
+    "title": "A number on the phone",
+    "en": "“Meet me in room fifteen,” says Kim. “Room fifty?” I ask. “No, fifteen. One, five.” I write the number on my hand.",
+    "pt": "“Encontre-me na sala quinze”, diz Kim. “Sala cinquenta?”, pergunto. “Não, quinze. Um, cinco.” Escrevo o número na mão.",
+    "question": "Qual sala deve ser anotada?",
+    "answer": {
+      "version": 1,
+      "id": "r-4360c8129ecf4b76",
+      "value": "Sala 15.",
+      "variants": [],
+      "why": "Os algarismos one e five eliminam a dúvida."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Os algarismos one e five eliminam a dúvida.",
+    "minutes": 1,
+    "vocabulary": [
+      "detail",
+      "number",
+      "fifteen",
+      "fifty",
+      "correct",
+      "clear",
+      "voice",
+      "loud",
+      "outside",
+      "confirm"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-96b74df71ed5480d",
+    "level": "A1",
+    "en": "Let's meet at the station. Inside? No, outside, near the taxi stand.",
+    "pt": "Vamos nos encontrar na estação. Dentro? Não, fora, perto do ponto de táxi.",
+    "question": "Onde esperar exatamente?",
+    "answer": {
+      "version": 1,
+      "id": "r-d4660ef83b3f4556",
+      "value": "Fora da estação, perto do ponto de táxi.",
+      "variants": [],
+      "why": "No rejeita inside. Near acrescenta um ponto de referência."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a0a7902990764667",
+    "level": "A1",
+    "prompt": "Imagine que ouviu um número mal. Peça repetição e confirme o número quinze.",
+    "en": "Could you repeat that? Did you say fifteen?",
+    "pt": "Pode repetir? Disse quinze?",
+    "criteria": [
+      "Pedi repetição?",
+      "Marquei o som final de fifteen?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "detail",
+      "number",
+      "fifteen",
+      "fifty",
+      "correct",
+      "clear",
+      "voice",
+      "loud",
+      "outside",
+      "confirm"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-dfe24ac4bea1451c",
+    "level": "A1",
+    "context": "Na recepção",
+    "objective": "Confirmar detalhes ouvidos;Pedir repetição e responder de forma pertinente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-de95b5b2050b4585",
+        "en": "Can I help you?",
+        "pt": "Posso ajudar?",
+        "speaker": "A",
+        "next": [
+          "r-17eb641c5d2f4184"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-17eb641c5d2f4184",
+        "en": "Yes. Where is room fifty?",
+        "pt": "Sim. Onde fica a sala cinquenta?",
+        "speaker": "B",
+        "next": [
+          "r-0c5107c5e220421a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0c5107c5e220421a",
+        "en": "Fifteen or fifty?",
+        "pt": "Quinze ou cinquenta?",
+        "speaker": "A",
+        "next": [
+          "r-e59cd80b5ab74c80"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e59cd80b5ab74c80",
+        "en": "Fifty. Five, zero.",
+        "pt": "Cinquenta. Cinco, zero.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u15-listen-respond-exam",
+    "level": "A1",
+    "target": "a1-u15-listen-respond",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-87da0206a73a4b28",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o pronome de quem oferece ajuda. Can ___ help you?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0bed4bbfbe34c40",
+          "value": "I",
+          "variants": [
+            "we"
+          ],
+          "why": "I ou we identifica quem oferece a ação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-67d7cf16d38b4fe2",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa voz?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dbcc681ee2984a08",
+          "value": "voice",
+          "variants": [],
+          "why": "Voice é o som de quem fala."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b857fc7698044c58",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I can't hear you. Please text me. A pessoa prefere ligação ou mensagem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-444a7c3ad7d44d8f",
+          "value": "mensagem",
+          "variants": [
+            "texto"
+          ],
+          "why": "Text me pede uma mensagem escrita."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08a2ce1c34c44276",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma pergunta para confirmar se o encontro é às seis.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-95e1cab72e6340d3",
+          "value": "Do we meet at six?",
+          "variants": [],
+          "why": "Confira se há uma pergunta e um horário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c39d86db08b44aef",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza com outside. Espere lá fora.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d7f99806cd08498f",
+          "value": "Wait outside.",
+          "variants": [],
+          "why": "O verbo inicial dá uma instrução."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a54c2ebaa82c4ee2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que número foi confirmado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b6b5617646fd40e9",
+          "value": "50",
+          "variants": [
+            "fifty",
+            "cinquenta"
+          ],
+          "why": "Five, zero confirma cinquenta."
+        },
+        "source": "Not fifteen. Fifty. Five, zero."
+      },
+      {
+        "version": 1,
+        "id": "r-c03581efd215406b",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte a hora de um encontro e responda acrescentando o local.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6ac49b50552b4b83",
+          "value": "When do we meet? At nine, near the school.",
+          "variants": [],
+          "why": "Dê horário e local na resposta."
+        }
+      }
+    ]
+  }
+}

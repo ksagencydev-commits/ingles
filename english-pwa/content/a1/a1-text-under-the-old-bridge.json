@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-under-the-old-bridge",
+  "version": 1,
+  "level": "A1",
+  "name": "Under the Old Bridge",
+  "theme": "Aventura",
+  "size": "Médio",
+  "counts": [
+    51,
+    47
+  ],
+  "title": "Under the Old Bridge",
+  "genre": "Desfecho",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 51,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-under-the-old-bridge-22c003c2",
+        "version": 1,
+        "en": "My dog takes me to the old bridge. Under it, I see a tin box with my name on top.",
+        "pt": "Meu cachorro me leva até a ponte velha. Embaixo dela vejo uma caixa de metal com meu nome na tampa.",
+        "alternatives": [
+          "Meu cachorro me leva até a ponte antiga. Embaixo dela vejo uma caixa de metal com meu nome na tampa."
+        ],
+        "english": [
+          "My dog takes me to the old bridge. Beneath it, I see a tin box with my name on top."
+        ],
+        "synonyms": [
+          [
+            "under",
+            "embaixo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "O pronome it retoma a ponte."
+      },
+      {
+        "id": "a1-text-under-the-old-bridge-34b503fe",
+        "version": 1,
+        "en": "Inside the box is a photo of a small brown puppy. I know those ears!",
+        "pt": "Dentro da caixa há uma foto de um filhote marrom pequeno. Conheço essas orelhas!",
+        "alternatives": [
+          "Dentro da caixa há uma foto de um filhote marrom pequeno. Reconheço essas orelhas!"
+        ],
+        "english": [
+          "Inside the box is a photo of a little brown puppy. I know those ears!"
+        ],
+        "synonyms": [
+          [
+            "puppy",
+            "filhote de cachorro"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "A expressão de lugar aparece antes de is."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-under-the-old-bridge-f4900a7e",
+        "version": 1,
+        "en": "I turn the photo over. On the back Dad writes, “Happy birthday to your best friend.”",
+        "pt": "Viro a foto. Papai escreve no verso “Feliz aniversário para seu melhor amigo”.",
+        "alternatives": [
+          "Viro a foto. Meu pai escreve no verso “Feliz aniversário para seu melhor amigo”."
+        ],
+        "english": [
+          "I turn the photo over. On the reverse Dad writes, “Happy birthday to your best friend.”"
+        ],
+        "synonyms": [
+          [
+            "turn over",
+            "virar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Over indica virar para ver o outro lado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "under · embaixo",
+    "puppy · filhote de cachorro",
+    "turn over · virar"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-under-the-old-bridge-question",
+      "version": 1,
+      "prompt": "O que há dentro da caixa?",
+      "value": "Uma foto antiga do cachorro.",
+      "variants": [],
+      "why": "A fotografia mostra o animal ainda filhote."
+    }
+  ]
+}

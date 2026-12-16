@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-delivery",
+  "title": "Pacote no prédio",
+  "level": "A2",
+  "context": "Sua encomenda chegou e você está no trabalho.",
+  "objective": "Combine a entrega com o entregador.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-delivery-start",
+      "speaker": "Entregador",
+      "en": "I have a parcel for you. Can you come downstairs?",
+      "pt": "Tenho uma encomenda para você. Pode descer?",
+      "next": [
+        "a2-conversation-delivery-a",
+        "a2-conversation-delivery-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-delivery-a",
+      "speaker": "Você",
+      "en": "I'm at work. Could you leave it with the receptionist?",
+      "pt": "Estou no trabalho. Pode deixar com a recepcionista?",
+      "next": [
+        "a2-conversation-delivery-aend"
+      ],
+      "why": "Leave it with indica quem ficará responsável pelo objeto."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-delivery-aend",
+      "speaker": "Entregador",
+      "en": "Yes, I'll ask her to sign here.",
+      "pt": "Sim, vou pedir que ela assine aqui.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-delivery-b",
+      "speaker": "Você",
+      "en": "I'm not home yet. Can you come back after five?",
+      "pt": "Ainda não estou em casa. Pode voltar depois das cinco?",
+      "next": [
+        "a2-conversation-delivery-bend"
+      ],
+      "why": "Yet na negativa indica uma chegada que ainda está por acontecer."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-delivery-bend",
+      "speaker": "Entregador",
+      "en": "I can come back at six. Does that work for you?",
+      "pt": "Posso voltar às seis. Esse horário serve para você?",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Entregador",
+    "Você"
+  ],
+  "vocabulary": [
+    "parcel=encomenda",
+    "downstairs=no andar de baixo"
+  ],
+  "expressions": [
+    "I'm at work. Could you leave it with the receptionist?=Estou no trabalho. Pode deixar com a recepcionista?",
+    "I'm not home yet. Can you come back after five?=Ainda não estou em casa. Pode voltar depois das cinco?"
+  ]
+}

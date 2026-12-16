@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-dragon",
+  "level": "A1",
+  "topic": "Um dragão na cozinha",
+  "objective": "Seu desafio é apresentar um personagem, explicar uma habilidade e um limite e propor uma refeição.",
+  "words": 18,
+  "questions": [
+    "Em qual cômodo mora o dragão?",
+    "Que alimento ele consegue preparar?",
+    "O que podem comer juntos?"
+  ],
+  "vocabulary": [
+    "dragon · dragão",
+    "toast · torrada"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Apresentar um personagem",
+    "Explicar uma habilidade e um limite",
+    "Propor uma refeição"
+  ],
+  "starters": [
+    "A dragon lives …",
+    "He can …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-dragon-model",
+    "en": "A dragon lives in my kitchen. He can make toast but he cannot make tea. Let's have toast!",
+    "pt": "Um dragão mora na minha cozinha. Ele sabe fazer torradas, mas não sabe fazer chá. Vamos comer torradas!",
+    "intro": "A dragon introduz o personagem em um ambiente inesperado.",
+    "development": "But cria humor ao limitar o que o dragão sabe preparar.",
+    "ending": "Let's have escolhe justamente o alimento que o dragão consegue fazer.",
+    "grammar": "Can e cannot são seguidos de make sem to.",
+    "rewrite": "Invente uma habilidade nova."
+  }
+}

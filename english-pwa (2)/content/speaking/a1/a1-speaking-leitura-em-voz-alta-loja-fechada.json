@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-leitura-em-voz-alta-loja-fechada",
+  "title": "Leitura em voz alta · Loja fechada",
+  "level": "A1",
+  "version": 1,
+  "en": "We are closed for lunch. We open again at one thirty. Thank you!",
+  "pt": "Estamos fechados para almoço. Reabrimos à uma e meia. Obrigado!",
+  "prompt": "Leia o aviso com atenção ao horário.",
+  "seconds": 30,
+  "vocabulary": [
+    "closed = fechado",
+    "again = novamente"
+  ],
+  "criteria": [
+    "O motivo do fechamento ficou claro?",
+    "Falei uma e meia?"
+  ]
+}

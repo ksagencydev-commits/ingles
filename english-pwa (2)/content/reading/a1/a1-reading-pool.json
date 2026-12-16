@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-pool",
+  "title": "The Pool Rules",
+  "level": "A1",
+  "version": 1,
+  "genre": "Informativo",
+  "synopsis": "Um aviso orienta visitantes.",
+  "en": "Our pool opens at ten and closes at six. Please walk near the water. Leave food outside. Small children must stay with an adult. Swim caps are free at the desk.",
+  "pt": "Nossa piscina abre às dez e fecha às seis. Caminhe perto da água. Deixe a comida do lado de fora. Crianças pequenas devem ficar com um adulto. Há toucas de natação gratuitas na recepção.",
+  "minutes": 1,
+  "vocabulary": [
+    "pool=piscina",
+    "free=grátis"
+  ],
+  "question": "Onde se consegue uma touca?",
+  "answer": {
+    "id": "a1-reading-pool-detail",
+    "version": 1,
+    "value": "Na recepção, sem custo",
+    "why": "At the desk indica o local. Free informa que a touca não custa nada.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Uma visita às nove da manhã é possível?",
+    "answer": {
+      "id": "a1-reading-pool-infer",
+      "version": 1,
+      "value": "Ainda não",
+      "why": "A piscina só abre às dez.",
+      "variants": []
+    }
+  }
+}

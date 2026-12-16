@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-interview",
+  "title": "Entrevista para uma cafeteria",
+  "level": "A2",
+  "context": "Você conversa com a gerente sobre sua experiência.",
+  "objective": "Dê uma resposta direta e inclua uma habilidade.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-interview-start",
+      "speaker": "Gerente",
+      "en": "Have you worked in a café before?",
+      "pt": "Você já trabalhou em uma cafeteria?",
+      "next": [
+        "a2-conversation-interview-a",
+        "a2-conversation-interview-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-interview-a",
+      "speaker": "Você",
+      "en": "Yes, I served customers at a bakery for two years.",
+      "pt": "Sim, atendi clientes em uma padaria por dois anos.",
+      "next": [
+        "a2-conversation-interview-aend"
+      ],
+      "why": "For two years mede a duração de uma experiência concluída."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-interview-aend",
+      "speaker": "Gerente",
+      "en": "What did you enjoy most about that job?",
+      "pt": "Do que você mais gostava naquele emprego?",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-interview-b",
+      "speaker": "Você",
+      "en": "Not in a café, but I can cook and I learn quickly.",
+      "pt": "Em cafeteria não, mas sei cozinhar e aprendo rápido.",
+      "next": [
+        "a2-conversation-interview-bend"
+      ],
+      "why": "But permite apresentar uma habilidade relevante apesar da falta de experiência específica."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-interview-bend",
+      "speaker": "Gerente",
+      "en": "Would you like to learn how to make coffee here?",
+      "pt": "Gostaria de aprender a preparar café aqui?",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Gerente",
+    "Você"
+  ],
+  "vocabulary": [
+    "customer=cliente",
+    "learn=aprender"
+  ],
+  "expressions": [
+    "Yes, I served customers at a bakery for two years.=Sim, atendi clientes em uma padaria por dois anos.",
+    "Not in a café, but I can cook and I learn quickly.=Em cafeteria não, mas sei cozinhar e aprendo rápido."
+  ]
+}

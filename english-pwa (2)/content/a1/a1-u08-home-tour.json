@@ -1,0 +1,1178 @@
+{
+  "version": 1,
+  "id": "a1-u08-home-tour",
+  "level": "A1",
+  "unit": "a1-u08",
+  "title": "What Is in the House?",
+  "pt": "There Is e There Are afirmativos",
+  "objectives": [
+    "Apresentar os objetos de um ambiente"
+  ],
+  "requires": [
+    "a1-u07-order"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-fe7c06dd28724b88",
+      "title": "Para que serve",
+      "body": "Você abre a porta de um apartamento para uma visita. Para apresentar algo pela primeira vez, diga There is a sofa in the living room. A expressão there is funciona como há ou tem em português informal. Não traduza cada palavra separadamente. A frase informa que existe um sofá na sala e não exige que alguém seja dono dele."
+    },
+    {
+      "version": 1,
+      "id": "r-1414217866574be9",
+      "title": "Como usar",
+      "body": "Use there is com um item no singular ou algo que tratamos como uma quantidade sem unidades, como água. Compare There is water in the sink com There are two plates in the sink. O número de pratos exige are. Para contar água, acrescente um recipiente. Em There are two glasses of water, o plural de glasses determina a forma verbal."
+    },
+    {
+      "version": 1,
+      "id": "r-b6fa2e45efe9491d",
+      "title": "Compare e pratique",
+      "body": "Na conversa, there is pode virar there's. Para o plural, pratique there are por extenso. Se já identificou o sofá e quer dizer onde fica, diga The sofa is by the wall. Em There is a sofa there, o primeiro there ajuda a apresentar o sofá e o último aponta o lugar, ali. Compare ainda I have a sofa, que indica posse."
+    }
+  ],
+  "table": [
+    [
+      "Um objeto",
+      "There is a lamp."
+    ],
+    [
+      "Vários objetos",
+      "There are three lamps."
+    ],
+    [
+      "Sem unidade",
+      "There is milk."
+    ],
+    [
+      "Forma curta",
+      "There's a rug."
+    ]
+  ],
+  "summary": "Apresente primeiro a existência e depois o lugar. Escolha is ou are pela coisa apresentada.",
+  "mistakes": [
+    "Evite Has a table para dizer Tem uma mesa. Use There is a table.",
+    "Evite There is two sofas no inglês escrito padrão."
+  ],
+  "expressions": [
+    "There's a sofa.",
+    "There are two floors.",
+    "There is space here."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-d51fa8d78fc6467d",
+      "en": "There is a sofa downstairs.",
+      "pt": "Há um sofá no andar de baixo."
+    },
+    {
+      "version": 1,
+      "id": "r-f8d622eb70e34125",
+      "en": "We talk in the living room.",
+      "pt": "Conversamos na sala de estar."
+    },
+    {
+      "version": 1,
+      "id": "r-e32488c267674b2b",
+      "en": "There are two lamps here.",
+      "pt": "Há duas luminárias aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-e1f11d8c6a3d41ad",
+      "en": "There's a rug by the sofa.",
+      "pt": "Há um tapete perto do sofá."
+    },
+    {
+      "version": 1,
+      "id": "r-f7679a7a7fe14b4d",
+      "en": "There is soap by the sink.",
+      "pt": "Há sabão perto da pia."
+    },
+    {
+      "version": 1,
+      "id": "r-cd4293bcfb5446eb",
+      "en": "The wall is white.",
+      "pt": "A parede é branca."
+    },
+    {
+      "version": 1,
+      "id": "r-90ac6a2ea13a402e",
+      "en": "There are three floors.",
+      "pt": "Há três andares."
+    },
+    {
+      "version": 1,
+      "id": "r-cd62cc8383134da4",
+      "en": "The mirror is round.",
+      "pt": "O espelho é redondo."
+    },
+    {
+      "version": 1,
+      "id": "r-ef80cfb146ee4420",
+      "en": "There is a high shelf.",
+      "pt": "Há uma prateleira alta."
+    },
+    {
+      "version": 1,
+      "id": "r-97ec998a05384389",
+      "en": "There are four pillows.",
+      "pt": "Há quatro travesseiros."
+    },
+    {
+      "id": "r-f5b027c9781c4ac0",
+      "version": 1,
+      "en": "There is a bookshelf in the hall.",
+      "pt": "Há uma estante de livros no corredor."
+    },
+    {
+      "id": "r-fd08d9b3e3d743a1",
+      "version": 1,
+      "en": "There is an armchair by the fire.",
+      "pt": "Há uma poltrona perto da lareira."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-56649cdf30244135",
+      "level": "A1",
+      "en": "sofa",
+      "pt": "sofá",
+      "definition": "Assento comprido para várias pessoas.",
+      "pronunciation": "sôu-fa",
+      "ipa": "/ˈsoʊfə/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-d51fa8d78fc6467d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sofa"
+      ],
+      "collocation": "soft sofa",
+      "usage": "Assento comprido para várias pessoas.",
+      "error": "A força está na primeira sílaba.",
+      "tts": "sofa"
+    },
+    {
+      "version": 1,
+      "id": "r-8e48c66063524f47",
+      "level": "A1",
+      "en": "living room",
+      "pt": "sala de estar",
+      "definition": "Espaço para convívio em casa.",
+      "pronunciation": "lí-vin rúm",
+      "ipa": "/ˈlɪvɪŋ rum/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-f8d622eb70e34125",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "living room"
+      ],
+      "collocation": "in the living room",
+      "usage": "Espaço para convívio em casa.",
+      "error": "Não use apenas living para nomear o cômodo.",
+      "tts": "living room"
+    },
+    {
+      "version": 1,
+      "id": "r-8ef3296cbe484d51",
+      "level": "A1",
+      "en": "lamp",
+      "pt": "luminária",
+      "definition": "Objeto que ilumina um lugar.",
+      "pronunciation": "lémp",
+      "ipa": "/læmp/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-e32488c267674b2b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lamp"
+      ],
+      "collocation": "desk lamp",
+      "usage": "Objeto que ilumina um lugar.",
+      "error": "Lamp é o aparelho. Bulb é a lâmpada que vai nele.",
+      "tts": "lamp"
+    },
+    {
+      "version": 1,
+      "id": "r-b873402fff634d3b",
+      "level": "A1",
+      "en": "rug",
+      "pt": "tapete",
+      "definition": "Peça que cobre parte do piso.",
+      "pronunciation": "râg",
+      "ipa": "/rʌɡ/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-e1f11d8c6a3d41ad",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rug"
+      ],
+      "collocation": "round rug",
+      "usage": "Peça que cobre parte do piso.",
+      "error": "Não acrescente vogal ao g final.",
+      "tts": "rug"
+    },
+    {
+      "version": 1,
+      "id": "r-b4dbd8ef8bc34496",
+      "level": "A1",
+      "en": "sink",
+      "pt": "pia",
+      "definition": "Local com torneira para lavar.",
+      "pronunciation": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-f7679a7a7fe14b4d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sink"
+      ],
+      "collocation": "kitchen sink",
+      "usage": "Local com torneira para lavar.",
+      "error": "Não confunda com think, pensar.",
+      "tts": "sink"
+    },
+    {
+      "version": 1,
+      "id": "r-d0a53ffec49a48b1",
+      "level": "A1",
+      "en": "wall",
+      "pt": "parede",
+      "definition": "Superfície vertical que separa espaços.",
+      "pronunciation": "uól",
+      "ipa": "/wɔl/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-cd4293bcfb5446eb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wall"
+      ],
+      "collocation": "white wall",
+      "usage": "Superfície vertical que separa espaços.",
+      "error": "Não confunda com floor, chão.",
+      "tts": "wall"
+    },
+    {
+      "version": 1,
+      "id": "r-e306655711f74202",
+      "level": "A1",
+      "en": "floor",
+      "pt": "andar",
+      "definition": "Nível de um prédio. Também pode significar piso.",
+      "pronunciation": "flór",
+      "ipa": "/flɔr/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-90ac6a2ea13a402e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "floor"
+      ],
+      "collocation": "top floor",
+      "usage": "Nível de um prédio. Também pode significar piso.",
+      "error": "Use on para dizer em qual andar.",
+      "tts": "floor"
+    },
+    {
+      "version": 1,
+      "id": "r-e196e4deb9504bd5",
+      "level": "A1",
+      "en": "mirror",
+      "pt": "espelho",
+      "definition": "Objeto que reflete imagens.",
+      "pronunciation": "mí-rer",
+      "ipa": "/ˈmɪrər/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-cd62cc8383134da4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mirror"
+      ],
+      "collocation": "round mirror",
+      "usage": "Objeto que reflete imagens.",
+      "error": "A pronúncia não acompanha cada vogal escrita.",
+      "tts": "mirror"
+    },
+    {
+      "version": 1,
+      "id": "r-49e0c1e478a74473",
+      "level": "A1",
+      "en": "shelf",
+      "pt": "prateleira",
+      "definition": "Superfície para apoiar objetos.",
+      "pronunciation": "chélf",
+      "ipa": "/ʃɛlf/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-ef80cfb146ee4420",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shelf"
+      ],
+      "collocation": "high shelf",
+      "usage": "Superfície para apoiar objetos.",
+      "error": "O plural é shelves.",
+      "tts": "shelf"
+    },
+    {
+      "version": 1,
+      "id": "r-860da5112a374f09",
+      "level": "A1",
+      "en": "pillow",
+      "pt": "travesseiro",
+      "definition": "Apoio para a cabeça na cama.",
+      "pronunciation": "pí-lou",
+      "ipa": "/ˈpɪloʊ/",
+      "pos": "substantivo",
+      "category": "What Is in the House?",
+      "example": "r-97ec998a05384389",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pillow"
+      ],
+      "collocation": "soft pillow",
+      "usage": "Apoio para a cabeça na cama.",
+      "error": "Não confunda com blanket, cobertor.",
+      "tts": "pillow"
+    },
+    {
+      "id": "r-9b17658b8d174159",
+      "version": 1,
+      "en": "bookshelf",
+      "pt": "estante de livros",
+      "ipa": "/ˈbʊkʃɛlf/",
+      "pronunciation": "búk-chelf",
+      "pos": "substantivo",
+      "collocation": "wooden bookshelf",
+      "usage": "Prateleira ou móvel para guardar livros.",
+      "definition": "Prateleira ou móvel para guardar livros.",
+      "error": "O plural é bookshelves.",
+      "level": "A1",
+      "category": "What Is in the House?",
+      "tts": "bookshelf",
+      "example": "r-f5b027c9781c4ac0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bookshelf"
+      ]
+    },
+    {
+      "id": "r-fd2e12eed16a473d",
+      "version": 1,
+      "en": "armchair",
+      "pt": "poltrona",
+      "ipa": "/ˈɑrmtʃɛr/",
+      "pronunciation": "árm-tchér",
+      "pos": "substantivo",
+      "collocation": "sit in an armchair",
+      "usage": "Assento individual com braços.",
+      "definition": "Assento individual com braços.",
+      "error": "Use an antes de armchair.",
+      "level": "A1",
+      "category": "What Is in the House?",
+      "tts": "armchair",
+      "example": "r-fd08d9b3e3d743a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "armchair"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ffe3972aaa554873",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-56649cdf30244135",
+      "example": "r-d51fa8d78fc6467d",
+      "front": "sofa",
+      "back": "sofá",
+      "category": "What Is in the House?",
+      "why": "Assento comprido para várias pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-5ddfd7d64e86488c",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-8e48c66063524f47",
+      "example": "r-f8d622eb70e34125",
+      "front": "living room",
+      "back": "sala de estar",
+      "category": "What Is in the House?",
+      "why": "Espaço para convívio em casa."
+    },
+    {
+      "version": 1,
+      "id": "r-a463e811b17b43d4",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-8ef3296cbe484d51",
+      "example": "r-e32488c267674b2b",
+      "front": "lamp",
+      "back": "luminária",
+      "category": "What Is in the House?",
+      "why": "Objeto que ilumina um lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-9c917562318d47ac",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-b873402fff634d3b",
+      "example": "r-e1f11d8c6a3d41ad",
+      "front": "rug",
+      "back": "tapete",
+      "category": "What Is in the House?",
+      "why": "Peça que cobre parte do piso."
+    },
+    {
+      "version": 1,
+      "id": "r-0e4e785e4d1d4889",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-b4dbd8ef8bc34496",
+      "example": "r-f7679a7a7fe14b4d",
+      "front": "sink",
+      "back": "pia",
+      "category": "What Is in the House?",
+      "why": "Local com torneira para lavar."
+    },
+    {
+      "version": 1,
+      "id": "r-c36b38b25d074826",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-d0a53ffec49a48b1",
+      "example": "r-cd4293bcfb5446eb",
+      "front": "wall",
+      "back": "parede",
+      "category": "What Is in the House?",
+      "why": "Superfície vertical que separa espaços."
+    },
+    {
+      "version": 1,
+      "id": "r-169839efa6a64669",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-e306655711f74202",
+      "example": "r-90ac6a2ea13a402e",
+      "front": "floor",
+      "back": "andar",
+      "category": "What Is in the House?",
+      "why": "Nível de um prédio. Também pode significar piso."
+    },
+    {
+      "version": 1,
+      "id": "r-adfa6de1373647fb",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-e196e4deb9504bd5",
+      "example": "r-cd62cc8383134da4",
+      "front": "mirror",
+      "back": "espelho",
+      "category": "What Is in the House?",
+      "why": "Objeto que reflete imagens."
+    },
+    {
+      "version": 1,
+      "id": "r-7eb06d5621b2406a",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-49e0c1e478a74473",
+      "example": "r-ef80cfb146ee4420",
+      "front": "shelf",
+      "back": "prateleira",
+      "category": "What Is in the House?",
+      "why": "Superfície para apoiar objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-2026287bb23c47d2",
+      "level": "A1",
+      "lesson": "a1-u08-home-tour",
+      "word": "r-860da5112a374f09",
+      "example": "r-97ec998a05384389",
+      "front": "pillow",
+      "back": "travesseiro",
+      "category": "What Is in the House?",
+      "why": "Apoio para a cabeça na cama."
+    },
+    {
+      "id": "r-18e2e6799ed44984",
+      "version": 1,
+      "lesson": "a1-u08-home-tour",
+      "word": "r-9b17658b8d174159",
+      "example": "r-f5b027c9781c4ac0",
+      "front": "bookshelf",
+      "back": "estante de livros",
+      "category": "What Is in the House?",
+      "level": "A1",
+      "why": "Prateleira ou móvel para guardar livros."
+    },
+    {
+      "id": "r-7f097a60d2bf4be9",
+      "version": 1,
+      "lesson": "a1-u08-home-tour",
+      "word": "r-fd2e12eed16a473d",
+      "example": "r-fd08d9b3e3d743a1",
+      "front": "armchair",
+      "back": "poltrona",
+      "category": "What Is in the House?",
+      "level": "A1",
+      "why": "Assento individual com braços."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-73012e61f5a7455d",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escolha",
+      "prompt": "Qual frase apresenta dois sofás?",
+      "difficulty": 1,
+      "options": [
+        "There is two sofas.",
+        "There are two sofas.",
+        "There are a sofa."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fd1ec6894a58460d",
+        "value": "There are two sofas.",
+        "variants": [],
+        "why": "Sofas é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "home-tour",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-387f1d77956b4558",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escolha",
+      "prompt": "Escolha a frase que indica posse.",
+      "difficulty": 1,
+      "options": [
+        "I have a lamp.",
+        "There is a lamp.",
+        "The lamp is here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-59ba2878fbb64041",
+        "value": "I have a lamp.",
+        "variants": [],
+        "why": "I have identifica o dono."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "home-tour",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a9052f4dbd8a4622",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escolha",
+      "prompt": "Como encurtar There is a mirror?",
+      "difficulty": 1,
+      "options": [
+        "Theres a mirror.",
+        "They're a mirror.",
+        "There's a mirror."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-79d0c6722d8c47a4",
+        "value": "There's a mirror.",
+        "variants": [],
+        "why": "O apóstrofo substitui o i de is."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "home-tour",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0283fd6788324ebe",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escolha",
+      "prompt": "Qual forma combina com water sem recipiente?",
+      "difficulty": 1,
+      "options": [
+        "There are",
+        "There is",
+        "They are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a86d158c5e334ea8",
+        "value": "There is",
+        "variants": [],
+        "why": "Water é incontável aqui."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "home-tour",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c6564ab8393142cc",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escolha",
+      "prompt": "Em There are two glasses of water, qual palavra pede are?",
+      "difficulty": 1,
+      "options": [
+        "glasses",
+        "water",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-76cbbced11984d88",
+        "value": "glasses",
+        "variants": [],
+        "why": "O núcleo é o recipiente no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "home-tour",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8052d86524284383",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Lacuna",
+      "prompt": "There ___ a pillow on my bed.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bfeccc0f1c5b4844",
+        "value": "is",
+        "variants": [],
+        "why": "Pillow está no singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "home-tour",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c5b37ae9740b4f96",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Lacuna",
+      "prompt": "There ___ four shelves in the room.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-03a95139f3554885",
+        "value": "are",
+        "variants": [],
+        "why": "Shelves é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "home-tour",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26227dc194274741",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Lacuna",
+      "prompt": "Complete com o artigo indefinido. There is ___ old rug.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-56bf9286e18243be",
+        "value": "an",
+        "variants": [],
+        "why": "Old começa com som de vogal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "home-tour",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2798b7b4803b49bc",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Lacuna",
+      "prompt": "___ are two lamps by the wall.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cdc16d75bb5d41fd",
+        "value": "There",
+        "variants": [],
+        "why": "There are apresenta os objetos."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "home-tour",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bd36ee9ad8b94f53",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escrita",
+      "prompt": "Organize. a / is / there / sink",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-adf7148bdc734dd1",
+        "value": "There is a sink.",
+        "variants": [],
+        "why": "Comece com there is e acrescente o objeto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "home-tour",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-886e03e5dc7d4c85",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escrita",
+      "prompt": "Passe para o plural usando three. There is a mirror.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e18886243efa4da4",
+        "value": "There are three mirrors.",
+        "variants": [],
+        "why": "Mude o verbo e o substantivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "home-tour",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8578100a2f224396",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Escrita",
+      "prompt": "Reescreva sem contração. There's a sofa here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-da2458423ec1429a",
+        "value": "There is a sofa here.",
+        "variants": [],
+        "why": "There's é a forma curta de there is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "home-tour",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8e89d6d6308a4d16",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Tradução",
+      "prompt": "Traduza usando there. Há duas prateleiras.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bde7d78d87c44712",
+        "value": "There are two shelves.",
+        "variants": [],
+        "why": "O plural de shelf muda para shelves."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "home-tour",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bfaa181e0003437e",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Tradução",
+      "prompt": "Traduza. There is a rug in the living room.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9da2f566ac454833",
+        "value": "Há um tapete na sala de estar.",
+        "variants": [
+          "Tem um tapete na sala.",
+          "Há um tapete na sala."
+        ],
+        "why": "Rug é um tapete."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "home-tour",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b95d1dbf8bd94664",
+      "level": "A1",
+      "unit": "a1-u08",
+      "lesson": "a1-u08-home-tour",
+      "kind": "Tradução",
+      "prompt": "Traduza usando there. Há água na pia.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a07abf5501af48dc",
+        "value": "There is water in the sink.",
+        "variants": [
+          "There's water in the sink."
+        ],
+        "why": "Water recebe is."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "home-tour",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-96bd670e699b45c8",
+    "en": "There is a sofa in our living room. There are three pillows on it. There is a lamp by the wall.",
+    "pt": "Há um sofá na nossa sala. Há três travesseiros nele. Há uma luminária junto à parede."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b1e53b74dbef46a0",
+    "level": "A1",
+    "title": "The attic",
+    "en": "There is a small room upstairs. There are boxes on the floor. In one box there is a mirror. I see my face in it.",
+    "pt": "Há um quartinho no andar de cima. Há caixas no chão. Em uma caixa há um espelho. Vejo meu rosto nele.",
+    "question": "O que há dentro de uma das caixas?",
+    "answer": {
+      "version": 1,
+      "id": "r-0fbbe7afeacc4d35",
+      "value": "espelho",
+      "variants": [
+        "um espelho",
+        "a mirror",
+        "mirror"
+      ],
+      "why": "Mirror é o objeto que reflete o rosto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Mirror é o objeto que reflete o rosto.",
+    "minutes": 1,
+    "vocabulary": [
+      "sofa",
+      "living room",
+      "lamp",
+      "rug",
+      "sink",
+      "wall",
+      "floor",
+      "mirror",
+      "shelf",
+      "pillow"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b747b78ff1ae4938",
+    "level": "A1",
+    "en": "There are two rugs and one sofa in the living room.",
+    "pt": "Há dois tapetes e um sofá na sala.",
+    "question": "Quantos tapetes há?",
+    "answer": {
+      "version": 1,
+      "id": "r-e28d25e85a6640a1",
+      "value": "dois",
+      "variants": [
+        "2",
+        "two"
+      ],
+      "why": "Two acompanha rugs."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2934d17178a74be7",
+    "level": "A1",
+    "prompt": "Apresente dois tipos de objeto, um no singular e outro no plural.",
+    "en": "There is a desk. There are two lamps.",
+    "pt": "Há uma escrivaninha. Há duas luminárias.",
+    "criteria": [
+      "Usei is antes de um item?",
+      "Usei are com dois?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "sofa",
+      "living room",
+      "lamp",
+      "rug",
+      "sink",
+      "wall",
+      "floor",
+      "mirror",
+      "shelf",
+      "pillow"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3e2167ff2ecd4f9f",
+    "level": "A1",
+    "context": "Durante uma visita",
+    "objective": "Apresentar os objetos de um ambiente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-81f3b39470b04e43",
+        "en": "What's upstairs?",
+        "pt": "O que há lá em cima?",
+        "speaker": "A",
+        "next": [
+          "r-07ae4d1e36ae45f9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-07ae4d1e36ae45f9",
+        "en": "There are two rooms.",
+        "pt": "Há dois cômodos.",
+        "speaker": "B",
+        "next": [
+          "r-e22eeb28671d4786"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e22eeb28671d4786",
+        "en": "What's in this one?",
+        "pt": "O que tem neste?",
+        "speaker": "A",
+        "next": [
+          "r-49461f0eab2d4d83"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-49461f0eab2d4d83",
+        "en": "There's a big mirror.",
+        "pt": "Há um espelho grande.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u08-home-tour-exam",
+    "level": "A1",
+    "target": "a1-u08-home-tour",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b1d8d4c8fb944a0a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "There ___ milk in the cup.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1ee9a6b570b74243",
+          "value": "is",
+          "variants": [],
+          "why": "Milk não está dividido em unidades."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-48ee4d051002451a",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o plural de shelf?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-18cac953105f4b6b",
+          "value": "shelves",
+          "variants": [],
+          "why": "A terminação muda para ves."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3060e2ae18cb4a5b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "There are three lamps downstairs. There is one upstairs. Quantas ao todo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dba9d0a84714417f",
+          "value": "4",
+          "variants": [
+            "quatro",
+            "four"
+          ],
+          "why": "Some três e uma."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5f1aa38513ed42bb",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva dois lugares da sala com there.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-85db8890be0347a9",
+          "value": "There is a rug by the door. There are books on the shelf.",
+          "variants": [],
+          "why": "Confira is e are e indique o lugar de cada objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a88e4c960fac4f92",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Há um sofá azul.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-82504ef4abb048a4",
+          "value": "There is a blue sofa.",
+          "variants": [
+            "There's a blue sofa."
+          ],
+          "why": "Blue antecede sofa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a6d5a303f83e4aa4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que objeto aparece duas vezes?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f80a0f7ae4e046f9",
+          "value": "espelho",
+          "variants": [
+            "mirror",
+            "espelhos",
+            "mirrors"
+          ],
+          "why": "Two acompanha mirrors."
+        },
+        "source": "There is a chair and there are two mirrors."
+      },
+      {
+        "version": 1,
+        "id": "r-ee1c937f19214340",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Apresente três itens iguais em um cômodo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c85efa41b914451f",
+          "value": "There are three chairs in the kitchen.",
+          "variants": [],
+          "why": "Use are e um substantivo plural."
+        }
+      }
+    ]
+  }
+}

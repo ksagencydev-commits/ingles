@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-dress",
+  "level": "A1",
+  "topic": "Pedido numa loja",
+  "objective": "Seu desafio é pedir uma peça, informar tamanho e cor e perguntar o preço.",
+  "words": 20,
+  "questions": [
+    "Para qual ocasião é a compra?",
+    "Qual tamanho e cor deseja?",
+    "Como consultar o preço da peça?"
+  ],
+  "vocabulary": [
+    "dress · vestido",
+    "size · tamanho"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Pedir uma peça",
+    "Informar tamanho e cor",
+    "Perguntar o preço"
+  ],
+  "starters": [
+    "I need a …",
+    "How much is …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-dress-model",
+    "en": "I need a dress for a party. My size is small and I like blue. How much is this one?",
+    "pt": "Preciso de um vestido para uma festa. Uso tamanho pequeno e gosto de azul. Quanto custa este aqui?",
+    "intro": "For a party explica a finalidade da peça procurada.",
+    "development": "And combina uma necessidade de tamanho com um gosto pessoal.",
+    "ending": "This one permite apontar uma peça sem repetir dress.",
+    "grammar": "This one substitui this dress quando o objeto está visível.",
+    "rewrite": "Pergunte o preço de duas peças usando these."
+  }
+}

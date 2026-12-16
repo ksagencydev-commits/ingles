@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-garden",
+  "title": "Aula de ciências",
+  "level": "A1",
+  "version": 1,
+  "context": "A turma observa duas plantas.",
+  "objective": "Escolha uma planta e descreva o que vê.",
+  "nodes": [
+    {
+      "id": "a1-conversation-garden-start",
+      "version": 1,
+      "speaker": "Val",
+      "en": "What do you see?",
+      "pt": "O que você vê?",
+      "next": [
+        "a1-conversation-garden-a",
+        "a1-conversation-garden-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-garden-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "This plant has yellow leaves.",
+      "pt": "Esta planta tem folhas amarelas.",
+      "next": [
+        "a1-conversation-garden-aend"
+      ],
+      "why": "Leaves é o plural de leaf."
+    },
+    {
+      "id": "a1-conversation-garden-aend",
+      "version": 1,
+      "speaker": "Val",
+      "en": "Let's move it near the window.",
+      "pt": "Vamos colocá-la perto da janela.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-garden-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "That plant is very tall.",
+      "pt": "Aquela planta é muito alta.",
+      "next": [
+        "a1-conversation-garden-bend"
+      ],
+      "why": "That aponta para algo distante."
+    },
+    {
+      "id": "a1-conversation-garden-bend",
+      "version": 1,
+      "speaker": "Val",
+      "en": "Yes! How tall is it now?",
+      "pt": "Sim! Qual é a altura dela agora?",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "leaves=folhas",
+    "tall=alto"
+  ],
+  "expressions": [
+    "What do you see?=O que você vê?",
+    "How tall is it now?=Qual é a altura dela agora?"
+  ],
+  "characters": [
+    "Val",
+    "Você"
+  ]
+}

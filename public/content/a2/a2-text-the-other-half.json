@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-the-other-half",
+  "version": 1,
+  "level": "A2",
+  "name": "The Other Half",
+  "theme": "Economia",
+  "size": "Muito curto",
+  "counts": [
+    25,
+    23
+  ],
+  "title": "The Other Half",
+  "genre": "Conselho",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-other-half-e0cf8ef9",
+        "version": 1,
+        "en": "When I get paid, I divide my extra money into two equal parts.",
+        "pt": "Quando recebo meu pagamento, divido meu dinheiro extra em duas partes iguais.",
+        "alternatives": [
+          "Quando recebo meu pagamento, divido o dinheiro que sobra em duas partes iguais."
+        ],
+        "english": [
+          "When I get paid, I divide my extra money into two equal shares."
+        ],
+        "synonyms": [
+          [
+            "equal",
+            "iguais"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 50,
+        "why": "When indica o que costuma acontecer a cada pagamento."
+      },
+      {
+        "id": "a2-text-the-other-half-8e8b528e",
+        "version": 1,
+        "en": "I save half for a trip and spend the rest on books.",
+        "pt": "Guardo metade para uma viagem e gasto o restante em livros.",
+        "alternatives": [
+          "Guardo metade para uma viagem e gasto o resto em livros."
+        ],
+        "english": [
+          "I put aside half for a trip and spend the rest on books."
+        ],
+        "synonyms": [
+          [
+            "the rest",
+            "o restante"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Spend é seguido de on antes daquilo que se compra."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "equal · iguais",
+    "the rest · o restante"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-other-half-question",
+      "version": 1,
+      "prompt": "Quanto do dinheiro fica guardado?",
+      "value": "Metade.",
+      "variants": [],
+      "why": "Uma das duas partes iguais fica reservada."
+    }
+  ]
+}

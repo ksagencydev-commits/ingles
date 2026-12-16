@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-two-homes",
+  "version": 1,
+  "level": "A1",
+  "name": "Two Homes",
+  "theme": "Família",
+  "size": "Médio",
+  "counts": [
+    53,
+    51
+  ],
+  "title": "Two Homes",
+  "genre": "Descrição",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 53,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-two-homes-17a28b82",
+        "version": 1,
+        "en": "My parents live on different streets. My mother has a flat above a small shop. My father lives near a lake.",
+        "pt": "Meus pais moram em ruas diferentes. Minha mãe tem um apartamento em cima de uma lojinha. Meu pai mora perto de um lago.",
+        "alternatives": [
+          "Meus pais moram em ruas diferentes. Minha mãe tem um apartamento acima de uma lojinha. Meu pai mora perto de um lago."
+        ],
+        "english": [
+          "My parents live on different streets. My mother has a apartment above a small shop. My father lives near a lake."
+        ],
+        "synonyms": [
+          [
+            "flat",
+            "apartamento"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Flat é comum no inglês britânico."
+      },
+      {
+        "id": "a1-text-two-homes-c8f745ae",
+        "version": 1,
+        "en": "At Mom's place I have a desk by the window. I draw pictures of the people below.",
+        "pt": "Na casa da mamãe tenho uma escrivaninha perto da janela. Desenho as pessoas lá embaixo.",
+        "alternatives": [
+          "Na casa da mamãe tenho uma mesa de trabalho perto da janela. Desenho as pessoas lá embaixo."
+        ],
+        "english": [
+          "At Mom's place I have a desk next to the window. I draw pictures of the people below."
+        ],
+        "synonyms": [
+          [
+            "below",
+            "embaixo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Mom's place significa a casa da mãe."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-two-homes-61f36151",
+        "version": 1,
+        "en": "Dad has a piano in his living room. I play it before dinner on Fridays.",
+        "pt": "Papai tem um piano na sala. Toco piano antes do jantar às sextas-feiras.",
+        "alternatives": [
+          "Meu pai tem um piano na sala. Toco piano antes do jantar às sextas-feiras."
+        ],
+        "english": [
+          "Dad has a piano in his living room. I play it before dinner every Friday."
+        ],
+        "synonyms": [
+          [
+            "living room",
+            "sala de estar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "It retoma o instrumento."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "flat · apartamento",
+    "below · embaixo",
+    "living room · sala de estar"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-two-homes-question",
+      "version": 1,
+      "prompt": "Onde a criança toca piano?",
+      "value": "Na casa do pai.",
+      "variants": [],
+      "why": "O piano fica na sala do pai."
+    }
+  ]
+}

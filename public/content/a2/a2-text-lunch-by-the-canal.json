@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-lunch-by-the-canal",
+  "version": 1,
+  "level": "A2",
+  "name": "Lunch by the Canal",
+  "theme": "Alimentação",
+  "size": "Muito curto",
+  "counts": [
+    30,
+    28
+  ],
+  "title": "Lunch by the Canal",
+  "genre": "Recomendação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 30,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-lunch-by-the-canal-b8fbcbbe",
+        "version": 1,
+        "en": "Have you ever tried the fish sandwiches by the canal? The owner makes her own bread.",
+        "pt": "Você já experimentou os sanduíches de peixe perto do canal? A dona faz o próprio pão.",
+        "alternatives": [
+          "Você já experimentou os sanduíches de peixe perto do canal? A proprietária faz o próprio pão."
+        ],
+        "english": [
+          "Have you ever tried the fish sandwiches near the canal? The owner makes her own bread."
+        ],
+        "synonyms": [
+          [
+            "ever",
+            "já"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Have you ever pergunta por uma experiência até o presente."
+      },
+      {
+        "id": "a2-text-lunch-by-the-canal-1792e2a9",
+        "version": 1,
+        "en": "Get there early if you want a table. The place gets full at noon.",
+        "pt": "Chegue cedo se quiser uma mesa. O lugar fica cheio ao meio-dia.",
+        "alternatives": [
+          "Chegue cedo se quiser uma mesa. O local fica cheio ao meio-dia."
+        ],
+        "english": [
+          "Get there early if you want a table. The place gets full at midday."
+        ],
+        "synonyms": [
+          [
+            "get full",
+            "ficar cheio"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Get introduz uma mudança de estado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "ever · já",
+    "get full · ficar cheio"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-lunch-by-the-canal-question",
+      "version": 1,
+      "prompt": "Qual problema o visitante evita se chegar cedo?",
+      "value": "A falta de mesas.",
+      "variants": [],
+      "why": "O lugar fica cheio ao meio-dia."
+    }
+  ]
+}

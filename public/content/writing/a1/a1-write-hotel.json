@@ -6,9 +6,9 @@
   "objective": "Seu desafio é pedir um quarto, especificar duas necessidades e perguntar por uma refeição.",
   "words": 17,
   "questions": [
-    "O que você precisa dizer para pedir um quarto?",
-    "Que detalhe ajuda a especificar duas necessidades?",
-    "Como você pode perguntar por uma refeição em uma frase curta?"
+    "Para qual dia pretende reservar?",
+    "Quantas camas e quais móveis são necessários?",
+    "Qual refeição você espera encontrar?"
   ],
   "vocabulary": [
     "room · quarto",
@@ -23,14 +23,15 @@
     "Perguntar por uma refeição"
   ],
   "starters": [
-    "Can …",
-    "I …"
+    "Can I book …",
+    "Does the room …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
   ],
   "model": {
     "version": 1,

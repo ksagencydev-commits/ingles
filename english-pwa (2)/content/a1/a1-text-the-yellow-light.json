@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-the-yellow-light",
+  "version": 1,
+  "level": "A1",
+  "name": "The Yellow Light",
+  "theme": "Ciência",
+  "size": "Muito curto",
+  "counts": [
+    11,
+    12
+  ],
+  "title": "The Yellow Light",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 11,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-the-yellow-light-opening",
+        "en": "Our plant needs light.",
+        "pt": "Nossa planta precisa de luz.",
+        "alternatives": [
+          "A nossa planta necessita de luz."
+        ],
+        "english": [
+          "Our plant requires light."
+        ],
+        "synonyms": [
+          [
+            "light",
+            "luz"
+          ]
+        ],
+        "required": [
+          "light"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Need recebe s com plant no singular."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-the-yellow-light-ending",
+        "en": "We put it under a yellow lamp.",
+        "pt": "Nós a colocamos sob uma lâmpada amarela.",
+        "alternatives": [
+          "Colocamos a planta embaixo de uma lâmpada amarela."
+        ],
+        "english": [
+          "We place it under a yellow lamp."
+        ],
+        "synonyms": [
+          [
+            "under",
+            "sob",
+            "embaixo de"
+          ]
+        ],
+        "required": [
+          "under"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "It retoma a planta."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "light · luz",
+    "under · sob · embaixo de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-yellow-light-question",
+      "version": 1,
+      "prompt": "O que a planta precisa receber?",
+      "value": "Luz.",
+      "variants": [],
+      "why": "Nossa planta precisa de luz. Nós a colocamos sob uma lâmpada amarela."
+    }
+  ]
+}

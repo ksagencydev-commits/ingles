@@ -120,6 +120,18 @@
       "id": "r-c9a5a3af9268409f",
       "en": "Are we lost?",
       "pt": "Estamos perdidos?"
+    },
+    {
+      "id": "r-9aff50872b69424d",
+      "version": 1,
+      "en": "Is she a visitor?",
+      "pt": "Ela é visitante?"
+    },
+    {
+      "id": "r-e755eaf931c241a0",
+      "version": 1,
+      "en": "Where is the main entrance?",
+      "pt": "Onde fica a entrada principal?"
     }
   ],
   "words": [
@@ -347,6 +359,50 @@
       "error": "Não confunda com last, último.",
       "tts": "lost",
       "pronunciation": "lóst"
+    },
+    {
+      "id": "r-9173b55feab246c3",
+      "version": 1,
+      "en": "visitor",
+      "pt": "visitante",
+      "ipa": "/ˈvɪzɪtər/",
+      "pronunciation": "ví-zi-ter",
+      "pos": "substantivo",
+      "collocation": "a visitor pass",
+      "usage": "Pessoa que vem visitar um local.",
+      "definition": "Pessoa que vem visitar um local.",
+      "error": "Visit é o verbo.",
+      "level": "A1",
+      "category": "Is This Your Bag?",
+      "tts": "visitor",
+      "example": "r-9aff50872b69424d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "visitor"
+      ]
+    },
+    {
+      "id": "r-83410b358cd54f23",
+      "version": 1,
+      "en": "entrance",
+      "pt": "entrada",
+      "ipa": "/ˈɛntrəns/",
+      "pronunciation": "én-trans",
+      "pos": "substantivo",
+      "collocation": "main entrance",
+      "usage": "Acesso usado para entrar.",
+      "definition": "Acesso usado para entrar.",
+      "error": "Exit indica a saída.",
+      "level": "A1",
+      "category": "Is This Your Bag?",
+      "tts": "entrance",
+      "example": "r-e755eaf931c241a0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "entrance"
+      ]
     }
   ],
   "cards": [
@@ -469,6 +525,30 @@
       "back": "perdido",
       "category": "Is This Your Bag?",
       "why": "Sem saber o caminho ou sem localização conhecida."
+    },
+    {
+      "id": "r-30529faadc9340da",
+      "version": 1,
+      "lesson": "a1-u02-questions",
+      "word": "r-9173b55feab246c3",
+      "example": "r-9aff50872b69424d",
+      "front": "visitor",
+      "back": "visitante",
+      "category": "Is This Your Bag?",
+      "level": "A1",
+      "why": "Pessoa que vem visitar um local."
+    },
+    {
+      "id": "r-c4cc03a4b67e483b",
+      "version": 1,
+      "lesson": "a1-u02-questions",
+      "word": "r-83410b358cd54f23",
+      "example": "r-e755eaf931c241a0",
+      "front": "entrance",
+      "back": "entrada",
+      "category": "Is This Your Bag?",
+      "level": "A1",
+      "why": "Acesso usado para entrar."
     }
   ],
   "exercises": [

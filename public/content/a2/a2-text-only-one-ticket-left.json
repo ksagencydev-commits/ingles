@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-only-one-ticket-left",
+  "version": 1,
+  "level": "A2",
+  "name": "Only One Ticket Left",
+  "theme": "Drama",
+  "size": "Muito curto",
+  "counts": [
+    29,
+    27
+  ],
+  "title": "Only One Ticket Left",
+  "genre": "Cena",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 29,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-only-one-ticket-left-e3f57f90",
+        "version": 1,
+        "en": "There was only one ticket left for the concert. My mother wanted to go more than I did.",
+        "pt": "Só restava um ingresso para o concerto. Minha mãe queria ir mais do que eu.",
+        "alternatives": [
+          "Apenas restava um ingresso para o concerto. Minha mãe queria ir mais do que eu."
+        ],
+        "english": [
+          "There was just one ticket left for the concert. My mother wanted to go more than I did."
+        ],
+        "synonyms": [
+          [
+            "left",
+            "restante"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 50,
+        "why": "Did evita repetir wanted to go no fim da comparação."
+      },
+      {
+        "id": "a2-text-only-one-ticket-left-56e6fbfa",
+        "version": 1,
+        "en": "I gave her the ticket and waited outside with a book.",
+        "pt": "Dei o ingresso a ela e esperei lá fora com um livro.",
+        "alternatives": [
+          "Entreguei o ingresso para ela e esperei lá fora com um livro."
+        ],
+        "english": [
+          "I gave her the ticket and waited outdoors with a book."
+        ],
+        "synonyms": [
+          [
+            "gave",
+            "dei"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Gave é o passado de give."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "left · restante",
+    "gave · dei"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-only-one-ticket-left-question",
+      "version": 1,
+      "prompt": "Quem vai ao concerto?",
+      "value": "A mãe de quem narra.",
+      "variants": [],
+      "why": "A pessoa entrega a última entrada à mãe."
+    }
+  ]
+}

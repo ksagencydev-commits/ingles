@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-old-photos-online",
+  "version": 1,
+  "level": "A2",
+  "name": "Old Photos Online",
+  "theme": "Cultura",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "Old Photos Online",
+  "genre": "Carta",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-old-photos-online-e1e7ec92",
+        "version": 1,
+        "en": "I found a photo of us at the school fair. We were both wearing green hats.",
+        "pt": "Encontrei uma foto nossa na feira da escola. Nós dois estávamos usando chapéus verdes.",
+        "alternatives": [
+          "Achei uma foto nossa na feira da escola. Nós dois estávamos usando chapéus verdes."
+        ],
+        "english": [
+          "I found a picture of us at the school fair. We were both wearing green hats."
+        ],
+        "synonyms": [
+          [
+            "both",
+            "ambos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Were wearing descreve a roupa no momento da foto."
+      },
+      {
+        "id": "a2-text-old-photos-online-4884850b",
+        "version": 1,
+        "en": "Would you mind if I shared it with our old classmates?",
+        "pt": "Você se importaria se eu a compartilhasse com nossos antigos colegas de turma?",
+        "alternatives": [
+          "Você se importaria se eu a compartilhasse com nossos colegas da época da escola?"
+        ],
+        "english": [
+          "Would you mind if I shared it with our former classmates?"
+        ],
+        "synonyms": [
+          [
+            "would you mind",
+            "você se importaria"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "A pergunta com would you mind permite que a outra pessoa recuse."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "both · ambos",
+    "would you mind · você se importaria"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-old-photos-online-question",
+      "version": 1,
+      "prompt": "O que a pessoa pede antes da publicação?",
+      "value": "Permissão.",
+      "variants": [],
+      "why": "Ela quer ouvir a resposta do amigo antes de compartilhar."
+    }
+  ]
+}

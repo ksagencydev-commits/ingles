@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-roupas",
+  "title": "Descrição · Roupas",
+  "level": "A1",
+  "version": 1,
+  "en": "I'm wearing a white shirt and black jeans today.",
+  "pt": "Hoje estou usando uma camisa branca e jeans pretos.",
+  "prompt": "Descreva duas peças que está usando ou imagine um conjunto.",
+  "seconds": 20,
+  "vocabulary": [
+    "wearing = usando",
+    "shirt = camisa"
+  ],
+  "criteria": [
+    "Usei I'm wearing?",
+    "Coloquei as cores antes das peças?"
+  ]
+}

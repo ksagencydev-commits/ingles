@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-a-light-in-the-tent",
+  "version": 1,
+  "level": "A1",
+  "name": "A Light in the Tent",
+  "theme": "Suspense",
+  "size": "Médio",
+  "counts": [
+    48,
+    46
+  ],
+  "title": "A Light in the Tent",
+  "genre": "Cena",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 48,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-light-in-the-tent-295786bf",
+        "version": 1,
+        "en": "It is dark in the forest. My friend is asleep, but I hear a noise outside our tent.",
+        "pt": "Está escuro na floresta. Meu amigo está dormindo, mas ouço um barulho fora da nossa barraca.",
+        "alternatives": [
+          "Está escuro na floresta. Meu amigo está dormindo, mas ouço um ruído fora da nossa barraca."
+        ],
+        "english": [
+          "It's dark in the forest. My friend is asleep, but I hear a noise outside our tent."
+        ],
+        "synonyms": [
+          [
+            "tent",
+            "barraca"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Outside situa o ruído fora do espaço onde estão."
+      },
+      {
+        "id": "a1-text-a-light-in-the-tent-3288aa11",
+        "version": 1,
+        "en": "A little green light moves across the wall. I hold my breath and wait.",
+        "pt": "Uma luzinha verde atravessa a parede da barraca. Prendo a respiração e espero.",
+        "alternatives": [
+          "Uma pequena luz verde atravessa a parede da barraca. Prendo a respiração e espero."
+        ],
+        "english": [
+          "A small green light moves across the wall. I hold my breath and wait."
+        ],
+        "synonyms": [
+          [
+            "hold my breath",
+            "prendo a respiração"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Hold my breath indica uma pausa na respiração."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-light-in-the-tent-db23f17c",
+        "version": 1,
+        "en": "My friend turns over. The light comes from his watch every time he moves his hand.",
+        "pt": "Meu amigo se vira. A luz vem do relógio dele toda vez que ele mexe a mão.",
+        "alternatives": [
+          "Meu amigo se vira. A luz vem do relógio dele sempre que ele mexe a mão."
+        ],
+        "english": [
+          "My friend turns over. The light comes from his watch whenever he moves his hand."
+        ],
+        "synonyms": [
+          [
+            "watch",
+            "relógio de pulso"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "His indica a quem pertence o relógio."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "tent · barraca",
+    "hold my breath · prendo a respiração",
+    "watch · relógio de pulso"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-light-in-the-tent-question",
+      "version": 1,
+      "prompt": "De onde vem a luz?",
+      "value": "Do relógio do amigo.",
+      "variants": [],
+      "why": "O relógio acende quando o amigo move a mão."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-a-short-message",
+  "version": 1,
+  "level": "A1",
+  "name": "A Short Message",
+  "theme": "Tecnologia",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    12
+  ],
+  "title": "A Short Message",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-short-message-opening",
+        "en": "My phone is new.",
+        "pt": "Meu celular é novo.",
+        "alternatives": [
+          "O meu telefone é novo."
+        ],
+        "english": [
+          "My phone's new."
+        ],
+        "synonyms": [
+          [
+            "phone",
+            "celular",
+            "telefone"
+          ]
+        ],
+        "required": [
+          "phone"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "My indica posse sem artigo."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-short-message-ending",
+        "en": "I send a text to Mom.",
+        "pt": "Mando uma mensagem de texto para minha mãe.",
+        "alternatives": [
+          "Envio uma mensagem para a mamãe."
+        ],
+        "english": [
+          "I send Mom a text."
+        ],
+        "synonyms": [
+          [
+            "text",
+            "mensagem"
+          ]
+        ],
+        "required": [
+          "text"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "O destinatário pode aparecer antes do objeto sem to."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "phone · celular · telefone",
+    "text · mensagem"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-short-message-question",
+      "version": 1,
+      "prompt": "Qual meio de comunicação é usado?",
+      "value": "Uma mensagem de texto.",
+      "variants": [],
+      "why": "Meu celular é novo. Mando uma mensagem de texto para minha mãe."
+    }
+  ]
+}

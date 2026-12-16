@@ -1,0 +1,110 @@
+{
+  "id": "a1-text-the-wrong-suitcase",
+  "version": 1,
+  "level": "A1",
+  "name": "The Wrong Suitcase",
+  "theme": "Viagem",
+  "size": "Médio",
+  "counts": [
+    48,
+    49
+  ],
+  "title": "The Wrong Suitcase",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 48,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-wrong-suitcase-30edba8d",
+        "version": 1,
+        "en": "At the hotel I open my suitcase. There are three white shirts inside. I never wear white shirts.",
+        "pt": "No hotel abro minha mala. Há três camisas brancas dentro dela. Nunca uso camisas brancas.",
+        "alternatives": [
+          "No hotel abro minha mala. Tem três camisas brancas dentro dela. Nunca uso camisas brancas."
+        ],
+        "english": [
+          "At the hotel I open my suitcase. Inside there are three white shirts. I never wear white shirts."
+        ],
+        "synonyms": [
+          [
+            "suitcase",
+            "mala"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "three"
+        ],
+        "weight": 33,
+        "why": "Never já indica que a ação não acontece."
+      },
+      {
+        "id": "a1-text-the-wrong-suitcase-062864cc",
+        "version": 1,
+        "en": "I call the front desk. A man downstairs has a black suitcase with a yellow ribbon.",
+        "pt": "Ligo para a recepção. Um homem no andar de baixo tem uma mala preta com uma fita amarela.",
+        "alternatives": [
+          "Telefono para a recepção. Um homem no andar de baixo tem uma mala preta com uma fita amarela."
+        ],
+        "english": [
+          "I call the reception desk. A man downstairs has a black suitcase with a yellow ribbon."
+        ],
+        "synonyms": [
+          [
+            "ribbon",
+            "fita"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "With acrescenta uma característica da mala."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-wrong-suitcase-dedf202c",
+        "version": 1,
+        "en": "That ribbon is mine! We meet in the lobby and exchange bags before dinner.",
+        "pt": "Aquela fita é minha! Nós nos encontramos no saguão e trocamos as malas antes do jantar.",
+        "alternatives": [
+          "Essa fita é minha! Nós nos encontramos no saguão e trocamos as malas antes do jantar."
+        ],
+        "english": [
+          "That ribbon is mine! We meet in the lobby and swap bags before dinner."
+        ],
+        "synonyms": [
+          [
+            "exchange",
+            "trocar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Mine funciona sem repetir ribbon."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "suitcase · mala",
+    "ribbon · fita",
+    "exchange · trocar"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-wrong-suitcase-question",
+      "version": 1,
+      "prompt": "Como a viajante reconhece a mala certa?",
+      "value": "Pela fita amarela.",
+      "variants": [],
+      "why": "As malas têm a mesma cor, mas a fita é diferente."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-a-fair-choice",
+  "version": 1,
+  "level": "A2",
+  "name": "A Fair Choice",
+  "theme": "Sociedade",
+  "size": "Muito curto",
+  "counts": [
+    26,
+    30
+  ],
+  "title": "A Fair Choice",
+  "genre": "Opinião",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-fair-choice-266aa31c",
+        "version": 1,
+        "en": "The dancers and the singers both need the big hall. Neither group can practice outside in winter.",
+        "pt": "Os dançarinos e os cantores precisam do salão grande. Nenhum dos dois grupos pode ensaiar ao ar livre no inverno.",
+        "alternatives": [
+          "Os dançarinos e os cantores precisam do salão grande. Nenhum dos dois grupos pode ensaiar do lado de fora no inverno."
+        ],
+        "english": [
+          "The dancers and the singers both need the large hall. Neither group can practice outside in winter."
+        ],
+        "synonyms": [
+          [
+            "neither",
+            "nenhum dos dois"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Neither exclui os dois grupos."
+      },
+      {
+        "id": "a2-text-a-fair-choice-a307d7ac",
+        "version": 1,
+        "en": "Why don't they use the hall on different days?",
+        "pt": "Por que eles não usam o salão em dias diferentes?",
+        "alternatives": [
+          "Por que não usam o salão em dias diferentes?"
+        ],
+        "english": [
+          "Why do not they use the hall on different days?"
+        ],
+        "synonyms": [
+          [
+            "different days",
+            "dias diferentes"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "Why don't they pode introduzir uma sugestão."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "neither · nenhum dos dois",
+    "different days · dias diferentes"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-fair-choice-question",
+      "version": 1,
+      "prompt": "Que solução o autor propõe?",
+      "value": "Alternar os dias de uso.",
+      "variants": [],
+      "why": "Os dois grupos querem o mesmo espaço."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-apresentacao-trabalho",
+  "title": "Apresentação · Trabalho",
+  "level": "A1",
+  "version": 1,
+  "en": "I'm a nurse. I work at a hospital near the park.",
+  "pt": "Sou enfermeiro. Trabalho em um hospital perto do parque.",
+  "prompt": "Escolha uma profissão e explique onde trabalha.",
+  "seconds": 20,
+  "vocabulary": [
+    "nurse = profissional de enfermagem",
+    "near = perto de"
+  ],
+  "criteria": [
+    "Incluí o artigo antes da profissão?",
+    "Localizei o trabalho?"
+  ]
+}

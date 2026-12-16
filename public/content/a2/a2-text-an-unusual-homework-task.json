@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-an-unusual-homework-task",
+  "version": 1,
+  "level": "A2",
+  "name": "An Unusual Homework Task",
+  "theme": "Escola",
+  "size": "Muito curto",
+  "counts": [
+    24,
+    31
+  ],
+  "title": "An Unusual Homework Task",
+  "genre": "Enunciado",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 24,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-an-unusual-homework-task-f735cd53",
+        "version": 1,
+        "en": "Ask an older relative about their first day at school. Listen carefully and take notes.",
+        "pt": "Pergunte a um parente mais velho sobre o primeiro dia dele na escola. Escute com atenção e faça anotações.",
+        "alternatives": [
+          "Pergunte a um parente mais velho sobre o primeiro dia dele na escola. Ouça atentamente e faça anotações."
+        ],
+        "english": [
+          "Ask an older family member about their first day at school. Listen carefully and take notes."
+        ],
+        "synonyms": [
+          [
+            "take notes",
+            "fazer anotações"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Their pode retomar uma única pessoa cujo gênero não foi informado."
+      },
+      {
+        "id": "a2-text-an-unusual-homework-task-44e6d48a",
+        "version": 1,
+        "en": "Then list three differences between their experience and yours.",
+        "pt": "Depois liste três diferenças entre a experiência dessa pessoa e a sua.",
+        "alternatives": [
+          "Em seguida liste três diferenças entre a experiência dessa pessoa e a sua."
+        ],
+        "english": [
+          "Next list three differences between their experience and yours."
+        ],
+        "synonyms": [
+          [
+            "yours",
+            "a sua"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "three"
+        ],
+        "weight": 50,
+        "why": "Yours substitui your experience."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "take notes · fazer anotações",
+    "yours · a sua"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-an-unusual-homework-task-question",
+      "version": 1,
+      "prompt": "O que deve ser entregue?",
+      "value": "Uma lista de diferenças.",
+      "variants": [],
+      "why": "A entrevista serve para comparar experiências escolares."
+    }
+  ]
+}

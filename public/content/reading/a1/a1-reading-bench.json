@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-bench-detail",
     "version": 1,
-    "value": "Uvas, que a menina oferece.",
-    "why": "Uvas, que a menina oferece.",
+    "value": "Uvas, que a menina oferece",
+    "why": "A bag of grapes identifica o conteúdo do saco.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-bench-infer",
       "version": 1,
-      "value": "Senta perto da criança sozinha e divide o lanche.",
-      "why": "Senta perto da criança sozinha e divide o lanche.",
+      "value": "Senta perto da criança sozinha e divide o lanche",
+      "why": "O contraste entre alone e next to me mostra como a menina quebra o isolamento.",
       "variants": []
     }
   }

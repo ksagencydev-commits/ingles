@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-a-new-skin",
+  "version": 1,
+  "level": "A2",
+  "name": "A New Skin",
+  "theme": "Fantasia",
+  "size": "Muito curto",
+  "counts": [
+    29,
+    24
+  ],
+  "title": "A New Skin",
+  "genre": "Fábula",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 29,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-new-skin-1d2e6124",
+        "version": 1,
+        "en": "Our little dragon turns red whenever he eats a strawberry. Yesterday he tried a banana for the first time.",
+        "pt": "Nosso dragãozinho fica vermelho sempre que come um morango. Ontem experimentou uma banana pela primeira vez.",
+        "alternatives": [
+          "Nosso pequeno dragão fica vermelho sempre que come um morango. Ontem experimentou uma banana pela primeira vez."
+        ],
+        "english": [
+          "Our little dragon turns red every time he eats a strawberry. Yesterday he tried a banana for the first time."
+        ],
+        "synonyms": [
+          [
+            "turns red",
+            "fica vermelho"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Turn seguido de cor indica transformação."
+      },
+      {
+        "id": "a2-text-a-new-skin-eb6f85f3",
+        "version": 1,
+        "en": "Now he is yellow from his nose to his tail.",
+        "pt": "Agora ele está amarelo do nariz à cauda.",
+        "alternatives": [
+          "Agora ele está amarelo do nariz à rabo."
+        ],
+        "english": [
+          "Now he's yellow from his nose to his tail."
+        ],
+        "synonyms": [
+          [
+            "tail",
+            "cauda"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "From e to indicam os extremos do corpo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "turns red · fica vermelho",
+    "tail · cauda"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-new-skin-question",
+      "version": 1,
+      "prompt": "O que permite ao dragão mudar de cor?",
+      "value": "Comer uma fruta.",
+      "variants": [],
+      "why": "A cor da pele muda conforme a fruta escolhida."
+    }
+  ]
+}

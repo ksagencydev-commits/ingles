@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-bag",
+  "title": "The Cloth Bag",
+  "level": "A1",
+  "version": 1,
+  "genre": "Meio ambiente",
+  "synopsis": "Uma pequena mudança na feira.",
+  "en": "At the market, I buy bread and fruit. The seller offers a plastic bag. I open my backpack and take out a cloth bag. I use it every week.",
+  "pt": "Na feira, compro pão e frutas. O vendedor oferece uma sacola de plástico. Abro a mochila e tiro uma sacola de pano. Eu a uso toda semana.",
+  "minutes": 1,
+  "vocabulary": [
+    "cloth=pano",
+    "seller=vendedor"
+  ],
+  "question": "Qual sacola a pessoa leva de casa?",
+  "answer": {
+    "id": "a1-reading-bag-detail",
+    "version": 1,
+    "value": "A de pano",
+    "why": "Ela sai da mochila.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Qual vantagem essa sacola oferece?",
+    "answer": {
+      "id": "a1-reading-bag-infer",
+      "version": 1,
+      "value": "Pode ser usada várias vezes, evitando novas sacolas plásticas",
+      "why": "Every week indica que a mesma sacola serve para várias idas à feira.",
+      "variants": []
+    }
+  }
+}

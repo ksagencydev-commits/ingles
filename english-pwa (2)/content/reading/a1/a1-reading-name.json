@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-name",
+  "title": "The Name Tag",
+  "level": "A1",
+  "version": 1,
+  "genre": "Trabalho",
+  "synopsis": "Um detalhe facilita o primeiro dia.",
+  "en": "It is my first day at the zoo. My name tag says “Nina”. A boy points at my shirt. “Hello, Nina! Where are the lions?” I show him the map.",
+  "pt": "É meu primeiro dia no zoológico. Meu crachá diz “Nina”. Um menino aponta para minha camisa. “Olá, Nina! Onde estão os leões?” Mostro o mapa a ele.",
+  "minutes": 1,
+  "vocabulary": [
+    "name tag=crachá",
+    "lions=leões"
+  ],
+  "question": "O que o menino procura?",
+  "answer": {
+    "id": "a1-reading-name-detail",
+    "version": 1,
+    "value": "Os leões",
+    "why": "Ele pergunta onde estão.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como ele sabe o nome de Nina?",
+    "answer": {
+      "id": "a1-reading-name-infer",
+      "version": 1,
+      "value": "Ele aponta para a camisa onde está o crachá",
+      "why": "O menino chama Nina pelo nome logo após apontar para a camisa. A primeira frase informa que é o primeiro dia dela.",
+      "variants": []
+    }
+  }
+}

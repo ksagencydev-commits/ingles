@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-lost",
+  "title": "A bolsa sumiu",
+  "level": "A1",
+  "version": 1,
+  "context": "Um funcionário procura sua mochila.",
+  "objective": "Dê uma pista sobre ela.",
+  "nodes": [
+    {
+      "id": "a1-conversation-lost-start",
+      "version": 1,
+      "speaker": "Ian",
+      "en": "Can you describe your bag?",
+      "pt": "Pode descrever sua bolsa?",
+      "next": [
+        "a1-conversation-lost-a",
+        "a1-conversation-lost-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-lost-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "It's red with white stars.",
+      "pt": "É vermelha com estrelas brancas.",
+      "next": [
+        "a1-conversation-lost-aend"
+      ],
+      "why": "With introduz detalhes."
+    },
+    {
+      "id": "a1-conversation-lost-aend",
+      "version": 1,
+      "speaker": "Ian",
+      "en": "Is this the one?",
+      "pt": "É esta aqui?",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-lost-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "My name is on it.",
+      "pt": "Meu nome está nela.",
+      "next": [
+        "a1-conversation-lost-bend"
+      ],
+      "why": "On indica uma inscrição na superfície."
+    },
+    {
+      "id": "a1-conversation-lost-bend",
+      "version": 1,
+      "speaker": "Ian",
+      "en": "How do you spell your name?",
+      "pt": "Como se soletra seu nome?",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "bag=bolsa",
+    "stars=estrelas"
+  ],
+  "expressions": [
+    "Is this the one?=É esta aqui?",
+    "How do you spell your name?=Como se soletra seu nome?"
+  ],
+  "characters": [
+    "Ian",
+    "Você"
+  ]
+}

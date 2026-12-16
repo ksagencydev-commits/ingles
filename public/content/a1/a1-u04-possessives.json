@@ -121,6 +121,18 @@
       "id": "r-936455986df24a41",
       "en": "Our little sister is eight.",
       "pt": "Nossa irmãzinha tem oito anos."
+    },
+    {
+      "id": "r-cba24e819ec34c45",
+      "version": 1,
+      "en": "Her stepfather is a dentist.",
+      "pt": "O padrasto dela é dentista."
+    },
+    {
+      "id": "r-a633da6ac8a746ee",
+      "version": 1,
+      "en": "My brothers are twins.",
+      "pt": "Meus irmãos são gêmeos."
     }
   ],
   "words": [
@@ -343,6 +355,50 @@
       "usage": "Irmã em uma família.",
       "error": "Sister não indica idade por si só.",
       "tts": "sister"
+    },
+    {
+      "id": "r-4ec7cd783333499c",
+      "version": 1,
+      "en": "stepfather",
+      "pt": "padrasto",
+      "ipa": "/ˈstɛpfɑðər/",
+      "pronunciation": "stép-fá-dher",
+      "pos": "substantivo",
+      "collocation": "her stepfather",
+      "usage": "Companheiro de um dos pais que ocupa papel de pai na família.",
+      "definition": "Companheiro de um dos pais que ocupa papel de pai na família.",
+      "error": "Não confunda com sogro, father-in-law.",
+      "level": "A1",
+      "category": "Meet My Family",
+      "tts": "stepfather",
+      "example": "r-cba24e819ec34c45",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stepfather"
+      ]
+    },
+    {
+      "id": "r-56fb67bfd43640b3",
+      "version": 1,
+      "en": "twin",
+      "pt": "gêmeo",
+      "ipa": "/twɪn/",
+      "pronunciation": "tuín",
+      "pos": "substantivo",
+      "collocation": "twin sister",
+      "usage": "Pessoa nascida da mesma gestação que outra.",
+      "definition": "Pessoa nascida da mesma gestação que outra.",
+      "error": "O plural é twins.",
+      "level": "A1",
+      "category": "Meet My Family",
+      "tts": "twin",
+      "example": "r-a633da6ac8a746ee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "twin"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +521,30 @@
       "back": "irmã",
       "category": "Meet My Family",
       "why": "Irmã em uma família."
+    },
+    {
+      "id": "r-b2bc92d93de24162",
+      "version": 1,
+      "lesson": "a1-u04-possessives",
+      "word": "r-4ec7cd783333499c",
+      "example": "r-cba24e819ec34c45",
+      "front": "stepfather",
+      "back": "padrasto",
+      "category": "Meet My Family",
+      "level": "A1",
+      "why": "Companheiro de um dos pais que ocupa papel de pai na família."
+    },
+    {
+      "id": "r-4381d1a81cca4b6d",
+      "version": 1,
+      "lesson": "a1-u04-possessives",
+      "word": "r-56fb67bfd43640b3",
+      "example": "r-a633da6ac8a746ee",
+      "front": "twin",
+      "back": "gêmeo",
+      "category": "Meet My Family",
+      "level": "A1",
+      "why": "Pessoa nascida da mesma gestação que outra."
     }
   ],
   "exercises": [

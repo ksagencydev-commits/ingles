@@ -1,0 +1,135 @@
+{
+  "id": "a1-text-a-bridge-of-stones",
+  "version": 1,
+  "level": "A1",
+  "name": "A Bridge of Stones",
+  "theme": "Aventura",
+  "size": "Longo",
+  "counts": [
+    87,
+    83
+  ],
+  "title": "A Bridge of Stones",
+  "genre": "Narrativa",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 87,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-bridge-of-stones-3bb8c7e8",
+        "version": 1,
+        "en": "Our school is near a forest. Today we walk to a lake with our teacher. We have a map, water and sandwiches.",
+        "pt": "Nossa escola fica perto de uma floresta. Hoje caminhamos até um lago com nossa professora. Temos um mapa, água e sanduíches.",
+        "alternatives": [
+          "Nossa escola fica perto de uma floresta. Hoje vamos a pé até um lago com nossa professora. Temos um mapa, água e sanduíches."
+        ],
+        "english": [
+          "Our school is close to a forest. Today we walk to a lake with our teacher. We have a map, water and sandwiches."
+        ],
+        "synonyms": [
+          [
+            "lake",
+            "lago"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "With indica a companhia da professora."
+      },
+      {
+        "id": "a1-text-a-bridge-of-stones-72a7f8d2",
+        "version": 1,
+        "en": "After an hour we come to a small river. There is no bridge. On the other side we can see the lake.",
+        "pt": "Depois de uma hora chegamos a um pequeno rio. Não há ponte. Do outro lado conseguimos ver o lago.",
+        "alternatives": [
+          "Depois de uma hora chegamos a um rio pequeno. Não há ponte. Do outro lado conseguimos ver o lago."
+        ],
+        "english": [
+          "After an hour we come to a little river. There is no bridge. On the other side we can see the lake."
+        ],
+        "synonyms": [
+          [
+            "bridge",
+            "ponte"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 25,
+        "why": "An acompanha hour porque o h é mudo."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-bridge-of-stones-1cb40286",
+        "version": 1,
+        "en": "Our teacher finds a line of big flat stones in the water. We cross the river on the stones, one by one.",
+        "pt": "Nossa professora encontra uma fileira de pedras grandes e planas na água. Atravessamos o rio pelas pedras, um de cada vez.",
+        "alternatives": [
+          "Nossa professora encontra uma fileira de pedras grandes e planas na água. Atravessamos o rio pelas pedras, um por vez."
+        ],
+        "english": [
+          "Our teacher finds a line of large flat stones in the water. We cross the river on the stones, one by one."
+        ],
+        "synonyms": [
+          [
+            "stones",
+            "pedras"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one",
+          "one"
+        ],
+        "weight": 25,
+        "why": "One by one descreve a passagem de uma pessoa por vez."
+      },
+      {
+        "id": "a1-text-a-bridge-of-stones-8fbfaa6f",
+        "version": 1,
+        "en": "My friends put a red ribbon on a tree near the stones. Now we can find our way back after lunch.",
+        "pt": "Meus amigos colocam uma fita vermelha em uma árvore perto das pedras. Agora podemos encontrar o caminho de volta depois do almoço.",
+        "alternatives": [
+          "Meus amigos põem uma fita vermelha em uma árvore perto das pedras. Agora podemos encontrar o caminho de volta depois do almoço."
+        ],
+        "english": [
+          "My friends put a red ribbon on a tree close to the stones. Now we can find our way back after lunch."
+        ],
+        "synonyms": [
+          [
+            "ribbon",
+            "fita"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Way back indica o caminho de retorno."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "lake · lago",
+    "bridge · ponte",
+    "stones · pedras",
+    "ribbon · fita"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-bridge-of-stones-question",
+      "version": 1,
+      "prompt": "Por que os amigos deixam uma fita na árvore?",
+      "value": "Para encontrar a passagem na volta.",
+      "variants": [],
+      "why": "A fita marca o ponto perto das pedras."
+    }
+  ]
+}

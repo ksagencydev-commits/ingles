@@ -1,0 +1,138 @@
+{
+  "id": "a1-text-two-pots-by-the-window",
+  "version": 1,
+  "level": "A1",
+  "name": "Two Pots by the Window",
+  "theme": "Ciência",
+  "size": "Longo",
+  "counts": [
+    99,
+    92
+  ],
+  "title": "Two Pots by the Window",
+  "genre": "Diário de observação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 99,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-two-pots-by-the-window-81ac18f7",
+        "version": 1,
+        "en": "On Monday my brother and I put two little plants on a table by the window. One plant is in a blue pot. The other is in a white pot.",
+        "pt": "Na segunda-feira, meu irmão e eu colocamos duas plantinhas numa mesa perto da janela. Uma planta está num vaso azul. A outra está num vaso branco.",
+        "alternatives": [
+          "Na segunda-feira, meu irmão e eu colocamos duas plantas pequenas numa mesa perto da janela. Uma planta está num vaso azul. A outra está num vaso branco."
+        ],
+        "english": [
+          "On Monday my brother and I put two small plants on a table by the window. One plant is in a blue pot. The other is in a white pot."
+        ],
+        "synonyms": [
+          [
+            "pot",
+            "vaso"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two",
+          "one"
+        ],
+        "weight": 25,
+        "why": "The other identifica a segunda planta de um par."
+      },
+      {
+        "id": "a1-text-two-pots-by-the-window-552e6c98",
+        "version": 1,
+        "en": "We give each plant a little water every morning. We look at the leaves and draw a picture in a green notebook.",
+        "pt": "Damos um pouco de água a cada planta toda manhã. Observamos as folhas e fazemos um desenho num caderno verde.",
+        "alternatives": [
+          "Damos um pouco de água a cada planta todas as manhãs. Observamos as folhas e fazemos um desenho num caderno verde."
+        ],
+        "english": [
+          "We give each plant a little water each morning. We look at the leaves and draw a picture in a green notebook."
+        ],
+        "synonyms": [
+          [
+            "leaves",
+            "folhas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Each plant significa cada planta e recebe um nome singular."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-two-pots-by-the-window-a2cec870",
+        "version": 1,
+        "en": "On Saturday I get a ruler. The plant in the blue pot is ten centimeters tall. The plant in the white pot is eight centimeters tall.",
+        "pt": "No sábado pego uma régua. A planta do vaso azul tem dez centímetros de altura. A planta do vaso branco tem oito centímetros de altura.",
+        "alternatives": [
+          "No sábado eu pego uma régua. A planta do vaso azul tem dez centímetros de altura. A planta do vaso branco tem oito centímetros de altura."
+        ],
+        "english": [
+          "On Saturday I get a ruler. The plant in the blue pot is ten centimetres tall. The plant in the white pot is eight centimeters tall."
+        ],
+        "synonyms": [
+          [
+            "tall",
+            "de altura"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "ten",
+          "eight"
+        ],
+        "weight": 25,
+        "why": "Em inglês a unidade vem antes de tall para informar a altura."
+      },
+      {
+        "id": "a1-text-two-pots-by-the-window-8fcd68b3",
+        "version": 1,
+        "en": "My brother writes both numbers in the notebook. Next Saturday we can look at the plants again and check the numbers.",
+        "pt": "Meu irmão anota os dois números no caderno. No próximo sábado podemos observar as plantas de novo e conferir os números.",
+        "alternatives": [
+          "Meu irmão anota os dois números no caderno. No próximo sábado podemos observar as plantas novamente e conferir os números."
+        ],
+        "english": [
+          "My brother writes down both numbers in the notebook. Next Saturday we can look at the plants again and check the numbers."
+        ],
+        "synonyms": [
+          [
+            "both",
+            "os dois"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Next Saturday indica o sábado seguinte sem on."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "pot · vaso",
+    "leaves · folhas",
+    "tall · de altura",
+    "both · os dois"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-two-pots-by-the-window-question",
+      "version": 1,
+      "prompt": "O que as crianças comparam no sábado?",
+      "value": "A altura das duas plantas.",
+      "variants": [],
+      "why": "Usam uma régua e anotam duas medidas diferentes."
+    }
+  ]
+}

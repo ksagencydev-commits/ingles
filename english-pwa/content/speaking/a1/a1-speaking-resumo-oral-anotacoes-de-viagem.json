@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resumo-oral-anotacoes-de-viagem",
+  "title": "Resumo oral · Anotações de viagem",
+  "level": "A1",
+  "version": 1,
+  "en": "Mia is in Rome for two days. She visits a museum on Friday.",
+  "pt": "Mia está em Roma por dois dias. Ela visita um museu na sexta.",
+  "prompt": "Resuma as notas em duas frases em inglês. Mia, Roma, dois dias, museu na sexta.",
+  "seconds": 30,
+  "vocabulary": [
+    "days = dias",
+    "museum = museu"
+  ],
+  "criteria": [
+    "Incluí a duração?",
+    "Mantive o dia da visita?"
+  ]
+}

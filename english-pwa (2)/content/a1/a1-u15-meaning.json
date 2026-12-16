@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "id": "a1-u15-meaning",
+  "level": "A1",
+  "unit": "a1-u15",
+  "title": "Read the Message",
+  "pt": "Leitura, interpretação e tradução",
+  "objectives": [
+    "Identificar informações essenciais",
+    "Traduzir um recado sem perder uma alteração"
+  ],
+  "requires": [
+    "a1-u15-word-links"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-ec9ce212a7b1467a",
+      "title": "Para que serve",
+      "body": "Leia primeiro o recado inteiro e descubra a finalidade. Em The class is at ten, not at nine, o objetivo é corrigir a hora. Uma leitura que guarde só os números deixa a decisão em aberto. Sublinhe mentalmente not e anote o horário válido. Em The class is not at ten, a informação das dez foi negada e o horário correto ainda não apareceu."
+    },
+    {
+      "version": 1,
+      "id": "r-5e4ce7495b394b1c",
+      "title": "Como usar",
+      "body": "Procure nomes, horários, lugares e ações. Em Nina has the tickets. Meet her at the gate, her retoma Nina. O inglês usa o pronome depois de meet. Em português você pode dizer Encontre a Nina no portão para manter a clareza. Em Bring your card, o verbo inicial é um pedido ou ordem. Uma tradução natural seria Traga seu cartão, sem criar uma pessoa nova."
+    },
+    {
+      "version": 1,
+      "id": "r-52ba64d236fe45fb",
+      "title": "Compare e pratique",
+      "body": "Na revisão, compare o sentido em pequenos blocos. Em We are running late, não há necessariamente pessoas correndo. A expressão significa Estamos atrasados. Em We are running in the park, o lugar favorece a leitura literal. Quando houver dúvida, use a situação e procure uma tradução que permita ao leitor tomar a mesma decisão."
+    }
+  ],
+  "table": [
+    [
+      "Mudança",
+      "at ten, not nine"
+    ],
+    [
+      "Referência",
+      "Nina → her"
+    ],
+    [
+      "Instrução",
+      "Bring your card."
+    ],
+    [
+      "Expressão",
+      "We're running late."
+    ]
+  ],
+  "summary": "Descubra o que o texto pede, verifique quem faz cada ação e preserve negações e números.",
+  "mistakes": [
+    "Evite traduzir cada palavra de running late separadamente.",
+    "Não acrescente uma hora nova quando o texto apenas cancela a antiga."
+  ],
+  "expressions": [
+    "Please note",
+    "Meet me there.",
+    "See you soon."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-06f160b448c040a3",
+      "en": "Read the notice on the gate.",
+      "pt": "Leia o aviso no portão."
+    },
+    {
+      "version": 1,
+      "id": "r-b4a1a6b77d884238",
+      "en": "There is a change of plans.",
+      "pt": "Houve uma mudança de planos."
+    },
+    {
+      "version": 1,
+      "id": "r-c4467a021dad42cd",
+      "en": "Wait at the school gate.",
+      "pt": "Espere no portão da escola."
+    },
+    {
+      "version": 1,
+      "id": "r-1d71ace2c2814e23",
+      "en": "Show your student card.",
+      "pt": "Mostre sua carteirinha de estudante."
+    },
+    {
+      "version": 1,
+      "id": "r-af31d74861144b9f",
+      "en": "Come before class.",
+      "pt": "Venha antes da aula."
+    },
+    {
+      "version": 1,
+      "id": "r-1aafec999748408c",
+      "en": "We are here until Friday.",
+      "pt": "Estamos aqui até sexta-feira."
+    },
+    {
+      "version": 1,
+      "id": "r-4f5e99cf51244573",
+      "en": "The offer is for students only.",
+      "pt": "A oferta é somente para estudantes."
+    },
+    {
+      "version": 1,
+      "id": "r-649c99b0d647432b",
+      "en": "Both doors are closed.",
+      "pt": "As duas portas estão fechadas."
+    },
+    {
+      "version": 1,
+      "id": "r-29388f2ef09b4d06",
+      "en": "We need to cancel the trip.",
+      "pt": "Precisamos cancelar a viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-7dab78a8edb94ab4",
+      "en": "Please reply today.",
+      "pt": "Por favor, responda hoje."
+    },
+    {
+      "id": "r-e11d2accc3b2491d",
+      "version": 1,
+      "en": "Write it down, please.",
+      "pt": "Anote isso, por favor."
+    },
+    {
+      "id": "r-fc98f4626de04169",
+      "version": 1,
+      "en": "I tell the story in my own words.",
+      "pt": "Conto a história com minhas próprias palavras."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-8e18eb23b8a14e17",
+      "level": "A1",
+      "en": "notice",
+      "pt": "aviso",
+      "definition": "Mensagem curta com informação útil.",
+      "pronunciation": "nôu-tis",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "substantivo",
+      "category": "Read the Message",
+      "example": "r-06f160b448c040a3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notice"
+      ],
+      "collocation": "read a notice",
+      "usage": "Mensagem curta com informação útil.",
+      "error": "Neste contexto não é notícia de jornal.",
+      "tts": "notice"
+    },
+    {
+      "version": 1,
+      "id": "r-9a39d52f2d924fa7",
+      "level": "A1",
+      "en": "change",
+      "pt": "mudança",
+      "definition": "Alteração em algo combinado.",
+      "pronunciation": "tchêindj",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "substantivo",
+      "category": "Read the Message",
+      "example": "r-b4a1a6b77d884238",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "change"
+      ],
+      "collocation": "a change of plans",
+      "usage": "Alteração em algo combinado.",
+      "error": "Também pode significar troco em compras.",
+      "tts": "change"
+    },
+    {
+      "version": 1,
+      "id": "r-514327476fcf4a29",
+      "level": "A1",
+      "en": "gate",
+      "pt": "portão",
+      "definition": "Ponto de acesso a um lugar cercado.",
+      "pronunciation": "guêit",
+      "ipa": "/ɡeɪt/",
+      "pos": "substantivo",
+      "category": "Read the Message",
+      "example": "r-c4467a021dad42cd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gate"
+      ],
+      "collocation": "school gate",
+      "usage": "Ponto de acesso a um lugar cercado.",
+      "error": "Gate em aeroporto pode ser portão de embarque.",
+      "tts": "gate"
+    },
+    {
+      "version": 1,
+      "id": "r-2d4fa77216a847ba",
+      "level": "A1",
+      "en": "card",
+      "pt": "cartão",
+      "definition": "Documento pequeno ou cartão de identificação.",
+      "pronunciation": "cárd",
+      "ipa": "/kɑrd/",
+      "pos": "substantivo",
+      "category": "Read the Message",
+      "example": "r-1d71ace2c2814e23",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "card"
+      ],
+      "collocation": "student card",
+      "usage": "Documento pequeno ou cartão de identificação.",
+      "error": "Não confunda com car, carro.",
+      "tts": "card"
+    },
+    {
+      "version": 1,
+      "id": "r-fc06403a516b4202",
+      "level": "A1",
+      "en": "before",
+      "pt": "antes de",
+      "definition": "Momento anterior a outro.",
+      "pronunciation": "bi-fór",
+      "ipa": "/bɪˈfɔr/",
+      "pos": "preposição",
+      "category": "Read the Message",
+      "example": "r-af31d74861144b9f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "before"
+      ],
+      "collocation": "before class",
+      "usage": "Momento anterior a outro.",
+      "error": "Before não inclui o instante indicado em before ten.",
+      "tts": "before"
+    },
+    {
+      "version": 1,
+      "id": "r-a96a3f2fcb554bf1",
+      "level": "A1",
+      "en": "until",
+      "pt": "até",
+      "definition": "Limite de uma situação que continua.",
+      "pronunciation": "an-tíl",
+      "ipa": "/ənˈtɪl/",
+      "pos": "preposição",
+      "category": "Read the Message",
+      "example": "r-1aafec999748408c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "until"
+      ],
+      "collocation": "until Friday",
+      "usage": "Limite de uma situação que continua.",
+      "error": "Para destino físico use to.",
+      "tts": "until"
+    },
+    {
+      "version": 1,
+      "id": "r-d41fc00615b14923",
+      "level": "A1",
+      "en": "only",
+      "pt": "somente",
+      "definition": "Restringe alternativas.",
+      "pronunciation": "ôun-li",
+      "ipa": "/ˈoʊnli/",
+      "pos": "advérbio",
+      "category": "Read the Message",
+      "example": "r-4f5e99cf51244573",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "only"
+      ],
+      "collocation": "only today",
+      "usage": "Restringe alternativas.",
+      "error": "Observe qual informação é limitada.",
+      "tts": "only"
+    },
+    {
+      "version": 1,
+      "id": "r-f33446b191cd466a",
+      "level": "A1",
+      "en": "both",
+      "pt": "ambos",
+      "definition": "Inclui os dois itens mencionados.",
+      "pronunciation": "bôuth",
+      "ipa": "/boʊθ/",
+      "pos": "determinante",
+      "category": "Read the Message",
+      "example": "r-649c99b0d647432b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "both"
+      ],
+      "collocation": "both days",
+      "usage": "Inclui os dois itens mencionados.",
+      "error": "Use plural depois de both neste padrão.",
+      "tts": "both"
+    },
+    {
+      "version": 1,
+      "id": "r-0230617029694118",
+      "level": "A1",
+      "en": "cancel",
+      "pt": "cancelar",
+      "definition": "Desmarcar um evento.",
+      "pronunciation": "kén-sol",
+      "ipa": "/ˈkænsəl/",
+      "pos": "verbo",
+      "category": "Read the Message",
+      "example": "r-29388f2ef09b4d06",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cancel"
+      ],
+      "collocation": "cancel a meeting",
+      "usage": "Desmarcar um evento.",
+      "error": "Cancelar não indica automaticamente uma nova data.",
+      "tts": "cancel"
+    },
+    {
+      "version": 1,
+      "id": "r-c419067450534808",
+      "level": "A1",
+      "en": "reply",
+      "pt": "responder",
+      "definition": "Enviar uma resposta.",
+      "pronunciation": "ri-plái",
+      "ipa": "/rɪˈplaɪ/",
+      "pos": "verbo",
+      "category": "Read the Message",
+      "example": "r-7dab78a8edb94ab4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reply"
+      ],
+      "collocation": "reply to a message",
+      "usage": "Enviar uma resposta.",
+      "error": "Inclua to antes do recado respondido.",
+      "tts": "reply"
+    },
+    {
+      "id": "r-1d42fba4f07042ea",
+      "version": 1,
+      "en": "write down",
+      "pt": "anotar",
+      "ipa": "/raɪt daʊn/",
+      "pronunciation": "ráit dáun",
+      "pos": "expressão",
+      "collocation": "write down a name",
+      "usage": "Registrar algo por escrito.",
+      "definition": "Registrar algo por escrito.",
+      "error": "O w de write é mudo.",
+      "level": "A1",
+      "category": "Read the Message",
+      "tts": "write down",
+      "example": "r-e11d2accc3b2491d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "write down"
+      ]
+    },
+    {
+      "id": "r-db57a41b8cf54aa7",
+      "version": 1,
+      "en": "in my own words",
+      "pt": "com minhas próprias palavras",
+      "ipa": "/ɪn maɪ oʊn wɝdz/",
+      "pronunciation": "in mái ôun uârdz",
+      "pos": "expressão",
+      "collocation": "tell a story in my own words",
+      "usage": "Expressar uma ideia sem copiar.",
+      "definition": "Expressar uma ideia sem copiar.",
+      "error": "Use my com own para indicar autoria pessoal.",
+      "level": "A1",
+      "category": "Read the Message",
+      "tts": "in my own words",
+      "example": "r-fc98f4626de04169",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "in my own words"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-87e1f0492b9f4bc6",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-8e18eb23b8a14e17",
+      "example": "r-06f160b448c040a3",
+      "front": "notice",
+      "back": "aviso",
+      "category": "Read the Message",
+      "why": "Mensagem curta com informação útil."
+    },
+    {
+      "version": 1,
+      "id": "r-bb0bfe3c31124574",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-9a39d52f2d924fa7",
+      "example": "r-b4a1a6b77d884238",
+      "front": "change",
+      "back": "mudança",
+      "category": "Read the Message",
+      "why": "Alteração em algo combinado."
+    },
+    {
+      "version": 1,
+      "id": "r-94c10770933945c6",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-514327476fcf4a29",
+      "example": "r-c4467a021dad42cd",
+      "front": "gate",
+      "back": "portão",
+      "category": "Read the Message",
+      "why": "Ponto de acesso a um lugar cercado."
+    },
+    {
+      "version": 1,
+      "id": "r-8ffa50b936ee47bf",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-2d4fa77216a847ba",
+      "example": "r-1d71ace2c2814e23",
+      "front": "card",
+      "back": "cartão",
+      "category": "Read the Message",
+      "why": "Documento pequeno ou cartão de identificação."
+    },
+    {
+      "version": 1,
+      "id": "r-de26f2c0ee854bbf",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-fc06403a516b4202",
+      "example": "r-af31d74861144b9f",
+      "front": "before",
+      "back": "antes de",
+      "category": "Read the Message",
+      "why": "Momento anterior a outro."
+    },
+    {
+      "version": 1,
+      "id": "r-8efcfeea2bdc4217",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-a96a3f2fcb554bf1",
+      "example": "r-1aafec999748408c",
+      "front": "until",
+      "back": "até",
+      "category": "Read the Message",
+      "why": "Limite de uma situação que continua."
+    },
+    {
+      "version": 1,
+      "id": "r-b9a3320d9c0040e8",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-d41fc00615b14923",
+      "example": "r-4f5e99cf51244573",
+      "front": "only",
+      "back": "somente",
+      "category": "Read the Message",
+      "why": "Restringe alternativas."
+    },
+    {
+      "version": 1,
+      "id": "r-c008e459688f411e",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-f33446b191cd466a",
+      "example": "r-649c99b0d647432b",
+      "front": "both",
+      "back": "ambos",
+      "category": "Read the Message",
+      "why": "Inclui os dois itens mencionados."
+    },
+    {
+      "version": 1,
+      "id": "r-1150df3f211e4f30",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-0230617029694118",
+      "example": "r-29388f2ef09b4d06",
+      "front": "cancel",
+      "back": "cancelar",
+      "category": "Read the Message",
+      "why": "Desmarcar um evento."
+    },
+    {
+      "version": 1,
+      "id": "r-49e89e293b504254",
+      "level": "A1",
+      "lesson": "a1-u15-meaning",
+      "word": "r-c419067450534808",
+      "example": "r-7dab78a8edb94ab4",
+      "front": "reply",
+      "back": "responder",
+      "category": "Read the Message",
+      "why": "Enviar uma resposta."
+    },
+    {
+      "id": "r-3e82480fffeb4289",
+      "version": 1,
+      "lesson": "a1-u15-meaning",
+      "word": "r-1d42fba4f07042ea",
+      "example": "r-e11d2accc3b2491d",
+      "front": "write down",
+      "back": "anotar",
+      "category": "Read the Message",
+      "level": "A1",
+      "why": "Registrar algo por escrito."
+    },
+    {
+      "id": "r-ec8d06c6f60143d9",
+      "version": 1,
+      "lesson": "a1-u15-meaning",
+      "word": "r-db57a41b8cf54aa7",
+      "example": "r-fc98f4626de04169",
+      "front": "in my own words",
+      "back": "com minhas próprias palavras",
+      "category": "Read the Message",
+      "level": "A1",
+      "why": "Expressar uma ideia sem copiar."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f0a3761c5c2d4e68",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escolha",
+      "prompt": "Meet at six, not seven. Qual é a hora válida?",
+      "difficulty": 1,
+      "options": [
+        "Sete",
+        "Seis",
+        "Seis e meia"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fd0f48d4cc39488e",
+        "value": "Seis",
+        "variants": [],
+        "why": "Not exclui sete."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "meaning",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-deb93670a07c4675",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escolha",
+      "prompt": "Leo has the map. Ask him. A quem perguntar?",
+      "difficulty": 1,
+      "options": [
+        "Leo",
+        "Ao mapa",
+        "A quem escreveu"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6c17374a08a9446a",
+        "value": "Leo",
+        "variants": [],
+        "why": "Him retoma Leo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "meaning",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-825cd562be684028",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escolha",
+      "prompt": "Bring a pen. Qual é a finalidade?",
+      "difficulty": 1,
+      "options": [
+        "Relatar o passado",
+        "Informar preço",
+        "Pedir uma ação"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9b1e998339f643a9",
+        "value": "Pedir uma ação",
+        "variants": [],
+        "why": "O verbo no início é um imperativo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "meaning",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c1babf437de417e",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escolha",
+      "prompt": "Students only. Quem pode entrar?",
+      "difficulty": 1,
+      "options": [
+        "Todos",
+        "Apenas estudantes",
+        "Apenas professores"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0aef236cef444724",
+        "value": "Apenas estudantes",
+        "variants": [],
+        "why": "Only restringe o acesso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "meaning",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d5332ba942e3456e",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escolha",
+      "prompt": "We're running late for class. Qual é a ideia?",
+      "difficulty": 1,
+      "options": [
+        "Estamos atrasados",
+        "Estamos na aula",
+        "A aula acabou"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ddf707628f2e436b",
+        "value": "Estamos atrasados",
+        "variants": [],
+        "why": "A expressão indica atraso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "meaning",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-51f02c4311234238",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Lacuna",
+      "prompt": "Complete com antes de. Come ___ noon.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dbd2b9297bb140f8",
+        "value": "before",
+        "variants": [],
+        "why": "Before noon significa antes do meio-dia."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "meaning",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-348d108b0300449b",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Lacuna",
+      "prompt": "Use até. Stay here ___ six.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-54ff6422a6614178",
+        "value": "until",
+        "variants": [
+          "till"
+        ],
+        "why": "A espera se prolonga até as seis."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "meaning",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-177fd04f41144350",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Lacuna",
+      "prompt": "Use ambos. ___ gates are open.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f8941bbb32234b74",
+        "value": "Both",
+        "variants": [],
+        "why": "Both inclui dois portões."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "meaning",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bda72e42216a4daa",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Lacuna",
+      "prompt": "Use o pronome que retoma Ana. Find ___ at the gate.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-330d0afc754b403a",
+        "value": "her",
+        "variants": [],
+        "why": "Her é objeto de find."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "meaning",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19aad60851d943c4",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escrita",
+      "prompt": "Ordene o recado. today / reply / please",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-15b0cb4684084a8e",
+        "value": "Please reply today.",
+        "variants": [
+          "Reply today, please."
+        ],
+        "why": "Please torna a instrução cortês."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "meaning",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bfb08170909c4175",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escrita",
+      "prompt": "Corrija a hora segundo Class starts at four. Escreva a frase Class starts at five com a hora certa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-457ce09dfc584972",
+        "value": "Class starts at four.",
+        "variants": [],
+        "why": "A referência afirma four."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "meaning",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-262ef6e9bdb542d8",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Escrita",
+      "prompt": "Reescreva usando him no lugar do nome. Call Tom.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1a756b82630a4059",
+        "value": "Call him.",
+        "variants": [],
+        "why": "Depois do verbo use a forma de objeto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "meaning",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-21f90b1194804fa4",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Tradução",
+      "prompt": "Traduza. Both tickets are free.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e137f2d4aa0e4119",
+        "value": "Os dois ingressos são gratuitos.",
+        "variants": [
+          "Ambos os ingressos são gratuitos.",
+          "Os dois ingressos são grátis."
+        ],
+        "why": "Free significa gratuito aqui."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "meaning",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c5f8bb03b514fce",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Tradução",
+      "prompt": "Traduza com before. Chegue antes das oito.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-21221670bdf14f3e",
+        "value": "Arrive before eight.",
+        "variants": [
+          "Come before eight."
+        ],
+        "why": "Before exclui a hora limite."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "meaning",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f939298de7e94d2a",
+      "level": "A1",
+      "unit": "a1-u15",
+      "lesson": "a1-u15-meaning",
+      "kind": "Tradução",
+      "prompt": "Traduza. Please show your card.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-737634408e4744d9",
+        "value": "Por favor, mostre seu cartão.",
+        "variants": [
+          "Mostre seu cartão, por favor.",
+          "Por favor, mostre sua carteirinha."
+        ],
+        "why": "Show pede para exibir o cartão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "meaning",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-aaa153a4590747d7",
+    "en": "The trip is on Friday, not Thursday. Meet Ana at the school gate before eight. She has both tickets.",
+    "pt": "A viagem é na sexta, não na quinta. Encontre Ana no portão da escola antes das oito. Ela tem os dois ingressos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8670605b59a24d67",
+    "level": "A1",
+    "title": "A new meeting point",
+    "en": "Hi, Max. The front gate is closed today. Please use the side gate near the gym. Sara is there with your card. Call me if you need help.",
+    "pt": "Oi, Max. O portão da frente está fechado hoje. Use o portão lateral perto da academia. Sara está lá com sua carteirinha. Ligue se precisar de ajuda.",
+    "question": "Onde Max encontra Sara?",
+    "answer": {
+      "version": 1,
+      "id": "r-591139ecb9844434",
+      "value": "No portão lateral perto da academia.",
+      "variants": [],
+      "why": "There retoma o local que substitui o portão fechado."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "There retoma o local que substitui o portão fechado.",
+    "minutes": 1,
+    "vocabulary": [
+      "notice",
+      "change",
+      "gate",
+      "card",
+      "before",
+      "until",
+      "only",
+      "both",
+      "cancel",
+      "reply"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-52f5924108dd4154",
+    "level": "A1",
+    "en": "The show is at seven. Doors open at six. Please bring your ticket.",
+    "pt": "O espetáculo é às sete. As portas abrem às seis. Traga seu ingresso.",
+    "question": "Qual é o horário do espetáculo?",
+    "answer": {
+      "version": 1,
+      "id": "r-899b38c8ab174a61",
+      "value": "Sete horas.",
+      "variants": [],
+      "why": "At six se refere à abertura das portas e não ao espetáculo."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b4387b72cb4148ca",
+    "level": "A1",
+    "prompt": "Repasse em inglês um aviso que muda a hora de oito para nove.",
+    "en": "The meeting is at nine, not eight. Please tell Ana.",
+    "pt": "A reunião é às nove, não às oito. Avise Ana, por favor.",
+    "criteria": [
+      "Neguei apenas a hora antiga?",
+      "Informei a hora nova?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "notice",
+      "change",
+      "gate",
+      "card",
+      "before",
+      "until",
+      "only",
+      "both",
+      "cancel",
+      "reply"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-a6aa07cfad2c4f32",
+    "level": "A1",
+    "context": "Lendo um aviso",
+    "objective": "Identificar informações essenciais;Traduzir um recado sem perder uma alteração",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-919f309523ff48d9",
+        "en": "What does the sign say?",
+        "pt": "O que diz a placa?",
+        "speaker": "A",
+        "next": [
+          "r-9806939173444561"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9806939173444561",
+        "en": "The museum is closed until Friday.",
+        "pt": "O museu está fechado até sexta.",
+        "speaker": "B",
+        "next": [
+          "r-ff5933994bae40fb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ff5933994bae40fb",
+        "en": "Can we go on Saturday?",
+        "pt": "Podemos ir sábado?",
+        "speaker": "A",
+        "next": [
+          "r-0d465940be1041be"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0d465940be1041be",
+        "en": "Let's check the website.",
+        "pt": "Vamos conferir o site.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u15-meaning-exam",
+    "level": "A1",
+    "target": "a1-u15-meaning",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9a7a1ab0f3534f9b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o pronome para dois amigos. Call ___ today.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6840a62e3e1c4fc6",
+          "value": "them",
+          "variants": [],
+          "why": "Them retoma o grupo após call."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eab456832a634a97",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer aviso em inglês com uma palavra iniciada por n?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-14192c639eb44e46",
+          "value": "notice",
+          "variants": [],
+          "why": "Notice é um aviso escrito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-79c3179c2d2342f8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The door is open for staff only. Visitantes podem entrar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c781510629db414f",
+          "value": "não",
+          "variants": [
+            "no"
+          ],
+          "why": "Only limita a entrada a funcionários."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-22c4096814c34a7e",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um aviso para trazer um cartão e chegar antes de nove.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5df6c45cbd71466d",
+          "value": "Bring your card and arrive before nine.",
+          "variants": [],
+          "why": "Preserve as duas ações e o limite de horário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cf2f9522210f4f02",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. A loja está fechada hoje.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0e476d74ef1d4ad1",
+          "value": "The shop is closed today.",
+          "variants": [
+            "The store is closed today."
+          ],
+          "why": "Today delimita o fechamento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bc59d3dc89b34f2a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual foi o novo dia combinado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b7183152030549cc",
+          "value": "domingo",
+          "variants": [
+            "Sunday"
+          ],
+          "why": "Not elimina Saturday."
+        },
+        "source": "Let's meet on Sunday, not Saturday."
+      },
+      {
+        "version": 1,
+        "id": "r-de31bdb74535490a",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Explique em inglês que a viagem está cancelada e peça uma resposta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0296953664bd4ade",
+          "value": "The trip is canceled. Please reply.",
+          "variants": [],
+          "why": "Mencione cancelamento sem inventar uma data."
+        }
+      }
+    ]
+  }
+}

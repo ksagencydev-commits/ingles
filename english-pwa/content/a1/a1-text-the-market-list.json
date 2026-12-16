@@ -1,0 +1,112 @@
+{
+  "id": "a1-text-the-market-list",
+  "version": 1,
+  "level": "A1",
+  "name": "The Market List",
+  "theme": "Alimentação",
+  "size": "Médio",
+  "counts": [
+    48,
+    45
+  ],
+  "title": "The Market List",
+  "genre": "Mensagem",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 48,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-market-list-01201b45",
+        "version": 1,
+        "en": "Hi, Dan. Please stop at the market after work. We need some potatoes, two onions and a small chicken.",
+        "pt": "Oi, Dan. Por favor, passe no mercado depois do trabalho. Precisamos de batatas, duas cebolas e um frango pequeno.",
+        "alternatives": [
+          "Olá, Dan. Por favor, passe no mercado depois do trabalho. Precisamos de batatas, duas cebolas e um frango pequeno."
+        ],
+        "english": [
+          "Hello, Dan. Please stop at the market after work. We need some potatoes, two onions and a small chicken."
+        ],
+        "synonyms": [
+          [
+            "onions",
+            "cebolas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 33,
+        "why": "Need vem diretamente antes da lista."
+      },
+      {
+        "id": "a1-text-the-market-list-66a19915",
+        "version": 1,
+        "en": "Do not buy milk. There are two bottles in the fridge behind the orange juice.",
+        "pt": "Não compre leite. Há duas garrafas na geladeira atrás do suco de laranja.",
+        "alternatives": [
+          "Não compre leite. Tem duas garrafas na geladeira atrás do suco de laranja."
+        ],
+        "english": [
+          "Don't buy milk. There are two bottles in the fridge behind the orange juice."
+        ],
+        "synonyms": [
+          [
+            "behind",
+            "atrás de"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "two"
+        ],
+        "weight": 33,
+        "why": "Do not antes de buy forma uma instrução negativa."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-the-market-list-af7a3108",
+        "version": 1,
+        "en": "If you have time, choose a dessert. Your sister is coming for dinner tonight.",
+        "pt": "Se tiver tempo, escolha uma sobremesa. Sua irmã vem jantar hoje à noite.",
+        "alternatives": [
+          "Se você tiver tempo, escolha uma sobremesa. Sua irmã vem jantar hoje à noite."
+        ],
+        "english": [
+          "If you have time, pick a dessert. Your sister is coming for dinner tonight."
+        ],
+        "synonyms": [
+          [
+            "dessert",
+            "sobremesa"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Is coming indica um compromisso já combinado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "onions · cebolas",
+    "behind · atrás de",
+    "dessert · sobremesa"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-market-list-question",
+      "version": 1,
+      "prompt": "Qual produto não deve ser comprado?",
+      "value": "O leite.",
+      "variants": [],
+      "why": "A mensagem explica que já há leite em casa."
+    }
+  ]
+}

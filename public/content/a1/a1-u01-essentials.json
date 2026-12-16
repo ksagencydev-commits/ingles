@@ -120,6 +120,12 @@
       "id": "r-33eea93512454bb8",
       "en": "I have a question.",
       "pt": "Tenho uma pergunta."
+    },
+    {
+      "id": "r-cd1b6d4fd8bd4c1b",
+      "version": 1,
+      "en": "Say your name one more time.",
+      "pt": "Diga seu nome mais uma vez."
     }
   ],
   "words": [
@@ -356,6 +362,28 @@
       "error": "Em inglês, use ask em vez de make a question.",
       "tts": "question",
       "pronunciation": "kués-tchan"
+    },
+    {
+      "id": "r-bb9384d1c376403e",
+      "version": 1,
+      "en": "one more time",
+      "pt": "mais uma vez",
+      "ipa": "/wʌn mɔr taɪm/",
+      "pronunciation": "uân mór táim",
+      "pos": "expressão",
+      "collocation": "try one more time",
+      "usage": "Pede mais uma tentativa.",
+      "definition": "Pede mais uma tentativa.",
+      "error": "Não coloque more depois de time.",
+      "level": "A1",
+      "category": "Can You Help Me?",
+      "tts": "one more time",
+      "example": "r-cd1b6d4fd8bd4c1b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "one more time"
+      ]
     }
   ],
   "cards": [
@@ -478,6 +506,18 @@
       "back": "pergunta",
       "category": "Can You Help Me?",
       "why": "Pedido de informação."
+    },
+    {
+      "id": "r-1b399d0f75d64003",
+      "version": 1,
+      "lesson": "a1-u01-essentials",
+      "word": "r-bb9384d1c376403e",
+      "example": "r-cd1b6d4fd8bd4c1b",
+      "front": "one more time",
+      "back": "mais uma vez",
+      "category": "Can You Help Me?",
+      "level": "A1",
+      "why": "Pede mais uma tentativa."
     }
   ],
   "exercises": [

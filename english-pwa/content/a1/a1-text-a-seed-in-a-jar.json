@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-a-seed-in-a-jar",
+  "version": 1,
+  "level": "A1",
+  "name": "A Seed in a Jar",
+  "theme": "Ciência",
+  "size": "Curto",
+  "counts": [
+    26,
+    23
+  ],
+  "title": "A Seed in a Jar",
+  "genre": "Observação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-seed-in-a-jar-7fb7b6d1",
+        "version": 1,
+        "en": "On Monday I put a bean in a glass jar with wet paper.",
+        "pt": "Na segunda-feira coloco um feijão em um pote de vidro com papel molhado.",
+        "alternatives": [
+          "Na segunda ponho um grão de feijão em um vidro com papel úmido."
+        ],
+        "english": [
+          "I put a bean in a glass jar with wet paper on Monday."
+        ],
+        "synonyms": [
+          [
+            "bean",
+            "feijão"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Glass descreve o material do pote."
+      },
+      {
+        "id": "a1-text-a-seed-in-a-jar-05c972d3",
+        "version": 1,
+        "en": "On Friday I see a white root at the bottom of the jar.",
+        "pt": "Na sexta-feira vejo uma raiz branca no fundo do pote.",
+        "alternatives": [
+          "Na sexta vejo uma raiz branca na parte de baixo do vidro."
+        ],
+        "english": [
+          "On Friday I can see a white root at the bottom of the jar."
+        ],
+        "synonyms": [
+          [
+            "root",
+            "raiz"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "On acompanha o dia da semana."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bean · feijão",
+    "root · raiz"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-seed-in-a-jar-question",
+      "version": 1,
+      "prompt": "Onde aparece a primeira raiz?",
+      "value": "No fundo do pote.",
+      "variants": [],
+      "why": "At the bottom indica a parte inferior."
+    }
+  ]
+}

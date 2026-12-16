@@ -120,6 +120,18 @@
       "id": "r-6212f340807248d7",
       "en": "My winter coat is thick.",
       "pt": "Meu casaco de inverno é grosso."
+    },
+    {
+      "id": "r-91c873981aad40ca",
+      "version": 1,
+      "en": "March is rainy here.",
+      "pt": "Março é chuvoso aqui."
+    },
+    {
+      "id": "r-fc6d1137b54a4e67",
+      "version": 1,
+      "en": "The dry season starts in May.",
+      "pt": "A estação seca começa em maio."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Estação de frio em muitas regiões.",
       "error": "Não deduza o mês sem saber o país.",
       "tts": "winter"
+    },
+    {
+      "id": "r-62945ca6e3154483",
+      "version": 1,
+      "en": "rainy",
+      "pt": "chuvoso",
+      "ipa": "/ˈreɪni/",
+      "pronunciation": "rêi-ni",
+      "pos": "adjetivo",
+      "collocation": "rainy season",
+      "usage": "Com chuva frequente.",
+      "definition": "Com chuva frequente.",
+      "error": "Rain é o substantivo chuva.",
+      "level": "A1",
+      "category": "Around the Year",
+      "tts": "rainy",
+      "example": "r-91c873981aad40ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rainy"
+      ]
+    },
+    {
+      "id": "r-151e5074c8bb43aa",
+      "version": 1,
+      "en": "dry season",
+      "pt": "estação seca",
+      "ipa": "/draɪ ˈsizən/",
+      "pronunciation": "drái sí-zan",
+      "pos": "expressão",
+      "collocation": "during the dry season",
+      "usage": "Época do ano com pouca chuva.",
+      "definition": "Época do ano com pouca chuva.",
+      "error": "Dry não informa a temperatura.",
+      "level": "A1",
+      "category": "Around the Year",
+      "tts": "dry season",
+      "example": "r-fc6d1137b54a4e67",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dry season"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "inverno",
       "category": "Around the Year",
       "why": "Estação de frio em muitas regiões."
+    },
+    {
+      "id": "r-3675947cae5140e6",
+      "version": 1,
+      "lesson": "a1-u05-months",
+      "word": "r-62945ca6e3154483",
+      "example": "r-91c873981aad40ca",
+      "front": "rainy",
+      "back": "chuvoso",
+      "category": "Around the Year",
+      "level": "A1",
+      "why": "Com chuva frequente."
+    },
+    {
+      "id": "r-0b4c3e38d4824309",
+      "version": 1,
+      "lesson": "a1-u05-months",
+      "word": "r-151e5074c8bb43aa",
+      "example": "r-fc6d1137b54a4e67",
+      "front": "dry season",
+      "back": "estação seca",
+      "category": "Around the Year",
+      "level": "A1",
+      "why": "Época do ano com pouca chuva."
     }
   ],
   "exercises": [

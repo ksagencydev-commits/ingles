@@ -1,0 +1,1184 @@
+{
+  "version": 1,
+  "id": "a1-u01-introductions",
+  "level": "A1",
+  "unit": "a1-u01",
+  "title": "Nice to Meet You",
+  "pt": "Apresentação pessoal",
+  "objectives": [
+    "Apresentar-se com nome, origem e ocupação",
+    "Perguntar sobre outra pessoa"
+  ],
+  "requires": [
+    "a1-u01-essentials"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-a69181ce7654460c",
+      "title": "Para que serve",
+      "body": "Comece uma apresentação com I'm seguido do nome ou My name is seguido do nome. I'm é a forma curta de I am. O apóstrofo ocupa o lugar do a de am. Em uma apresentação oral, as duas formas soam naturais. Ao escrever, use sempre I maiúsculo para falar de si. Para perguntar o nome, use What's your name? A forma completa é What is your name?"
+    },
+    {
+      "version": 1,
+      "id": "r-8a3341c4536242dc",
+      "title": "Como usar",
+      "body": "Para indicar origem, diga I'm from seguido do país ou da cidade. Para indicar onde mora, use I live in. Você pode ser de Recife e morar em Salvador. Em I'm Brazilian, a palavra Brazilian é um adjetivo de nacionalidade e recebe maiúscula. Evite I'm from Brazilian. From pede um lugar, como Brazil."
+    },
+    {
+      "version": 1,
+      "id": "r-a60bdb8ab6034d89",
+      "title": "Compare e pratique",
+      "body": "Ao falar de ocupação, use I am a student ou I'm an artist. Escolha a antes de som consonantal e an antes de som vocálico. Para negar, coloque not após am. Para perguntar, coloque are antes de you. Depois de ouvir a apresentação, diga Nice to meet you. Se já conhece a pessoa, prefira Nice to see you (Que bom ver você)."
+    }
+  ],
+  "table": [
+    [
+      "Nome",
+      "My name is + nome"
+    ],
+    [
+      "Origem",
+      "I'm from + lugar"
+    ],
+    [
+      "Ocupação",
+      "I'm a/an + ocupação"
+    ],
+    [
+      "Pergunta",
+      "Are you a student?"
+    ]
+  ],
+  "summary": "Apresente nome e origem, acrescente uma ocupação e faça uma pergunta ao interlocutor.",
+  "mistakes": [
+    "Não diga I have 18 years para idade. Diga I'm 18 ou I'm 18 years old.",
+    "Em português podemos dizer Sou estudante. Em inglês, inclua sujeito e artigo em I'm a student."
+  ],
+  "expressions": [
+    "I'm from Brazil.",
+    "Where are you from?",
+    "Nice to meet you, too."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b13acee53ce9429e",
+      "en": "I'm a student.",
+      "pt": "Sou estudante."
+    },
+    {
+      "version": 1,
+      "id": "r-a0b17e59c0ee434a",
+      "en": "Are you a teacher?",
+      "pt": "Você é professor?"
+    },
+    {
+      "version": 1,
+      "id": "r-532140fe03394613",
+      "en": "My sister is an artist.",
+      "pt": "Minha irmã é artista."
+    },
+    {
+      "version": 1,
+      "id": "r-59f90e5f23e949cd",
+      "en": "I'm from Belém.",
+      "pt": "Sou de Belém."
+    },
+    {
+      "version": 1,
+      "id": "r-0c8fb37cd2b14b36",
+      "en": "I live in Natal.",
+      "pt": "Moro em Natal."
+    },
+    {
+      "version": 1,
+      "id": "r-d37cccc210184671",
+      "en": "My city is small.",
+      "pt": "Minha cidade é pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-3e7eaf50015f4a15",
+      "en": "What country are you from?",
+      "pt": "De que país você é?"
+    },
+    {
+      "version": 1,
+      "id": "r-e5a2588d34f94be2",
+      "en": "Nice to meet you, Leo.",
+      "pt": "Prazer em conhecer você, Leo."
+    },
+    {
+      "version": 1,
+      "id": "r-b5072faeb8624790",
+      "en": "This is my friend Kim.",
+      "pt": "Esta é minha amiga Kim."
+    },
+    {
+      "version": 1,
+      "id": "r-318dd88e72bf451f",
+      "en": "I'm from Brazil, too.",
+      "pt": "Também sou do Brasil."
+    },
+    {
+      "id": "r-6ae8d602b75f420e",
+      "version": 1,
+      "en": "My hometown is near Recife.",
+      "pt": "Minha cidade natal fica perto de Recife."
+    },
+    {
+      "id": "r-7d3e0d9d1cfd442c",
+      "version": 1,
+      "en": "Mia is my classmate.",
+      "pt": "Mia é minha colega de turma."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-40cbd5416e9049fc",
+      "level": "A1",
+      "en": "student",
+      "pt": "estudante",
+      "definition": "Pessoa que estuda.",
+      "ipa": "/ˈstudənt/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-b13acee53ce9429e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "student",
+        "study"
+      ],
+      "collocation": "a university student",
+      "usage": "Combinação frequente em contexto: English student.",
+      "error": "Use a antes de student no singular ao indicar ocupação.",
+      "tts": "student",
+      "pronunciation": "stú-dent"
+    },
+    {
+      "version": 1,
+      "id": "r-04d847ca5e364409",
+      "level": "A1",
+      "en": "teacher",
+      "pt": "professor",
+      "definition": "Pessoa que ensina.",
+      "ipa": "/ˈtitʃər/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-a0b17e59c0ee434a",
+      "synonyms": [
+        "educator"
+      ],
+      "antonyms": [],
+      "family": [
+        "teacher",
+        "teach",
+        "teaching"
+      ],
+      "collocation": "music teacher",
+      "usage": "Combinação frequente em contexto: music teacher.",
+      "error": "Não confunda com teach, ensinar.",
+      "tts": "teacher",
+      "pronunciation": "tí-tcher"
+    },
+    {
+      "version": 1,
+      "id": "r-c1679a5f73f44efc",
+      "level": "A1",
+      "en": "artist",
+      "pt": "artista",
+      "definition": "Pessoa que produz arte.",
+      "ipa": "/ˈɑrtɪst/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-532140fe03394613",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "artist",
+        "art",
+        "artistic"
+      ],
+      "collocation": "an artist",
+      "usage": "Combinação frequente em contexto: an artist.",
+      "error": "Use an antes do som inicial de artist.",
+      "tts": "artist",
+      "pronunciation": "ár-tist"
+    },
+    {
+      "version": 1,
+      "id": "r-be550257d2314868",
+      "level": "A1",
+      "en": "from",
+      "pt": "de",
+      "definition": "Indica origem.",
+      "ipa": "/frʌm/",
+      "pos": "preposição",
+      "category": "Nice to Meet You",
+      "example": "r-59f90e5f23e949cd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "from"
+      ],
+      "collocation": "be from",
+      "usage": "Combinação frequente em contexto: be from.",
+      "error": "Use from para a origem e in para a residência.",
+      "tts": "from",
+      "pronunciation": "frâm"
+    },
+    {
+      "version": 1,
+      "id": "r-1bdb3747c2dc4580",
+      "level": "A1",
+      "en": "live",
+      "pt": "morar",
+      "definition": "Indica o lugar onde alguém reside.",
+      "ipa": "/lɪv/",
+      "pos": "verbo",
+      "category": "Nice to Meet You",
+      "example": "r-0c8fb37cd2b14b36",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "live",
+        "living"
+      ],
+      "collocation": "live in",
+      "usage": "Combinação frequente em contexto: live in.",
+      "error": "Como verbo morar, não se pronuncia como live de transmissão ao vivo.",
+      "tts": "live",
+      "pronunciation": "liv"
+    },
+    {
+      "version": 1,
+      "id": "r-a1b86776a05f4076",
+      "level": "A1",
+      "en": "city",
+      "pt": "cidade",
+      "definition": "Área urbana onde vivem pessoas.",
+      "ipa": "/ˈsɪti/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-d37cccc210184671",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "city"
+      ],
+      "collocation": "home city",
+      "usage": "Combinação frequente em contexto: home city.",
+      "error": "O c inicial tem som de s.",
+      "tts": "city",
+      "pronunciation": "sí-ti"
+    },
+    {
+      "version": 1,
+      "id": "r-fe92d831d0a24ebf",
+      "level": "A1",
+      "en": "country",
+      "pt": "país",
+      "definition": "Território de origem em perguntas sobre nacionalidade.",
+      "ipa": "/ˈkʌntri/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-3e7eaf50015f4a15",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "country"
+      ],
+      "collocation": "home country",
+      "usage": "Combinação frequente em contexto: home country.",
+      "error": "City pede cidade e country pede país.",
+      "tts": "country",
+      "pronunciation": "cân-tri"
+    },
+    {
+      "version": 1,
+      "id": "r-380e7c8ef2f044fa",
+      "level": "A1",
+      "en": "meet",
+      "pt": "conhecer",
+      "definition": "Encontrar alguém, aqui pela primeira vez.",
+      "ipa": "/mit/",
+      "pos": "verbo",
+      "category": "Nice to Meet You",
+      "example": "r-e5a2588d34f94be2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "meet",
+        "meeting"
+      ],
+      "collocation": "meet someone",
+      "usage": "Combinação frequente em contexto: meet someone.",
+      "error": "Para dizer que já conhece alguém, use know.",
+      "tts": "meet",
+      "pronunciation": "mít"
+    },
+    {
+      "version": 1,
+      "id": "r-91ddae8a299b4d49",
+      "level": "A1",
+      "en": "friend",
+      "pt": "amigo",
+      "definition": "Pessoa com quem se tem amizade.",
+      "ipa": "/frɛnd/",
+      "pos": "substantivo",
+      "category": "Nice to Meet You",
+      "example": "r-b5072faeb8624790",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "friend",
+        "friendly",
+        "friendship"
+      ],
+      "collocation": "new friend",
+      "usage": "Combinação frequente em contexto: new friend.",
+      "error": "Em friend, as letras ie juntas têm som de “é”.",
+      "tts": "friend",
+      "pronunciation": "frénd"
+    },
+    {
+      "version": 1,
+      "id": "r-3036203ae3254a66",
+      "level": "A1",
+      "en": "too",
+      "pt": "também",
+      "definition": "Acrescenta uma informação igual à anterior.",
+      "ipa": "/tu/",
+      "pos": "advérbio",
+      "category": "Nice to Meet You",
+      "example": "r-318dd88e72bf451f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "too"
+      ],
+      "collocation": "me too",
+      "usage": "Combinação frequente em contexto: me too.",
+      "error": "Não confunda too com two, o número dois.",
+      "tts": "too",
+      "pronunciation": "tú"
+    },
+    {
+      "id": "r-fe80d3d905b84d87",
+      "version": 1,
+      "en": "hometown",
+      "pt": "cidade natal",
+      "ipa": "/ˈhoʊmtaʊn/",
+      "pronunciation": "hôum-taun",
+      "pos": "substantivo",
+      "collocation": "my hometown",
+      "usage": "Cidade onde a pessoa nasceu ou cresceu.",
+      "definition": "Cidade onde a pessoa nasceu ou cresceu.",
+      "error": "Pode ser diferente da cidade atual.",
+      "level": "A1",
+      "category": "Nice to Meet You",
+      "tts": "hometown",
+      "example": "r-6ae8d602b75f420e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hometown"
+      ]
+    },
+    {
+      "id": "r-93390cdda7774965",
+      "version": 1,
+      "en": "classmate",
+      "pt": "colega de turma",
+      "ipa": "/ˈklæsmeɪt/",
+      "pronunciation": "clés-mêit",
+      "pos": "substantivo",
+      "collocation": "a new classmate",
+      "usage": "Pessoa que estuda na mesma turma.",
+      "definition": "Pessoa que estuda na mesma turma.",
+      "error": "Não confunda com colega de trabalho, coworker.",
+      "level": "A1",
+      "category": "Nice to Meet You",
+      "tts": "classmate",
+      "example": "r-7d3e0d9d1cfd442c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "classmate"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f3ad219d1e534871",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-40cbd5416e9049fc",
+      "example": "r-b13acee53ce9429e",
+      "front": "student",
+      "back": "estudante",
+      "category": "Nice to Meet You",
+      "why": "Pessoa que estuda."
+    },
+    {
+      "version": 1,
+      "id": "r-6f66ae20c30f4661",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-04d847ca5e364409",
+      "example": "r-a0b17e59c0ee434a",
+      "front": "teacher",
+      "back": "professor",
+      "category": "Nice to Meet You",
+      "why": "Pessoa que ensina."
+    },
+    {
+      "version": 1,
+      "id": "r-c6f2897fb81448a7",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-c1679a5f73f44efc",
+      "example": "r-532140fe03394613",
+      "front": "artist",
+      "back": "artista",
+      "category": "Nice to Meet You",
+      "why": "Pessoa que produz arte."
+    },
+    {
+      "version": 1,
+      "id": "r-beb3e6d21d7640cf",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-be550257d2314868",
+      "example": "r-59f90e5f23e949cd",
+      "front": "from",
+      "back": "de",
+      "category": "Nice to Meet You",
+      "why": "Indica origem."
+    },
+    {
+      "version": 1,
+      "id": "r-abc667dc6c8e4fcb",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-1bdb3747c2dc4580",
+      "example": "r-0c8fb37cd2b14b36",
+      "front": "live",
+      "back": "morar",
+      "category": "Nice to Meet You",
+      "why": "Indica o lugar onde alguém reside."
+    },
+    {
+      "version": 1,
+      "id": "r-9b44297968004e61",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-a1b86776a05f4076",
+      "example": "r-d37cccc210184671",
+      "front": "city",
+      "back": "cidade",
+      "category": "Nice to Meet You",
+      "why": "Área urbana onde vivem pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-8a4693fa25f445c1",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-fe92d831d0a24ebf",
+      "example": "r-3e7eaf50015f4a15",
+      "front": "country",
+      "back": "país",
+      "category": "Nice to Meet You",
+      "why": "Território de origem em perguntas sobre nacionalidade."
+    },
+    {
+      "version": 1,
+      "id": "r-7aad6ca079224313",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-380e7c8ef2f044fa",
+      "example": "r-e5a2588d34f94be2",
+      "front": "meet",
+      "back": "conhecer",
+      "category": "Nice to Meet You",
+      "why": "Encontrar alguém, aqui pela primeira vez."
+    },
+    {
+      "version": 1,
+      "id": "r-1dc1ac45384d4fe0",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-91ddae8a299b4d49",
+      "example": "r-b5072faeb8624790",
+      "front": "friend",
+      "back": "amigo",
+      "category": "Nice to Meet You",
+      "why": "Pessoa com quem se tem amizade."
+    },
+    {
+      "version": 1,
+      "id": "r-92ea6977ff2a4431",
+      "level": "A1",
+      "lesson": "a1-u01-introductions",
+      "word": "r-3036203ae3254a66",
+      "example": "r-318dd88e72bf451f",
+      "front": "too",
+      "back": "também",
+      "category": "Nice to Meet You",
+      "why": "Acrescenta uma informação igual à anterior."
+    },
+    {
+      "id": "r-fd28e658edef4d72",
+      "version": 1,
+      "lesson": "a1-u01-introductions",
+      "word": "r-fe80d3d905b84d87",
+      "example": "r-6ae8d602b75f420e",
+      "front": "hometown",
+      "back": "cidade natal",
+      "category": "Nice to Meet You",
+      "level": "A1",
+      "why": "Cidade onde a pessoa nasceu ou cresceu."
+    },
+    {
+      "id": "r-0b0dc08bfff34d15",
+      "version": 1,
+      "lesson": "a1-u01-introductions",
+      "word": "r-93390cdda7774965",
+      "example": "r-7d3e0d9d1cfd442c",
+      "front": "classmate",
+      "back": "colega de turma",
+      "category": "Nice to Meet You",
+      "level": "A1",
+      "why": "Pessoa que estuda na mesma turma."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-904aa4b8e751497d",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escolha",
+      "prompt": "Como indicar a cidade de origem?",
+      "difficulty": 1,
+      "options": [
+        "I live in Manaus.",
+        "I'm from Manaus.",
+        "I visit Manaus."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-137fad6cbb964698",
+        "value": "I'm from Manaus.",
+        "variants": [],
+        "why": "From identifica de onde você é."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "introductions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1c0ca3737c69456a",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escolha",
+      "prompt": "Qual frase apresenta uma profissão corretamente?",
+      "difficulty": 1,
+      "options": [
+        "I'm artist.",
+        "I'm a artist.",
+        "I'm an artist."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a29d9be68b214d67",
+        "value": "I'm an artist.",
+        "variants": [],
+        "why": "Artist começa com som vocálico."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "introductions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7a5b7d6e54c24814",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma completa de I'm?",
+      "difficulty": 1,
+      "options": [
+        "I am",
+        "I is",
+        "I are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-59e9771783b04961",
+        "value": "I am",
+        "variants": [],
+        "why": "O apóstrofo substitui o a."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "introductions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-997565c89ed3401a",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escolha",
+      "prompt": "Você reconhece uma colega antiga. Qual saudação destaca o reencontro?",
+      "difficulty": 1,
+      "options": [
+        "Nice to meet you!",
+        "Nice to see you!",
+        "What's your name?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3100f4d642bf4828",
+        "value": "Nice to see you!",
+        "variants": [],
+        "why": "See é natural ao rever alguém."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "introductions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a1c461a3e7ac4f19",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta pede o local de origem?",
+      "difficulty": 1,
+      "options": [
+        "Where do you live?",
+        "What's your name?",
+        "Where are you from?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dd004fe0bace42a0",
+        "value": "Where are you from?",
+        "variants": [],
+        "why": "From indica origem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "introductions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-64f46cfee75549a2",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Lacuna",
+      "prompt": "Complete. My name ___ Lara.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fc546557b9144ed3",
+        "value": "is",
+        "variants": [],
+        "why": "O sujeito my name é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "introductions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73b51e47a2394fc7",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Lacuna",
+      "prompt": "Complete com a preposição. I live ___ Rio.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86ef118cbfad44a2",
+        "value": "in",
+        "variants": [],
+        "why": "In situa a residência em uma cidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "introductions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5b5d0b076c374e82",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Lacuna",
+      "prompt": "Complete com um artigo. I'm ___ teacher.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-110921f1a57746ba",
+        "value": "a",
+        "variants": [],
+        "why": "Teacher começa com som consonantal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "introductions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11ef850f55af452c",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Lacuna",
+      "prompt": "Complete com também. Nice to meet you, ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-988c5534eaa348d3",
+        "value": "too",
+        "variants": [],
+        "why": "Too devolve a gentileza."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "introductions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b1eada8a090473d",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escrita",
+      "prompt": "Negue I am a student sem contrair.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82a3fdb1ec9049b9",
+        "value": "I am not a student.",
+        "variants": [],
+        "why": "Not vem depois de am."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "introductions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e40a4ca4f67d4469",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escrita",
+      "prompt": "Organize. you / are / a / teacher",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eb0a73469ff44706",
+        "value": "Are you a teacher?",
+        "variants": [],
+        "why": "Are aparece antes do sujeito na pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "introductions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-93f6ba75be3c4632",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Escrita",
+      "prompt": "Apresente-se como Nina usando My name.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-135c90bcdfa441e8",
+        "value": "My name is Nina.",
+        "variants": [
+          "My name's Nina."
+        ],
+        "why": "My name pode ser seguido de is ou da forma curta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "introductions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5cad574540354ee6",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Tradução",
+      "prompt": "Traduza. Eu moro no Brasil.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7afd7dab7004672",
+        "value": "I live in Brazil.",
+        "variants": [],
+        "why": "Live in indica residência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "introductions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da522e452f9f43f5",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Tradução",
+      "prompt": "Traduza. I'm a student, too.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aa45172ebe284f8a",
+        "value": "Também sou estudante.",
+        "variants": [
+          "Eu também sou estudante.",
+          "Sou estudante também.",
+          "Eu também sou aluno.",
+          "Eu também sou aluna."
+        ],
+        "why": "Too inclui a pessoa no grupo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "introductions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d253ac6669704c13",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-introductions",
+      "kind": "Tradução",
+      "prompt": "Traduza usando from. Você é de Recife?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b52530a905094192",
+        "value": "Are you from Recife?",
+        "variants": [],
+        "why": "Comece com Are you e acrescente a origem."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "introductions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-e8341f638b9748d2",
+    "en": "Hi! I'm Lu. I'm from Brazil. I live in Lima now. I'm a music teacher.",
+    "pt": "Oi! Sou Lu. Sou do Brasil. Moro em Lima agora. Sou professora de música."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d6d14fc45ba5444a",
+    "level": "A1",
+    "title": "New neighbors",
+    "en": "I'm Eva. My new friend is Tom. He's from Canada. We live in São Paulo. I'm a student. Tom is my English teacher.",
+    "pt": "Sou Eva. Meu novo amigo é Tom. Ele é do Canadá. Moramos em São Paulo. Sou estudante. Tom é meu professor de inglês.",
+    "question": "Qual é o país de origem de Tom?",
+    "answer": {
+      "version": 1,
+      "id": "r-e8bbd6e7efa54566",
+      "value": "Canadá",
+      "variants": [
+        "Canada"
+      ],
+      "why": "He's from indica a origem. São Paulo é a cidade onde ambos moram."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "He's from indica a origem. São Paulo é a cidade onde ambos moram.",
+    "minutes": 1,
+    "vocabulary": [
+      "student",
+      "teacher",
+      "artist",
+      "from",
+      "live",
+      "city",
+      "country",
+      "meet",
+      "friend",
+      "too"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-085b736c7b32413d",
+    "level": "A1",
+    "en": "Hello, I'm Rosa. I'm not a teacher. I'm an artist.",
+    "pt": "Olá, sou Rosa. Não sou professora. Sou artista.",
+    "question": "Escreva a ocupação de Rosa em inglês.",
+    "answer": {
+      "version": 1,
+      "id": "r-aa56fe3f41384533",
+      "value": "artist",
+      "variants": [
+        "an artist"
+      ],
+      "why": "Not exclui teacher. Rosa afirma ser artista."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-07c6b2f28f8441b5",
+    "level": "A1",
+    "prompt": "Apresente um personagem com nome, origem e ocupação.",
+    "en": "Hi, I'm Max. I'm from Peru. I'm a student.",
+    "pt": "Oi, sou Max. Sou do Peru. Sou estudante.",
+    "criteria": [
+      "Informei a origem com from?",
+      "Usei o artigo antes da ocupação?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "student",
+      "teacher",
+      "artist",
+      "from",
+      "live",
+      "city",
+      "country",
+      "meet",
+      "friend",
+      "too"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-5a8fa78a23744e75",
+    "level": "A1",
+    "context": "Primeiro dia de aula",
+    "objective": "Apresentar-se com nome, origem e ocupação;Perguntar sobre outra pessoa",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-d09dcf6ce1714f51",
+        "en": "Hi! I'm Liz. What's your name?",
+        "pt": "Oi! Sou Liz. Como você se chama?",
+        "speaker": "A",
+        "next": [
+          "r-c246c429797f4830"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c246c429797f4830",
+        "en": "I'm Rui. I'm from Brazil.",
+        "pt": "Sou Rui. Sou do Brasil.",
+        "speaker": "B",
+        "next": [
+          "r-4ac9c6ea1ece4a79"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4ac9c6ea1ece4a79",
+        "en": "Nice to meet you, Rui.",
+        "pt": "Prazer em conhecer você, Rui.",
+        "speaker": "A",
+        "next": [
+          "r-b6a92febf903415d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b6a92febf903415d",
+        "en": "Nice to meet you, too.",
+        "pt": "O prazer é meu.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u01-introductions-exam",
+    "level": "A1",
+    "target": "a1-u01-introductions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-4c1af9fb3c794c65",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. ___ you from Portugal?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-96b6057186684f44",
+          "value": "Are",
+          "variants": [],
+          "why": "You pede are na pergunta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-481ea919e6c544ed",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra indica um país, city ou country?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fd7a90878d7c4844",
+          "value": "country",
+          "variants": [],
+          "why": "City significa cidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b6be211b2f4e4aa3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I live in Paris, but I'm from Rome. De qual cidade a pessoa é?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1a61aea258ae45fc",
+          "value": "Rome",
+          "variants": [
+            "Roma"
+          ],
+          "why": "O trecho após but esclarece a origem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bdcbb74bd1bb4696",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Apresente uma amiga pelo nome e diga que é artista.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9b4ba4bec71c44e0",
+          "value": "This is my friend Jo. She's an artist.",
+          "variants": [],
+          "why": "Verifique se incluiu a apresentação e an antes de artist."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c5378de3f1e7434b",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Sou do Chile.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-44b68fedd567413e",
+          "value": "I'm from Chile.",
+          "variants": [
+            "I am from Chile."
+          ],
+          "why": "From marca o país de origem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cd491dd6ae69446f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em qual cidade a pessoa mora agora?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a98eebc42b1343ac",
+          "value": "Porto",
+          "variants": [],
+          "why": "Now marca a residência atual."
+        },
+        "source": "I'm from Lisbon. I live in Porto now."
+      },
+      {
+        "version": 1,
+        "id": "r-89fcc7d666e94981",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte o nome e a origem de alguém.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4390104cb67e4f02",
+          "value": "What's your name? Where are you from?",
+          "variants": [],
+          "why": "Confira as duas perguntas e a ordem are you."
+        }
+      }
+    ]
+  }
+}

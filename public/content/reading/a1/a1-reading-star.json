@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-star-detail",
     "version": 1,
-    "value": "Na árvore do lado de fora.",
-    "why": "Na árvore do lado de fora.",
+    "value": "Na árvore do lado de fora",
+    "why": "In a tree confirma o local após a pista da ponta amarela.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-star-infer",
       "version": 1,
-      "value": "O vento pode ter levado o papel leve pela janela aberta.",
-      "why": "O vento pode ter levado o papel leve pela janela aberta.",
+      "value": "O vento pode ter levado o papel leve pela janela aberta",
+      "why": "A fita se move ao vento, a janela está aberta e a estrela é de papel. As três pistas sustentam a hipótese.",
       "variants": []
     }
   }

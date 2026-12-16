@@ -121,6 +121,18 @@
       "id": "r-d906ca8b56ee45c5",
       "en": "My grandmother's garden is beautiful.",
       "pt": "O jardim da minha avó é bonito."
+    },
+    {
+      "id": "r-b449b38f894c4d08",
+      "version": 1,
+      "en": "My nephew's bike is green.",
+      "pt": "A bicicleta do meu sobrinho é verde."
+    },
+    {
+      "id": "r-7f0549b7a7674787",
+      "version": 1,
+      "en": "My niece's name is Ana.",
+      "pt": "Minha sobrinha se chama Ana."
     }
   ],
   "words": [
@@ -343,6 +355,50 @@
       "usage": "Mãe de um dos pais.",
       "error": "Diferencie grandmother de grandfather, avô.",
       "tts": "grandmother"
+    },
+    {
+      "id": "r-7a1aa1db483f4cae",
+      "version": 1,
+      "en": "nephew",
+      "pt": "sobrinho",
+      "ipa": "/ˈnɛfju/",
+      "pronunciation": "néf-iu",
+      "pos": "substantivo",
+      "collocation": "my nephew",
+      "usage": "Filho de um irmão ou de uma irmã.",
+      "definition": "Filho de um irmão ou de uma irmã.",
+      "error": "Não confunda com grandson, neto.",
+      "level": "A1",
+      "category": "Emma's Bike",
+      "tts": "nephew",
+      "example": "r-b449b38f894c4d08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nephew"
+      ]
+    },
+    {
+      "id": "r-ff964266a9324b2e",
+      "version": 1,
+      "en": "niece",
+      "pt": "sobrinha",
+      "ipa": "/nis/",
+      "pronunciation": "nís",
+      "pos": "substantivo",
+      "collocation": "my niece",
+      "usage": "Filha de um irmão ou de uma irmã.",
+      "definition": "Filha de um irmão ou de uma irmã.",
+      "error": "Não confunda com nice, agradável.",
+      "level": "A1",
+      "category": "Emma's Bike",
+      "tts": "niece",
+      "example": "r-7f0549b7a7674787",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "niece"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +521,30 @@
       "back": "avó",
       "category": "Emma's Bike",
       "why": "Mãe de um dos pais."
+    },
+    {
+      "id": "r-bdb130ee4f7c42ae",
+      "version": 1,
+      "lesson": "a1-u04-ownership",
+      "word": "r-7a1aa1db483f4cae",
+      "example": "r-b449b38f894c4d08",
+      "front": "nephew",
+      "back": "sobrinho",
+      "category": "Emma's Bike",
+      "level": "A1",
+      "why": "Filho de um irmão ou de uma irmã."
+    },
+    {
+      "id": "r-fbd1892b700b4164",
+      "version": 1,
+      "lesson": "a1-u04-ownership",
+      "word": "r-ff964266a9324b2e",
+      "example": "r-7f0549b7a7674787",
+      "front": "niece",
+      "back": "sobrinha",
+      "category": "Emma's Bike",
+      "level": "A1",
+      "why": "Filha de um irmão ou de uma irmã."
     }
   ],
   "exercises": [

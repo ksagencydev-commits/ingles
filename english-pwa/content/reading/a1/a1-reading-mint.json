@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-mint",
+  "title": "Fresh Mint",
+  "level": "A1",
+  "version": 1,
+  "genre": "Natureza",
+  "synopsis": "Uma planta na cozinha.",
+  "en": "Mint grows in a pot by our kitchen window. I pick two leaves and rub them in my hands. Now my fingers smell like Grandma's tea.",
+  "pt": "Hortelã cresce em um vaso perto da janela da cozinha. Colho duas folhas e as esfrego nas mãos. Agora meus dedos têm cheiro do chá da vovó.",
+  "minutes": 1,
+  "vocabulary": [
+    "mint=hortelã",
+    "leaves=folhas"
+  ],
+  "question": "Quantas folhas são colhidas?",
+  "answer": {
+    "id": "a1-reading-mint-detail",
+    "version": 1,
+    "value": "Duas",
+    "why": "Two modifica leaves.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que a avó provavelmente põe no chá?",
+    "answer": {
+      "id": "a1-reading-mint-infer",
+      "version": 1,
+      "value": "Hortelã",
+      "why": "O cheiro das folhas lembra a bebida.",
+      "variants": []
+    }
+  }
+}

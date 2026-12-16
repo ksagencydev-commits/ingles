@@ -20,9 +20,16 @@ export default function Bank<T>({
   useEffect(() => {
     const ctrl = new AbortController();
     fail(false);
-    fetch("./content/" + kind + "/" + (id ? id.slice(0,2)+"/" + id : "index") + ".json", {
-      signal: ctrl.signal,
-    })
+    fetch(
+      "./content/" +
+        kind +
+        "/" +
+        (id ? id.slice(0, 2) + "/" + id : "index") +
+        ".json",
+      {
+        signal: ctrl.signal,
+      },
+    )
       .then((r) => r.json())
       .then((v) => (id ? set(v) : list(v)))
       .catch(() => {

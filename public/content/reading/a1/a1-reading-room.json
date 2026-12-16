@@ -5,8 +5,8 @@
   "version": 1,
   "genre": "Viagem",
   "synopsis": "Um hóspede procura o quarto.",
-  "en": "The woman at the desk gives me a key. I read the number and go to room six. The key does not work. I turn it around and see a nine.",
-  "pt": "A mulher na recepção me dá uma chave. Leio o número e vou até o quarto seis. A chave não funciona. Eu a viro e vejo um nove.",
+  "en": "The woman at the desk gives me a key. I read the number and go to room six. The key does not work. I turn the key upside down and see a nine.",
+  "pt": "A mulher na recepção me dá uma chave. Leio o número e vou até o quarto seis. A chave não funciona. Viro a chave de cabeça para baixo e vejo um nove.",
   "minutes": 1,
   "vocabulary": [
     "desk=balcão",
@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-room-detail",
     "version": 1,
-    "value": "Primeiro tenta o quarto seis.",
-    "why": "Primeiro tenta o quarto seis.",
+    "value": "Primeiro tenta o quarto seis",
+    "why": "O primeiro destino é room six. Só depois aparece o número nove.",
     "variants": []
   },
   "inference": {

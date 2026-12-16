@@ -1,0 +1,1269 @@
+{
+  "version": 1,
+  "id": "a1-u01-spelling",
+  "level": "A1",
+  "unit": "a1-u01",
+  "title": "The Alphabet",
+  "pt": "Alfabeto e soletração",
+  "objectives": [
+    "Soletrar nomes e confirmar letras em um cadastro"
+  ],
+  "requires": [],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1ce3eb1147b34ae7",
+      "title": "Para que serve",
+      "body": "O alfabeto inglês tem 26 letras. Para soletrar uma palavra, diga o nome de cada letra na ordem em que aparece. Por exemplo, para soletrar CAT (gato), diga “cí, êi, tí”. Ao ler a palavra inteira, o som muda. A letra A se chama “êi”, mas em cat soa entre o “é” e o “á” do português."
+    },
+    {
+      "version": 1,
+      "id": "r-db4e04e43de94c19",
+      "title": "Como usar",
+      "body": "Pergunte How do you spell it? (Como se soletra isso?). Se a pessoa ainda não sabe a que você se refere, troque it por your name. Responda com as letras separadas. Para duas letras iguais seguidas, você pode repetir a letra ou usar double antes dela. Em Lee, diga L-E-E ou L, double E. Double não se aplica às duas letras A de Ana, pois estão separadas."
+    },
+    {
+      "version": 1,
+      "id": "r-7e7b4aae2ce84c29",
+      "title": "Compare e pratique",
+      "body": "Se B e P ficarem parecidos ao telefone, use uma palavra conhecida como pista. B as in book significa B de book. Confirme com Is that B? e corrija com No, it's P. O Z pode se chamar zee nos Estados Unidos ou zed no Reino Unido. A grafia permanece a mesma. Pratique lendo a tabela e depois cubra os sons e soletre seu primeiro nome."
+    }
+  ],
+  "table": [
+    [
+      "A",
+      "êi"
+    ],
+    [
+      "B",
+      "bí"
+    ],
+    [
+      "C",
+      "cí"
+    ],
+    [
+      "D",
+      "dí"
+    ],
+    [
+      "E",
+      "í"
+    ],
+    [
+      "F",
+      "éf"
+    ],
+    [
+      "G",
+      "djí"
+    ],
+    [
+      "H",
+      "êitch"
+    ],
+    [
+      "I",
+      "ái"
+    ],
+    [
+      "J",
+      "djêi"
+    ],
+    [
+      "K",
+      "kêi"
+    ],
+    [
+      "L",
+      "él"
+    ],
+    [
+      "M",
+      "ém"
+    ],
+    [
+      "N",
+      "én"
+    ],
+    [
+      "O",
+      "ôu"
+    ],
+    [
+      "P",
+      "pí"
+    ],
+    [
+      "Q",
+      "kíu"
+    ],
+    [
+      "R",
+      "ár"
+    ],
+    [
+      "S",
+      "és"
+    ],
+    [
+      "T",
+      "tí"
+    ],
+    [
+      "U",
+      "iú"
+    ],
+    [
+      "V",
+      "ví"
+    ],
+    [
+      "W",
+      "dâ-bol-iu"
+    ],
+    [
+      "X",
+      "éks"
+    ],
+    [
+      "Y",
+      "uái"
+    ],
+    [
+      "Z",
+      "zí"
+    ]
+  ],
+  "summary": "Diga cada letra na ordem e confirme as que soam parecidas.",
+  "mistakes": [
+    "O nome da letra E é “i”. Para a letra I, diga “ái”.",
+    "Não acrescente um i depois de F ou S. Termine no som de ar."
+  ],
+  "expressions": [
+    "How do you spell it?",
+    "B as in book",
+    "Is that right?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0e599c44826f460c",
+      "en": "The first letter is M.",
+      "pt": "A primeira letra é M."
+    },
+    {
+      "version": 1,
+      "id": "r-b98b5131da874e65",
+      "en": "Can you spell Ana?",
+      "pt": "Pode soletrar Ana?"
+    },
+    {
+      "version": 1,
+      "id": "r-dc8506c75b814431",
+      "en": "Your name is on the list.",
+      "pt": "Seu nome está na lista."
+    },
+    {
+      "version": 1,
+      "id": "r-6567c97b936342e9",
+      "en": "My first name is Jo.",
+      "pt": "Meu primeiro nome é Jo."
+    },
+    {
+      "version": 1,
+      "id": "r-ffaa25e99e314b5c",
+      "en": "Is Lima your last name?",
+      "pt": "Lima é seu sobrenome?"
+    },
+    {
+      "version": 1,
+      "id": "r-0b99b50688514808",
+      "en": "It's B, E, double L.",
+      "pt": "É B, E, dois eles."
+    },
+    {
+      "version": 1,
+      "id": "r-46681588906942c0",
+      "en": "Say it again, please.",
+      "pt": "Diga de novo, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-c462e1c0926149b0",
+      "en": "Please spell it slowly.",
+      "pt": "Por favor, soletre devagar."
+    },
+    {
+      "version": 1,
+      "id": "r-e644edb0821c477b",
+      "en": "Write your name here.",
+      "pt": "Escreva seu nome aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-3db34b3c5cca4ca9",
+      "en": "Yes, that's right.",
+      "pt": "Sim, está certo."
+    },
+    {
+      "id": "r-afef2bf64c44401d",
+      "version": 1,
+      "en": "My nickname is Jo.",
+      "pt": "Meu apelido é Jo."
+    },
+    {
+      "id": "r-b0501b547cbb4f9c",
+      "version": 1,
+      "en": "Use a capital letter for Lima.",
+      "pt": "Use uma letra maiúscula em Lima."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4eaac6729e834be8",
+      "level": "A1",
+      "en": "letter",
+      "pt": "letra",
+      "definition": "Em um formulário, indica um sinal do alfabeto. Também pode significar carta.",
+      "ipa": "/ˈlɛtər/",
+      "pos": "substantivo",
+      "category": "The Alphabet",
+      "example": "r-0e599c44826f460c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "letter"
+      ],
+      "collocation": "capital letter",
+      "usage": "Combinação frequente em contexto: capital letter.",
+      "error": "Não confunda letter com a palavra inteira, word.",
+      "tts": "letter",
+      "pronunciation": "lé-ter"
+    },
+    {
+      "version": 1,
+      "id": "r-a257837783b745af",
+      "level": "A1",
+      "en": "spell",
+      "pt": "soletrar",
+      "definition": "Indica dizer ou escrever as letras em ordem.",
+      "ipa": "/spɛl/",
+      "pos": "verbo",
+      "category": "The Alphabet",
+      "example": "r-b98b5131da874e65",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spell",
+        "spelling"
+      ],
+      "collocation": "spell a name",
+      "usage": "Combinação frequente em contexto: spell a name.",
+      "error": "Não acrescente e antes de sp.",
+      "tts": "spell",
+      "pronunciation": "spél"
+    },
+    {
+      "version": 1,
+      "id": "r-a8c96c68a0394d5e",
+      "level": "A1",
+      "en": "name",
+      "pt": "nome",
+      "definition": "Identifica uma pessoa. Full name inclui o sobrenome.",
+      "ipa": "/neɪm/",
+      "pos": "substantivo",
+      "category": "The Alphabet",
+      "example": "r-dc8506c75b814431",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "name",
+        "named"
+      ],
+      "collocation": "full name",
+      "usage": "Combinação frequente em contexto: full name.",
+      "error": "O e final é silencioso.",
+      "tts": "name",
+      "pronunciation": "nêim"
+    },
+    {
+      "version": 1,
+      "id": "r-28b6d9879d7d458c",
+      "level": "A1",
+      "en": "first",
+      "pt": "primeiro",
+      "definition": "Indica a posição inicial.",
+      "ipa": "/fɝst/",
+      "pos": "adjetivo",
+      "category": "The Alphabet",
+      "example": "r-6567c97b936342e9",
+      "synonyms": [],
+      "antonyms": [
+        "last"
+      ],
+      "family": [
+        "first"
+      ],
+      "collocation": "first name",
+      "usage": "Combinação frequente em contexto: first name.",
+      "error": "First name é o nome, não o sobrenome.",
+      "tts": "first",
+      "pronunciation": "fârst"
+    },
+    {
+      "version": 1,
+      "id": "r-afe2b1c3fc1f41bd",
+      "level": "A1",
+      "en": "last",
+      "pt": "último",
+      "definition": "Em last name, identifica o sobrenome.",
+      "ipa": "/læst/",
+      "pos": "adjetivo",
+      "category": "The Alphabet",
+      "example": "r-ffaa25e99e314b5c",
+      "synonyms": [
+        "final"
+      ],
+      "antonyms": [
+        "first"
+      ],
+      "family": [
+        "last"
+      ],
+      "collocation": "last name",
+      "usage": "Combinação frequente em contexto: last name.",
+      "error": "Não traduza last name como apelido.",
+      "tts": "last",
+      "pronunciation": "lést"
+    },
+    {
+      "version": 1,
+      "id": "r-df6a70ad4c4f4dc4",
+      "level": "A1",
+      "en": "double",
+      "pt": "duplo",
+      "definition": "Indica duas ocorrências seguidas.",
+      "ipa": "/ˈdʌbəl/",
+      "pos": "adjetivo",
+      "category": "The Alphabet",
+      "example": "r-0b99b50688514808",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "double",
+        "doubled"
+      ],
+      "collocation": "double L",
+      "usage": "Combinação frequente em contexto: double L.",
+      "error": "Use antes da letra repetida.",
+      "tts": "double",
+      "pronunciation": "dâ-bol"
+    },
+    {
+      "version": 1,
+      "id": "r-20166a05cee646d6",
+      "level": "A1",
+      "en": "again",
+      "pt": "de novo",
+      "definition": "Pede ou indica repetição.",
+      "ipa": "/əˈɡɛn/",
+      "pos": "advérbio",
+      "category": "The Alphabet",
+      "example": "r-46681588906942c0",
+      "synonyms": [
+        "once more"
+      ],
+      "antonyms": [],
+      "family": [
+        "again"
+      ],
+      "collocation": "say again",
+      "usage": "Combinação frequente em contexto: say again.",
+      "error": "Não troque por against, contra.",
+      "tts": "again",
+      "pronunciation": "a-guén"
+    },
+    {
+      "version": 1,
+      "id": "r-b3cdfe81d9f24ad3",
+      "level": "A1",
+      "en": "slowly",
+      "pt": "devagar",
+      "definition": "Modifica o ritmo de uma ação.",
+      "ipa": "/ˈsloʊli/",
+      "pos": "advérbio",
+      "category": "The Alphabet",
+      "example": "r-c462e1c0926149b0",
+      "synonyms": [],
+      "antonyms": [
+        "quickly"
+      ],
+      "family": [
+        "slowly",
+        "slow"
+      ],
+      "collocation": "speak slowly",
+      "usage": "Combinação frequente em contexto: speak slowly.",
+      "error": "Não confunda com quietly, em voz baixa.",
+      "tts": "slowly",
+      "pronunciation": "slôu-li"
+    },
+    {
+      "version": 1,
+      "id": "r-64686004b4ad4377",
+      "level": "A1",
+      "en": "write",
+      "pt": "escrever",
+      "definition": "Registrar por escrito.",
+      "ipa": "/raɪt/",
+      "pos": "verbo",
+      "category": "The Alphabet",
+      "example": "r-e644edb0821c477b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "write",
+        "writer",
+        "writing"
+      ],
+      "collocation": "write down",
+      "usage": "Combinação frequente em contexto: write down.",
+      "error": "O w inicial não é pronunciado.",
+      "tts": "write",
+      "pronunciation": "ráit"
+    },
+    {
+      "version": 1,
+      "id": "r-5a75d4e5bc0644aa",
+      "level": "A1",
+      "en": "right",
+      "pt": "correto",
+      "definition": "Confirma a exatidão de uma informação.",
+      "ipa": "/raɪt/",
+      "pos": "adjetivo",
+      "category": "The Alphabet",
+      "example": "r-3db34b3c5cca4ca9",
+      "synonyms": [
+        "correct"
+      ],
+      "antonyms": [
+        "wrong"
+      ],
+      "family": [
+        "right"
+      ],
+      "collocation": "that's right",
+      "usage": "Combinação frequente em contexto: that's right.",
+      "error": "Em uma confirmação, não indica direção.",
+      "tts": "right",
+      "pronunciation": "ráit"
+    },
+    {
+      "id": "r-2f17f3faab594892",
+      "version": 1,
+      "en": "nickname",
+      "pt": "apelido",
+      "ipa": "/ˈnɪkneɪm/",
+      "pronunciation": "ník-nêim",
+      "pos": "substantivo",
+      "collocation": "a short nickname",
+      "usage": "Nome informal usado por amigos.",
+      "definition": "Nome informal usado por amigos.",
+      "error": "Last name é sobrenome.",
+      "level": "A1",
+      "category": "The Alphabet",
+      "tts": "nickname",
+      "example": "r-afef2bf64c44401d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nickname"
+      ]
+    },
+    {
+      "id": "r-5580033ce8224be4",
+      "version": 1,
+      "en": "capital letter",
+      "pt": "letra maiúscula",
+      "ipa": "/ˈkæpɪtəl ˈlɛtər/",
+      "pronunciation": "ké-pi-tol lé-ter",
+      "pos": "expressão",
+      "collocation": "start with a capital letter",
+      "usage": "Forma usada para iniciar nomes próprios.",
+      "definition": "Forma usada para iniciar nomes próprios.",
+      "error": "Capital aqui não indica uma cidade.",
+      "level": "A1",
+      "category": "The Alphabet",
+      "tts": "capital letter",
+      "example": "r-b0501b547cbb4f9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "capital letter"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9da75561201c4dc9",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-4eaac6729e834be8",
+      "example": "r-0e599c44826f460c",
+      "front": "letter",
+      "back": "letra",
+      "category": "The Alphabet",
+      "why": "Em um formulário, indica um sinal do alfabeto. Também pode significar carta."
+    },
+    {
+      "version": 1,
+      "id": "r-6d3d1efd97b94490",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-a257837783b745af",
+      "example": "r-b98b5131da874e65",
+      "front": "spell",
+      "back": "soletrar",
+      "category": "The Alphabet",
+      "why": "Indica dizer ou escrever as letras em ordem."
+    },
+    {
+      "version": 1,
+      "id": "r-d9fb737152f24720",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-a8c96c68a0394d5e",
+      "example": "r-dc8506c75b814431",
+      "front": "name",
+      "back": "nome",
+      "category": "The Alphabet",
+      "why": "Identifica uma pessoa. Full name inclui o sobrenome."
+    },
+    {
+      "version": 1,
+      "id": "r-613c45a21f8347a2",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-28b6d9879d7d458c",
+      "example": "r-6567c97b936342e9",
+      "front": "first",
+      "back": "primeiro",
+      "category": "The Alphabet",
+      "why": "Indica a posição inicial."
+    },
+    {
+      "version": 1,
+      "id": "r-432de9f2d158437e",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-afe2b1c3fc1f41bd",
+      "example": "r-ffaa25e99e314b5c",
+      "front": "last",
+      "back": "último",
+      "category": "The Alphabet",
+      "why": "Em last name, identifica o sobrenome."
+    },
+    {
+      "version": 1,
+      "id": "r-5b5a3f7b44984e86",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-df6a70ad4c4f4dc4",
+      "example": "r-0b99b50688514808",
+      "front": "double",
+      "back": "duplo",
+      "category": "The Alphabet",
+      "why": "Indica duas ocorrências seguidas."
+    },
+    {
+      "version": 1,
+      "id": "r-118294c4164d49af",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-20166a05cee646d6",
+      "example": "r-46681588906942c0",
+      "front": "again",
+      "back": "de novo",
+      "category": "The Alphabet",
+      "why": "Pede ou indica repetição."
+    },
+    {
+      "version": 1,
+      "id": "r-a259a99f08f444a4",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-b3cdfe81d9f24ad3",
+      "example": "r-c462e1c0926149b0",
+      "front": "slowly",
+      "back": "devagar",
+      "category": "The Alphabet",
+      "why": "Modifica o ritmo de uma ação."
+    },
+    {
+      "version": 1,
+      "id": "r-39cf48ab9a5c4b62",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-64686004b4ad4377",
+      "example": "r-e644edb0821c477b",
+      "front": "write",
+      "back": "escrever",
+      "category": "The Alphabet",
+      "why": "Registrar por escrito."
+    },
+    {
+      "version": 1,
+      "id": "r-4b77d05b9b644521",
+      "level": "A1",
+      "lesson": "a1-u01-spelling",
+      "word": "r-5a75d4e5bc0644aa",
+      "example": "r-3db34b3c5cca4ca9",
+      "front": "right",
+      "back": "correto",
+      "category": "The Alphabet",
+      "why": "Confirma a exatidão de uma informação."
+    },
+    {
+      "id": "r-914cc23663534aef",
+      "version": 1,
+      "lesson": "a1-u01-spelling",
+      "word": "r-2f17f3faab594892",
+      "example": "r-afef2bf64c44401d",
+      "front": "nickname",
+      "back": "apelido",
+      "category": "The Alphabet",
+      "level": "A1",
+      "why": "Nome informal usado por amigos."
+    },
+    {
+      "id": "r-a6d88b6402ba40e7",
+      "version": 1,
+      "lesson": "a1-u01-spelling",
+      "word": "r-5580033ce8224be4",
+      "example": "r-b0501b547cbb4f9c",
+      "front": "capital letter",
+      "back": "letra maiúscula",
+      "category": "The Alphabet",
+      "level": "A1",
+      "why": "Forma usada para iniciar nomes próprios."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-1a566c1171be4c2f",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escolha",
+      "prompt": "Que letra tem o nome “ái”?",
+      "difficulty": 1,
+      "options": [
+        "E",
+        "I",
+        "A"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-917929abbde34b5c",
+        "value": "I",
+        "variants": [],
+        "why": "I tem o mesmo som do pronome inglês para eu."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spelling",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-033ba76822784b62",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escolha",
+      "prompt": "Como pedir a grafia de um nome?",
+      "difficulty": 1,
+      "options": [
+        "How do you spell it?",
+        "What does it mean?",
+        "How do you say it?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-55ed9dff074e4fce",
+        "value": "How do you spell it?",
+        "variants": [],
+        "why": "Spell pede as letras em sequência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spelling",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94586868e1844252",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escolha",
+      "prompt": "Qual sobrenome corresponde a H, I, double L?",
+      "difficulty": 1,
+      "options": [
+        "Hil",
+        "Hile",
+        "Hill"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ab3e722632d24e1f",
+        "value": "Hill",
+        "variants": [],
+        "why": "Double L indica duas letras L no fim do nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spelling",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb9c0a11aa6b4310",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escolha",
+      "prompt": "Você ouviu “djêi”. Qual letra anota?",
+      "difficulty": 1,
+      "options": [
+        "G",
+        "J",
+        "K"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa5ff1fe0c7c4050",
+        "value": "J",
+        "variants": [],
+        "why": "G termina em “i”, J termina em “êi”."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spelling",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-139e67ce41f146c6",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escolha",
+      "prompt": "Qual nome contém duas letras iguais consecutivas?",
+      "difficulty": 1,
+      "options": [
+        "Anna",
+        "Ana",
+        "Alan"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-56dc19effbaf4508",
+        "value": "Anna",
+        "variants": [],
+        "why": "Os dois N estão lado a lado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spelling",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3bd52502266a4026",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Lacuna",
+      "prompt": "Complete com o verbo soletrar. Can you ___ it?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-16b48e5bb98448b5",
+        "value": "spell",
+        "variants": [],
+        "why": "Can vem antes do verbo na forma básica."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spelling",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-89e4931e3760418e",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Lacuna",
+      "prompt": "Complete com o oposto de first. My ___ name is Costa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b231d46380684d19",
+        "value": "last",
+        "variants": [],
+        "why": "Last name indica sobrenome."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spelling",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-750b0b47fc624bd7",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Lacuna",
+      "prompt": "Peça repetição. Say it ___, please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-19ec5b8db55a4301",
+        "value": "again",
+        "variants": [],
+        "why": "Again pede outra vez."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spelling",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e218dfa28ab64d97",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Lacuna",
+      "prompt": "P de pen em inglês. P ___ in pen.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1643130c483d45fe",
+        "value": "as",
+        "variants": [],
+        "why": "As in introduz a palavra usada como pista."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spelling",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb73b5b9acc84250",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escrita",
+      "prompt": "Escreva o nome ditado L, U, double C, A.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de37be16804d4d70",
+        "value": "Lucca",
+        "variants": [],
+        "why": "Double C representa CC."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spelling",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbfc90f90ada41a1",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escrita",
+      "prompt": "Escreva sem espaços a sigla “bí, bí, cí”.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c7468bcf8cfb4e35",
+        "value": "BBC",
+        "variants": [],
+        "why": "Dois B seguidos de C."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spelling",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbd92af849c94d35",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Escrita",
+      "prompt": "Organize a pergunta. spell / you / how / do / Leo",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-294358b1a8ae4404",
+        "value": "How do you spell Leo?",
+        "variants": [],
+        "why": "How abre a pergunta e do aparece antes de you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spelling",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-366a2a18fd6f493a",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês usando slowly. Escreva devagar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e922f93acb224982",
+        "value": "Write slowly.",
+        "variants": [],
+        "why": "Slowly indica como escrever."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spelling",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b0c3d8beb0d4a8b",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Tradução",
+      "prompt": "Traduza para português. Is that right?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-400b953383c64c1c",
+        "value": "Está certo?",
+        "variants": [
+          "Isso está certo?",
+          "Está correto?",
+          "Isso está correto?"
+        ],
+        "why": "A pessoa busca confirmação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spelling",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c44f0eeaf9f54ac1",
+      "level": "A1",
+      "unit": "a1-u01",
+      "lesson": "a1-u01-spelling",
+      "kind": "Tradução",
+      "prompt": "Traduza usando first. Meu primeiro nome é Rita.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a1825821a7346bf",
+        "value": "My first name is Rita.",
+        "variants": [],
+        "why": "My indica de quem é o nome."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spelling",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f481b184607f4c5d",
+    "en": "My name is Ella. That's E, double L, A. Please write it on my card.",
+    "pt": "Meu nome é Ella. É E, dois eles e A. Por favor, escreva no meu cartão."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a538614b6ad24fd0",
+    "level": "A1",
+    "title": "Two badges",
+    "en": "I have two badges. One says Sam. One says Sami. My name is S-A-M-I. The green badge is for Sam.",
+    "pt": "Tenho dois crachás. Um diz Sam. O outro diz Sami. Meu nome é S-A-M-I. O crachá verde é do Sam.",
+    "question": "Qual é o nome de quem está falando?",
+    "answer": {
+      "version": 1,
+      "id": "r-df2c872d17e0404f",
+      "value": "Sami",
+      "variants": [],
+      "why": "A última letra I distingue a pessoa de Sam."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A última letra I distingue a pessoa de Sam.",
+    "minutes": 1,
+    "vocabulary": [
+      "letter",
+      "spell",
+      "name",
+      "first",
+      "last",
+      "double",
+      "again",
+      "slowly",
+      "write",
+      "right"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-925d5c0cb5e246f0",
+    "level": "A1",
+    "en": "My last name is Bell. B as in book, E, double L.",
+    "pt": "Meu sobrenome é Bell. B de book, E e dois eles.",
+    "question": "Escreva o sobrenome ouvido.",
+    "answer": {
+      "version": 1,
+      "id": "r-262520bd169a4c60",
+      "value": "Bell",
+      "variants": [],
+      "why": "A pista book esclarece a primeira letra."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d9055e5735d1406c",
+    "level": "A1",
+    "prompt": "Soletre um nome e destaque uma letra repetida.",
+    "en": "My name is Tess. T, E, double S.",
+    "pt": "Meu nome é Tess. T, E e dois esses.",
+    "criteria": [
+      "Mantive a ordem?",
+      "Deixei a repetição clara?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "letter",
+      "spell",
+      "name",
+      "first",
+      "last",
+      "double",
+      "again",
+      "slowly",
+      "write",
+      "right"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-7fc7cc7d70b64dfe",
+    "level": "A1",
+    "context": "Na recepção de um clube",
+    "objective": "Soletrar nomes e confirmar letras em um cadastro",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c91be80d9f034862",
+        "en": "Your last name, please?",
+        "pt": "Seu sobrenome, por favor?",
+        "speaker": "A",
+        "next": [
+          "r-6016ef37dda444b8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6016ef37dda444b8",
+        "en": "Reis.",
+        "pt": "Reis.",
+        "speaker": "B",
+        "next": [
+          "r-7f9d452d3f16472d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7f9d452d3f16472d",
+        "en": "How do you spell that?",
+        "pt": "Como se soletra?",
+        "speaker": "A",
+        "next": [
+          "r-88536dd83e2e44e6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-88536dd83e2e44e6",
+        "en": "R-E-I-S.",
+        "pt": "R-E-I-S.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u01-spelling-exam",
+    "level": "A1",
+    "target": "a1-u01-spelling",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-24c4e1b5fbf94b5a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete a pergunta. How ___ you spell Max?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-44c448db243f41d0",
+          "value": "do",
+          "variants": [],
+          "why": "Do acompanha you nessa pergunta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1f2b484881714b3b",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra indica duas letras juntas e iguais?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-91c756a81e22491f",
+          "value": "double",
+          "variants": [],
+          "why": "Double antecede a letra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a00ecb45d5f94a97",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "My card says Lia, but I'm Mia. Qual é a primeira letra correta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c57ceee6c9b14a5d",
+          "value": "M",
+          "variants": [],
+          "why": "But introduz a correção para Mia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-63cf60af5f0043e6",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça a soletração de um sobrenome.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bc7981a1900847fd",
+          "value": "How do you spell your last name?",
+          "variants": [],
+          "why": "Confira a ordem do you e o uso de last name."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d35223cf29cf47ff",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando again. Diga de novo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5c0d7f694fdb4a6a",
+          "value": "Say it again.",
+          "variants": [
+            "Say that again."
+          ],
+          "why": "Again pede repetição do que foi dito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b9d3c5fad0714c34",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que nome aparece na gravação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ff089903622a4c23",
+          "value": "Finn",
+          "variants": [],
+          "why": "O N se repete."
+        },
+        "source": "My name is Finn. F, I, double N."
+      },
+      {
+        "version": 1,
+        "id": "r-16102709ec4243b9",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Dite a sigla TV e dê uma pista para T.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ae690ae7ca1545e9",
+          "value": "T as in tea, V.",
+          "variants": [],
+          "why": "Diga “tí” e “ví” com uma pausa entre eles."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "a1-text-the-map-in-my-pocket",
+  "version": 1,
+  "level": "A1",
+  "name": "The Map in My Pocket",
+  "theme": "Aventura",
+  "size": "Curto",
+  "counts": [
+    26,
+    24
+  ],
+  "title": "The Map in My Pocket",
+  "genre": "Narrativa",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-map-in-my-pocket-48e89355",
+        "version": 1,
+        "en": "Two paths start at the bridge. The map in my pocket is old.",
+        "pt": "Dois caminhos começam na ponte. O mapa no meu bolso é antigo.",
+        "alternatives": [
+          "Duas trilhas começam na ponte. O mapa que tenho no bolso é velho."
+        ],
+        "english": [
+          "Two trails start at the bridge. The map in my pocket is old."
+        ],
+        "synonyms": [
+          [
+            "paths",
+            "caminhos",
+            "trilhas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 50,
+        "why": "Start não recebe s com sujeito plural."
+      },
+      {
+        "id": "a1-text-the-map-in-my-pocket-3a2974ca",
+        "version": 1,
+        "en": "A sign says “Lake” and points to the left. We follow the sign.",
+        "pt": "Uma placa diz “Lago” e aponta para a esquerda. Seguimos a placa.",
+        "alternatives": [
+          "Uma placa indica “Lago” e aponta para a esquerda. Seguimos a indicação."
+        ],
+        "english": [
+          "A sign reads “Lake” and points left. We follow the sign."
+        ],
+        "synonyms": [
+          [
+            "left",
+            "esquerda"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Says e points têm o mesmo sujeito singular."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "paths · caminhos · trilhas",
+    "left · esquerda"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-map-in-my-pocket-question",
+      "version": 1,
+      "prompt": "Qual caminho leva ao lago?",
+      "value": "O da esquerda.",
+      "variants": [],
+      "why": "A placa indica a direção do lago."
+    }
+  ]
+}

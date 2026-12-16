@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-make-a-folder",
+  "version": 1,
+  "level": "A1",
+  "name": "Make a Folder",
+  "theme": "Tecnologia",
+  "size": "Curto",
+  "counts": [
+    24,
+    23
+  ],
+  "title": "Make a Folder",
+  "genre": "Instruções",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 24,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-make-a-folder-90cbc4f9",
+        "version": 1,
+        "en": "Click the blue button and choose New Folder. Give the folder a short name.",
+        "pt": "Clique no botão azul e escolha Nova pasta. Dê um nome curto à pasta.",
+        "alternatives": [
+          "Clique no botão azul e selecione Nova pasta. Escolha um nome curto para a pasta."
+        ],
+        "english": [
+          "Click the blue button and select New Folder. Give the folder a short name."
+        ],
+        "synonyms": [
+          [
+            "folder",
+            "pasta"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Click e choose são instruções no imperativo."
+      },
+      {
+        "id": "a1-text-make-a-folder-64936a24",
+        "version": 1,
+        "en": "Open the folder. Put your photos of animals in it.",
+        "pt": "Abra a pasta. Coloque nela suas fotos de animais.",
+        "alternatives": [
+          "Abra a pasta. Ponha suas fotos de animais dentro dela."
+        ],
+        "english": [
+          "Open the folder and put your animal photos in it."
+        ],
+        "synonyms": [
+          [
+            "open",
+            "abra"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "It substitui folder na segunda instrução."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "folder · pasta",
+    "open · abra"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-make-a-folder-question",
+      "version": 1,
+      "prompt": "O que deve ficar na pasta?",
+      "value": "Fotos de animais.",
+      "variants": [],
+      "why": "A última frase especifica o conteúdo."
+    }
+  ]
+}

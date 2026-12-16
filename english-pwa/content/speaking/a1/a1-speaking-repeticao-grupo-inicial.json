@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-repeticao-grupo-inicial",
+  "title": "Repetição · Grupo inicial",
+  "level": "A1",
+  "version": 1,
+  "en": "School. School bus. My school bus.",
+  "pt": "Escola. Ônibus escolar. Meu ônibus escolar.",
+  "prompt": "Comece pelo som de s e amplie a expressão a cada repetição.",
+  "seconds": 10,
+  "vocabulary": [
+    "school = escola",
+    "bus = ônibus"
+  ],
+  "criteria": [
+    "Evitei uma vogal antes de school?",
+    "Acrescentei my no final da sequência?"
+  ]
+}

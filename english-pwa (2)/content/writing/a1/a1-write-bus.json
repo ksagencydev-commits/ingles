@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-bus",
+  "level": "A1",
+  "topic": "Um atraso",
+  "objective": "Seu desafio é narrar a saída, explicar o atraso e informar a chegada.",
+  "words": 19,
+  "questions": [
+    "Quando saiu de casa?",
+    "Por que precisou mudar o transporte?",
+    "Quanto tempo de atraso teve?"
+  ],
+  "vocabulary": [
+    "missed · perdi",
+    "walked · fui a pé"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Narrar a saída",
+    "Explicar o atraso",
+    "Informar a chegada"
+  ],
+  "starters": [
+    "I left at …",
+    "I arrived …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como so?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-bus-model",
+    "en": "I left home at eight. I missed the bus, so I walked to school. I arrived ten minutes late.",
+    "pt": "Saí de casa às oito. Perdi o ônibus, então fui a pé para a escola. Cheguei dez minutos atrasado.",
+    "intro": "At eight dá uma referência para entender o atraso.",
+    "development": "So apresenta a caminhada como consequência de perder o ônibus.",
+    "ending": "Ten minutes permite medir o atraso na chegada.",
+    "grammar": "Missed, walked e arrived marcam ações concluídas.",
+    "rewrite": "Inclua um pedido de desculpas."
+  }
+}

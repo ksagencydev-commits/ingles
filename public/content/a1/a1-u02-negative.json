@@ -120,6 +120,18 @@
       "id": "r-ec5684086fcd4c63",
       "en": "The bus is not empty.",
       "pt": "O ônibus não está vazio."
+    },
+    {
+      "id": "r-ef65fa94d7004973",
+      "version": 1,
+      "en": "This seat is not available.",
+      "pt": "Este lugar não está disponível."
+    },
+    {
+      "id": "r-6466a410f0ee4fe1",
+      "version": 1,
+      "en": "The number is wrong.",
+      "pt": "O número está errado."
     }
   ],
   "words": [
@@ -362,6 +374,50 @@
       "error": "Não confunda com full, cheio.",
       "tts": "empty",
       "pronunciation": "émp-ti"
+    },
+    {
+      "id": "r-146f9a512c5e406f",
+      "version": 1,
+      "en": "available",
+      "pt": "disponível",
+      "ipa": "/əˈveɪləbəl/",
+      "pronunciation": "a-vêi-la-bol",
+      "pos": "adjetivo",
+      "collocation": "available today",
+      "usage": "Pode ser usado ou contatado.",
+      "definition": "Pode ser usado ou contatado.",
+      "error": "Não significa necessariamente grátis.",
+      "level": "A1",
+      "category": "Not Today",
+      "tts": "available",
+      "example": "r-ef65fa94d7004973",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ]
+    },
+    {
+      "id": "r-9229040f825443ab",
+      "version": 1,
+      "en": "wrong",
+      "pt": "errado",
+      "ipa": "/rɔŋ/",
+      "pronunciation": "róng",
+      "pos": "adjetivo",
+      "collocation": "wrong number",
+      "usage": "Que não corresponde ao esperado.",
+      "definition": "Que não corresponde ao esperado.",
+      "error": "Não pronuncie o w.",
+      "level": "A1",
+      "category": "Not Today",
+      "tts": "wrong",
+      "example": "r-6466a410f0ee4fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wrong"
+      ]
     }
   ],
   "cards": [
@@ -484,6 +540,30 @@
       "back": "vazio",
       "category": "Not Today",
       "why": "Sem conteúdo ou ocupante."
+    },
+    {
+      "id": "r-13d3e42ba1504f0d",
+      "version": 1,
+      "lesson": "a1-u02-negative",
+      "word": "r-146f9a512c5e406f",
+      "example": "r-ef65fa94d7004973",
+      "front": "available",
+      "back": "disponível",
+      "category": "Not Today",
+      "level": "A1",
+      "why": "Pode ser usado ou contatado."
+    },
+    {
+      "id": "r-927b7d4bdcff4345",
+      "version": 1,
+      "lesson": "a1-u02-negative",
+      "word": "r-9229040f825443ab",
+      "example": "r-6466a410f0ee4fe1",
+      "front": "wrong",
+      "back": "errado",
+      "category": "Not Today",
+      "level": "A1",
+      "why": "Que não corresponde ao esperado."
     }
   ],
   "exercises": [

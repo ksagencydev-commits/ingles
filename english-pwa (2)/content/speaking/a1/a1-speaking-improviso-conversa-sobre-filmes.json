@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-improviso-conversa-sobre-filmes",
+  "title": "Improviso · Conversa sobre filmes",
+  "level": "A1",
+  "version": 1,
+  "en": "You like action films. I like comedies because I love to laugh. Let's choose a funny film today.",
+  "pt": "Você gosta de filmes de ação. Gosto de comédias porque adoro rir. Vamos escolher um filme engraçado hoje.",
+  "prompt": "Um amigo prefere ação. Apresente outra preferência e sugira um filme, sem desqualificar a opinião dele.",
+  "seconds": 30,
+  "vocabulary": [
+    "funny = engraçado",
+    "laugh = rir"
+  ],
+  "criteria": [
+    "Reconheci o gosto da outra pessoa?",
+    "Sugeri uma opção?"
+  ]
+}

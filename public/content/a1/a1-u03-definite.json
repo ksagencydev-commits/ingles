@@ -120,6 +120,18 @@
       "id": "r-b9d87f614eb844c9",
       "en": "The library is near my house.",
       "pt": "A biblioteca fica perto da minha casa."
+    },
+    {
+      "id": "r-bf5d7945b9fb4674",
+      "version": 1,
+      "en": "The moon is bright.",
+      "pt": "A lua está brilhante."
+    },
+    {
+      "id": "r-8b0111cb895e4561",
+      "version": 1,
+      "en": "Please turn on the ceiling fan.",
+      "pt": "Por favor, ligue o ventilador de teto."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Lugar onde é possível consultar livros.",
       "error": "Livraria é bookstore.",
       "tts": "library"
+    },
+    {
+      "id": "r-5132131986794136",
+      "version": 1,
+      "en": "moon",
+      "pt": "lua",
+      "ipa": "/mun/",
+      "pronunciation": "mún",
+      "pos": "substantivo",
+      "collocation": "full moon",
+      "usage": "Satélite natural da Terra.",
+      "definition": "Satélite natural da Terra.",
+      "error": "Use the moon ao falar da nossa Lua.",
+      "level": "A1",
+      "category": "Which One?",
+      "tts": "moon",
+      "example": "r-bf5d7945b9fb4674",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "moon"
+      ]
+    },
+    {
+      "id": "r-c168a8eb7b504184",
+      "version": 1,
+      "en": "ceiling fan",
+      "pt": "ventilador de teto",
+      "ipa": "/ˈsilɪŋ fæn/",
+      "pronunciation": "sí-ling fén",
+      "pos": "expressão",
+      "collocation": "turn on the ceiling fan",
+      "usage": "Aparelho fixado acima do ambiente.",
+      "definition": "Aparelho fixado acima do ambiente.",
+      "error": "Ceiling vem antes de fan.",
+      "level": "A1",
+      "category": "Which One?",
+      "tts": "ceiling fan",
+      "example": "r-8b0111cb895e4561",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ceiling fan"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "biblioteca",
       "category": "Which One?",
       "why": "Lugar onde é possível consultar livros."
+    },
+    {
+      "id": "r-49283aae248744ec",
+      "version": 1,
+      "lesson": "a1-u03-definite",
+      "word": "r-5132131986794136",
+      "example": "r-bf5d7945b9fb4674",
+      "front": "moon",
+      "back": "lua",
+      "category": "Which One?",
+      "level": "A1",
+      "why": "Satélite natural da Terra."
+    },
+    {
+      "id": "r-d9a9511a75cf445b",
+      "version": 1,
+      "lesson": "a1-u03-definite",
+      "word": "r-c168a8eb7b504184",
+      "example": "r-8b0111cb895e4561",
+      "front": "ceiling fan",
+      "back": "ventilador de teto",
+      "category": "Which One?",
+      "level": "A1",
+      "why": "Aparelho fixado acima do ambiente."
     }
   ],
   "exercises": [

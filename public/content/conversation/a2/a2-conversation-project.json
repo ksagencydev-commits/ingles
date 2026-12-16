@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-project",
+  "title": "Dividindo o projeto",
+  "level": "A2",
+  "context": "Seu grupo vai apresentar uma cidade para a turma.",
+  "objective": "Escolha uma tarefa e negocie a divisão do trabalho.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-project-start",
+      "speaker": "Beto",
+      "en": "We need pictures and a few facts about the city. What can you do?",
+      "pt": "Precisamos de imagens e alguns fatos sobre a cidade. O que você pode fazer?",
+      "next": [
+        "a2-conversation-project-a",
+        "a2-conversation-project-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-project-a",
+      "speaker": "Você",
+      "en": "I'll take some photos if you write the text.",
+      "pt": "Vou tirar umas fotos se você escrever o texto.",
+      "next": [
+        "a2-conversation-project-aend"
+      ],
+      "why": "If apresenta a condição para dividir as tarefas."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-project-aend",
+      "speaker": "Beto",
+      "en": "Deal. Send me the pictures by Thursday.",
+      "pt": "Combinado. Envie as fotos até quinta.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-project-b",
+      "speaker": "Você",
+      "en": "I can make the slides. Have you found a map yet?",
+      "pt": "Posso montar os slides. Já encontrou um mapa?",
+      "next": [
+        "a2-conversation-project-bend"
+      ],
+      "why": "Yet no fim da pergunta verifica se a tarefa foi realizada."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-project-bend",
+      "speaker": "Beto",
+      "en": "Not yet. Let's look for one after class.",
+      "pt": "Ainda não. Vamos procurar um depois da aula.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Beto",
+    "Você"
+  ],
+  "vocabulary": [
+    "slides=slides",
+    "facts=fatos"
+  ],
+  "expressions": [
+    "I'll take some photos if you write the text.=Vou tirar umas fotos se você escrever o texto.",
+    "I can make the slides. Have you found a map yet?=Posso montar os slides. Já encontrou um mapa?"
+  ]
+}

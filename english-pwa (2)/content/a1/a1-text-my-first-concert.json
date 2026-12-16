@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-my-first-concert",
+  "version": 1,
+  "level": "A1",
+  "name": "My First Concert",
+  "theme": "Psicologia",
+  "size": "Curto",
+  "counts": [
+    26,
+    22
+  ],
+  "title": "My First Concert",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-my-first-concert-86ef6b00",
+        "version": 1,
+        "en": "My hands are cold before the concert. I sit at the piano and look for my sister.",
+        "pt": "Minhas mãos estão frias antes do concerto. Sento ao piano e procuro minha irmã.",
+        "alternatives": [
+          "Antes do concerto minhas mãos ficam frias. Sento-me ao piano e procuro a minha irmã."
+        ],
+        "english": [
+          "Before the concert my hands are cold. I sit at the piano and look for my sister."
+        ],
+        "synonyms": [
+          [
+            "look for",
+            "procurar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Look for significa procurar alguém ou algo."
+      },
+      {
+        "id": "a1-text-my-first-concert-f62096fb",
+        "version": 1,
+        "en": "She smiles at me. I play the first note.",
+        "pt": "Ela sorri para mim. Toco a primeira nota.",
+        "alternatives": [
+          "Ela me dá um sorriso. Eu toco a primeira nota."
+        ],
+        "english": [
+          "She gives me a smile. I play the first note."
+        ],
+        "synonyms": [
+          [
+            "note",
+            "nota"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Play tem sentido musical nesta cena."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "look for · procurar",
+    "note · nota"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-my-first-concert-question",
+      "version": 1,
+      "prompt": "O que ajuda a pessoa a começar?",
+      "value": "Ver o sorriso da irmã.",
+      "variants": [],
+      "why": "A primeira nota vem depois desse gesto."
+    }
+  ]
+}

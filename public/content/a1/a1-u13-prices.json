@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "id": "a1-u13-prices",
+  "level": "A1",
+  "unit": "a1-u13",
+  "title": "At the Checkout",
+  "pt": "Preços e moedas",
+  "objectives": [
+    "Ler preços em dólares e libras",
+    "Confirmar totais e troco"
+  ],
+  "requires": [
+    "a1-u13-quantities"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-ec07b96a07cd48b2",
+      "title": "Para que serve",
+      "body": "Em etiquetas em inglês, o ponto costuma separar dólares e centavos. O preço $4.25 pode ser lido como four dollars and twenty-five cents. Se já estiver claro que se trata de um preço, você também ouvirá four twenty-five. Em valores abaixo de um dólar, como $0.50, diga fifty cents."
+    },
+    {
+      "version": 1,
+      "id": "r-1a8f7a3b89b7499e",
+      "title": "Como usar",
+      "body": "Para uma unidade inteira use one dollar ou one pound. Acima de uma unidade, use dollars ou pounds. No Reino Unido, £2.50 pode ser lido como two pounds fifty. Para moedas britânicas, um centésimo de libra é one penny e uma quantia de vários centésimos é indicada com pence, como fifty pence."
+    },
+    {
+      "version": 1,
+      "id": "r-607fdc8b4d4c4578",
+      "title": "Compare e pratique",
+      "body": "Na hora de pagar, pergunte How much is it altogether? para obter o total. I have ten dollars informa o valor disponível. Here is your change acompanha a devolução do troco. Change nesse sentido não exige plural. Se ouvir fifteen e ficar em dúvida entre quinze e cinquenta, confirme os algarismos com One five or five zero?"
+    }
+  ],
+  "table": [
+    [
+      "$1.00",
+      "one dollar"
+    ],
+    [
+      "$3.05",
+      "three dollars and five cents"
+    ],
+    [
+      "£4",
+      "four pounds"
+    ],
+    [
+      "£0.20",
+      "twenty pence"
+    ]
+  ],
+  "summary": "Identifique a moeda e separe a parte inteira dos centavos ao ler.",
+  "mistakes": [
+    "Não leia $2.05 como dois dólares e cinquenta centavos.",
+    "Evite one dollars para uma unidade."
+  ],
+  "expressions": [
+    "How much altogether?",
+    "Keep the change.",
+    "Can I pay by card?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f704f58544224da0",
+      "en": "It costs one dollar.",
+      "pt": "Custa um dólar."
+    },
+    {
+      "version": 1,
+      "id": "r-6ff3afa3e3cb4ddd",
+      "en": "This stamp is fifty cents.",
+      "pt": "Este selo custa cinquenta centavos."
+    },
+    {
+      "version": 1,
+      "id": "r-4e6114656766401a",
+      "en": "The ticket costs five pounds.",
+      "pt": "A passagem custa cinco libras."
+    },
+    {
+      "version": 1,
+      "id": "r-1878fd870a26406e",
+      "en": "The bag is ten pence.",
+      "pt": "A sacola custa dez centavos de libra."
+    },
+    {
+      "version": 1,
+      "id": "r-c0f6288586ec4080",
+      "en": "Here is your change.",
+      "pt": "Aqui está seu troco."
+    },
+    {
+      "version": 1,
+      "id": "r-eaafd4fd31304a16",
+      "en": "I pay in cash.",
+      "pt": "Pago em dinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-2f764b78b3664b94",
+      "en": "Can I pay by card?",
+      "pt": "Posso pagar com cartão?"
+    },
+    {
+      "version": 1,
+      "id": "r-27951526a52a4f5c",
+      "en": "Is this the full price?",
+      "pt": "Este é o preço total?"
+    },
+    {
+      "version": 1,
+      "id": "r-778d0be1ae05420c",
+      "en": "How much does it cost?",
+      "pt": "Quanto custa?"
+    },
+    {
+      "version": 1,
+      "id": "r-66438f9621394e7f",
+      "en": "It is six dollars altogether.",
+      "pt": "São seis dólares ao todo."
+    },
+    {
+      "id": "r-12bd1e5765454999",
+      "version": 1,
+      "en": "Can I pay in cash?",
+      "pt": "Posso pagar em dinheiro?"
+    },
+    {
+      "id": "r-142288c1059d4486",
+      "version": 1,
+      "en": "She pays by card.",
+      "pt": "Ela paga com cartão."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-92cf6048d50a4ec6",
+      "level": "A1",
+      "en": "dollar",
+      "pt": "dólar",
+      "definition": "Unidade monetária usada em vários países.",
+      "pronunciation": "dá-ler",
+      "ipa": "/ˈdɑlər/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-f704f58544224da0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dollar"
+      ],
+      "collocation": "one dollar",
+      "usage": "Unidade monetária usada em vários países.",
+      "error": "Depois de two use dollars.",
+      "tts": "dollar"
+    },
+    {
+      "version": 1,
+      "id": "r-19812dfa316542ad",
+      "level": "A1",
+      "en": "cent",
+      "pt": "centavo",
+      "definition": "Centésima parte do dólar.",
+      "pronunciation": "sént",
+      "ipa": "/sɛnt/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-6ff3afa3e3cb4ddd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cent"
+      ],
+      "collocation": "ten cents",
+      "usage": "Centésima parte do dólar.",
+      "error": "Diga twenty cents, com s.",
+      "tts": "cent"
+    },
+    {
+      "version": 1,
+      "id": "r-5c0f366f2e6a4e1a",
+      "level": "A1",
+      "en": "pound",
+      "pt": "libra",
+      "definition": "Unidade monetária britânica.",
+      "pronunciation": "páund",
+      "ipa": "/paʊnd/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-4e6114656766401a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pound"
+      ],
+      "collocation": "British pound",
+      "usage": "Unidade monetária britânica.",
+      "error": "Pound também pode indicar peso.",
+      "tts": "pound"
+    },
+    {
+      "version": 1,
+      "id": "r-1e607089c4bd4321",
+      "level": "A1",
+      "en": "pence",
+      "pt": "centavos de libra",
+      "definition": "Valor em frações de libra.",
+      "pronunciation": "péns",
+      "ipa": "/pɛns/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-1878fd870a26406e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pence"
+      ],
+      "collocation": "fifty pence",
+      "usage": "Valor em frações de libra.",
+      "error": "Para uma unidade use penny.",
+      "tts": "pence"
+    },
+    {
+      "version": 1,
+      "id": "r-ae367e96ac004f01",
+      "level": "A1",
+      "en": "change",
+      "pt": "troco",
+      "definition": "Dinheiro devolvido após pagar a mais.",
+      "pronunciation": "tchêindj",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-c0f6288586ec4080",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "change"
+      ],
+      "collocation": "keep the change",
+      "usage": "Dinheiro devolvido após pagar a mais.",
+      "error": "Neste sentido use change sem s.",
+      "tts": "change"
+    },
+    {
+      "version": 1,
+      "id": "r-9f80a8192ca440a6",
+      "level": "A1",
+      "en": "cash",
+      "pt": "dinheiro em espécie",
+      "definition": "Notas e moedas físicas.",
+      "pronunciation": "kéch",
+      "ipa": "/kæʃ/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-eaafd4fd31304a16",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cash"
+      ],
+      "collocation": "pay in cash",
+      "usage": "Notas e moedas físicas.",
+      "error": "Use in cash para o meio de pagamento.",
+      "tts": "cash"
+    },
+    {
+      "version": 1,
+      "id": "r-56d318e135d3435b",
+      "level": "A1",
+      "en": "card",
+      "pt": "cartão",
+      "definition": "Meio de pagamento eletrônico.",
+      "pronunciation": "cárd",
+      "ipa": "/kɑrd/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-2f764b78b3664b94",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "card"
+      ],
+      "collocation": "pay by card",
+      "usage": "Meio de pagamento eletrônico.",
+      "error": "Use by card sem artigo.",
+      "tts": "card"
+    },
+    {
+      "version": 1,
+      "id": "r-2ff3e2ce11f44eec",
+      "level": "A1",
+      "en": "price",
+      "pt": "preço",
+      "definition": "Valor cobrado por algo.",
+      "pronunciation": "práis",
+      "ipa": "/praɪs/",
+      "pos": "substantivo",
+      "category": "At the Checkout",
+      "example": "r-27951526a52a4f5c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "price"
+      ],
+      "collocation": "full price",
+      "usage": "Valor cobrado por algo.",
+      "error": "Não confunda com prize, prêmio.",
+      "tts": "price"
+    },
+    {
+      "version": 1,
+      "id": "r-692a930d3f5948ce",
+      "level": "A1",
+      "en": "cost",
+      "pt": "custar",
+      "definition": "Ter um preço.",
+      "pronunciation": "cóst",
+      "ipa": "/kɔst/",
+      "pos": "verbo",
+      "category": "At the Checkout",
+      "example": "r-778d0be1ae05420c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cost"
+      ],
+      "collocation": "cost a dollar",
+      "usage": "Ter um preço.",
+      "error": "Depois de does use cost.",
+      "tts": "cost"
+    },
+    {
+      "version": 1,
+      "id": "r-840eadedb6f543b5",
+      "level": "A1",
+      "en": "altogether",
+      "pt": "ao todo",
+      "definition": "Indica o valor somado.",
+      "pronunciation": "ól-ta-gué-dher",
+      "ipa": "/ˌɔltəˈɡɛðər/",
+      "pos": "advérbio",
+      "category": "At the Checkout",
+      "example": "r-66438f9621394e7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "altogether"
+      ],
+      "collocation": "five dollars altogether",
+      "usage": "Indica o valor somado.",
+      "error": "All together pode indicar pessoas reunidas.",
+      "tts": "altogether"
+    },
+    {
+      "id": "r-2790a795a49a40c7",
+      "version": 1,
+      "en": "in cash",
+      "pt": "em dinheiro",
+      "ipa": "/ɪn kæʃ/",
+      "pronunciation": "in késh",
+      "pos": "expressão",
+      "collocation": "pay in cash",
+      "usage": "Pagamento com notas ou moedas.",
+      "definition": "Pagamento com notas ou moedas.",
+      "error": "Não use by cash neste modelo.",
+      "level": "A1",
+      "category": "At the Checkout",
+      "tts": "in cash",
+      "example": "r-12bd1e5765454999",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "in cash"
+      ]
+    },
+    {
+      "id": "r-96acce1db6d04533",
+      "version": 1,
+      "en": "by card",
+      "pt": "com cartão",
+      "ipa": "/baɪ kɑrd/",
+      "pronunciation": "bái cárd",
+      "pos": "expressão",
+      "collocation": "pay by card",
+      "usage": "Forma de pagamento eletrônico.",
+      "definition": "Forma de pagamento eletrônico.",
+      "error": "Não acrescente a depois de by nesta expressão.",
+      "level": "A1",
+      "category": "At the Checkout",
+      "tts": "by card",
+      "example": "r-142288c1059d4486",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "by card"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-aa0933509d084fc7",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-92cf6048d50a4ec6",
+      "example": "r-f704f58544224da0",
+      "front": "dollar",
+      "back": "dólar",
+      "category": "At the Checkout",
+      "why": "Unidade monetária usada em vários países."
+    },
+    {
+      "version": 1,
+      "id": "r-a51ec0d9e7a44a7b",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-19812dfa316542ad",
+      "example": "r-6ff3afa3e3cb4ddd",
+      "front": "cent",
+      "back": "centavo",
+      "category": "At the Checkout",
+      "why": "Centésima parte do dólar."
+    },
+    {
+      "version": 1,
+      "id": "r-f378aa0649554cd0",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-5c0f366f2e6a4e1a",
+      "example": "r-4e6114656766401a",
+      "front": "pound",
+      "back": "libra",
+      "category": "At the Checkout",
+      "why": "Unidade monetária britânica."
+    },
+    {
+      "version": 1,
+      "id": "r-e5a5f0d213384dae",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-1e607089c4bd4321",
+      "example": "r-1878fd870a26406e",
+      "front": "pence",
+      "back": "centavos de libra",
+      "category": "At the Checkout",
+      "why": "Valor em frações de libra."
+    },
+    {
+      "version": 1,
+      "id": "r-67b5806c940741ec",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-ae367e96ac004f01",
+      "example": "r-c0f6288586ec4080",
+      "front": "change",
+      "back": "troco",
+      "category": "At the Checkout",
+      "why": "Dinheiro devolvido após pagar a mais."
+    },
+    {
+      "version": 1,
+      "id": "r-a15e338cd91944a1",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-9f80a8192ca440a6",
+      "example": "r-eaafd4fd31304a16",
+      "front": "cash",
+      "back": "dinheiro em espécie",
+      "category": "At the Checkout",
+      "why": "Notas e moedas físicas."
+    },
+    {
+      "version": 1,
+      "id": "r-3849c8d9e43749f1",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-56d318e135d3435b",
+      "example": "r-2f764b78b3664b94",
+      "front": "card",
+      "back": "cartão",
+      "category": "At the Checkout",
+      "why": "Meio de pagamento eletrônico."
+    },
+    {
+      "version": 1,
+      "id": "r-316026cfea644ad7",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-2ff3e2ce11f44eec",
+      "example": "r-27951526a52a4f5c",
+      "front": "price",
+      "back": "preço",
+      "category": "At the Checkout",
+      "why": "Valor cobrado por algo."
+    },
+    {
+      "version": 1,
+      "id": "r-92d7f41bd7f54565",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-692a930d3f5948ce",
+      "example": "r-778d0be1ae05420c",
+      "front": "cost",
+      "back": "custar",
+      "category": "At the Checkout",
+      "why": "Ter um preço."
+    },
+    {
+      "version": 1,
+      "id": "r-ca3be44df27c4b21",
+      "level": "A1",
+      "lesson": "a1-u13-prices",
+      "word": "r-840eadedb6f543b5",
+      "example": "r-66438f9621394e7f",
+      "front": "altogether",
+      "back": "ao todo",
+      "category": "At the Checkout",
+      "why": "Indica o valor somado."
+    },
+    {
+      "id": "r-109cb1e8ac6049b3",
+      "version": 1,
+      "lesson": "a1-u13-prices",
+      "word": "r-2790a795a49a40c7",
+      "example": "r-12bd1e5765454999",
+      "front": "in cash",
+      "back": "em dinheiro",
+      "category": "At the Checkout",
+      "level": "A1",
+      "why": "Pagamento com notas ou moedas."
+    },
+    {
+      "id": "r-bafad1dd28a64bf2",
+      "version": 1,
+      "lesson": "a1-u13-prices",
+      "word": "r-96acce1db6d04533",
+      "example": "r-142288c1059d4486",
+      "front": "by card",
+      "back": "com cartão",
+      "category": "At the Checkout",
+      "level": "A1",
+      "why": "Forma de pagamento eletrônico."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6b17cd7b4ad34971",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escolha",
+      "prompt": "Qual leitura corresponde a $2.05?",
+      "difficulty": 1,
+      "options": [
+        "Two dollars and fifty cents.",
+        "Two dollars and five cents.",
+        "Twenty-five cents."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e7fcea8d64da4647",
+        "value": "Two dollars and five cents.",
+        "variants": [],
+        "why": "05 indica cinco centavos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "prices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-22d8c03a96f0476d",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escolha",
+      "prompt": "Qual valor é fifty cents?",
+      "difficulty": 1,
+      "options": [
+        "$5.00",
+        "$0.05",
+        "$0.50"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6a7e2c5b9eb545da",
+        "value": "$0.50",
+        "variants": [],
+        "why": "Cinquenta centavos são meio dólar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "prices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d9d71a24cf314f90",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica pagamento em espécie?",
+      "difficulty": 1,
+      "options": [
+        "in cash",
+        "by card",
+        "by phone"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bcc90fff7f794b83",
+        "value": "in cash",
+        "variants": [],
+        "why": "Cash indica notas e moedas."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "prices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-88203448a61748f5",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escolha",
+      "prompt": "Como se lê £1?",
+      "difficulty": 1,
+      "options": [
+        "one pounds",
+        "one pound",
+        "one penny"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-584847a9ed7f47ee",
+        "value": "one pound",
+        "variants": [],
+        "why": "Uma unidade pede singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "prices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2024ae234a174687",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta pede o total?",
+      "difficulty": 1,
+      "options": [
+        "How many are there?",
+        "How much is each one?",
+        "How much is it altogether?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-420ff3284a484b76",
+        "value": "How much is it altogether?",
+        "variants": [],
+        "why": "Altogether reúne os itens."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "prices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d183cc22470248a2",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Lacuna",
+      "prompt": "Complete com dollar no plural. Three ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a39a9da55ca546b6",
+        "value": "dollars",
+        "variants": [],
+        "why": "Three pede plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "prices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df00da30d93e4103",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Lacuna",
+      "prompt": "Use troco. Here is your ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10ad5384e5524f62",
+        "value": "change",
+        "variants": [],
+        "why": "Change representa o valor devolvido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "prices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60416a0481754388",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Lacuna",
+      "prompt": "Use a preposição para cartão. Pay ___ card.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2724f7fd47c2464c",
+        "value": "by",
+        "variants": [],
+        "why": "By card identifica o meio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "prices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ff62ae23a9d842d2",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Lacuna",
+      "prompt": "Use a preposição para dinheiro. Pay ___ cash.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1412e085911d4e89",
+        "value": "in",
+        "variants": [],
+        "why": "A expressão é in cash."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "prices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2001e87cbad408e",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escrita",
+      "prompt": "Escreva $1.50 por extenso incluindo as duas unidades e and.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-290f62ef04814e2f",
+        "value": "One dollar and fifty cents.",
+        "variants": [],
+        "why": "Dollar é singular e cents é plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "prices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7112e635c0154b76",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escrita",
+      "prompt": "Organize. cost / does / how much / it",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-40b1ab8cc3524aad",
+        "value": "How much does it cost?",
+        "variants": [],
+        "why": "Does vem antes de it."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "prices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1067b11bc6ac4738",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Escrita",
+      "prompt": "Corrija. This book costs two pound.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-345fb3135ef14c0b",
+        "value": "This book costs two pounds.",
+        "variants": [],
+        "why": "Two exige pounds."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "prices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b38f6eea02d04283",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Tradução",
+      "prompt": "Traduza. Posso pagar em dinheiro?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-563f4ae4de464182",
+        "value": "Can I pay in cash?",
+        "variants": [
+          "May I pay in cash?"
+        ],
+        "why": "In cash indica espécie."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "prices",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0490a666cb284cf2",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Tradução",
+      "prompt": "Traduza. Keep the change.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bec2cec1a0ff48d3",
+        "value": "Fique com o troco.",
+        "variants": [
+          "Pode ficar com o troco."
+        ],
+        "why": "A pessoa dispensa o troco."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "prices",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f82a61c2c57142a9",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-prices",
+      "kind": "Tradução",
+      "prompt": "Traduza por extenso. Cinco libras.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-38b5c352d3fe4af3",
+        "value": "Five pounds.",
+        "variants": [],
+        "why": "Five pede o plural pounds."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "prices",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5213827fe2b0464f",
+    "en": "The book is four dollars and the card is one dollar. I pay five dollars in cash.",
+    "pt": "O livro custa quatro dólares e o cartão custa um dólar. Pago cinco dólares em dinheiro."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c3eed67d5c444aae",
+    "level": "A1",
+    "title": "At the toy shop",
+    "en": "A toy car costs six dollars. A ball costs two dollars. Eva buys both toys and gives the seller ten dollars. The seller gives her two dollars back.",
+    "pt": "Um carrinho custa seis dólares. Uma bola custa dois dólares. Eva compra os dois brinquedos e entrega dez dólares ao vendedor. O vendedor devolve dois dólares.",
+    "question": "Quanto Eva recebe de troco?",
+    "answer": {
+      "version": 1,
+      "id": "r-0f60960934084d59",
+      "value": "dois dólares",
+      "variants": [
+        "2",
+        "two dollars"
+      ],
+      "why": "A compra soma oito e Eva entrega dez."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A compra soma oito e Eva entrega dez.",
+    "minutes": 1,
+    "vocabulary": [
+      "dollar",
+      "cent",
+      "pound",
+      "pence",
+      "change",
+      "cash",
+      "card",
+      "price",
+      "cost",
+      "altogether"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-676ed27a41564e81",
+    "level": "A1",
+    "en": "The red hat is fifteen dollars. The blue hat is fifty dollars.",
+    "pt": "O chapéu vermelho custa quinze dólares. O azul custa cinquenta dólares.",
+    "question": "Quanto custa o vermelho?",
+    "answer": {
+      "version": 1,
+      "id": "r-5d0215a3082e4853",
+      "value": "quinze dólares",
+      "variants": [
+        "fifteen dollars",
+        "15"
+      ],
+      "why": "Fifteen significa quinze."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-9436d1ddd2f74008",
+    "level": "A1",
+    "prompt": "Diga um preço com centavos e proponha pagamento com cartão.",
+    "en": "It is seven dollars and ten cents. Can I pay by card?",
+    "pt": "São sete dólares e dez centavos. Posso pagar com cartão?",
+    "criteria": [
+      "Marquei os centavos?",
+      "Usei by card?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "dollar",
+      "cent",
+      "pound",
+      "pence",
+      "change",
+      "cash",
+      "card",
+      "price",
+      "cost",
+      "altogether"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-0dbe19fdd768457b",
+    "level": "A1",
+    "context": "No caixa",
+    "objective": "Ler preços em dólares e libras;Confirmar totais e troco",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-5312220585454b31",
+        "en": "How much altogether?",
+        "pt": "Quanto dá ao todo?",
+        "speaker": "A",
+        "next": [
+          "r-75359330f4d04913"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-75359330f4d04913",
+        "en": "Eight pounds fifty.",
+        "pt": "Oito libras e cinquenta.",
+        "speaker": "B",
+        "next": [
+          "r-5bfcc89f26b04cc2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5bfcc89f26b04cc2",
+        "en": "Can I pay in cash?",
+        "pt": "Posso pagar em dinheiro?",
+        "speaker": "A",
+        "next": [
+          "r-6c7ec5036f1d4f85"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6c7ec5036f1d4f85",
+        "en": "Yes, of course.",
+        "pt": "Sim, claro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u13-prices-exam",
+    "level": "A1",
+    "target": "a1-u13-prices",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-883d2f30430d4b77",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. How much ___ this bag cost?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-89f633de081944d3",
+          "value": "does",
+          "variants": [],
+          "why": "This bag é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ad199d61112a470e",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual termo significa preço?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2796c833d46342e2",
+          "value": "price",
+          "variants": [],
+          "why": "Price é o valor de venda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e08ad5aa734a4272",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Two pens cost four dollars each. Quanto custa o par?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5cdf2af3aaa24b34",
+          "value": "oito dólares",
+          "variants": [
+            "eight dollars",
+            "8"
+          ],
+          "why": "Each indica quatro por unidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-393db3efbde547fb",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um preço em libras e diga como vai pagar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-eeac68d6fe244789",
+          "value": "It costs nine pounds. I can pay in cash.",
+          "variants": [],
+          "why": "Confira pounds no plural e a preposição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-464e290553a24f9e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Aqui está seu troco.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b446250415134cfe",
+          "value": "Here is your change.",
+          "variants": [
+            "Here's your change."
+          ],
+          "why": "Change acompanha is."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d1c8398851ee4446",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual quantia em centavos foi dita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0175a165edb94efc",
+          "value": "vinte",
+          "variants": [
+            "20",
+            "twenty"
+          ],
+          "why": "Twenty indica vinte centavos."
+        },
+        "source": "It costs three dollars and twenty cents."
+      },
+      {
+        "version": 1,
+        "id": "r-a38551027dc04b2b",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Confirme se uma compra custa cinquenta dólares ao todo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8c082f1e7f354873",
+          "value": "Is it fifty dollars altogether?",
+          "variants": [],
+          "why": "Destaque fifty e use altogether."
+        }
+      }
+    ]
+  }
+}

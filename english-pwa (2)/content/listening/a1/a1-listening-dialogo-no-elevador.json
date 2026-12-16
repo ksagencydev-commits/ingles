@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-dialogo-no-elevador",
+  "title": "Diálogo · No elevador",
+  "level": "A1",
+  "version": 1,
+  "en": "What floor? Three, please. This is two. One more!",
+  "pt": "Qual andar? Terceiro, por favor. Este é o segundo. Mais um!",
+  "seconds": 6,
+  "difficulty": "Em progresso",
+  "question": "Já chegaram ao destino?",
+  "answer": {
+    "id": "a1-listening-dialogo-no-elevador-answer",
+    "version": 1,
+    "value": "Não, falta um andar.",
+    "variants": [],
+    "why": "A pessoa quer o terceiro e está no segundo."
+  }
+}

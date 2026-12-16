@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "id": "a1-u04-exam",
+  "level": "A1",
+  "target": "a1-u04",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-2f8cf0ca37224676",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete com ter. My uncle and my aunt ___ a shop.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-59c70f23aff24f53",
+        "value": "have",
+        "variants": [],
+        "why": "Duas pessoas formam um sujeito plural."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0e38ce44db374b25",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como se diz primo em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-dc4c92df4593437c",
+        "value": "cousin",
+        "variants": [],
+        "why": "Cousin pode se referir a um primo ou uma prima."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-491d1af1b6324715",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "My name is Eva. My cousin's name is Leo. His dog is white. Mine is black. De quem é o cachorro preto?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-572e2e7f4539479f",
+        "value": "Eva",
+        "variants": [
+          "da Eva"
+        ],
+        "why": "Mine indica o cachorro da narradora."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f2ed53a51bfd4080",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Apresente dois parentes, descreva os olhos de um e a personalidade do outro.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-cc19e8ea05cb4e53",
+        "value": "My brothers are Ben and Joe. Ben has green eyes. Joe is funny.",
+        "variants": [],
+        "why": "Confira se usou has para olhos e is para personalidade."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bd709e937aaa4a0f",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza. A casa dos meus pais é pequena.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-40f39e305d484755",
+        "value": "My parents' house is small.",
+        "variants": [],
+        "why": "Parents já termina no s do plural. O apóstrofo vem depois dele."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6bcbda62ffd54363",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem tem cabelo cacheado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2356b595639242ee",
+        "value": "Nina",
+        "variants": [],
+        "why": "A primeira frase associa Nina aos cachos."
+      },
+      "source": "Nina has curly hair. Her sister has straight hair. They both have brown eyes."
+    },
+    {
+      "version": 1,
+      "id": "r-84a321ffa9f746a9",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte de quem é uma jaqueta e responda que pertence à sua prima.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-68d96acc2acb4d3e",
+        "value": "Whose jacket is this? It is my cousin's.",
+        "variants": [],
+        "why": "Use whose para a pergunta e a marca de posse após cousin na resposta."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-apresentacao-primeiro-encontro",
+  "title": "Apresentação · Primeiro encontro",
+  "level": "A1",
+  "version": 1,
+  "en": "Hello, I'm Bia. I'm from Brazil. Nice to meet you.",
+  "pt": "Olá, sou Bia. Sou do Brasil. Prazer em conhecer você.",
+  "prompt": "Escolha um nome e um país. Cumprimente a turma e se apresente.",
+  "seconds": 20,
+  "vocabulary": [
+    "from = de",
+    "meet = conhecer"
+  ],
+  "criteria": [
+    "Usei from antes do lugar?",
+    "Terminei com uma saudação cordial?"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-on-the-hill",
+  "version": 1,
+  "level": "A1",
+  "name": "On the Hill",
+  "theme": "Aventura",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    8
+  ],
+  "title": "On the Hill",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-on-the-hill-opening",
+        "en": "We climb a small hill.",
+        "pt": "Subimos uma pequena colina.",
+        "alternatives": [
+          "Nós subimos um pequeno morro."
+        ],
+        "english": [
+          "We walk up a small hill."
+        ],
+        "synonyms": [
+          [
+            "hill",
+            "colina",
+            "morro"
+          ]
+        ],
+        "required": [
+          "hill"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Climb indica subida."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-on-the-hill-ending",
+        "en": "We can see the sea.",
+        "pt": "Conseguimos ver o mar.",
+        "alternatives": [
+          "Podemos ver o mar."
+        ],
+        "english": [
+          "We are able to see the sea."
+        ],
+        "synonyms": [
+          [
+            "sea",
+            "mar"
+          ]
+        ],
+        "required": [
+          "sea"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "See e sea têm o mesmo som."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "hill · colina · morro",
+    "sea · mar"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-on-the-hill-question",
+      "version": 1,
+      "prompt": "O que o grupo vê do alto?",
+      "value": "O mar.",
+      "variants": [],
+      "why": "Subimos uma pequena colina. Conseguimos ver o mar."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-weekend",
+  "title": "Passeio no fim de semana",
+  "level": "A2",
+  "context": "Uma amiga propõe um passeio no sábado.",
+  "objective": "Aceite com uma condição ou ofereça outro dia.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-weekend-start",
+      "speaker": "Júlia",
+      "en": "How about a hike on Saturday morning?",
+      "pt": "Que tal fazer uma trilha no sábado de manhã?",
+      "next": [
+        "a2-conversation-weekend-a",
+        "a2-conversation-weekend-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-weekend-a",
+      "speaker": "Você",
+      "en": "I'd love to, if it doesn't rain.",
+      "pt": "Eu adoraria, se não chover.",
+      "next": [
+        "a2-conversation-weekend-aend"
+      ],
+      "why": "Após if, use o presente para uma condição futura possível."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-weekend-aend",
+      "speaker": "Júlia",
+      "en": "Let's check the weather on Friday.",
+      "pt": "Vamos conferir a previsão na sexta.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-weekend-b",
+      "speaker": "Você",
+      "en": "I'm working on Saturday. Could we go on Sunday instead?",
+      "pt": "Vou trabalhar no sábado. Podemos ir no domingo em vez disso?",
+      "next": [
+        "a2-conversation-weekend-bend"
+      ],
+      "why": "I'm working indica um compromisso já marcado."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-weekend-bend",
+      "speaker": "Júlia",
+      "en": "Sunday is even better for me.",
+      "pt": "Domingo é ainda melhor para mim.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Júlia",
+    "Você"
+  ],
+  "vocabulary": [
+    "hike=caminhada em trilha",
+    "rain=chover"
+  ],
+  "expressions": [
+    "I'd love to, if it doesn't rain.=Eu adoraria, se não chover.",
+    "I'm working on Saturday. Could we go on Sunday instead?=Vou trabalhar no sábado. Podemos ir no domingo em vez disso?"
+  ]
+}

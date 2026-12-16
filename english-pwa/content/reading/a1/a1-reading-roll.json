@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-roll",
+  "title": "The Bread Line",
+  "level": "A1",
+  "version": 1,
+  "genre": "Negócios",
+  "synopsis": "Uma padaria movimentada.",
+  "en": "Our bakery opens at six. At seven, there are ten people in line. At eight, the bread is gone. Dad writes a sign. “More bread at nine.”",
+  "pt": "Nossa padaria abre às seis. Às sete, há dez pessoas na fila. Às oito, o pão acaba. Papai escreve uma placa. “Mais pão às nove.”",
+  "minutes": 1,
+  "vocabulary": [
+    "bakery=padaria",
+    "in line=na fila"
+  ],
+  "question": "Quando haverá mais pão?",
+  "answer": {
+    "id": "a1-reading-roll-detail",
+    "version": 1,
+    "value": "Às nove, segundo a placa",
+    "why": "At nine marca a nova fornada. Às oito o pão já tinha acabado.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Para que serve o aviso?",
+    "answer": {
+      "id": "a1-reading-roll-infer",
+      "version": 1,
+      "value": "Para os clientes saberem quando voltar depois que o pão acaba",
+      "why": "A placa dá uma hora para a próxima fornada a quem chegou tarde para a anterior.",
+      "variants": []
+    }
+  }
+}

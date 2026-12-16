@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-two-minutes-early",
+  "version": 1,
+  "level": "A2",
+  "name": "Two Minutes Early",
+  "theme": "Ficção científica",
+  "size": "Muito curto",
+  "counts": [
+    28,
+    28
+  ],
+  "title": "Two Minutes Early",
+  "genre": "Microconto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 28,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-two-minutes-early-5db5e808",
+        "version": 1,
+        "en": "Our new clock can send messages into the past. This morning I got a warning from myself.",
+        "pt": "Nosso relógio novo consegue enviar mensagens para o passado. Hoje de manhã recebi um aviso de mim mesmo.",
+        "alternatives": [
+          "Nosso relógio novo consegue enviar mensagens para o passado. Hoje de manhã recebi um aviso de mim mesma."
+        ],
+        "english": [
+          "Our new clock can send messages into the past. This morning I received a warning from myself."
+        ],
+        "synonyms": [
+          [
+            "myself",
+            "mim mesmo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Myself indica que a pessoa recebe um aviso dela própria."
+      },
+      {
+        "id": "a2-text-two-minutes-early-2309f003",
+        "version": 1,
+        "en": "Two minutes later I wrote the same words and pressed Send.",
+        "pt": "Dois minutos depois escrevi as mesmas palavras e apertei Enviar.",
+        "alternatives": [
+          "Dois minutos depois escrevi as mesmas palavras e pressionei Enviar."
+        ],
+        "english": [
+          "Two minutes afterwards I wrote the same words and pressed Send."
+        ],
+        "synonyms": [
+          [
+            "wrote",
+            "escrevi"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 50,
+        "why": "Later ordena o segundo acontecimento."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "myself · mim mesmo",
+    "wrote · escrevi"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-two-minutes-early-question",
+      "version": 1,
+      "prompt": "Por que a mensagem é estranha?",
+      "value": "Chega antes de ser enviada.",
+      "variants": [],
+      "why": "O tempo está invertido."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-meeting",
+  "title": "Novo horário",
+  "level": "A2",
+  "context": "A equipe precisa mudar uma reunião comercial.",
+  "objective": "Aceite ou explique um conflito de agenda.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-meeting-start",
+      "speaker": "Lena",
+      "en": "Could we move our meeting from ten to eleven?",
+      "pt": "Podemos mudar nossa reunião das dez para as onze?",
+      "next": [
+        "a2-conversation-meeting-a",
+        "a2-conversation-meeting-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-meeting-a",
+      "speaker": "Você",
+      "en": "Eleven is fine. Shall I tell the others?",
+      "pt": "Às onze está bom. Quer que eu avise os outros?",
+      "next": [
+        "a2-conversation-meeting-aend"
+      ],
+      "why": "Shall I permite oferecer ajuda com a comunicação."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-meeting-aend",
+      "speaker": "Lena",
+      "en": "Yes, please send them a quick message.",
+      "pt": "Sim, mande uma mensagem rápida para eles, por favor.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-meeting-b",
+      "speaker": "Você",
+      "en": "I have a call at eleven. How about noon instead?",
+      "pt": "Tenho uma ligação às onze. Que tal ao meio-dia em vez disso?",
+      "next": [
+        "a2-conversation-meeting-bend"
+      ],
+      "why": "How about introduz outra proposta de horário."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-meeting-bend",
+      "speaker": "Lena",
+      "en": "Noon works. Let's meet in the small room.",
+      "pt": "Meio-dia serve. Vamos nos reunir na sala pequena.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Lena",
+    "Você"
+  ],
+  "vocabulary": [
+    "move=mudar",
+    "instead=em vez disso"
+  ],
+  "expressions": [
+    "Eleven is fine. Shall I tell the others?=Às onze está bom. Quer que eu avise os outros?",
+    "I have a call at eleven. How about noon instead?=Tenho uma ligação às onze. Que tal ao meio-dia em vez disso?"
+  ]
+}

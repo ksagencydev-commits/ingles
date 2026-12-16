@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-retrato",
+  "title": "Descrição · Retrato",
+  "level": "A1",
+  "version": 1,
+  "en": "My grandfather is tall. He has short white hair and glasses.",
+  "pt": "Meu avô é alto. Ele tem cabelo branco curto e usa óculos.",
+  "prompt": "Descreva a altura e outros dois traços de um personagem.",
+  "seconds": 20,
+  "vocabulary": [
+    "tall = alto",
+    "glasses = óculos"
+  ],
+  "criteria": [
+    "Escolhi is para altura?",
+    "Usei has para características?"
+  ]
+}

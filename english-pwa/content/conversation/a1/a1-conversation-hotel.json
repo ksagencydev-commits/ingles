@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-hotel",
+  "title": "Quarto de hotel",
+  "level": "A1",
+  "version": 1,
+  "context": "Você chega à recepção com malas.",
+  "objective": "Informe se tem reserva.",
+  "nodes": [
+    {
+      "id": "a1-conversation-hotel-start",
+      "version": 1,
+      "speaker": "Liz",
+      "en": "Do you have a reservation?",
+      "pt": "Você tem uma reserva?",
+      "next": [
+        "a1-conversation-hotel-a",
+        "a1-conversation-hotel-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-hotel-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes, under Silva.",
+      "pt": "Sim, em nome de Silva.",
+      "next": [
+        "a1-conversation-hotel-aend"
+      ],
+      "why": "Under introduz o nome da reserva."
+    },
+    {
+      "id": "a1-conversation-hotel-aend",
+      "version": 1,
+      "speaker": "Liz",
+      "en": "Room ten. Here's your key.",
+      "pt": "Quarto dez. Aqui está sua chave.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-hotel-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "No. Is there a room for two?",
+      "pt": "Não. Há quarto para dois?",
+      "next": [
+        "a1-conversation-hotel-bend"
+      ],
+      "why": "Is there pergunta sobre disponibilidade."
+    },
+    {
+      "id": "a1-conversation-hotel-bend",
+      "version": 1,
+      "speaker": "Liz",
+      "en": "Yes, with a double bed.",
+      "pt": "Sim, com cama de casal.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "reservation=reserva",
+    "double bed=cama de casal"
+  ],
+  "expressions": [
+    "under Silva=em nome de Silva",
+    "Here's your key.=Aqui está sua chave."
+  ],
+  "characters": [
+    "Liz",
+    "Você"
+  ]
+}

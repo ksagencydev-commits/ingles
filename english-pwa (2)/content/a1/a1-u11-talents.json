@@ -1,0 +1,1158 @@
+{
+  "version": 1,
+  "id": "a1-u11-talents",
+  "level": "A1",
+  "unit": "a1-u11",
+  "title": "Things I Can Do",
+  "pt": "Can para habilidades",
+  "objectives": [
+    "Contar o que você e outras pessoas sabem fazer"
+  ],
+  "requires": [
+    "a1-u10-directions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e74b258d482a46a8",
+      "title": "Para que serve",
+      "body": "Em uma feira de talentos, alguém pergunta o que você sabe fazer. Diga I can sing se sabe cantar. Can é um verbo auxiliar que, aqui, apresenta uma habilidade. A tradução pode ser sei, consigo ou posso, conforme a situação. I can swim indica que sei nadar. I swim on Sundays informa quando nado, sem destacar a habilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-8c1f79e1729041b7",
+      "title": "Como usar",
+      "body": "Use sujeito, can e o verbo principal na forma básica. Compare I can dance, She can dance e My friends can dance. Mesmo com he, she ou it, can permanece igual e o segundo verbo não recebe s. Para indicar habilidade em duas ações, diga I can draw and paint. Um único can pode acompanhar os dois verbos."
+    },
+    {
+      "version": 1,
+      "id": "r-f29bff360d6b4ad8",
+      "title": "Compare e pratique",
+      "body": "Acrescente detalhes depois da ação. Em He can play the piano well, well informa como ele toca. Para esportes use play tennis, sem artigo. Para instrumentos é comum usar play the guitar. Evite traduzir sei cantar como I know sing. Know serve para conhecimentos como I know this song, que significa conheço esta música."
+    }
+  ],
+  "table": [
+    [
+      "Pessoa + habilidade",
+      "I can sing."
+    ],
+    [
+      "Terceira pessoa",
+      "He can swim."
+    ],
+    [
+      "Duas ações",
+      "We can read and write."
+    ],
+    [
+      "Modo",
+      "She can dance well."
+    ]
+  ],
+  "summary": "Use can sem mudar a forma do verbo seguinte e acrescente detalhes depois da ação.",
+  "mistakes": [
+    "Não diga she cans. Can não recebe s.",
+    "Evite I can to swim. Use I can swim."
+  ],
+  "expressions": [
+    "I can do it!",
+    "She can sing well.",
+    "We can help."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-21a14978a9e5409a",
+      "en": "I can sing in English.",
+      "pt": "Sei cantar em inglês."
+    },
+    {
+      "version": 1,
+      "id": "r-7611828aca454339",
+      "en": "My friends can dance well.",
+      "pt": "Meus amigos sabem dançar bem."
+    },
+    {
+      "version": 1,
+      "id": "r-f153aefb5fbc4ad2",
+      "en": "She can swim fast.",
+      "pt": "Ela consegue nadar rápido."
+    },
+    {
+      "version": 1,
+      "id": "r-de470d254566403d",
+      "en": "We can play tennis.",
+      "pt": "Sabemos jogar tênis."
+    },
+    {
+      "version": 1,
+      "id": "r-163ff6278f0b4ccb",
+      "en": "Can you play the guitar?",
+      "pt": "Você sabe tocar violão?"
+    },
+    {
+      "version": 1,
+      "id": "r-afd96efb6d0f452c",
+      "en": "Ana can play the piano.",
+      "pt": "Ana sabe tocar piano."
+    },
+    {
+      "version": 1,
+      "id": "r-87c6e3aa8d66476f",
+      "en": "I can draw animals.",
+      "pt": "Sei desenhar animais."
+    },
+    {
+      "version": 1,
+      "id": "r-c4f38fab4ee045a8",
+      "en": "They can paint the wall.",
+      "pt": "Eles podem pintar a parede."
+    },
+    {
+      "version": 1,
+      "id": "r-9cfa7d27e3d941b8",
+      "en": "He can cook well.",
+      "pt": "Ele sabe cozinhar bem."
+    },
+    {
+      "version": 1,
+      "id": "r-41e33eadcd964714",
+      "en": "Can the dog run fast?",
+      "pt": "O cachorro consegue correr rápido?"
+    },
+    {
+      "id": "r-6495d33f4560476a",
+      "version": 1,
+      "en": "My aunt can play chess.",
+      "pt": "Minha tia sabe jogar xadrez."
+    },
+    {
+      "id": "r-0ccdd23a5f3c4212",
+      "version": 1,
+      "en": "Can you read music?",
+      "pt": "Você sabe ler partituras?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-660d522849b44704",
+      "level": "A1",
+      "en": "sing",
+      "pt": "cantar",
+      "definition": "Produzir música com a voz.",
+      "pronunciation": "sin",
+      "ipa": "/sɪŋ/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-21a14978a9e5409a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sing"
+      ],
+      "collocation": "sing a song",
+      "usage": "Produzir música com a voz.",
+      "error": "Não acrescente um g forte no fim.",
+      "tts": "sing"
+    },
+    {
+      "version": 1,
+      "id": "r-cc9515131d7d432d",
+      "level": "A1",
+      "en": "dance",
+      "pt": "dançar",
+      "definition": "Mover o corpo no ritmo da música.",
+      "pronunciation": "déns",
+      "ipa": "/dæns/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-7611828aca454339",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dance"
+      ],
+      "collocation": "dance well",
+      "usage": "Mover o corpo no ritmo da música.",
+      "error": "O e final não cria outra sílaba.",
+      "tts": "dance"
+    },
+    {
+      "version": 1,
+      "id": "r-8838484c70e94ac0",
+      "level": "A1",
+      "en": "swim",
+      "pt": "nadar",
+      "definition": "Mover-se na água.",
+      "pronunciation": "suím",
+      "ipa": "/swɪm/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-f153aefb5fbc4ad2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "swim"
+      ],
+      "collocation": "swim fast",
+      "usage": "Mover-se na água.",
+      "error": "Evite e antes do grupo sw.",
+      "tts": "swim"
+    },
+    {
+      "version": 1,
+      "id": "r-592bad1fa4214e04",
+      "level": "A1",
+      "en": "play",
+      "pt": "tocar ou jogar",
+      "definition": "Participar de jogo ou tocar instrumento.",
+      "pronunciation": "plêi",
+      "ipa": "/pleɪ/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-de470d254566403d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "play"
+      ],
+      "collocation": "play tennis",
+      "usage": "Participar de jogo ou tocar instrumento.",
+      "error": "Não use touch para tocar violão.",
+      "tts": "play"
+    },
+    {
+      "version": 1,
+      "id": "r-40f3477a43ae47d9",
+      "level": "A1",
+      "en": "guitar",
+      "pt": "violão ou guitarra",
+      "definition": "Instrumento de cordas.",
+      "pronunciation": "gui-tár",
+      "ipa": "/ɡɪˈtɑr/",
+      "pos": "substantivo",
+      "category": "Things I Can Do",
+      "example": "r-163ff6278f0b4ccb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guitar"
+      ],
+      "collocation": "play the guitar",
+      "usage": "Instrumento de cordas.",
+      "error": "Na música, play significa tocar.",
+      "tts": "guitar"
+    },
+    {
+      "version": 1,
+      "id": "r-275168b1e874481f",
+      "level": "A1",
+      "en": "piano",
+      "pt": "piano",
+      "definition": "Instrumento de teclas.",
+      "pronunciation": "pi-é-nou",
+      "ipa": "/piˈænoʊ/",
+      "pos": "substantivo",
+      "category": "Things I Can Do",
+      "example": "r-afd96efb6d0f452c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "piano"
+      ],
+      "collocation": "play the piano",
+      "usage": "Instrumento de teclas.",
+      "error": "Use the em play the piano.",
+      "tts": "piano"
+    },
+    {
+      "version": 1,
+      "id": "r-25dcfd0665fe4d43",
+      "level": "A1",
+      "en": "draw",
+      "pt": "desenhar",
+      "definition": "Criar uma imagem com traços.",
+      "pronunciation": "dró",
+      "ipa": "/drɔ/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-87c6e3aa8d66476f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draw"
+      ],
+      "collocation": "draw a picture",
+      "usage": "Criar uma imagem com traços.",
+      "error": "Não confunda com drawer, gaveta.",
+      "tts": "draw"
+    },
+    {
+      "version": 1,
+      "id": "r-b90e3ee6a38643cf",
+      "level": "A1",
+      "en": "paint",
+      "pt": "pintar",
+      "definition": "Aplicar tinta em uma superfície.",
+      "pronunciation": "pêint",
+      "ipa": "/peɪnt/",
+      "pos": "verbo",
+      "category": "Things I Can Do",
+      "example": "r-c4f38fab4ee045a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "paint"
+      ],
+      "collocation": "paint a wall",
+      "usage": "Aplicar tinta em uma superfície.",
+      "error": "Use paint para a ação e painter para a pessoa.",
+      "tts": "paint"
+    },
+    {
+      "version": 1,
+      "id": "r-3986df661dfb44e5",
+      "level": "A1",
+      "en": "well",
+      "pt": "bem",
+      "definition": "Descreve a qualidade de uma ação.",
+      "pronunciation": "uél",
+      "ipa": "/wɛl/",
+      "pos": "advérbio",
+      "category": "Things I Can Do",
+      "example": "r-9cfa7d27e3d941b8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "well"
+      ],
+      "collocation": "sing well",
+      "usage": "Descreve a qualidade de uma ação.",
+      "error": "Good geralmente descreve um nome.",
+      "tts": "well"
+    },
+    {
+      "version": 1,
+      "id": "r-f517bbb0622e4821",
+      "level": "A1",
+      "en": "fast",
+      "pt": "rápido",
+      "definition": "Em alta velocidade.",
+      "pronunciation": "fést",
+      "ipa": "/fæst/",
+      "pos": "advérbio",
+      "category": "Things I Can Do",
+      "example": "r-41e33eadcd964714",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fast"
+      ],
+      "collocation": "run fast",
+      "usage": "Em alta velocidade.",
+      "error": "Não use fastly.",
+      "tts": "fast"
+    },
+    {
+      "id": "r-bfeb9d58e41c4507",
+      "version": 1,
+      "en": "play chess",
+      "pt": "jogar xadrez",
+      "ipa": "/pleɪ tʃɛs/",
+      "pronunciation": "plêi tchés",
+      "pos": "expressão",
+      "collocation": "play chess well",
+      "usage": "Participar do jogo de xadrez.",
+      "definition": "Participar do jogo de xadrez.",
+      "error": "Dispense the antes do nome do jogo.",
+      "level": "A1",
+      "category": "Things I Can Do",
+      "tts": "play chess",
+      "example": "r-6495d33f4560476a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "play chess"
+      ]
+    },
+    {
+      "id": "r-15cf84dc470a4074",
+      "version": 1,
+      "en": "read music",
+      "pt": "ler partituras",
+      "ipa": "/rid ˈmjuzɪk/",
+      "pronunciation": "ríid miú-zik",
+      "pos": "expressão",
+      "collocation": "learn to read music",
+      "usage": "Interpretar notas escritas.",
+      "definition": "Interpretar notas escritas.",
+      "error": "Aqui read tem som de i longo após can.",
+      "level": "A1",
+      "category": "Things I Can Do",
+      "tts": "read music",
+      "example": "r-0ccdd23a5f3c4212",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "read music"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c4bbc23c6a124415",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-660d522849b44704",
+      "example": "r-21a14978a9e5409a",
+      "front": "sing",
+      "back": "cantar",
+      "category": "Things I Can Do",
+      "why": "Produzir música com a voz."
+    },
+    {
+      "version": 1,
+      "id": "r-621bc25bc00b4870",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-cc9515131d7d432d",
+      "example": "r-7611828aca454339",
+      "front": "dance",
+      "back": "dançar",
+      "category": "Things I Can Do",
+      "why": "Mover o corpo no ritmo da música."
+    },
+    {
+      "version": 1,
+      "id": "r-ca9ec0cfa9d64f2b",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-8838484c70e94ac0",
+      "example": "r-f153aefb5fbc4ad2",
+      "front": "swim",
+      "back": "nadar",
+      "category": "Things I Can Do",
+      "why": "Mover-se na água."
+    },
+    {
+      "version": 1,
+      "id": "r-88bc8ef7205d4ec2",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-592bad1fa4214e04",
+      "example": "r-de470d254566403d",
+      "front": "play",
+      "back": "tocar ou jogar",
+      "category": "Things I Can Do",
+      "why": "Participar de jogo ou tocar instrumento."
+    },
+    {
+      "version": 1,
+      "id": "r-70df4c928b2341ac",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-40f3477a43ae47d9",
+      "example": "r-163ff6278f0b4ccb",
+      "front": "guitar",
+      "back": "violão ou guitarra",
+      "category": "Things I Can Do",
+      "why": "Instrumento de cordas."
+    },
+    {
+      "version": 1,
+      "id": "r-72b7fac132fb41ec",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-275168b1e874481f",
+      "example": "r-afd96efb6d0f452c",
+      "front": "piano",
+      "back": "piano",
+      "category": "Things I Can Do",
+      "why": "Instrumento de teclas."
+    },
+    {
+      "version": 1,
+      "id": "r-52532a6932ad4095",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-25dcfd0665fe4d43",
+      "example": "r-87c6e3aa8d66476f",
+      "front": "draw",
+      "back": "desenhar",
+      "category": "Things I Can Do",
+      "why": "Criar uma imagem com traços."
+    },
+    {
+      "version": 1,
+      "id": "r-aa0275cd588945f2",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-b90e3ee6a38643cf",
+      "example": "r-c4f38fab4ee045a8",
+      "front": "paint",
+      "back": "pintar",
+      "category": "Things I Can Do",
+      "why": "Aplicar tinta em uma superfície."
+    },
+    {
+      "version": 1,
+      "id": "r-586494d10bd44d75",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-3986df661dfb44e5",
+      "example": "r-9cfa7d27e3d941b8",
+      "front": "well",
+      "back": "bem",
+      "category": "Things I Can Do",
+      "why": "Descreve a qualidade de uma ação."
+    },
+    {
+      "version": 1,
+      "id": "r-5e12d0b2dd5e47d0",
+      "level": "A1",
+      "lesson": "a1-u11-talents",
+      "word": "r-f517bbb0622e4821",
+      "example": "r-41e33eadcd964714",
+      "front": "fast",
+      "back": "rápido",
+      "category": "Things I Can Do",
+      "why": "Em alta velocidade."
+    },
+    {
+      "id": "r-fbb1864308ae4c0f",
+      "version": 1,
+      "lesson": "a1-u11-talents",
+      "word": "r-bfeb9d58e41c4507",
+      "example": "r-6495d33f4560476a",
+      "front": "play chess",
+      "back": "jogar xadrez",
+      "category": "Things I Can Do",
+      "level": "A1",
+      "why": "Participar do jogo de xadrez."
+    },
+    {
+      "id": "r-9eb60bdc125548f1",
+      "version": 1,
+      "lesson": "a1-u11-talents",
+      "word": "r-15cf84dc470a4074",
+      "example": "r-0ccdd23a5f3c4212",
+      "front": "read music",
+      "back": "ler partituras",
+      "category": "Things I Can Do",
+      "level": "A1",
+      "why": "Interpretar notas escritas."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c649bcda93164a2f",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escolha",
+      "prompt": "Qual frase descreve habilidade?",
+      "difficulty": 1,
+      "options": [
+        "I swim on Mondays.",
+        "I can swim.",
+        "I like swimming."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-65d2527fe0dc46d8",
+        "value": "I can swim.",
+        "variants": [],
+        "why": "Can destaca a capacidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "talents",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4223032cfb8243ce",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escolha",
+      "prompt": "Qual forma acompanha he?",
+      "difficulty": 1,
+      "options": [
+        "He can sing.",
+        "He cans sing.",
+        "He can sings."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-82c10bf939fe4ce2",
+        "value": "He can sing.",
+        "variants": [],
+        "why": "Can é invariável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "talents",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e004aa3fa57402f",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escolha",
+      "prompt": "Escolha o complemento de Ana can para tocar piano.",
+      "difficulty": 1,
+      "options": [
+        "plays the piano",
+        "to play the piano",
+        "play the piano"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ffb0a28de7784469",
+        "value": "play the piano",
+        "variants": [],
+        "why": "Play sem to vem depois de can."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "talents",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c357dbade5c647f3",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escolha",
+      "prompt": "Qual frase descreve a qualidade do canto?",
+      "difficulty": 1,
+      "options": [
+        "She can sing today.",
+        "She can sing well.",
+        "She can sing here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f1bf1c34828245e9",
+        "value": "She can sing well.",
+        "variants": [],
+        "why": "Well modifica sing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "talents",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11aaba3df82f4e1f",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica duas habilidades?",
+      "difficulty": 1,
+      "options": [
+        "I can draw and paint.",
+        "I draw on paper.",
+        "I can paint a door."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5e0701ebc9ee4817",
+        "value": "I can draw and paint.",
+        "variants": [],
+        "why": "And liga dois verbos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "talents",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e7ed9cd16594e63",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Lacuna",
+      "prompt": "My sister ___ dance. Use o auxiliar de habilidade.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d17d381b60e04abf",
+        "value": "can",
+        "variants": [],
+        "why": "Can acompanha qualquer pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "talents",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f5ba2077dc494c45",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Lacuna",
+      "prompt": "He can ___ tennis. Use o verbo jogar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-03ed7c92d0864e78",
+        "value": "play",
+        "variants": [],
+        "why": "Play fica na forma básica."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "talents",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cf444181c984b2d",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Lacuna",
+      "prompt": "Use good ou well. We can swim ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-06345d864b5c46c9",
+        "value": "well",
+        "variants": [],
+        "why": "Well descreve como nadamos."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "talents",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a4391ced7ba748f9",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Lacuna",
+      "prompt": "Complete com cantar. They can ___ this song.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bc9f68dc7d104969",
+        "value": "sing",
+        "variants": [],
+        "why": "Sing é o verbo para cantar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "talents",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2423dd2864d14c1d",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escrita",
+      "prompt": "Corrija. My dad cans cook.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d8a40f62bee48af",
+        "value": "My dad can cook.",
+        "variants": [],
+        "why": "Can não varia na terceira pessoa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "talents",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e1f10b8051d4ac0",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escrita",
+      "prompt": "Retire a palavra extra. I can to dance.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86d1f4fd98d94fa7",
+        "value": "I can dance.",
+        "variants": [],
+        "why": "Não há to após can."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "talents",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2b7c3111f75d433a",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Escrita",
+      "prompt": "Organize. English / can / speak / she",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1513e3116f664502",
+        "value": "She can speak English.",
+        "variants": [],
+        "why": "She vem antes do auxiliar na afirmação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "talents",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-726a081d07704b0b",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Tradução",
+      "prompt": "Traduza usando can. Sei desenhar um gato.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bf299c71a2694c5f",
+        "value": "I can draw a cat.",
+        "variants": [],
+        "why": "Draw indica desenhar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "talents",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f53c3b4339e04441",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Tradução",
+      "prompt": "Traduza. We can play the guitar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b889db5293a43c4",
+        "value": "Sabemos tocar violão.",
+        "variants": [
+          "Nós sabemos tocar violão.",
+          "Podemos tocar guitarra.",
+          "Sabemos tocar guitarra.",
+          "Podemos tocar violão."
+        ],
+        "why": "Play refere-se ao instrumento."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "talents",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-263d580fd2cb49c9",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-talents",
+      "kind": "Tradução",
+      "prompt": "Traduza usando fast. Ele consegue nadar rápido.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-87c61823e0cd4d66",
+        "value": "He can swim fast.",
+        "variants": [],
+        "why": "Fast vem após swim."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "talents",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-c3c43844a84f474c",
+    "en": "I can draw faces. My friend can paint flowers. Together we can make a beautiful card.",
+    "pt": "Sei desenhar rostos. Minha amiga sabe pintar flores. Juntas podemos fazer um cartão bonito."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-3fed9d17f1814ffd",
+    "level": "A1",
+    "title": "The school show",
+    "en": "Rui can play the guitar. May can sing in two languages. I can dance. We practice in the school hall on Fridays.",
+    "pt": "Rui sabe tocar violão. May sabe cantar em dois idiomas. Eu sei dançar. Praticamos no salão da escola às sextas.",
+    "question": "Quem canta em duas línguas?",
+    "answer": {
+      "version": 1,
+      "id": "r-73c26edc6c04458e",
+      "value": "May",
+      "variants": [],
+      "why": "O nome May aparece antes de can sing."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O nome May aparece antes de can sing.",
+    "minutes": 1,
+    "vocabulary": [
+      "sing",
+      "dance",
+      "swim",
+      "play",
+      "guitar",
+      "piano",
+      "draw",
+      "paint",
+      "well",
+      "fast"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e2eac64cf647409b",
+    "level": "A1",
+    "en": "My mother can swim well. My father can run fast.",
+    "pt": "Minha mãe sabe nadar bem. Meu pai consegue correr rápido.",
+    "question": "Quem corre rápido?",
+    "answer": {
+      "version": 1,
+      "id": "r-d532e0ddca644cf6",
+      "value": "pai",
+      "variants": [
+        "meu pai",
+        "father",
+        "my father"
+      ],
+      "why": "A segunda frase liga father a run fast."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1d39a8a2a80b4826",
+    "level": "A1",
+    "prompt": "Diga duas habilidades suas e uma de um amigo.",
+    "en": "I can sing and dance. My friend can draw.",
+    "pt": "Sei cantar e dançar. Meu amigo sabe desenhar.",
+    "criteria": [
+      "Usei can antes das ações?",
+      "Mantive draw sem s?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "sing",
+      "dance",
+      "swim",
+      "play",
+      "guitar",
+      "piano",
+      "draw",
+      "paint",
+      "well",
+      "fast"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4d658d836f0447fe",
+    "level": "A1",
+    "context": "Preparando cartazes",
+    "objective": "Contar o que você e outras pessoas sabem fazer",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ad110a87bb9e4984",
+        "en": "Can you draw a dog?",
+        "pt": "Você sabe desenhar um cachorro?",
+        "speaker": "A",
+        "next": [
+          "r-d92385a9d84241da"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d92385a9d84241da",
+        "en": "Yes, I can draw dogs and cats.",
+        "pt": "Sim, sei desenhar cães e gatos.",
+        "speaker": "B",
+        "next": [
+          "r-8d051340e6f247ad"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8d051340e6f247ad",
+        "en": "Great! I can paint the sky.",
+        "pt": "Ótimo! Posso pintar o céu.",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u11-talents-exam",
+    "level": "A1",
+    "target": "a1-u11-talents",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-a0e0fd27b2474c67",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Use a forma correta de swim. The boys can ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-982ddf5daba1411b",
+          "value": "swim",
+          "variants": [],
+          "why": "O verbo vem na forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ad62d87a08ce44aa",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo usamos para tocar piano?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2b2251a67d4d4f84",
+          "value": "play",
+          "variants": [],
+          "why": "Play acompanha instrumentos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-81df58565c1a4ad8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Lia can sing. Leo can dance. Who can dance?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4da24f92cad2430a",
+          "value": "Leo",
+          "variants": [],
+          "why": "Leo é quem dança."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4accd990bb9a4b1d",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Apresente duas habilidades de uma pessoa da família.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-635df9f39bf34912",
+          "value": "My sister can cook and sing.",
+          "variants": [],
+          "why": "Use can invariável e dois verbos ligados por and."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-657e31e859e04031",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza com can. Eles sabem jogar tênis.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-97c23df5eed04ca6",
+          "value": "They can play tennis.",
+          "variants": [],
+          "why": "Esportes dispensam the após play."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-56cd16cd02e94229",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual instrumento a pessoa toca?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b0d6cca40f9147b6",
+          "value": "piano",
+          "variants": [
+            "the piano"
+          ],
+          "why": "A primeira parte menciona o instrumento."
+        },
+        "source": "I can play the piano and sing, too."
+      },
+      {
+        "version": 1,
+        "id": "r-90cb4518df0d4313",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale sobre uma ação que você executa bem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-15a87f80ab7f4f1e",
+          "value": "I can draw well.",
+          "variants": [],
+          "why": "Coloque well depois do verbo."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a1-u13-exam",
+  "level": "A1",
+  "target": "a1-u13",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-4e24af9447df49fc",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete. How ___ shirts are in the bag?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1174a3b942534c41",
+        "value": "many",
+        "variants": [],
+        "why": "Shirts é plural contável."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cd6148da48b14ce0",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual palavra inglesa significa apertado ao falar de roupa?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7ad43d8489b64ec3",
+        "value": "tight",
+        "variants": [],
+        "why": "Tight descreve pouco espaço disponível."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ed17b9965f8e4d28",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "A dress costs twelve dollars. I pay with twenty dollars. Qual é o troco?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-89084fb079264405",
+        "value": "oito dólares",
+        "variants": [
+          "8",
+          "eight dollars"
+        ],
+        "why": "Subtraia doze de vinte."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-af93d1c7730144c4",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Peça uma peça de roupa, informe o tamanho e pergunte o preço.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-9c96872b57e24238",
+        "value": "I need a jacket in medium. How much is it?",
+        "variants": [],
+        "why": "Confirme se incluiu produto, tamanho e preço."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f4484033215e4475",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com one. Prefiro o preto.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-739506da6b794be1",
+        "value": "I prefer the black one.",
+        "variants": [],
+        "why": "One substitui um produto singular."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-02e2de94f6ca4cc1",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quais meias a pessoa escolhe?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-39428c3d65bb46ae",
+        "value": "brancas",
+        "variants": [
+          "as brancas",
+          "white ones"
+        ],
+        "why": "White ones retoma socks."
+      },
+      "source": "The black socks are too expensive. I'll take the white ones."
+    },
+    {
+      "version": 1,
+      "id": "r-d26d7fe5b3b24be8",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Experimente uma camisa e explique que está apertada demais.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-be4cb56428a941df",
+        "value": "Can I try this shirt on? It is too tight.",
+        "variants": [],
+        "why": "Use try on e indique excesso com too."
+      }
+    }
+  ]
+}

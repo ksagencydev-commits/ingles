@@ -120,6 +120,12 @@
       "id": "r-df624adb7f414762",
       "en": "We read every night.",
       "pt": "Lemos todas as noites."
+    },
+    {
+      "id": "r-eb88513510034c66",
+      "version": 1,
+      "en": "Monday is my day off.",
+      "pt": "Segunda é meu dia de folga."
     }
   ],
   "words": [
@@ -342,6 +348,28 @@
       "usage": "Indica todos os elementos de uma série.",
       "error": "Use o singular depois de every.",
       "tts": "every"
+    },
+    {
+      "id": "r-e9807ebc21564192",
+      "version": 1,
+      "en": "day off",
+      "pt": "dia de folga",
+      "ipa": "/deɪ ɔf/",
+      "pronunciation": "dêi óf",
+      "pos": "expressão",
+      "collocation": "have a day off",
+      "usage": "Dia em que não é necessário trabalhar.",
+      "definition": "Dia em que não é necessário trabalhar.",
+      "error": "O plural é days off.",
+      "level": "A1",
+      "category": "My Week",
+      "tts": "day off",
+      "example": "r-eb88513510034c66",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "day off"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +492,18 @@
       "back": "cada",
       "category": "My Week",
       "why": "Indica todos os elementos de uma série."
+    },
+    {
+      "id": "r-5fde0d48d1054989",
+      "version": 1,
+      "lesson": "a1-u05-days",
+      "word": "r-e9807ebc21564192",
+      "example": "r-eb88513510034c66",
+      "front": "day off",
+      "back": "dia de folga",
+      "category": "My Week",
+      "level": "A1",
+      "why": "Dia em que não é necessário trabalhar."
     }
   ],
   "exercises": [

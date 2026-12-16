@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-cake",
+  "title": "The Last Slice",
+  "level": "A1",
+  "version": 1,
+  "genre": "Família",
+  "synopsis": "Uma fatia fica na mesa.",
+  "en": "There is one slice of cake on the table. Mia wants it. She sees her brother at the door. She gets a knife and two plates.",
+  "pt": "Há uma fatia de bolo na mesa. Mia quer a fatia. Ela vê o irmão na porta. Pega uma faca e dois pratos.",
+  "minutes": 1,
+  "vocabulary": [
+    "slice=fatia",
+    "plate=prato"
+  ],
+  "question": "Quem chega?",
+  "answer": {
+    "id": "a1-reading-cake-detail",
+    "version": 1,
+    "value": "O irmão de Mia aparece na porta",
+    "why": "Her brother se refere ao irmão da personagem Mia.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que Mia pretende fazer?",
+    "answer": {
+      "id": "a1-reading-cake-infer",
+      "version": 1,
+      "value": "Dividir a fatia",
+      "why": "Os dois pratos indicam que ambos vão comer.",
+      "variants": []
+    }
+  }
+}

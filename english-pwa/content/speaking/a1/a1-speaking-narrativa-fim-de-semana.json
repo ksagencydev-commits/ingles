@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-narrativa-fim-de-semana",
+  "title": "Narrativa · Fim de semana",
+  "level": "A1",
+  "version": 1,
+  "en": "On Saturday we visited my aunt. On Sunday we stayed home and watched a movie.",
+  "pt": "No sábado visitamos minha tia. No domingo ficamos em casa e assistimos a um filme.",
+  "prompt": "Conte o que aconteceu em dois dias do último fim de semana.",
+  "seconds": 30,
+  "vocabulary": [
+    "visited = visitamos",
+    "stayed = ficamos"
+  ],
+  "criteria": [
+    "Usei on antes dos dias?",
+    "Dei um fato por dia?"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-no-more-plastic",
+  "version": 1,
+  "level": "A2",
+  "name": "No More Plastic",
+  "theme": "Negócios",
+  "size": "Muito curto",
+  "counts": [
+    24,
+    25
+  ],
+  "title": "No More Plastic",
+  "genre": "Aviso",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 24,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-no-more-plastic-ce4f5193",
+        "version": 1,
+        "en": "From next month we will sell soup in glass jars instead of plastic bowls.",
+        "pt": "A partir do mês que vem venderemos sopa em potes de vidro em vez de tigelas de plástico.",
+        "alternatives": [
+          "A partir do mês que vem vamos vender sopa em potes de vidro em vez de tigelas de plástico."
+        ],
+        "english": [
+          "From next month we'll sell soup in glass jars instead of plastic bowls."
+        ],
+        "synonyms": [
+          [
+            "instead of",
+            "em vez de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Will anuncia uma mudança futura."
+      },
+      {
+        "id": "a2-text-no-more-plastic-a9d9ef52",
+        "version": 1,
+        "en": "If you bring your own jar, you will pay less.",
+        "pt": "Se trouxer seu próprio pote, pagará menos.",
+        "alternatives": [
+          "Se trouxer seu próprio pote, vai pagar menos."
+        ],
+        "english": [
+          "If you bring your own jar, you'll pay less."
+        ],
+        "synonyms": [
+          [
+            "less",
+            "menos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Depois de if usamos o presente para apresentar a condição."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "instead of · em vez de",
+    "less · menos"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-no-more-plastic-question",
+      "version": 1,
+      "prompt": "Como o cliente pode economizar?",
+      "value": "Levando o próprio recipiente.",
+      "variants": [],
+      "why": "A loja oferece desconto a quem traz o pote."
+    }
+  ]
+}

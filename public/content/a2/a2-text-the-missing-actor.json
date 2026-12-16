@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-the-missing-actor",
+  "version": 1,
+  "level": "A2",
+  "name": "The Missing Actor",
+  "theme": "Cultura",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "The Missing Actor",
+  "genre": "Comunicado",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-missing-actor-49e98fa4",
+        "version": 1,
+        "en": "Our main actor is stuck in traffic. Tonight's show will start twenty minutes later than usual.",
+        "pt": "Nosso ator principal está preso no trânsito. O espetáculo desta noite começará vinte minutos mais tarde que o normal.",
+        "alternatives": [
+          "Nosso ator principal está preso no trânsito. O show desta noite começará vinte minutos mais tarde que o normal."
+        ],
+        "english": [
+          "Our lead actor is stuck in traffic. Tonight's show will start twenty minutes later than usual."
+        ],
+        "synonyms": [
+          [
+            "stuck in traffic",
+            "preso no trânsito"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "twenty"
+        ],
+        "weight": 50,
+        "why": "Later than introduz uma comparação de horário."
+      },
+      {
+        "id": "a2-text-the-missing-actor-a88a67a3",
+        "version": 1,
+        "en": "While you wait, please enjoy some free tea in the hall.",
+        "pt": "Enquanto esperam, aproveitem o chá gratuito no saguão.",
+        "alternatives": [
+          "Enquanto esperam, aproveitem o chá de cortesia no saguão."
+        ],
+        "english": [
+          "While you wait, please enjoy some free tea in the lobby."
+        ],
+        "synonyms": [
+          [
+            "while",
+            "enquanto"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "While indica que as duas ações podem acontecer ao mesmo tempo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "stuck in traffic · preso no trânsito",
+    "while · enquanto"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-missing-actor-question",
+      "version": 1,
+      "prompt": "Por que a apresentação vai começar mais tarde?",
+      "value": "O ator principal está preso no trânsito.",
+      "variants": [],
+      "why": "A espera será de vinte minutos."
+    }
+  ]
+}

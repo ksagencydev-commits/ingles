@@ -1,0 +1,1135 @@
+{
+  "version": 1,
+  "id": "a1-u03-adjectives",
+  "level": "A1",
+  "unit": "a1-u03",
+  "title": "A Small Blue Boat",
+  "pt": "Adjetivos e ordem básica",
+  "objectives": [
+    "Descrever pessoas e objetos",
+    "Posicionar adjetivos antes de nomes e depois de be"
+  ],
+  "requires": [
+    "a1-u03-plurals"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7f443490e2de44df",
+      "title": "Para que serve",
+      "body": "Um adjetivo acrescenta uma característica. Em a blue boat, blue informa a cor do barco. Em português é comum dizer barco azul. Em inglês, quando a característica acompanha o nome diretamente, ela geralmente vem antes dele. Comece pelo objeto e depois encaixe a descrição entre o artigo e o nome. A boat passa a a small boat."
+    },
+    {
+      "version": 1,
+      "id": "r-8ff3f13655944347",
+      "title": "Como usar",
+      "body": "Você também pode apresentar o objeto primeiro e dizer como ele é com be. The boat is blue significa O barco é azul. No plural, diga The boats are blue. O nome e o verbo mudam, mas blue continua igual. Para negar ou perguntar, trabalhe com be. The boats are not blue. Are the boats blue?"
+    },
+    {
+      "version": 1,
+      "id": "r-2608ff49245d48cb",
+      "title": "Compare e pratique",
+      "body": "Com duas características, uma ordem natural é tamanho antes de cor. Use a small blue boat. Uma opinião geralmente vem antes de uma característica física, como em a nice old house. Depois de be, você pode ligar as características com and em The house is old and quiet. Ao decidir entre a e an, escute a palavra logo depois do artigo, como em an old boat."
+    }
+  ],
+  "table": [
+    [
+      "Antes do nome",
+      "a blue boat"
+    ],
+    [
+      "Após be",
+      "The boat is blue."
+    ],
+    [
+      "Duas características",
+      "a small blue boat"
+    ],
+    [
+      "Plural",
+      "small blue boats"
+    ]
+  ],
+  "summary": "Coloque a descrição antes do nome ou depois de be. Não acrescente s ao adjetivo.",
+  "mistakes": [
+    "Evite a boat blue ao nomear o objeto.",
+    "Não escreva reds para descrever várias coisas vermelhas."
+  ],
+  "expressions": [
+    "What color is it?",
+    "It looks nice.",
+    "How big is it?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-cbeb5464cf804c31",
+      "en": "The boat is small.",
+      "pt": "O barco é pequeno."
+    },
+    {
+      "version": 1,
+      "id": "r-56d35d5d84c54266",
+      "en": "I see two blue boats.",
+      "pt": "Vejo dois barcos azuis."
+    },
+    {
+      "version": 1,
+      "id": "r-91b6be34a15448c3",
+      "en": "It is a small town.",
+      "pt": "É uma cidade pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-6590187a4f584706",
+      "en": "Is your house big?",
+      "pt": "Sua casa é grande?"
+    },
+    {
+      "version": 1,
+      "id": "r-dda5d14a9bfa4689",
+      "en": "We cross an old bridge.",
+      "pt": "Atravessamos uma ponte antiga."
+    },
+    {
+      "version": 1,
+      "id": "r-445a9ca10563409a",
+      "en": "My shoes are new.",
+      "pt": "Meus sapatos são novos."
+    },
+    {
+      "version": 1,
+      "id": "r-5db668dd34394b83",
+      "en": "She has a red bike.",
+      "pt": "Ela tem uma bicicleta vermelha."
+    },
+    {
+      "version": 1,
+      "id": "r-db7067ff0ec949fe",
+      "en": "The street is quiet.",
+      "pt": "A rua está silenciosa."
+    },
+    {
+      "version": 1,
+      "id": "r-61cecb4e67d6489c",
+      "en": "These shirts are clean.",
+      "pt": "Estas camisas estão limpas."
+    },
+    {
+      "version": 1,
+      "id": "r-846c92c6df6e4b3e",
+      "en": "It is a long road.",
+      "pt": "É uma estrada comprida."
+    },
+    {
+      "id": "r-a823ec0c1be24d8c",
+      "version": 1,
+      "en": "I like this soft blanket.",
+      "pt": "Gosto deste cobertor macio."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-81eb513950bb4fb3",
+      "level": "A1",
+      "en": "boat",
+      "pt": "barco",
+      "definition": "Veículo pequeno usado na água.",
+      "pronunciation": "bôut",
+      "ipa": "/boʊt/",
+      "pos": "substantivo",
+      "category": "A Small Blue Boat",
+      "example": "r-cbeb5464cf804c31",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "boat"
+      ],
+      "collocation": "fishing boat",
+      "usage": "Veículo pequeno usado na água.",
+      "error": "Não confunda com boot, bota.",
+      "tts": "boat"
+    },
+    {
+      "version": 1,
+      "id": "r-fd22a0281703452a",
+      "level": "A1",
+      "en": "blue",
+      "pt": "azul",
+      "definition": "Cor do céu em um dia claro.",
+      "pronunciation": "blú",
+      "ipa": "/blu/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-56d35d5d84c54266",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "blue"
+      ],
+      "collocation": "blue sky",
+      "usage": "Cor do céu em um dia claro.",
+      "error": "Como adjetivo não recebe s.",
+      "tts": "blue"
+    },
+    {
+      "version": 1,
+      "id": "r-4b015af51cb84b97",
+      "level": "A1",
+      "en": "small",
+      "pt": "pequeno",
+      "definition": "Indica tamanho reduzido.",
+      "pronunciation": "smól",
+      "ipa": "/smɔl/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-91b6be34a15448c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "small"
+      ],
+      "collocation": "small town",
+      "usage": "Indica tamanho reduzido.",
+      "error": "Short se refere a comprimento ou altura.",
+      "tts": "small"
+    },
+    {
+      "version": 1,
+      "id": "r-83e3d1a711c04c6f",
+      "level": "A1",
+      "en": "big",
+      "pt": "grande",
+      "definition": "De tamanho acima do comum.",
+      "pronunciation": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-6590187a4f584706",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "big"
+      ],
+      "collocation": "big house",
+      "usage": "De tamanho acima do comum.",
+      "error": "Não acrescente i após o g.",
+      "tts": "big"
+    },
+    {
+      "version": 1,
+      "id": "r-9a00aa324dfb409f",
+      "level": "A1",
+      "en": "old",
+      "pt": "velho",
+      "definition": "Existe há muito tempo.",
+      "pronunciation": "ôuld",
+      "ipa": "/oʊld/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-dda5d14a9bfa4689",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "old"
+      ],
+      "collocation": "old bridge",
+      "usage": "Existe há muito tempo.",
+      "error": "Old pode significar antigo, não necessariamente ruim.",
+      "tts": "old"
+    },
+    {
+      "version": 1,
+      "id": "r-6cee51dbc97c4b32",
+      "level": "A1",
+      "en": "new",
+      "pt": "novo",
+      "definition": "Recente ou recém-adquirido.",
+      "pronunciation": "nú",
+      "ipa": "/nu/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-445a9ca10563409a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "new"
+      ],
+      "collocation": "new shoes",
+      "usage": "Recente ou recém-adquirido.",
+      "error": "New não significa jovem para idade de pessoas.",
+      "tts": "new"
+    },
+    {
+      "version": 1,
+      "id": "r-74b0cd4300714d9d",
+      "level": "A1",
+      "en": "red",
+      "pt": "vermelho",
+      "definition": "Cor comum em tomates maduros.",
+      "pronunciation": "réd",
+      "ipa": "/rɛd/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-5db668dd34394b83",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "red"
+      ],
+      "collocation": "red door",
+      "usage": "Cor comum em tomates maduros.",
+      "error": "Red não varia com o gênero.",
+      "tts": "red"
+    },
+    {
+      "version": 1,
+      "id": "r-c42030cc8f4f4476",
+      "level": "A1",
+      "en": "quiet",
+      "pt": "silencioso",
+      "definition": "Com pouco barulho.",
+      "pronunciation": "cuái-et",
+      "ipa": "/ˈkwaɪət/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-db7067ff0ec949fe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "quiet"
+      ],
+      "collocation": "quiet room",
+      "usage": "Com pouco barulho.",
+      "error": "Quite tem grafia e sentido diferentes.",
+      "tts": "quiet"
+    },
+    {
+      "version": 1,
+      "id": "r-6edc9287f765402a",
+      "level": "A1",
+      "en": "clean",
+      "pt": "limpo",
+      "definition": "Sem sujeira.",
+      "pronunciation": "clín",
+      "ipa": "/klin/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-61cecb4e67d6489c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clean"
+      ],
+      "collocation": "clean shirt",
+      "usage": "Sem sujeira.",
+      "error": "Como verbo também significa limpar.",
+      "tts": "clean"
+    },
+    {
+      "version": 1,
+      "id": "r-d6eb140b2fa346ce",
+      "level": "A1",
+      "en": "long",
+      "pt": "comprido",
+      "definition": "Com grande extensão.",
+      "pronunciation": "lóng",
+      "ipa": "/lɔŋ/",
+      "pos": "adjetivo",
+      "category": "A Small Blue Boat",
+      "example": "r-846c92c6df6e4b3e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "long"
+      ],
+      "collocation": "long road",
+      "usage": "Com grande extensão.",
+      "error": "Para altura de uma pessoa, use tall.",
+      "tts": "long"
+    },
+    {
+      "id": "r-1d4e87033e534f36",
+      "version": 1,
+      "en": "soft",
+      "pt": "macio",
+      "ipa": "/sɔft/",
+      "pronunciation": "sóft",
+      "pos": "adjetivo",
+      "collocation": "soft blanket",
+      "usage": "Agradável ao toque.",
+      "definition": "Agradável ao toque.",
+      "error": "Não confunda com smooth, liso.",
+      "level": "A1",
+      "category": "A Small Blue Boat",
+      "tts": "soft",
+      "example": "r-a823ec0c1be24d8c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soft"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-d63b15e929774656",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-81eb513950bb4fb3",
+      "example": "r-cbeb5464cf804c31",
+      "front": "boat",
+      "back": "barco",
+      "category": "A Small Blue Boat",
+      "why": "Veículo pequeno usado na água."
+    },
+    {
+      "version": 1,
+      "id": "r-9443eaf9dd68400f",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-fd22a0281703452a",
+      "example": "r-56d35d5d84c54266",
+      "front": "blue",
+      "back": "azul",
+      "category": "A Small Blue Boat",
+      "why": "Cor do céu em um dia claro."
+    },
+    {
+      "version": 1,
+      "id": "r-2d24d4e5ce5d4ed0",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-4b015af51cb84b97",
+      "example": "r-91b6be34a15448c3",
+      "front": "small",
+      "back": "pequeno",
+      "category": "A Small Blue Boat",
+      "why": "Indica tamanho reduzido."
+    },
+    {
+      "version": 1,
+      "id": "r-8da8e6547f9a4fe3",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-83e3d1a711c04c6f",
+      "example": "r-6590187a4f584706",
+      "front": "big",
+      "back": "grande",
+      "category": "A Small Blue Boat",
+      "why": "De tamanho acima do comum."
+    },
+    {
+      "version": 1,
+      "id": "r-690a8755faea48e2",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-9a00aa324dfb409f",
+      "example": "r-dda5d14a9bfa4689",
+      "front": "old",
+      "back": "velho",
+      "category": "A Small Blue Boat",
+      "why": "Existe há muito tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-05a0f235438b4c15",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-6cee51dbc97c4b32",
+      "example": "r-445a9ca10563409a",
+      "front": "new",
+      "back": "novo",
+      "category": "A Small Blue Boat",
+      "why": "Recente ou recém-adquirido."
+    },
+    {
+      "version": 1,
+      "id": "r-54d316ccbeda471f",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-74b0cd4300714d9d",
+      "example": "r-5db668dd34394b83",
+      "front": "red",
+      "back": "vermelho",
+      "category": "A Small Blue Boat",
+      "why": "Cor comum em tomates maduros."
+    },
+    {
+      "version": 1,
+      "id": "r-eae5fad8f05148f0",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-c42030cc8f4f4476",
+      "example": "r-db7067ff0ec949fe",
+      "front": "quiet",
+      "back": "silencioso",
+      "category": "A Small Blue Boat",
+      "why": "Com pouco barulho."
+    },
+    {
+      "version": 1,
+      "id": "r-f878c91421184f23",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-6edc9287f765402a",
+      "example": "r-61cecb4e67d6489c",
+      "front": "clean",
+      "back": "limpo",
+      "category": "A Small Blue Boat",
+      "why": "Sem sujeira."
+    },
+    {
+      "version": 1,
+      "id": "r-af056dc27d2c4163",
+      "level": "A1",
+      "lesson": "a1-u03-adjectives",
+      "word": "r-d6eb140b2fa346ce",
+      "example": "r-846c92c6df6e4b3e",
+      "front": "long",
+      "back": "comprido",
+      "category": "A Small Blue Boat",
+      "why": "Com grande extensão."
+    },
+    {
+      "id": "r-cc385ef5e9af4eec",
+      "version": 1,
+      "lesson": "a1-u03-adjectives",
+      "word": "r-1d4e87033e534f36",
+      "example": "r-a823ec0c1be24d8c",
+      "front": "soft",
+      "back": "macio",
+      "category": "A Small Blue Boat",
+      "level": "A1",
+      "why": "Agradável ao toque."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-339bb4cf0d7c44b1",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escolha",
+      "prompt": "Qual expressão nomeia uma bicicleta vermelha?",
+      "difficulty": 1,
+      "options": [
+        "a bike red",
+        "a red bike",
+        "a red bikes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9a367f23826a4606",
+        "value": "a red bike",
+        "variants": [],
+        "why": "A cor vem antes do nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adjectives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ead501f996b743bc",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escolha",
+      "prompt": "Escolha a frase sobre barcos azuis.",
+      "difficulty": 1,
+      "options": [
+        "The boats are blues.",
+        "The boats is blue.",
+        "The boats are blue."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-78ac4fb0147b4310",
+        "value": "The boats are blue.",
+        "variants": [],
+        "why": "O adjetivo não ganha s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adjectives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7e39d92df16f47d3",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escolha",
+      "prompt": "Qual ordem é mais natural para tamanho e cor?",
+      "difficulty": 1,
+      "options": [
+        "a big red box",
+        "a red big box",
+        "a box big red"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4973f30b8f544a89",
+        "value": "a big red box",
+        "variants": [],
+        "why": "Tamanho costuma vir antes da cor."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adjectives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ab0311d18b1f416a",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escolha",
+      "prompt": "Qual descrição pede an?",
+      "difficulty": 1,
+      "options": [
+        "new boat",
+        "old boat",
+        "blue boat"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ddf55351e38e41a6",
+        "value": "old boat",
+        "variants": [],
+        "why": "Old tem som inicial de vogal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adjectives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-408b35ecb9414948",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta verifica se a sala está limpa?",
+      "difficulty": 1,
+      "options": [
+        "The room clean?",
+        "Does the room clean?",
+        "Is the room clean?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0eaf086a804441ff",
+        "value": "Is the room clean?",
+        "variants": [],
+        "why": "Is passa para antes de the room."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adjectives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-68f9a72ebccf44d6",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Lacuna",
+      "prompt": "Use azul. The sky is ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c621bfb0eab544f1",
+        "value": "blue",
+        "variants": [],
+        "why": "O adjetivo completa is."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adjectives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fdedc115d68e4e3f",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Lacuna",
+      "prompt": "Complete com o oposto de old para um objeto. A ___ phone.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e6db265970df45e1",
+        "value": "new",
+        "variants": [],
+        "why": "New indica novo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adjectives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d5c29ac177046a0",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Lacuna",
+      "prompt": "Use a ou an. This is ___ old house.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c0193f1507184541",
+        "value": "an",
+        "variants": [],
+        "why": "Old determina o artigo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adjectives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f228f6a3b3a74831",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Lacuna",
+      "prompt": "Complete com o oposto de big. The boat is ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e1174cc0da534b45",
+        "value": "small",
+        "variants": [
+          "little"
+        ],
+        "why": "Small indica tamanho reduzido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adjectives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-03cbd8d50d13476a",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escrita",
+      "prompt": "Organize. street / a / quiet",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-50a7def89da14183",
+        "value": "a quiet street",
+        "variants": [],
+        "why": "Quiet fica entre artigo e nome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adjectives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb83186e9aff477b",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escrita",
+      "prompt": "Corrija. The books are news. Use o adjetivo novo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0dbe7c016dde443a",
+        "value": "The books are new.",
+        "variants": [],
+        "why": "New é invariável. News significa notícias."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adjectives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-15f6d11fff114db6",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Escrita",
+      "prompt": "Reescreva The bag is red como expressão iniciada por a.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-27ebe0902a10479b",
+        "value": "a red bag",
+        "variants": [],
+        "why": "Retire be e coloque a cor antes do nome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adjectives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1c0ca3c6b1f14913",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Tradução",
+      "prompt": "Traduza. Uma estrada comprida.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e540371216604b71",
+        "value": "A long road.",
+        "variants": [],
+        "why": "Long antecede road."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adjectives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d3cad73b37bc4dd6",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Tradução",
+      "prompt": "Traduza. The shirts are clean.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-83b3dc7763604824",
+        "value": "As camisas estão limpas.",
+        "variants": [],
+        "why": "O plural aparece em shirts."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adjectives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-66cf047adf8245e1",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-adjectives",
+      "kind": "Tradução",
+      "prompt": "Traduza com small. Dois barcos pequenos.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-694485fd2f5c455c",
+        "value": "Two small boats.",
+        "variants": [],
+        "why": "Apenas boat recebe s."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adjectives",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8d189775fc294ed2",
+    "en": "Our old house has a red door. The rooms are small and quiet. My new room is blue.",
+    "pt": "Nossa casa antiga tem uma porta vermelha. Os quartos são pequenos e silenciosos. Meu quarto novo é azul."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b4a0725c150047fb",
+    "level": "A1",
+    "title": "Two boats",
+    "en": "A big boat is at the bridge. A small red boat is near the trees. Dad and I take the small boat. The river is quiet.",
+    "pt": "Um barco grande está na ponte. Um pequeno barco vermelho está perto das árvores. Papai e eu pegamos o barco pequeno. O rio está tranquilo.",
+    "question": "Qual é a cor do barco escolhido?",
+    "answer": {
+      "version": 1,
+      "id": "r-9287293da21b4e7c",
+      "value": "vermelho",
+      "variants": [
+        "vermelha",
+        "red"
+      ],
+      "why": "Eles escolhem o pequeno, identificado antes como vermelho."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Eles escolhem o pequeno, identificado antes como vermelho.",
+    "minutes": 1,
+    "vocabulary": [
+      "boat",
+      "blue",
+      "small",
+      "big",
+      "old",
+      "new",
+      "red",
+      "quiet",
+      "clean",
+      "long"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-14c05635dd0e427b",
+    "level": "A1",
+    "en": "My new shoes are blue. My old shoes are black.",
+    "pt": "Meus sapatos novos são azuis. Meus sapatos velhos são pretos.",
+    "question": "Qual é a cor dos sapatos antigos?",
+    "answer": {
+      "version": 1,
+      "id": "r-50205f70becd4a7f",
+      "value": "preta",
+      "variants": [
+        "preto",
+        "pretos",
+        "black"
+      ],
+      "why": "Old shoes liga o par antigo à cor preta."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b6fa639359c445f6",
+    "level": "A1",
+    "prompt": "Descreva um objeto por tamanho e cor de duas maneiras.",
+    "en": "It is a small red cup. The cup is small and red.",
+    "pt": "É uma xícara pequena e vermelha. A xícara é pequena e vermelha.",
+    "criteria": [
+      "Coloquei tamanho antes da cor?",
+      "Usei and depois de is?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "boat",
+      "blue",
+      "small",
+      "big",
+      "old",
+      "new",
+      "red",
+      "quiet",
+      "clean",
+      "long"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-bc12f940c2744a87",
+    "level": "A1",
+    "context": "Escolhendo um quarto",
+    "objective": "Descrever pessoas e objetos;Posicionar adjetivos antes de nomes e depois de be",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4b210a56d2914abc",
+        "en": "Is the room big?",
+        "pt": "O quarto é grande?",
+        "speaker": "A",
+        "next": [
+          "r-498965a4c8634cfb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-498965a4c8634cfb",
+        "en": "No, it is small.",
+        "pt": "Não, é pequeno.",
+        "speaker": "B",
+        "next": [
+          "r-a6b77e9be3274477"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a6b77e9be3274477",
+        "en": "Is it quiet?",
+        "pt": "É silencioso?",
+        "speaker": "A",
+        "next": [
+          "r-5a9dc3bd139d4068"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5a9dc3bd139d4068",
+        "en": "Yes, very quiet.",
+        "pt": "Sim, muito silencioso.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u03-adjectives-exam",
+    "level": "A1",
+    "target": "a1-u03-adjectives",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-8ad64a391d984149",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com is ou are. My new shoes ___ clean.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e3bee51d63c243d8",
+          "value": "are",
+          "variants": [],
+          "why": "O nome shoes é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4f72d6a954f24be9",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra descreve uma rua com pouco barulho?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c5819b257d444c34",
+          "value": "quiet",
+          "variants": [],
+          "why": "Quiet se refere ao nível de ruído."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8cec1bf6f10949ae",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The old bike is red. The new bike is blue. Qual bicicleta é azul?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ac0417a6d0e94d3b",
+          "value": "a nova",
+          "variants": [
+            "nova",
+            "the new bike",
+            "new"
+          ],
+          "why": "A segunda frase liga blue a new bike."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-952b966d35234fed",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva dois objetos da mesma cor em uma frase.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8dd9f33a744a4243",
+          "value": "The two chairs are red.",
+          "variants": [],
+          "why": "Confira o plural do nome e a cor sem s."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6c54700ad0df4e09",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Uma casa pequena e azul. Use small.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3ca96df9c167440c",
+          "value": "A small blue house.",
+          "variants": [],
+          "why": "Tamanho vem antes da cor."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1cdfb1df9827430c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual item é comprido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d18fa0b9ae614537",
+          "value": "estrada",
+          "variants": [
+            "a estrada",
+            "road",
+            "the road"
+          ],
+          "why": "Long descreve road."
+        },
+        "source": "The bridge is short, but the road is long."
+      },
+      {
+        "version": 1,
+        "id": "r-f64f1a0247464d62",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Descreva uma sala antes e depois da limpeza.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ca44df13ce6d4e9c",
+          "value": "The room is dirty. Now it is clean.",
+          "variants": [],
+          "why": "Use dirty para suja e clean para limpa."
+        }
+      }
+    ]
+  }
+}

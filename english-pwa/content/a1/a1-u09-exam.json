@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a1-u09-exam",
+  "level": "A1",
+  "target": "a1-u09",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-e2628e418d404c81",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Use much ou many. How ___ bowls of soup are there?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0d1cf3adfe5846c6",
+        "value": "many",
+        "variants": [],
+        "why": "A contagem recai sobre bowls."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cb516299a5284866",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual palavra em inglês significa manteiga?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-97fa2f9726ab47dd",
+        "value": "butter",
+        "variants": [],
+        "why": "Butter é um alimento que pode acompanhar pão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4e9939e92eba4d26",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The café has bread and cheese but no milk. Can I have milk here? Responda em português.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a3bd25061d0d4f53",
+        "value": "não",
+        "variants": [
+          "no"
+        ],
+        "why": "No milk exclui o leite."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-17711a11e92245de",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva um pedido de almoço com uma bebida e uma preferência.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2dc2bb0440774ab0",
+        "value": "I'd like rice and beans with water. I like spicy food.",
+        "variants": [],
+        "why": "Confira a diferença entre pedido e preferência."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-350ca20c27904356",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza usando any. Não temos açúcar.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-93f8e1fde11d4111",
+        "value": "We don't have any sugar.",
+        "variants": [
+          "We do not have any sugar."
+        ],
+        "why": "Any acompanha a negativa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b434128660f24c44",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quantas bananas a pessoa quer?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7e0127fe3f414b0c",
+        "value": "quatro",
+        "variants": [
+          "four",
+          "4"
+        ],
+        "why": "Four indica a quantidade de bananas e não de maçãs."
+      },
+      "source": "I'd like two apples and four bananas, please."
+    },
+    {
+      "version": 1,
+      "id": "r-e9ea5b2d2a2646b6",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte pela quantidade de pão e peça duas fatias.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d092bfdbf70f481d",
+        "value": "How much bread is there? I'd like two slices, please.",
+        "variants": [],
+        "why": "Use much com bread e plural para as fatias."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-entrevista-disponibilidade",
+  "title": "Entrevista · Disponibilidade",
+  "level": "A1",
+  "version": 1,
+  "en": "When can you start? I can start on Monday. I'm free in the morning.",
+  "pt": "Quando pode começar? Posso começar na segunda. Estou livre de manhã.",
+  "prompt": "Interprete os dois papéis numa entrevista de emprego.",
+  "seconds": 30,
+  "vocabulary": [
+    "start = começar",
+    "free = disponível"
+  ],
+  "criteria": [
+    "Indiquei um dia?",
+    "Mencionei um período disponível?"
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "version": 1,
+  "id": "a1-u07-order",
+  "level": "A1",
+  "unit": "a1-u07",
+  "title": "Build a Question",
+  "pt": "Ordem das palavras em perguntas",
+  "objectives": [
+    "Formar perguntas diretas com be, can e verbos de ação"
+  ],
+  "requires": [
+    "a1-u07-frequency"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-f14eb750e6e64d58",
+      "title": "Para que serve",
+      "body": "Para entrevistar alguém, decida primeiro se uma resposta curta como yes resolve sua dúvida. Is Rita a singer? permite confirmação. Where is Rita? procura um lugar. A palavra interrogativa acrescenta o tipo de informação desejada, mas o verbo be continua antes de Rita."
+    },
+    {
+      "version": 1,
+      "id": "r-134ad67f08004b2c",
+      "title": "Como usar",
+      "body": "Se a frase contém can, coloque esse verbo antes da pessoa e mantenha a ação depois dela. Compare Can Ben sing? e What can Ben sing? Com outros verbos de ação no presente simples, sem can, escolha do ou does. Em Where does Ben sing?, does entra antes de Ben e sing perde o s. Para you, diga Where do you sing?"
+    },
+    {
+      "version": 1,
+      "id": "r-c87465789222434b",
+      "title": "Compare e pratique",
+      "body": "Se a palavra interrogativa ocupa o próprio lugar do sujeito, não precisamos inserir outro sujeito nem usar do na pergunta neutra. Compare Who calls Ana? (Quem liga para Ana?) e Who does Ana call? (Para quem Ana liga?). Observe quem executa a ação antes de decidir. Na escrita, termine a pergunta direta com ponto de interrogação."
+    }
+  ],
+  "table": [
+    [
+      "Be",
+      "Where is he?"
+    ],
+    [
+      "Can",
+      "What can he do?"
+    ],
+    [
+      "Ação",
+      "When does he call?"
+    ],
+    [
+      "Sujeito desconhecido",
+      "Who calls him?"
+    ]
+  ],
+  "summary": "Escolha o verbo que pode vir antes do sujeito e identifique se who já ocupa essa função.",
+  "mistakes": [
+    "Não misture dois auxiliares em Do you can sing?",
+    "Em What does she want?, mantenha want sem s."
+  ],
+  "expressions": [
+    "Can I ask a question?",
+    "Who can help?",
+    "What do you need?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0937a64d2d404c27",
+      "en": "Can I ask your name?",
+      "pt": "Posso perguntar seu nome?"
+    },
+    {
+      "version": 1,
+      "id": "r-8e25ae099f0a468b",
+      "en": "Who answers the phone?",
+      "pt": "Quem atende o telefone?"
+    },
+    {
+      "version": 1,
+      "id": "r-182a1dae022d4d74",
+      "en": "Can you sing?",
+      "pt": "Você sabe cantar?"
+    },
+    {
+      "version": 1,
+      "id": "r-a87aa44a1ea24baa",
+      "en": "Is Bea a singer?",
+      "pt": "Bea é cantora?"
+    },
+    {
+      "version": 1,
+      "id": "r-5abfc5872732414b",
+      "en": "What song do you like?",
+      "pt": "De que música você gosta?"
+    },
+    {
+      "version": 1,
+      "id": "r-d27d861df1ec4c60",
+      "en": "Where is the band?",
+      "pt": "Onde está a banda?"
+    },
+    {
+      "version": 1,
+      "id": "r-9e039ec26bd54046",
+      "en": "When does he call?",
+      "pt": "Quando ele liga?"
+    },
+    {
+      "version": 1,
+      "id": "r-5efb96d844ef4caf",
+      "en": "What do you want?",
+      "pt": "O que você quer?"
+    },
+    {
+      "version": 1,
+      "id": "r-cdb8b151308746bf",
+      "en": "Do you need help?",
+      "pt": "Você precisa de ajuda?"
+    },
+    {
+      "version": 1,
+      "id": "r-a3235f04cd7f4364",
+      "en": "Where do they practice?",
+      "pt": "Onde eles praticam?"
+    },
+    {
+      "id": "r-c661b257856f4ab4",
+      "version": 1,
+      "en": "How do you find out the score?",
+      "pt": "Como você descobre o placar?"
+    },
+    {
+      "id": "r-3d9a7baab93e443f",
+      "version": 1,
+      "en": "Who looks after your dog?",
+      "pt": "Quem cuida do seu cachorro?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6619770e87104f13",
+      "level": "A1",
+      "en": "ask",
+      "pt": "perguntar",
+      "definition": "Solicitar informação.",
+      "pronunciation": "ésk",
+      "ipa": "/æsk/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-0937a64d2d404c27",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ask"
+      ],
+      "collocation": "ask a question",
+      "usage": "Solicitar informação.",
+      "error": "Evite make a question para fazer uma pergunta.",
+      "tts": "ask"
+    },
+    {
+      "version": 1,
+      "id": "r-b8d9cc05d31a4a5d",
+      "level": "A1",
+      "en": "answer",
+      "pt": "responder",
+      "definition": "Dar uma resposta ou atender.",
+      "pronunciation": "én-ser",
+      "ipa": "/ˈænsər/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-8e25ae099f0a468b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "answer"
+      ],
+      "collocation": "answer the phone",
+      "usage": "Dar uma resposta ou atender.",
+      "error": "O w não tem som.",
+      "tts": "answer"
+    },
+    {
+      "version": 1,
+      "id": "r-897bb5d70a0b4221",
+      "level": "A1",
+      "en": "sing",
+      "pt": "cantar",
+      "definition": "Produzir música com a voz.",
+      "pronunciation": "sing",
+      "ipa": "/sɪŋ/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-182a1dae022d4d74",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sing"
+      ],
+      "collocation": "sing a song",
+      "usage": "Produzir música com a voz.",
+      "error": "Não pronuncie um g forte no fim.",
+      "tts": "sing"
+    },
+    {
+      "version": 1,
+      "id": "r-b7886249a297469d",
+      "level": "A1",
+      "en": "singer",
+      "pt": "cantor ou cantora",
+      "definition": "Pessoa que canta.",
+      "pronunciation": "sín-guer",
+      "ipa": "/ˈsɪŋər/",
+      "pos": "substantivo",
+      "category": "Build a Question",
+      "example": "r-a87aa44a1ea24baa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "singer"
+      ],
+      "collocation": "lead singer",
+      "usage": "Pessoa que canta.",
+      "error": "A profissão no singular costuma pedir a.",
+      "tts": "singer"
+    },
+    {
+      "version": 1,
+      "id": "r-6af8d24e7c2a49b3",
+      "level": "A1",
+      "en": "song",
+      "pt": "canção",
+      "definition": "Composição musical cantada.",
+      "pronunciation": "sóng",
+      "ipa": "/sɔŋ/",
+      "pos": "substantivo",
+      "category": "Build a Question",
+      "example": "r-5abfc5872732414b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "song"
+      ],
+      "collocation": "favorite song",
+      "usage": "Composição musical cantada.",
+      "error": "Music é mais amplo que song.",
+      "tts": "song"
+    },
+    {
+      "version": 1,
+      "id": "r-7474bb818c0b4194",
+      "level": "A1",
+      "en": "band",
+      "pt": "banda",
+      "definition": "Grupo que toca música.",
+      "pronunciation": "bénd",
+      "ipa": "/bænd/",
+      "pos": "substantivo",
+      "category": "Build a Question",
+      "example": "r-d27d861df1ec4c60",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "band"
+      ],
+      "collocation": "school band",
+      "usage": "Grupo que toca música.",
+      "error": "Não confunda com bank, banco.",
+      "tts": "band"
+    },
+    {
+      "version": 1,
+      "id": "r-3f19b36bb4434643",
+      "level": "A1",
+      "en": "call",
+      "pt": "ligar",
+      "definition": "Falar com alguém por telefone.",
+      "pronunciation": "cól",
+      "ipa": "/kɔl/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-9e039ec26bd54046",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "call"
+      ],
+      "collocation": "call a friend",
+      "usage": "Falar com alguém por telefone.",
+      "error": "No sentido de telefonar diga call Ana sem to.",
+      "tts": "call"
+    },
+    {
+      "version": 1,
+      "id": "r-48e7e9f8171b4525",
+      "level": "A1",
+      "en": "want",
+      "pt": "querer",
+      "definition": "Expressar desejo.",
+      "pronunciation": "uánt",
+      "ipa": "/wɑnt/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-5efb96d844ef4caf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "want"
+      ],
+      "collocation": "want a ticket",
+      "usage": "Expressar desejo.",
+      "error": "Use want to antes de outro verbo nesta construção.",
+      "tts": "want"
+    },
+    {
+      "version": 1,
+      "id": "r-6f2e45db38d0440d",
+      "level": "A1",
+      "en": "need",
+      "pt": "precisar",
+      "definition": "Indicar necessidade.",
+      "pronunciation": "niid",
+      "ipa": "/nid/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-cdb8b151308746bf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "need"
+      ],
+      "collocation": "need help",
+      "usage": "Indicar necessidade.",
+      "error": "Não use of antes do objeto.",
+      "tts": "need"
+    },
+    {
+      "version": 1,
+      "id": "r-926b7c6465d442db",
+      "level": "A1",
+      "en": "practice",
+      "pt": "praticar",
+      "definition": "Repetir uma atividade para aprender.",
+      "pronunciation": "prék-tis",
+      "ipa": "/ˈpræktɪs/",
+      "pos": "verbo",
+      "category": "Build a Question",
+      "example": "r-a3235f04cd7f4364",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "practice"
+      ],
+      "collocation": "practice English",
+      "usage": "Repetir uma atividade para aprender.",
+      "error": "A grafia verbal britânica é practise.",
+      "tts": "practice"
+    },
+    {
+      "id": "r-15d64a134b664c9b",
+      "version": 1,
+      "en": "find out",
+      "pt": "descobrir",
+      "ipa": "/faɪnd aʊt/",
+      "pronunciation": "fáind áut",
+      "pos": "expressão",
+      "collocation": "find out why",
+      "usage": "Obter uma informação.",
+      "definition": "Obter uma informação.",
+      "error": "Find sozinho também significa encontrar um objeto.",
+      "level": "A1",
+      "category": "Build a Question",
+      "tts": "find out",
+      "example": "r-c661b257856f4ab4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "find out"
+      ]
+    },
+    {
+      "id": "r-88738b3e3913441e",
+      "version": 1,
+      "en": "look after",
+      "pt": "cuidar de",
+      "ipa": "/lʊk ˈæftər/",
+      "pronunciation": "luk éf-ter",
+      "pos": "expressão",
+      "collocation": "look after a child",
+      "usage": "Ser responsável pelo cuidado de alguém.",
+      "definition": "Ser responsável pelo cuidado de alguém.",
+      "error": "Look for significa procurar.",
+      "level": "A1",
+      "category": "Build a Question",
+      "tts": "look after",
+      "example": "r-3d9a7baab93e443f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "look after"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-a0c66d0de7d9490e",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-6619770e87104f13",
+      "example": "r-0937a64d2d404c27",
+      "front": "ask",
+      "back": "perguntar",
+      "category": "Build a Question",
+      "why": "Solicitar informação."
+    },
+    {
+      "version": 1,
+      "id": "r-3604912acefe49e7",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-b8d9cc05d31a4a5d",
+      "example": "r-8e25ae099f0a468b",
+      "front": "answer",
+      "back": "responder",
+      "category": "Build a Question",
+      "why": "Dar uma resposta ou atender."
+    },
+    {
+      "version": 1,
+      "id": "r-236f0568c5674ec6",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-897bb5d70a0b4221",
+      "example": "r-182a1dae022d4d74",
+      "front": "sing",
+      "back": "cantar",
+      "category": "Build a Question",
+      "why": "Produzir música com a voz."
+    },
+    {
+      "version": 1,
+      "id": "r-b5be70347efc4996",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-b7886249a297469d",
+      "example": "r-a87aa44a1ea24baa",
+      "front": "singer",
+      "back": "cantor ou cantora",
+      "category": "Build a Question",
+      "why": "Pessoa que canta."
+    },
+    {
+      "version": 1,
+      "id": "r-9cd638d7677a48da",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-6af8d24e7c2a49b3",
+      "example": "r-5abfc5872732414b",
+      "front": "song",
+      "back": "canção",
+      "category": "Build a Question",
+      "why": "Composição musical cantada."
+    },
+    {
+      "version": 1,
+      "id": "r-3621e4abecb544c3",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-7474bb818c0b4194",
+      "example": "r-d27d861df1ec4c60",
+      "front": "band",
+      "back": "banda",
+      "category": "Build a Question",
+      "why": "Grupo que toca música."
+    },
+    {
+      "version": 1,
+      "id": "r-c62dc5e594de4904",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-3f19b36bb4434643",
+      "example": "r-9e039ec26bd54046",
+      "front": "call",
+      "back": "ligar",
+      "category": "Build a Question",
+      "why": "Falar com alguém por telefone."
+    },
+    {
+      "version": 1,
+      "id": "r-8c06aa9831704af5",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-48e7e9f8171b4525",
+      "example": "r-5efb96d844ef4caf",
+      "front": "want",
+      "back": "querer",
+      "category": "Build a Question",
+      "why": "Expressar desejo."
+    },
+    {
+      "version": 1,
+      "id": "r-d0570b60357b465a",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-6f2e45db38d0440d",
+      "example": "r-cdb8b151308746bf",
+      "front": "need",
+      "back": "precisar",
+      "category": "Build a Question",
+      "why": "Indicar necessidade."
+    },
+    {
+      "version": 1,
+      "id": "r-4f92bf66b4814a3f",
+      "level": "A1",
+      "lesson": "a1-u07-order",
+      "word": "r-926b7c6465d442db",
+      "example": "r-a3235f04cd7f4364",
+      "front": "practice",
+      "back": "praticar",
+      "category": "Build a Question",
+      "why": "Repetir uma atividade para aprender."
+    },
+    {
+      "id": "r-c9ca1a2a5f4f432c",
+      "version": 1,
+      "lesson": "a1-u07-order",
+      "word": "r-15d64a134b664c9b",
+      "example": "r-c661b257856f4ab4",
+      "front": "find out",
+      "back": "descobrir",
+      "category": "Build a Question",
+      "level": "A1",
+      "why": "Obter uma informação."
+    },
+    {
+      "id": "r-2e4756b9da114bd5",
+      "version": 1,
+      "lesson": "a1-u07-order",
+      "word": "r-88738b3e3913441e",
+      "example": "r-3d9a7baab93e443f",
+      "front": "look after",
+      "back": "cuidar de",
+      "category": "Build a Question",
+      "level": "A1",
+      "why": "Ser responsável pelo cuidado de alguém."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4d1adca8d92e486c",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta confirma a profissão?",
+      "difficulty": 1,
+      "options": [
+        "Does Tom a singer?",
+        "Is Tom a singer?",
+        "Can Tom a singer?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fb90576f15fa406f",
+        "value": "Is Tom a singer?",
+        "variants": [],
+        "why": "Is antecede o sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7d38513da064fcb",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escolha",
+      "prompt": "Qual opção pergunta pela habilidade de tocar?",
+      "difficulty": 1,
+      "options": [
+        "Can you play?",
+        "Do you can play?",
+        "Are you play?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-85a85932816a4415",
+        "value": "Can you play?",
+        "variants": [],
+        "why": "Can pergunta sobre capacidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-75ed1305c6fd48ae",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta pede o lugar onde Lia canta?",
+      "difficulty": 1,
+      "options": [
+        "Where Lia sings?",
+        "Where do Lia sing?",
+        "Where does Lia sing?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e3e9c69ea98d45da",
+        "value": "Where does Lia sing?",
+        "variants": [],
+        "why": "Where pede lugar e does acompanha Lia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9af96779c3d3473c",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta busca o autor de uma ligação?",
+      "difficulty": 1,
+      "options": [
+        "Who does Eva call?",
+        "Who calls Eva?",
+        "When does Eva call?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0df5b62614b6409d",
+        "value": "Who calls Eva?",
+        "variants": [],
+        "why": "Who faz a ligação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2cf4ec7ede1540ca",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta pede o horário do ensaio de um grupo?",
+      "difficulty": 1,
+      "options": [
+        "When do they practice?",
+        "Where do they practice?",
+        "Why do they practice?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-64d7183ab1ec4902",
+        "value": "When do they practice?",
+        "variants": [],
+        "why": "When solicita tempo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de89eec5722e4fc3",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Lacuna",
+      "prompt": "Complete com be. Where ___ your friends?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-12a11bec49204533",
+        "value": "are",
+        "variants": [],
+        "why": "Friends é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-393953c215754e84",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Lacuna",
+      "prompt": "Use o auxiliar adequado. What ___ he need?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1c19405e9250436e",
+        "value": "does",
+        "variants": [],
+        "why": "He pede does."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37ce3909666f48b8",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Lacuna",
+      "prompt": "Use can. What ___ she sing?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6bcf1fa4d4a14af9",
+        "value": "can",
+        "variants": [],
+        "why": "Can vem antes de she."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ad662b4872a64f5e",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Lacuna",
+      "prompt": "Complete com do ou does. Why ___ you ask?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86cc8ce6f8ec4fd9",
+        "value": "do",
+        "variants": [],
+        "why": "You pede do."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d0e2f4fa77d546dc",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escrita",
+      "prompt": "Organize. the band / where / is",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc06b2369e5a4e8f",
+        "value": "Where is the band?",
+        "variants": [],
+        "why": "The band permanece unido."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-350553e816d940fc",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escrita",
+      "prompt": "Corrija. Does Nina sings here?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-489d511db9454f7b",
+        "value": "Does Nina sing here?",
+        "variants": [],
+        "why": "Sing não recebe s depois de does."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3413706cc7c84695",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Escrita",
+      "prompt": "Reescreva como pergunta de sim ou não. They can dance.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-db0bb308e72d4982",
+        "value": "Can they dance?",
+        "variants": [],
+        "why": "Can vai antes do sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-158f450d631349f3",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Tradução",
+      "prompt": "Traduza. Quem ajuda você?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eeb422b656d94327",
+        "value": "Who helps you?",
+        "variants": [],
+        "why": "Who é o sujeito de helps."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c8aba6a0993842e3",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Tradução",
+      "prompt": "Traduza. What do they want?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-deecd375925e4c44",
+        "value": "O que eles querem?",
+        "variants": [
+          "O que elas querem?"
+        ],
+        "why": "Do permite a pergunta com they."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-685fe0f707ad495a",
+      "level": "A1",
+      "unit": "a1-u07",
+      "lesson": "a1-u07-order",
+      "kind": "Tradução",
+      "prompt": "Traduza usando call. Quando ela liga?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be01fe0141ef4e17",
+        "value": "When does she call?",
+        "variants": [],
+        "why": "Does acompanha she e call fica na forma básica."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-06ad3cda5e0042b8",
+    "en": "Can you sing? What songs do you like? Our band needs a singer. We practice after school.",
+    "pt": "Você sabe cantar? De que músicas você gosta? Nossa banda precisa de um cantor. Ensaiamos depois da aula."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-4b4b8643feca410b",
+    "level": "A1",
+    "title": "The first interview",
+    "en": "Leo asks three questions. Where do you live? Can you sing? When can you start? Eva smiles. She lives nearby and she can start today.",
+    "pt": "Leo faz três perguntas. Onde você mora? Sabe cantar? Quando pode começar? Eva sorri. Ela mora perto e pode começar hoje.",
+    "question": "Quando Eva pode começar?",
+    "answer": {
+      "version": 1,
+      "id": "r-ab64b4411e8c4ad8",
+      "value": "hoje",
+      "variants": [
+        "today"
+      ],
+      "why": "A resposta final indica o início."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A resposta final indica o início.",
+    "minutes": 1,
+    "vocabulary": [
+      "ask",
+      "answer",
+      "sing",
+      "singer",
+      "song",
+      "band",
+      "call",
+      "want",
+      "need",
+      "practice"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5d2a53dce00f4a1c",
+    "level": "A1",
+    "en": "Who can play the piano? Rita can. Who can sing? Ed can.",
+    "pt": "Quem sabe tocar piano? Rita sabe. Quem sabe cantar? Ed sabe.",
+    "question": "Quem sabe cantar?",
+    "answer": {
+      "version": 1,
+      "id": "r-a8f8688a6bc54dee",
+      "value": "Ed",
+      "variants": [],
+      "why": "Ed responde à segunda pergunta."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5291f02e57b140cb",
+    "level": "A1",
+    "prompt": "Faça duas perguntas para entrevistar um músico, sobre local e capacidade.",
+    "en": "Where do you live? Can you play the guitar?",
+    "pt": "Onde você mora? Você sabe tocar violão?",
+    "criteria": [
+      "Escolhi do para live?",
+      "Usei can sem outro auxiliar?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "ask",
+      "answer",
+      "sing",
+      "singer",
+      "song",
+      "band",
+      "call",
+      "want",
+      "need",
+      "practice"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d8de016e44c347cd",
+    "level": "A1",
+    "context": "Ensaio da banda",
+    "objective": "Formar perguntas diretas com be, can e verbos de ação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9b91140e64bb4f2f",
+        "en": "Who is the singer?",
+        "pt": "Quem é a cantora?",
+        "speaker": "A",
+        "next": [
+          "r-f4d520375cd94229"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f4d520375cd94229",
+        "en": "My sister is.",
+        "pt": "Minha irmã.",
+        "speaker": "B",
+        "next": [
+          "r-e96777c9c12247db"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e96777c9c12247db",
+        "en": "Where does she practice?",
+        "pt": "Onde ela ensaia?",
+        "speaker": "A",
+        "next": [
+          "r-23cb51d351b548d5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-23cb51d351b548d5",
+        "en": "At home.",
+        "pt": "Em casa.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u07-order-exam",
+    "level": "A1",
+    "target": "a1-u07-order",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ddaaf4bc933f404e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com do ou does. When ___ the show end?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-51c528b7fceb49a9",
+          "value": "does",
+          "variants": [],
+          "why": "The show é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-01478d744aa74d72",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra indica uma canção?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a2c1dc7becf64b41",
+          "value": "song",
+          "variants": [],
+          "why": "Song identifica uma composição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6d913eee9ad54877",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Who calls Sam? Lee does. Quem recebe a ligação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3bfa4319f89b4639",
+          "value": "Sam",
+          "variants": [],
+          "why": "Lee liga para Sam."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4304a93e08144cbc",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma pergunta com be e outra com can sobre um cantor.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8ac58ef2b97640a4",
+          "value": "Is he here? Can he sing now?",
+          "variants": [],
+          "why": "Confira a posição dos verbos antes de he."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-90a00808048841ff",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Onde você ensaia? Use practice.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-31b18c059fa14349",
+          "value": "Where do you practice?",
+          "variants": [
+            "Where do you practise?"
+          ],
+          "why": "Do antecipa you no presente simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1530aa00b78444f9",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que Mia toca?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-feafd5e95f51419b",
+          "value": "piano",
+          "variants": [
+            "o piano",
+            "the piano"
+          ],
+          "why": "Mia responde à pergunta sobre piano."
+        },
+        "source": "Can Mia play the piano? Yes, she can."
+      },
+      {
+        "version": 1,
+        "id": "r-72d37de0d9d148c3",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte o que uma pessoa quer e por que ela está ali.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e97be28fd5344f8a",
+          "value": "What do you want? Why are you here?",
+          "variants": [],
+          "why": "Use do para want e are para o lugar."
+        }
+      }
+    ]
+  }
+}

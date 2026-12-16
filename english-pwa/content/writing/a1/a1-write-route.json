@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-route",
+  "level": "A1",
+  "topic": "Caminho para a praça",
+  "objective": "Seu desafio é indicar o ponto de partida, orientar dois movimentos e identificar o destino.",
+  "words": 15,
+  "questions": [
+    "De onde começa o caminho?",
+    "Em que ordem vêm as duas instruções?",
+    "De que lado fica a praça?"
+  ],
+  "vocabulary": [
+    "square · praça",
+    "bridge · ponte"
+  ],
+  "connectors": [
+    "then"
+  ],
+  "outline": [
+    "Indicar o ponto de partida",
+    "Orientar dois movimentos",
+    "Identificar o destino"
+  ],
+  "starters": [
+    "Start at …",
+    "Turn left at …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como then?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-route-model",
+    "en": "Start at the bridge. Walk straight, then turn left. The square is on your right.",
+    "pt": "Comece na ponte. Siga em frente e depois vire à esquerda. A praça fica à sua direita.",
+    "intro": "At the bridge estabelece uma referência comum para começar.",
+    "development": "Then coloca a curva depois do trecho em linha reta.",
+    "ending": "On your right ajuda o leitor a reconhecer a chegada.",
+    "grammar": "Turn left indica movimento. On your right indica posição.",
+    "rewrite": "Crie o caminho inverso usando o mapa mental."
+  }
+}

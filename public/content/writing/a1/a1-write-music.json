@@ -6,9 +6,9 @@
   "objective": "Seu desafio é dar um nome à lista, descrever o ritmo e indicar uma ocasião de uso.",
   "words": 23,
   "questions": [
-    "O que você precisa dizer para dar um nome à lista?",
-    "Que detalhe ajuda a descrever o ritmo?",
-    "Como você pode indicar uma ocasião de uso em uma frase curta?"
+    "Que nome combina com a lista?",
+    "O ritmo muda de que maneira?",
+    "Qual atividade combina com essas músicas?"
   ],
   "vocabulary": [
     "fast · rápido",
@@ -23,20 +23,21 @@
     "Indicar uma ocasião de uso"
   ],
   "starters": [
-    "My …",
-    "It …"
+    "My playlist is …",
+    "It starts with …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como then?"
   ],
   "model": {
     "version": 1,
     "id": "a1-write-music-model",
     "en": "My playlist is called Morning Run. It starts with slow songs, then the music gets fast. I listen to it on my runs.",
-    "pt": "Minha lista se chama Corrida Matinal. Começa com músicas lentas e depois a música fica rápida. Eu a escuto nas minhas corridas.",
+    "pt": "Minha lista se chama Corrida Matinal. Começa com músicas lentas e depois a música fica rápida. Escuto a lista nas minhas corridas.",
     "intro": "Morning Run sugere a ocasião da playlist logo no título.",
     "development": "Then indica quando o ritmo passa de lento para rápido.",
     "ending": "On my runs confirma a ligação entre nome e uso.",

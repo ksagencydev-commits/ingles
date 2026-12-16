@@ -120,6 +120,18 @@
       "id": "r-6822c7977aa04a23",
       "en": "Do you know the answer?",
       "pt": "Você sabe a resposta?"
+    },
+    {
+      "id": "r-2a81beeea39742a5",
+      "version": 1,
+      "en": "Do you work out before breakfast?",
+      "pt": "Você se exercita antes do café da manhã?"
+    },
+    {
+      "id": "r-e4c67102d0614b78",
+      "version": 1,
+      "en": "Do they take turns cooking?",
+      "pt": "Eles se revezam na cozinha?"
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Ter uma informação.",
       "error": "O k inicial não tem som.",
       "tts": "know"
+    },
+    {
+      "id": "r-4db3236c2aaa45ac",
+      "version": 1,
+      "en": "work out",
+      "pt": "fazer exercício",
+      "ipa": "/wɝk aʊt/",
+      "pronunciation": "uârk áut",
+      "pos": "expressão",
+      "collocation": "work out at home",
+      "usage": "Fazer atividade física.",
+      "definition": "Fazer atividade física.",
+      "error": "Workout junto funciona como substantivo.",
+      "level": "A1",
+      "category": "Do You Work Here?",
+      "tts": "work out",
+      "example": "r-2a81beeea39742a5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "work out"
+      ]
+    },
+    {
+      "id": "r-9dce6b8ad15e4e0a",
+      "version": 1,
+      "en": "take turns",
+      "pt": "revezar-se",
+      "ipa": "/teɪk tɝnz/",
+      "pronunciation": "têik târnz",
+      "pos": "expressão",
+      "collocation": "take turns cooking",
+      "usage": "Alternar responsabilidades entre as pessoas.",
+      "definition": "Alternar responsabilidades entre as pessoas.",
+      "error": "Turns aparece no plural.",
+      "level": "A1",
+      "category": "Do You Work Here?",
+      "tts": "take turns",
+      "example": "r-e4c67102d0614b78",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take turns"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "saber",
       "category": "Do You Work Here?",
       "why": "Ter uma informação."
+    },
+    {
+      "id": "r-fa66c688a35648da",
+      "version": 1,
+      "lesson": "a1-u06-routine-questions",
+      "word": "r-4db3236c2aaa45ac",
+      "example": "r-2a81beeea39742a5",
+      "front": "work out",
+      "back": "fazer exercício",
+      "category": "Do You Work Here?",
+      "level": "A1",
+      "why": "Fazer atividade física."
+    },
+    {
+      "id": "r-b0506cdcfad0472b",
+      "version": 1,
+      "lesson": "a1-u06-routine-questions",
+      "word": "r-9dce6b8ad15e4e0a",
+      "example": "r-e4c67102d0614b78",
+      "front": "take turns",
+      "back": "revezar-se",
+      "category": "Do You Work Here?",
+      "level": "A1",
+      "why": "Alternar responsabilidades entre as pessoas."
     }
   ],
   "exercises": [

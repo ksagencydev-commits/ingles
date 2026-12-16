@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-um-jardim",
+  "title": "Descrição · Um jardim",
+  "level": "A1",
+  "version": 1,
+  "en": "There is a lemon tree behind the house. A bird is in the tree.",
+  "pt": "Há um limoeiro atrás da casa. Há um pássaro na árvore.",
+  "prompt": "Localize uma árvore em relação à casa e um bicho em relação à árvore.",
+  "seconds": 20,
+  "vocabulary": [
+    "behind = atrás de",
+    "tree = árvore"
+  ],
+  "criteria": [
+    "Dei duas referências de lugar?",
+    "Usei in para o pássaro entre os galhos?"
+  ]
+}

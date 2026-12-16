@@ -1,0 +1,87 @@
+{
+  "id": "a1-text-the-red-door",
+  "version": 1,
+  "level": "A1",
+  "name": "The Red Door",
+  "theme": "Mistério",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    9
+  ],
+  "title": "The Red Door",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-the-red-door-opening",
+        "en": "The red door is closed.",
+        "pt": "A porta vermelha está fechada.",
+        "alternatives": [
+          "A porta de cor vermelha está fechada."
+        ],
+        "english": [
+          "The red door's closed."
+        ],
+        "synonyms": [
+          [
+            "door",
+            "porta"
+          ]
+        ],
+        "required": [
+          "door"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Closed não informa se há chave."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-the-red-door-ending",
+        "en": "I hear a baby cry.",
+        "pt": "Ouço um bebê chorar.",
+        "alternatives": [
+          "Eu ouço um bebê chorando."
+        ],
+        "english": [
+          "I hear a baby crying."
+        ],
+        "synonyms": [
+          [
+            "cry",
+            "chorar",
+            "chorando"
+          ]
+        ],
+        "required": [
+          "cry"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Hear pode ser seguido de objeto e verbo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "door · porta",
+    "cry · chorar · chorando"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-red-door-question",
+      "version": 1,
+      "prompt": "Que som chama a atenção?",
+      "value": "O de um bebê chorando.",
+      "variants": [],
+      "why": "A porta vermelha está fechada. Ouço um bebê chorar."
+    }
+  ]
+}

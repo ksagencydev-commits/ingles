@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-twins",
+  "level": "A1",
+  "topic": "Irmãs gêmeas",
+  "objective": "Seu desafio é apresentar duas irmãs, contrastar seus gostos e revelar algo em comum.",
+  "words": 16,
+  "questions": [
+    "Como se chamam as irmãs?",
+    "Qual esporte cada uma prefere?",
+    "Que atividade as duas fazem juntas?"
+  ],
+  "vocabulary": [
+    "twins · gêmeas",
+    "both · ambas"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Apresentar duas irmãs",
+    "Contrastar seus gostos",
+    "Revelar algo em comum"
+  ],
+  "starters": [
+    "They are …",
+    "Both girls …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-twins-model",
+    "en": "Lia and Nina are twins. Lia likes tennis, but Nina likes football. They both love music.",
+    "pt": "Lia e Nina são gêmeas. Lia gosta de tênis, mas Nina gosta de futebol. As duas adoram música.",
+    "intro": "Are twins estabelece o parentesco entre Lia e Nina.",
+    "development": "But marca a diferença entre os esportes de cada irmã.",
+    "ending": "Both reúne as duas depois do contraste.",
+    "grammar": "Likes acompanha uma irmã e love acompanha o plural they.",
+    "rewrite": "Inverta os esportes sem mudar a preferência comum."
+  }
+}

@@ -32,7 +32,7 @@
       "id": "a1-conversation-air-aend",
       "version": 1,
       "speaker": "Ann",
-      "en": "Please take this line.",
+      "en": "Please join this line.",
       "pt": "Entre nesta fila, por favor.",
       "next": []
     },
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "To introduz o destino.",
-    "Where pede localização."
+    "flight=voo",
+    "gate=portão"
+  ],
+  "expressions": [
+    "over there=ali",
+    "I'm flying to Rome.=Vou de avião para Roma."
+  ],
+  "characters": [
+    "Ann",
+    "Você"
   ]
 }

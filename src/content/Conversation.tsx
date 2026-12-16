@@ -1,8 +1,14 @@
 import type { Conversation, ConversationNode } from "./schema";
 import Bank, { type Props } from "./Bank";
+type Scenario = Conversation & {
+  title: string;
+  vocabulary: string[];
+  expressions: string[];
+  characters: string[];
+};
 export default function ConversationLab({ s, update }: Props) {
   return (
-    <Bank<Conversation> kind="conversation" s={s}>
+    <Bank<Scenario> kind="conversation" s={s}>
       {(d) => {
         const nodes = d.nodes as (ConversationNode & { why?: string })[],
           start = nodes[0],
@@ -10,15 +16,29 @@ export default function ConversationLab({ s, update }: Props) {
           reply = nodes.find((n) => n.id === chosen?.next[0]);
         return (
           <>
-            <h2>{d.context}</h2>
+            <h2>{d.title}</h2>
+            <small>{d.characters.join(" e ")}</small>
+            <p>{d.context}</p>
             <p>{d.objective}</p>
             <b>
               {start.speaker} · {start.en}
             </b>
             <details>
-              <summary>Tradução da pergunta</summary>
+              <summary>Traduzir a fala</summary>
               {start.pt}
             </details>
+            <details>
+              <summary>Vocabulário e expressões</summary>
+              {[...d.vocabulary, ...d.expressions].map((pair) => {
+                const [en, pt] = pair.split("=");
+                return (
+                  <p key={en}>
+                    <strong lang="en">{en}</strong> · {pt}
+                  </p>
+                );
+              })}
+            </details>
+            <small>Escolha uma das duas respostas possíveis.</small>
             {nodes
               .filter((n) => start.next.includes(n.id))
               .map((n) => (
@@ -43,7 +63,9 @@ export default function ConversationLab({ s, update }: Props) {
                   {chosen.pt}
                   <p>{reply.pt}</p>
                 </details>
-                Experimente a outra resposta para comparar.
+                <button onClick={() => update({ [d.id]: "" })}>
+                  Tentar outro caminho
+                </button>
               </section>
             )}
           </>

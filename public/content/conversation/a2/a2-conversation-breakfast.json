@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-breakfast",
+  "title": "Café da manhã no hotel",
+  "level": "A2",
+  "context": "Você precisa sair antes de o restaurante abrir.",
+  "objective": "Peça uma opção para levar ou confirme um horário.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-breakfast-start",
+      "speaker": "Rui",
+      "en": "Breakfast starts at seven. Is that too late for you?",
+      "pt": "O café da manhã começa às sete. É tarde demais para você?",
+      "next": [
+        "a2-conversation-breakfast-a",
+        "a2-conversation-breakfast-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-breakfast-a",
+      "speaker": "Você",
+      "en": "Yes. Could I have a packed breakfast at six?",
+      "pt": "Sim. Posso receber um café da manhã para levar às seis?",
+      "next": [
+        "a2-conversation-breakfast-aend"
+      ],
+      "why": "Packed indica que a refeição pode ser transportada."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-breakfast-aend",
+      "speaker": "Rui",
+      "en": "Sure. Would you like fruit or a sandwich?",
+      "pt": "Claro. Prefere fruta ou um sanduíche?",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-breakfast-b",
+      "speaker": "Você",
+      "en": "What is the earliest time I can get coffee?",
+      "pt": "Qual é o horário mais cedo em que posso tomar café?",
+      "next": [
+        "a2-conversation-breakfast-bend"
+      ],
+      "why": "Earliest pede o primeiro horário disponível."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-breakfast-bend",
+      "speaker": "Rui",
+      "en": "You can get coffee in the lobby from five.",
+      "pt": "Pode tomar café no saguão a partir das cinco.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Rui",
+    "Você"
+  ],
+  "vocabulary": [
+    "packed breakfast=café da manhã embalado",
+    "earliest=mais cedo possível"
+  ],
+  "expressions": [
+    "Yes. Could I have a packed breakfast at six?=Sim. Posso receber um café da manhã para levar às seis?",
+    "What is the earliest time I can get coffee?=Qual é o horário mais cedo em que posso tomar café?"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resposta-espontanea-a-conta",
+  "title": "Resposta espontânea · A conta",
+  "level": "A1",
+  "version": 1,
+  "en": "Yes, that's right. Can I pay by card?",
+  "pt": "Sim, está certo. Posso pagar com cartão?",
+  "prompt": "Confirme o valor da conta e pergunte se pode pagar com cartão.",
+  "seconds": 20,
+  "vocabulary": [
+    "right = correto",
+    "pay = pagar"
+  ],
+  "criteria": [
+    "Confirmei antes de perguntar?",
+    "Disse by card?"
+  ]
+}

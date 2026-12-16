@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-air",
+  "title": "No aeroporto",
+  "level": "A1",
+  "version": 1,
+  "context": "Uma funcionária organiza o embarque.",
+  "objective": "Localize o portão ou informe o destino.",
+  "nodes": [
+    {
+      "id": "a1-conversation-air-start",
+      "version": 1,
+      "speaker": "Ann",
+      "en": "Which flight are you on?",
+      "pt": "Qual é seu voo?",
+      "next": [
+        "a1-conversation-air-a",
+        "a1-conversation-air-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-air-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "I'm flying to Rome.",
+      "pt": "Vou para Roma.",
+      "next": [
+        "a1-conversation-air-aend"
+      ],
+      "why": "To introduz o destino."
+    },
+    {
+      "id": "a1-conversation-air-aend",
+      "version": 1,
+      "speaker": "Ann",
+      "en": "Please join this line.",
+      "pt": "Entre nesta fila, por favor.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-air-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Flight six. Where is my gate?",
+      "pt": "Voo seis. Onde é meu portão?",
+      "next": [
+        "a1-conversation-air-bend"
+      ],
+      "why": "Where pede localização."
+    },
+    {
+      "id": "a1-conversation-air-bend",
+      "version": 1,
+      "speaker": "Ann",
+      "en": "Gate four, over there.",
+      "pt": "Portão quatro, ali.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "flight=voo",
+    "gate=portão"
+  ],
+  "expressions": [
+    "over there=ali",
+    "I'm flying to Rome.=Vou de avião para Roma."
+  ],
+  "characters": [
+    "Ann",
+    "Você"
+  ]
+}

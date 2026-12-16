@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-piano-detail",
     "version": 1,
-    "value": "Rádio, no fim da visita.",
-    "why": "Rádio, no fim da visita.",
+    "value": "Rádio, no fim da visita",
+    "why": "O rádio aparece depois da visita e substitui a música do piano.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-piano-infer",
       "version": 1,
-      "value": "A mão enfaixada provavelmente dificulta tocar.",
-      "why": "A mão enfaixada provavelmente dificulta tocar.",
+      "value": "A mão enfaixada provavelmente dificulta tocar",
+      "why": "A faixa na mão é uma pista física. O senhor não explica diretamente o motivo da pausa.",
       "variants": []
     }
   }

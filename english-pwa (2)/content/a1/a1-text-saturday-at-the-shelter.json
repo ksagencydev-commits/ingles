@@ -1,0 +1,110 @@
+{
+  "id": "a1-text-saturday-at-the-shelter",
+  "version": 1,
+  "level": "A1",
+  "name": "Saturday at the Shelter",
+  "theme": "Animais",
+  "size": "Médio",
+  "counts": [
+    52,
+    56
+  ],
+  "title": "Saturday at the Shelter",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 52,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-saturday-at-the-shelter-dfcf4a78",
+        "version": 1,
+        "en": "Lia helps at an animal shelter on Saturdays. She gives the cats fresh water and washes the bowls.",
+        "pt": "Lia ajuda em um abrigo de animais aos sábados. Ela dá água fresca aos gatos e lava as tigelas.",
+        "alternatives": [
+          "Lia ajuda num abrigo de animais aos sábados. Ela dá água fresca aos gatos e lava as tigelas."
+        ],
+        "english": [
+          "Lia helps at an animal shelter every Saturday. She gives the cats fresh water and washes the bowls."
+        ],
+        "synonyms": [
+          [
+            "shelter",
+            "abrigo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Helps indica uma rotina de Lia."
+      },
+      {
+        "id": "a1-text-saturday-at-the-shelter-4c76dd36",
+        "version": 1,
+        "en": "One small dog always hides under a bench. He is afraid of new people.",
+        "pt": "Um cachorro pequeno sempre se esconde debaixo de um banco. Ele tem medo de pessoas novas.",
+        "alternatives": [
+          "Um cachorro pequeno sempre se esconde sob um banco. Ele tem medo de pessoas novas."
+        ],
+        "english": [
+          "One little dog always hides under a bench. He is afraid of new people."
+        ],
+        "synonyms": [
+          [
+            "afraid of",
+            "com medo de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "Be afraid of equivale a ter medo de."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-saturday-at-the-shelter-10e99f92",
+        "version": 1,
+        "en": "Today Lia sits on the floor and reads a story to him. Slowly, he comes out and sits beside her.",
+        "pt": "Hoje Lia se senta no chão e lê uma história para ele. Devagar, ele sai e se senta ao lado dela.",
+        "alternatives": [
+          "Hoje Lia se senta no chão e lê uma história para ele. Aos poucos, ele sai e se senta ao lado dela."
+        ],
+        "english": [
+          "Today Lia sits on the floor and reads a story to him. Slowly, he comes out and sits next to her."
+        ],
+        "synonyms": [
+          [
+            "beside",
+            "ao lado de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Her retoma Lia depois da preposição."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "shelter · abrigo",
+    "afraid of · com medo de",
+    "beside · ao lado de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-saturday-at-the-shelter-question",
+      "version": 1,
+      "prompt": "Por que Lia lê em voz alta?",
+      "value": "Para fazer companhia ao cachorro.",
+      "variants": [],
+      "why": "Ele sai do esconderijo quando escuta a voz dela."
+    }
+  ]
+}

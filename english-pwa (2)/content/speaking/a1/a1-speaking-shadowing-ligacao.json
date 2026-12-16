@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-shadowing-ligacao",
+  "title": "Shadowing · Ligação",
+  "level": "A1",
+  "version": 1,
+  "en": "Hi, it's Max. I'm on my way. See you in ten minutes.",
+  "pt": "Oi, é o Max. Estou a caminho. Até daqui a dez minutos.",
+  "prompt": "Repita junto com o áudio em velocidade reduzida e depois normal.",
+  "seconds": 30,
+  "vocabulary": [
+    "on my way = a caminho",
+    "in ten minutes = daqui a dez minutos"
+  ],
+  "criteria": [
+    "Mantive as contrações?",
+    "O prazo ficou audível?"
+  ]
+}

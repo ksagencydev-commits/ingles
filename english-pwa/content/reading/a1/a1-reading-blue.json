@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-blue",
+  "title": "Blue Hands",
+  "level": "A1",
+  "version": 1,
+  "genre": "Fantasia",
+  "synopsis": "Uma cor muda o dia.",
+  "en": "I paint a blue fish. It jumps off the paper and into my cup. I put my hands in the water. Now my hands are blue and the fish is white.",
+  "pt": "Pinto um peixe azul. Ele pula do papel para a minha xícara. Ponho as mãos na água. Agora minhas mãos estão azuis e o peixe está branco.",
+  "minutes": 1,
+  "vocabulary": [
+    "paint=pintar",
+    "jumps=pula"
+  ],
+  "question": "Qual é a cor final do peixe?",
+  "answer": {
+    "id": "a1-reading-blue-detail",
+    "version": 1,
+    "value": "Branco, após o contato com a água",
+    "why": "Compare blue no início com white no fim para acompanhar a mudança.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que há de mágico?",
+    "answer": {
+      "id": "a1-reading-blue-infer",
+      "version": 1,
+      "value": "Um desenho ganha vida e sai do papel",
+      "why": "Um peixe de papel normalmente não consegue pular para dentro de uma xícara.",
+      "variants": []
+    }
+  }
+}

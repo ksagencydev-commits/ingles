@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-teacher",
+  "level": "A1",
+  "topic": "E-mail ao professor",
+  "objective": "Seu desafio é explicar uma falta, pedir uma tarefa e agradecer pela ajuda.",
+  "words": 23,
+  "questions": [
+    "A quem vai escrever?",
+    "Qual motivo explica sua ausência?",
+    "O que precisa receber para acompanhar a aula?"
+  ],
+  "vocabulary": [
+    "ill · doente",
+    "homework · lição de casa"
+  ],
+  "connectors": [
+    "so"
+  ],
+  "outline": [
+    "Explicar uma falta",
+    "Pedir uma tarefa",
+    "Agradecer pela ajuda"
+  ],
+  "starters": [
+    "Dear Ms. …",
+    "Could you send …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como so?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-teacher-model",
+    "en": "Dear Mr. Hill, I am ill, so I cannot come to class. Can you send me the homework? Thank you for your help.",
+    "pt": "Prezado professor Hill, estou doente, então não posso ir à aula. Pode me enviar a lição de casa? Obrigado pela ajuda.",
+    "intro": "Dear e o sobrenome indicam o destinatário. So liga doença e ausência.",
+    "development": "A pergunta solicita uma ação específica ao professor.",
+    "ending": "For your help indica exatamente o motivo do agradecimento.",
+    "grammar": "Cannot vem antes da forma básica come.",
+    "rewrite": "Proponha uma data para entregar a tarefa."
+  }
+}

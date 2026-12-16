@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-book",
+  "title": "Clube do livro",
+  "level": "A1",
+  "version": 1,
+  "context": "Vocês acabaram uma história.",
+  "objective": "Expresse sua opinião.",
+  "nodes": [
+    {
+      "id": "a1-conversation-book-start",
+      "version": 1,
+      "speaker": "Ivy",
+      "en": "Do you like the ending?",
+      "pt": "Você gosta do final?",
+      "next": [
+        "a1-conversation-book-a",
+        "a1-conversation-book-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-book-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Yes, it's funny.",
+      "pt": "Sim, é engraçado.",
+      "next": [
+        "a1-conversation-book-aend"
+      ],
+      "why": "Funny indica humor."
+    },
+    {
+      "id": "a1-conversation-book-aend",
+      "version": 1,
+      "speaker": "Ivy",
+      "en": "I love the last joke!",
+      "pt": "Adoro a última piada!",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-book-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "No, it's too sad for me.",
+      "pt": "Não, é triste demais para mim.",
+      "next": [
+        "a1-conversation-book-bend"
+      ],
+      "why": "For me apresenta uma opinião pessoal."
+    },
+    {
+      "id": "a1-conversation-book-bend",
+      "version": 1,
+      "speaker": "Ivy",
+      "en": "I understand. I like happy stories, too.",
+      "pt": "Entendo. Também gosto de histórias felizes.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "ending=final",
+    "joke=piada"
+  ],
+  "expressions": [
+    "too sad for me=triste demais para mim",
+    "I understand.=Entendo."
+  ],
+  "characters": [
+    "Ivy",
+    "Você"
+  ]
+}

@@ -6,9 +6,9 @@
   "objective": "Seu desafio é dar um nome ao robô, descrever duas tarefas e avaliar sua ajuda.",
   "words": 17,
   "questions": [
-    "O que você precisa dizer para dar um nome ao robô?",
-    "Que detalhe ajuda a descrever duas tarefas?",
-    "Como você pode avaliar sua ajuda em uma frase curta?"
+    "Como se chama seu robô?",
+    "Quais tarefas ele aprende primeiro?",
+    "Como melhora sua rotina?"
   ],
   "vocabulary": [
     "robot · robô",
@@ -23,14 +23,15 @@
     "Avaliar sua ajuda"
   ],
   "starters": [
-    "My …",
-    "It …"
+    "Meet my …",
+    "It helps me …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
   ],
   "model": {
     "version": 1,

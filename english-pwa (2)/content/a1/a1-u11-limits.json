@@ -1,0 +1,1167 @@
+{
+  "version": 1,
+  "id": "a1-u11-limits",
+  "level": "A1",
+  "unit": "a1-u11",
+  "title": "Not Yet",
+  "pt": "Can't",
+  "objectives": [
+    "Dizer o que ainda não consegue fazer"
+  ],
+  "requires": [
+    "a1-u11-talents"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b1f29ddd1d36410a",
+      "title": "Para que serve",
+      "body": "Para indicar que uma habilidade falta, use cannot ou a forma curta can't. Em português, I can't skate significa não sei patinar. Em I can't open this jar, a pessoa não consegue abrir um pote específico. O contexto mostra se a dificuldade é geral ou se ocorre apenas agora."
+    },
+    {
+      "version": 1,
+      "id": "r-542cf4a5af704d30",
+      "title": "Como usar",
+      "body": "Na forma completa, escreva cannot como uma palavra. Na forma curta, escreva o apóstrofo antes do t. Use o mesmo modelo para todas as pessoas. Em She cannot drive, o auxiliar já carrega a negação. Não coloque doesn't antes de can. O verbo principal continua na forma básica."
+    },
+    {
+      "version": 1,
+      "id": "r-745a18dce5a24f7a",
+      "title": "Compare e pratique",
+      "body": "Compare I can't ride a bike com I can't ride a bike yet. Yet no final de uma negativa acrescenta a ideia de ainda. Para contrastar capacidades, use but em I can read music, but I can't sing. Ao ouvir, repare também no destaque da voz em can't. O t final pode ser discreto. Para confirmar, pergunte Can you say that again?"
+    }
+  ],
+  "table": [
+    [
+      "Forma completa",
+      "I cannot skate."
+    ],
+    [
+      "Forma curta",
+      "He can't drive."
+    ],
+    [
+      "Ainda não",
+      "We can't do it yet."
+    ],
+    [
+      "Contraste",
+      "I can walk but I can't run."
+    ]
+  ],
+  "summary": "Use cannot ou can't e acrescente yet quando quiser indicar possibilidade de mudança.",
+  "mistakes": [
+    "Não diga I don't can. Use I can't.",
+    "Evite separar can e not na negativa comum desta aula."
+  ],
+  "expressions": [
+    "Not yet.",
+    "I can't see it.",
+    "I can try."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-eb0147dd49014ac1",
+      "en": "I can't skate yet.",
+      "pt": "Ainda não sei patinar."
+    },
+    {
+      "version": 1,
+      "id": "r-cb8ebac21dea4d6a",
+      "en": "My cousin can't drive.",
+      "pt": "Meu primo não sabe dirigir."
+    },
+    {
+      "version": 1,
+      "id": "r-66dd6f8cbadc4c20",
+      "en": "He can't ride a bike.",
+      "pt": "Ele não sabe andar de bicicleta."
+    },
+    {
+      "version": 1,
+      "id": "r-3bc27a04fbb64368",
+      "en": "This bike is too big.",
+      "pt": "Esta bicicleta é grande demais."
+    },
+    {
+      "version": 1,
+      "id": "r-5a3a33fcb16d4fe1",
+      "en": "I can't reach the shelf.",
+      "pt": "Não alcanço a prateleira."
+    },
+    {
+      "version": 1,
+      "id": "r-395dd03c2cb24475",
+      "en": "She can't carry this box.",
+      "pt": "Ela não consegue carregar esta caixa."
+    },
+    {
+      "version": 1,
+      "id": "r-56c9ea2ddd8c4262",
+      "en": "We can't lift the table.",
+      "pt": "Não conseguimos levantar a mesa."
+    },
+    {
+      "version": 1,
+      "id": "r-80ea511fd5044b1a",
+      "en": "I can't read yet.",
+      "pt": "Ainda não sei ler."
+    },
+    {
+      "version": 1,
+      "id": "r-0fe8c8cf703c4e82",
+      "en": "I can't open the jar.",
+      "pt": "Não consigo abrir o pote."
+    },
+    {
+      "version": 1,
+      "id": "r-fad9e5380fe0461f",
+      "en": "He can't walk without help.",
+      "pt": "Ele não consegue andar sem ajuda."
+    },
+    {
+      "id": "r-87b9c314100e4916",
+      "version": 1,
+      "en": "I can't move this by myself.",
+      "pt": "Não consigo mover isto sozinho."
+    },
+    {
+      "id": "r-57faf11b8c184a4a",
+      "version": 1,
+      "en": "Skating is hard for me.",
+      "pt": "Patinar é difícil para mim."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6dbd115af76f4342",
+      "level": "A1",
+      "en": "skate",
+      "pt": "patinar",
+      "definition": "Mover-se com patins.",
+      "pronunciation": "skêit",
+      "ipa": "/skeɪt/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-eb0147dd49014ac1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "skate"
+      ],
+      "collocation": "skate on ice",
+      "usage": "Mover-se com patins.",
+      "error": "Skating perde o e de skate.",
+      "tts": "skate"
+    },
+    {
+      "version": 1,
+      "id": "r-a153dd88d41e43dd",
+      "level": "A1",
+      "en": "drive",
+      "pt": "dirigir",
+      "definition": "Conduzir um veículo.",
+      "pronunciation": "dráiv",
+      "ipa": "/draɪv/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-cb8ebac21dea4d6a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "drive"
+      ],
+      "collocation": "drive a car",
+      "usage": "Conduzir um veículo.",
+      "error": "Use ride para andar de bicicleta.",
+      "tts": "drive"
+    },
+    {
+      "version": 1,
+      "id": "r-23145292db614d79",
+      "level": "A1",
+      "en": "ride",
+      "pt": "andar em",
+      "definition": "Deslocar-se montado em algo.",
+      "pronunciation": "ráid",
+      "ipa": "/raɪd/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-66dd6f8cbadc4c20",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ride"
+      ],
+      "collocation": "ride a bike",
+      "usage": "Deslocar-se montado em algo.",
+      "error": "Não confunda com read, ler.",
+      "tts": "ride"
+    },
+    {
+      "version": 1,
+      "id": "r-d53838e6ea4e477c",
+      "level": "A1",
+      "en": "bike",
+      "pt": "bicicleta",
+      "definition": "Forma curta de bicycle.",
+      "pronunciation": "báik",
+      "ipa": "/baɪk/",
+      "pos": "substantivo",
+      "category": "Not Yet",
+      "example": "r-3bc27a04fbb64368",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bike"
+      ],
+      "collocation": "a new bike",
+      "usage": "Forma curta de bicycle.",
+      "error": "Não pronuncie uma vogal depois do k.",
+      "tts": "bike"
+    },
+    {
+      "version": 1,
+      "id": "r-f065495ac8484be7",
+      "level": "A1",
+      "en": "reach",
+      "pt": "alcançar",
+      "definition": "Chegar com a mão até algo.",
+      "pronunciation": "ríitch",
+      "ipa": "/ritʃ/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-5a3a33fcb16d4fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reach"
+      ],
+      "collocation": "reach the shelf",
+      "usage": "Chegar com a mão até algo.",
+      "error": "Dispensa to antes do objeto direto.",
+      "tts": "reach"
+    },
+    {
+      "version": 1,
+      "id": "r-3dd317997dba4a5e",
+      "level": "A1",
+      "en": "carry",
+      "pt": "carregar",
+      "definition": "Transportar algo nas mãos ou braços.",
+      "pronunciation": "ké-ri",
+      "ipa": "/ˈkæri/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-395dd03c2cb24475",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carry"
+      ],
+      "collocation": "carry a bag",
+      "usage": "Transportar algo nas mãos ou braços.",
+      "error": "Após can use carry, não carries.",
+      "tts": "carry"
+    },
+    {
+      "version": 1,
+      "id": "r-df2677cdfdcf402a",
+      "level": "A1",
+      "en": "lift",
+      "pt": "levantar",
+      "definition": "Mover algo para cima.",
+      "pronunciation": "lift",
+      "ipa": "/lɪft/",
+      "pos": "verbo",
+      "category": "Not Yet",
+      "example": "r-56c9ea2ddd8c4262",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lift"
+      ],
+      "collocation": "lift a bag",
+      "usage": "Mover algo para cima.",
+      "error": "Como substantivo britânico pode ser elevador.",
+      "tts": "lift"
+    },
+    {
+      "version": 1,
+      "id": "r-7bd8747550e441dc",
+      "level": "A1",
+      "en": "yet",
+      "pt": "ainda",
+      "definition": "Em negativas, indica que algo ainda não ocorreu.",
+      "pronunciation": "iét",
+      "ipa": "/jɛt/",
+      "pos": "advérbio",
+      "category": "Not Yet",
+      "example": "r-80ea511fd5044b1a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "yet"
+      ],
+      "collocation": "not yet",
+      "usage": "Em negativas, indica que algo ainda não ocorreu.",
+      "error": "Geralmente vem no fim desta construção.",
+      "tts": "yet"
+    },
+    {
+      "version": 1,
+      "id": "r-79ff9da827fe45d3",
+      "level": "A1",
+      "en": "jar",
+      "pt": "pote",
+      "definition": "Recipiente com tampa.",
+      "pronunciation": "djár",
+      "ipa": "/dʒɑr/",
+      "pos": "substantivo",
+      "category": "Not Yet",
+      "example": "r-0fe8c8cf703c4e82",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jar"
+      ],
+      "collocation": "glass jar",
+      "usage": "Recipiente com tampa.",
+      "error": "Não traduza automaticamente como jarra para bebidas.",
+      "tts": "jar"
+    },
+    {
+      "version": 1,
+      "id": "r-e4b037b0bd934967",
+      "level": "A1",
+      "en": "without",
+      "pt": "sem",
+      "definition": "Indica ausência de algo necessário.",
+      "pronunciation": "ui-dháut",
+      "ipa": "/wɪˈðaʊt/",
+      "pos": "preposição",
+      "category": "Not Yet",
+      "example": "r-fad9e5380fe0461f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "without"
+      ],
+      "collocation": "without help",
+      "usage": "Indica ausência de algo necessário.",
+      "error": "Evite acrescentar with depois de without.",
+      "tts": "without"
+    },
+    {
+      "id": "r-8511edfa01794774",
+      "version": 1,
+      "en": "by myself",
+      "pt": "sozinho",
+      "ipa": "/baɪ maɪˈsɛlf/",
+      "pronunciation": "bái mai-sélf",
+      "pos": "expressão",
+      "collocation": "do it by myself",
+      "usage": "Fazer algo sem ajuda.",
+      "definition": "Fazer algo sem ajuda.",
+      "error": "Myself só acompanha a primeira pessoa singular aqui.",
+      "level": "A1",
+      "category": "Not Yet",
+      "tts": "by myself",
+      "example": "r-87b9c314100e4916",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "by myself"
+      ]
+    },
+    {
+      "id": "r-4b337004fe284bf4",
+      "version": 1,
+      "en": "hard for me",
+      "pt": "difícil para mim",
+      "ipa": "/hɑrd fər mi/",
+      "pronunciation": "hárd fer mí",
+      "pos": "expressão",
+      "collocation": "very hard for me",
+      "usage": "Uma dificuldade pessoal.",
+      "definition": "Uma dificuldade pessoal.",
+      "error": "Depois de for use me, não I.",
+      "level": "A1",
+      "category": "Not Yet",
+      "tts": "hard for me",
+      "example": "r-57faf11b8c184a4a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hard for me"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0991c935b6a4475b",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-6dbd115af76f4342",
+      "example": "r-eb0147dd49014ac1",
+      "front": "skate",
+      "back": "patinar",
+      "category": "Not Yet",
+      "why": "Mover-se com patins."
+    },
+    {
+      "version": 1,
+      "id": "r-159e1f5ecf894779",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-a153dd88d41e43dd",
+      "example": "r-cb8ebac21dea4d6a",
+      "front": "drive",
+      "back": "dirigir",
+      "category": "Not Yet",
+      "why": "Conduzir um veículo."
+    },
+    {
+      "version": 1,
+      "id": "r-3a1c4657148f4a7a",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-23145292db614d79",
+      "example": "r-66dd6f8cbadc4c20",
+      "front": "ride",
+      "back": "andar em",
+      "category": "Not Yet",
+      "why": "Deslocar-se montado em algo."
+    },
+    {
+      "version": 1,
+      "id": "r-9409dad943ae4e16",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-d53838e6ea4e477c",
+      "example": "r-3bc27a04fbb64368",
+      "front": "bike",
+      "back": "bicicleta",
+      "category": "Not Yet",
+      "why": "Forma curta de bicycle."
+    },
+    {
+      "version": 1,
+      "id": "r-206c06627b094ca7",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-f065495ac8484be7",
+      "example": "r-5a3a33fcb16d4fe1",
+      "front": "reach",
+      "back": "alcançar",
+      "category": "Not Yet",
+      "why": "Chegar com a mão até algo."
+    },
+    {
+      "version": 1,
+      "id": "r-0bc0f68679ea496f",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-3dd317997dba4a5e",
+      "example": "r-395dd03c2cb24475",
+      "front": "carry",
+      "back": "carregar",
+      "category": "Not Yet",
+      "why": "Transportar algo nas mãos ou braços."
+    },
+    {
+      "version": 1,
+      "id": "r-173c51061c904743",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-df2677cdfdcf402a",
+      "example": "r-56c9ea2ddd8c4262",
+      "front": "lift",
+      "back": "levantar",
+      "category": "Not Yet",
+      "why": "Mover algo para cima."
+    },
+    {
+      "version": 1,
+      "id": "r-d18b1cded669411f",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-7bd8747550e441dc",
+      "example": "r-80ea511fd5044b1a",
+      "front": "yet",
+      "back": "ainda",
+      "category": "Not Yet",
+      "why": "Em negativas, indica que algo ainda não ocorreu."
+    },
+    {
+      "version": 1,
+      "id": "r-7f3b8a8289e84dbd",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-79ff9da827fe45d3",
+      "example": "r-0fe8c8cf703c4e82",
+      "front": "jar",
+      "back": "pote",
+      "category": "Not Yet",
+      "why": "Recipiente com tampa."
+    },
+    {
+      "version": 1,
+      "id": "r-4dc0ab2571c34cda",
+      "level": "A1",
+      "lesson": "a1-u11-limits",
+      "word": "r-e4b037b0bd934967",
+      "example": "r-fad9e5380fe0461f",
+      "front": "without",
+      "back": "sem",
+      "category": "Not Yet",
+      "why": "Indica ausência de algo necessário."
+    },
+    {
+      "id": "r-5abfe0dbc084480e",
+      "version": 1,
+      "lesson": "a1-u11-limits",
+      "word": "r-8511edfa01794774",
+      "example": "r-87b9c314100e4916",
+      "front": "by myself",
+      "back": "sozinho",
+      "category": "Not Yet",
+      "level": "A1",
+      "why": "Fazer algo sem ajuda."
+    },
+    {
+      "id": "r-8ab1500e87a840e1",
+      "version": 1,
+      "lesson": "a1-u11-limits",
+      "word": "r-4b337004fe284bf4",
+      "example": "r-57faf11b8c184a4a",
+      "front": "hard for me",
+      "back": "difícil para mim",
+      "category": "Not Yet",
+      "level": "A1",
+      "why": "Uma dificuldade pessoal."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-3870972d60ed4920",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma curta de cannot?",
+      "difficulty": 1,
+      "options": [
+        "cant",
+        "can' t",
+        "can't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4805f587a19f430c",
+        "value": "can't",
+        "variants": [],
+        "why": "O apóstrofo vem antes de t."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c1001a3807d445cc",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica uma dificuldade temporária com um objeto?",
+      "difficulty": 1,
+      "options": [
+        "I can't open this jar.",
+        "I can't swim.",
+        "I can't skate."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d82b9413fade4555",
+        "value": "I can't open this jar.",
+        "variants": [],
+        "why": "This jar aponta para um pote específico."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f43b83f9107540af",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escolha",
+      "prompt": "Como dizer ainda não?",
+      "difficulty": 1,
+      "options": [
+        "Not again.",
+        "Not yet.",
+        "Not here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-10109ae58e984aa4",
+        "value": "Not yet.",
+        "variants": [],
+        "why": "Yet mantém a possibilidade de mudança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ad557608f8d24a14",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escolha",
+      "prompt": "Qual é a negativa correta de She can ride a bike?",
+      "difficulty": 1,
+      "options": [
+        "She doesn't can ride a bike.",
+        "She can't rides a bike.",
+        "She can't ride a bike."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6879dde4d31c4e7c",
+        "value": "She can't ride a bike.",
+        "variants": [],
+        "why": "Não inclua does ou flexão em ride."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ef6346cc468e4fd6",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escolha",
+      "prompt": "Escolha o conector para habilidades contrastantes. I can sing ___ I can't dance.",
+      "difficulty": 1,
+      "options": [
+        "but",
+        "because",
+        "or"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cdd33df48f4845d7",
+        "value": "but",
+        "variants": [],
+        "why": "But marca contraste."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d11d94ee4fc040cb",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Lacuna",
+      "prompt": "I ___ lift it. Use a negativa completa de can.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ad558182d6a486c",
+        "value": "cannot",
+        "variants": [],
+        "why": "Escreva como uma palavra."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a18b57188604493d",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Lacuna",
+      "prompt": "I can't swim ___. Complete com ainda.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4cd93e19b0394a17",
+        "value": "yet",
+        "variants": [],
+        "why": "Yet aparece no fim."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0017a073571d4e25",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Lacuna",
+      "prompt": "She can't ___ the box. Use carregar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4fbc344d2c5e46d8",
+        "value": "carry",
+        "variants": [],
+        "why": "A forma básica mantém y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-02a5ba9dcc1a4cc4",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Lacuna",
+      "prompt": "He can't read ___ his glasses. Use sem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7991df10e97a41b4",
+        "value": "without",
+        "variants": [],
+        "why": "Without indica a ausência dos óculos."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8db62b0891474da7",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escrita",
+      "prompt": "Negue com a forma curta. I can drive.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10612e8ac68142c5",
+        "value": "I can't drive.",
+        "variants": [],
+        "why": "Substitua can por can't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4426b4b637db4e6b",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escrita",
+      "prompt": "Escreva sem contração. We can't reach it.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4a6a22e46acb4032",
+        "value": "We cannot reach it.",
+        "variants": [],
+        "why": "Cannot é escrito junto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d63e3296afb14fc2",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Escrita",
+      "prompt": "Corrija. They don't can skate.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-41b61cb8aa3d4d15",
+        "value": "They can't skate.",
+        "variants": [
+          "They cannot skate."
+        ],
+        "why": "Can recebe a negação diretamente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e7dae5e91ead4880",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza. I can't see the screen.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e172576e1c284fa6",
+        "value": "Não consigo ver a tela.",
+        "variants": [
+          "Eu não consigo ver a tela.",
+          "Não vejo a tela."
+        ],
+        "why": "A palavra screen indica tela."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dcf5cb517e48469d",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza com can't. Ela não consegue abrir a porta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-caa6fbcbf0f349f8",
+        "value": "She can't open the door.",
+        "variants": [],
+        "why": "Open não recebe s."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e88beae869b486b",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza usando yet. Ainda não sei andar de bicicleta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b0321655660455d",
+        "value": "I can't ride a bike yet.",
+        "variants": [
+          "I cannot ride a bike yet."
+        ],
+        "why": "Yet fica no final."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-912a0407036a41a4",
+    "en": "I can ride a bike, but I can't drive yet. My sister can drive, but she can't skate.",
+    "pt": "Sei andar de bicicleta, mas ainda não sei dirigir. Minha irmã sabe dirigir, mas não sabe patinar."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-ce212315fe5c4075",
+    "level": "A1",
+    "title": "The tall shelf",
+    "en": "My book is on the top shelf. I can't reach it. My brother is tall. He gets the book for me.",
+    "pt": "Meu livro está na prateleira de cima. Não consigo alcançá-lo. Meu irmão é alto. Ele pega o livro para mim.",
+    "question": "Quem pega o livro?",
+    "answer": {
+      "version": 1,
+      "id": "r-54fc4493e34647d5",
+      "value": "irmão",
+      "variants": [
+        "meu irmão",
+        "brother",
+        "my brother"
+      ],
+      "why": "He retoma o irmão alto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "He retoma o irmão alto.",
+    "minutes": 1,
+    "vocabulary": [
+      "skate",
+      "drive",
+      "ride",
+      "bike",
+      "reach",
+      "carry",
+      "lift",
+      "yet",
+      "jar",
+      "without"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6e2011241fe848e2",
+    "level": "A1",
+    "en": "I can carry my bag but I can't lift this big box.",
+    "pt": "Consigo carregar minha bolsa, mas não consigo levantar esta caixa grande.",
+    "question": "Que objeto não pode ser levantado?",
+    "answer": {
+      "version": 1,
+      "id": "r-9856adaa524d4195",
+      "value": "caixa",
+      "variants": [
+        "a caixa",
+        "box"
+      ],
+      "why": "Can't aparece antes de lift this big box."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1961b538b2e14546",
+    "level": "A1",
+    "prompt": "Contraste algo que já sabe fazer com algo que ainda não sabe.",
+    "en": "I can swim, but I can't skate yet.",
+    "pt": "Sei nadar, mas ainda não sei patinar.",
+    "criteria": [
+      "Usei but para contrastar?",
+      "Coloquei yet no fim?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "skate",
+      "drive",
+      "ride",
+      "bike",
+      "reach",
+      "carry",
+      "lift",
+      "yet",
+      "jar",
+      "without"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3309c9eb9a834330",
+    "level": "A1",
+    "context": "Na cozinha",
+    "objective": "Dizer o que ainda não consegue fazer",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c02f06142c244f5a",
+        "en": "Can you open this jar?",
+        "pt": "Pode abrir este pote?",
+        "speaker": "A",
+        "next": [
+          "r-ce02a01d31b54a83"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ce02a01d31b54a83",
+        "en": "Sorry, I can't.",
+        "pt": "Desculpe, não consigo.",
+        "speaker": "B",
+        "next": [
+          "r-33f08a6c7ba246fd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-33f08a6c7ba246fd",
+        "en": "Let's ask Dad.",
+        "pt": "Vamos pedir ao papai.",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u11-limits-exam",
+    "level": "A1",
+    "target": "a1-u11-limits",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1e8b55b2355242a8",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Escreva a negativa completa de He can jump.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-70949a892c12403a",
+          "value": "He cannot jump.",
+          "variants": [],
+          "why": "Cannot precede jump."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4fb7b9434f7241ca",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Que verbo significa alcançar com a mão?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7736f45994d44bf5",
+          "value": "reach",
+          "variants": [],
+          "why": "Reach indica atingir o objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-51f6c1d7a7284c1f",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I can't read without glasses. My glasses are at home. O que ficou em casa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a7188438542645b5",
+          "value": "óculos",
+          "variants": [
+            "meus óculos",
+            "glasses"
+          ],
+          "why": "A segunda frase informa onde estão os óculos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-24b55f77885843da",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma limitação e uma solução possível.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-276dc522f4724255",
+          "value": "I can't lift this box. I can ask for help.",
+          "variants": [],
+          "why": "Inclua uma negativa e uma ação possível."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a9ba37f56c1345f2",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza por extenso. Não conseguimos dirigir.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-698e5bc059464c2a",
+          "value": "We cannot drive.",
+          "variants": [],
+          "why": "Use cannot sem contração."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-90e8ffe53f6b4daa",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que atividade ainda é difícil?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-94364e4d021749c7",
+          "value": "patinar",
+          "variants": [
+            "skate",
+            "skating"
+          ],
+          "why": "Yet acompanha a segunda ação."
+        },
+        "source": "I can dance, but I can't skate yet."
+      },
+      {
+        "version": 1,
+        "id": "r-89a20b8f6577464f",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga uma coisa que você ainda quer aprender usando can't e yet.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c874cf364fdf4495",
+          "value": "I can't play tennis yet.",
+          "variants": [],
+          "why": "Deixe clara a negação antes de play."
+        }
+      }
+    ]
+  }
+}

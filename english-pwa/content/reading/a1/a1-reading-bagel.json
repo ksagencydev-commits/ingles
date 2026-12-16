@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-bagel",
+  "title": "A New Recipe",
+  "level": "A1",
+  "version": 1,
+  "genre": "Alimentação",
+  "synopsis": "A receita de pão ganha uma novidade.",
+  "en": "Mom makes bread with flour, salt and water. Today she adds small pieces of cheese. A wonderful smell fills the house. Even our cat comes to the kitchen.",
+  "pt": "Mamãe faz pão com farinha, sal e água. Hoje acrescenta pedacinhos de queijo. Um cheiro maravilhoso enche a casa. Até nosso gato vem para a cozinha.",
+  "minutes": 1,
+  "vocabulary": [
+    "flour=farinha",
+    "cheese=queijo"
+  ],
+  "question": "Qual é o ingrediente novo?",
+  "answer": {
+    "id": "a1-reading-bagel-detail",
+    "version": 1,
+    "value": "O queijo é acrescentado hoje",
+    "why": "Today she adds apresenta uma novidade após a lista de ingredientes habituais.",
+    "variants": []
+  },
+  "inference": {
+    "question": "O que pode atrair o gato?",
+    "answer": {
+      "id": "a1-reading-bagel-infer",
+      "version": 1,
+      "value": "O aroma do pão com queijo chega pela casa",
+      "why": "O gato chega à cozinha logo depois de o cheiro se espalhar. A causa é provável, mas não é declarada.",
+      "variants": []
+    }
+  }
+}

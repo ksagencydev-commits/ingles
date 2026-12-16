@@ -6,9 +6,9 @@
   "objective": "Seu desafio é localizar o voo, anunciar uma mudança e pedir confirmação.",
   "words": 21,
   "questions": [
-    "O que você precisa dizer para localizar o voo?",
-    "Que detalhe ajuda a anunciar uma mudança?",
-    "Como você pode pedir confirmação em uma frase curta?"
+    "Que informação está no bilhete?",
+    "O painel mostra o mesmo portão?",
+    "Como confirmar o embarque correto?"
   ],
   "vocabulary": [
     "gate · portão",
@@ -23,14 +23,15 @@
     "Pedir confirmação"
   ],
   "starters": [
-    "My …",
-    "My …"
+    "My flight is …",
+    "Is this the …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
   ],
   "model": {
     "version": 1,

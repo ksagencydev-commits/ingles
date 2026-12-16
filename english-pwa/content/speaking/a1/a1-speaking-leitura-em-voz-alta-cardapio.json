@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-leitura-em-voz-alta-cardapio",
+  "title": "Leitura em voz alta · Cardápio",
+  "level": "A1",
+  "version": 1,
+  "en": "Today we have fish with rice, chicken with potatoes, and tomato soup.",
+  "pt": "Hoje temos peixe com arroz, frango com batatas e sopa de tomate.",
+  "prompt": "Leia o cardápio fazendo uma pausa entre pratos.",
+  "seconds": 30,
+  "vocabulary": [
+    "fish = peixe",
+    "potatoes = batatas"
+  ],
+  "criteria": [
+    "Mantive cada acompanhamento com seu prato?",
+    "Separei a sopa?"
+  ]
+}

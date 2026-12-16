@@ -120,6 +120,18 @@
       "id": "r-42fdc9d1df83499e",
       "en": "This cup is hot.",
       "pt": "Esta xícara está quente."
+    },
+    {
+      "id": "r-9867cbb953c1432c",
+      "version": 1,
+      "en": "Touch your lower lip.",
+      "pt": "Toque no lábio inferior."
+    },
+    {
+      "id": "r-921f2f462d6f4e4a",
+      "version": 1,
+      "en": "Move your tongue slowly.",
+      "pt": "Mova a língua devagar."
     }
   ],
   "words": [
@@ -345,6 +357,50 @@
       "error": "Evite uma vogal depois de p.",
       "tts": "cup",
       "pronunciation": "câp"
+    },
+    {
+      "id": "r-d79da299b0a54450",
+      "version": 1,
+      "en": "lip",
+      "pt": "lábio",
+      "ipa": "/lɪp/",
+      "pronunciation": "lip",
+      "pos": "substantivo",
+      "collocation": "lower lip",
+      "usage": "Parte da boca que ajuda a formar sons.",
+      "definition": "Parte da boca que ajuda a formar sons.",
+      "error": "O plural é lips.",
+      "level": "A1",
+      "category": "First Sounds",
+      "tts": "lip",
+      "example": "r-9867cbb953c1432c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lip"
+      ]
+    },
+    {
+      "id": "r-12cc4d043f2c48ef",
+      "version": 1,
+      "en": "tongue",
+      "pt": "língua",
+      "ipa": "/tʌŋ/",
+      "pronunciation": "tâng",
+      "pos": "substantivo",
+      "collocation": "tip of the tongue",
+      "usage": "Parte da boca usada para articular sons.",
+      "definition": "Parte da boca usada para articular sons.",
+      "error": "O final escrito ue é mudo.",
+      "level": "A1",
+      "category": "First Sounds",
+      "tts": "tongue",
+      "example": "r-921f2f462d6f4e4a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tongue"
+      ]
     }
   ],
   "cards": [
@@ -467,6 +523,30 @@
       "back": "xícara",
       "category": "First Sounds",
       "why": "Recipiente pequeno para bebidas."
+    },
+    {
+      "id": "r-bbc67c429bf44d1e",
+      "version": 1,
+      "lesson": "a1-u01-sounds",
+      "word": "r-d79da299b0a54450",
+      "example": "r-9867cbb953c1432c",
+      "front": "lip",
+      "back": "lábio",
+      "category": "First Sounds",
+      "level": "A1",
+      "why": "Parte da boca que ajuda a formar sons."
+    },
+    {
+      "id": "r-eab111108a8248b5",
+      "version": 1,
+      "lesson": "a1-u01-sounds",
+      "word": "r-12cc4d043f2c48ef",
+      "example": "r-921f2f462d6f4e4a",
+      "front": "tongue",
+      "back": "língua",
+      "category": "First Sounds",
+      "level": "A1",
+      "why": "Parte da boca usada para articular sons."
     }
   ],
   "exercises": [

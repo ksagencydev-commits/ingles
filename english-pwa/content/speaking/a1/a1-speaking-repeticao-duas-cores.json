@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-repeticao-duas-cores",
+  "title": "Repetição · Duas cores",
+  "level": "A1",
+  "version": 1,
+  "en": "Red. Green. Red and green.",
+  "pt": "Vermelho. Verde. Vermelho e verde.",
+  "prompt": "Nomeie as cores separadas e depois em sequência.",
+  "seconds": 10,
+  "vocabulary": [
+    "red = vermelho",
+    "green = verde"
+  ],
+  "criteria": [
+    "Falei as duas cores na ordem?",
+    "Evitei acrescentar uma vogal depois de red?"
+  ]
+}

@@ -26,7 +26,7 @@
       "next": [
         "a1-conversation-rain-aend"
       ],
-      "why": "Share indica uso conjunto."
+      "why": "Share permite oferecer um único guarda-chuva para as duas pessoas."
     },
     {
       "id": "a1-conversation-rain-aend",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Share indica uso conjunto.",
-    "Let's sugere uma ação em grupo."
+    "umbrella=guarda-chuva",
+    "seats=assentos"
+  ],
+  "expressions": [
+    "It's raining!=Está chovendo!",
+    "Let's wait here.=Vamos esperar aqui."
+  ],
+  "characters": [
+    "Pat",
+    "Você"
   ]
 }

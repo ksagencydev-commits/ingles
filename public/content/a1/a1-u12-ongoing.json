@@ -1,0 +1,1169 @@
+{
+  "version": 1,
+  "id": "a1-u12-ongoing",
+  "level": "A1",
+  "unit": "a1-u12",
+  "title": "Live from the Park",
+  "pt": "Present Continuous afirmativo",
+  "objectives": [
+    "Descrever ações em andamento",
+    "Combinar o verbo be com uma ação em ing"
+  ],
+  "requires": [
+    "a1-u11-movement"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-39b4c3f7db0b4981",
+      "title": "Para que serve",
+      "body": "Imagine uma chamada de vídeo. Alguém pergunta o que acontece no parque neste momento. Diga Two girls are flying a kite. Elas estão soltando pipa. A ação começou antes da sua fala e ainda está acontecendo. O presente contínuo funciona como uma descrição da cena que você vê ou da atividade que está em curso nesta fase."
+    },
+    {
+      "version": 1,
+      "id": "r-d3a11afbb4344cfe",
+      "title": "Como usar",
+      "body": "Comece pelo sujeito. Para I, use am. Para nomes no singular e he, she ou it, use is. Para you, we, they e grupos, use are. Depois acrescente a ação em ing. Em I am helping a friend, am mostra o presente e helping informa a atividade. Ao falar, você pode unir as palavras em I'm helping a friend. Mantenha ing mesmo com as formas curtas."
+    },
+    {
+      "version": 1,
+      "id": "r-3171f57d3cc64022",
+      "title": "Compare e pratique",
+      "body": "Em The children are happy, happy descreve um estado. Em The children are laughing, laughing é uma ação. As duas frases têm are, mas só a segunda está no presente contínuo. Também podemos dizer I'm learning English this year mesmo durante uma pausa nos estudos. O processo continua em curso. Para uma rotina repetida, prefira I study every day."
+    }
+  ],
+  "table": [
+    [
+      "Eu",
+      "I am talking."
+    ],
+    [
+      "Uma pessoa",
+      "She is smiling."
+    ],
+    [
+      "Grupo",
+      "They are listening."
+    ],
+    [
+      "Forma curta",
+      "We're learning."
+    ]
+  ],
+  "summary": "Descreva quem está na cena, escolha am, is ou are e complete com o verbo em ing.",
+  "mistakes": [
+    "Não diga I playing. Inclua am.",
+    "Em She is reading, não acrescente s a reading."
+  ],
+  "expressions": [
+    "Right now",
+    "At the moment",
+    "Look at that!"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-bc68d71b33fe4ff9",
+      "en": "A boy is flying a kite.",
+      "pt": "Um menino está soltando pipa."
+    },
+    {
+      "version": 1,
+      "id": "r-fc4b3e4c8fb6413e",
+      "en": "They are laughing together.",
+      "pt": "Eles estão rindo juntos."
+    },
+    {
+      "version": 1,
+      "id": "r-9ba2a5d8096c4b23",
+      "en": "I'm talking to Jo.",
+      "pt": "Estou conversando com Jo."
+    },
+    {
+      "version": 1,
+      "id": "r-9a0d9455c8f24ff1",
+      "en": "We are listening to music.",
+      "pt": "Estamos escutando música."
+    },
+    {
+      "version": 1,
+      "id": "r-7dfbaac436ff48e8",
+      "en": "He is learning English.",
+      "pt": "Ele está aprendendo inglês."
+    },
+    {
+      "version": 1,
+      "id": "r-3f564834c47046e9",
+      "en": "You are waiting for Sam.",
+      "pt": "Você está esperando Sam."
+    },
+    {
+      "version": 1,
+      "id": "r-53fa3b3b3e2045ec",
+      "en": "She is feeding the ducks.",
+      "pt": "Ela está alimentando os patos."
+    },
+    {
+      "version": 1,
+      "id": "r-75e9082df2aa47b3",
+      "en": "Ben is resting on a bench.",
+      "pt": "Ben está descansando em um banco."
+    },
+    {
+      "version": 1,
+      "id": "r-dec31540ae6e4559",
+      "en": "The dogs are playing on the grass.",
+      "pt": "Os cães estão brincando na grama."
+    },
+    {
+      "version": 1,
+      "id": "r-df2e3e1c125143ee",
+      "en": "I am working right now.",
+      "pt": "Estou trabalhando agora mesmo."
+    },
+    {
+      "id": "r-907e8aa1c4324f68",
+      "version": 1,
+      "en": "She is flying a kite.",
+      "pt": "Ela está soltando pipa."
+    },
+    {
+      "id": "r-62ee9277fbc743c7",
+      "version": 1,
+      "en": "I am taking a photo of Ben.",
+      "pt": "Estou tirando uma foto do Ben."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c5cab2bd8ed5407c",
+      "level": "A1",
+      "en": "kite",
+      "pt": "pipa",
+      "definition": "Brinquedo preso a uma linha que sobe com o vento.",
+      "pronunciation": "káit",
+      "ipa": "/kaɪt/",
+      "pos": "substantivo",
+      "category": "Live from the Park",
+      "example": "r-bc68d71b33fe4ff9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "kite"
+      ],
+      "collocation": "fly a kite",
+      "usage": "Brinquedo preso a uma linha que sobe com o vento.",
+      "error": "Use fly para soltar pipa.",
+      "tts": "kite"
+    },
+    {
+      "version": 1,
+      "id": "r-5c20c945b04d47a6",
+      "level": "A1",
+      "en": "laugh",
+      "pt": "rir",
+      "definition": "Demonstrar graça com a voz.",
+      "pronunciation": "léf",
+      "ipa": "/læf/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-fc4b3e4c8fb6413e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "laugh"
+      ],
+      "collocation": "laugh together",
+      "usage": "Demonstrar graça com a voz.",
+      "error": "Gh tem som de f nesta palavra.",
+      "tts": "laugh"
+    },
+    {
+      "version": 1,
+      "id": "r-f46c352820e34b07",
+      "level": "A1",
+      "en": "talk",
+      "pt": "conversar",
+      "definition": "Trocar palavras com alguém.",
+      "pronunciation": "tók",
+      "ipa": "/tɔk/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-9ba2a5d8096c4b23",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "talk"
+      ],
+      "collocation": "talk to a friend",
+      "usage": "Trocar palavras com alguém.",
+      "error": "O l não é pronunciado.",
+      "tts": "talk"
+    },
+    {
+      "version": 1,
+      "id": "r-68e515b27daa44e8",
+      "level": "A1",
+      "en": "listen",
+      "pt": "escutar",
+      "definition": "Prestar atenção a um som.",
+      "pronunciation": "lí-san",
+      "ipa": "/ˈlɪsən/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-9a0d9455c8f24ff1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "listen"
+      ],
+      "collocation": "listen to music",
+      "usage": "Prestar atenção a um som.",
+      "error": "Use to para introduzir o que escuta.",
+      "tts": "listen"
+    },
+    {
+      "version": 1,
+      "id": "r-3d597fce254e4e77",
+      "level": "A1",
+      "en": "learn",
+      "pt": "aprender",
+      "definition": "Adquirir conhecimento.",
+      "pronunciation": "lârn",
+      "ipa": "/lɝn/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-7dfbaac436ff48e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "learn"
+      ],
+      "collocation": "learn English",
+      "usage": "Adquirir conhecimento.",
+      "error": "Teach indica ensinar, não aprender.",
+      "tts": "learn"
+    },
+    {
+      "version": 1,
+      "id": "r-63545089bc7e41df",
+      "level": "A1",
+      "en": "wait",
+      "pt": "esperar",
+      "definition": "Ficar à espera de alguém.",
+      "pronunciation": "uêit",
+      "ipa": "/weɪt/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-3f564834c47046e9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wait"
+      ],
+      "collocation": "wait for a friend",
+      "usage": "Ficar à espera de alguém.",
+      "error": "Inclua for antes da pessoa.",
+      "tts": "wait"
+    },
+    {
+      "version": 1,
+      "id": "r-3dfbb8eb26114d11",
+      "level": "A1",
+      "en": "feed",
+      "pt": "alimentar",
+      "definition": "Dar comida a alguém ou a animais.",
+      "pronunciation": "fiid",
+      "ipa": "/fid/",
+      "pos": "verbo",
+      "category": "Live from the Park",
+      "example": "r-53fa3b3b3e2045ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "feed"
+      ],
+      "collocation": "feed the ducks",
+      "usage": "Dar comida a alguém ou a animais.",
+      "error": "Feed é dar comida e eat é comer.",
+      "tts": "feed"
+    },
+    {
+      "version": 1,
+      "id": "r-54a1a1f036214832",
+      "level": "A1",
+      "en": "bench",
+      "pt": "banco de praça",
+      "definition": "Assento comprido para várias pessoas.",
+      "pronunciation": "béntch",
+      "ipa": "/bɛntʃ/",
+      "pos": "substantivo",
+      "category": "Live from the Park",
+      "example": "r-75e9082df2aa47b3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bench"
+      ],
+      "collocation": "park bench",
+      "usage": "Assento comprido para várias pessoas.",
+      "error": "Bank é o banco financeiro.",
+      "tts": "bench"
+    },
+    {
+      "version": 1,
+      "id": "r-b2bcadbf55804353",
+      "level": "A1",
+      "en": "grass",
+      "pt": "grama",
+      "definition": "Vegetação baixa de um gramado.",
+      "pronunciation": "grés",
+      "ipa": "/ɡræs/",
+      "pos": "substantivo",
+      "category": "Live from the Park",
+      "example": "r-dec31540ae6e4559",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grass"
+      ],
+      "collocation": "on the grass",
+      "usage": "Vegetação baixa de um gramado.",
+      "error": "Use on para indicar sobre a grama.",
+      "tts": "grass"
+    },
+    {
+      "version": 1,
+      "id": "r-32c5fc8198b2431e",
+      "level": "A1",
+      "en": "right now",
+      "pt": "agora mesmo",
+      "definition": "Destaca o momento presente.",
+      "pronunciation": "ráit náu",
+      "ipa": "/raɪt naʊ/",
+      "pos": "expressão",
+      "category": "Live from the Park",
+      "example": "r-df2e3e1c125143ee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "right now"
+      ],
+      "collocation": "busy right now",
+      "usage": "Destaca o momento presente.",
+      "error": "Aqui right intensifica now e não indica direita.",
+      "tts": "right now"
+    },
+    {
+      "id": "r-8c2d3bc16696428b",
+      "version": 1,
+      "en": "fly a kite",
+      "pt": "soltar pipa",
+      "ipa": "/flaɪ ə kaɪt/",
+      "pronunciation": "flái a káit",
+      "pos": "expressão",
+      "collocation": "fly a kite in the park",
+      "usage": "Manter uma pipa no ar.",
+      "definition": "Manter uma pipa no ar.",
+      "error": "Use fly em vez de uma tradução literal de soltar.",
+      "level": "A1",
+      "category": "Live from the Park",
+      "tts": "fly a kite",
+      "example": "r-907e8aa1c4324f68",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fly a kite"
+      ]
+    },
+    {
+      "id": "r-f04904c9d35f4a93",
+      "version": 1,
+      "en": "take a photo",
+      "pt": "tirar uma foto",
+      "ipa": "/teɪk ə ˈfoʊtoʊ/",
+      "pronunciation": "têik a fôu-tou",
+      "pos": "expressão",
+      "collocation": "take a photo of someone",
+      "usage": "Registrar uma imagem.",
+      "definition": "Registrar uma imagem.",
+      "error": "Use take e não make nesta combinação.",
+      "level": "A1",
+      "category": "Live from the Park",
+      "tts": "take a photo",
+      "example": "r-62ee9277fbc743c7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take a photo"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-77ddacea2f7f4988",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-c5cab2bd8ed5407c",
+      "example": "r-bc68d71b33fe4ff9",
+      "front": "kite",
+      "back": "pipa",
+      "category": "Live from the Park",
+      "why": "Brinquedo preso a uma linha que sobe com o vento."
+    },
+    {
+      "version": 1,
+      "id": "r-0671f0a594934cda",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-5c20c945b04d47a6",
+      "example": "r-fc4b3e4c8fb6413e",
+      "front": "laugh",
+      "back": "rir",
+      "category": "Live from the Park",
+      "why": "Demonstrar graça com a voz."
+    },
+    {
+      "version": 1,
+      "id": "r-25bb8b2d0d3b4ef5",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-f46c352820e34b07",
+      "example": "r-9ba2a5d8096c4b23",
+      "front": "talk",
+      "back": "conversar",
+      "category": "Live from the Park",
+      "why": "Trocar palavras com alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-28f788338c6b4f08",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-68e515b27daa44e8",
+      "example": "r-9a0d9455c8f24ff1",
+      "front": "listen",
+      "back": "escutar",
+      "category": "Live from the Park",
+      "why": "Prestar atenção a um som."
+    },
+    {
+      "version": 1,
+      "id": "r-ddd50b2e38a84695",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-3d597fce254e4e77",
+      "example": "r-7dfbaac436ff48e8",
+      "front": "learn",
+      "back": "aprender",
+      "category": "Live from the Park",
+      "why": "Adquirir conhecimento."
+    },
+    {
+      "version": 1,
+      "id": "r-6f33042d95944ae4",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-63545089bc7e41df",
+      "example": "r-3f564834c47046e9",
+      "front": "wait",
+      "back": "esperar",
+      "category": "Live from the Park",
+      "why": "Ficar à espera de alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-1c4bb078a82d47b0",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-3dfbb8eb26114d11",
+      "example": "r-53fa3b3b3e2045ec",
+      "front": "feed",
+      "back": "alimentar",
+      "category": "Live from the Park",
+      "why": "Dar comida a alguém ou a animais."
+    },
+    {
+      "version": 1,
+      "id": "r-35d8ad8298144bb7",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-54a1a1f036214832",
+      "example": "r-75e9082df2aa47b3",
+      "front": "bench",
+      "back": "banco de praça",
+      "category": "Live from the Park",
+      "why": "Assento comprido para várias pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-a90bf80265034210",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-b2bcadbf55804353",
+      "example": "r-dec31540ae6e4559",
+      "front": "grass",
+      "back": "grama",
+      "category": "Live from the Park",
+      "why": "Vegetação baixa de um gramado."
+    },
+    {
+      "version": 1,
+      "id": "r-c35c63ebbb4649d9",
+      "level": "A1",
+      "lesson": "a1-u12-ongoing",
+      "word": "r-32c5fc8198b2431e",
+      "example": "r-df2e3e1c125143ee",
+      "front": "right now",
+      "back": "agora mesmo",
+      "category": "Live from the Park",
+      "why": "Destaca o momento presente."
+    },
+    {
+      "id": "r-efcbeffc99384608",
+      "version": 1,
+      "lesson": "a1-u12-ongoing",
+      "word": "r-8c2d3bc16696428b",
+      "example": "r-907e8aa1c4324f68",
+      "front": "fly a kite",
+      "back": "soltar pipa",
+      "category": "Live from the Park",
+      "level": "A1",
+      "why": "Manter uma pipa no ar."
+    },
+    {
+      "id": "r-5184a727afa54ea5",
+      "version": 1,
+      "lesson": "a1-u12-ongoing",
+      "word": "r-f04904c9d35f4a93",
+      "example": "r-62ee9277fbc743c7",
+      "front": "take a photo",
+      "back": "tirar uma foto",
+      "category": "Live from the Park",
+      "level": "A1",
+      "why": "Registrar uma imagem."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-848a82d019eb4a2b",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escolha",
+      "prompt": "Qual frase mostra uma atividade em curso?",
+      "difficulty": 1,
+      "options": [
+        "We walk every day.",
+        "We are walking now.",
+        "We are happy."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-91a96d7f33434695",
+        "value": "We are walking now.",
+        "variants": [],
+        "why": "Are e walking formam o contínuo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ongoing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2205ae389c904693",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escolha",
+      "prompt": "Qual forma acompanha I antes de talking?",
+      "difficulty": 1,
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ca6bf1274c2a4aaf",
+        "value": "am",
+        "variants": [],
+        "why": "I exige am."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ongoing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4fc20f22999e4f11",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escolha",
+      "prompt": "Qual sujeito completa ___ is flying a kite?",
+      "difficulty": 1,
+      "options": [
+        "My friends",
+        "We",
+        "My son"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bab013b6f8324e0b",
+        "value": "My son",
+        "variants": [],
+        "why": "My son é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ongoing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f73e1a1546e414e",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escolha",
+      "prompt": "Qual frase contém uma ação e não apenas um estado?",
+      "difficulty": 1,
+      "options": [
+        "The kids are tired.",
+        "The kids are laughing.",
+        "The kids are hungry."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2ae3a7b8d0ab4126",
+        "value": "The kids are laughing.",
+        "variants": [],
+        "why": "Laughing descreve o que fazem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ongoing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2eb196d66c5a436f",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escolha",
+      "prompt": "Qual expressão destaca o instante atual?",
+      "difficulty": 1,
+      "options": [
+        "right now",
+        "every day",
+        "last year"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ea34fc2891a14ed6",
+        "value": "right now",
+        "variants": [],
+        "why": "Right intensifica now."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ongoing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-715bcb85ee3b41d5",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Lacuna",
+      "prompt": "I ___ waiting for a bus.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10928adbe7554561",
+        "value": "am",
+        "variants": [],
+        "why": "Am liga I a waiting."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ongoing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bebaab0102264411",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Lacuna",
+      "prompt": "The students ___ learning French.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-350acc7f763f4035",
+        "value": "are",
+        "variants": [],
+        "why": "Students é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ongoing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0f6897ccf01e4c5c",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Lacuna",
+      "prompt": "Complete com feed na forma contínua. Jo is ___ the cat.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e95f4bcbb517433d",
+        "value": "feeding",
+        "variants": [],
+        "why": "Junte ing a feed."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ongoing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e506ceb5faa4c4e",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Lacuna",
+      "prompt": "Use talk. We are ___ to the teacher.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ef581aee943440d",
+        "value": "talking",
+        "variants": [],
+        "why": "A ação após are recebe ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ongoing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08ce65dbec5849fe",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escrita",
+      "prompt": "Reordene. is / a kite / flying / Leo",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a0596bbbf88c4805",
+        "value": "Leo is flying a kite.",
+        "variants": [],
+        "why": "Is aparece entre Leo e flying."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ongoing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-451b887f325a4be1",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escrita",
+      "prompt": "Contraia. They are reading.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec577aefa7294aba",
+        "value": "They're reading.",
+        "variants": [],
+        "why": "They're une they e are."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ongoing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8775b8a7791a4ed2",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Escrita",
+      "prompt": "Corrija acrescentando uma palavra. My brother sleeping.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c904b5f373274c36",
+        "value": "My brother is sleeping.",
+        "variants": [],
+        "why": "My brother pede is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ongoing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-faff6a2e6b8049ff",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Tradução",
+      "prompt": "Traduza com listen. Estou escutando música.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2b1eaa56466149b8",
+        "value": "I am listening to music.",
+        "variants": [
+          "I'm listening to music."
+        ],
+        "why": "Listen exige to antes de music."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ongoing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d579156d09e49fe",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Tradução",
+      "prompt": "Traduza. She is waiting for me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-11b27c6094f04563",
+        "value": "Ela está me esperando.",
+        "variants": [
+          "Ela está esperando por mim.",
+          "Está me esperando."
+        ],
+        "why": "Wait for indica esperar alguém."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ongoing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c5c35aa9bf284c0f",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ongoing",
+      "kind": "Tradução",
+      "prompt": "Traduza usando work. Nós estamos trabalhando.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae8ab18a91fb4ac5",
+        "value": "We are working.",
+        "variants": [
+          "We're working."
+        ],
+        "why": "We recebe are e work recebe ing."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ongoing",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-85d348a5c75a4998",
+    "en": "We are walking in the park. A man is playing the piano. Two children are listening to him.",
+    "pt": "Estamos caminhando no parque. Um homem está tocando piano. Duas crianças estão ouvindo o homem."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-93d485432cd7447c",
+    "level": "A1",
+    "title": "A live call",
+    "en": "I'm talking to my grandmother on the phone. She is looking at my garden on the screen. My dogs are running on the grass. Grandma is laughing.",
+    "pt": "Estou falando com minha avó pelo celular. Ela está olhando meu jardim na tela. Meus cachorros estão correndo na grama. Vovó está rindo.",
+    "question": "Como a avó vê o jardim?",
+    "answer": {
+      "version": 1,
+      "id": "r-b5041ca137314bd9",
+      "value": "Pela tela do celular.",
+      "variants": [],
+      "why": "On the screen mostra que a pessoa está em uma chamada de vídeo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "On the screen mostra que a pessoa está em uma chamada de vídeo.",
+    "minutes": 1,
+    "vocabulary": [
+      "kite",
+      "laugh",
+      "talk",
+      "listen",
+      "learn",
+      "wait",
+      "feed",
+      "bench",
+      "grass",
+      "right now"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-189a0418938f4c2e",
+    "level": "A1",
+    "en": "Leo is feeding the birds. His friends are waiting near a bench.",
+    "pt": "Leo está alimentando os pássaros. Seus amigos estão esperando perto de um banco.",
+    "question": "Quem espera perto do banco?",
+    "answer": {
+      "version": 1,
+      "id": "r-b4a08c4174bb4276",
+      "value": "Os amigos de Leo.",
+      "variants": [],
+      "why": "His friends aparece antes de are waiting."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b77c4e0ae529475a",
+    "level": "A1",
+    "prompt": "Imagine uma cena com um adulto e duas crianças. Descreva duas ações.",
+    "en": "A woman is reading. Two children are playing.",
+    "pt": "Uma mulher está lendo. Duas crianças estão brincando.",
+    "criteria": [
+      "Usei is no singular?",
+      "Usei are no plural?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "kite",
+      "laugh",
+      "talk",
+      "listen",
+      "learn",
+      "wait",
+      "feed",
+      "bench",
+      "grass",
+      "right now"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8393dd5c42564a67",
+    "level": "A1",
+    "context": "No parque",
+    "objective": "Descrever ações em andamento;Combinar o verbo be com uma ação em ing",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8b3cddd70e7a409e",
+        "en": "Where are you?",
+        "pt": "Onde você está?",
+        "speaker": "A",
+        "next": [
+          "r-8d70fdf273d94e20"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8d70fdf273d94e20",
+        "en": "I'm resting on the grass.",
+        "pt": "Estou descansando na grama.",
+        "speaker": "B",
+        "next": [
+          "r-1ba3bddd2cfb41b5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1ba3bddd2cfb41b5",
+        "en": "I'm looking for you!",
+        "pt": "Estou procurando você!",
+        "speaker": "A",
+        "next": [
+          "r-5bd76e2165ec4b83"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5bd76e2165ec4b83",
+        "en": "I'm near the big tree.",
+        "pt": "Estou perto da árvore grande.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u12-ongoing-exam",
+    "level": "A1",
+    "target": "a1-u12-ongoing",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-66bcd3341414437a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "The bird ___ singing now.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-43321ea5d92c41d4",
+          "value": "is",
+          "variants": [],
+          "why": "Bird é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b34585bf9f3f4a01",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz pipa em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-68936d4cf2134cf4",
+          "value": "kite",
+          "variants": [],
+          "why": "Kite é o objeto em fly a kite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a2565c0e81284e94",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ian is working. His sisters are playing. Quem trabalha?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5fd28c964e80403b",
+          "value": "Ian",
+          "variants": [],
+          "why": "Ian é o sujeito de is working."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-01633ae6eab6401c",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva o que você e outra pessoa estão fazendo agora.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b0f6d0b7d01f4cb5",
+          "value": "I'm reading. My friend is listening.",
+          "variants": [],
+          "why": "Confira se as duas ações têm be e ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a39cdd8a8ed747f9",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Eles estão rindo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-793309d8160a4f12",
+          "value": "They are laughing.",
+          "variants": [
+            "They're laughing."
+          ],
+          "why": "Are acompanha they."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f10dc5bf02a3432c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual idioma a pessoa está aprendendo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a1f0078184d14d23",
+          "value": "italiano",
+          "variants": [
+            "Italian"
+          ],
+          "why": "Italian completa learning."
+        },
+        "source": "I'm learning Italian this year."
+      },
+      {
+        "version": 1,
+        "id": "r-4821b4a17ce4435f",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Descreva uma pessoa e um grupo esperando um ônibus.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f6c137726ca2472d",
+          "value": "He is waiting for a bus. We are waiting too.",
+          "variants": [],
+          "why": "Diferencie is e are e use for antes de bus."
+        }
+      }
+    ]
+  }
+}

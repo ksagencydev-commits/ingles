@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-chair",
+  "title": "The Green Chair",
+  "level": "A1",
+  "version": 1,
+  "genre": "História",
+  "synopsis": "Um móvel passa por várias gerações.",
+  "en": "This chair is older than my mother. In an old photo, Grandma sits on it with Mom on her lap. Today Mom sits on it with my baby sister.",
+  "pt": "Esta cadeira é mais velha que minha mãe. Em uma foto antiga, vovó está sentada nela com mamãe no colo. Hoje mamãe se senta nela com minha irmãzinha.",
+  "minutes": 1,
+  "vocabulary": [
+    "chair=cadeira",
+    "lap=colo"
+  ],
+  "question": "Quem está no colo na foto antiga?",
+  "answer": {
+    "id": "a1-reading-chair-detail",
+    "version": 1,
+    "value": "A mãe do narrador, ainda pequena",
+    "why": "Na foto, Grandma segura Mom. Na cena atual, Mom segura a irmã menor.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como a cadeira liga duas épocas?",
+    "answer": {
+      "id": "a1-reading-chair-infer",
+      "version": 1,
+      "value": "As duas cenas repetem o gesto de segurar uma criança no mesmo móvel",
+      "why": "A cadeira permanece, mas a criança da foto antiga agora ocupa o lugar de quem acolhe o bebê.",
+      "variants": []
+    }
+  }
+}

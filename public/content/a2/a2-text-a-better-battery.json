@@ -1,0 +1,85 @@
+{
+  "id": "a2-text-a-better-battery",
+  "version": 1,
+  "level": "A2",
+  "name": "A Better Battery",
+  "theme": "Tecnologia",
+  "size": "Muito curto",
+  "counts": [
+    25,
+    25
+  ],
+  "title": "A Better Battery",
+  "genre": "Avaliação de produto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-better-battery-3970dd05",
+        "version": 1,
+        "en": "My old phone needed a charge every evening. This one lasts almost two days.",
+        "pt": "Meu celular antigo precisava de uma carga toda noite. Este dura quase dois dias.",
+        "alternatives": [
+          "Meu celular antigo precisava de uma carga toda noite. Este aqui dura quase dois dias."
+        ],
+        "english": [
+          "My old phone needed a charge every evening. This one lasts nearly two days."
+        ],
+        "synonyms": [
+          [
+            "lasts",
+            "dura"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one",
+          "two"
+        ],
+        "weight": 50,
+        "why": "One retoma phone sem repetir o substantivo."
+      },
+      {
+        "id": "a2-text-a-better-battery-a1d53e2a",
+        "version": 1,
+        "en": "The screen is smaller, though, and I miss the big letters.",
+        "pt": "A tela é menor, porém, e sinto falta das letras grandes.",
+        "alternatives": [
+          "A tela é menor, no entanto, e sinto falta das letras grandes."
+        ],
+        "english": [
+          "The screen is smaller, though, and I miss the large letters."
+        ],
+        "synonyms": [
+          [
+            "miss",
+            "sentir falta de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Though introduz uma ressalva sobre o tamanho da tela."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "lasts · dura",
+    "miss · sentir falta de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-better-battery-question",
+      "version": 1,
+      "prompt": "O que melhorou no aparelho?",
+      "value": "A duração da bateria.",
+      "variants": [],
+      "why": "O aparelho novo funciona por mais tempo."
+    }
+  ]
+}

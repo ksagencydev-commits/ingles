@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-noticia-simulada-transito",
+  "title": "Notícia simulada · Trânsito",
+  "level": "A1",
+  "version": 1,
+  "en": "A tree is on Lake Road. Cars cannot pass. Please use Hill Road today.",
+  "pt": "Há uma árvore na Estrada do Lago. Os carros não podem passar. Usem a Estrada da Colina hoje, por favor.",
+  "seconds": 10,
+  "difficulty": "Consolidação",
+  "question": "Qual é a rota alternativa em inglês?",
+  "answer": {
+    "id": "a1-listening-noticia-simulada-transito-answer",
+    "version": 1,
+    "value": "Hill Road.",
+    "variants": [],
+    "why": "Lake Road está bloqueada. Use introduz a alternativa."
+  }
+}

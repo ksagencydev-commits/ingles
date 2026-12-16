@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a1-u10-exam",
+  "level": "A1",
+  "target": "a1-u10",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-b78c3fbd1af74458",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Negue com don't. Enter the garden.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d2e02a9c88f04a94",
+        "value": "Don't enter the garden.",
+        "variants": [],
+        "why": "Don't antecede enter."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-2788021687ac4ebd",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual verbo inglês significa seguir alguém?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e09474cb912e41fd",
+        "value": "follow",
+        "variants": [],
+        "why": "Follow indica acompanhar o percurso."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-787ce3258e8548ee",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Walk past the shop and into the library. Em qual prédio você termina?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f90b38263180432e",
+        "value": "biblioteca",
+        "variants": [
+          "na biblioteca",
+          "library"
+        ],
+        "why": "Into marca a entrada final."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4149118953ed4f56",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Crie um aviso com uma proibição e uma alternativa para visitantes.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-0e2762d80c9a4076",
+        "value": "Do not open this gate. Use the main entrance.",
+        "variants": [],
+        "why": "A primeira frase deve impedir uma ação e a segunda oferecer outra."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c2f67dc15d214919",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza. Venha com eles.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-30e1847f082c4329",
+        "value": "Come with them.",
+        "variants": [],
+        "why": "Them vem depois da preposição."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9925bc8433754b55",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quantos quarteirões a pessoa deve caminhar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-90d0ca85046e46d5",
+        "value": "quatro",
+        "variants": [
+          "4",
+          "four"
+        ],
+        "why": "Four acompanha blocks."
+      },
+      "source": "Walk four blocks, then turn left at the school."
+    },
+    {
+      "version": 1,
+      "id": "r-645eed2bcf964027",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Peça a localização do banco e dê uma resposta usando um hotel de referência.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-bb3788c676c34d50",
+        "value": "Where is the bank? It is opposite the hotel.",
+        "variants": [],
+        "why": "Descreva o ponto de referência e a posição do banco."
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "a1-text-the-letter-in-the-wall",
+  "version": 1,
+  "level": "A1",
+  "name": "The Letter in the Wall",
+  "theme": "História",
+  "size": "Curto",
+  "counts": [
+    23,
+    21
+  ],
+  "title": "The Letter in the Wall",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 23,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-letter-in-the-wall-236b236e",
+        "version": 1,
+        "en": "We paint the kitchen and find a letter in the wall. The paper is yellow.",
+        "pt": "Pintamos a cozinha e encontramos uma carta na parede. O papel está amarelo.",
+        "alternatives": [
+          "Ao pintar a cozinha achamos uma carta na parede. O papel está amarelado."
+        ],
+        "english": [
+          "We paint the kitchen and discover a letter in the wall. The paper is yellow."
+        ],
+        "synonyms": [
+          [
+            "find",
+            "encontramos",
+            "achamos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "The paper retoma o papel da carta."
+      },
+      {
+        "id": "a1-text-the-letter-in-the-wall-f6ed73c9",
+        "version": 1,
+        "en": "Grandma wrote the letter when she was ten.",
+        "pt": "Vovó escreveu a carta quando tinha dez anos.",
+        "alternatives": [
+          "Minha avó escreveu a carta aos dez anos."
+        ],
+        "english": [
+          "Grandma wrote the letter at the age of ten."
+        ],
+        "synonyms": [
+          [
+            "wrote",
+            "escreveu"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "ten"
+        ],
+        "weight": 50,
+        "why": "Wrote é o passado de write. A idade usa was."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "find · encontramos · achamos",
+    "wrote · escreveu"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-letter-in-the-wall-question",
+      "version": 1,
+      "prompt": "Quando a avó escreveu a carta?",
+      "value": "Quando tinha dez anos.",
+      "variants": [],
+      "why": "When liga a escrita da carta à idade da avó."
+    }
+  ]
+}

@@ -9,3 +9,11 @@ Os campos de progresso usam os prefixos draft:, result:, at:, done: e seen: segu
 As avaliações distinguem auto (comparação local) de self (autoavaliação). As duas contribuem para o percentual interno. A prática registra a tentativa mais recente. O modo completo do auditor falha enquanto faltarem aulas.
 
 O arquivo translations.json lista os metadados para busca, incluindo contagens EN e PT. Cada a1-text-* contém parágrafos subdivididos em unidades bilíngues com alternativas PT em alternatives e EN em english. Os pesos somam 100. Negação, números e grupos de equivalência são anotações para a fase seguinte. O editor compara variantes completas e não atribui pontuação só por palavras-chave.
+
+## Índices e validação por nível
+
+Os bancos writing, reading, conversation, listening e speaking adotam um índice com id, level e title. Os dados ficam no subdiretório do nível. O índice vocabulary.json é derivado das aulas por npm run content. Mantém os termos de busca e as chaves da aula e da ficha. A definição e os exemplos são lidos quando o usuário abre o item. Uma revisão em outro contexto pode criar uma ficha da mesma grafia. A auditoria de nível também conta grafias distintas.
+
+A prova de nível usa o ID do nível seguido por -exam. Uma competência pode ocupar mais de uma questão. A soma por competência segue a matriz. O resultado combina questões fechadas com critérios assinalados pelo aluno para fala e escrita. O indicador de 80% serve somente para estudo.
+
+Use npm run audit -- a1 para conferir as metas da etapa A1. scripts/import-unit.py recebe número de unidade, arquivo autoral e nível. Aceita 10 a 15 exemplos com fichas. A ordem da matriz é conferida antes da gravação. scripts/add-words.py aceita número da primeira aula no nível, arquivo de termos adicionais e nível. Não altera os IDs publicados. scripts/import-texts.py recebe tamanho, arquivo autoral e nível. Os arquivos finais em public/content são a fonte de verdade após revisão.

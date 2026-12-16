@@ -120,6 +120,18 @@
       "id": "r-c3b67b1770584ce4",
       "en": "You don't eat out often.",
       "pt": "Você não come fora com frequência."
+    },
+    {
+      "id": "r-d607c9e1540a4839",
+      "version": 1,
+      "en": "I don't stay up late on school nights.",
+      "pt": "Não fico acordado até tarde nas noites antes de aula."
+    },
+    {
+      "id": "r-e8a6e6354ac244f8",
+      "version": 1,
+      "en": "Rosa doesn't go out on Mondays.",
+      "pt": "Rosa não sai às segundas."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Fazer refeições fora de casa.",
       "error": "Out vem depois de eat.",
       "tts": "eat out"
+    },
+    {
+      "id": "r-a21f678eae0a4346",
+      "version": 1,
+      "en": "stay up late",
+      "pt": "ficar acordado até tarde",
+      "ipa": "/steɪ ʌp leɪt/",
+      "pronunciation": "stêi âp lêit",
+      "pos": "expressão",
+      "collocation": "stay up late on Fridays",
+      "usage": "Ir dormir mais tarde que de costume.",
+      "definition": "Ir dormir mais tarde que de costume.",
+      "error": "Não confunda com wake up late, acordar tarde.",
+      "level": "A1",
+      "category": "Not on Weekdays",
+      "tts": "stay up late",
+      "example": "r-d607c9e1540a4839",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stay up late"
+      ]
+    },
+    {
+      "id": "r-0d60070717d94d4f",
+      "version": 1,
+      "en": "go out",
+      "pt": "sair",
+      "ipa": "/ɡoʊ aʊt/",
+      "pronunciation": "gôu áut",
+      "pos": "expressão",
+      "collocation": "go out with friends",
+      "usage": "Sair para passear ou encontrar alguém.",
+      "definition": "Sair para passear ou encontrar alguém.",
+      "error": "Depois de doesn't mantenha go.",
+      "level": "A1",
+      "category": "Not on Weekdays",
+      "tts": "go out",
+      "example": "r-e8a6e6354ac244f8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go out"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "comer fora",
       "category": "Not on Weekdays",
       "why": "Fazer refeições fora de casa."
+    },
+    {
+      "id": "r-b8840a3e81584e33",
+      "version": 1,
+      "lesson": "a1-u06-negative-habits",
+      "word": "r-a21f678eae0a4346",
+      "example": "r-d607c9e1540a4839",
+      "front": "stay up late",
+      "back": "ficar acordado até tarde",
+      "category": "Not on Weekdays",
+      "level": "A1",
+      "why": "Ir dormir mais tarde que de costume."
+    },
+    {
+      "id": "r-fbf6bd781b744978",
+      "version": 1,
+      "lesson": "a1-u06-negative-habits",
+      "word": "r-0d60070717d94d4f",
+      "example": "r-e8a6e6354ac244f8",
+      "front": "go out",
+      "back": "sair",
+      "category": "Not on Weekdays",
+      "level": "A1",
+      "why": "Sair para passear ou encontrar alguém."
     }
   ],
   "exercises": [

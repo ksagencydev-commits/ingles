@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-boots",
+  "title": "Muddy Boots",
+  "level": "A1",
+  "version": 1,
+  "genre": "Mistério",
+  "synopsis": "Há marcas no chão.",
+  "en": "I see mud on the floor. Dad's boots are clean. My boots are wet but clean, too. Then our dog comes in. He leaves four more marks.",
+  "pt": "Vejo lama no chão. As botas do papai estão limpas. As minhas também estão limpas, mas molhadas. Então nosso cachorro entra. Ele deixa mais quatro marcas.",
+  "minutes": 1,
+  "vocabulary": [
+    "mud=lama",
+    "boots=botas"
+  ],
+  "question": "Quantas novas marcas aparecem?",
+  "answer": {
+    "id": "a1-reading-boots-detail",
+    "version": 1,
+    "value": "Quatro, após a entrada do cão",
+    "why": "Four more marks indica quatro marcas adicionais, além das anteriores.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Qual é a origem provável da lama?",
+    "answer": {
+      "id": "a1-reading-boots-infer",
+      "version": 1,
+      "value": "As patas do cachorro",
+      "why": "As botas estão limpas.",
+      "variants": []
+    }
+  }
+}

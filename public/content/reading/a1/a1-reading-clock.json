@@ -5,8 +5,8 @@
   "version": 1,
   "genre": "Rotina",
   "synopsis": "Dois relógios discordam.",
-  "en": "My watch says eight. The kitchen clock says seven. I eat breakfast and wash my cup. The kitchen clock still says seven. I look for a battery.",
-  "pt": "Meu relógio de pulso marca oito. O relógio da cozinha marca sete. Tomo café da manhã e lavo minha xícara. O relógio da cozinha ainda marca sete. Procuro uma pilha.",
+  "en": "My watch says eight. The kitchen clock says seven. I eat breakfast and wash my cup. My watch now says eight fifteen. The kitchen clock still says seven. I look for a battery.",
+  "pt": "Meu relógio de pulso marca oito. O relógio da cozinha marca sete. Tomo café da manhã e lavo minha xícara. Meu relógio de pulso agora marca oito e quinze. O relógio da cozinha ainda marca sete. Procuro uma pilha.",
   "minutes": 1,
   "vocabulary": [
     "watch=relógio de pulso",
@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-clock-detail",
     "version": 1,
-    "value": "O de pulso, identificado por watch.",
-    "why": "O de pulso, identificado por watch.",
+    "value": "O de pulso, identificado por watch",
+    "why": "Watch é o relógio de pulso. Kitchen clock identifica o que marca sete.",
     "variants": []
   },
   "inference": {

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-moving-star",
+  "version": 1,
+  "level": "A2",
+  "name": "The Moving Star",
+  "theme": "Ciência",
+  "size": "Muito curto",
+  "counts": [
+    30,
+    27
+  ],
+  "title": "The Moving Star",
+  "genre": "Observação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 30,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-moving-star-f13fe652",
+        "version": 1,
+        "en": "We watched a bright point above the trees. At first we thought it was a star.",
+        "pt": "Observamos um ponto brilhante acima das árvores. No início pensamos que fosse uma estrela.",
+        "alternatives": [
+          "Observamos um ponto brilhante acima das árvores. A princípio pensamos que fosse uma estrela."
+        ],
+        "english": [
+          "We watched a bright point above the trees. Initially we thought it was a star."
+        ],
+        "synonyms": [
+          [
+            "thought",
+            "pensamos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Thought é o passado de think."
+      },
+      {
+        "id": "a2-text-the-moving-star-0a1e2996",
+        "version": 1,
+        "en": "A few minutes later it moved across the sky and disappeared behind a cloud.",
+        "pt": "Alguns minutos depois ele atravessou o céu e desapareceu atrás de uma nuvem.",
+        "alternatives": [
+          "Alguns minutos depois ele atravessou o céu e sumiu atrás de uma nuvem."
+        ],
+        "english": [
+          "A few minutes later it moved across the sky and vanished behind a cloud."
+        ],
+        "synonyms": [
+          [
+            "a few",
+            "alguns"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "A few acompanha o nome contável minutes."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "thought · pensamos",
+    "a few · alguns"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-moving-star-question",
+      "version": 1,
+      "prompt": "Como a observação mudou?",
+      "value": "Um ponto aparentemente fixo se moveu.",
+      "variants": [],
+      "why": "A mudança foi percebida após alguns minutos."
+    }
+  ]
+}

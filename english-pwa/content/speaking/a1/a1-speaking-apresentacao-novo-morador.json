@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-apresentacao-novo-morador",
+  "title": "Apresentação · Novo morador",
+  "level": "A1",
+  "version": 1,
+  "en": "Hi! I live in apartment six. Is there a shop near here?",
+  "pt": "Oi! Moro no apartamento seis. Há uma loja por aqui?",
+  "prompt": "Apresente-se a outro morador e peça uma informação no bairro.",
+  "seconds": 20,
+  "vocabulary": [
+    "apartment = apartamento",
+    "shop = loja"
+  ],
+  "criteria": [
+    "Informei um número fictício?",
+    "Fiz uma pergunta sobre o bairro?"
+  ]
+}

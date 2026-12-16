@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-my-first-sale",
+  "version": 1,
+  "level": "A1",
+  "name": "My First Sale",
+  "theme": "Negócios",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    9
+  ],
+  "title": "My First Sale",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-my-first-sale-opening",
+        "en": "I sell flowers on Saturdays.",
+        "pt": "Vendo flores aos sábados.",
+        "alternatives": [
+          "Eu vendo flores todo sábado."
+        ],
+        "english": [
+          "On Saturdays I sell flowers."
+        ],
+        "synonyms": [
+          [
+            "sell",
+            "vendo"
+          ]
+        ],
+        "required": [
+          "sell"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "On Saturdays indica um hábito."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-my-first-sale-ending",
+        "en": "My neighbor buys some roses.",
+        "pt": "Minha vizinha compra algumas rosas.",
+        "alternatives": [
+          "Meu vizinho compra algumas rosas."
+        ],
+        "english": [
+          "My neighbour buys some roses."
+        ],
+        "synonyms": [
+          [
+            "roses",
+            "rosas"
+          ]
+        ],
+        "required": [
+          "roses"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Neighbor e neighbour são grafias de variedades diferentes. O gênero não é explícito."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "sell · vendo",
+    "roses · rosas"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-my-first-sale-question",
+      "version": 1,
+      "prompt": "Quem compra as flores?",
+      "value": "Um vizinho ou uma vizinha.",
+      "variants": [],
+      "why": "Vendo flores aos sábados. Minha vizinha compra algumas rosas."
+    }
+  ]
+}

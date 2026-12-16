@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-printer",
+  "title": "Impressora compartilhada",
+  "level": "A2",
+  "context": "O relatório precisa ficar pronto antes da reunião.",
+  "objective": "Relate o problema e proponha uma saída.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-printer-start",
+      "speaker": "Colega",
+      "en": "Did you print the report for our meeting?",
+      "pt": "Você imprimiu o relatório para a nossa reunião?",
+      "next": [
+        "a2-conversation-printer-a",
+        "a2-conversation-printer-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-printer-a",
+      "speaker": "Você",
+      "en": "No, the printer stopped working. I'll email you a copy.",
+      "pt": "Não, a impressora parou de funcionar. Vou enviar uma cópia por e-mail.",
+      "next": [
+        "a2-conversation-printer-aend"
+      ],
+      "why": "Stopped working indica interrupção. Will apresenta a solução escolhida agora."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-printer-aend",
+      "speaker": "Colega",
+      "en": "Thanks. I'll open it on my laptop.",
+      "pt": "Obrigado. Vou abrir no notebook.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-printer-b",
+      "speaker": "Você",
+      "en": "Only the first page. Can I use your printer for the rest?",
+      "pt": "Só a primeira página. Posso usar sua impressora para o restante?",
+      "next": [
+        "a2-conversation-printer-bend"
+      ],
+      "why": "The rest retoma todas as páginas que ainda faltam."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-printer-bend",
+      "speaker": "Colega",
+      "en": "Sure. There is enough paper in it now.",
+      "pt": "Claro. Agora tem papel suficiente nela.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Colega",
+    "Você"
+  ],
+  "vocabulary": [
+    "report=relatório",
+    "print=imprimir"
+  ],
+  "expressions": [
+    "No, the printer stopped working. I'll email you a copy.=Não, a impressora parou de funcionar. Vou enviar uma cópia por e-mail.",
+    "Only the first page. Can I use your printer for the rest?=Só a primeira página. Posso usar sua impressora para o restante?"
+  ]
+}

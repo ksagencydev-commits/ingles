@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resposta-espontanea-convite",
+  "title": "Resposta espontânea · Convite",
+  "level": "A1",
+  "version": 1,
+  "en": "Saturday is good for me. What time can we meet?",
+  "pt": "Sábado está bom para mim. A que horas podemos nos encontrar?",
+  "prompt": "Aceite um convite para sábado e combine o horário.",
+  "seconds": 20,
+  "vocabulary": [
+    "Saturday = sábado",
+    "meet = encontrar-se"
+  ],
+  "criteria": [
+    "Confirmei o dia?",
+    "Pedi uma hora?"
+  ]
+}

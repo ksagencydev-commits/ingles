@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-beach",
+  "level": "A1",
+  "topic": "Cartão do litoral",
+  "objective": "Seu desafio é indicar onde está, relatar duas atividades e mandar lembranças.",
+  "words": 19,
+  "questions": [
+    "De qual cidade escreve?",
+    "O que gosta de fazer no litoral?",
+    "Quem vai receber suas lembranças?"
+  ],
+  "vocabulary": [
+    "beach · praia",
+    "shells · conchas"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Indicar onde está",
+    "Relatar duas atividades",
+    "Mandar lembranças"
+  ],
+  "starters": [
+    "Greetings from …",
+    "Every morning …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-beach-model",
+    "en": "Hello from Recife! We swim in the morning and collect shells on the beach. Love to everyone at home!",
+    "pt": "Olá de Recife! Nadamos de manhã e coletamos conchas na praia. Um abraço a todos em casa!",
+    "intro": "Hello from reúne saudação e cidade em três palavras.",
+    "development": "And combina um hábito da manhã com uma atividade de praia.",
+    "ending": "Everyone at home inclui todos os destinatários nas lembranças.",
+    "grammar": "In the morning indica o período da atividade habitual.",
+    "rewrite": "Descreva uma atividade da tarde."
+  }
+}

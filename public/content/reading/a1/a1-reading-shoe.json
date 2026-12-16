@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-shoe-detail",
     "version": 1,
-    "value": "Sobre uma caixa de laranjas na feira.",
-    "why": "Sobre uma caixa de laranjas na feira.",
+    "value": "Sobre uma caixa de laranjas na feira",
+    "why": "On a box of oranges indica o ponto exato na feira.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-shoe-infer",
       "version": 1,
-      "value": "Talvez para que a família o visse ao voltar.",
-      "why": "Talvez para que a família o visse ao voltar.",
+      "value": "Talvez para que a família o visse ao voltar",
+      "why": "A caixa deixa o sapato visível. A intenção de quem o colocou ali não é confirmada.",
       "variants": []
     }
   }

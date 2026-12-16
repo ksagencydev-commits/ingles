@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-descricao-na-estante",
+  "title": "Descrição · Na estante",
+  "level": "A1",
+  "version": 1,
+  "en": "There are three books on my shelf. The blue one is new.",
+  "pt": "Há três livros na minha prateleira. O azul é novo.",
+  "prompt": "Imagine uma prateleira. Conte os livros e destaque um deles.",
+  "seconds": 20,
+  "vocabulary": [
+    "shelf = prateleira",
+    "new = novo"
+  ],
+  "criteria": [
+    "Usei there are com plural?",
+    "Identifiquei um livro pela cor?"
+  ]
+}

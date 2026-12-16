@@ -45,7 +45,7 @@
       "next": [
         "a1-conversation-market-bend"
       ],
-      "why": "One evita repetir apple."
+      "why": "One evita repetir apple. That green one identifica a maçã verde que você escolheu."
     },
     {
       "id": "a1-conversation-market-bend",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "They retoma as maçãs.",
-    "One evita repetir apple."
+    "apples=maçãs",
+    "green=verde"
+  ],
+  "expressions": [
+    "How much are they?=Quanto custam?",
+    "Just one.=Só uma."
+  ],
+  "characters": [
+    "Jay",
+    "Você"
   ]
 }

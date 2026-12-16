@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-a-garden-upstairs",
+  "version": 1,
+  "level": "A2",
+  "name": "A Garden Upstairs",
+  "theme": "Meio ambiente",
+  "size": "Muito curto",
+  "counts": [
+    28,
+    25
+  ],
+  "title": "A Garden Upstairs",
+  "genre": "Perfil",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 28,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-garden-upstairs-837883b1",
+        "version": 1,
+        "en": "Our yard is too small for a garden, so we grow herbs on the roof.",
+        "pt": "Nosso quintal é pequeno demais para uma horta, então cultivamos ervas no telhado.",
+        "alternatives": [
+          "Nosso quintal é pequeno demais para uma horta, por isso cultivamos ervas no telhado."
+        ],
+        "english": [
+          "Our backyard is too small for a garden, so we grow herbs on the roof."
+        ],
+        "synonyms": [
+          [
+            "herbs",
+            "ervas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Too small for expressa espaço insuficiente."
+      },
+      {
+        "id": "a2-text-a-garden-upstairs-0d75715d",
+        "version": 1,
+        "en": "Each family takes care of a different plant. We share everything we pick.",
+        "pt": "Cada família cuida de uma planta diferente. Dividimos tudo o que colhemos.",
+        "alternatives": [
+          "Cada família cuida de uma planta diferente. Compartilhamos tudo o que colhemos."
+        ],
+        "english": [
+          "Each family looks after a different plant. We share everything we pick."
+        ],
+        "synonyms": [
+          [
+            "pick",
+            "colher"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Everything já indica o conjunto inteiro."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "herbs · ervas",
+    "pick · colher"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-garden-upstairs-question",
+      "version": 1,
+      "prompt": "Por que os moradores cultivam ervas no telhado?",
+      "value": "Não há espaço no quintal.",
+      "variants": [],
+      "why": "O quintal é pequeno demais."
+    }
+  ]
+}

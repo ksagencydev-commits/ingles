@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-park",
+  "title": "Domingo no parque",
+  "level": "A1",
+  "version": 1,
+  "context": "Um amigo convida você para jogar.",
+  "objective": "Aceite ou recuse com educação.",
+  "nodes": [
+    {
+      "id": "a1-conversation-park-start",
+      "version": 1,
+      "speaker": "Sam",
+      "en": "Do you want to play soccer?",
+      "pt": "Quer jogar futebol?",
+      "next": [
+        "a1-conversation-park-a",
+        "a1-conversation-park-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-park-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Sure! Can I bring my brother?",
+      "pt": "Claro! Posso trazer meu irmão?",
+      "next": [
+        "a1-conversation-park-aend"
+      ],
+      "why": "Can I pede permissão."
+    },
+    {
+      "id": "a1-conversation-park-aend",
+      "version": 1,
+      "speaker": "Sam",
+      "en": "Yes, we need one more player.",
+      "pt": "Sim, precisamos de mais um jogador.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-park-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Sorry, I'm busy today.",
+      "pt": "Desculpe, estou ocupado hoje.",
+      "next": [
+        "a1-conversation-park-bend"
+      ],
+      "why": "Sorry suaviza uma recusa."
+    },
+    {
+      "id": "a1-conversation-park-bend",
+      "version": 1,
+      "speaker": "Sam",
+      "en": "Let's play tomorrow, then.",
+      "pt": "Vamos jogar amanhã, então.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "soccer=futebol",
+    "player=jogador"
+  ],
+  "expressions": [
+    "one more player=mais um jogador",
+    "I'm busy today.=Estou ocupado hoje."
+  ],
+  "characters": [
+    "Sam",
+    "Você"
+  ]
+}

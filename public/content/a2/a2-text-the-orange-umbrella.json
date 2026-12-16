@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-orange-umbrella",
+  "version": 1,
+  "level": "A2",
+  "name": "The Orange Umbrella",
+  "theme": "Romance",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    26
+  ],
+  "title": "The Orange Umbrella",
+  "genre": "Cena",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-orange-umbrella-36608e0d",
+        "version": 1,
+        "en": "It was raining when a stranger offered to share his orange umbrella with me.",
+        "pt": "Estava chovendo quando um desconhecido se ofereceu para dividir comigo seu guarda-chuva laranja.",
+        "alternatives": [
+          "Estava chovendo quando um estranho se ofereceu para dividir comigo seu guarda-chuva laranja."
+        ],
+        "english": [
+          "Rain was falling when a stranger offered to share his orange umbrella with me."
+        ],
+        "synonyms": [
+          [
+            "share",
+            "dividir"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Offered to introduz uma ação voluntária."
+      },
+      {
+        "id": "a2-text-the-orange-umbrella-4b546211",
+        "version": 1,
+        "en": "We talked all the way home. Now we share a last name too.",
+        "pt": "Conversamos durante todo o caminho para casa. Agora também temos o mesmo sobrenome.",
+        "alternatives": [
+          "Conversamos o caminho inteiro para casa. Agora também temos o mesmo sobrenome."
+        ],
+        "english": [
+          "We talked all the way home. Now we share a surname too."
+        ],
+        "synonyms": [
+          [
+            "surname",
+            "sobrenome"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Too liga a segunda coisa que os dois compartilham à primeira."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "share · dividir",
+    "surname · sobrenome"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-orange-umbrella-question",
+      "version": 1,
+      "prompt": "Como os dois se conheceram?",
+      "value": "Um ofereceu abrigo da chuva ao outro.",
+      "variants": [],
+      "why": "O guarda-chuva compartilhado deu início à conversa."
+    }
+  ]
+}

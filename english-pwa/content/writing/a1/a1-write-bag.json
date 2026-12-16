@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-bag",
+  "level": "A1",
+  "topic": "Na mochila",
+  "objective": "Seu desafio é apresentar a mochila, dizer o que leva e o que falta e pedir emprestado.",
+  "words": 16,
+  "questions": [
+    "Quais objetos colocou na mochila?",
+    "O que faltou para a aula?",
+    "A quem você pode pedir emprestado?"
+  ],
+  "vocabulary": [
+    "bag · mochila",
+    "ruler · régua"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Apresentar a mochila",
+    "Dizer o que leva e o que falta",
+    "Pedir emprestado"
+  ],
+  "starters": [
+    "In my bag …",
+    "Can I borrow …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-bag-model",
+    "en": "My school bag is full. I have three books but no ruler. Can I borrow yours?",
+    "pt": "Minha mochila está cheia. Tenho três livros, mas nenhuma régua. Posso pegar a sua emprestada?",
+    "intro": "Full sugere que a mochila já contém muitas coisas.",
+    "development": "But realça a surpresa de ainda faltar um material.",
+    "ending": "Borrow indica uso temporário e yours evita repetir ruler.",
+    "grammar": "Yours evita repetir your ruler.",
+    "rewrite": "Peça outro material e ajuste o substantivo."
+  }
+}

@@ -124,6 +124,18 @@
       "id": "r-bcb368ee2906465b",
       "en": "Are they here?",
       "pt": "Eles estão aqui?"
+    },
+    {
+      "id": "r-d4d035ea503c41d6",
+      "version": 1,
+      "en": "Both sisters live here.",
+      "pt": "As duas irmãs moram aqui."
+    },
+    {
+      "id": "r-7127ed76890d4081",
+      "version": 1,
+      "en": "Everyone is in class.",
+      "pt": "Todos estão na aula."
     }
   ],
   "words": [
@@ -354,6 +366,50 @@
       "error": "Não use in antes de here.",
       "tts": "here",
       "pronunciation": "hír"
+    },
+    {
+      "id": "r-cd6d4e9cb3614715",
+      "version": 1,
+      "en": "both",
+      "pt": "ambos",
+      "ipa": "/boʊθ/",
+      "pronunciation": "bôuth",
+      "pos": "determinante",
+      "collocation": "both sisters",
+      "usage": "Refere-se a duas pessoas ou coisas juntas.",
+      "definition": "Refere-se a duas pessoas ou coisas juntas.",
+      "error": "Para mais de dois use all.",
+      "level": "A1",
+      "category": "Who Does It?",
+      "tts": "both",
+      "example": "r-d4d035ea503c41d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "both"
+      ]
+    },
+    {
+      "id": "r-276f203c8af043be",
+      "version": 1,
+      "en": "everyone",
+      "pt": "todos",
+      "ipa": "/ˈɛvriwʌn/",
+      "pronunciation": "é-vri-uân",
+      "pos": "pronome",
+      "collocation": "everyone is ready",
+      "usage": "Inclui todas as pessoas do grupo.",
+      "definition": "Inclui todas as pessoas do grupo.",
+      "error": "Use is com everyone.",
+      "level": "A1",
+      "category": "Who Does It?",
+      "tts": "everyone",
+      "example": "r-7127ed76890d4081",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "everyone"
+      ]
     }
   ],
   "cards": [
@@ -476,6 +532,30 @@
       "back": "aqui",
       "category": "Who Does It?",
       "why": "Aponta para o lugar de quem fala."
+    },
+    {
+      "id": "r-6fde2186fcf14fed",
+      "version": 1,
+      "lesson": "a1-u02-subjects",
+      "word": "r-cd6d4e9cb3614715",
+      "example": "r-d4d035ea503c41d6",
+      "front": "both",
+      "back": "ambos",
+      "category": "Who Does It?",
+      "level": "A1",
+      "why": "Refere-se a duas pessoas ou coisas juntas."
+    },
+    {
+      "id": "r-8bcc224dd2d8448f",
+      "version": 1,
+      "lesson": "a1-u02-subjects",
+      "word": "r-276f203c8af043be",
+      "example": "r-7127ed76890d4081",
+      "front": "everyone",
+      "back": "todos",
+      "category": "Who Does It?",
+      "level": "A1",
+      "why": "Inclui todas as pessoas do grupo."
     }
   ],
   "exercises": [

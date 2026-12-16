@@ -1,8 +1,10 @@
-import Dictionary from "./content/Dictionary"
-import Oral from "./content/Oral"
-import Reading from "./content/Reading"
-import Conversation from "./content/Conversation"
-import Writing from "./content/Writing"
+import Pronunciation from "./content/Pronunciation";
+import Workshops from "./content/Workshops";
+import Dictionary from "./content/Dictionary";
+import Oral from "./content/Oral";
+import Reading from "./content/Reading";
+import Conversation from "./content/Conversation";
+import Writing from "./content/Writing";
 import Translate, { type TextInfo } from "./content/Translate";
 let translations: TextInfo[];
 import { Index, Study } from "./content/Study";
@@ -12,6 +14,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import { HashRouter, useLocation, useNavigate } from "react-router-dom";
 import {
+  Volume2,
   House,
   Map,
   Languages,
@@ -63,10 +66,12 @@ const labs = [
   ["redacao", "Redação", PenLine, "Escrita", "#ed5192"],
   ["conversa", "Conversação", MessagesSquare, "Diálogos", "#8b48ee"],
   ["listening", "Listening", Headphones, "Escuta", "#089ebd"],
-  ["gramatica", "Gramática", BookOpen, "Presente simples", "#ea8528"],
+  ["oficinas/grammar", "Gramática", BookOpen, "Revisão por tema", "#ea8528"],
   ["palavras", "Vocabulário", Layers, "Flashcards", "#13a673"],
-  ["speaking", "Speaking", Mic, "Pronúncia", "#dd5683"],
+  ["pronuncia", "Pronúncia", Volume2, "Sons e ritmo", "#4b76eb"],
+  ["speaking", "Speaking", Mic, "Fala", "#dd5683"],
   ["biblioteca", "Biblioteca", Library, "Leitura", "#6862e8"],
+  ["oficinas", "Oficinas", GraduationCap, "Inglês em contexto", "#7c3aed"],
   ["revisao", "Revisão", RotateCcw, "Exercícios", "#428fe3"],
 ] as const;
 const profile = [
@@ -238,14 +243,16 @@ function App({ initial }: { initial: State }) {
   const available = matrix.flatMap((l) =>
     l.units.flatMap((u, j) =>
       u.lessons.map((id, i) => ({
-        id,
+        id,level:l.level,
         title: u.topics[i],
         label: l.level + " · Unidade " + (j + 1) + " · Aula " + (i + 1),
       })),
     ),
   );
+  const preferred=available.filter(a=>a.level===(s.course||'A1'))
   const current =
-    available.find((a) => a.id === s.current && !s["done:" + a.id]) ||
+    preferred.find((a) => a.id === s.current && !s["done:" + a.id]) ||
+    preferred.find((a) => !s["done:" + a.id]) ||
     available.find((a) => !s["done:" + a.id]) ||
     available[0];
   const completed = available.filter((a) => s["done:" + a.id]).length;
@@ -305,6 +312,7 @@ function App({ initial }: { initial: State }) {
       </div>
     </div>
   );
+  const reviewedToday=Math.min(5,Object.keys(s).filter(k=>k.startsWith(day+"visit:")&&s[k]).length+d.words.filter((_,i)=>s[day+'word'+i]).length)
   function home() {
     return (
       <>
@@ -360,8 +368,7 @@ function App({ initial }: { initial: State }) {
                         s[day + k]
                           ? 1
                           : i === 1
-                            ? d.words.filter((_, n) => s[day + "word" + n])
-                                .length / 5
+                            ? reviewedToday / 5
                             : i === 0 && !s.finished
                               ? progress / 3
                               : 0
@@ -373,7 +380,7 @@ function App({ initial }: { initial: State }) {
                   ) : (
                     <small>
                       {i === 1
-                        ? d.words.filter((_, n) => s[day + "word" + n]).length +
+                        ? reviewedToday +
                           "/5"
                         : "0/1"}
                     </small>
@@ -714,6 +721,10 @@ function App({ initial }: { initial: State }) {
             )}
           </>
         );
+      case "pronuncia":
+        return <Pronunciation />;
+      case "oficinas":
+        return <Workshops category={id} s={s} update={update} />;
       case "pratica":
         return (
           <>
@@ -721,8 +732,14 @@ function App({ initial }: { initial: State }) {
             {cards(true)}
           </>
         );
-      case "redacao":return <><Writing s={s} update={update}/>{action("Extra · My morning","extra-redacao")}</>
- case "extra-redacao":
+      case "redacao":
+        return (
+          <>
+            <Writing s={s} update={update} />
+            {action("Extra · My morning", "extra-redacao")}
+          </>
+        );
+      case "extra-redacao":
         return (
           <>
             <h1>My morning</h1>
@@ -747,8 +764,15 @@ function App({ initial }: { initial: State }) {
             )}
           </>
         );
-      case "conversa":return <><h1>Conversação</h1><Conversation s={s} update={update}/>{action("Extra · Good morning","extra-conversa")}</>
- case "extra-conversa":
+      case "conversa":
+        return (
+          <>
+            <h1>Conversação</h1>
+            <Conversation s={s} update={update} />
+            {action("Extra · Good morning", "extra-conversa")}
+          </>
+        );
+      case "extra-conversa":
         return (
           <>
             <Lex pose="wave" />
@@ -767,9 +791,21 @@ function App({ initial }: { initial: State }) {
           </>
         );
       case "listening":
-      case "speaking":return <><Lex pose="listen"/><Oral key={page} speaking={page==='speaking'} s={s} update={update}/>{action("Exemplo extra","extra-"+page)}</>
-case "extra-listening":
-case "extra-speaking":
+      case "speaking":
+        return (
+          <>
+            <Lex pose="listen" />
+            <Oral
+              key={page}
+              speaking={page === "speaking"}
+              s={s}
+              update={update}
+            />
+            {action("Exemplo extra", "extra-" + page)}
+          </>
+        );
+      case "extra-listening":
+      case "extra-speaking":
         return (
           <>
             <Lex pose="listen" />
@@ -780,8 +816,15 @@ case "extra-speaking":
             />
           </>
         );
-      case "biblioteca":return <><h1>Biblioteca</h1><Reading s={s} update={update}/>{action("Extra · Textos da primeira versão","extra-biblioteca")}</>
- case "extra-biblioteca":
+      case "biblioteca":
+        return (
+          <>
+            <h1>Biblioteca</h1>
+            <Reading s={s} update={update} />
+            {action("Extra · Textos da primeira versão", "extra-biblioteca")}
+          </>
+        );
+      case "extra-biblioteca":
         return (
           <>
             <h1>Biblioteca</h1>
@@ -798,12 +841,15 @@ case "extra-speaking":
             ))}
           </>
         );
-      case "dicionario":return <Dictionary s={s} update={update}/>
-case "palavras": {
+      case "dicionario":
+        return <Dictionary s={s} update={update} />;
+      case "palavras": {
         const n = d.words.findIndex((_, i) => !s[day + "word" + i]);
         return (
           <>
-            <h1>Flashcards</h1>{action("Abrir dicionário","dicionario")}
+            <h1>Flashcards</h1>
+            {action("Abrir dicionário", "dicionario")}
+            {action("Expressões em contexto", "oficinas/vocabulary")}
             {n < 0 ? (
               <>
                 <p>Você revisou as cinco palavras!</p>
@@ -831,7 +877,7 @@ case "palavras": {
                   onClick={() => {
                     update({
                       [day + "word" + n]: "1",
-                      ...mark(n === 4 ? "words" : "card"),
+                      ...mark(n === 4 || reviewedToday>=4 ? "words" : "card"),
                     });
                     check(false);
                   }}
@@ -866,7 +912,7 @@ case "palavras": {
             <Lex pose="wave" />
             <h1>{s.name || "Ketlyn"}</h1>
             <p>
-              A1 · {(completed + Number(!!s.finished)) * 30} XP ·{" "}
+              {current.level} · {(completed + Number(!!s.finished)) * 30} XP ·{" "}
               {(completed + Number(!!s.finished)) * 5} gemas
             </p>
             {profile.map(([p, t, I]) => (
@@ -897,8 +943,7 @@ case "palavras": {
             <b>Qual é seu nível?</b>
             {choices("course", levels)}
             <small>
-              As primeiras aulas estão no nível A1. O nivelamento virá com o
-              curso completo.
+              Escolha um nível para explorar a trilha. Os módulos ainda em produção estão identificados no curso.
             </small>
             {action("Começar", "")}
           </>

@@ -1,0 +1,134 @@
+{
+  "id": "a1-text-a-home-for-old-jars",
+  "version": 1,
+  "level": "A1",
+  "name": "A Home for Old Jars",
+  "theme": "Meio ambiente",
+  "size": "Longo",
+  "counts": [
+    108,
+    91
+  ],
+  "title": "A Home for Old Jars",
+  "genre": "Instruções",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 108,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-home-for-old-jars-7369ef68",
+        "version": 1,
+        "en": "Do you have old glass jars in your kitchen? We have a lot of them at home. My family buys jam in glass jars, and we use the jars again.",
+        "pt": "Você tem potes de vidro velhos na cozinha? Temos muitos em casa. Minha família compra geleia em potes de vidro, e nós reutilizamos os potes.",
+        "alternatives": [
+          "Você tem potes de vidro antigos na cozinha? Temos muitos em casa. Minha família compra geleia em potes de vidro, e nós reutilizamos os potes."
+        ],
+        "english": [
+          "Do you have old glass jars in your kitchen? We have a lot of them at home. My family buys jam in glass jars, and we reuse the jars."
+        ],
+        "synonyms": [
+          [
+            "glass jars",
+            "potes de vidro"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Glass especifica o material e fica no singular antes de jars."
+      },
+      {
+        "id": "a1-text-a-home-for-old-jars-0b0c6334",
+        "version": 1,
+        "en": "First we wash the empty jars. Then we put them on a clean towel. We wait until they are dry.",
+        "pt": "Primeiro lavamos os potes vazios. Depois os colocamos sobre uma toalha limpa. Esperamos até que estejam secos.",
+        "alternatives": [
+          "Primeiro lavamos os potes vazios. Em seguida os colocamos sobre uma toalha limpa. Esperamos até que estejam secos."
+        ],
+        "english": [
+          "First we wash the empty jars. Next we put them on a clean towel. We wait until they are dry."
+        ],
+        "synonyms": [
+          [
+            "dry",
+            "secos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "Them e they retomam os potes em posições diferentes."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-home-for-old-jars-55753b83",
+        "version": 1,
+        "en": "In the kitchen we keep rice in a big jar. There is a little jar of salt next to it. We write the names on paper and put the paper on the jars.",
+        "pt": "Na cozinha guardamos arroz num pote grande. Há um potinho de sal ao lado dele. Escrevemos os nomes em papel e colocamos o papel nos potes.",
+        "alternatives": [
+          "Na cozinha guardamos arroz num pote grande. Há um pote pequeno de sal ao lado dele. Escrevemos os nomes em papel e colocamos o papel nos potes."
+        ],
+        "english": [
+          "In the kitchen we keep rice in a large jar. There is a little jar of salt next to it. We write the names on paper and put the paper on the jars."
+        ],
+        "synonyms": [
+          [
+            "next to",
+            "ao lado de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 25,
+        "why": "It retoma o pote grande onde fica o arroz."
+      },
+      {
+        "id": "a1-text-a-home-for-old-jars-dde222d8",
+        "version": 1,
+        "en": "In my room one jar is full of pencils. Another jar has buttons of many colors. I can find a blue button in a second!",
+        "pt": "No meu quarto um pote está cheio de lápis. Outro pote tem botões de muitas cores. Consigo encontrar um botão azul num segundo!",
+        "alternatives": [
+          "No meu quarto um pote está cheio de lápis. Outro pote tem botões de muitas cores. Posso encontrar um botão azul num segundo!"
+        ],
+        "english": [
+          "In my room one jar is full of pencils. Another jar has buttons of many colours. I can find a blue button in a second!"
+        ],
+        "synonyms": [
+          [
+            "full of",
+            "cheio de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 25,
+        "why": "Another apresenta um segundo pote sem repetir o primeiro."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "glass jars · potes de vidro",
+    "dry · secos",
+    "next to · ao lado de",
+    "full of · cheio de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-home-for-old-jars-question",
+      "version": 1,
+      "prompt": "Que função os potes têm no quarto?",
+      "value": "Guardar lápis e botões.",
+      "variants": [],
+      "why": "O último trecho apresenta um pote para cada tipo de objeto."
+    }
+  ]
+}

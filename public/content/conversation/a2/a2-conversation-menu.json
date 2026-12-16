@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-menu",
+  "title": "Mudança no pedido",
+  "level": "A2",
+  "context": "O restaurante ficou sem o prato escolhido.",
+  "objective": "Peça uma sugestão ou faça uma substituição.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-menu-start",
+      "speaker": "Garçom",
+      "en": "We've run out of chicken. Would you like something else?",
+      "pt": "O frango acabou. Gostaria de outra coisa?",
+      "next": [
+        "a2-conversation-menu-a",
+        "a2-conversation-menu-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-menu-a",
+      "speaker": "Você",
+      "en": "What would you recommend for lunch?",
+      "pt": "O que você recomendaria para o almoço?",
+      "next": [
+        "a2-conversation-menu-aend"
+      ],
+      "why": "Would you recommend pede uma sugestão ao atendente."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-menu-aend",
+      "speaker": "Garçom",
+      "en": "The fish comes with rice and a fresh salad.",
+      "pt": "O peixe vem com arroz e uma salada fresca.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-menu-b",
+      "speaker": "Você",
+      "en": "I'll have the vegetable pie instead, please.",
+      "pt": "Vou querer a torta de legumes então, por favor.",
+      "next": [
+        "a2-conversation-menu-bend"
+      ],
+      "why": "I'll have é uma forma de escolher um prato no momento do pedido."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-menu-bend",
+      "speaker": "Garçom",
+      "en": "Good choice. Would you like some salad with it?",
+      "pt": "Boa escolha. Quer um pouco de salada para acompanhar?",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Garçom",
+    "Você"
+  ],
+  "vocabulary": [
+    "run out of=ficar sem",
+    "instead=em vez disso"
+  ],
+  "expressions": [
+    "What would you recommend for lunch?=O que você recomendaria para o almoço?",
+    "I'll have the vegetable pie instead, please.=Vou querer a torta de legumes então, por favor."
+  ]
+}

@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-color-detail",
     "version": 1,
-    "value": "A página vazia na parte inferior.",
-    "why": "A página vazia na parte inferior.",
+    "value": "A página vazia na parte inferior",
+    "why": "To start again apresenta a instrução para reiniciar o desenho.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-color-infer",
       "version": 1,
-      "value": "As instruções pedem que a pessoa mova o dedo sobre a tela.",
-      "why": "As instruções pedem que a pessoa mova o dedo sobre a tela.",
+      "value": "As instruções pedem que a pessoa mova o dedo sobre a tela",
+      "why": "Tap e move your finger descrevem ações feitas diretamente sobre a tela.",
       "variants": []
     }
   }

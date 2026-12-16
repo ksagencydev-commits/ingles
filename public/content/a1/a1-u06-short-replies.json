@@ -120,6 +120,18 @@
       "id": "r-b5020ea4067c4755",
       "en": "Does that sound good? Yes, it does.",
       "pt": "Parece bom? Sim."
+    },
+    {
+      "id": "r-5034f9e40e2940fe",
+      "version": 1,
+      "en": "Do you keep in touch? Yes, we do.",
+      "pt": "Vocês mantêm contato? Sim."
+    },
+    {
+      "id": "r-3515ca03ccfa495a",
+      "version": 1,
+      "en": "Do you mind the noise? No, I don't.",
+      "pt": "O barulho incomoda você? Não."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Produzir uma impressão ao ouvir.",
       "error": "Não acrescente is antes de sound.",
       "tts": "sound"
+    },
+    {
+      "id": "r-b40b050e81854923",
+      "version": 1,
+      "en": "keep in touch",
+      "pt": "manter contato",
+      "ipa": "/kip ɪn tʌtʃ/",
+      "pronunciation": "kíp in tâtch",
+      "pos": "expressão",
+      "collocation": "keep in touch with friends",
+      "usage": "Continuar a se comunicar mesmo à distância.",
+      "definition": "Continuar a se comunicar mesmo à distância.",
+      "error": "Use with antes da pessoa.",
+      "level": "A1",
+      "category": "Yes, We Do!",
+      "tts": "keep in touch",
+      "example": "r-5034f9e40e2940fe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "keep in touch"
+      ]
+    },
+    {
+      "id": "r-20c2daf816ad4fd0",
+      "version": 1,
+      "en": "mind",
+      "pt": "importar-se",
+      "ipa": "/maɪnd/",
+      "pronunciation": "máind",
+      "pos": "verbo",
+      "collocation": "mind the noise",
+      "usage": "Sentir incômodo com algo.",
+      "definition": "Sentir incômodo com algo.",
+      "error": "No, I don't significa que não há incômodo.",
+      "level": "A1",
+      "category": "Yes, We Do!",
+      "tts": "mind",
+      "example": "r-3515ca03ccfa495a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mind"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "soar",
       "category": "Yes, We Do!",
       "why": "Produzir uma impressão ao ouvir."
+    },
+    {
+      "id": "r-63c73c89339246f9",
+      "version": 1,
+      "lesson": "a1-u06-short-replies",
+      "word": "r-b40b050e81854923",
+      "example": "r-5034f9e40e2940fe",
+      "front": "keep in touch",
+      "back": "manter contato",
+      "category": "Yes, We Do!",
+      "level": "A1",
+      "why": "Continuar a se comunicar mesmo à distância."
+    },
+    {
+      "id": "r-d65c52bcd85a4817",
+      "version": 1,
+      "lesson": "a1-u06-short-replies",
+      "word": "r-20c2daf816ad4fd0",
+      "example": "r-3515ca03ccfa495a",
+      "front": "mind",
+      "back": "importar-se",
+      "category": "Yes, We Do!",
+      "level": "A1",
+      "why": "Sentir incômodo com algo."
     }
   ],
   "exercises": [

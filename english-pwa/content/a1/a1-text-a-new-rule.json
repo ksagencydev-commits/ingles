@@ -1,0 +1,112 @@
+{
+  "id": "a1-text-a-new-rule",
+  "version": 1,
+  "level": "A1",
+  "name": "A New Rule",
+  "theme": "Escola",
+  "size": "Médio",
+  "counts": [
+    49,
+    49
+  ],
+  "title": "A New Rule",
+  "genre": "Opinião",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 49,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-new-rule-53b2af00",
+        "version": 1,
+        "en": "Our lunch break is short. We have time to eat, but we have only five minutes to play.",
+        "pt": "Nosso intervalo de almoço é curto. Temos tempo para comer, mas temos apenas cinco minutos para brincar.",
+        "alternatives": [
+          "Nosso intervalo de almoço é curto. Temos tempo para comer, mas temos só cinco minutos para brincar."
+        ],
+        "english": [
+          "Our lunch break is short. We have time to eat, but we have just five minutes to play."
+        ],
+        "synonyms": [
+          [
+            "break",
+            "intervalo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "five"
+        ],
+        "weight": 33,
+        "why": "But introduz a limitação."
+      },
+      {
+        "id": "a1-text-a-new-rule-70b2bf90",
+        "version": 1,
+        "en": "A game of ball takes longer than that. The bell rings before everyone gets a turn.",
+        "pt": "Um jogo de bola demora mais que isso. O sinal toca antes de todos terem sua vez.",
+        "alternatives": [
+          "Um jogo de bola leva mais que isso. O sinal toca antes de todos terem sua vez."
+        ],
+        "english": [
+          "A game of ball takes longer than that. The bell rings before everybody gets a turn."
+        ],
+        "synonyms": [
+          [
+            "bell",
+            "sinal"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Longer than compara a duração com os cinco minutos."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-new-rule-4ea19de0",
+        "version": 1,
+        "en": "I want ten more minutes after lunch. We can start the day a little earlier.",
+        "pt": "Quero mais dez minutos depois do almoço. Podemos começar o dia um pouco mais cedo.",
+        "alternatives": [
+          "Eu quero mais dez minutos depois do almoço. Podemos começar o dia um pouco mais cedo."
+        ],
+        "english": [
+          "I want ten more minutes after lunch. We can start the day a bit earlier."
+        ],
+        "synonyms": [
+          [
+            "earlier",
+            "mais cedo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "ten"
+        ],
+        "weight": 34,
+        "why": "More vem depois da quantidade em ten more minutes."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "break · intervalo",
+    "bell · sinal",
+    "earlier · mais cedo"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-new-rule-question",
+      "version": 1,
+      "prompt": "Que mudança o aluno propõe?",
+      "value": "Um intervalo maior.",
+      "variants": [],
+      "why": "O intervalo atual termina antes da brincadeira."
+    }
+  ]
+}

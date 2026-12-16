@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-borrowed-boots",
+  "version": 1,
+  "level": "A2",
+  "name": "Borrowed Boots",
+  "theme": "Aventura",
+  "size": "Muito curto",
+  "counts": [
+    28,
+    26
+  ],
+  "title": "Borrowed Boots",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 28,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-borrowed-boots-e2d4c6c5",
+        "version": 1,
+        "en": "I forgot my boots at the hotel, so our guide lent me her spare pair.",
+        "pt": "Esqueci minhas botas no hotel, então nossa guia me emprestou o par extra dela.",
+        "alternatives": [
+          "Esqueci minhas botas no hotel, por isso nossa guia me emprestou o par extra dela."
+        ],
+        "english": [
+          "I forgot my boots at the hotel, so our guide lent me her extra pair."
+        ],
+        "synonyms": [
+          [
+            "lent",
+            "emprestou"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Lent é o passado de lend e descreve quem empresta."
+      },
+      {
+        "id": "a2-text-borrowed-boots-7d7d6d9f",
+        "version": 1,
+        "en": "They were a little big, but I finished the walk without any problems.",
+        "pt": "Elas eram um pouco grandes, mas terminei a caminhada sem nenhum problema.",
+        "alternatives": [
+          "Elas eram um pouco grandes, mas concluí a caminhada sem nenhum problema."
+        ],
+        "english": [
+          "They were a bit big, but I finished the walk without any problems."
+        ],
+        "synonyms": [
+          [
+            "without",
+            "sem"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "They retoma as botas, por isso o verbo é were."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "lent · emprestou",
+    "without · sem"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-borrowed-boots-question",
+      "version": 1,
+      "prompt": "Quem emprestou as botas?",
+      "value": "A guia do grupo.",
+      "variants": [],
+      "why": "A guia tinha um par extra."
+    }
+  ]
+}

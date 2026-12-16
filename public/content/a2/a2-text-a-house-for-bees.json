@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-a-house-for-bees",
+  "version": 1,
+  "level": "A2",
+  "name": "A House for Bees",
+  "theme": "Meio ambiente",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "A House for Bees",
+  "genre": "Notícia simulada",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-house-for-bees-d2fb594b",
+        "version": 1,
+        "en": "Last spring our class planted flowers beside the school vegetable garden. We wanted more bees to visit.",
+        "pt": "Na primavera passada nossa turma plantou flores ao lado da horta da escola. Queríamos atrair mais abelhas.",
+        "alternatives": [
+          "Na primavera passada nossa turma plantou flores ao lado da horta escolar. Queríamos atrair mais abelhas."
+        ],
+        "english": [
+          "Last spring our class planted flowers next to the school vegetable garden. We wanted more bees to visit."
+        ],
+        "synonyms": [
+          [
+            "bees",
+            "abelhas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Wanted expressa a intenção do grupo no passado."
+      },
+      {
+        "id": "a2-text-a-house-for-bees-8d9f5c6c",
+        "version": 1,
+        "en": "This morning we counted twelve bees on a single plant.",
+        "pt": "Hoje de manhã contamos doze abelhas em uma única planta.",
+        "alternatives": [
+          "Nesta manhã contamos doze abelhas em uma única planta."
+        ],
+        "english": [
+          "This morning we counted twelve bees on just one plant."
+        ],
+        "synonyms": [
+          [
+            "single",
+            "única"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "twelve"
+        ],
+        "weight": 50,
+        "why": "Single enfatiza que a contagem ocorreu em uma só planta."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bees · abelhas",
+    "single · única"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-house-for-bees-question",
+      "version": 1,
+      "prompt": "Onde ficaram as flores?",
+      "value": "Ao lado da horta da escola.",
+      "variants": [],
+      "why": "A turma plantou flores para atrair abelhas."
+    }
+  ]
+}

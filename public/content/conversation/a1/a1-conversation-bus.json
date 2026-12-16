@@ -11,7 +11,7 @@
       "version": 1,
       "speaker": "Dan",
       "en": "Are you going downtown?",
-      "pt": "Vai ao centro?",
+      "pt": "Você vai para o centro?",
       "next": [
         "a1-conversation-bus-a",
         "a1-conversation-bus-b"
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Does inicia uma pergunta sobre o trajeto.",
-    "How much pergunta o preço."
+    "downtown=para o centro",
+    "ticket=passagem"
+  ],
+  "expressions": [
+    "right outside=bem em frente",
+    "How much is a ticket?=Quanto custa uma passagem?"
+  ],
+  "characters": [
+    "Dan",
+    "Você"
   ]
 }

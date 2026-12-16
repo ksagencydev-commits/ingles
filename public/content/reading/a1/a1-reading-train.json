@@ -16,17 +16,17 @@
   "answer": {
     "id": "a1-reading-train-detail",
     "version": 1,
-    "value": "A mulher começa o desenho com um gato.",
-    "why": "A mulher começa o desenho com um gato.",
+    "value": "A mulher começa o desenho com um gato",
+    "why": "She retoma a mulher. O narrador acrescenta o rato em seguida.",
     "variants": []
   },
   "inference": {
-    "question": "Como criam uma história sem conversar?",
+    "question": "Por que o narrador desenha um rato em vez de começar outra figura sem relação com o gato?",
     "answer": {
       "id": "a1-reading-train-infer",
       "version": 1,
-      "value": "Cada pessoa acrescenta desenhos à sequência, usando imagens em lugar de palavras.",
-      "why": "Cada pessoa acrescenta desenhos à sequência, usando imagens em lugar de palavras.",
+      "value": "Para dar continuidade ao desenho da mulher",
+      "why": "Gato e rato formam uma dupla que permite imaginar uma perseguição. A sequência de imagens substitui a conversa.",
       "variants": []
     }
   }

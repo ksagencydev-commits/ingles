@@ -1,0 +1,1138 @@
+{
+  "version": 1,
+  "id": "a1-u13-shopping",
+  "level": "A1",
+  "unit": "a1-u13",
+  "title": "Can I Try It On?",
+  "pt": "Expressões utilizadas em compras",
+  "objectives": [
+    "Pedir ajuda em uma loja",
+    "Experimentar, escolher ou trocar uma peça"
+  ],
+  "requires": [
+    "a1-u13-fit"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-12f1a6b7f2ed4fa0",
+      "title": "Para que serve",
+      "body": "Ao entrar em uma loja, o atendente pode dizer Can I help you? Se quiser olhar sem ajuda, diga I'm just looking, thanks. Para explicar o que procura, use I'm looking for a jacket. A pequena palavra for distingue a procura por um item da ação de olhar uma vitrine."
+    },
+    {
+      "version": 1,
+      "id": "r-bee0c007f8ea49b9",
+      "title": "Como usar",
+      "body": "Para perguntar sobre opções, diga Do you have this in blue? ou Do you have this in a larger size? Se quiser experimentar, use Can I try this on? Com um nome, são possíveis try on the jacket e try the jacket on. Com um pronome, fique com try it on e try them on. Não deixe it depois de on."
+    },
+    {
+      "version": 1,
+      "id": "r-33674eedc9dd4211",
+      "title": "Compare e pratique",
+      "body": "Para concluir a compra, diga I'll take it, forma curta de I will take it, que neste contexto equivale a Vou levar. Para recusar, use No, thank you. Para trocar algo comprado antes, mostre o comprovante e pergunte Can I exchange this? Pergunte pela política da loja quando necessário. Exchange pede troca e return indica devolução."
+    }
+  ],
+  "table": [
+    [
+      "Sem ajuda",
+      "I'm just looking."
+    ],
+    [
+      "Procura",
+      "I'm looking for a jacket."
+    ],
+    [
+      "Prova",
+      "Can I try it on?"
+    ],
+    [
+      "Decisão",
+      "I'll take it."
+    ]
+  ],
+  "summary": "Escolha a expressão de acordo com a etapa da compra. Use it para uma peça e them para várias.",
+  "mistakes": [
+    "Evite try on it. O pronome fica no meio.",
+    "Não omita for para dizer que procura um item específico."
+  ],
+  "expressions": [
+    "Do you have this in red?",
+    "Where is the fitting room?",
+    "I'll take them."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-6c66762f640645ea",
+      "en": "Can I try it on?",
+      "pt": "Posso experimentar?"
+    },
+    {
+      "version": 1,
+      "id": "r-4105c1cdf24c4a6c",
+      "en": "Do you have my size?",
+      "pt": "Você tem meu tamanho?"
+    },
+    {
+      "version": 1,
+      "id": "r-bfadb480dcf74b02",
+      "en": "Where is the fitting room?",
+      "pt": "Onde fica o provador?"
+    },
+    {
+      "version": 1,
+      "id": "r-edcbdf8f7a514dc9",
+      "en": "I need a medium size.",
+      "pt": "Preciso de um tamanho médio."
+    },
+    {
+      "version": 1,
+      "id": "r-89abfe55ec8c452d",
+      "en": "Is this a large size?",
+      "pt": "Este é um tamanho grande?"
+    },
+    {
+      "version": 1,
+      "id": "r-6d81a4f4ac4c4b94",
+      "en": "Can I exchange this coat?",
+      "pt": "Posso trocar este casaco?"
+    },
+    {
+      "version": 1,
+      "id": "r-5275d69416c94494",
+      "en": "I want to return this skirt.",
+      "pt": "Quero devolver esta saia."
+    },
+    {
+      "version": 1,
+      "id": "r-5f6a77273b9445bd",
+      "en": "Can I get a refund?",
+      "pt": "Posso receber um reembolso?"
+    },
+    {
+      "version": 1,
+      "id": "r-9a2cfd96701d4a9b",
+      "en": "Are these shoes on sale?",
+      "pt": "Estes sapatos estão em promoção?"
+    },
+    {
+      "version": 1,
+      "id": "r-a8302819d40f44c8",
+      "en": "The customer wants a bag.",
+      "pt": "A cliente quer uma sacola."
+    },
+    {
+      "id": "r-6a2b088c72044dfb",
+      "version": 1,
+      "en": "Are these shoes on sale?",
+      "pt": "Estes sapatos estão em promoção?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-64093999e67b4dd4",
+      "level": "A1",
+      "en": "try on",
+      "pt": "experimentar",
+      "definition": "Vestir para verificar o tamanho.",
+      "pronunciation": "trái án",
+      "ipa": "/traɪ ɑn/",
+      "pos": "verbo",
+      "category": "Can I Try It On?",
+      "example": "r-6c66762f640645ea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "try on"
+      ],
+      "collocation": "try on a coat",
+      "usage": "Vestir para verificar o tamanho.",
+      "error": "Com it use try it on.",
+      "tts": "try on"
+    },
+    {
+      "version": 1,
+      "id": "r-b5d6dc3e1c634a2c",
+      "level": "A1",
+      "en": "size",
+      "pt": "tamanho",
+      "definition": "Medida identificada na etiqueta.",
+      "pronunciation": "sáiz",
+      "ipa": "/saɪz/",
+      "pos": "substantivo",
+      "category": "Can I Try It On?",
+      "example": "r-4105c1cdf24c4a6c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "size"
+      ],
+      "collocation": "my size",
+      "usage": "Medida identificada na etiqueta.",
+      "error": "Não confunda com sides, lados.",
+      "tts": "size"
+    },
+    {
+      "version": 1,
+      "id": "r-6e472f430d20432a",
+      "level": "A1",
+      "en": "fitting room",
+      "pt": "provador",
+      "definition": "Local reservado para experimentar roupas.",
+      "pronunciation": "fí-tin ruum",
+      "ipa": "/ˈfɪtɪŋ rum/",
+      "pos": "substantivo",
+      "category": "Can I Try It On?",
+      "example": "r-bfadb480dcf74b02",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fitting room"
+      ],
+      "collocation": "use the fitting room",
+      "usage": "Local reservado para experimentar roupas.",
+      "error": "Não traduza como test room.",
+      "tts": "fitting room"
+    },
+    {
+      "version": 1,
+      "id": "r-27f1355455984c53",
+      "level": "A1",
+      "en": "medium",
+      "pt": "médio",
+      "definition": "Tamanho entre pequeno e grande.",
+      "pronunciation": "mí-di-am",
+      "ipa": "/ˈmidiəm/",
+      "pos": "adjetivo",
+      "category": "Can I Try It On?",
+      "example": "r-edcbdf8f7a514dc9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "medium"
+      ],
+      "collocation": "medium size",
+      "usage": "Tamanho entre pequeno e grande.",
+      "error": "A etiqueta M costuma representar medium.",
+      "tts": "medium"
+    },
+    {
+      "version": 1,
+      "id": "r-32db82c8bac1458d",
+      "level": "A1",
+      "en": "large",
+      "pt": "grande",
+      "definition": "Tamanho maior que medium.",
+      "pronunciation": "lárdj",
+      "ipa": "/lɑrdʒ/",
+      "pos": "adjetivo",
+      "category": "Can I Try It On?",
+      "example": "r-89abfe55ec8c452d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "large"
+      ],
+      "collocation": "large size",
+      "usage": "Tamanho maior que medium.",
+      "error": "L indica large nesta escala.",
+      "tts": "large"
+    },
+    {
+      "version": 1,
+      "id": "r-628a9d0983bd4465",
+      "level": "A1",
+      "en": "exchange",
+      "pt": "trocar",
+      "definition": "Devolver algo para receber outra opção.",
+      "pronunciation": "iks-tchêindj",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "verbo",
+      "category": "Can I Try It On?",
+      "example": "r-6d81a4f4ac4c4b94",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exchange"
+      ],
+      "collocation": "exchange a gift",
+      "usage": "Devolver algo para receber outra opção.",
+      "error": "Exchange não implica reembolso em dinheiro.",
+      "tts": "exchange"
+    },
+    {
+      "version": 1,
+      "id": "r-ebef5f28c11b4261",
+      "level": "A1",
+      "en": "return",
+      "pt": "devolver",
+      "definition": "Levar uma compra de volta à loja.",
+      "pronunciation": "ri-târn",
+      "ipa": "/rɪˈtɝn/",
+      "pos": "verbo",
+      "category": "Can I Try It On?",
+      "example": "r-5275d69416c94494",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "return"
+      ],
+      "collocation": "return an item",
+      "usage": "Levar uma compra de volta à loja.",
+      "error": "Também pode indicar voltar a um lugar.",
+      "tts": "return"
+    },
+    {
+      "version": 1,
+      "id": "r-102d1f038a21479e",
+      "level": "A1",
+      "en": "refund",
+      "pt": "reembolso",
+      "definition": "Dinheiro devolvido após uma compra.",
+      "pronunciation": "rí-fând",
+      "ipa": "/ˈrifʌnd/",
+      "pos": "substantivo",
+      "category": "Can I Try It On?",
+      "example": "r-5f6a77273b9445bd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refund"
+      ],
+      "collocation": "get a refund",
+      "usage": "Dinheiro devolvido após uma compra.",
+      "error": "Não é o troco de uma compra normal.",
+      "tts": "refund"
+    },
+    {
+      "version": 1,
+      "id": "r-42b9debeff5b4bec",
+      "level": "A1",
+      "en": "sale",
+      "pt": "promoção",
+      "definition": "Oferta por preço reduzido no uso americano.",
+      "pronunciation": "sêil",
+      "ipa": "/seɪl/",
+      "pos": "substantivo",
+      "category": "Can I Try It On?",
+      "example": "r-9a2cfd96701d4a9b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sale"
+      ],
+      "collocation": "on sale",
+      "usage": "Oferta por preço reduzido no uso americano.",
+      "error": "For sale indica disponível para venda.",
+      "tts": "sale"
+    },
+    {
+      "version": 1,
+      "id": "r-f77ed1f7af104490",
+      "level": "A1",
+      "en": "customer",
+      "pt": "cliente",
+      "definition": "Pessoa atendida pela loja.",
+      "pronunciation": "câs-ta-mer",
+      "ipa": "/ˈkʌstəmər/",
+      "pos": "substantivo",
+      "category": "Can I Try It On?",
+      "example": "r-a8302819d40f44c8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "customer"
+      ],
+      "collocation": "regular customer",
+      "usage": "Pessoa atendida pela loja.",
+      "error": "Não confunda com costume, fantasia.",
+      "tts": "customer"
+    },
+    {
+      "id": "r-de836e9d053a4be2",
+      "version": 1,
+      "en": "on sale",
+      "pt": "em promoção",
+      "ipa": "/ɑn seɪl/",
+      "pronunciation": "ón sêil",
+      "pos": "expressão",
+      "collocation": "boots on sale",
+      "usage": "Produto com preço reduzido no uso americano.",
+      "definition": "Produto com preço reduzido no uso americano.",
+      "error": "For sale significa à venda, sem implicar desconto.",
+      "level": "A1",
+      "category": "Can I Try It On?",
+      "tts": "on sale",
+      "example": "r-6a2b088c72044dfb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "on sale"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-fbea32a069044c1b",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-64093999e67b4dd4",
+      "example": "r-6c66762f640645ea",
+      "front": "try on",
+      "back": "experimentar",
+      "category": "Can I Try It On?",
+      "why": "Vestir para verificar o tamanho."
+    },
+    {
+      "version": 1,
+      "id": "r-73e1161744db45ad",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-b5d6dc3e1c634a2c",
+      "example": "r-4105c1cdf24c4a6c",
+      "front": "size",
+      "back": "tamanho",
+      "category": "Can I Try It On?",
+      "why": "Medida identificada na etiqueta."
+    },
+    {
+      "version": 1,
+      "id": "r-2f2b0411b8d34a52",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-6e472f430d20432a",
+      "example": "r-bfadb480dcf74b02",
+      "front": "fitting room",
+      "back": "provador",
+      "category": "Can I Try It On?",
+      "why": "Local reservado para experimentar roupas."
+    },
+    {
+      "version": 1,
+      "id": "r-7c599fd780bc4324",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-27f1355455984c53",
+      "example": "r-edcbdf8f7a514dc9",
+      "front": "medium",
+      "back": "médio",
+      "category": "Can I Try It On?",
+      "why": "Tamanho entre pequeno e grande."
+    },
+    {
+      "version": 1,
+      "id": "r-ee601df4fc0041d7",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-32db82c8bac1458d",
+      "example": "r-89abfe55ec8c452d",
+      "front": "large",
+      "back": "grande",
+      "category": "Can I Try It On?",
+      "why": "Tamanho maior que medium."
+    },
+    {
+      "version": 1,
+      "id": "r-8ddab8eccd8046c9",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-628a9d0983bd4465",
+      "example": "r-6d81a4f4ac4c4b94",
+      "front": "exchange",
+      "back": "trocar",
+      "category": "Can I Try It On?",
+      "why": "Devolver algo para receber outra opção."
+    },
+    {
+      "version": 1,
+      "id": "r-73cfcf3a05ef439e",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-ebef5f28c11b4261",
+      "example": "r-5275d69416c94494",
+      "front": "return",
+      "back": "devolver",
+      "category": "Can I Try It On?",
+      "why": "Levar uma compra de volta à loja."
+    },
+    {
+      "version": 1,
+      "id": "r-c2096b0b96564e43",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-102d1f038a21479e",
+      "example": "r-5f6a77273b9445bd",
+      "front": "refund",
+      "back": "reembolso",
+      "category": "Can I Try It On?",
+      "why": "Dinheiro devolvido após uma compra."
+    },
+    {
+      "version": 1,
+      "id": "r-2055c881821b4be5",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-42b9debeff5b4bec",
+      "example": "r-9a2cfd96701d4a9b",
+      "front": "sale",
+      "back": "promoção",
+      "category": "Can I Try It On?",
+      "why": "Oferta por preço reduzido no uso americano."
+    },
+    {
+      "version": 1,
+      "id": "r-2b7788b201444dea",
+      "level": "A1",
+      "lesson": "a1-u13-shopping",
+      "word": "r-f77ed1f7af104490",
+      "example": "r-a8302819d40f44c8",
+      "front": "customer",
+      "back": "cliente",
+      "category": "Can I Try It On?",
+      "why": "Pessoa atendida pela loja."
+    },
+    {
+      "id": "r-5a976536a3624d63",
+      "version": 1,
+      "lesson": "a1-u13-shopping",
+      "word": "r-de836e9d053a4be2",
+      "example": "r-6a2b088c72044dfb",
+      "front": "on sale",
+      "back": "em promoção",
+      "category": "Can I Try It On?",
+      "level": "A1",
+      "why": "Produto com preço reduzido no uso americano."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f031658562884271",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escolha",
+      "prompt": "Como responder se deseja apenas olhar?",
+      "difficulty": 1,
+      "options": [
+        "I'll take it.",
+        "I'm just looking, thanks.",
+        "Can I exchange it?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-56d94dc71c0740bd",
+        "value": "I'm just looking, thanks.",
+        "variants": [],
+        "why": "Agradece sem pedir ajuda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shopping",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9e2a5cf9fb654df2",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escolha",
+      "prompt": "Qual pedido usa o pronome corretamente?",
+      "difficulty": 1,
+      "options": [
+        "Can I try it on?",
+        "Can I try on it?",
+        "Can I it try on?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-641356ec32114332",
+        "value": "Can I try it on?",
+        "variants": [],
+        "why": "It fica no meio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shopping",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a50d204ce1be49fd",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escolha",
+      "prompt": "Onde uma pessoa experimenta uma jaqueta?",
+      "difficulty": 1,
+      "options": [
+        "waiting room",
+        "living room",
+        "fitting room"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5761ff544b1f4e91",
+        "value": "fitting room",
+        "variants": [],
+        "why": "O provador é o lugar de prova."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shopping",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5cc631744c144d4c",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escolha",
+      "prompt": "Como confirmar que vai levar dois itens?",
+      "difficulty": 1,
+      "options": [
+        "I'll take it.",
+        "I'll take them.",
+        "I'll try it on."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e4fe0a2482f1430f",
+        "value": "I'll take them.",
+        "variants": [],
+        "why": "Them retoma duas peças."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shopping",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5cf9148a665f48ea",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escolha",
+      "prompt": "Como pedir outra peça em troca?",
+      "difficulty": 1,
+      "options": [
+        "Can I exchange this?",
+        "Can I see this?",
+        "Can I buy this?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3ac2698990754db1",
+        "value": "Can I exchange this?",
+        "variants": [],
+        "why": "Exchange solicita troca."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shopping",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d7b9e7c6c4c4426",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Lacuna",
+      "prompt": "Complete a procura. I'm looking ___ a dress.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be035d27d0d1414c",
+        "value": "for",
+        "variants": [],
+        "why": "Looking for indica procura."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shopping",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b039ee1368e1451c",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Lacuna",
+      "prompt": "Complete o pedido. Can I try these shoes ___?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9823f8e2d72542e6",
+        "value": "on",
+        "variants": [],
+        "why": "Try on significa experimentar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shopping",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cd2b867be3ca4d1a",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Lacuna",
+      "prompt": "Use a preposição para cor. Do you have this ___ red?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be0f9456571547d2",
+        "value": "in",
+        "variants": [],
+        "why": "In apresenta a cor disponível."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shopping",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da2f837af49241a4",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Lacuna",
+      "prompt": "Use reembolso. Can I get a ___?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-079f449df0a04d67",
+        "value": "refund",
+        "variants": [],
+        "why": "Refund é a quantia devolvida."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shopping",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c4dbe6f29961489f",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escrita",
+      "prompt": "Organize. it / take / I'll",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2dd3e4e3c6fc479b",
+        "value": "I'll take it.",
+        "variants": [],
+        "why": "Take indica a decisão de compra."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shopping",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7386f4ede37472e",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escrita",
+      "prompt": "Corrija a posição do pronome. Try on them.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bebabda1da254d55",
+        "value": "Try them on.",
+        "variants": [],
+        "why": "Them fica entre try e on."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shopping",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-97d9817411b0498e",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Escrita",
+      "prompt": "Expanda a contração. I'll take this one.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b085388d41e647f0",
+        "value": "I will take this one.",
+        "variants": [],
+        "why": "I'll equivale a I will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shopping",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d4d6099001046cd",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Tradução",
+      "prompt": "Traduza. Onde fica o provador?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3796bd447a6a4206",
+        "value": "Where is the fitting room?",
+        "variants": [
+          "Where's the fitting room?",
+          "Where is the changing room?"
+        ],
+        "why": "Where pede o local."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shopping",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc5c6b7d02ae4cf3",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Tradução",
+      "prompt": "Traduza. I'm just looking, thanks.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cd5178b5487047a6",
+        "value": "Estou só olhando, obrigado.",
+        "variants": [
+          "Só estou olhando, obrigado.",
+          "Estou só olhando, obrigada.",
+          "Só estou olhando, obrigada."
+        ],
+        "why": "Just indica que a pessoa apenas olha."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shopping",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-47929d6b7fff44a3",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-shopping",
+      "kind": "Tradução",
+      "prompt": "Traduza usando exchange. Posso trocar isto?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-375274b199aa4c74",
+        "value": "Can I exchange this?",
+        "variants": [
+          "May I exchange this?"
+        ],
+        "why": "Can I pede permissão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shopping",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-3846402d39bf4872",
+    "en": "I'm looking for a blue shirt. Do you have this one in my size? Can I try it on before I pay?",
+    "pt": "Procuro uma camisa azul. Você tem esta no meu tamanho? Posso experimentá-la antes de pagar?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-ffb9685f976a4633",
+    "level": "A1",
+    "title": "A gift from Dad",
+    "en": "Dad buys a green sweater for Jane. It is too large. Jane brings it to the shop and asks for a medium. The seller has a medium in red. Jane likes the new color.",
+    "pt": "Papai compra um suéter verde para Jane. É grande demais. Jane o leva à loja e pede um médio. O vendedor tem um médio vermelho. Jane gosta da nova cor.",
+    "question": "Qual tamanho Jane pede?",
+    "answer": {
+      "version": 1,
+      "id": "r-a8e650cd4a194fb5",
+      "value": "médio",
+      "variants": [
+        "medium",
+        "M"
+      ],
+      "why": "Jane precisa de algo menor que large."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Jane precisa de algo menor que large.",
+    "minutes": 1,
+    "vocabulary": [
+      "try on",
+      "size",
+      "fitting room",
+      "medium",
+      "large",
+      "exchange",
+      "return",
+      "refund",
+      "sale",
+      "customer"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-75bcdc5a292a4302",
+    "level": "A1",
+    "en": "I like these shoes. Can I try them on in black, please?",
+    "pt": "Gosto destes sapatos. Posso experimentar os pretos, por favor?",
+    "question": "Qual é a cor desejada?",
+    "answer": {
+      "version": 1,
+      "id": "r-60682e4d956d4877",
+      "value": "preto",
+      "variants": [
+        "preta",
+        "black"
+      ],
+      "why": "In black indica a opção desejada."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fb2533dd754e4b27",
+    "level": "A1",
+    "prompt": "Peça para experimentar duas botas e decida levá-las.",
+    "en": "Can I try them on? I'll take them.",
+    "pt": "Posso experimentá-las? Vou levá-las.",
+    "criteria": [
+      "Usei them nas duas frases?",
+      "Coloquei on após them?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "try on",
+      "size",
+      "fitting room",
+      "medium",
+      "large",
+      "exchange",
+      "return",
+      "refund",
+      "sale",
+      "customer"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-aebb23350b3d43d4",
+    "level": "A1",
+    "context": "Escolhendo uma camisa",
+    "objective": "Pedir ajuda em uma loja;Experimentar, escolher ou trocar uma peça",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-83c9ee0dbcca4654",
+        "en": "Can I help you?",
+        "pt": "Posso ajudar?",
+        "speaker": "A",
+        "next": [
+          "r-c1609836803b4547"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c1609836803b4547",
+        "en": "Yes, I need a white shirt.",
+        "pt": "Sim, preciso de uma camisa branca.",
+        "speaker": "B",
+        "next": [
+          "r-739eb1c41eee46d5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-739eb1c41eee46d5",
+        "en": "What size?",
+        "pt": "Qual tamanho?",
+        "speaker": "A",
+        "next": [
+          "r-4bd1bd1cef994809"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4bd1bd1cef994809",
+        "en": "Medium, please.",
+        "pt": "Médio, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u13-shopping-exam",
+    "level": "A1",
+    "target": "a1-u13-shopping",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-14204d409d874861",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com it ou them. These boots are nice. I'll take ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-61bfcc82cfb24199",
+          "value": "them",
+          "variants": [],
+          "why": "Boots é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9f4a9174ff40499d",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa cliente de uma loja?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ef10790ae0b44cc9",
+          "value": "customer",
+          "variants": [],
+          "why": "Customer é quem recebe atendimento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bebe9e000def40fa",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I need a large but this store only has small sizes. Qual tamanho falta para a pessoa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3589ff5b865e4ce8",
+          "value": "grande",
+          "variants": [
+            "large",
+            "L"
+          ],
+          "why": "A loja só tem tamanhos pequenos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-48c604f8c885457d",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça uma jaqueta de outra cor e pergunte pelo provador.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-02e0290e6a01451f",
+          "value": "Do you have this jacket in green? Where is the fitting room?",
+          "variants": [],
+          "why": "Use in antes da cor e where para o lugar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3762122ca2b34b20",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Estes sapatos estão em promoção?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-acd08e8788144343",
+          "value": "Are these shoes on sale?",
+          "variants": [],
+          "why": "On sale indica desconto neste contexto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0d026f9b6aae4489",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "A pessoa quer trocar ou devolver a peça?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a1181e918d5e4b53",
+          "value": "devolver",
+          "variants": [
+            "return"
+          ],
+          "why": "Return anuncia a devolução."
+        },
+        "source": "I want to return this dress and get a refund."
+      },
+      {
+        "version": 1,
+        "id": "r-fd1b776245d44441",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Responda a uma oferta de ajuda dizendo que busca um boné.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a9f764e2bcde4b3a",
+          "value": "Yes, please. I'm looking for a cap.",
+          "variants": [],
+          "why": "Mencione o artigo antes de cap."
+        }
+      }
+    ]
+  }
+}

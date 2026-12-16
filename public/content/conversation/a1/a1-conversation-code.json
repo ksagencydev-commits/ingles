@@ -26,7 +26,7 @@
       "next": [
         "a1-conversation-code-aend"
       ],
-      "why": "Shows recebe s com it."
+      "why": "O sujeito it retoma o aplicativo. No presente simples, show recebe s com it."
     },
     {
       "id": "a1-conversation-code-aend",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Shows recebe s com it.",
-    "Count indica contagem."
+    "app=aplicativo",
+    "words=palavras"
+  ],
+  "expressions": [
+    "It shows the time.=Mostra as horas.",
+    "Let's try it with my story.=Vamos testar com minha história."
+  ],
+  "characters": [
+    "Ben",
+    "Você"
   ]
 }

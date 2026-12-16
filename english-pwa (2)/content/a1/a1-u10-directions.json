@@ -1,0 +1,1174 @@
+{
+  "version": 1,
+  "id": "a1-u10-directions",
+  "level": "A1",
+  "unit": "a1-u10",
+  "title": "Finding the Station",
+  "pt": "Pedir e fornecer direções",
+  "objectives": [
+    "Iniciar uma conversa educada",
+    "Dar um percurso com referências"
+  ],
+  "requires": [
+    "a1-u10-objects"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-465873ae5e964017",
+      "title": "Para que serve",
+      "body": "Ao abordar alguém na rua, comece com Excuse me. Para pedir a localização, pergunte Where is the station? Para saber o percurso, prefira How do I get to the station? Se a pessoa responder a partir do ponto onde vocês estão, escute primeiro qual direção seguir e depois os lugares de referência."
+    },
+    {
+      "version": 1,
+      "id": "r-615baa6018484ea4",
+      "title": "Como usar",
+      "body": "Em uma resposta, use frases curtas na ordem do caminho. Go straight for two blocks pede dois quarteirões em linha reta. Turn right at the corner indica onde virar. The station is on your left descreve a posição final. Observe a diferença entre turn left, uma ação, e on your left, uma posição relativa a quem anda."
+    },
+    {
+      "version": 1,
+      "id": "r-1918a6fdd6c44c79",
+      "title": "Compare e pratique",
+      "body": "Para verificar se entendeu, repita o trecho duvidoso como pergunta. Left at the bank? significa À esquerda no banco? Se a pessoa corrigir com No, right at the bank, substitua apenas a direção. Quando não souber o caminho, diga I'm sorry, I don't know. Não confunda Go straight (Siga em frente) com Go right (Vá à direita)."
+    }
+  ],
+  "table": [
+    [
+      "Abordagem",
+      "Excuse me."
+    ],
+    [
+      "Pergunta",
+      "How do I get to the station?"
+    ],
+    [
+      "Percurso",
+      "Go straight for two blocks."
+    ],
+    [
+      "Chegada",
+      "It's on your left."
+    ]
+  ],
+  "summary": "Peça o trajeto e organize a resposta em etapas até um ponto fácil de reconhecer.",
+  "mistakes": [
+    "Evite How I get to the bank? em uma pergunta direta. Inclua do.",
+    "Em turn right, dispense o artigo antes de right."
+  ],
+  "expressions": [
+    "Is it far?",
+    "Can you say that again?",
+    "Thanks for your help."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4fc66462c66840ad",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente."
+    },
+    {
+      "version": 1,
+      "id": "r-dc3584a74b8c4dd4",
+      "en": "Turn left at the bank.",
+      "pt": "Vire à esquerda no banco."
+    },
+    {
+      "version": 1,
+      "id": "r-858ce927c7674d02",
+      "en": "Go right at the lights.",
+      "pt": "Vá à direita no semáforo."
+    },
+    {
+      "version": 1,
+      "id": "r-99c1da1d964e408d",
+      "en": "Walk one block.",
+      "pt": "Ande um quarteirão."
+    },
+    {
+      "version": 1,
+      "id": "r-222270fed43c4ed0",
+      "en": "Stop at the traffic lights.",
+      "pt": "Pare no semáforo."
+    },
+    {
+      "version": 1,
+      "id": "r-c88e4814a57a4e30",
+      "en": "Where is the station?",
+      "pt": "Onde fica a estação?"
+    },
+    {
+      "version": 1,
+      "id": "r-0742c7a2f51e4b04",
+      "en": "The bank is opposite the hotel.",
+      "pt": "O banco fica em frente ao hotel."
+    },
+    {
+      "version": 1,
+      "id": "r-900cf809250f4ead",
+      "en": "The café is opposite the bank.",
+      "pt": "A cafeteria fica em frente ao banco."
+    },
+    {
+      "version": 1,
+      "id": "r-aceb896a30ff4e5f",
+      "en": "Is the zoo far from here?",
+      "pt": "O zoológico fica longe daqui?"
+    },
+    {
+      "version": 1,
+      "id": "r-a0dcc97939e3447b",
+      "en": "There is a hotel nearby.",
+      "pt": "Há um hotel por perto."
+    },
+    {
+      "id": "r-e7a35d7ac5644493",
+      "version": 1,
+      "en": "Turn right at the roundabout.",
+      "pt": "Vire à direita na rotatória."
+    },
+    {
+      "id": "r-ad5c410201f94156",
+      "version": 1,
+      "en": "This street is a dead end.",
+      "pt": "Esta rua não tem saída."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-8416f5342e1b4a4f",
+      "level": "A1",
+      "en": "straight ahead",
+      "pt": "em frente",
+      "definition": "Manter a direção atual.",
+      "pronunciation": "strêit a-héd",
+      "ipa": "/streɪt əˈhɛd/",
+      "pos": "advérbio",
+      "category": "Finding the Station",
+      "example": "r-4fc66462c66840ad",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "straight ahead"
+      ],
+      "collocation": "go straight ahead",
+      "usage": "Manter a direção atual.",
+      "error": "Não confunda straight com street.",
+      "tts": "straight ahead"
+    },
+    {
+      "version": 1,
+      "id": "r-bc18c8a81eb642bb",
+      "level": "A1",
+      "en": "left",
+      "pt": "esquerda",
+      "definition": "Direção oposta à direita.",
+      "pronunciation": "léft",
+      "ipa": "/lɛft/",
+      "pos": "advérbio",
+      "category": "Finding the Station",
+      "example": "r-dc3584a74b8c4dd4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "left"
+      ],
+      "collocation": "turn left",
+      "usage": "Direção oposta à direita.",
+      "error": "Não use left para direita.",
+      "tts": "left"
+    },
+    {
+      "version": 1,
+      "id": "r-4dfb0d4090eb4f3d",
+      "level": "A1",
+      "en": "right",
+      "pt": "direita",
+      "definition": "Aqui indica direção.",
+      "pronunciation": "ráit",
+      "ipa": "/raɪt/",
+      "pos": "advérbio",
+      "category": "Finding the Station",
+      "example": "r-858ce927c7674d02",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "right"
+      ],
+      "collocation": "turn right",
+      "usage": "Aqui indica direção.",
+      "error": "Em That's right indica que algo está correto.",
+      "tts": "right"
+    },
+    {
+      "version": 1,
+      "id": "r-7df70a182d524fae",
+      "level": "A1",
+      "en": "block",
+      "pt": "quarteirão",
+      "definition": "Trecho entre ruas transversais.",
+      "pronunciation": "blák",
+      "ipa": "/blɑk/",
+      "pos": "substantivo",
+      "category": "Finding the Station",
+      "example": "r-99c1da1d964e408d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "block"
+      ],
+      "collocation": "two blocks",
+      "usage": "Trecho entre ruas transversais.",
+      "error": "Aqui block é substantivo, não o verbo bloquear.",
+      "tts": "block"
+    },
+    {
+      "version": 1,
+      "id": "r-616278f61c944cbc",
+      "level": "A1",
+      "en": "traffic lights",
+      "pt": "semáforo",
+      "definition": "Conjunto de sinais luminosos do trânsito.",
+      "pronunciation": "tré-fik láits",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "pos": "substantivo",
+      "category": "Finding the Station",
+      "example": "r-222270fed43c4ed0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "traffic lights"
+      ],
+      "collocation": "at the traffic lights",
+      "usage": "Conjunto de sinais luminosos do trânsito.",
+      "error": "A expressão aparece frequentemente no plural.",
+      "tts": "traffic lights"
+    },
+    {
+      "version": 1,
+      "id": "r-d3ba1fe7f3d04814",
+      "level": "A1",
+      "en": "station",
+      "pt": "estação",
+      "definition": "Local de embarque em transporte.",
+      "pronunciation": "stêi-chan",
+      "ipa": "/ˈsteɪʃən/",
+      "pos": "substantivo",
+      "category": "Finding the Station",
+      "example": "r-c88e4814a57a4e30",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "station"
+      ],
+      "collocation": "train station",
+      "usage": "Local de embarque em transporte.",
+      "error": "Não acrescente e antes do s inicial.",
+      "tts": "station"
+    },
+    {
+      "version": 1,
+      "id": "r-d156dc30ceda4af5",
+      "level": "A1",
+      "en": "bank",
+      "pt": "banco",
+      "definition": "Instituição financeira usada aqui como referência.",
+      "pronunciation": "bénk",
+      "ipa": "/bæŋk/",
+      "pos": "substantivo",
+      "category": "Finding the Station",
+      "example": "r-0742c7a2f51e4b04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bank"
+      ],
+      "collocation": "local bank",
+      "usage": "Instituição financeira usada aqui como referência.",
+      "error": "Um banco para sentar é bench.",
+      "tts": "bank"
+    },
+    {
+      "version": 1,
+      "id": "r-1be7b863a9584c25",
+      "level": "A1",
+      "en": "opposite",
+      "pt": "em frente a",
+      "definition": "Indica o lado oposto de uma área.",
+      "pronunciation": "ó-pa-zit",
+      "ipa": "/ˈɑpəzɪt/",
+      "pos": "preposição",
+      "category": "Finding the Station",
+      "example": "r-900cf809250f4ead",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "opposite"
+      ],
+      "collocation": "opposite the park",
+      "usage": "Indica o lado oposto de uma área.",
+      "error": "Não acrescente of ao usar como preposição.",
+      "tts": "opposite"
+    },
+    {
+      "version": 1,
+      "id": "r-974a805899e74b5f",
+      "level": "A1",
+      "en": "far",
+      "pt": "longe",
+      "definition": "A uma distância considerável.",
+      "pronunciation": "fár",
+      "ipa": "/fɑr/",
+      "pos": "advérbio",
+      "category": "Finding the Station",
+      "example": "r-aceb896a30ff4e5f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "far"
+      ],
+      "collocation": "far from here",
+      "usage": "A uma distância considerável.",
+      "error": "Use from para indicar o ponto inicial.",
+      "tts": "far"
+    },
+    {
+      "version": 1,
+      "id": "r-57f8a615a44046d7",
+      "level": "A1",
+      "en": "nearby",
+      "pt": "por perto",
+      "definition": "Perto de onde se está.",
+      "pronunciation": "nir-bái",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pos": "advérbio",
+      "category": "Finding the Station",
+      "example": "r-a0dcc97939e3447b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nearby"
+      ],
+      "collocation": "live nearby",
+      "usage": "Perto de onde se está.",
+      "error": "Use near antes de um nome como the park.",
+      "tts": "nearby"
+    },
+    {
+      "id": "r-ae272663775c4fd6",
+      "version": 1,
+      "en": "roundabout",
+      "pt": "rotatória",
+      "ipa": "/ˈraʊndəbaʊt/",
+      "pronunciation": "ráun-da-báut",
+      "pos": "substantivo",
+      "collocation": "at the roundabout",
+      "usage": "Cruzamento com trânsito em círculo.",
+      "definition": "Cruzamento com trânsito em círculo.",
+      "error": "Não confunda com uma praça de pedestres.",
+      "level": "A1",
+      "category": "Finding the Station",
+      "tts": "roundabout",
+      "example": "r-e7a35d7ac5644493",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roundabout"
+      ]
+    },
+    {
+      "id": "r-161485d6febb4c87",
+      "version": 1,
+      "en": "dead end",
+      "pt": "rua sem saída",
+      "ipa": "/dɛd ɛnd/",
+      "pronunciation": "déd énd",
+      "pos": "expressão",
+      "collocation": "a dead end",
+      "usage": "Rua sem passagem para outra via.",
+      "definition": "Rua sem passagem para outra via.",
+      "error": "A expressão deve ser entendida como um todo.",
+      "level": "A1",
+      "category": "Finding the Station",
+      "tts": "dead end",
+      "example": "r-ad5c410201f94156",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dead end"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-8fa95264f53b4687",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-8416f5342e1b4a4f",
+      "example": "r-4fc66462c66840ad",
+      "front": "straight ahead",
+      "back": "em frente",
+      "category": "Finding the Station",
+      "why": "Manter a direção atual."
+    },
+    {
+      "version": 1,
+      "id": "r-2313d8306bef4dc6",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-bc18c8a81eb642bb",
+      "example": "r-dc3584a74b8c4dd4",
+      "front": "left",
+      "back": "esquerda",
+      "category": "Finding the Station",
+      "why": "Direção oposta à direita."
+    },
+    {
+      "version": 1,
+      "id": "r-d0f48fecd5da4d0b",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-4dfb0d4090eb4f3d",
+      "example": "r-858ce927c7674d02",
+      "front": "right",
+      "back": "direita",
+      "category": "Finding the Station",
+      "why": "Aqui indica direção."
+    },
+    {
+      "version": 1,
+      "id": "r-d4fd8ef2919344d7",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-7df70a182d524fae",
+      "example": "r-99c1da1d964e408d",
+      "front": "block",
+      "back": "quarteirão",
+      "category": "Finding the Station",
+      "why": "Trecho entre ruas transversais."
+    },
+    {
+      "version": 1,
+      "id": "r-2ffb7c9628d74da4",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-616278f61c944cbc",
+      "example": "r-222270fed43c4ed0",
+      "front": "traffic lights",
+      "back": "semáforo",
+      "category": "Finding the Station",
+      "why": "Conjunto de sinais luminosos do trânsito."
+    },
+    {
+      "version": 1,
+      "id": "r-64c43fb23f1e454e",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-d3ba1fe7f3d04814",
+      "example": "r-c88e4814a57a4e30",
+      "front": "station",
+      "back": "estação",
+      "category": "Finding the Station",
+      "why": "Local de embarque em transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-ab8fd8aa2cea4419",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-d156dc30ceda4af5",
+      "example": "r-0742c7a2f51e4b04",
+      "front": "bank",
+      "back": "banco",
+      "category": "Finding the Station",
+      "why": "Instituição financeira usada aqui como referência."
+    },
+    {
+      "version": 1,
+      "id": "r-3adc5b0fe2554d9c",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-1be7b863a9584c25",
+      "example": "r-900cf809250f4ead",
+      "front": "opposite",
+      "back": "em frente a",
+      "category": "Finding the Station",
+      "why": "Indica o lado oposto de uma área."
+    },
+    {
+      "version": 1,
+      "id": "r-1148df36c0414424",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-974a805899e74b5f",
+      "example": "r-aceb896a30ff4e5f",
+      "front": "far",
+      "back": "longe",
+      "category": "Finding the Station",
+      "why": "A uma distância considerável."
+    },
+    {
+      "version": 1,
+      "id": "r-d7c553ae5b6d470b",
+      "level": "A1",
+      "lesson": "a1-u10-directions",
+      "word": "r-57f8a615a44046d7",
+      "example": "r-a0dcc97939e3447b",
+      "front": "nearby",
+      "back": "por perto",
+      "category": "Finding the Station",
+      "why": "Perto de onde se está."
+    },
+    {
+      "id": "r-0631bd63af1a4b60",
+      "version": 1,
+      "lesson": "a1-u10-directions",
+      "word": "r-ae272663775c4fd6",
+      "example": "r-e7a35d7ac5644493",
+      "front": "roundabout",
+      "back": "rotatória",
+      "category": "Finding the Station",
+      "level": "A1",
+      "why": "Cruzamento com trânsito em círculo."
+    },
+    {
+      "id": "r-894e84f94d1a4e46",
+      "version": 1,
+      "lesson": "a1-u10-directions",
+      "word": "r-161485d6febb4c87",
+      "example": "r-ad5c410201f94156",
+      "front": "dead end",
+      "back": "rua sem saída",
+      "category": "Finding the Station",
+      "level": "A1",
+      "why": "Rua sem passagem para outra via."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c223d994ca9a4e52",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escolha",
+      "prompt": "Como pedir o caminho até o banco?",
+      "difficulty": 1,
+      "options": [
+        "How do I get to the bank?",
+        "When does the bank open?",
+        "Who works at the bank?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0e70703c8b6f4772",
+        "value": "How do I get to the bank?",
+        "variants": [],
+        "why": "Get to pede o percurso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "directions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6649ede2a0ab4cf8",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica posição final?",
+      "difficulty": 1,
+      "options": [
+        "Turn left.",
+        "It is on your left.",
+        "Go straight."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d7a80957589e4781",
+        "value": "It is on your left.",
+        "variants": [],
+        "why": "On your left indica o lado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "directions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a32f138a08b43e6",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escolha",
+      "prompt": "Qual instrução pede seguir sem virar?",
+      "difficulty": 1,
+      "options": [
+        "Turn right.",
+        "Turn left.",
+        "Go straight ahead."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-14a7248eebb14b54",
+        "value": "Go straight ahead.",
+        "variants": [],
+        "why": "Straight ahead mantém a direção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "directions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2dfc0a02834348d7",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escolha",
+      "prompt": "Qual expressão inicia uma abordagem educada?",
+      "difficulty": 1,
+      "options": [
+        "Excuse me.",
+        "You're welcome.",
+        "See you later."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0e91032d02a64d04",
+        "value": "Excuse me.",
+        "variants": [],
+        "why": "Chama atenção com gentileza."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "directions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9801f9207474c6c",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escolha",
+      "prompt": "Como perguntar se o local está longe?",
+      "difficulty": 1,
+      "options": [
+        "Is it open?",
+        "Is it far?",
+        "Is it new?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-97eb39b541424747",
+        "value": "Is it far?",
+        "variants": [],
+        "why": "Far indica distância."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "directions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08e8c52760a24f7a",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Lacuna",
+      "prompt": "Use o auxiliar. How ___ I get to the station?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bef6641c79ac4bcb",
+        "value": "do",
+        "variants": [],
+        "why": "I pede do na pergunta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "directions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5eb623d9fc824167",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Lacuna",
+      "prompt": "Complete a posição. The bank is ___ your right.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-085fcdce9af547f7",
+        "value": "on",
+        "variants": [],
+        "why": "On introduz o lado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "directions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b16547bc5bec497a",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Lacuna",
+      "prompt": "Use no semáforo. Turn left ___ the traffic lights.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-81d8d5374aaf4092",
+        "value": "at",
+        "variants": [],
+        "why": "At marca o ponto de mudança."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "directions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2794688b04d4132",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Lacuna",
+      "prompt": "Complete com o plural de block. Walk three ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-12879fd14fcf416c",
+        "value": "blocks",
+        "variants": [],
+        "why": "Three exige plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "directions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-885412b3a9344956",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escrita",
+      "prompt": "Organize. park / is / the / where",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8712d02c9c8147e3",
+        "value": "Where is the park?",
+        "variants": [],
+        "why": "Is vem antes de the park."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "directions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-36d269ed6b4e4591",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escrita",
+      "prompt": "Corrija a direção removendo uma palavra. Turn the left here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-08ebf7628cac4a74",
+        "value": "Turn left here.",
+        "variants": [],
+        "why": "A instrução dispensa the."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "directions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ccf7ec6bf87a4b13",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Escrita",
+      "prompt": "Escreva a instrução siga em frente com go e ahead.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e28a78ba3024e4d",
+        "value": "Go straight ahead.",
+        "variants": [],
+        "why": "Straight ahead significa em frente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "directions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b2841e786dd340c1",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Tradução",
+      "prompt": "Traduza. Vire à direita no hotel.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e1ec5a189d894f7f",
+        "value": "Turn right at the hotel.",
+        "variants": [],
+        "why": "At indica a referência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "directions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c06460ef3c24202",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Tradução",
+      "prompt": "Traduza. Is there a bank nearby?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a0db0342722741a9",
+        "value": "Há um banco por perto?",
+        "variants": [
+          "Tem um banco por perto?",
+          "Existe um banco por perto?"
+        ],
+        "why": "Nearby situa o banco nas proximidades."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "directions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-00397d2e604e45ee",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-directions",
+      "kind": "Tradução",
+      "prompt": "Traduza usando get. Como chego ao museu?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d791d71f92fb4934",
+        "value": "How do I get to the museum?",
+        "variants": [],
+        "why": "Use get to antes do destino."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "directions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-99dcac3932944f38",
+    "en": "Excuse me, how do I get to the library? Go straight for two blocks. Turn left at the bank. The library is opposite the school.",
+    "pt": "Com licença, como chego à biblioteca? Siga em frente por dois quarteirões. Vire à esquerda no banco. A biblioteca fica em frente à escola."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d78737febedf4661",
+    "level": "A1",
+    "title": "A wrong turn",
+    "en": "Mila wants to find the station. She turns left at the hotel and sees a park. A man says, “Go back to the hotel. Turn right when you face the hotel entrance.”",
+    "pt": "Mila quer encontrar a estação. Ela vira à esquerda no hotel e vê um parque. Um homem diz “Volte ao hotel. Vire à direita quando estiver de frente para a entrada do hotel.”",
+    "question": "O que Mila vê depois da primeira curva?",
+    "answer": {
+      "version": 1,
+      "id": "r-8d3e02d4a9b848ba",
+      "value": "parque",
+      "variants": [
+        "um parque",
+        "a park"
+      ],
+      "why": "A primeira curva leva ao parque."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A primeira curva leva ao parque.",
+    "minutes": 1,
+    "vocabulary": [
+      "straight ahead",
+      "left",
+      "right",
+      "block",
+      "traffic lights",
+      "station",
+      "bank",
+      "opposite",
+      "far",
+      "nearby"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d926cff98a8342e3",
+    "level": "A1",
+    "en": "Go straight for three blocks. Turn left at the café. The bank is on your right.",
+    "pt": "Siga em frente por três quarteirões. Vire à esquerda na cafeteria. O banco fica à sua direita.",
+    "question": "De que lado fica o banco?",
+    "answer": {
+      "version": 1,
+      "id": "r-6f1da540526f452d",
+      "value": "direito",
+      "variants": [
+        "direita",
+        "à direita",
+        "right"
+      ],
+      "why": "A direção da curva difere da posição do banco."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5b323fd9b8264b28",
+    "level": "A1",
+    "prompt": "Peça o caminho de um parque e dê uma instrução com ponto de referência.",
+    "en": "How do I get to the park? Turn left at the school.",
+    "pt": "Como chego ao parque? Vire à esquerda na escola.",
+    "criteria": [
+      "Usei do na pergunta?",
+      "Indiquei onde virar?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "straight ahead",
+      "left",
+      "right",
+      "block",
+      "traffic lights",
+      "station",
+      "bank",
+      "opposite",
+      "far",
+      "nearby"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ac213483234a4bde",
+    "level": "A1",
+    "context": "Uma visitante",
+    "objective": "Iniciar uma conversa educada;Dar um percurso com referências",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-d0ecf17f366f4aa8",
+        "en": "Excuse me, is the hotel far?",
+        "pt": "Com licença, o hotel fica longe?",
+        "speaker": "A",
+        "next": [
+          "r-654fccc2f98b4c01"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-654fccc2f98b4c01",
+        "en": "No, go straight for one block.",
+        "pt": "Não, siga em frente por um quarteirão.",
+        "speaker": "B",
+        "next": [
+          "r-32457ad25e054f51"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-32457ad25e054f51",
+        "en": "Is it on the left?",
+        "pt": "Fica à esquerda?",
+        "speaker": "A",
+        "next": [
+          "r-c073e5f235ee47e6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c073e5f235ee47e6",
+        "en": "Yes, opposite the bank.",
+        "pt": "Sim, em frente ao banco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u10-directions-exam",
+    "level": "A1",
+    "target": "a1-u10-directions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-a23efcebf7e74d11",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. How do we get ___ the zoo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f19cbe876e3b45e7",
+          "value": "to",
+          "variants": [],
+          "why": "Get to marca o destino."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-790b7045d2fa4414",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra indica quarteirão em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a50152303f4a475d",
+          "value": "block",
+          "variants": [],
+          "why": "Block mede um trecho urbano."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-974dacd4641549ae",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Turn left at the lights. The shop is on your right. Para onde virar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ac3ff5549a1c41ad",
+          "value": "esquerda",
+          "variants": [
+            "à esquerda",
+            "left"
+          ],
+          "why": "Turn left indica a ação antes de chegar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-47bf8e7b829545a8",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas etapas para chegar a uma loja.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-522631724ed84023",
+          "value": "Walk two blocks. Turn right at the hotel.",
+          "variants": [],
+          "why": "Inclua distância e curva com referência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-644c5dbdee4c484f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. A estação fica longe daqui?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a1019edee5a74b1d",
+          "value": "Is the station far from here?",
+          "variants": [],
+          "why": "From here marca o ponto de partida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6d437bdc288b4106",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde a pessoa deve virar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9ff2e753890846bb",
+          "value": "no banco",
+          "variants": [
+            "banco",
+            "at the bank"
+          ],
+          "why": "At the bank identifica a esquina."
+        },
+        "source": "Walk past the school and turn right at the bank."
+      },
+      {
+        "version": 1,
+        "id": "r-09c493c46d8b46aa",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça para repetir uma direção e agradeça.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f3fd27385bc64863",
+          "value": "Can you say that again? Thank you.",
+          "variants": [],
+          "why": "Peça repetição sem insistir de forma brusca."
+        }
+      }
+    ]
+  }
+}

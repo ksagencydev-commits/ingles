@@ -1,0 +1,1820 @@
+[
+  {
+    "version": 1,
+    "id": "a1",
+    "level": "A1",
+    "title": "Beginner",
+    "units": [
+      {
+        "version": 1,
+        "id": "a1-u01",
+        "level": "A1",
+        "title": "First Steps",
+        "topics": [
+          "Alfabeto e soletração",
+          "Fonética e sons básicos",
+          "Cumprimentos e despedidas",
+          "Expressões essenciais",
+          "Apresentação pessoal"
+        ],
+        "lessons": [
+          "a1-u01-spelling",
+          "a1-u01-sounds",
+          "a1-u01-greetings",
+          "a1-u01-essentials",
+          "a1-u01-introductions"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u02",
+        "level": "A1",
+        "title": "Who I Am",
+        "topics": [
+          "Pronomes pessoais",
+          "Verbo To Be afirmativo",
+          "Verbo To Be negativo",
+          "Verbo To Be interrogativo",
+          "Contrações e respostas curtas"
+        ],
+        "lessons": [
+          "a1-u02-subjects",
+          "a1-u02-positive",
+          "a1-u02-negative",
+          "a1-u02-questions",
+          "a1-u02-short-answers"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u03",
+        "level": "A1",
+        "title": "The World Around Me",
+        "topics": [
+          "Artigos A e An",
+          "Artigo The",
+          "Singular e plural",
+          "Adjetivos e ordem básica",
+          "This, That, These e Those"
+        ],
+        "lessons": [
+          "a1-u03-articles",
+          "a1-u03-definite",
+          "a1-u03-plurals",
+          "a1-u03-adjectives",
+          "a1-u03-pointing"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u04",
+        "level": "A1",
+        "title": "My Family and Friends",
+        "topics": [
+          "Adjetivos possessivos",
+          "Pronomes possessivos",
+          "Possessive 's",
+          "Have e Has",
+          "Aparência física e personalidade"
+        ],
+        "lessons": [
+          "a1-u04-possessives",
+          "a1-u04-independent",
+          "a1-u04-ownership",
+          "a1-u04-have",
+          "a1-u04-describing"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u05",
+        "level": "A1",
+        "title": "Numbers and Time",
+        "topics": [
+          "Números cardinais e ordinais",
+          "Horas",
+          "Dias da semana",
+          "Meses e estações",
+          "Datas, aniversários e calendários"
+        ],
+        "lessons": [
+          "a1-u05-numbers",
+          "a1-u05-time",
+          "a1-u05-days",
+          "a1-u05-months",
+          "a1-u05-dates"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u06",
+        "level": "A1",
+        "title": "My Daily Routine",
+        "topics": [
+          "Simple Present afirmativo",
+          "Terceira pessoa: S, ES e IES",
+          "Simple Present negativo",
+          "Simple Present interrogativo",
+          "Respostas curtas com Do e Does"
+        ],
+        "lessons": [
+          "a1-u06-habits",
+          "a1-u06-endings",
+          "a1-u06-negative-habits",
+          "a1-u06-routine-questions",
+          "a1-u06-short-replies"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u07",
+        "level": "A1",
+        "title": "Asking Questions",
+        "topics": [
+          "What, Who e Where",
+          "When e Why",
+          "How, How Old e How Often",
+          "Advérbios de frequência",
+          "Ordem das palavras em perguntas"
+        ],
+        "lessons": [
+          "a1-u07-information",
+          "a1-u07-reason",
+          "a1-u07-how",
+          "a1-u07-frequency",
+          "a1-u07-order"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u08",
+        "level": "A1",
+        "title": "My Home",
+        "topics": [
+          "There Is e There Are afirmativos",
+          "Formas negativas",
+          "Formas interrogativas",
+          "Preposições de lugar",
+          "Descrição de ambientes"
+        ],
+        "lessons": [
+          "a1-u08-home-tour",
+          "a1-u08-missing",
+          "a1-u08-housing",
+          "a1-u08-place",
+          "a1-u08-rooms"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u09",
+        "level": "A1",
+        "title": "Food and Drinks",
+        "topics": [
+          "Countable e Uncountable Nouns",
+          "Some e Any",
+          "Much, Many e A Lot Of",
+          "Like, Love e Hate",
+          "Would Like e pedidos educados"
+        ],
+        "lessons": [
+          "a1-u09-countable",
+          "a1-u09-some-any",
+          "a1-u09-quantities",
+          "a1-u09-preferences",
+          "a1-u09-orders"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u10",
+        "level": "A1",
+        "title": "Around the City",
+        "topics": [
+          "Imperativo afirmativo",
+          "Imperativo negativo",
+          "Preposições de movimento",
+          "Object Pronouns",
+          "Pedir e fornecer direções"
+        ],
+        "lessons": [
+          "a1-u10-commands",
+          "a1-u10-warnings",
+          "a1-u10-movement",
+          "a1-u10-objects",
+          "a1-u10-directions"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u11",
+        "level": "A1",
+        "title": "What Can You Do?",
+        "topics": [
+          "Can para habilidades",
+          "Can't",
+          "Perguntas e respostas com Can",
+          "Pedidos e permissões",
+          "Verbos de ação"
+        ],
+        "lessons": [
+          "a1-u11-talents",
+          "a1-u11-limits",
+          "a1-u11-skills",
+          "a1-u11-requests",
+          "a1-u11-movement"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u12",
+        "level": "A1",
+        "title": "What's Happening?",
+        "topics": [
+          "Present Continuous afirmativo",
+          "Regras do ING",
+          "Present Continuous negativo",
+          "Present Continuous interrogativo",
+          "Simple Present versus Present Continuous"
+        ],
+        "lessons": [
+          "a1-u12-ongoing",
+          "a1-u12-ing",
+          "a1-u12-not-now",
+          "a1-u12-ongoing-questions",
+          "a1-u12-habit-now"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u13",
+        "level": "A1",
+        "title": "Let's Go Shopping",
+        "topics": [
+          "How Much e How Many",
+          "Preços e moedas",
+          "One e Ones",
+          "Adjetivos descritivos e intensificadores",
+          "Expressões utilizadas em compras"
+        ],
+        "lessons": [
+          "a1-u13-quantities",
+          "a1-u13-prices",
+          "a1-u13-replacement",
+          "a1-u13-fit",
+          "a1-u13-shopping"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u14",
+        "level": "A1",
+        "title": "Yesterday and Today",
+        "topics": [
+          "Preposições de tempo In, On e At",
+          "Was e Were afirmativos",
+          "Was e Were negativos e interrogativos",
+          "Introdução ao Simple Past",
+          "Expressões de tempo passado"
+        ],
+        "lessons": [
+          "a1-u14-time-prepositions",
+          "a1-u14-past-be",
+          "a1-u14-past-check",
+          "a1-u14-past-actions",
+          "a1-u14-time-markers"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "a1-u15",
+        "level": "A1",
+        "title": "Beginner Challenge",
+        "topics": [
+          "Revisão gramatical",
+          "Revisão de vocabulário",
+          "Leitura, interpretação e tradução",
+          "Listening, Speaking e Conversation",
+          "Avaliação final A1"
+        ],
+        "lessons": [
+          "a1-u15-grammar-map",
+          "a1-u15-word-links",
+          "a1-u15-meaning",
+          "a1-u15-listen-respond",
+          "a1-u15-final"
+        ]
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "id": "a2",
+    "level": "A2",
+    "title": "Elementary",
+    "units": [
+      {
+        "version": 1,
+        "id": "a2-u01",
+        "level": "A2",
+        "title": "Stories from the Past",
+        "topics": [
+          "Simple Past com verbos regulares",
+          "Verbos irregulares",
+          "Simple Past negativo",
+          "Simple Past interrogativo",
+          "Pronúncia da terminação ED"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u02",
+        "level": "A2",
+        "title": "What Was Happening?",
+        "topics": [
+          "Past Continuous afirmativo",
+          "Past Continuous negativo",
+          "Past Continuous interrogativo",
+          "Simple Past versus Past Continuous",
+          "When e While"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u03",
+        "level": "A2",
+        "title": "My Future Plans",
+        "topics": [
+          "Future with Will",
+          "Will negativo e interrogativo",
+          "Going To",
+          "Will versus Going To",
+          "Present Continuous para planos futuros"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u04",
+        "level": "A2",
+        "title": "Life Experiences",
+        "topics": [
+          "Introdução ao Present Perfect",
+          "Past Participles",
+          "Ever e Never",
+          "Already, Yet e Just",
+          "Present Perfect versus Simple Past"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u05",
+        "level": "A2",
+        "title": "Comparing the World",
+        "topics": [
+          "Comparativos curtos",
+          "Comparativos longos",
+          "Superlativos",
+          "Comparativos irregulares",
+          "As...As"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u06",
+        "level": "A2",
+        "title": "How Much Is Enough?",
+        "topics": [
+          "Much, Many e A Lot Of",
+          "Few e A Few",
+          "Little e A Little",
+          "Too e Enough",
+          "All, Both, Most e None"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u07",
+        "level": "A2",
+        "title": "Health and Advice",
+        "topics": [
+          "Should",
+          "Must e Mustn't",
+          "Have To e Don't Have To",
+          "Diferenças entre obrigação e conselho",
+          "Expressões para aconselhamento"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u08",
+        "level": "A2",
+        "title": "Possibilities and Abilities",
+        "topics": [
+          "Could e Couldn't para habilidades passadas",
+          "Could para pedidos",
+          "May e Might",
+          "Permissões",
+          "Comparação entre Modal Verbs"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u09",
+        "level": "A2",
+        "title": "People and Relationships",
+        "topics": [
+          "Object Pronouns",
+          "Reflexive Pronouns",
+          "Someone, Anyone e Everyone",
+          "Something, Anything, Nothing e Everything",
+          "Each Other"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u10",
+        "level": "A2",
+        "title": "Things I Love Doing",
+        "topics": [
+          "Gerund após Like, Love, Hate e Enjoy",
+          "Infinitive após Want, Need e Hope",
+          "Would Like To",
+          "Infinitivo de finalidade",
+          "Introdução a Gerund versus Infinitive"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u11",
+        "level": "A2",
+        "title": "Connecting Ideas",
+        "topics": [
+          "And, But, Or e So",
+          "Because e Because Of",
+          "Although e Even Though",
+          "Conectores de sequência",
+          "Advérbios de modo e intensidade"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u12",
+        "level": "A2",
+        "title": "Everyday English",
+        "topics": [
+          "Introdução aos Phrasal Verbs",
+          "Phrasal Verbs de rotina",
+          "Phrasal Verbs de comunicação",
+          "Phrasal Verbs de movimento",
+          "Phrasal Verbs separáveis e inseparáveis"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u13",
+        "level": "A2",
+        "title": "If This Happens",
+        "topics": [
+          "Zero Conditional",
+          "First Conditional",
+          "If versus When",
+          "Introdução ao Unless",
+          "Condições e consequências"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u14",
+        "level": "A2",
+        "title": "Travelling Abroad",
+        "topics": [
+          "Revisão de preposições",
+          "Pedidos educados com Can e Could",
+          "Would You Like e Would You Mind",
+          "Sugestões",
+          "Introdução às perguntas indiretas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "a2-u15",
+        "level": "A2",
+        "title": "Elementary Challenge",
+        "topics": [
+          "Revisão dos tempos verbais",
+          "Revisão de modais e vocabulário",
+          "Reading, Writing e Translation",
+          "Listening, Speaking e Conversation",
+          "Avaliação final A2"
+        ],
+        "lessons": []
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "id": "b1",
+    "level": "B1",
+    "title": "Intermediate",
+    "units": [
+      {
+        "version": 1,
+        "id": "b1-u01",
+        "level": "B1",
+        "title": "Mastering the Present",
+        "topics": [
+          "Simple Present avançado",
+          "Present Continuous avançado",
+          "Stative e Dynamic Verbs",
+          "advérbios",
+          "escolha do tempo verbal conforme o contexto"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u02",
+        "level": "B1",
+        "title": "Experiences and Achievements",
+        "topics": [
+          "Present Perfect",
+          "Since e For",
+          "Ever, Never, Already, Yet e Just",
+          "comparação com Simple Past",
+          "experiências e resultados"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u03",
+        "level": "B1",
+        "title": "Actions Over Time",
+        "topics": [
+          "Present Perfect Continuous afirmativo",
+          "negativo",
+          "interrogativo",
+          "comparação com Present Perfect",
+          "duração e continuidade"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u04",
+        "level": "B1",
+        "title": "Before It Happened",
+        "topics": [
+          "Past Perfect afirmativo",
+          "negativo",
+          "interrogativo",
+          "comparação com Simple Past",
+          "Narrative Tenses"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u05",
+        "level": "B1",
+        "title": "The Future Ahead",
+        "topics": [
+          "Will e Going To",
+          "Present Continuous para compromissos",
+          "Simple Present para horários",
+          "Future Time Clauses",
+          "introdução ao Future Continuous"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u06",
+        "level": "B1",
+        "title": "Things Have Changed",
+        "topics": [
+          "Used To",
+          "Would para hábitos passados",
+          "comparação com Simple Past",
+          "Be Used To",
+          "Get Used To"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u07",
+        "level": "B1",
+        "title": "Imagining Possibilities",
+        "topics": [
+          "Zero e First Conditional",
+          "Second Conditional",
+          "First versus Second Conditional",
+          "Unless e As Long As",
+          "In Case e possibilidades"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u08",
+        "level": "B1",
+        "title": "Possibility and Deduction",
+        "topics": [
+          "May, Might e Could",
+          "Must para dedução",
+          "Can't para dedução",
+          "Should para expectativa",
+          "comparação de modais"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u09",
+        "level": "B1",
+        "title": "How Things Are Made",
+        "topics": [
+          "Introdução à Passive Voice",
+          "presente",
+          "passado",
+          "futuro e modais",
+          "Active versus Passive Voice"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u10",
+        "level": "B1",
+        "title": "What Did They Say?",
+        "topics": [
+          "Direct Speech",
+          "Reported Statements",
+          "Backshift",
+          "Reported Questions",
+          "Reported Commands e Requests"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u11",
+        "level": "B1",
+        "title": "Describing People and Things",
+        "topics": [
+          "Who, Which e That",
+          "Where, When e Whose",
+          "Defining Relative Clauses",
+          "Non-defining Relative Clauses",
+          "omissão de pronomes relativos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u12",
+        "level": "B1",
+        "title": "Asking More Naturally",
+        "topics": [
+          "Question Tags",
+          "Question Tags em diferentes tempos",
+          "Indirect Questions",
+          "ordem das palavras",
+          "formalidade"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u13",
+        "level": "B1",
+        "title": "Verb Patterns",
+        "topics": [
+          "Gerund",
+          "Infinitive",
+          "Object + Infinitive",
+          "Stop, Remember e Try",
+          "Make, Let e Help"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u14",
+        "level": "B1",
+        "title": "Natural Everyday English",
+        "topics": [
+          "Phrasal Verbs de comunicação",
+          "trabalho e estudo",
+          "relacionamentos",
+          "separáveis e inseparáveis",
+          "múltiplos significados"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u15",
+        "level": "B1",
+        "title": "Building New Words",
+        "topics": [
+          "Prefixos negativos",
+          "prefixos de repetição e intensidade",
+          "sufixos de substantivos",
+          "sufixos de adjetivos e advérbios",
+          "Word Families"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u16",
+        "level": "B1",
+        "title": "Words That Go Together",
+        "topics": [
+          "Introdução às Collocations",
+          "Make e Do",
+          "Take, Have e Get",
+          "Adjective + Noun",
+          "Dependent Prepositions"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u17",
+        "level": "B1",
+        "title": "Expressing My Opinion",
+        "topics": [
+          "Expressar opiniões",
+          "concordar e discordar",
+          "razões e exemplos",
+          "contraste e consequência",
+          "estrutura argumentativa"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u18",
+        "level": "B1",
+        "title": "English for Work and Study",
+        "topics": [
+          "Formal versus Informal English",
+          "e-mails",
+          "solicitações e reclamações",
+          "apresentações",
+          "relatórios e resumos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u19",
+        "level": "B1",
+        "title": "Beyond Literal Meaning",
+        "topics": [
+          "Idioms",
+          "linguagem figurada",
+          "inferência contextual",
+          "falsos cognatos",
+          "tom, intenção e humor"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b1-u20",
+        "level": "B1",
+        "title": "Intermediate Challenge",
+        "topics": [
+          "Revisão verbal",
+          "gramática e vocabulário",
+          "leitura crítica, escrita e tradução",
+          "listening e speaking",
+          "avaliação final B1"
+        ],
+        "lessons": []
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "id": "b2",
+    "level": "B2",
+    "title": "Upper Intermediate",
+    "units": [
+      {
+        "version": 1,
+        "id": "b2-u01",
+        "level": "B2",
+        "title": "Mastering English Tenses",
+        "topics": [
+          "Revisão dos tempos simples",
+          "tempos contínuos",
+          "tempos perfeitos",
+          "contraste entre aspectos verbais",
+          "aplicação contextual"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u02",
+        "level": "B2",
+        "title": "Looking Back",
+        "topics": [
+          "Past Perfect Continuous afirmativo",
+          "negativo e interrogativo",
+          "comparação com Past Perfect",
+          "Narrative Tenses avançados",
+          "cronologia narrativa"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u03",
+        "level": "B2",
+        "title": "World of Tomorrow",
+        "topics": [
+          "Future Continuous",
+          "Future Perfect",
+          "Future Perfect Continuous",
+          "Future in the Past",
+          "previsões e planejamento"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u04",
+        "level": "B2",
+        "title": "What Could Have Been",
+        "topics": [
+          "Third Conditional",
+          "Second versus Third Conditional",
+          "Mixed Conditionals passado-presente",
+          "presente-passado",
+          "Provided That, Supposing e Otherwise"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u05",
+        "level": "B2",
+        "title": "Making Deductions",
+        "topics": [
+          "Must Have e Can't Have",
+          "May Have, Might Have e Could Have",
+          "Should Have e Ought To Have",
+          "Needn't Have versus Didn't Need To",
+          "Modal Perfect"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u06",
+        "level": "B2",
+        "title": "Advanced Passive Voice",
+        "topics": [
+          "Perfect Passive",
+          "Continuous Passive",
+          "passiva com dois objetos",
+          "Impersonal Passive",
+          "Personal Passive"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u07",
+        "level": "B2",
+        "title": "Having Things Done",
+        "topics": [
+          "Causative Have",
+          "Causative Get",
+          "Have Someone Do",
+          "Get Someone To Do",
+          "Make, Let, Have e Get"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u08",
+        "level": "B2",
+        "title": "Wishes and Regrets",
+        "topics": [
+          "Wish + Past Simple",
+          "Wish + Past Perfect",
+          "Wish + Would",
+          "If Only",
+          "Would Rather e It's Time"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u09",
+        "level": "B2",
+        "title": "Reporting Information",
+        "topics": [
+          "Reported Speech avançado",
+          "Admit, Deny e Suggest",
+          "Warn, Advise e Recommend",
+          "Reporting Verb Patterns",
+          "exceções de Backshift"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u10",
+        "level": "B2",
+        "title": "Complex Descriptions",
+        "topics": [
+          "Relative Clauses avançadas",
+          "preposições em Relative Clauses",
+          "Reduced Relative Clauses",
+          "Present Participle Clauses",
+          "Past Participle Clauses"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u11",
+        "level": "B2",
+        "title": "Emphasis and Inversion",
+        "topics": [
+          "Never e Rarely",
+          "Seldom e Hardly",
+          "Not Only...But Also",
+          "So e Such",
+          "introdução às Cleft Sentences"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u12",
+        "level": "B2",
+        "title": "Connecting Complex Ideas",
+        "topics": [
+          "Contraste e concessão",
+          "causa e consequência",
+          "adição e exemplificação",
+          "Discourse Markers",
+          "coesão e coerência"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u13",
+        "level": "B2",
+        "title": "Natural and Fluent English",
+        "topics": [
+          "Phrasal Verbs polissêmicos",
+          "inglês profissional e tecnológico",
+          "emoções",
+          "Idioms",
+          "linguagem literal e figurada"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u14",
+        "level": "B2",
+        "title": "Precision in Vocabulary",
+        "topics": [
+          "Collocations avançadas",
+          "sinônimos",
+          "Gradable e Non-gradable Adjectives",
+          "intensificadores",
+          "conotações"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u15",
+        "level": "B2",
+        "title": "Formal and Informal English",
+        "topics": [
+          "Registros linguísticos",
+          "linguagem formal e coloquial",
+          "introdução à Nominalisation",
+          "diplomacia",
+          "Hedging"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u16",
+        "level": "B2",
+        "title": "English for Business",
+        "topics": [
+          "E-mails profissionais",
+          "propostas e apresentações",
+          "negociação",
+          "reuniões",
+          "relatórios"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u17",
+        "level": "B2",
+        "title": "English for Technology",
+        "topics": [
+          "Documentação técnica",
+          "programação",
+          "requisitos e especificações",
+          "bugs e soluções",
+          "produtos e projetos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u18",
+        "level": "B2",
+        "title": "Critical Reading and Media",
+        "topics": [
+          "Ideias principais e secundárias",
+          "fatos e opiniões",
+          "inferência",
+          "perspectiva e viés",
+          "síntese e comparação de fontes"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u19",
+        "level": "B2",
+        "title": "Art of Argumentation",
+        "topics": [
+          "Teses",
+          "evidências",
+          "contra-argumentação",
+          "refutação e persuasão",
+          "conclusão"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "b2-u20",
+        "level": "B2",
+        "title": "Upper Intermediate Challenge",
+        "topics": [
+          "Gramática",
+          "vocabulário",
+          "Reading, Writing e Translation",
+          "Listening, Speaking e Debate",
+          "avaliação final B2"
+        ],
+        "lessons": []
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "id": "c1",
+    "level": "C1",
+    "title": "Advanced",
+    "units": [
+      {
+        "version": 1,
+        "id": "c1-u01",
+        "level": "C1",
+        "title": "Beyond the Basics",
+        "topics": [
+          "Revisão avançada dos tempos verbais",
+          "aspectos verbais",
+          "Stative Verbs especiais",
+          "consistência temporal",
+          "erros complexos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u02",
+        "level": "C1",
+        "title": "The Power of Inversion",
+        "topics": [
+          "Inversão negativa",
+          "Hardly, Scarcely e No Sooner",
+          "Only After, Only When e Only Then",
+          "Under No Circumstances",
+          "inversão condicional"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u03",
+        "level": "C1",
+        "title": "Emphasis and Focus",
+        "topics": [
+          "It-cleft Sentences",
+          "What-cleft Sentences",
+          "Pseudo-cleft Sentences",
+          "Fronting",
+          "Emphatic Do, Does e Did"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u04",
+        "level": "C1",
+        "title": "Hypothetical Worlds",
+        "topics": [
+          "Mixed Conditionals avançados",
+          "Had I Known e Were I To",
+          "But For",
+          "condicionais implícitas",
+          "alternativas ao If"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u05",
+        "level": "C1",
+        "title": "The Subjunctive",
+        "topics": [
+          "Mandative Subjunctive",
+          "exigências formais",
+          "It Is Essential That",
+          "expressões fixas",
+          "diferenças entre variedades linguísticas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u06",
+        "level": "C1",
+        "title": "Degrees of Certainty",
+        "topics": [
+          "Modal Verbs avançados",
+          "modalidade epistêmica",
+          "modalidade deôntica",
+          "Modal Perfect",
+          "graus de probabilidade"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u07",
+        "level": "C1",
+        "title": "Complex Sentence Structures",
+        "topics": [
+          "Orações subordinadas",
+          "Noun Clauses",
+          "Adverbial Clauses",
+          "Participle Clauses",
+          "Absolute Clauses"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u08",
+        "level": "C1",
+        "title": "Saying More with Less",
+        "topics": [
+          "Ellipsis",
+          "Substitution",
+          "omissão em diálogos",
+          "redução de orações",
+          "concisão"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u09",
+        "level": "C1",
+        "title": "Advanced Passive and Reporting",
+        "topics": [
+          "Passive Reporting Structures",
+          "Perfect Infinitives",
+          "Get Passive",
+          "Reporting Verbs sofisticados",
+          "distanciamento e cautela"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u10",
+        "level": "C1",
+        "title": "The Language of Abstraction",
+        "topics": [
+          "Nominalisation",
+          "transformação de verbos em substantivos",
+          "transformação de adjetivos em substantivos",
+          "densidade lexical",
+          "clareza"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u11",
+        "level": "C1",
+        "title": "Hedging and Diplomacy",
+        "topics": [
+          "Incerteza",
+          "Tentative Language",
+          "Academic Hedging",
+          "críticas indiretas",
+          "negociação diplomática"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u12",
+        "level": "C1",
+        "title": "Mastering Discourse",
+        "topics": [
+          "Discourse Markers",
+          "concessão",
+          "reformulação",
+          "coesão referencial",
+          "progressão temática"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u13",
+        "level": "C1",
+        "title": "Vocabulary with Precision",
+        "topics": [
+          "Sinônimos",
+          "conotação e denotação",
+          "polissemia",
+          "intensificadores",
+          "precisão lexical"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u14",
+        "level": "C1",
+        "title": "Advanced Word Formation",
+        "topics": [
+          "Prefixos e sufixos",
+          "palavras compostas",
+          "derivação e conversão",
+          "famílias acadêmicas",
+          "inferência lexical"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u15",
+        "level": "C1",
+        "title": "Natural Expressions",
+        "topics": [
+          "Phrasal Verbs avançados",
+          "Idioms sofisticados",
+          "Collocations acadêmicas",
+          "Collocations profissionais",
+          "adequação contextual"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u16",
+        "level": "C1",
+        "title": "Understanding the Unspoken",
+        "topics": [
+          "Pragmática",
+          "significados implícitos",
+          "pressuposições",
+          "ironia e sarcasmo",
+          "intenção e contexto cultural"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u17",
+        "level": "C1",
+        "title": "Different Voices of English",
+        "topics": [
+          "Inglês americano e britânico",
+          "outras variedades",
+          "regionalismos",
+          "Connected Speech",
+          "compreensão de sotaques"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u18",
+        "level": "C1",
+        "title": "Academic Reading",
+        "topics": [
+          "Artigos científicos",
+          "hipóteses",
+          "evidências",
+          "correlação e causalidade",
+          "síntese de fontes"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u19",
+        "level": "C1",
+        "title": "Academic Writing",
+        "topics": [
+          "Ensaios acadêmicos",
+          "teses",
+          "paráfrase e resumo",
+          "integração de fontes",
+          "conclusões e revisão"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u20",
+        "level": "C1",
+        "title": "Professional Excellence",
+        "topics": [
+          "Correspondência profissional",
+          "relatórios e propostas",
+          "apresentações executivas",
+          "negociação",
+          "entrevistas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u21",
+        "level": "C1",
+        "title": "Technology and Innovation",
+        "topics": [
+          "Documentação técnica",
+          "inteligência artificial",
+          "comunicação entre desenvolvedores",
+          "requisitos",
+          "arquiteturas de software"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u22",
+        "level": "C1",
+        "title": "Literature and Creative Expression",
+        "topics": [
+          "Metáforas e simbolismo",
+          "perspectiva narrativa",
+          "personagens",
+          "subtexto",
+          "escrita criativa"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u23",
+        "level": "C1",
+        "title": "The Art of Persuasion",
+        "topics": [
+          "Argumentação avançada",
+          "refutação",
+          "retórica",
+          "falácias",
+          "adaptação ao público"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u24",
+        "level": "C1",
+        "title": "Advanced Translation and Mediation",
+        "topics": [
+          "Equivalências naturais",
+          "expressões idiomáticas",
+          "registros",
+          "mediação",
+          "revisão de traduções"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c1-u25",
+        "level": "C1",
+        "title": "Advanced Challenge",
+        "topics": [
+          "Gramática avançada",
+          "precisão vocabular",
+          "Reading, Writing e Translation",
+          "Listening, Speaking e Debate",
+          "avaliação final C1"
+        ],
+        "lessons": []
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "id": "c2",
+    "level": "C2",
+    "title": "Proficiency",
+    "units": [
+      {
+        "version": 1,
+        "id": "c2-u01",
+        "level": "C2",
+        "title": "Grammatical Mastery",
+        "topics": [
+          "Nuances dos tempos verbais",
+          "aspectos verbais sofisticados",
+          "estruturas complexas",
+          "ambiguidades gramaticais",
+          "edição linguística"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u02",
+        "level": "C2",
+        "title": "Advanced Syntax",
+        "topics": [
+          "Subordinação complexa",
+          "coordenação avançada",
+          "ordem marcada",
+          "estruturas descontínuas",
+          "variações sintáticas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u03",
+        "level": "C2",
+        "title": "The Art of Emphasis",
+        "topics": [
+          "Inversões sofisticadas",
+          "estruturas enfáticas",
+          "Fronting avançado",
+          "Cleft Structures",
+          "efeitos estilísticos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u04",
+        "level": "C2",
+        "title": "Beyond Hypotheticals",
+        "topics": [
+          "Condicionais complexas",
+          "hipóteses implícitas",
+          "situações contrafactuais",
+          "alternativas sintáticas",
+          "argumentação hipotética"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u05",
+        "level": "C2",
+        "title": "Modality and Nuance",
+        "topics": [
+          "Modalidade avançada",
+          "graus de certeza",
+          "obrigação e permissão",
+          "ambiguidade modal",
+          "interpretação contextual"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u06",
+        "level": "C2",
+        "title": "Semantic Precision",
+        "topics": [
+          "Diferenças sutis entre sinônimos",
+          "conotações",
+          "ambiguidade lexical",
+          "polissemia",
+          "precisão contextual"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u07",
+        "level": "C2",
+        "title": "Lexical Sophistication",
+        "topics": [
+          "Vocabulário sofisticado",
+          "formação avançada de palavras",
+          "expressões especializadas",
+          "restrições lexicais",
+          "adequação vocabular"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u08",
+        "level": "C2",
+        "title": "Idiomatic Mastery",
+        "topics": [
+          "Idioms avançados",
+          "Phrasal Verbs complexos",
+          "expressões culturais",
+          "significados não literais",
+          "naturalidade"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u09",
+        "level": "C2",
+        "title": "Pragmatics and Implicature",
+        "topics": [
+          "Implicaturas",
+          "pressuposições",
+          "atos de fala",
+          "comunicação indireta",
+          "interpretação de intenções"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u10",
+        "level": "C2",
+        "title": "Humour, Irony and Satire",
+        "topics": [
+          "Humor linguístico",
+          "jogos de palavras",
+          "ironia",
+          "sarcasmo",
+          "sátira"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u11",
+        "level": "C2",
+        "title": "Rhetorical Mastery",
+        "topics": [
+          "Ethos, Pathos e Logos",
+          "recursos retóricos",
+          "paralelismo",
+          "estratégias persuasivas",
+          "análise de discursos"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u12",
+        "level": "C2",
+        "title": "Discourse and Cohesion",
+        "topics": [
+          "Organização de discursos extensos",
+          "coesão lexical",
+          "progressão temática",
+          "referências complexas",
+          "coerência global"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u13",
+        "level": "C2",
+        "title": "Registers and Style",
+        "topics": [
+          "Linguagem acadêmica",
+          "linguagem profissional",
+          "linguagem literária",
+          "linguagem coloquial",
+          "adaptação de registro"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u14",
+        "level": "C2",
+        "title": "English Across Cultures",
+        "topics": [
+          "Variedades globais do inglês",
+          "diferenças culturais",
+          "regionalismos",
+          "comunicação intercultural",
+          "adequação sociolinguística"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u15",
+        "level": "C2",
+        "title": "Advanced Phonetics",
+        "topics": [
+          "IPA avançado",
+          "Connected Speech",
+          "ritmo",
+          "entonação",
+          "variação fonética e sotaques"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u16",
+        "level": "C2",
+        "title": "Academic Excellence",
+        "topics": [
+          "Leitura científica",
+          "avaliação de argumentos",
+          "síntese de pesquisas",
+          "escrita acadêmica sofisticada",
+          "apresentações acadêmicas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u17",
+        "level": "C2",
+        "title": "Professional Communication",
+        "topics": [
+          "Negociações complexas",
+          "liderança",
+          "comunicação executiva",
+          "resolução de conflitos",
+          "apresentações profissionais"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u18",
+        "level": "C2",
+        "title": "Technical Mastery",
+        "topics": [
+          "Documentação especializada",
+          "arquitetura de software",
+          "inteligência artificial",
+          "cibersegurança",
+          "comunicação científica e tecnológica"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u19",
+        "level": "C2",
+        "title": "Literary Analysis",
+        "topics": [
+          "Narradores",
+          "perspectivas",
+          "simbolismo",
+          "intertextualidade",
+          "interpretação crítica"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u20",
+        "level": "C2",
+        "title": "Creative Writing",
+        "topics": [
+          "Construção narrativa",
+          "personagens complexos",
+          "diálogos naturais",
+          "estilo autoral",
+          "revisão literária"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u21",
+        "level": "C2",
+        "title": "Philosophy and Critical Thinking",
+        "topics": [
+          "Conceitos abstratos",
+          "argumentos filosóficos",
+          "dilemas éticos",
+          "análise de falácias",
+          "reflexão crítica"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u22",
+        "level": "C2",
+        "title": "Advanced Debate",
+        "topics": [
+          "Debates estruturados",
+          "contra-argumentação",
+          "refutação sofisticada",
+          "improvisação",
+          "síntese de perspectivas"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u23",
+        "level": "C2",
+        "title": "Translation Mastery",
+        "topics": [
+          "Tradução literária",
+          "tradução acadêmica",
+          "tradução técnica",
+          "adaptação cultural",
+          "revisão e edição"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u24",
+        "level": "C2",
+        "title": "Natural Communication",
+        "topics": [
+          "Conversação espontânea",
+          "reformulação imediata",
+          "comunicação em situações inesperadas",
+          "adaptação ao interlocutor",
+          "fluidez e clareza"
+        ],
+        "lessons": []
+      },
+      {
+        "version": 1,
+        "id": "c2-u25",
+        "level": "C2",
+        "title": "Proficiency Challenge",
+        "topics": [
+          "Revisão cumulativa A1–C2",
+          "interpretação avançada",
+          "escrita e tradução",
+          "compreensão auditiva e expressão oral",
+          "avaliação final C2"
+        ],
+        "lessons": []
+      }
+    ]
+  }
+]

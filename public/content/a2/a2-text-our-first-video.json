@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-our-first-video",
+  "version": 1,
+  "level": "A2",
+  "name": "Our First Video",
+  "theme": "Tecnologia",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    25
+  ],
+  "title": "Our First Video",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-our-first-video-b6a968cd",
+        "version": 1,
+        "en": "We recorded a cooking video yesterday. The pictures looked great, but we forgot to turn on the microphone.",
+        "pt": "Gravamos um vídeo de culinária ontem. As imagens ficaram ótimas, mas esquecemos de ligar o microfone.",
+        "alternatives": [
+          "Gravamos um vídeo de culinária ontem. As imagens ficaram excelentes, mas esquecemos de ligar o microfone."
+        ],
+        "english": [
+          "We recorded a cooking video yesterday. The pictures looked great, but we forgot to switch on the microphone."
+        ],
+        "synonyms": [
+          [
+            "turn on",
+            "ligar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Forget to indica que uma ação necessária não foi realizada."
+      },
+      {
+        "id": "a2-text-our-first-video-c17e7525",
+        "version": 1,
+        "en": "Tonight we are going to record the instructions again.",
+        "pt": "Hoje à noite vamos gravar as instruções de novo.",
+        "alternatives": [
+          "Hoje à noite vamos gravar as instruções novamente."
+        ],
+        "english": [
+          "Tonight we're going to record the instructions again."
+        ],
+        "synonyms": [
+          [
+            "record",
+            "gravar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Going to expressa uma intenção já definida."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "turn on · ligar",
+    "record · gravar"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-our-first-video-question",
+      "version": 1,
+      "prompt": "O que deu errado na gravação?",
+      "value": "O microfone estava desligado.",
+      "variants": [],
+      "why": "A imagem foi gravada sem a voz."
+    }
+  ]
+}

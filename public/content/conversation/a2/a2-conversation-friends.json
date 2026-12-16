@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-friends",
+  "title": "Um mal-entendido",
+  "level": "A2",
+  "context": "Uma amiga ficou esperando uma resposta.",
+  "objective": "Explique o que estava acontecendo e retome a conversa.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-friends-start",
+      "speaker": "Lia",
+      "en": "I felt upset when you didn't answer my message yesterday.",
+      "pt": "Fiquei chateada quando você não respondeu à minha mensagem ontem.",
+      "next": [
+        "a2-conversation-friends-a",
+        "a2-conversation-friends-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-friends-a",
+      "speaker": "Você",
+      "en": "I'm sorry. I was driving when you wrote to me.",
+      "pt": "Desculpe. Eu estava dirigindo quando você me escreveu.",
+      "next": [
+        "a2-conversation-friends-aend"
+      ],
+      "why": "Was driving descreve a ação em andamento quando a mensagem chegou."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-friends-aend",
+      "speaker": "Lia",
+      "en": "I understand. Can we talk now?",
+      "pt": "Entendo. Podemos conversar agora?",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-friends-b",
+      "speaker": "Você",
+      "en": "I didn't see it until this morning. Are you free to talk?",
+      "pt": "Só vi a mensagem hoje de manhã. Você está livre para conversar?",
+      "next": [
+        "a2-conversation-friends-bend"
+      ],
+      "why": "Didn't ... until indica que algo só aconteceu depois do limite mencionado."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-friends-bend",
+      "speaker": "Lia",
+      "en": "Yes, thanks for asking. Let's sit outside.",
+      "pt": "Sim, obrigada por perguntar. Vamos sentar lá fora.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Lia",
+    "Você"
+  ],
+  "vocabulary": [
+    "message=mensagem",
+    "upset=chateada"
+  ],
+  "expressions": [
+    "I'm sorry. I was driving when you wrote to me.=Desculpe. Eu estava dirigindo quando você me escreveu.",
+    "I didn't see it until this morning. Are you free to talk?=Só vi a mensagem hoje de manhã. Você está livre para conversar?"
+  ]
+}

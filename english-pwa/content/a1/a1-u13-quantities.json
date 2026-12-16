@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "id": "a1-u13-quantities",
+  "level": "A1",
+  "unit": "a1-u13",
+  "title": "How Much or How Many?",
+  "pt": "How Much e How Many",
+  "objectives": [
+    "Distinguir preço de quantidade",
+    "Perguntar por unidades e materiais"
+  ],
+  "requires": [
+    "a1-u12-habit-now"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7c78606a014e4adf",
+      "title": "Para que serve",
+      "body": "Em uma loja de tecidos, How much fabric do you need? pede a quantidade de tecido. Como fabric indica material, usamos how much. Se a loja vende pedaços separados, você pode perguntar How many pieces do you need? Agora a palavra contada é pieces, então use how many e o plural."
+    },
+    {
+      "version": 1,
+      "id": "r-f6b142b747864963",
+      "title": "Como usar",
+      "body": "Mantenha o grupo interrogativo junto. Em How many shirts does he want?, a palavra shirts vem antes de does. O auxiliar concorda com he e não com shirts. Para perguntar o que há em estoque, use How many shirts are there? ou How much fabric is there? O primeiro grupo pede are e o segundo pede is."
+    },
+    {
+      "version": 1,
+      "id": "r-5dc7936bf8aa434e",
+      "title": "Compare e pratique",
+      "body": "How much também pergunta o preço, inclusive de objetos no plural. Compare How many buttons do you want? (Quantos botões você quer?) com How much are the buttons? (Quanto custam os botões?). Na segunda pergunta, are acompanha buttons e how much representa a quantia de dinheiro."
+    }
+  ],
+  "table": [
+    [
+      "Contáveis",
+      "How many bags?"
+    ],
+    [
+      "Material",
+      "How much fabric?"
+    ],
+    [
+      "Preço singular",
+      "How much is it?"
+    ],
+    [
+      "Preço plural",
+      "How much are they?"
+    ]
+  ],
+  "summary": "Identifique se quer contar peças, medir um material ou saber um preço.",
+  "mistakes": [
+    "Não diga how many money. Money indica uma quantia.",
+    "Com how many, use o nome no plural em perguntas de contagem."
+  ],
+  "expressions": [
+    "How many do you need?",
+    "How much is this?",
+    "Just one, please."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9bcc861c4d2948ab",
+      "en": "How much fabric do we need?",
+      "pt": "De quanto tecido precisamos?"
+    },
+    {
+      "version": 1,
+      "id": "r-c6c6eda726354e48",
+      "en": "How many pieces are there?",
+      "pt": "Quantos pedaços há?"
+    },
+    {
+      "version": 1,
+      "id": "r-b0b4388f84ab4ac2",
+      "en": "I need four buttons.",
+      "pt": "Preciso de quatro botões."
+    },
+    {
+      "version": 1,
+      "id": "r-768209af25274644",
+      "en": "How many shirts does he want?",
+      "pt": "Quantas camisas ele quer?"
+    },
+    {
+      "version": 1,
+      "id": "r-3e60200afbb34f81",
+      "en": "How much thread is left?",
+      "pt": "Quanto de linha sobrou?"
+    },
+    {
+      "version": 1,
+      "id": "r-390c7043b075409c",
+      "en": "How much money is in the bag?",
+      "pt": "Quanto dinheiro há na bolsa?"
+    },
+    {
+      "version": 1,
+      "id": "r-d48f4c7e4d1b49ce",
+      "en": "Two meters are enough.",
+      "pt": "Dois metros bastam."
+    },
+    {
+      "version": 1,
+      "id": "r-f1cf32e8540b456a",
+      "en": "How many pairs do you want?",
+      "pt": "Quantos pares você quer?"
+    },
+    {
+      "version": 1,
+      "id": "r-27fb88ff59ad4629",
+      "en": "How much are these socks?",
+      "pt": "Quanto custam estas meias?"
+    },
+    {
+      "version": 1,
+      "id": "r-f9e4bd2a860f42e8",
+      "en": "We have some wool.",
+      "pt": "Temos um pouco de lã."
+    },
+    {
+      "id": "r-25233fcb4c22440b",
+      "version": 1,
+      "en": "How much is a pair of socks?",
+      "pt": "Quanto custa um par de meias?"
+    },
+    {
+      "id": "r-082c2e0f3c8347b1",
+      "version": 1,
+      "en": "I need two pieces of fabric.",
+      "pt": "Preciso de dois pedaços de tecido."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7650587bfb584468",
+      "level": "A1",
+      "en": "fabric",
+      "pt": "tecido",
+      "definition": "Material usado para fazer roupas.",
+      "pronunciation": "fé-brik",
+      "ipa": "/ˈfæbrɪk/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-9bcc861c4d2948ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fabric"
+      ],
+      "collocation": "cotton fabric",
+      "usage": "Material usado para fazer roupas.",
+      "error": "Não traduz fábrica, que é factory.",
+      "tts": "fabric"
+    },
+    {
+      "version": 1,
+      "id": "r-2f1258be35214f6d",
+      "level": "A1",
+      "en": "piece",
+      "pt": "pedaço",
+      "definition": "Unidade separada de um material.",
+      "pronunciation": "piis",
+      "ipa": "/pis/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-c6c6eda726354e48",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "piece"
+      ],
+      "collocation": "a piece of fabric",
+      "usage": "Unidade separada de um material.",
+      "error": "Piece e peace soam iguais.",
+      "tts": "piece"
+    },
+    {
+      "version": 1,
+      "id": "r-1c1350b9049e4ed2",
+      "level": "A1",
+      "en": "button",
+      "pt": "botão",
+      "definition": "Peça que fecha a roupa.",
+      "pronunciation": "bâ-ton",
+      "ipa": "/ˈbʌtən/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-b0b4388f84ab4ac2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "button"
+      ],
+      "collocation": "shirt button",
+      "usage": "Peça que fecha a roupa.",
+      "error": "O plural é buttons.",
+      "tts": "button"
+    },
+    {
+      "version": 1,
+      "id": "r-0ab428e614ed4205",
+      "level": "A1",
+      "en": "shirt",
+      "pt": "camisa",
+      "definition": "Peça que cobre o tronco.",
+      "pronunciation": "chârt",
+      "ipa": "/ʃɝt/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-768209af25274644",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shirt"
+      ],
+      "collocation": "white shirt",
+      "usage": "Peça que cobre o tronco.",
+      "error": "Não confunda com skirt, saia.",
+      "tts": "shirt"
+    },
+    {
+      "version": 1,
+      "id": "r-768b1324cc0e41d1",
+      "level": "A1",
+      "en": "thread",
+      "pt": "linha",
+      "definition": "Fio usado para costurar.",
+      "pronunciation": "thréd",
+      "ipa": "/θrɛd/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-3e60200afbb34f81",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "thread"
+      ],
+      "collocation": "sewing thread",
+      "usage": "Fio usado para costurar.",
+      "error": "Como material use much.",
+      "tts": "thread"
+    },
+    {
+      "version": 1,
+      "id": "r-6f2bc89b99c04e60",
+      "level": "A1",
+      "en": "money",
+      "pt": "dinheiro",
+      "definition": "Valor disponível para pagar.",
+      "pronunciation": "mâ-ni",
+      "ipa": "/ˈmʌni/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-390c7043b075409c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "money"
+      ],
+      "collocation": "save money",
+      "usage": "Valor disponível para pagar.",
+      "error": "Money pede is no uso comum.",
+      "tts": "money"
+    },
+    {
+      "version": 1,
+      "id": "r-90ffbb4505314b3e",
+      "level": "A1",
+      "en": "meter",
+      "pt": "metro",
+      "definition": "Unidade de comprimento.",
+      "pronunciation": "mí-ter",
+      "ipa": "/ˈmitər/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-d48f4c7e4d1b49ce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "meter"
+      ],
+      "collocation": "one meter",
+      "usage": "Unidade de comprimento.",
+      "error": "Em inglês britânico a unidade é metre.",
+      "tts": "meter"
+    },
+    {
+      "version": 1,
+      "id": "r-1c6774163ce04ca9",
+      "level": "A1",
+      "en": "pair",
+      "pt": "par",
+      "definition": "Grupo de duas peças usadas juntas.",
+      "pronunciation": "pér",
+      "ipa": "/pɛr/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-f1cf32e8540b456a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pair"
+      ],
+      "collocation": "a pair of socks",
+      "usage": "Grupo de duas peças usadas juntas.",
+      "error": "Pluralize pair em two pairs.",
+      "tts": "pair"
+    },
+    {
+      "version": 1,
+      "id": "r-d811a94cf5d84887",
+      "level": "A1",
+      "en": "socks",
+      "pt": "meias",
+      "definition": "Peças que cobrem os pés.",
+      "pronunciation": "sóks",
+      "ipa": "/sɑks/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-27fb88ff59ad4629",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "socks"
+      ],
+      "collocation": "cotton socks",
+      "usage": "Peças que cobrem os pés.",
+      "error": "Sock indica uma única meia.",
+      "tts": "socks"
+    },
+    {
+      "version": 1,
+      "id": "r-168edd74efd34096",
+      "level": "A1",
+      "en": "wool",
+      "pt": "lã",
+      "definition": "Fibra usada em peças de inverno.",
+      "pronunciation": "uul",
+      "ipa": "/wʊl/",
+      "pos": "substantivo",
+      "category": "How Much or How Many?",
+      "example": "r-f9e4bd2a860f42e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wool"
+      ],
+      "collocation": "soft wool",
+      "usage": "Fibra usada em peças de inverno.",
+      "error": "A vogal é curta.",
+      "tts": "wool"
+    },
+    {
+      "id": "r-f91b4989f80b48fa",
+      "version": 1,
+      "en": "a pair of",
+      "pt": "um par de",
+      "ipa": "/ə pɛr əv/",
+      "pronunciation": "a pér av",
+      "pos": "expressão",
+      "collocation": "a pair of socks",
+      "usage": "Unidade para contar dois itens combinados.",
+      "definition": "Unidade para contar dois itens combinados.",
+      "error": "O nome depois de of vem no plural neste uso.",
+      "level": "A1",
+      "category": "How Much or How Many?",
+      "tts": "a pair of",
+      "example": "r-25233fcb4c22440b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "a pair of"
+      ]
+    },
+    {
+      "id": "r-e2a84cb2730345a8",
+      "version": 1,
+      "en": "a piece of",
+      "pt": "um pedaço de",
+      "ipa": "/ə pis əv/",
+      "pronunciation": "a píis av",
+      "pos": "expressão",
+      "collocation": "a piece of fabric",
+      "usage": "Porção contável de um material.",
+      "definition": "Porção contável de um material.",
+      "error": "Para contar várias porções, flexione piece.",
+      "level": "A1",
+      "category": "How Much or How Many?",
+      "tts": "a piece of",
+      "example": "r-082c2e0f3c8347b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "a piece of"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-d514ea5b559e4383",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-7650587bfb584468",
+      "example": "r-9bcc861c4d2948ab",
+      "front": "fabric",
+      "back": "tecido",
+      "category": "How Much or How Many?",
+      "why": "Material usado para fazer roupas."
+    },
+    {
+      "version": 1,
+      "id": "r-8ddeeed9aa4a41b4",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-2f1258be35214f6d",
+      "example": "r-c6c6eda726354e48",
+      "front": "piece",
+      "back": "pedaço",
+      "category": "How Much or How Many?",
+      "why": "Unidade separada de um material."
+    },
+    {
+      "version": 1,
+      "id": "r-16106b0f81b74b7e",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-1c1350b9049e4ed2",
+      "example": "r-b0b4388f84ab4ac2",
+      "front": "button",
+      "back": "botão",
+      "category": "How Much or How Many?",
+      "why": "Peça que fecha a roupa."
+    },
+    {
+      "version": 1,
+      "id": "r-48306bdb41e843af",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-0ab428e614ed4205",
+      "example": "r-768209af25274644",
+      "front": "shirt",
+      "back": "camisa",
+      "category": "How Much or How Many?",
+      "why": "Peça que cobre o tronco."
+    },
+    {
+      "version": 1,
+      "id": "r-90b64fbe2c414bf9",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-768b1324cc0e41d1",
+      "example": "r-3e60200afbb34f81",
+      "front": "thread",
+      "back": "linha",
+      "category": "How Much or How Many?",
+      "why": "Fio usado para costurar."
+    },
+    {
+      "version": 1,
+      "id": "r-4b064d53a20949d9",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-6f2bc89b99c04e60",
+      "example": "r-390c7043b075409c",
+      "front": "money",
+      "back": "dinheiro",
+      "category": "How Much or How Many?",
+      "why": "Valor disponível para pagar."
+    },
+    {
+      "version": 1,
+      "id": "r-4bdb6e647df44876",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-90ffbb4505314b3e",
+      "example": "r-d48f4c7e4d1b49ce",
+      "front": "meter",
+      "back": "metro",
+      "category": "How Much or How Many?",
+      "why": "Unidade de comprimento."
+    },
+    {
+      "version": 1,
+      "id": "r-2da1b7fcee344951",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-1c6774163ce04ca9",
+      "example": "r-f1cf32e8540b456a",
+      "front": "pair",
+      "back": "par",
+      "category": "How Much or How Many?",
+      "why": "Grupo de duas peças usadas juntas."
+    },
+    {
+      "version": 1,
+      "id": "r-6aaa6283e4644046",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-d811a94cf5d84887",
+      "example": "r-27fb88ff59ad4629",
+      "front": "socks",
+      "back": "meias",
+      "category": "How Much or How Many?",
+      "why": "Peças que cobrem os pés."
+    },
+    {
+      "version": 1,
+      "id": "r-d44153d98a2d4e7b",
+      "level": "A1",
+      "lesson": "a1-u13-quantities",
+      "word": "r-168edd74efd34096",
+      "example": "r-f9e4bd2a860f42e8",
+      "front": "wool",
+      "back": "lã",
+      "category": "How Much or How Many?",
+      "why": "Fibra usada em peças de inverno."
+    },
+    {
+      "id": "r-2f0f53bb08414161",
+      "version": 1,
+      "lesson": "a1-u13-quantities",
+      "word": "r-f91b4989f80b48fa",
+      "example": "r-25233fcb4c22440b",
+      "front": "a pair of",
+      "back": "um par de",
+      "category": "How Much or How Many?",
+      "level": "A1",
+      "why": "Unidade para contar dois itens combinados."
+    },
+    {
+      "id": "r-d5babc75dca24141",
+      "version": 1,
+      "lesson": "a1-u13-quantities",
+      "word": "r-e2a84cb2730345a8",
+      "example": "r-082c2e0f3c8347b1",
+      "front": "a piece of",
+      "back": "um pedaço de",
+      "category": "How Much or How Many?",
+      "level": "A1",
+      "why": "Porção contável de um material."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-be14760a19754663",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escolha",
+      "prompt": "Como perguntar o número de camisas?",
+      "difficulty": 1,
+      "options": [
+        "How much shirts?",
+        "How many shirts?",
+        "How many shirt?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-42b691d9974246a6",
+        "value": "How many shirts?",
+        "variants": [],
+        "why": "Shirts é plural contável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantities",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-541c984a83e943d3",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escolha",
+      "prompt": "Como perguntar pelo preço de duas meias?",
+      "difficulty": 1,
+      "options": [
+        "How much are the socks?",
+        "How many socks are there?",
+        "How much is the socks?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3cc551bfab954a2c",
+        "value": "How much are the socks?",
+        "variants": [],
+        "why": "How much indica preço e socks pede are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantities",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abe84e17619544bc",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escolha",
+      "prompt": "Qual grupo pede a quantidade de dinheiro?",
+      "difficulty": 1,
+      "options": [
+        "How many money?",
+        "How many moneys?",
+        "How much money?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2612e6c723f54e4a",
+        "value": "How much money?",
+        "variants": [],
+        "why": "Money é usado como não contável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantities",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bf88783a0024ec4",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta conta os pares?",
+      "difficulty": 1,
+      "options": [
+        "How much are the pairs?",
+        "How many pairs do you need?",
+        "How much wool do you need?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-902da1dccea149c3",
+        "value": "How many pairs do you need?",
+        "variants": [],
+        "why": "Pairs identifica unidades."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantities",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ba3a25edc9f0478f",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escolha",
+      "prompt": "Complete. How many buttons ___ she want?",
+      "difficulty": 1,
+      "options": [
+        "does",
+        "do",
+        "are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6035c411a6764c0e",
+        "value": "does",
+        "variants": [],
+        "why": "She determina o auxiliar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantities",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19e5c1cc24a846df",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Lacuna",
+      "prompt": "Complete com much ou many. How ___ wool is there?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0d27995437544a19",
+        "value": "much",
+        "variants": [],
+        "why": "Wool indica material."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantities",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-579bfda5cba6421c",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Lacuna",
+      "prompt": "How ___ meters do we need?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ab7741e116247b3",
+        "value": "many",
+        "variants": [],
+        "why": "Meters são unidades contáveis."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantities",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d886efdc81294e75",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Lacuna",
+      "prompt": "Complete com be. How much ___ this shirt?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d542cfec35b4fb5",
+        "value": "is",
+        "variants": [],
+        "why": "Shirt é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantities",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69ed82f470d4409a",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Lacuna",
+      "prompt": "Complete com be. How many boxes ___ there?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b470004cc9b04176",
+        "value": "are",
+        "variants": [],
+        "why": "Boxes é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantities",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2757b6187d5432c",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escrita",
+      "prompt": "Organize. socks / many / how / do / need / you",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ae2a1e97b854298",
+        "value": "How many socks do you need?",
+        "variants": [],
+        "why": "O grupo how many socks abre a pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantities",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-89b60ac235c54532",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escrita",
+      "prompt": "Corrija. How much buttons do you want?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7c8f455639504fe3",
+        "value": "How many buttons do you want?",
+        "variants": [],
+        "why": "Buttons indica unidades."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantities",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25ede37569c24f62",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Escrita",
+      "prompt": "Passe para o plural. How much is this hat?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-182e2cfad1e04e78",
+        "value": "How much are these hats?",
+        "variants": [],
+        "why": "Mude is, this e hat. O preço continua com how much."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantities",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f19a2159eb14aeb",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Tradução",
+      "prompt": "Traduza. Quanto dinheiro você tem?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ca620ba683c4044",
+        "value": "How much money do you have?",
+        "variants": [],
+        "why": "Money pede much."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantities",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9167a4a9bc04c64",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Tradução",
+      "prompt": "Traduza. How many pieces are there?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f53d325ef2f740bf",
+        "value": "Quantos pedaços há?",
+        "variants": [
+          "Quantas peças há?",
+          "Quantos pedaços tem?"
+        ],
+        "why": "Pieces indica partes separadas."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantities",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-629678411c2e4396",
+      "level": "A1",
+      "unit": "a1-u13",
+      "lesson": "a1-u13-quantities",
+      "kind": "Tradução",
+      "prompt": "Traduza. Quanto custa esta camisa?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-11c64ea123634b66",
+        "value": "How much is this shirt?",
+        "variants": [
+          "How much does this shirt cost?"
+        ],
+        "why": "How much pergunta o preço."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantities",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1dd2f584db314b28",
+    "en": "How many shirts do you need? Two, please. How much are they? I have twenty dollars.",
+    "pt": "De quantas camisas você precisa? Duas, por favor. Quanto custam? Tenho vinte dólares."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-2886150b1fa94e77",
+    "level": "A1",
+    "title": "A small project",
+    "en": "I want to make three small bags. Each bag needs two buttons. I have three buttons at home. I buy three more at the market.",
+    "pt": "Quero fazer três bolsas pequenas. Cada bolsa precisa de dois botões. Tenho três botões em casa. Compro mais três no mercado.",
+    "question": "Quantos botões são necessários no total?",
+    "answer": {
+      "version": 1,
+      "id": "r-46be4ca4bc96400e",
+      "value": "seis",
+      "variants": [
+        "6",
+        "six"
+      ],
+      "why": "Três bolsas com dois botões cada exigem seis."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Três bolsas com dois botões cada exigem seis.",
+    "minutes": 1,
+    "vocabulary": [
+      "fabric",
+      "piece",
+      "button",
+      "shirt",
+      "thread",
+      "money",
+      "meter",
+      "pair",
+      "socks",
+      "wool"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-48feed3dd5044a24",
+    "level": "A1",
+    "en": "We need five meters of fabric and two meters of thread.",
+    "pt": "Precisamos de cinco metros de tecido e dois de linha.",
+    "question": "Quantos metros de tecido?",
+    "answer": {
+      "version": 1,
+      "id": "r-735c32f1f36e4d75",
+      "value": "cinco",
+      "variants": [
+        "five",
+        "5"
+      ],
+      "why": "Five acompanha o tecido."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1ca823f8da314661",
+    "level": "A1",
+    "prompt": "Pergunte a quantidade de meias e o preço delas.",
+    "en": "How many socks do you need? How much are they?",
+    "pt": "De quantas meias você precisa? Quanto custam?",
+    "criteria": [
+      "Usei many para unidades?",
+      "Mantive are no preço?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "fabric",
+      "piece",
+      "button",
+      "shirt",
+      "thread",
+      "money",
+      "meter",
+      "pair",
+      "socks",
+      "wool"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-610e326290e3447a",
+    "level": "A1",
+    "context": "Na loja de tecidos",
+    "objective": "Distinguir preço de quantidade;Perguntar por unidades e materiais",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4400fab8a7e44fb6",
+        "en": "How much fabric do you want?",
+        "pt": "Quanto tecido você quer?",
+        "speaker": "A",
+        "next": [
+          "r-36a649e780d54efc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-36a649e780d54efc",
+        "en": "Three meters, please.",
+        "pt": "Três metros, por favor.",
+        "speaker": "B",
+        "next": [
+          "r-ec78800dad634a21"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ec78800dad634a21",
+        "en": "How many buttons?",
+        "pt": "Quantos botões?",
+        "speaker": "A",
+        "next": [
+          "r-0691a676205046c1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0691a676205046c1",
+        "en": "Six, please.",
+        "pt": "Seis, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u13-quantities-exam",
+    "level": "A1",
+    "target": "a1-u13-quantities",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3bf716d9ce32429e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com much ou many. How ___ pairs of shoes are there?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5faf23476568495a",
+          "value": "many",
+          "variants": [],
+          "why": "Pairs é contável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9ea3fae9870942a1",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra indica lã?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dfee823ea7704108",
+          "value": "wool",
+          "variants": [],
+          "why": "Wool é uma fibra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e24052a5000044a1",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I have two pairs of socks. How many socks is that?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d03f8d6a193d422c",
+          "value": "four",
+          "variants": [
+            "4",
+            "quatro"
+          ],
+          "why": "Dois pares equivalem a quatro meias."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d821c25e98754114",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Pergunte por uma quantidade de tecido e um número de botões.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-685ac687ad8f4baf",
+          "value": "How much fabric do you need? How many buttons do you need?",
+          "variants": [],
+          "why": "Compare material e peças."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3eee2b003a2f4a58",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Quanto custam estas bolsas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b5984bb7759c446e",
+          "value": "How much are these bags?",
+          "variants": [
+            "How much do these bags cost?"
+          ],
+          "why": "These bags pede are ou do."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e2ac0a5743ea455f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas camisas a pessoa quer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-277e8f63ebd24a77",
+          "value": "duas",
+          "variants": [
+            "2",
+            "two"
+          ],
+          "why": "Two indica quantidade e ten é o preço."
+        },
+        "source": "Two shirts, please. Are they ten dollars?"
+      },
+      {
+        "version": 1,
+        "id": "r-434b4faa8ba24bff",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça um metro de tecido e pergunte o preço.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-00a681c2cca04697",
+          "value": "One meter of fabric, please. How much is it?",
+          "variants": [],
+          "why": "Use a unidade meter no singular."
+        }
+      }
+    ]
+  }
+}

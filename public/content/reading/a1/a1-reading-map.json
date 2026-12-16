@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-map-detail",
     "version": 1,
-    "value": "Uma estrela vermelha no mapa.",
-    "why": "Uma estrela vermelha no mapa.",
+    "value": "Uma estrela vermelha no mapa",
+    "why": "A red star é o símbolo que aponta para a mesa perto da escada.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-map-infer",
       "version": 1,
-      "value": "Os novos mapas podem indicar outros locais.",
-      "why": "Os novos mapas podem indicar outros locais.",
+      "value": "Os novos mapas podem indicar outros locais",
+      "why": "A caixa contém novos mapas em vez de um objeto que encerraria a aventura.",
       "variants": []
     }
   }

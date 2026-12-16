@@ -120,6 +120,18 @@
       "id": "r-f895dc8647bd4210",
       "en": "Our tent is big. Theirs is small.",
       "pt": "Nossa barraca é grande. A deles é pequena."
+    },
+    {
+      "id": "r-beac2b7d3b7147a1",
+      "version": 1,
+      "en": "These shoes belong to me.",
+      "pt": "Estes sapatos são meus."
+    },
+    {
+      "id": "r-04af9bb90a6e4c27",
+      "version": 1,
+      "en": "He has his own room.",
+      "pt": "Ele tem seu próprio quarto."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Abrigo de tecido para acampar.",
       "error": "Não confunda com ten, dez.",
       "tts": "tent"
+    },
+    {
+      "id": "r-4edd7c918c3c4359",
+      "version": 1,
+      "en": "belong to",
+      "pt": "pertencer a",
+      "ipa": "/bɪˈlɔŋ tu/",
+      "pronunciation": "bi-lóng tu",
+      "pos": "expressão",
+      "collocation": "belong to me",
+      "usage": "Liga o objeto a seu dono.",
+      "definition": "Liga o objeto a seu dono.",
+      "error": "Depois de to use me, não I.",
+      "level": "A1",
+      "category": "Is It Yours?",
+      "tts": "belong to",
+      "example": "r-beac2b7d3b7147a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "belong to"
+      ]
+    },
+    {
+      "id": "r-a3da556992e94ff8",
+      "version": 1,
+      "en": "own",
+      "pt": "próprio",
+      "ipa": "/oʊn/",
+      "pronunciation": "ôun",
+      "pos": "adjetivo",
+      "collocation": "my own room",
+      "usage": "Reforça a relação de posse.",
+      "definition": "Reforça a relação de posse.",
+      "error": "Em my own, mantenha o possessivo.",
+      "level": "A1",
+      "category": "Is It Yours?",
+      "tts": "own",
+      "example": "r-04af9bb90a6e4c27",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "own"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "barraca",
       "category": "Is It Yours?",
       "why": "Abrigo de tecido para acampar."
+    },
+    {
+      "id": "r-38d43aba5b3341dc",
+      "version": 1,
+      "lesson": "a1-u04-independent",
+      "word": "r-4edd7c918c3c4359",
+      "example": "r-beac2b7d3b7147a1",
+      "front": "belong to",
+      "back": "pertencer a",
+      "category": "Is It Yours?",
+      "level": "A1",
+      "why": "Liga o objeto a seu dono."
+    },
+    {
+      "id": "r-37fcd87d48e34aed",
+      "version": 1,
+      "lesson": "a1-u04-independent",
+      "word": "r-a3da556992e94ff8",
+      "example": "r-04af9bb90a6e4c27",
+      "front": "own",
+      "back": "próprio",
+      "category": "Is It Yours?",
+      "level": "A1",
+      "why": "Reforça a relação de posse."
     }
   ],
   "exercises": [

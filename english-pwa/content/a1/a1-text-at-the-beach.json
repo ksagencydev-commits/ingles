@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-at-the-beach",
+  "version": 1,
+  "level": "A1",
+  "name": "At the Beach",
+  "theme": "Viagem",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    8
+  ],
+  "title": "At the Beach",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-at-the-beach-opening",
+        "en": "The water is very cold.",
+        "pt": "A água está muito fria.",
+        "alternatives": [
+          "A água está bem fria."
+        ],
+        "english": [
+          "The water's very cold."
+        ],
+        "synonyms": [
+          [
+            "cold",
+            "fria"
+          ]
+        ],
+        "required": [
+          "cold"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Very intensifica cold."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-at-the-beach-ending",
+        "en": "I stay on the sand.",
+        "pt": "Fico na areia.",
+        "alternatives": [
+          "Eu permaneço na areia."
+        ],
+        "english": [
+          "I remain on the sand."
+        ],
+        "synonyms": [
+          [
+            "sand",
+            "areia"
+          ]
+        ],
+        "required": [
+          "sand"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "On indica a superfície."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "cold · fria",
+    "sand · areia"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-at-the-beach-question",
+      "version": 1,
+      "prompt": "Por que a pessoa fica na areia?",
+      "value": "A água está fria.",
+      "variants": [],
+      "why": "A água está muito fria. Fico na areia."
+    }
+  ]
+}

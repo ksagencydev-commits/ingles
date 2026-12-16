@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "id": "a1-u14-past-check",
+  "level": "A1",
+  "unit": "a1-u14",
+  "title": "Were You There?",
+  "pt": "Was e Were negativos e interrogativos",
+  "objectives": [
+    "Conferir informações e negar estados no passado"
+  ],
+  "requires": [
+    "a1-u14-past-be"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-6f12602bd5c8447e",
+      "title": "Para que serve",
+      "body": "Um colega diz que você estava no cinema ontem, mas você ficou em casa. Para corrigir a informação, coloque not depois de was ou were. Diga I was not at the movies. I was at home. Na conversa, use wasn't para was not e weren't para were not. Mantenha a escolha original do verbo de acordo com o sujeito."
+    },
+    {
+      "version": 1,
+      "id": "r-ace08ebcb3674cf3",
+      "title": "Como usar",
+      "body": "Para confirmar onde alguém estava, traga was ou were antes do sujeito. You were at home vira Were you at home? Se quem responde é uma única pessoa, diga Yes, I was ou No, I wasn't. Se responde pelo grupo, use Yes, we were. Em Was your sister there?, a resposta pode ser No, she wasn't. A mudança de pessoa pode exigir mudar o verbo."
+    },
+    {
+      "version": 1,
+      "id": "r-ee92d13b61894f23",
+      "title": "Compare e pratique",
+      "body": "Para pedir uma informação em vez de confirmação, acrescente a palavra interrogativa. Where were you at six? pede o lugar. Why was the door open? pede o motivo. Se who já é o sujeito, pergunte Who was there? Para perguntar se algo existia, use Was there a problem? O auxiliar did não é necessário com essas formas de be."
+    }
+  ],
+  "table": [
+    [
+      "Negativa",
+      "She wasn't home."
+    ],
+    [
+      "Pergunta",
+      "Was she home?"
+    ],
+    [
+      "Resposta",
+      "No, she wasn't."
+    ],
+    [
+      "Lugar",
+      "Where were they?"
+    ]
+  ],
+  "summary": "Use not após o verbo para negar. Nas perguntas de confirmação, coloque o verbo antes do sujeito.",
+  "mistakes": [
+    "Evite Did you were there? Use Were you there?",
+    "Não escreva was'nt. O apóstrofo em wasn't ocupa o lugar do o de not."
+  ],
+  "expressions": [
+    "Was it good?",
+    "No, it wasn't.",
+    "Where were you?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c5623209c2334107",
+      "en": "The bus wasn't late.",
+      "pt": "O ônibus não estava atrasado."
+    },
+    {
+      "version": 1,
+      "id": "r-a25829f22d944a49",
+      "en": "They weren't here.",
+      "pt": "Eles não estavam aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-388dafc903ac405f",
+      "en": "Was Mia absent from class?",
+      "pt": "Mia estava ausente da aula?"
+    },
+    {
+      "version": 1,
+      "id": "r-e2ff740ed3b84199",
+      "en": "Were all the students present?",
+      "pt": "Todos os estudantes estavam presentes?"
+    },
+    {
+      "version": 1,
+      "id": "r-95cb256a918c4abc",
+      "en": "Were you awake at six?",
+      "pt": "Você estava acordado às seis?"
+    },
+    {
+      "version": 1,
+      "id": "r-5ab1fe6d992b4a91",
+      "en": "I wasn't scared of the dog.",
+      "pt": "Eu não estava com medo do cachorro."
+    },
+    {
+      "version": 1,
+      "id": "r-0dd96681e55747e7",
+      "en": "Was your brother sick?",
+      "pt": "Seu irmão estava doente?"
+    },
+    {
+      "version": 1,
+      "id": "r-a6305f118c264782",
+      "en": "She wasn't angry with me.",
+      "pt": "Ela não estava com raiva de mim."
+    },
+    {
+      "version": 1,
+      "id": "r-a599dcda9f68464c",
+      "en": "Was a room available?",
+      "pt": "Havia um quarto disponível?"
+    },
+    {
+      "version": 1,
+      "id": "r-4949b363063b4dcb",
+      "en": "Was there a problem?",
+      "pt": "Houve um problema?"
+    },
+    {
+      "id": "r-2e78e08903ef4006",
+      "version": 1,
+      "en": "Was your mother at work?",
+      "pt": "Sua mãe estava no trabalho?"
+    },
+    {
+      "id": "r-abff9a9807674906",
+      "version": 1,
+      "en": "They weren't out of town.",
+      "pt": "Eles não estavam fora da cidade."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-22900c50c2c444d0",
+      "level": "A1",
+      "en": "wasn't",
+      "pt": "não estava",
+      "definition": "Forma curta de was not.",
+      "pronunciation": "uâ-zant",
+      "ipa": "/ˈwʌzənt/",
+      "pos": "verbo",
+      "category": "Were You There?",
+      "example": "r-c5623209c2334107",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wasn't"
+      ],
+      "collocation": "it wasn't",
+      "usage": "Forma curta de was not.",
+      "error": "Não separe as duas partes com espaço.",
+      "tts": "wasn't"
+    },
+    {
+      "version": 1,
+      "id": "r-4ca7c00748a64b70",
+      "level": "A1",
+      "en": "weren't",
+      "pt": "não estavam",
+      "definition": "Forma curta de were not.",
+      "pronunciation": "uârnt",
+      "ipa": "/wɝnt/",
+      "pos": "verbo",
+      "category": "Were You There?",
+      "example": "r-a25829f22d944a49",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "weren't"
+      ],
+      "collocation": "we weren't",
+      "usage": "Forma curta de were not.",
+      "error": "Evite usar com I no passado simples.",
+      "tts": "weren't"
+    },
+    {
+      "version": 1,
+      "id": "r-0e5cc532dc4448f6",
+      "level": "A1",
+      "en": "absent",
+      "pt": "ausente",
+      "definition": "Fora do local esperado.",
+      "pronunciation": "éb-sant",
+      "ipa": "/ˈæbsənt/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-388dafc903ac405f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "absent"
+      ],
+      "collocation": "absent from class",
+      "usage": "Fora do local esperado.",
+      "error": "Use from antes do evento.",
+      "tts": "absent"
+    },
+    {
+      "version": 1,
+      "id": "r-1de757f559fa48c1",
+      "level": "A1",
+      "en": "present",
+      "pt": "presente",
+      "definition": "No local combinado.",
+      "pronunciation": "pré-zant",
+      "ipa": "/ˈprɛzənt/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-e2ff740ed3b84199",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "present"
+      ],
+      "collocation": "be present",
+      "usage": "No local combinado.",
+      "error": "Neste uso não significa presente de aniversário.",
+      "tts": "present"
+    },
+    {
+      "version": 1,
+      "id": "r-0b960490acc24a68",
+      "level": "A1",
+      "en": "awake",
+      "pt": "acordado",
+      "definition": "Sem estar dormindo.",
+      "pronunciation": "a-uêik",
+      "ipa": "/əˈweɪk/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-95cb256a918c4abc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "awake"
+      ],
+      "collocation": "still awake",
+      "usage": "Sem estar dormindo.",
+      "error": "Wake é o verbo acordar.",
+      "tts": "awake"
+    },
+    {
+      "version": 1,
+      "id": "r-719167841b2b4a9b",
+      "level": "A1",
+      "en": "scared",
+      "pt": "assustado",
+      "definition": "Sentindo medo.",
+      "pronunciation": "skérd",
+      "ipa": "/skɛrd/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-5ab1fe6d992b4a91",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scared"
+      ],
+      "collocation": "scared of",
+      "usage": "Sentindo medo.",
+      "error": "Scary descreve algo que causa medo.",
+      "tts": "scared"
+    },
+    {
+      "version": 1,
+      "id": "r-69504fd779af4fc3",
+      "level": "A1",
+      "en": "sick",
+      "pt": "doente",
+      "definition": "Em estado de doença ou mal-estar.",
+      "pronunciation": "sik",
+      "ipa": "/sɪk/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-0dd96681e55747e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sick"
+      ],
+      "collocation": "be sick",
+      "usage": "Em estado de doença ou mal-estar.",
+      "error": "Não acrescente a antes do adjetivo isolado.",
+      "tts": "sick"
+    },
+    {
+      "version": 1,
+      "id": "r-c2429645467748a7",
+      "level": "A1",
+      "en": "angry",
+      "pt": "com raiva",
+      "definition": "Em estado de irritação.",
+      "pronunciation": "én-gri",
+      "ipa": "/ˈæŋɡri/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-a6305f118c264782",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "angry"
+      ],
+      "collocation": "angry with",
+      "usage": "Em estado de irritação.",
+      "error": "Não confunda com hungry, com fome.",
+      "tts": "angry"
+    },
+    {
+      "version": 1,
+      "id": "r-d98019ba6b2f4043",
+      "level": "A1",
+      "en": "available",
+      "pt": "disponível",
+      "definition": "Livre para uso ou atendimento.",
+      "pronunciation": "a-vêi-la-bol",
+      "ipa": "/əˈveɪləbəl/",
+      "pos": "adjetivo",
+      "category": "Were You There?",
+      "example": "r-a599dcda9f68464c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ],
+      "collocation": "a room available",
+      "usage": "Livre para uso ou atendimento.",
+      "error": "Não use have available para dizer estou disponível.",
+      "tts": "available"
+    },
+    {
+      "version": 1,
+      "id": "r-e9a3217079a44608",
+      "level": "A1",
+      "en": "problem",
+      "pt": "problema",
+      "definition": "Situação que exige uma solução.",
+      "pronunciation": "pró-blam",
+      "ipa": "/ˈprɑbləm/",
+      "pos": "substantivo",
+      "category": "Were You There?",
+      "example": "r-4949b363063b4dcb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "problem"
+      ],
+      "collocation": "a small problem",
+      "usage": "Situação que exige uma solução.",
+      "error": "Não acrescente a no fim da palavra.",
+      "tts": "problem"
+    },
+    {
+      "id": "r-ce6141dd722b41f6",
+      "version": 1,
+      "en": "at work",
+      "pt": "no trabalho",
+      "ipa": "/æt wɝk/",
+      "pronunciation": "ét uârk",
+      "pos": "expressão",
+      "collocation": "be at work",
+      "usage": "Estar no trabalho ou trabalhando.",
+      "definition": "Estar no trabalho ou trabalhando.",
+      "error": "Dispense the em at work.",
+      "level": "A1",
+      "category": "Were You There?",
+      "tts": "at work",
+      "example": "r-2e78e08903ef4006",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "at work"
+      ]
+    },
+    {
+      "id": "r-4f1b564b104c4937",
+      "version": 1,
+      "en": "out of town",
+      "pt": "fora da cidade",
+      "ipa": "/aʊt əv taʊn/",
+      "pronunciation": "áut av táun",
+      "pos": "expressão",
+      "collocation": "go out of town",
+      "usage": "Fora dos limites da cidade habitual.",
+      "definition": "Fora dos limites da cidade habitual.",
+      "error": "Mantenha of entre out e town.",
+      "level": "A1",
+      "category": "Were You There?",
+      "tts": "out of town",
+      "example": "r-abff9a9807674906",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "out of town"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0c8080d0a44648ad",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-22900c50c2c444d0",
+      "example": "r-c5623209c2334107",
+      "front": "wasn't",
+      "back": "não estava",
+      "category": "Were You There?",
+      "why": "Forma curta de was not."
+    },
+    {
+      "version": 1,
+      "id": "r-83d2eebd74c5448c",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-4ca7c00748a64b70",
+      "example": "r-a25829f22d944a49",
+      "front": "weren't",
+      "back": "não estavam",
+      "category": "Were You There?",
+      "why": "Forma curta de were not."
+    },
+    {
+      "version": 1,
+      "id": "r-4cc63b9fe9834ae0",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-0e5cc532dc4448f6",
+      "example": "r-388dafc903ac405f",
+      "front": "absent",
+      "back": "ausente",
+      "category": "Were You There?",
+      "why": "Fora do local esperado."
+    },
+    {
+      "version": 1,
+      "id": "r-a22b50af06774054",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-1de757f559fa48c1",
+      "example": "r-e2ff740ed3b84199",
+      "front": "present",
+      "back": "presente",
+      "category": "Were You There?",
+      "why": "No local combinado."
+    },
+    {
+      "version": 1,
+      "id": "r-11b274ce03804b06",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-0b960490acc24a68",
+      "example": "r-95cb256a918c4abc",
+      "front": "awake",
+      "back": "acordado",
+      "category": "Were You There?",
+      "why": "Sem estar dormindo."
+    },
+    {
+      "version": 1,
+      "id": "r-0eb4d16b02e643a6",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-719167841b2b4a9b",
+      "example": "r-5ab1fe6d992b4a91",
+      "front": "scared",
+      "back": "assustado",
+      "category": "Were You There?",
+      "why": "Sentindo medo."
+    },
+    {
+      "version": 1,
+      "id": "r-acf5a6bf0a394015",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-69504fd779af4fc3",
+      "example": "r-0dd96681e55747e7",
+      "front": "sick",
+      "back": "doente",
+      "category": "Were You There?",
+      "why": "Em estado de doença ou mal-estar."
+    },
+    {
+      "version": 1,
+      "id": "r-71e156cf9aee4589",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-c2429645467748a7",
+      "example": "r-a6305f118c264782",
+      "front": "angry",
+      "back": "com raiva",
+      "category": "Were You There?",
+      "why": "Em estado de irritação."
+    },
+    {
+      "version": 1,
+      "id": "r-236f65ad92f4492f",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-d98019ba6b2f4043",
+      "example": "r-a599dcda9f68464c",
+      "front": "available",
+      "back": "disponível",
+      "category": "Were You There?",
+      "why": "Livre para uso ou atendimento."
+    },
+    {
+      "version": 1,
+      "id": "r-b9759d68140c4779",
+      "level": "A1",
+      "lesson": "a1-u14-past-check",
+      "word": "r-e9a3217079a44608",
+      "example": "r-4949b363063b4dcb",
+      "front": "problem",
+      "back": "problema",
+      "category": "Were You There?",
+      "why": "Situação que exige uma solução."
+    },
+    {
+      "id": "r-13d02d53c498431e",
+      "version": 1,
+      "lesson": "a1-u14-past-check",
+      "word": "r-ce6141dd722b41f6",
+      "example": "r-2e78e08903ef4006",
+      "front": "at work",
+      "back": "no trabalho",
+      "category": "Were You There?",
+      "level": "A1",
+      "why": "Estar no trabalho ou trabalhando."
+    },
+    {
+      "id": "r-3ea6c989c7bd4453",
+      "version": 1,
+      "lesson": "a1-u14-past-check",
+      "word": "r-4f1b564b104c4937",
+      "example": "r-abff9a9807674906",
+      "front": "out of town",
+      "back": "fora da cidade",
+      "category": "Were You There?",
+      "level": "A1",
+      "why": "Fora dos limites da cidade habitual."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-da00513509944c38",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escolha",
+      "prompt": "Como negar They were ready?",
+      "difficulty": 1,
+      "options": [
+        "They wasn't ready.",
+        "They weren't ready.",
+        "They didn't ready."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1a98db891f574984",
+        "value": "They weren't ready.",
+        "variants": [],
+        "why": "Were recebe not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-check",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1a6fea06a1cc44cf",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta corresponde a He was sick?",
+      "difficulty": 1,
+      "options": [
+        "Did he was sick?",
+        "Were he sick?",
+        "Was he sick?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-560a8a6c09fc48bf",
+        "value": "Was he sick?",
+        "variants": [],
+        "why": "Was antecede he."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-check",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe7758f5043f4d05",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escolha",
+      "prompt": "Responda sim por você. Were you awake?",
+      "difficulty": 1,
+      "options": [
+        "Yes, I was.",
+        "Yes, I were.",
+        "Yes, I did."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bab2b9ed534d4a5b",
+        "value": "Yes, I was.",
+        "variants": [],
+        "why": "A resposta individual usa I e was."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-check",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33b6ec89d8f04916",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta pede uma causa?",
+      "difficulty": 1,
+      "options": [
+        "Where was she?",
+        "Why was she angry?",
+        "Was she angry?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-083cf8a68ff94b51",
+        "value": "Why was she angry?",
+        "variants": [],
+        "why": "Why pede o motivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-check",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f19cb1058be42ec",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escolha",
+      "prompt": "Como perguntar se havia um problema?",
+      "difficulty": 1,
+      "options": [
+        "Was there a problem?",
+        "Were there a problem?",
+        "Did there was a problem?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-91ff66d8a7504db5",
+        "value": "Was there a problem?",
+        "variants": [],
+        "why": "Was inicia a pergunta de existência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-check",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f2ca15c040d4bb0",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Lacuna",
+      "prompt": "___ they present yesterday?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d005ad2ed52e42e7",
+        "value": "Were",
+        "variants": [],
+        "why": "They pede were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-check",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1849c6c075844eca",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Lacuna",
+      "prompt": "___ your dad awake at noon?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6c871ddabf2e4009",
+        "value": "Was",
+        "variants": [],
+        "why": "Your dad equivale a he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-check",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-847cea6df5434d7d",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Lacuna",
+      "prompt": "We ___ at the party. Negue no passado com a forma curta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f1b3134fb45849cd",
+        "value": "weren't",
+        "variants": [],
+        "why": "We pede were not."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-check",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13e77c6baa3149b4",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Lacuna",
+      "prompt": "Was the shop open? No, it ___. Use a forma curta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a27148451a2f41c6",
+        "value": "wasn't",
+        "variants": [],
+        "why": "It recebe was not."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-check",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c4d2089c5b341fa",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escrita",
+      "prompt": "Transforme em pergunta. You were scared.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cdf00f95a8704257",
+        "value": "Were you scared?",
+        "variants": [],
+        "why": "Were vai para o início."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-check",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f106f12c5b44463f",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escrita",
+      "prompt": "Negue por extenso. The room was available.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0925472f7d0e40c3",
+        "value": "The room was not available.",
+        "variants": [],
+        "why": "Not vem após was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-check",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74e21500fa5b458c",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Escrita",
+      "prompt": "Organize. were / yesterday / where / you",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9abb65bc51f4d5a",
+        "value": "Where were you yesterday?",
+        "variants": [],
+        "why": "Where inicia a pergunta de lugar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-check",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ba76804cf674438b",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Tradução",
+      "prompt": "Traduza. Eles não estavam doentes.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bb06ca9238614d4f",
+        "value": "They weren't sick.",
+        "variants": [
+          "They were not sick.",
+          "They were not ill.",
+          "They weren't ill."
+        ],
+        "why": "Sick e ill indicam doença."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-check",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79efdaa94dfc4b1b",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Tradução",
+      "prompt": "Traduza. Was the train late?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-92bbb0d394b24687",
+        "value": "O trem estava atrasado?",
+        "variants": [
+          "O trem atrasou?"
+        ],
+        "why": "Was indica passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-check",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6b0622d5e74e4015",
+      "level": "A1",
+      "unit": "a1-u14",
+      "lesson": "a1-u14-past-check",
+      "kind": "Tradução",
+      "prompt": "Traduza. Onde ela estava?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7aa7c218555d44f2",
+        "value": "Where was she?",
+        "variants": [],
+        "why": "A ordem é where, was e she."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-check",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b44b50466e51422b",
+    "en": "Were you at school yesterday? I wasn't there in the morning. My sister was sick and we were at home.",
+    "pt": "Você estava na escola ontem? Não estive lá de manhã. Minha irmã estava doente e estávamos em casa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-fc8e9122d4ac4239",
+    "level": "A1",
+    "title": "The empty desk",
+    "en": "Tom wasn't in class at eight. Was he sick? No, he wasn't. His bus was late. At nine he was at his desk.",
+    "pt": "Tom não estava na aula às oito. Ele estava doente? Não. Seu ônibus estava atrasado. Às nove ele estava na carteira.",
+    "question": "O que estava atrasado?",
+    "answer": {
+      "version": 1,
+      "id": "r-800bdd7abf57486b",
+      "value": "ônibus",
+      "variants": [
+        "o ônibus",
+        "bus",
+        "the bus"
+      ],
+      "why": "A negativa exclui doença e a frase seguinte explica o atraso."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A negativa exclui doença e a frase seguinte explica o atraso.",
+    "minutes": 1,
+    "vocabulary": [
+      "wasn't",
+      "weren't",
+      "absent",
+      "present",
+      "awake",
+      "scared",
+      "sick",
+      "angry",
+      "available",
+      "problem"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0895ce7ac1614a21",
+    "level": "A1",
+    "en": "Were the children asleep? No, they weren't. They were awake.",
+    "pt": "As crianças estavam dormindo? Não. Estavam acordadas.",
+    "question": "As crianças dormiam?",
+    "answer": {
+      "version": 1,
+      "id": "r-771b1137727248b0",
+      "value": "não",
+      "variants": [
+        "no"
+      ],
+      "why": "Were awake confirma que não estavam dormindo."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-56523c471d8e47c4",
+    "level": "A1",
+    "prompt": "Pergunte onde um amigo estava e responda por ele.",
+    "en": "Where were you? I was at the gym.",
+    "pt": "Onde você estava? Eu estava na academia.",
+    "criteria": [
+      "Usei were com you?",
+      "Mudei para was com I?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "wasn't",
+      "weren't",
+      "absent",
+      "present",
+      "awake",
+      "scared",
+      "sick",
+      "angry",
+      "available",
+      "problem"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d80503cfbb8e40f6",
+    "level": "A1",
+    "context": "No reencontro",
+    "objective": "Conferir informações e negar estados no passado",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-e2764fa2f5f743b0",
+        "en": "Were you at the concert?",
+        "pt": "Você estava no show?",
+        "speaker": "A",
+        "next": [
+          "r-343c4a5a017a44c0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-343c4a5a017a44c0",
+        "en": "No, I wasn't. Was it good?",
+        "pt": "Não. Foi bom?",
+        "speaker": "B",
+        "next": [
+          "r-810997c0f9214f3c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-810997c0f9214f3c",
+        "en": "Yes, it was great!",
+        "pt": "Sim, foi ótimo!",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u14-past-check-exam",
+    "level": "A1",
+    "target": "a1-u14-past-check",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-e4a39364576e47bd",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Was your aunt here? No, she ___. Use contração.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6d1aeeff875c4ed5",
+          "value": "wasn't",
+          "variants": [],
+          "why": "She pede wasn't."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-294b6a2e59b44476",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o contrário de absent em uma lista de presença?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d7421d343cf6420c",
+          "value": "present",
+          "variants": [],
+          "why": "Present indica que a pessoa compareceu."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-542d1525316f4e99",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We weren't at the beach. We were by the lake. Onde o grupo estava?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d5271ff8333b433f",
+          "value": "perto do lago",
+          "variants": [
+            "by the lake",
+            "no lago"
+          ],
+          "why": "A segunda frase corrige o local."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f7ae4bf476364e55",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma pergunta sobre o tempo ontem e uma resposta negativa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a015b63ddc1649d8",
+          "value": "Was it sunny yesterday? No, it wasn't.",
+          "variants": [],
+          "why": "Confira o pronome it e a negação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4c98eabad90e4f13",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Vocês estavam em casa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a71a5db85d884691",
+          "value": "Were you at home?",
+          "variants": [
+            "Were you home?"
+          ],
+          "why": "You pode ser plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5e4a25e7bb1c4b3a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem estava ausente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3e711b91d2214719",
+          "value": "Mia",
+          "variants": [],
+          "why": "Wasn't there indica ausência."
+        },
+        "source": "Luis was there, but Mia wasn't there."
+      },
+      {
+        "version": 1,
+        "id": "r-cfb9e7b97e054698",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Negue um lugar e informe onde realmente estava.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0adfe9499b2541c0",
+          "value": "I wasn't at school. I was at home.",
+          "variants": [],
+          "why": "Use wasn't primeiro e was na correção."
+        }
+      }
+    ]
+  }
+}

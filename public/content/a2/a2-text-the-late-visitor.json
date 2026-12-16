@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-late-visitor",
+  "version": 1,
+  "level": "A2",
+  "name": "The Late Visitor",
+  "theme": "Família",
+  "size": "Muito curto",
+  "counts": [
+    26,
+    25
+  ],
+  "title": "The Late Visitor",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 26,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-late-visitor-4e71fa0e",
+        "version": 1,
+        "en": "We expected my uncle on Sunday, so we were still cleaning the house on Saturday afternoon.",
+        "pt": "Esperávamos meu tio no domingo, então ainda estávamos limpando a casa no sábado à tarde.",
+        "alternatives": [
+          "Esperávamos o meu tio no domingo, então ainda estávamos limpando a casa no sábado à tarde."
+        ],
+        "english": [
+          "We were expecting my uncle on Sunday, so we were still cleaning the house on Saturday afternoon."
+        ],
+        "synonyms": [
+          [
+            "expected",
+            "esperávamos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Were cleaning descreve uma ação em andamento no passado."
+      },
+      {
+        "id": "a2-text-the-late-visitor-1b7065b2",
+        "version": 1,
+        "en": "Suddenly he walked in with a pizza and a mop.",
+        "pt": "De repente ele entrou com uma pizza e um esfregão.",
+        "alternatives": [
+          "De súbito ele entrou com uma pizza e um esfregão."
+        ],
+        "english": [
+          "Suddenly he came in with a pizza and a mop."
+        ],
+        "synonyms": [
+          [
+            "mop",
+            "esfregão"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Walked in indica a chegada que interrompe a limpeza."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "expected · esperávamos",
+    "mop · esfregão"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-late-visitor-question",
+      "version": 1,
+      "prompt": "Por que a visita foi surpreendente?",
+      "value": "O tio chegou um dia antes.",
+      "variants": [],
+      "why": "A família esperava vê-lo no domingo."
+    }
+  ]
+}

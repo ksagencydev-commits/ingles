@@ -1,0 +1,113 @@
+{
+  "id": "a1-text-a-second-moon",
+  "version": 1,
+  "level": "A1",
+  "name": "A Second Moon",
+  "theme": "Ficção científica",
+  "size": "Médio",
+  "counts": [
+    47,
+    46
+  ],
+  "title": "A Second Moon",
+  "genre": "Cena",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 47,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-second-moon-035461b0",
+        "version": 1,
+        "en": "I live on a small planet with one moon. On Tuesday night I see two moons from my window.",
+        "pt": "Moro em um planeta pequeno com uma lua. Na terça-feira à noite vejo duas luas da minha janela.",
+        "alternatives": [
+          "Eu moro em um planeta pequeno com uma lua. Na terça-feira à noite vejo duas luas da minha janela."
+        ],
+        "english": [
+          "I live on a little planet with one moon. On Tuesday night I see two moons from my window."
+        ],
+        "synonyms": [
+          [
+            "moon",
+            "lua"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one",
+          "two"
+        ],
+        "weight": 33,
+        "why": "With one reforça a quantidade habitual."
+      },
+      {
+        "id": "a1-text-a-second-moon-f21bf268",
+        "version": 1,
+        "en": "The new moon has blue lights. It moves across the sky and stops above our house.",
+        "pt": "A nova lua tem luzes azuis. Ela atravessa o céu e para acima da nossa casa.",
+        "alternatives": [
+          "A nova lua tem luzes azuis. Ela atravessa o céu e para sobre a nossa casa."
+        ],
+        "english": [
+          "The new moon has blue lights. It moves across the sky and stops over our house."
+        ],
+        "synonyms": [
+          [
+            "lights",
+            "luzes"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Moves across exprime movimento de um lado ao outro."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-second-moon-2d5e4747",
+        "version": 1,
+        "en": "In the morning the spaceship leaves. We have only one moon again.",
+        "pt": "De manhã a nave vai embora. Temos apenas uma lua de novo.",
+        "alternatives": [
+          "De manhã a nave vai embora. Temos só uma lua de novo."
+        ],
+        "english": [
+          "The spaceship leaves in the morning. We have only one moon again."
+        ],
+        "synonyms": [
+          [
+            "again",
+            "de novo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 34,
+        "why": "Again indica uma volta à situação inicial."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "moon · lua",
+    "lights · luzes",
+    "again · de novo"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-second-moon-question",
+      "version": 1,
+      "prompt": "Por que a segunda lua desaparece?",
+      "value": "Era uma nave.",
+      "variants": [],
+      "why": "A nave parte e resta uma única lua."
+    }
+  ]
+}

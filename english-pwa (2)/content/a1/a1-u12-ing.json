@@ -1,0 +1,1163 @@
+{
+  "version": 1,
+  "id": "a1-u12-ing",
+  "level": "A1",
+  "unit": "a1-u12",
+  "title": "Making and Running",
+  "pt": "Regras do ING",
+  "objectives": [
+    "Escrever ações com ing",
+    "Identificar quando retirar e ou dobrar uma consoante"
+  ],
+  "requires": [
+    "a1-u12-ongoing"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-bbaf73e2c56544df",
+      "title": "Para que serve",
+      "body": "O final ing pode mudar a grafia do verbo. Comece olhando para as últimas letras da forma básica. Na maioria dos casos, junte ing diretamente. Read vira reading, play vira playing e study vira studying. O y permanece mesmo depois de consoante. Não aplique aqui a troca de study por studies da terceira pessoa do presente simples."
+    },
+    {
+      "version": 1,
+      "id": "r-617cadf7b7bb4e64",
+      "title": "Como usar",
+      "body": "Quando há um e final mudo, retire esse e antes de acrescentar ing. Make vira making e write vira writing. Em see, as duas letras e fazem parte do som da vogal, por isso escreva seeing. Se o verbo termina em ie, troque ie por y antes de ing. Lie no sentido de deitar-se vira lying. Tie vira tying."
+    },
+    {
+      "version": 1,
+      "id": "r-e055a6f7808f49e0",
+      "title": "Compare e pratique",
+      "body": "Em verbos de uma sílaba terminados em consoante, vogal curta e uma consoante, normalmente dobre a última letra. Run vira running e sit vira sitting. Não dobre w, x ou y. Fix vira fixing. Em rain há duas letras de vogal, então escreva raining. Em verbos mais longos, a força na última sílaba importa. Begin vira beginning, mas open vira opening."
+    }
+  ],
+  "table": [
+    [
+      "Regra geral",
+      "read → reading"
+    ],
+    [
+      "E mudo",
+      "make → making"
+    ],
+    [
+      "IE final",
+      "tie → tying"
+    ],
+    [
+      "Vogal curta + consoante",
+      "run → running"
+    ],
+    [
+      "Sem duplicação",
+      "fix → fixing"
+    ]
+  ],
+  "summary": "Confira o final antes de escrever. Compare taking, tying, sitting e playing.",
+  "mistakes": [
+    "Não escreva makeing. Retire o e mudo.",
+    "Study vira studying, não studing."
+  ],
+  "expressions": [
+    "I'm making tea.",
+    "He's sitting down.",
+    "It's raining."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9f32c5949c1f473e",
+      "en": "I'm making tea.",
+      "pt": "Estou preparando chá."
+    },
+    {
+      "version": 1,
+      "id": "r-b0807bdedfed4152",
+      "en": "He's tying his shoes.",
+      "pt": "Ele está amarrando os sapatos."
+    },
+    {
+      "version": 1,
+      "id": "r-b53b41af46c44323",
+      "en": "The dog is lying down.",
+      "pt": "O cachorro está se deitando."
+    },
+    {
+      "version": 1,
+      "id": "r-6d2eab9c64124e6b",
+      "en": "It is raining again.",
+      "pt": "Está chovendo de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-e7fc1fde781344fa",
+      "en": "The show is beginning.",
+      "pt": "O espetáculo está começando."
+    },
+    {
+      "version": 1,
+      "id": "r-e0d002f287094703",
+      "en": "I'm cutting paper.",
+      "pt": "Estou cortando papel."
+    },
+    {
+      "version": 1,
+      "id": "r-dfd99ad5877b4d16",
+      "en": "They are moving a table.",
+      "pt": "Estão movendo uma mesa."
+    },
+    {
+      "version": 1,
+      "id": "r-887addcee7a64af2",
+      "en": "She is baking bread.",
+      "pt": "Ela está assando pão."
+    },
+    {
+      "version": 1,
+      "id": "r-83c830cc1c0d473e",
+      "en": "We are smiling at the camera.",
+      "pt": "Estamos sorrindo para a câmera."
+    },
+    {
+      "version": 1,
+      "id": "r-5351868a3e8b4cf1",
+      "en": "The bus is stopping.",
+      "pt": "O ônibus está parando."
+    },
+    {
+      "id": "r-f39d7aa4544e43d4",
+      "version": 1,
+      "en": "The children are sitting down.",
+      "pt": "As crianças estão se sentando."
+    },
+    {
+      "id": "r-437daf25c8314d65",
+      "version": 1,
+      "en": "He is putting on his coat.",
+      "pt": "Ele está vestindo o casaco."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-9d59969905904961",
+      "level": "A1",
+      "en": "make",
+      "pt": "fazer",
+      "definition": "Preparar ou produzir algo.",
+      "pronunciation": "mêik",
+      "ipa": "/meɪk/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-9f32c5949c1f473e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make"
+      ],
+      "collocation": "make tea",
+      "usage": "Preparar ou produzir algo.",
+      "error": "Retire o e em making.",
+      "tts": "make"
+    },
+    {
+      "version": 1,
+      "id": "r-8467ba9f21d543e8",
+      "level": "A1",
+      "en": "tie",
+      "pt": "amarrar",
+      "definition": "Prender com um nó.",
+      "pronunciation": "tái",
+      "ipa": "/taɪ/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-b0807bdedfed4152",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tie"
+      ],
+      "collocation": "tie a knot",
+      "usage": "Prender com um nó.",
+      "error": "Troque ie por y em tying.",
+      "tts": "tie"
+    },
+    {
+      "version": 1,
+      "id": "r-6ca5bac72d5e4fda",
+      "level": "A1",
+      "en": "lie down",
+      "pt": "deitar-se",
+      "definition": "Assumir uma posição horizontal.",
+      "pronunciation": "lái dáun",
+      "ipa": "/laɪ daʊn/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-b53b41af46c44323",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lie down"
+      ],
+      "collocation": "lie down on the sofa",
+      "usage": "Assumir uma posição horizontal.",
+      "error": "Lie vira lying, não lieing.",
+      "tts": "lie down"
+    },
+    {
+      "version": 1,
+      "id": "r-67e0c0b29d204763",
+      "level": "A1",
+      "en": "rain",
+      "pt": "chover",
+      "definition": "Cair água das nuvens.",
+      "pronunciation": "rêin",
+      "ipa": "/reɪn/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-6d2eab9c64124e6b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rain"
+      ],
+      "collocation": "rain all day",
+      "usage": "Cair água das nuvens.",
+      "error": "Não dobre n em raining.",
+      "tts": "rain"
+    },
+    {
+      "version": 1,
+      "id": "r-df76c8efc1d94ecf",
+      "level": "A1",
+      "en": "begin",
+      "pt": "começar",
+      "definition": "Dar início a algo.",
+      "pronunciation": "bi-guín",
+      "ipa": "/bɪˈɡɪn/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-e7fc1fde781344fa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "begin"
+      ],
+      "collocation": "begin a class",
+      "usage": "Dar início a algo.",
+      "error": "O n dobra em beginning.",
+      "tts": "begin"
+    },
+    {
+      "version": 1,
+      "id": "r-49cd30e2f1db4d8f",
+      "level": "A1",
+      "en": "cut",
+      "pt": "cortar",
+      "definition": "Separar algo em partes.",
+      "pronunciation": "cât",
+      "ipa": "/kʌt/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-e0d002f287094703",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cut"
+      ],
+      "collocation": "cut paper",
+      "usage": "Separar algo em partes.",
+      "error": "Dobre o t em cutting.",
+      "tts": "cut"
+    },
+    {
+      "version": 1,
+      "id": "r-dfc8341e6b8f48c0",
+      "level": "A1",
+      "en": "move",
+      "pt": "mover",
+      "definition": "Mudar algo de lugar.",
+      "pronunciation": "muuv",
+      "ipa": "/muv/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-dfd99ad5877b4d16",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "move"
+      ],
+      "collocation": "move a table",
+      "usage": "Mudar algo de lugar.",
+      "error": "Moving perde o e final.",
+      "tts": "move"
+    },
+    {
+      "version": 1,
+      "id": "r-e9ea997c85b54c9a",
+      "level": "A1",
+      "en": "bake",
+      "pt": "assar",
+      "definition": "Preparar um alimento no forno.",
+      "pronunciation": "bêik",
+      "ipa": "/beɪk/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-887addcee7a64af2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bake"
+      ],
+      "collocation": "bake bread",
+      "usage": "Preparar um alimento no forno.",
+      "error": "Baking mantém o k e perde e.",
+      "tts": "bake"
+    },
+    {
+      "version": 1,
+      "id": "r-75d75705d3d74a49",
+      "level": "A1",
+      "en": "smile",
+      "pt": "sorrir",
+      "definition": "Expressar alegria com o rosto.",
+      "pronunciation": "smáil",
+      "ipa": "/smaɪl/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-83c830cc1c0d473e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "smile"
+      ],
+      "collocation": "smile at someone",
+      "usage": "Expressar alegria com o rosto.",
+      "error": "Escreva smiling sem o e.",
+      "tts": "smile"
+    },
+    {
+      "version": 1,
+      "id": "r-1052ce7b3ca14f0d",
+      "level": "A1",
+      "en": "stop",
+      "pt": "parar",
+      "definition": "Interromper movimento.",
+      "pronunciation": "stóp",
+      "ipa": "/stɑp/",
+      "pos": "verbo",
+      "category": "Making and Running",
+      "example": "r-5351868a3e8b4cf1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stop"
+      ],
+      "collocation": "stop the car",
+      "usage": "Interromper movimento.",
+      "error": "Stopping recebe dois p.",
+      "tts": "stop"
+    },
+    {
+      "id": "r-d77067f0e41a4ab0",
+      "version": 1,
+      "en": "sit down",
+      "pt": "sentar-se",
+      "ipa": "/sɪt daʊn/",
+      "pronunciation": "sit dáun",
+      "pos": "expressão",
+      "collocation": "sit down here",
+      "usage": "Passar para a posição sentada.",
+      "definition": "Passar para a posição sentada.",
+      "error": "Duplique o t em sitting.",
+      "level": "A1",
+      "category": "Making and Running",
+      "tts": "sit down",
+      "example": "r-f39d7aa4544e43d4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sit down"
+      ]
+    },
+    {
+      "id": "r-317363f76caf45e6",
+      "version": 1,
+      "en": "put on",
+      "pt": "vestir",
+      "ipa": "/pʊt ɑn/",
+      "pronunciation": "put ón",
+      "pos": "expressão",
+      "collocation": "put on a coat",
+      "usage": "Ação de colocar uma roupa.",
+      "definition": "Ação de colocar uma roupa.",
+      "error": "Duplique o t em putting e mantenha on.",
+      "level": "A1",
+      "category": "Making and Running",
+      "tts": "put on",
+      "example": "r-437daf25c8314d65",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "put on"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-10f8397dae684341",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-9d59969905904961",
+      "example": "r-9f32c5949c1f473e",
+      "front": "make",
+      "back": "fazer",
+      "category": "Making and Running",
+      "why": "Preparar ou produzir algo."
+    },
+    {
+      "version": 1,
+      "id": "r-6f510a09df9d40fe",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-8467ba9f21d543e8",
+      "example": "r-b0807bdedfed4152",
+      "front": "tie",
+      "back": "amarrar",
+      "category": "Making and Running",
+      "why": "Prender com um nó."
+    },
+    {
+      "version": 1,
+      "id": "r-f74f4f1100dd43c6",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-6ca5bac72d5e4fda",
+      "example": "r-b53b41af46c44323",
+      "front": "lie down",
+      "back": "deitar-se",
+      "category": "Making and Running",
+      "why": "Assumir uma posição horizontal."
+    },
+    {
+      "version": 1,
+      "id": "r-a51a6c1ed2ac4ddd",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-67e0c0b29d204763",
+      "example": "r-6d2eab9c64124e6b",
+      "front": "rain",
+      "back": "chover",
+      "category": "Making and Running",
+      "why": "Cair água das nuvens."
+    },
+    {
+      "version": 1,
+      "id": "r-a18d5afba031462e",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-df76c8efc1d94ecf",
+      "example": "r-e7fc1fde781344fa",
+      "front": "begin",
+      "back": "começar",
+      "category": "Making and Running",
+      "why": "Dar início a algo."
+    },
+    {
+      "version": 1,
+      "id": "r-b305f171dbec4e94",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-49cd30e2f1db4d8f",
+      "example": "r-e0d002f287094703",
+      "front": "cut",
+      "back": "cortar",
+      "category": "Making and Running",
+      "why": "Separar algo em partes."
+    },
+    {
+      "version": 1,
+      "id": "r-a9877ffd68774e43",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-dfc8341e6b8f48c0",
+      "example": "r-dfd99ad5877b4d16",
+      "front": "move",
+      "back": "mover",
+      "category": "Making and Running",
+      "why": "Mudar algo de lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-d84d55f874134781",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-e9ea997c85b54c9a",
+      "example": "r-887addcee7a64af2",
+      "front": "bake",
+      "back": "assar",
+      "category": "Making and Running",
+      "why": "Preparar um alimento no forno."
+    },
+    {
+      "version": 1,
+      "id": "r-968918b4043b449f",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-75d75705d3d74a49",
+      "example": "r-83c830cc1c0d473e",
+      "front": "smile",
+      "back": "sorrir",
+      "category": "Making and Running",
+      "why": "Expressar alegria com o rosto."
+    },
+    {
+      "version": 1,
+      "id": "r-0a5c32e7fd2f496f",
+      "level": "A1",
+      "lesson": "a1-u12-ing",
+      "word": "r-1052ce7b3ca14f0d",
+      "example": "r-5351868a3e8b4cf1",
+      "front": "stop",
+      "back": "parar",
+      "category": "Making and Running",
+      "why": "Interromper movimento."
+    },
+    {
+      "id": "r-f5e3496ceea74821",
+      "version": 1,
+      "lesson": "a1-u12-ing",
+      "word": "r-d77067f0e41a4ab0",
+      "example": "r-f39d7aa4544e43d4",
+      "front": "sit down",
+      "back": "sentar-se",
+      "category": "Making and Running",
+      "level": "A1",
+      "why": "Passar para a posição sentada."
+    },
+    {
+      "id": "r-2b5c6fb8b8b34b08",
+      "version": 1,
+      "lesson": "a1-u12-ing",
+      "word": "r-317363f76caf45e6",
+      "example": "r-437daf25c8314d65",
+      "front": "put on",
+      "back": "vestir",
+      "category": "Making and Running",
+      "level": "A1",
+      "why": "Ação de colocar uma roupa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-02d412712421467f",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma de write com ing?",
+      "difficulty": 1,
+      "options": [
+        "writeing",
+        "writting",
+        "writing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-22c7001a2a774807",
+        "value": "writing",
+        "variants": [],
+        "why": "O e final mudo sai."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91d7ea9b7d1d449c",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escolha",
+      "prompt": "Como fica run com ing?",
+      "difficulty": 1,
+      "options": [
+        "running",
+        "runing",
+        "runying"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-83e46d98fb2e4e0e",
+        "value": "running",
+        "variants": [],
+        "why": "A última consoante dobra."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b960603f2092443c",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escolha",
+      "prompt": "Qual palavra mantém o y?",
+      "difficulty": 1,
+      "options": [
+        "studing",
+        "studying",
+        "studiesing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c5760767e7ee4975",
+        "value": "studying",
+        "variants": [],
+        "why": "Study conserva o y antes de ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8aed6b5397c444d",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escolha",
+      "prompt": "Como fica tie antes de ing?",
+      "difficulty": 1,
+      "options": [
+        "tieing",
+        "tiing",
+        "tying"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-95f0c35a17f245d8",
+        "value": "tying",
+        "variants": [],
+        "why": "O final ie vira y."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-684625c43e974b59",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escolha",
+      "prompt": "Por que fix vira fixing?",
+      "difficulty": 1,
+      "options": [
+        "O x não dobra.",
+        "O x vira s.",
+        "O i desaparece."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9a8c6b4ab01242df",
+        "value": "O x não dobra.",
+        "variants": [],
+        "why": "X é uma exceção à duplicação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ing",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d6a087e1649745ce",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Lacuna",
+      "prompt": "Use make. We are ___ lunch.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-37d29c50986846b6",
+        "value": "making",
+        "variants": [],
+        "why": "Make perde e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e1074db7dc0c43e9",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Lacuna",
+      "prompt": "Use sit. She is ___ by the door.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01040436cc7c4185",
+        "value": "sitting",
+        "variants": [],
+        "why": "Dobre o t."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e9dc81081664571",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Lacuna",
+      "prompt": "Use see. I am ___ a doctor today.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-43b52ca30274403e",
+        "value": "seeing",
+        "variants": [],
+        "why": "See mantém os dois e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb45cb9227264879",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Lacuna",
+      "prompt": "Use begin. The game is ___ now.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e4b6b14631eb4167",
+        "value": "beginning",
+        "variants": [],
+        "why": "A sílaba final é forte e o n dobra."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ing",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ec5f0563d344128",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escrita",
+      "prompt": "Corrija. They are moveing a bed.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4cf2cc6cb024bf2",
+        "value": "They are moving a bed.",
+        "variants": [],
+        "why": "Move vira moving."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2678356fee44055",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escrita",
+      "prompt": "Reescreva com ing apenas o verbo cut.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4c4de855038e41ca",
+        "value": "cutting",
+        "variants": [],
+        "why": "A vogal curta vem antes de um único t."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bcbcaad3af34b1b",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Escrita",
+      "prompt": "Complete a frase inteira com lie. The cat is ___ on the sofa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b18f5c0dd0e48d2",
+        "value": "The cat is lying on the sofa.",
+        "variants": [],
+        "why": "Lie troca ie por y."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ing",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10184af92f944eb2",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Tradução",
+      "prompt": "Traduza. Está chovendo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4aaaad5cac1b4423",
+        "value": "It is raining.",
+        "variants": [
+          "It's raining."
+        ],
+        "why": "Use it como sujeito e apenas um n antes de ing."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b8a37dd85dc400a",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Tradução",
+      "prompt": "Traduza. He is tying his shoes.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5e0f277806fc44e2",
+        "value": "Ele está amarrando os sapatos.",
+        "variants": [
+          "Ele está amarrando os próprios sapatos.",
+          "Ele está amarrando os cadarços."
+        ],
+        "why": "Tying indica amarrar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ing",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74375bdff2014660",
+      "level": "A1",
+      "unit": "a1-u12",
+      "lesson": "a1-u12-ing",
+      "kind": "Tradução",
+      "prompt": "Traduza usando bake. Estamos assando pão.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-40a89b93f7a84bfe",
+        "value": "We are baking bread.",
+        "variants": [
+          "We're baking bread."
+        ],
+        "why": "Bake perde o e antes de ing."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ing",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0d48f7898e734aa8",
+    "en": "I'm sitting in the kitchen. Dad is cutting an apple. My sister is making a cake and smiling.",
+    "pt": "Estou sentado na cozinha. Papai está cortando uma maçã. Minha irmã está fazendo um bolo e sorrindo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a777bdaaf8944c1c",
+    "level": "A1",
+    "title": "Inside today",
+    "en": "It is raining outside. Kim is writing a letter. Her brother is lying on the floor and drawing a car. Their mother is baking cookies.",
+    "pt": "Está chovendo lá fora. Kim está escrevendo uma carta. O irmão dela está deitado no chão desenhando um carro. A mãe deles está assando biscoitos.",
+    "question": "Quem está escrevendo?",
+    "answer": {
+      "version": 1,
+      "id": "r-400659ca954e469a",
+      "value": "Kim.",
+      "variants": [],
+      "why": "Writing é a forma de write e aparece depois de Kim is."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Writing é a forma de write e aparece depois de Kim is.",
+    "minutes": 1,
+    "vocabulary": [
+      "make",
+      "tie",
+      "lie down",
+      "rain",
+      "begin",
+      "cut",
+      "move",
+      "bake",
+      "smile",
+      "stop"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-42163b9857b24840",
+    "level": "A1",
+    "en": "The bus is stopping. Two boys are running to the bus stop. One is carrying a ball.",
+    "pt": "O ônibus está parando. Dois meninos estão correndo para o ponto. Um carrega uma bola.",
+    "question": "Quantos meninos estão correndo?",
+    "answer": {
+      "version": 1,
+      "id": "r-bb7067d426954e1b",
+      "value": "Dois.",
+      "variants": [],
+      "why": "Two boys está ligado a running."
+    },
+    "seconds": 11,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e0422e0913bc485d",
+    "level": "A1",
+    "prompt": "Diga duas ações em andamento e depois soletre os verbos com ing.",
+    "en": "I'm sitting. You're writing. S-I-T-T-I-N-G. W-R-I-T-I-N-G.",
+    "pt": "Estou sentado. Você está escrevendo. Soletração de sitting e writing.",
+    "criteria": [
+      "Dobrei o t em sitting?",
+      "Retirei o e de write?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "make",
+      "tie",
+      "lie down",
+      "rain",
+      "begin",
+      "cut",
+      "move",
+      "bake",
+      "smile",
+      "stop"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-c54886dfa980404d",
+    "level": "A1",
+    "context": "No ateliê",
+    "objective": "Escrever ações com ing;Identificar quando retirar e ou dobrar uma consoante",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-a44b179dcbf84b29",
+        "en": "I'm making a kite.",
+        "pt": "Estou fazendo uma pipa.",
+        "speaker": "A",
+        "next": [
+          "r-5b4b58927ba64a18"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5b4b58927ba64a18",
+        "en": "Can I help?",
+        "pt": "Posso ajudar?",
+        "speaker": "B",
+        "next": [
+          "r-6e444c36d3524c49"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6e444c36d3524c49",
+        "en": "Yes, I'm cutting the paper. Please bring the string.",
+        "pt": "Sim, estou cortando o papel. Traga o barbante, por favor.",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u12-ing-exam",
+    "level": "A1",
+    "target": "a1-u12-ing",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-e168a25b451349e0",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Use stop. The rain is ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fbbebd4cec934130",
+          "value": "stopping",
+          "variants": [],
+          "why": "O p final dobra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5a727fea11014d97",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo na forma básica significa sorrir?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a6c4bad1f7d941c0",
+          "value": "smile",
+          "variants": [],
+          "why": "Smiling vem de smile."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fa2a1224d51e4650",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Tom is tying a ribbon. Jo is cutting a card. Quem usa a fita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c2fc7e566c504fc0",
+          "value": "Tom",
+          "variants": [],
+          "why": "Ribbon significa fita e vem depois de tying."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-710fca9682164f65",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva alguém correndo e outra pessoa preparando chá.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0ee3e06446124e7d",
+          "value": "He is running. She is making tea.",
+          "variants": [],
+          "why": "Confira o n duplo e a retirada do e de make."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4e976d6a86074bb6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando move. Eles estão movendo uma caixa.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b051fdbccbec404a",
+          "value": "They are moving a box.",
+          "variants": [
+            "They're moving a box."
+          ],
+          "why": "Moving não conserva o e."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-12625011d78040a7",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que está sendo assado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8319bdc64843485b",
+          "value": "pão",
+          "variants": [
+            "bread"
+          ],
+          "why": "Bread identifica o alimento."
+        },
+        "source": "I'm baking bread, not a cake."
+      },
+      {
+        "version": 1,
+        "id": "r-9433ac7e0fba4114",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga e soletre a forma de play com ing.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9cd06a6550b04594",
+          "value": "Playing. P-L-A-Y-I-N-G.",
+          "variants": [],
+          "why": "Mantenha o y."
+        }
+      }
+    ]
+  }
+}

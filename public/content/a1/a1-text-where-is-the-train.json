@@ -1,0 +1,113 @@
+{
+  "id": "a1-text-where-is-the-train",
+  "version": 1,
+  "level": "A1",
+  "name": "Where Is the Train?",
+  "theme": "Viagem",
+  "size": "Médio",
+  "counts": [
+    49,
+    49
+  ],
+  "title": "Where Is the Train?",
+  "genre": "Aviso",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 49,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-where-is-the-train-d5a19288",
+        "version": 1,
+        "en": "Good afternoon, passengers. The train to York is not at platform two today. Please go to platform six.",
+        "pt": "Boa tarde, passageiros. O trem para York não está na plataforma dois hoje. Por favor, vão para a plataforma seis.",
+        "alternatives": [
+          "Boa tarde, passageiros. O trem para York não está na plataforma dois hoje. Por favor, dirijam-se para a plataforma seis."
+        ],
+        "english": [
+          "Good afternoon, passengers. The train to York isn't at platform two today. Please go to platform six."
+        ],
+        "synonyms": [
+          [
+            "platform",
+            "plataforma"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "two",
+          "six"
+        ],
+        "weight": 33,
+        "why": "Not exclui a plataforma anunciada antes."
+      },
+      {
+        "id": "a1-text-where-is-the-train-fac84b5a",
+        "version": 1,
+        "en": "Use the stairs near the coffee shop or take the lift behind the ticket office.",
+        "pt": "Usem a escada perto da cafeteria ou peguem o elevador atrás da bilheteria.",
+        "alternatives": [
+          "Usem a escada perto da cafeteria ou utilizem o elevador atrás da bilheteria."
+        ],
+        "english": [
+          "Use the stairs near the coffee shop or take the elevator behind the ticket office."
+        ],
+        "synonyms": [
+          [
+            "lift",
+            "elevador"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Lift é a forma britânica para elevador."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-where-is-the-train-d77bc6da",
+        "version": 1,
+        "en": "The train still leaves at half past three. Our staff can help you with your bags.",
+        "pt": "O trem ainda sai às três e meia. Nossa equipe pode ajudar vocês com as malas.",
+        "alternatives": [
+          "O trem continua saindo às três e meia. Nossa equipe pode ajudar vocês com as malas."
+        ],
+        "english": [
+          "The train still leaves at three thirty. Our staff can help you with your bags."
+        ],
+        "synonyms": [
+          [
+            "half past three",
+            "três e meia"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "three"
+        ],
+        "weight": 34,
+        "why": "Still mostra que o horário foi mantido."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "platform · plataforma",
+    "lift · elevador",
+    "half past three · três e meia"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-where-is-the-train-question",
+      "version": 1,
+      "prompt": "Qual é a nova plataforma?",
+      "value": "A plataforma seis.",
+      "variants": [],
+      "why": "O trem mudou de plataforma, mas não de horário."
+    }
+  ]
+}

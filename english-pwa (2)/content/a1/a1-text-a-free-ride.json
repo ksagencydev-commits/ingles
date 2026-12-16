@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-a-free-ride",
+  "version": 1,
+  "level": "A1",
+  "name": "A Free Ride",
+  "theme": "Viagem",
+  "size": "Curto",
+  "counts": [
+    21,
+    22
+  ],
+  "title": "A Free Ride",
+  "genre": "Aviso ao passageiro",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 21,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-free-ride-aef6b6ea",
+        "version": 1,
+        "en": "The bus leaves at nine. Children under five travel for free.",
+        "pt": "O ônibus sai às nove. Crianças menores de cinco anos viajam de graça.",
+        "alternatives": [
+          "O ônibus parte às nove. Crianças com menos de cinco anos viajam gratuitamente."
+        ],
+        "english": [
+          "The bus departs at nine. Children under five travel free."
+        ],
+        "synonyms": [
+          [
+            "for free",
+            "de graça",
+            "gratuitamente"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "nine",
+          "five"
+        ],
+        "weight": 50,
+        "why": "No horário fixo do ônibus, leaves está no presente."
+      },
+      {
+        "id": "a1-text-a-free-ride-ffa53b07",
+        "version": 1,
+        "en": "Show your ticket to the driver before you sit down.",
+        "pt": "Mostre sua passagem ao motorista antes de se sentar.",
+        "alternatives": [
+          "Apresente o bilhete ao motorista antes de sentar."
+        ],
+        "english": [
+          "Show the driver your ticket before you take a seat."
+        ],
+        "synonyms": [
+          [
+            "driver",
+            "motorista"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Show aceita o destinatário antes do objeto."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "for free · de graça · gratuitamente",
+    "driver · motorista"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-free-ride-question",
+      "version": 1,
+      "prompt": "Quem viaja sem pagar?",
+      "value": "Crianças menores de cinco anos.",
+      "variants": [],
+      "why": "Under indica idade inferior ao limite."
+    }
+  ]
+}

@@ -11,7 +11,7 @@
       "version": 1,
       "speaker": "Liz",
       "en": "Do you have a reservation?",
-      "pt": "Tem uma reserva?",
+      "pt": "Você tem uma reserva?",
       "next": [
         "a1-conversation-hotel-a",
         "a1-conversation-hotel-b"
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Under introduz o nome da reserva.",
-    "Is there pergunta sobre disponibilidade."
+    "reservation=reserva",
+    "double bed=cama de casal"
+  ],
+  "expressions": [
+    "under Silva=em nome de Silva",
+    "Here's your key.=Aqui está sua chave."
+  ],
+  "characters": [
+    "Liz",
+    "Você"
   ]
 }

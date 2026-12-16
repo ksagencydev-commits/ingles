@@ -121,6 +121,12 @@
       "id": "r-846c92c6df6e4b3e",
       "en": "It is a long road.",
       "pt": "É uma estrada comprida."
+    },
+    {
+      "id": "r-a823ec0c1be24d8c",
+      "version": 1,
+      "en": "I like this soft blanket.",
+      "pt": "Gosto deste cobertor macio."
     }
   ],
   "words": [
@@ -343,6 +349,28 @@
       "usage": "Com grande extensão.",
       "error": "Para altura de uma pessoa, use tall.",
       "tts": "long"
+    },
+    {
+      "id": "r-1d4e87033e534f36",
+      "version": 1,
+      "en": "soft",
+      "pt": "macio",
+      "ipa": "/sɔft/",
+      "pronunciation": "sóft",
+      "pos": "adjetivo",
+      "collocation": "soft blanket",
+      "usage": "Agradável ao toque.",
+      "definition": "Agradável ao toque.",
+      "error": "Não confunda com smooth, liso.",
+      "level": "A1",
+      "category": "A Small Blue Boat",
+      "tts": "soft",
+      "example": "r-a823ec0c1be24d8c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soft"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +493,18 @@
       "back": "comprido",
       "category": "A Small Blue Boat",
       "why": "Com grande extensão."
+    },
+    {
+      "id": "r-cc385ef5e9af4eec",
+      "version": 1,
+      "lesson": "a1-u03-adjectives",
+      "word": "r-1d4e87033e534f36",
+      "example": "r-a823ec0c1be24d8c",
+      "front": "soft",
+      "back": "macio",
+      "category": "A Small Blue Boat",
+      "level": "A1",
+      "why": "Agradável ao toque."
     }
   ],
   "exercises": [

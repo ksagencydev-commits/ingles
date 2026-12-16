@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-snow-in-june",
+  "version": 1,
+  "level": "A2",
+  "name": "Snow in June",
+  "theme": "Mistério",
+  "size": "Muito curto",
+  "counts": [
+    29,
+    26
+  ],
+  "title": "Snow in June",
+  "genre": "Microconto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 29,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-snow-in-june-2be13cff",
+        "version": 1,
+        "en": "When I opened my window on a hot June morning, the street looked white.",
+        "pt": "Quando abri a janela numa manhã quente de junho, a rua parecia branca.",
+        "alternatives": [
+          "Quando abri a janela em uma manhã quente de junho, a rua parecia branca."
+        ],
+        "english": [
+          "When I opened the window on a hot June morning, the street looked white."
+        ],
+        "synonyms": [
+          [
+            "looked",
+            "parecia"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Look seguido de uma cor descreve aparência."
+      },
+      {
+        "id": "a2-text-snow-in-june-76510bf4",
+        "version": 1,
+        "en": "It wasn't snow. A bag of flour on a truck had a hole in it.",
+        "pt": "Não era neve. Havia um buraco em um saco de farinha no caminhão.",
+        "alternatives": [
+          "Não se tratava de neve. Havia um buraco em um saco de farinha no caminhão."
+        ],
+        "english": [
+          "It was not snow. A bag of flour on a truck had a hole in it."
+        ],
+        "synonyms": [
+          [
+            "flour",
+            "farinha"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "Flour soa como flower, mas o contexto indica farinha."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "looked · parecia",
+    "flour · farinha"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-snow-in-june-question",
+      "version": 1,
+      "prompt": "Por que o chão branco surpreende a narradora?",
+      "value": "É uma manhã quente.",
+      "variants": [],
+      "why": "O calor torna a aparência de neve inesperada."
+    }
+  ]
+}

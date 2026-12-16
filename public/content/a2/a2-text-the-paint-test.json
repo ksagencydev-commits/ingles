@@ -1,0 +1,85 @@
+{
+  "id": "a2-text-the-paint-test",
+  "version": 1,
+  "level": "A2",
+  "name": "The Paint Test",
+  "theme": "Ciência",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "The Paint Test",
+  "genre": "Relatório",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-paint-test-1df64938",
+        "version": 1,
+        "en": "We put the same amount of water in two glasses. One was warm and the other was cold.",
+        "pt": "Colocamos a mesma quantidade de água em dois copos. Um estava morno e o outro estava frio.",
+        "alternatives": [
+          "Pusemos a mesma quantidade de água em dois copos. Um estava morno e o outro estava frio."
+        ],
+        "english": [
+          "We put an equal amount of water in two glasses. One was warm and the other was cold."
+        ],
+        "synonyms": [
+          [
+            "amount",
+            "quantidade"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two",
+          "one"
+        ],
+        "weight": 50,
+        "why": "Amount acompanha water, que aqui não se conta em unidades."
+      },
+      {
+        "id": "a2-text-the-paint-test-fd01fe5c",
+        "version": 1,
+        "en": "The blue paint spread faster in the warm water.",
+        "pt": "A tinta azul se espalhou mais rápido na água morna.",
+        "alternatives": [
+          "A tinta azul se espalhou mais depressa na água morna."
+        ],
+        "english": [
+          "The blue paint spread more quickly in the warm water."
+        ],
+        "synonyms": [
+          [
+            "spread",
+            "espalhou-se"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Spread tem a mesma forma no presente e no passado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "amount · quantidade",
+    "spread · espalhou-se"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-paint-test-question",
+      "version": 1,
+      "prompt": "O que mudou entre os dois testes?",
+      "value": "A temperatura da água.",
+      "variants": [],
+      "why": "Os copos tinham a mesma quantidade de água."
+    }
+  ]
+}

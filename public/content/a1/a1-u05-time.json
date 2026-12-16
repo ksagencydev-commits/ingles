@@ -120,6 +120,18 @@
       "id": "r-1bd73235241c4908",
       "en": "It's nine o'clock.",
       "pt": "São nove em ponto."
+    },
+    {
+      "id": "r-eade8b7212e44728",
+      "version": 1,
+      "en": "My alarm clock rings at six.",
+      "pt": "Meu despertador toca às seis."
+    },
+    {
+      "id": "r-2e9d3061c43e4119",
+      "version": 1,
+      "en": "The bus arrives on time.",
+      "pt": "O ônibus chega no horário."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Indica hora sem minutos.",
       "error": "Inclua o apóstrofo.",
       "tts": "o'clock"
+    },
+    {
+      "id": "r-338d4e0609b346e5",
+      "version": 1,
+      "en": "alarm clock",
+      "pt": "despertador",
+      "ipa": "/əˈlɑrm klɑk/",
+      "pronunciation": "a-lárm clók",
+      "pos": "substantivo",
+      "collocation": "set an alarm clock",
+      "usage": "Relógio que toca na hora escolhida.",
+      "definition": "Relógio que toca na hora escolhida.",
+      "error": "Use set para programar o horário.",
+      "level": "A1",
+      "category": "What Time Is It?",
+      "tts": "alarm clock",
+      "example": "r-eade8b7212e44728",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alarm clock"
+      ]
+    },
+    {
+      "id": "r-7c25a7a12f0d4ad8",
+      "version": 1,
+      "en": "on time",
+      "pt": "na hora marcada",
+      "ipa": "/ɑn taɪm/",
+      "pronunciation": "ón táim",
+      "pos": "expressão",
+      "collocation": "arrive on time",
+      "usage": "Sem atraso em relação ao combinado.",
+      "definition": "Sem atraso em relação ao combinado.",
+      "error": "In time indica a tempo de algo.",
+      "level": "A1",
+      "category": "What Time Is It?",
+      "tts": "on time",
+      "example": "r-2e9d3061c43e4119",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "on time"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "em ponto",
       "category": "What Time Is It?",
       "why": "Indica hora sem minutos."
+    },
+    {
+      "id": "r-aebc655075c1410e",
+      "version": 1,
+      "lesson": "a1-u05-time",
+      "word": "r-338d4e0609b346e5",
+      "example": "r-eade8b7212e44728",
+      "front": "alarm clock",
+      "back": "despertador",
+      "category": "What Time Is It?",
+      "level": "A1",
+      "why": "Relógio que toca na hora escolhida."
+    },
+    {
+      "id": "r-b87cf5555d1a4070",
+      "version": 1,
+      "lesson": "a1-u05-time",
+      "word": "r-7c25a7a12f0d4ad8",
+      "example": "r-2e9d3061c43e4119",
+      "front": "on time",
+      "back": "na hora marcada",
+      "category": "What Time Is It?",
+      "level": "A1",
+      "why": "Sem atraso em relação ao combinado."
     }
   ],
   "exercises": [

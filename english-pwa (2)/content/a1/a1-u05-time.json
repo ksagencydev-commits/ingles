@@ -1,0 +1,1165 @@
+{
+  "version": 1,
+  "id": "a1-u05-time",
+  "level": "A1",
+  "unit": "a1-u05",
+  "title": "What Time Is It?",
+  "pt": "Horas",
+  "objectives": [
+    "Perguntar e informar horas e horários"
+  ],
+  "requires": [
+    "a1-u05-numbers"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-26fca22be87349de",
+      "title": "Para que serve",
+      "body": "Para saber a hora agora, pergunte What time is it? A resposta começa com It's, mesmo quando o português usa o plural em São duas horas. Diga It's two o'clock para uma hora exata. Se houver minutos, omita o'clock. Para combinar um encontro, use at em Let's meet at two."
+    },
+    {
+      "version": 1,
+      "id": "r-6cad2b7ca1f6455b",
+      "title": "Como usar",
+      "body": "Uma forma prática de ler o relógio digital é dizer as horas e depois os minutos. Para 8h20 diga eight twenty. Entre um e nove minutos, leia o zero como oh em eight oh five. Em horários de doze horas, a.m. indica o período da meia-noite até antes do meio-dia. Use p.m. do meio-dia até antes da meia-noite. Para evitar confusão, diga noon para meio-dia e midnight para meia-noite."
+    },
+    {
+      "version": 1,
+      "id": "r-817305a3baf14597",
+      "title": "Compare e pratique",
+      "body": "Também podemos contar o tempo em relação à hora cheia. Past conta os minutos depois dela. To indica o que falta para a hora seguinte. Para 4h15, diga a quarter past four. Para 4h45, diga a quarter to five. Para meia hora depois das quatro, use half past four. Compare com o relógio digital antes de escolher a hora que acompanha to."
+    }
+  ],
+  "table": [
+    [
+      "6h00",
+      "six o'clock"
+    ],
+    [
+      "6h05",
+      "six oh five"
+    ],
+    [
+      "6h30",
+      "half past six"
+    ],
+    [
+      "6h50",
+      "ten to seven"
+    ]
+  ],
+  "summary": "Na leitura digital, diga a hora e os minutos. Com to, pense na próxima hora.",
+  "mistakes": [
+    "Não diga seven thirty o'clock. Use seven thirty.",
+    "Não use in antes de uma hora marcada. Use at."
+  ],
+  "expressions": [
+    "What time is it?",
+    "At noon.",
+    "See you at six."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-cf4ca14f91e64833",
+      "en": "What time is lunch?",
+      "pt": "A que horas é o almoço?"
+    },
+    {
+      "version": 1,
+      "id": "r-0ea373a6d31240d1",
+      "en": "The trip takes an hour.",
+      "pt": "A viagem leva uma hora."
+    },
+    {
+      "version": 1,
+      "id": "r-6325470b221646d1",
+      "en": "Wait a minute.",
+      "pt": "Espere um minuto."
+    },
+    {
+      "version": 1,
+      "id": "r-a1a0ae870e064703",
+      "en": "It's a quarter past two.",
+      "pt": "São duas e quinze."
+    },
+    {
+      "version": 1,
+      "id": "r-fdda59844f084a75",
+      "en": "We eat at half past six.",
+      "pt": "Comemos às seis e meia."
+    },
+    {
+      "version": 1,
+      "id": "r-5ec4b5e31ccc488b",
+      "en": "It's ten past one.",
+      "pt": "É uma e dez."
+    },
+    {
+      "version": 1,
+      "id": "r-f3bac8b48d3a48bf",
+      "en": "The café opens at noon.",
+      "pt": "O café abre ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-186b8670dd124c76",
+      "en": "The show ends at midnight.",
+      "pt": "O espetáculo termina à meia-noite."
+    },
+    {
+      "version": 1,
+      "id": "r-47d4854662a34b1b",
+      "en": "The clock is slow.",
+      "pt": "O relógio está atrasado."
+    },
+    {
+      "version": 1,
+      "id": "r-1bd73235241c4908",
+      "en": "It's nine o'clock.",
+      "pt": "São nove em ponto."
+    },
+    {
+      "id": "r-eade8b7212e44728",
+      "version": 1,
+      "en": "My alarm clock rings at six.",
+      "pt": "Meu despertador toca às seis."
+    },
+    {
+      "id": "r-2e9d3061c43e4119",
+      "version": 1,
+      "en": "The bus arrives on time.",
+      "pt": "O ônibus chega no horário."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7439c32d2a05497e",
+      "level": "A1",
+      "en": "time",
+      "pt": "hora",
+      "definition": "Indica o momento do dia.",
+      "pronunciation": "táim",
+      "ipa": "/taɪm/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-cf4ca14f91e64833",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "time"
+      ],
+      "collocation": "what time",
+      "usage": "Indica o momento do dia.",
+      "error": "Não use hour na pergunta What time is it?",
+      "tts": "time"
+    },
+    {
+      "version": 1,
+      "id": "r-c7ebceb828e246c7",
+      "level": "A1",
+      "en": "hour",
+      "pt": "hora de duração",
+      "definition": "Período de sessenta minutos.",
+      "pronunciation": "áuer",
+      "ipa": "/aʊr/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-0ea373a6d31240d1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hour"
+      ],
+      "collocation": "an hour",
+      "usage": "Período de sessenta minutos.",
+      "error": "O h é mudo, por isso use an.",
+      "tts": "hour"
+    },
+    {
+      "version": 1,
+      "id": "r-8a8f2c4489974407",
+      "level": "A1",
+      "en": "minute",
+      "pt": "minuto",
+      "definition": "Uma das sessenta partes de uma hora.",
+      "pronunciation": "mí-nit",
+      "ipa": "/ˈmɪnɪt/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-6325470b221646d1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "minute"
+      ],
+      "collocation": "one minute",
+      "usage": "Uma das sessenta partes de uma hora.",
+      "error": "Não leia como a palavra portuguesa.",
+      "tts": "minute"
+    },
+    {
+      "version": 1,
+      "id": "r-01d5c128050f4b7b",
+      "level": "A1",
+      "en": "quarter",
+      "pt": "um quarto",
+      "definition": "Em horários, quinze minutos.",
+      "pronunciation": "kuór-ter",
+      "ipa": "/ˈkwɔrtər/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-a1a0ae870e064703",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "quarter"
+      ],
+      "collocation": "a quarter past",
+      "usage": "Em horários, quinze minutos.",
+      "error": "Não indica quatro minutos.",
+      "tts": "quarter"
+    },
+    {
+      "version": 1,
+      "id": "r-f9e34d20f6324761",
+      "level": "A1",
+      "en": "half",
+      "pt": "metade",
+      "definition": "Em horários, trinta minutos.",
+      "pronunciation": "héf",
+      "ipa": "/hæf/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-fdda59844f084a75",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "half"
+      ],
+      "collocation": "half past",
+      "usage": "Em horários, trinta minutos.",
+      "error": "O l é mudo.",
+      "tts": "half"
+    },
+    {
+      "version": 1,
+      "id": "r-dbe35e69fd2f4835",
+      "level": "A1",
+      "en": "past",
+      "pt": "depois de",
+      "definition": "Conta minutos após a hora.",
+      "pronunciation": "pést",
+      "ipa": "/pæst/",
+      "pos": "preposição",
+      "category": "What Time Is It?",
+      "example": "r-5ec4b5e31ccc488b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "past"
+      ],
+      "collocation": "ten past",
+      "usage": "Conta minutos após a hora.",
+      "error": "Coloque os minutos antes de past.",
+      "tts": "past"
+    },
+    {
+      "version": 1,
+      "id": "r-cc912c0971a94b5b",
+      "level": "A1",
+      "en": "noon",
+      "pt": "meio-dia",
+      "definition": "Doze horas no meio do dia.",
+      "pronunciation": "nún",
+      "ipa": "/nun/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-f3bac8b48d3a48bf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "noon"
+      ],
+      "collocation": "at noon",
+      "usage": "Doze horas no meio do dia.",
+      "error": "Não confunda com midnight.",
+      "tts": "noon"
+    },
+    {
+      "version": 1,
+      "id": "r-8cdbaac6111b4a1d",
+      "level": "A1",
+      "en": "midnight",
+      "pt": "meia-noite",
+      "definition": "A passagem para o próximo dia.",
+      "pronunciation": "míd-náit",
+      "ipa": "/ˈmɪdnaɪt/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-186b8670dd124c76",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "midnight"
+      ],
+      "collocation": "at midnight",
+      "usage": "A passagem para o próximo dia.",
+      "error": "Não indica o meio da tarde.",
+      "tts": "midnight"
+    },
+    {
+      "version": 1,
+      "id": "r-a43351595b5e4667",
+      "level": "A1",
+      "en": "clock",
+      "pt": "relógio",
+      "definition": "Relógio de parede ou mesa.",
+      "pronunciation": "clók",
+      "ipa": "/klɑk/",
+      "pos": "substantivo",
+      "category": "What Time Is It?",
+      "example": "r-47d4854662a34b1b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clock"
+      ],
+      "collocation": "wall clock",
+      "usage": "Relógio de parede ou mesa.",
+      "error": "No pulso, use watch.",
+      "tts": "clock"
+    },
+    {
+      "version": 1,
+      "id": "r-a0c7a07dcdee4d73",
+      "level": "A1",
+      "en": "o'clock",
+      "pt": "em ponto",
+      "definition": "Indica hora sem minutos.",
+      "pronunciation": "a-clók",
+      "ipa": "/əˈklɑk/",
+      "pos": "advérbio",
+      "category": "What Time Is It?",
+      "example": "r-1bd73235241c4908",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "o'clock"
+      ],
+      "collocation": "seven o'clock",
+      "usage": "Indica hora sem minutos.",
+      "error": "Inclua o apóstrofo.",
+      "tts": "o'clock"
+    },
+    {
+      "id": "r-338d4e0609b346e5",
+      "version": 1,
+      "en": "alarm clock",
+      "pt": "despertador",
+      "ipa": "/əˈlɑrm klɑk/",
+      "pronunciation": "a-lárm clók",
+      "pos": "substantivo",
+      "collocation": "set an alarm clock",
+      "usage": "Relógio que toca na hora escolhida.",
+      "definition": "Relógio que toca na hora escolhida.",
+      "error": "Use set para programar o horário.",
+      "level": "A1",
+      "category": "What Time Is It?",
+      "tts": "alarm clock",
+      "example": "r-eade8b7212e44728",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alarm clock"
+      ]
+    },
+    {
+      "id": "r-7c25a7a12f0d4ad8",
+      "version": 1,
+      "en": "on time",
+      "pt": "na hora marcada",
+      "ipa": "/ɑn taɪm/",
+      "pronunciation": "ón táim",
+      "pos": "expressão",
+      "collocation": "arrive on time",
+      "usage": "Sem atraso em relação ao combinado.",
+      "definition": "Sem atraso em relação ao combinado.",
+      "error": "In time indica a tempo de algo.",
+      "level": "A1",
+      "category": "What Time Is It?",
+      "tts": "on time",
+      "example": "r-2e9d3061c43e4119",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "on time"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5e0a545c454343dd",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-7439c32d2a05497e",
+      "example": "r-cf4ca14f91e64833",
+      "front": "time",
+      "back": "hora",
+      "category": "What Time Is It?",
+      "why": "Indica o momento do dia."
+    },
+    {
+      "version": 1,
+      "id": "r-09e477cdcce54494",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-c7ebceb828e246c7",
+      "example": "r-0ea373a6d31240d1",
+      "front": "hour",
+      "back": "hora de duração",
+      "category": "What Time Is It?",
+      "why": "Período de sessenta minutos."
+    },
+    {
+      "version": 1,
+      "id": "r-67696d91e6244e21",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-8a8f2c4489974407",
+      "example": "r-6325470b221646d1",
+      "front": "minute",
+      "back": "minuto",
+      "category": "What Time Is It?",
+      "why": "Uma das sessenta partes de uma hora."
+    },
+    {
+      "version": 1,
+      "id": "r-2b1ee2e761aa479e",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-01d5c128050f4b7b",
+      "example": "r-a1a0ae870e064703",
+      "front": "quarter",
+      "back": "um quarto",
+      "category": "What Time Is It?",
+      "why": "Em horários, quinze minutos."
+    },
+    {
+      "version": 1,
+      "id": "r-d5763de4aa604e16",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-f9e34d20f6324761",
+      "example": "r-fdda59844f084a75",
+      "front": "half",
+      "back": "metade",
+      "category": "What Time Is It?",
+      "why": "Em horários, trinta minutos."
+    },
+    {
+      "version": 1,
+      "id": "r-cff4da38d1664878",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-dbe35e69fd2f4835",
+      "example": "r-5ec4b5e31ccc488b",
+      "front": "past",
+      "back": "depois de",
+      "category": "What Time Is It?",
+      "why": "Conta minutos após a hora."
+    },
+    {
+      "version": 1,
+      "id": "r-627876b667384581",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-cc912c0971a94b5b",
+      "example": "r-f3bac8b48d3a48bf",
+      "front": "noon",
+      "back": "meio-dia",
+      "category": "What Time Is It?",
+      "why": "Doze horas no meio do dia."
+    },
+    {
+      "version": 1,
+      "id": "r-bfab000da57544dc",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-8cdbaac6111b4a1d",
+      "example": "r-186b8670dd124c76",
+      "front": "midnight",
+      "back": "meia-noite",
+      "category": "What Time Is It?",
+      "why": "A passagem para o próximo dia."
+    },
+    {
+      "version": 1,
+      "id": "r-618029af9cdf4dfe",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-a43351595b5e4667",
+      "example": "r-47d4854662a34b1b",
+      "front": "clock",
+      "back": "relógio",
+      "category": "What Time Is It?",
+      "why": "Relógio de parede ou mesa."
+    },
+    {
+      "version": 1,
+      "id": "r-8bc710181611472b",
+      "level": "A1",
+      "lesson": "a1-u05-time",
+      "word": "r-a0c7a07dcdee4d73",
+      "example": "r-1bd73235241c4908",
+      "front": "o'clock",
+      "back": "em ponto",
+      "category": "What Time Is It?",
+      "why": "Indica hora sem minutos."
+    },
+    {
+      "id": "r-aebc655075c1410e",
+      "version": 1,
+      "lesson": "a1-u05-time",
+      "word": "r-338d4e0609b346e5",
+      "example": "r-eade8b7212e44728",
+      "front": "alarm clock",
+      "back": "despertador",
+      "category": "What Time Is It?",
+      "level": "A1",
+      "why": "Relógio que toca na hora escolhida."
+    },
+    {
+      "id": "r-b87cf5555d1a4070",
+      "version": 1,
+      "lesson": "a1-u05-time",
+      "word": "r-7c25a7a12f0d4ad8",
+      "example": "r-2e9d3061c43e4119",
+      "front": "on time",
+      "back": "na hora marcada",
+      "category": "What Time Is It?",
+      "level": "A1",
+      "why": "Sem atraso em relação ao combinado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-2ade4006d57d4624",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escolha",
+      "prompt": "Qual horário é half past three?",
+      "difficulty": 1,
+      "options": [
+        "2h30",
+        "3h15",
+        "3h30"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3ab026da60f8454f",
+        "value": "3h30",
+        "variants": [],
+        "why": "Half past soma meia hora."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19ddd6d933024fc2",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escolha",
+      "prompt": "O que significa a quarter to eight?",
+      "difficulty": 1,
+      "options": [
+        "7h45",
+        "8h15",
+        "8h45"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b216edc8d41b4470",
+        "value": "7h45",
+        "variants": [],
+        "why": "Faltam quinze minutos para oito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b3a5ea0d5b984eb9",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escolha",
+      "prompt": "Qual é a leitura de 9h05?",
+      "difficulty": 1,
+      "options": [
+        "nine fifty",
+        "nine oh five",
+        "five to nine"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-224767f99e0f4823",
+        "value": "nine oh five",
+        "variants": [],
+        "why": "Oh representa o zero."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7dafd95c334c4dc6",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escolha",
+      "prompt": "Como perguntar a hora agora?",
+      "difficulty": 1,
+      "options": [
+        "What time it is?",
+        "What hour it is?",
+        "What time is it?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d05d384f196a45dc",
+        "value": "What time is it?",
+        "variants": [],
+        "why": "It vem após is na pergunta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d1de17efa50f4b22",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escolha",
+      "prompt": "Qual forma indica 14h?",
+      "difficulty": 1,
+      "options": [
+        "two p.m.",
+        "two a.m.",
+        "twelve p.m."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-51167d682e894381",
+        "value": "two p.m.",
+        "variants": [],
+        "why": "Depois do meio-dia use p.m."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d1381517c414902",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Lacuna",
+      "prompt": "Meet me ___ seven.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f12b7f8e73734c12",
+        "value": "at",
+        "variants": [],
+        "why": "Use at para hora marcada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c327cbdb64df4880",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Lacuna",
+      "prompt": "Às 5h15. It's a quarter ___ five.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c79ed03f5e0f4c90",
+        "value": "past",
+        "variants": [],
+        "why": "Os quinze minutos vêm depois de cinco."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76363e3d077e462d",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Lacuna",
+      "prompt": "Faltam dez para sete. It's ten ___ seven.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-31e28baac0774ad0",
+        "value": "to",
+        "variants": [],
+        "why": "To aponta a hora seguinte."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-137471f0bffa4913",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Lacuna",
+      "prompt": "Às 10h30. It's ___ past ten.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3a24931b17554510",
+        "value": "half",
+        "variants": [],
+        "why": "Half indica meia hora."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce80de9b09744e39",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escrita",
+      "prompt": "Escreva 8h00 com It's e o'clock.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d548404f114f4e5f",
+        "value": "It's eight o'clock.",
+        "variants": [],
+        "why": "O'clock sinaliza hora exata."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-62b08c125ebd4fc9",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escrita",
+      "prompt": "Escreva 4h40 no formato digital por extenso.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-71a2113454884a96",
+        "value": "four forty",
+        "variants": [],
+        "why": "Leia as horas e depois os minutos."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3603f47877e64398",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Escrita",
+      "prompt": "Organize. time / is / dinner / what",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bb0179d13ec945fc",
+        "value": "What time is dinner?",
+        "variants": [],
+        "why": "What time pede o horário de uma atividade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e63f1eb987704df4",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Tradução",
+      "prompt": "Traduza. See you at noon.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9760cfda4f8f4fa4",
+        "value": "Nos vemos ao meio-dia.",
+        "variants": [
+          "A gente se vê ao meio-dia."
+        ],
+        "why": "Noon indica doze horas do dia."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a622f07db9b14772",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Tradução",
+      "prompt": "Traduza por extenso. São dez e meia.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3c53c37210ac4667",
+        "value": "It's ten thirty.",
+        "variants": [
+          "It is ten thirty.",
+          "It's half past ten.",
+          "It is half past ten."
+        ],
+        "why": "Há uma leitura digital e outra com half past."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abcb5e695ea54467",
+      "level": "A1",
+      "unit": "a1-u05",
+      "lesson": "a1-u05-time",
+      "kind": "Tradução",
+      "prompt": "Traduza usando midnight. A festa termina à meia-noite.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bd439a8659b447fd",
+        "value": "The party ends at midnight.",
+        "variants": [],
+        "why": "Use at antes de midnight."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8931012ece274aa4",
+    "en": "It's a quarter to nine. My class starts at nine. I have fifteen minutes.",
+    "pt": "São quinze para as nove. Minha aula começa às nove. Tenho quinze minutos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5ffd3607b9874e37",
+    "level": "A1",
+    "title": "A short break",
+    "en": "Our break starts at ten twenty. I buy juice. At half past ten the bell rings. The break is over.",
+    "pt": "Nosso intervalo começa às dez e vinte. Compro suco. Às dez e meia o sino toca. O intervalo acaba.",
+    "question": "Quantos minutos dura o intervalo? Use algarismos.",
+    "answer": {
+      "version": 1,
+      "id": "r-6e162b0024c942aa",
+      "value": "10",
+      "variants": [],
+      "why": "De 10h20 a 10h30 há dez minutos."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "De 10h20 a 10h30 há dez minutos.",
+    "minutes": 1,
+    "vocabulary": [
+      "time",
+      "hour",
+      "minute",
+      "quarter",
+      "half",
+      "past",
+      "noon",
+      "midnight",
+      "clock",
+      "o'clock"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-c4d77ca675714e22",
+    "level": "A1",
+    "en": "The train leaves at a quarter past six in the morning.",
+    "pt": "O trem sai às seis e quinze da manhã.",
+    "question": "Digite o horário como 00h00.",
+    "answer": {
+      "version": 1,
+      "id": "r-f8d765e90a6c41d8",
+      "value": "06h15",
+      "variants": [
+        "6h15"
+      ],
+      "why": "Past indica que as seis já passaram."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-10891f4f27b9469a",
+    "level": "A1",
+    "prompt": "Pergunte as horas e responda como se fossem 7h45.",
+    "en": "What time is it? It's a quarter to eight.",
+    "pt": "Que horas são? São quinze para as oito.",
+    "criteria": [
+      "Comecei com What time?",
+      "Usei a hora seguinte depois de to?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "time",
+      "hour",
+      "minute",
+      "quarter",
+      "half",
+      "past",
+      "noon",
+      "midnight",
+      "clock",
+      "o'clock"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-208a44030eaa435f",
+    "level": "A1",
+    "context": "Ao telefone",
+    "objective": "Perguntar e informar horas e horários",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-1592b99cc25a4536",
+        "en": "What time is the movie?",
+        "pt": "A que horas é o filme?",
+        "speaker": "A",
+        "next": [
+          "r-ee1a14cd224b48ca"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ee1a14cd224b48ca",
+        "en": "At eight.",
+        "pt": "Às oito.",
+        "speaker": "B",
+        "next": [
+          "r-ba746a30fd6446fe"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ba746a30fd6446fe",
+        "en": "Let's meet at seven thirty.",
+        "pt": "Vamos nos encontrar às sete e meia.",
+        "speaker": "A",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u05-time-exam",
+    "level": "A1",
+    "target": "a1-u05-time",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-72a9d550e7ad4533",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. ___ is one o'clock.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-98d9a40180844ca2",
+          "value": "It",
+          "variants": [],
+          "why": "Use o sujeito it mesmo para uma hora."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88bd01a8342c4f21",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer meia-noite em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9b579b5c07e84634",
+          "value": "midnight",
+          "variants": [],
+          "why": "Midnight marca o começo de um novo dia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7a1a2bc52087461a",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It's five to six. The shop closes at six. Quantos minutos restam?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8859692f4c024826",
+          "value": "5",
+          "variants": [
+            "cinco",
+            "five"
+          ],
+          "why": "Five to indica cinco minutos antes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f2696d86a2e74c18",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um convite para tomar café às 10h.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6a1b4dab634e4c65",
+          "value": "Let's have coffee at ten.",
+          "variants": [],
+          "why": "Confira a proposta e at antes do horário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bfd8e586853849ea",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando past. São três e quinze.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-49fd5b60adbc46de",
+          "value": "It's a quarter past three.",
+          "variants": [
+            "It is a quarter past three.",
+            "It's fifteen past three.",
+            "It is fifteen past three."
+          ],
+          "why": "Past soma quinze minutos às três."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bde3030d7ef3492b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual horário do jantar em algarismos com h?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a3972baa889a4367",
+          "value": "7h20",
+          "variants": [
+            "07h20",
+            "19h20"
+          ],
+          "why": "Seven twenty expressa sete e vinte."
+        },
+        "source": "Dinner is at seven twenty."
+      },
+      {
+        "version": 1,
+        "id": "r-82f6ea37e50c42f4",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga a hora cheia e cinco minutos depois.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8476708cdadf44f6",
+          "value": "It's two o'clock. It's two oh five.",
+          "variants": [],
+          "why": "Omita o'clock na segunda leitura."
+        }
+      }
+    ]
+  }
+}

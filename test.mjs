@@ -95,32 +95,46 @@ try {
     .getByText(/Redação/)
     .first()
     .click();
-  await click("Writing Lab")
-  assert.equal(await p.getByText("Ver redação modelo").count(),0);
+  await click("Writing Lab");
+  assert.equal(await p.getByText("Ver redação modelo").count(), 0);
   await p.fill("textarea", "My morning");
   await click("Concluir tentativa");
   await click("Ver redação modelo");
- await click("Prática")
- await p.getByText(/Biblioteca/).first().click()
- await p.getByText(/A Kite for Two/).first().click()
- await click("Adicionar aos favoritos")
- await click("Prática")
- await p.getByText(/Conversação/).first().click()
- await p.getByText(/Primeiro dia/).first().click()
- await click("Tradução da pergunta")
+  await click("Prática");
+  await p
+    .getByText(/Biblioteca/)
+    .first()
+    .click();
+  await p
+    .getByText(/A Kite for Two/)
+    .first()
+    .click();
+  await click("Adicionar aos favoritos");
+  await click("Prática");
+  await p
+    .getByText(/Conversação/)
+    .first()
+    .click();
+  await p
+    .getByText(/Primeiro dia/)
+    .first()
+    .click();
+  await click("Traduzir a fala");
   await click("Início");
-  for(const kind of ["Listening","Speaking"]){
-    await click("Prática")
-    await p.getByText(new RegExp(kind)).first().click()
-    const first=JSON.parse(fs.readFileSync("public/content/"+kind.toLowerCase()+"/index.json"))[0]
-    await click(first.title)
-    await click("Voltar ao catálogo")
+  for (const kind of ["Listening", "Speaking"]) {
+    await click("Prática");
+    await p.getByText(new RegExp(kind)).first().click();
+    const first = JSON.parse(
+      fs.readFileSync("public/content/" + kind.toLowerCase() + "/index.json"),
+    )[0];
+    await click(first.title);
+    await click("Voltar ao catálogo");
   }
-  await click("Início")
+  await click("Início");
   await click("Continuar aula");
   await click("The Alphabet");
-  assert.equal(await p.locator("table tbody tr").count(),26);
-  assert.equal(await p.locator("table tbody td").first().innerText(),"êi");
+  assert.equal(await p.locator("table tbody tr").count(), 26);
+  assert.equal(await p.locator("table tbody td").first().innerText(), "êi");
   assert(!/[ɐ-ʿːˈˌθðæ]/.test(await p.locator("main").innerText()));
   await p.screenshot({ path: "/tmp/a1.png" });
   const lesson = JSON.parse(
@@ -172,10 +186,10 @@ try {
   }
   await click("100% · Meta atingida");
   await click("Curso");
- await p.getByText("Artigos A e An",{exact:false}).first().click()
- await click("A or An?")
- await click("Curso")
- await click("Aula extra · My Daily Routine");
+  await p.getByText("Artigos A e An", { exact: false }).first().click();
+  await click("A or An?");
+  await click("Curso");
+  await click("Aula extra · My Daily Routine");
   await click("Iniciar exercícios");
   await click("I wake up early.");
   for (const answer of ["", "reads", "I have breakfast"]) {
@@ -185,6 +199,74 @@ try {
     await click("Continuar");
   }
   await click("Aula concluída!");
+  await click("Prática");
+  await p
+    .getByText(/Pronúncia/)
+    .first()
+    .click();
+  await click("1. Letras e sons");
+  await click("Conferir explicação");
+  assert(!/[ɐ-ʿːˈˌθðæ]/.test(await p.locator("main").innerText()));
+  await click("Próxima atividade");
+  await click("Vogais de sit e seat");
+  await click("Prática");
+  await p
+    .getByText(/Vocabulário/)
+    .first()
+    .click();
+  await click("Abrir dicionário");
+  await p.fill("input[type=search]", "guarda-chuva");
+  await p
+    .getByText(/umbrella · guarda-chuva/)
+    .first()
+    .click();
+  await click("Marcar como revisada");
+  await click("Prática");
+  await p
+    .getByText(/Oficinas/)
+    .first()
+    .click();
+  await p.locator("textarea").first().fill("Two students.");
+  await p.getByText("Comparar resposta").first().click();
+  await p.locator("main [role=status]").first().waitFor();
+  const levels = JSON.parse(fs.readFileSync("public/content/manifest.json"));
+  for (const u of levels[0].units.filter((u) => u.lessons.length)) {
+    for (const id of u.lessons) {
+      const data = JSON.parse(
+        fs.readFileSync("public/content/a1/" + id + ".json"),
+      );
+      await p.goto(url + "#/estudo/" + id);
+      await p
+        .getByRole("heading", { name: data.title, exact: true })
+        .first()
+        .waitFor();
+      assert(
+        await p.evaluate(() => document.body.scrollWidth <= innerWidth),
+        id,
+      );
+      assert(!/[ɐ-ʿːˈˌθðæ]/.test(await p.locator("main").innerText()), id);
+    }
+  }
+  if (levels[0].units.every((u) => u.lessons.length === 5)) {
+    await click("Curso");
+    await click("Avaliação de nível A1");
+    const paper = JSON.parse(fs.readFileSync("public/content/a1/a1-exam.json"));
+    for (const q of paper.questions) {
+      if (q.options) await click(q.answer.value);
+      else await p.fill("textarea", q.answer.value);
+      if (q.mode === "self") {
+        await click("Comparar com modelo");
+        await click("Atendi aos critérios");
+      } else {
+        await click("Verificar resposta");
+        await click("Muito bem!");
+        await click("Continuar");
+      }
+    }
+    await click("100% · Meta atingida");
+    await click("Tentar novamente");
+    assert.equal(await p.locator("main [aria-pressed=true]").count(), 0);
+  }
   assert.deepEqual(errors, []);
   console.log(
     "OK: offline, cinco larguras, temas, navegação, backup, tradução, redação e aula",

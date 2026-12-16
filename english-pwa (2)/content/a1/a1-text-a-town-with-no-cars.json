@@ -1,0 +1,108 @@
+{
+  "id": "a1-text-a-town-with-no-cars",
+  "version": 1,
+  "level": "A1",
+  "name": "A Town with No Cars",
+  "theme": "Meio ambiente",
+  "size": "Médio",
+  "counts": [
+    49,
+    55
+  ],
+  "title": "A Town with No Cars",
+  "genre": "Reportagem simulada",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 49,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-town-with-no-cars-49c888cd",
+        "version": 1,
+        "en": "Our town has narrow streets and no cars. Most people walk to school or work.",
+        "pt": "Nossa cidade tem ruas estreitas e nenhum carro. A maioria das pessoas vai a pé para a escola ou para o trabalho.",
+        "alternatives": [
+          "A nossa cidade tem ruas estreitas e nenhum carro. A maioria das pessoas vai a pé para a escola ou para o trabalho."
+        ],
+        "english": [
+          "Our town has no cars and narrow streets. Most people walk to school or work."
+        ],
+        "synonyms": [
+          [
+            "narrow",
+            "estreito"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Most people indica a maior parte do grupo."
+      },
+      {
+        "id": "a1-text-a-town-with-no-cars-5dc36992",
+        "version": 1,
+        "en": "The shops are near the square. You can carry a small bag home, but what about a heavy box?",
+        "pt": "As lojas ficam perto da praça. Você pode levar uma sacola pequena para casa, mas e uma caixa pesada?",
+        "alternatives": [
+          "As lojas estão perto da praça. Você pode levar uma sacola pequena para casa, mas e uma caixa pesada?"
+        ],
+        "english": [
+          "The shops are close to the square. You can carry a small bag home, but what about a heavy box?"
+        ],
+        "synonyms": [
+          [
+            "square",
+            "praça"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "What about introduz outra situação."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-a-town-with-no-cars-3fc66a4d",
+        "version": 1,
+        "en": "A woman delivers large orders on a bike. It has a big box in front.",
+        "pt": "Uma mulher entrega pedidos grandes de bicicleta. Ela tem uma caixa grande na frente.",
+        "alternatives": [
+          "Uma mulher entrega grandes pedidos de bicicleta. Ela tem uma caixa grande na frente."
+        ],
+        "english": [
+          "A woman delivers large orders by bicycle. It has a big box in front."
+        ],
+        "synonyms": [
+          [
+            "delivers",
+            "entrega"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "It se refere à bicicleta."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "narrow · estreito",
+    "square · praça",
+    "delivers · entrega"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-town-with-no-cars-question",
+      "version": 1,
+      "prompt": "Como chegam as compras maiores?",
+      "value": "De bicicleta com uma caixa grande.",
+      "variants": [],
+      "why": "A entrega usa uma bicicleta especial."
+    }
+  ]
+}

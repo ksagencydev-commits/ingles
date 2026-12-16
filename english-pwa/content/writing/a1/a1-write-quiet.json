@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-quiet",
+  "level": "A1",
+  "topic": "Um lugar tranquilo",
+  "objective": "Seu desafio é descrever uma biblioteca, contrastar dois espaços e indicar sua escolha.",
+  "words": 17,
+  "questions": [
+    "A biblioteca é grande ou pequena?",
+    "Onde há menos barulho?",
+    "Em que lugar consegue se concentrar?"
+  ],
+  "vocabulary": [
+    "quiet · silencioso",
+    "noisy · barulhento"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Descrever uma biblioteca",
+    "Contrastar dois espaços",
+    "Indicar sua escolha"
+  ],
+  "starters": [
+    "Our library is …",
+    "I like to read …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-quiet-model",
+    "en": "Our library is small. The entrance is noisy, but the back room is quiet. I read there.",
+    "pt": "Nossa biblioteca é pequena. A entrada é barulhenta, mas a sala dos fundos é silenciosa. Leio lá.",
+    "intro": "Small apresenta uma característica geral do espaço.",
+    "development": "But opõe o ruído da entrada ao silêncio da sala.",
+    "ending": "There retoma a sala tranquila sem repetir o nome.",
+    "grammar": "There retoma um lugar já mencionado.",
+    "rewrite": "Acrescente o tipo de livro que lê."
+  }
+}

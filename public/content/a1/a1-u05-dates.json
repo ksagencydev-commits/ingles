@@ -120,6 +120,18 @@
       "id": "r-389f0c83969d49c5",
       "en": "Today is our wedding anniversary.",
       "pt": "Hoje é nosso aniversário de casamento."
+    },
+    {
+      "id": "r-2b1ae2f7fd394edd",
+      "version": 1,
+      "en": "The date is on the invitation.",
+      "pt": "A data está no convite."
+    },
+    {
+      "id": "r-ed0fb43cca77493f",
+      "version": 1,
+      "en": "February has an extra day in a leap year.",
+      "pt": "Fevereiro tem um dia a mais em ano bissexto."
     }
   ],
   "words": [
@@ -342,6 +354,50 @@
       "usage": "Data que marca outro ano desde um acontecimento.",
       "error": "Para o nascimento de alguém prefira birthday.",
       "tts": "anniversary"
+    },
+    {
+      "id": "r-3aa8c1963a424091",
+      "version": 1,
+      "en": "invitation",
+      "pt": "convite",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "pronunciation": "in-vi-têi-chan",
+      "pos": "substantivo",
+      "collocation": "send an invitation",
+      "usage": "Mensagem que chama alguém para um evento.",
+      "definition": "Mensagem que chama alguém para um evento.",
+      "error": "Invite é o verbo convidar.",
+      "level": "A1",
+      "category": "Save the Date",
+      "tts": "invitation",
+      "example": "r-2b1ae2f7fd394edd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "r-e539e9c3a0f64f57",
+      "version": 1,
+      "en": "leap year",
+      "pt": "ano bissexto",
+      "ipa": "/lip jɪr/",
+      "pronunciation": "líp iír",
+      "pos": "expressão",
+      "collocation": "in a leap year",
+      "usage": "Ano em que fevereiro tem 29 dias.",
+      "definition": "Ano em que fevereiro tem 29 dias.",
+      "error": "Não confunda leap com leave, sair.",
+      "level": "A1",
+      "category": "Save the Date",
+      "tts": "leap year",
+      "example": "r-ed0fb43cca77493f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "leap year"
+      ]
     }
   ],
   "cards": [
@@ -464,6 +520,30 @@
       "back": "aniversário de um evento",
       "category": "Save the Date",
       "why": "Data que marca outro ano desde um acontecimento."
+    },
+    {
+      "id": "r-2fdc00acf3ab40c6",
+      "version": 1,
+      "lesson": "a1-u05-dates",
+      "word": "r-3aa8c1963a424091",
+      "example": "r-2b1ae2f7fd394edd",
+      "front": "invitation",
+      "back": "convite",
+      "category": "Save the Date",
+      "level": "A1",
+      "why": "Mensagem que chama alguém para um evento."
+    },
+    {
+      "id": "r-3ffee0547f4e450b",
+      "version": 1,
+      "lesson": "a1-u05-dates",
+      "word": "r-e539e9c3a0f64f57",
+      "example": "r-ed0fb43cca77493f",
+      "front": "leap year",
+      "back": "ano bissexto",
+      "category": "Save the Date",
+      "level": "A1",
+      "why": "Ano em que fevereiro tem 29 dias."
     }
   ],
   "exercises": [

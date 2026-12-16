@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-horse",
+  "title": "The Last Horse",
+  "level": "A1",
+  "version": 1,
+  "genre": "Fantasia",
+  "synopsis": "Um brinquedo parece cansado.",
+  "en": "Most of the horses on the merry-go-round go up and down. One stays still. I whisper, “Are you tired?” The horse closes its eyes and gives a big yawn.",
+  "pt": "A maioria dos cavalos do carrossel sobe e desce. Um fica parado. Sussurro “Está cansado?” O cavalo fecha os olhos e dá um grande bocejo.",
+  "minutes": 1,
+  "vocabulary": [
+    "merry-go-round=carrossel",
+    "yawn=bocejo"
+  ],
+  "question": "Quantos cavalos ficam parados?",
+  "answer": {
+    "id": "a1-reading-horse-detail",
+    "version": 1,
+    "value": "Um, em contraste com os demais",
+    "why": "One stays still identifica uma única exceção.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como o cavalo responde sem falar?",
+    "answer": {
+      "id": "a1-reading-horse-infer",
+      "version": 1,
+      "value": "Fecha os olhos e boceja, sinais de sono",
+      "why": "Um bocejo logo após a pergunta sobre cansaço funciona como uma resposta sem palavras.",
+      "variants": []
+    }
+  }
+}

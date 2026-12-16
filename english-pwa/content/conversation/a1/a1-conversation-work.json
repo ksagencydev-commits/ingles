@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-work",
+  "title": "No escritório",
+  "level": "A1",
+  "version": 1,
+  "context": "Um colega organiza uma reunião.",
+  "objective": "Negocie o horário.",
+  "nodes": [
+    {
+      "id": "a1-conversation-work-start",
+      "version": 1,
+      "speaker": "Roy",
+      "en": "Can we meet at nine?",
+      "pt": "Podemos nos reunir às nove?",
+      "next": [
+        "a1-conversation-work-a",
+        "a1-conversation-work-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-work-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Nine is fine. Which room?",
+      "pt": "Nove está bom. Qual sala?",
+      "next": [
+        "a1-conversation-work-aend"
+      ],
+      "why": "Fine confirma que o horário serve."
+    },
+    {
+      "id": "a1-conversation-work-aend",
+      "version": 1,
+      "speaker": "Roy",
+      "en": "The blue room upstairs.",
+      "pt": "A sala azul no andar de cima.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-work-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Is ten okay for you?",
+      "pt": "Dez está bom para você?",
+      "next": [
+        "a1-conversation-work-bend"
+      ],
+      "why": "Use at antes de horas."
+    },
+    {
+      "id": "a1-conversation-work-bend",
+      "version": 1,
+      "speaker": "Roy",
+      "en": "Yes. See you at ten.",
+      "pt": "Sim. Até as dez.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "room=sala",
+    "upstairs=no andar de cima"
+  ],
+  "expressions": [
+    "Nine is fine.=Nove está bom.",
+    "See you at ten.=Até as dez."
+  ],
+  "characters": [
+    "Roy",
+    "Você"
+  ]
+}

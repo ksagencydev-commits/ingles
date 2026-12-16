@@ -5,8 +5,8 @@
   "version": 1,
   "genre": "Fantasia",
   "synopsis": "Um brinquedo parece cansado.",
-  "en": "All the horses on the merry-go-round go up and down. One stays still. I whisper, “Are you tired?” The horse closes its eyes and gives a big yawn.",
-  "pt": "Todos os cavalos do carrossel sobem e descem. Um fica parado. Sussurro “Está cansado?” O cavalo fecha os olhos e dá um grande bocejo.",
+  "en": "Most of the horses on the merry-go-round go up and down. One stays still. I whisper, “Are you tired?” The horse closes its eyes and gives a big yawn.",
+  "pt": "A maioria dos cavalos do carrossel sobe e desce. Um fica parado. Sussurro “Está cansado?” O cavalo fecha os olhos e dá um grande bocejo.",
   "minutes": 1,
   "vocabulary": [
     "merry-go-round=carrossel",
@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-horse-detail",
     "version": 1,
-    "value": "Um, em contraste com os demais.",
-    "why": "Um, em contraste com os demais.",
+    "value": "Um, em contraste com os demais",
+    "why": "One stays still identifica uma única exceção.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-horse-infer",
       "version": 1,
-      "value": "Fecha os olhos e boceja, sinais de sono.",
-      "why": "Fecha os olhos e boceja, sinais de sono.",
+      "value": "Fecha os olhos e boceja, sinais de sono",
+      "why": "Um bocejo logo após a pergunta sobre cansaço funciona como uma resposta sem palavras.",
       "variants": []
     }
   }

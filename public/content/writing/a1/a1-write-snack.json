@@ -6,9 +6,9 @@
   "objective": "Seu desafio é oferecer comida, indicar o que há para beber e perguntar uma preferência.",
   "words": 18,
   "questions": [
-    "O que você precisa dizer para oferecer comida?",
-    "Que detalhe ajuda a indicar o que há para beber?",
-    "Como você pode perguntar uma preferência em uma frase curta?"
+    "Qual lanche vai oferecer?",
+    "O que há para beber?",
+    "Entre quais sabores a pessoa pode escolher?"
   ],
   "vocabulary": [
     "bread · pão",
@@ -23,14 +23,15 @@
     "Perguntar uma preferência"
   ],
   "starters": [
-    "Would …",
-    "I …"
+    "Would you like …",
+    "Do you prefer …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
   ],
   "model": {
     "version": 1,

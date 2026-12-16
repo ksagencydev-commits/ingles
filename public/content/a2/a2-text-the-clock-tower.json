@@ -1,0 +1,85 @@
+{
+  "id": "a2-text-the-clock-tower",
+  "version": 1,
+  "level": "A2",
+  "name": "The Clock Tower",
+  "theme": "História",
+  "size": "Muito curto",
+  "counts": [
+    30,
+    34
+  ],
+  "title": "The Clock Tower",
+  "genre": "Guia turístico",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 30,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-clock-tower-e395173a",
+        "version": 1,
+        "en": "A hundred years ago the factory bell rang at six. Workers stopped their machines and walked home.",
+        "pt": "Há cem anos o sino da fábrica tocava às seis. Os trabalhadores paravam as máquinas e iam a pé para casa.",
+        "alternatives": [
+          "Cem anos atrás o sino da fábrica tocava às seis. Os trabalhadores paravam as máquinas e iam a pé para casa."
+        ],
+        "english": [
+          "One hundred years ago the factory bell rang at six. Workers stopped their machines and walked home."
+        ],
+        "synonyms": [
+          [
+            "rang",
+            "tocava"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "hundred",
+          "six"
+        ],
+        "weight": 50,
+        "why": "Ago aparece depois da duração."
+      },
+      {
+        "id": "a2-text-the-clock-tower-bb9c25ba",
+        "version": 1,
+        "en": "The factory is now a museum, but you can still hear the bell.",
+        "pt": "A fábrica agora é um museu, mas ainda é possível ouvir o sino.",
+        "alternatives": [
+          "A fábrica agora é um museu, mas ainda se pode ouvir o sino."
+        ],
+        "english": [
+          "The factory is today a museum, but you can still hear the bell."
+        ],
+        "synonyms": [
+          [
+            "still hear",
+            "ainda ouvir"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Can expressa a possibilidade de ouvir o som hoje."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "rang · tocava",
+    "still hear · ainda ouvir"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-clock-tower-question",
+      "version": 1,
+      "prompt": "O que acontecia às seis?",
+      "value": "O sino avisava o fim do trabalho.",
+      "variants": [],
+      "why": "O som era um sinal para os trabalhadores."
+    }
+  ]
+}

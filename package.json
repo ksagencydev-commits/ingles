@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src",
     "content": "node --experimental-strip-types scripts/check.mjs",
-    "prebuild": "npm run content"
+    "prebuild": "npm run content",
+    "audit": "node scripts/audit-level.mjs"
   },
   "repository": {
     "type": "git",

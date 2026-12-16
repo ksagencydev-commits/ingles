@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-the-first-line",
+  "version": 1,
+  "level": "A1",
+  "name": "The First Line",
+  "theme": "Programação",
+  "size": "Curto",
+  "counts": [
+    25,
+    22
+  ],
+  "title": "The First Line",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-the-first-line-21f3eca0",
+        "version": 1,
+        "en": "Today I write my first line of code. I type my name and press a green button.",
+        "pt": "Hoje escrevo minha primeira linha de código. Digito meu nome e aperto um botão verde.",
+        "alternatives": [
+          "Hoje escrevo a primeira linha do meu código. Digito meu nome e pressiono um botão verde."
+        ],
+        "english": [
+          "I write my first line of code today. I type my name and press a green button."
+        ],
+        "synonyms": [
+          [
+            "type",
+            "digitar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "First vem antes de line para indicar ordem."
+      },
+      {
+        "id": "a1-text-the-first-line-556bf429",
+        "version": 1,
+        "en": "My name appears on the screen. I smile.",
+        "pt": "Meu nome aparece na tela. Eu sorrio.",
+        "alternatives": [
+          "Vejo meu nome aparecer na tela. Sorrio."
+        ],
+        "english": [
+          "My name comes up on the screen. I smile."
+        ],
+        "synonyms": [
+          [
+            "screen",
+            "tela"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Appears recebe s porque o sujeito é my name."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "type · digitar",
+    "screen · tela"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-the-first-line-question",
+      "version": 1,
+      "prompt": "Por que a pessoa fica feliz?",
+      "value": "O nome aparece na tela.",
+      "variants": [],
+      "why": "O programa já produz uma saída visível."
+    }
+  ]
+}

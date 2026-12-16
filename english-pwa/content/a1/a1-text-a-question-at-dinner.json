@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-a-question-at-dinner",
+  "version": 1,
+  "level": "A1",
+  "name": "A Question at Dinner",
+  "theme": "Filosofia",
+  "size": "Curto",
+  "counts": [
+    25,
+    20
+  ],
+  "title": "A Question at Dinner",
+  "genre": "Diálogo",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 25,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-question-at-dinner-fae2b70d",
+        "version": 1,
+        "en": "At dinner my son asks, “Are we rich?” I look at our little table.",
+        "pt": "No jantar meu filho pergunta “Somos ricos?” Olho para nossa mesinha.",
+        "alternatives": [
+          "Durante o jantar meu filho pergunta “A gente é rico?” Olho para a nossa pequena mesa."
+        ],
+        "english": [
+          "My son asks at dinner, “Are we rich?” I look at our small table."
+        ],
+        "synonyms": [
+          [
+            "rich",
+            "rico"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Are vem antes de we em uma pergunta direta."
+      },
+      {
+        "id": "a1-text-a-question-at-dinner-5fdd8233",
+        "version": 1,
+        "en": "“We have time for our friends,” I say. “Is that enough?”",
+        "pt": "“Temos tempo para nossos amigos”, digo. “Isso é suficiente?”",
+        "alternatives": [
+          "“Temos tempo para os nossos amigos”, respondo. “Isso basta?”"
+        ],
+        "english": [
+          "“We have time for our friends,” I reply. “Is that enough?”"
+        ],
+        "synonyms": [
+          [
+            "enough",
+            "suficiente"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "That retoma a ideia de ter tempo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "rich · rico",
+    "enough · suficiente"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-question-at-dinner-question",
+      "version": 1,
+      "prompt": "Qual é o tema da conversa?",
+      "value": "O valor do tempo.",
+      "variants": [],
+      "why": "A resposta relaciona riqueza com tempo para os amigos."
+    }
+  ]
+}

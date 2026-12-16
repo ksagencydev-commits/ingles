@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-a-robot-for-grandpa",
+  "version": 1,
+  "level": "A2",
+  "name": "A Robot for Grandpa",
+  "theme": "Robótica",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "A Robot for Grandpa",
+  "genre": "Descrição",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-robot-for-grandpa-09025456",
+        "version": 1,
+        "en": "We built a small robot that carries Grandpa's shopping from the gate to the door.",
+        "pt": "Construímos um pequeno robô que leva as compras do vovô do portão até a porta.",
+        "alternatives": [
+          "Construímos um robô pequeno que leva as compras do vovô do portão até a porta."
+        ],
+        "english": [
+          "We built a little robot that carries Grandpa's shopping from the gate to the door."
+        ],
+        "synonyms": [
+          [
+            "built",
+            "construímos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Built é o passado irregular de build."
+      },
+      {
+        "id": "a2-text-a-robot-for-grandpa-2f3e033f",
+        "version": 1,
+        "en": "It can follow a blue line, but it can't climb stairs yet.",
+        "pt": "Ele consegue seguir uma linha azul, mas ainda não consegue subir escadas.",
+        "alternatives": [
+          "Ele pode seguir uma linha azul, mas ainda não consegue subir escadas."
+        ],
+        "english": [
+          "It can follow a blue line, but it cannot climb stairs yet."
+        ],
+        "synonyms": [
+          [
+            "climb stairs",
+            "subir escadas"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "Yet em uma negativa costuma corresponder a ainda não."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "built · construímos",
+    "climb stairs · subir escadas"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-robot-for-grandpa-question",
+      "version": 1,
+      "prompt": "Qual tarefa ainda falta ao robô?",
+      "value": "Subir escadas.",
+      "variants": [],
+      "why": "Yet indica uma habilidade ainda ausente."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-kitchen-table",
+  "version": 1,
+  "level": "A2",
+  "name": "The Kitchen Table",
+  "theme": "Literatura",
+  "size": "Muito curto",
+  "counts": [
+    30,
+    29
+  ],
+  "title": "The Kitchen Table",
+  "genre": "Resenha breve",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 30,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-kitchen-table-d03a3b8e",
+        "version": 1,
+        "en": "This short book tells the story of a family through their meals. Each chapter begins with a recipe.",
+        "pt": "Este livro curto conta a história de uma família por meio das refeições. Cada capítulo começa com uma receita.",
+        "alternatives": [
+          "Este livro curto conta a história de uma família através das refeições. Cada capítulo começa com uma receita."
+        ],
+        "english": [
+          "This short book tells the story of a family through their meals. Each chapter starts with a recipe."
+        ],
+        "synonyms": [
+          [
+            "recipe",
+            "receita culinária"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Each pede o verbo na terceira pessoa do singular."
+      },
+      {
+        "id": "a2-text-the-kitchen-table-d767a2bd",
+        "version": 1,
+        "en": "I liked the conversations best because they sounded like my own family.",
+        "pt": "Gostei mais das conversas porque pareciam as da minha família.",
+        "alternatives": [
+          "Eu gostei mais das conversas porque pareciam as da minha família."
+        ],
+        "english": [
+          "I liked the dialogues best because they sounded like my own family."
+        ],
+        "synonyms": [
+          [
+            "best",
+            "mais"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Liked best destaca a preferência entre vários elementos."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "recipe · receita culinária",
+    "best · mais"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-kitchen-table-question",
+      "version": 1,
+      "prompt": "Qual aspecto do livro agradou mais?",
+      "value": "Os diálogos.",
+      "variants": [],
+      "why": "A pessoa reconhece a própria família nas falas."
+    }
+  ]
+}

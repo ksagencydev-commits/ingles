@@ -35,8 +35,11 @@ export default function Reading({ s, update }: Props) {
                 {v.split("=")[1]}
               </details>
             ))}
-            {[d, d.inference].map(({ question, answer }) => (
+            {[d, d.inference].map(({ question, answer }, index) => (
               <section className="study" key={answer.id}>
+                <strong>
+                  {index ? "O que as pistas sugerem?" : "Detalhe do texto"}
+                </strong>
                 <label>
                   {question}
                   <textarea
@@ -46,9 +49,8 @@ export default function Reading({ s, update }: Props) {
                 </label>
                 <details>
                   <summary>Conferir resposta</summary>
-                  {answer.value === answer.why
-                    ? answer.value
-                    : answer.value + ". " + answer.why}
+                  <b>{answer.value}</b>
+                  <p>{answer.why}</p>
                 </details>
               </section>
             ))}

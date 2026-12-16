@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-ferry",
+  "title": "A última balsa",
+  "level": "A2",
+  "context": "A última viagem do dia foi cancelada.",
+  "objective": "Descubra outra rota ou peça o dinheiro de volta.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-ferry-start",
+      "speaker": "Atendente",
+      "en": "I'm afraid the last ferry isn't running tonight.",
+      "pt": "Infelizmente a última balsa não vai funcionar hoje à noite.",
+      "next": [
+        "a2-conversation-ferry-a",
+        "a2-conversation-ferry-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-ferry-a",
+      "speaker": "Você",
+      "en": "Is there a bus to the island instead?",
+      "pt": "Há um ônibus para a ilha como alternativa?",
+      "next": [
+        "a2-conversation-ferry-aend"
+      ],
+      "why": "Instead apresenta outra possibilidade de transporte."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-ferry-aend",
+      "speaker": "Atendente",
+      "en": "Yes, the bus goes over the bridge at nine.",
+      "pt": "Sim, o ônibus passa pela ponte às nove.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-ferry-b",
+      "speaker": "Você",
+      "en": "Could I get a refund for my ticket?",
+      "pt": "Eu poderia receber o reembolso da passagem?",
+      "next": [
+        "a2-conversation-ferry-bend"
+      ],
+      "why": "Could I get permite pedir o valor de volta com cortesia."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-ferry-bend",
+      "speaker": "Atendente",
+      "en": "Of course. Did you pay by card?",
+      "pt": "Claro. Você pagou com cartão?",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Atendente",
+    "Você"
+  ],
+  "vocabulary": [
+    "ferry=balsa",
+    "refund=reembolso"
+  ],
+  "expressions": [
+    "Is there a bus to the island instead?=Há um ônibus para a ilha como alternativa?",
+    "Could I get a refund for my ticket?=Eu poderia receber o reembolso da passagem?"
+  ]
+}

@@ -6,9 +6,9 @@
   "objective": "Seu desafio é nomear uma sobra, explicar como servir e reservar uma parte.",
   "words": 18,
   "questions": [
-    "O que você precisa dizer para nomear uma sobra?",
-    "Que detalhe ajuda a explicar como servir?",
-    "Como você pode reservar uma parte em uma frase curta?"
+    "Que alimento sobrou e onde está?",
+    "Em qual ordem ele deve ser preparado?",
+    "Para quem deve sobrar uma porção?"
   ],
   "vocabulary": [
     "soup · sopa",
@@ -23,14 +23,15 @@
     "Reservar uma parte"
   ],
   "starters": [
-    "There …",
-    "Heat …"
+    "There is some …",
+    "First heat …"
   ],
   "criteria": [
-    "As três ideias estão claras e seguem uma ordem lógica?",
-    "Cada frase tem verbo e pontuação final?",
-    "O sujeito combina com a forma do verbo?",
-    "O detalhe que você deu sustenta sua mensagem?"
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como then?"
   ],
   "model": {
     "version": 1,

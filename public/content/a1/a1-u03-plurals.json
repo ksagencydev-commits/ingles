@@ -125,6 +125,18 @@
       "id": "r-9d3e914845b44fcc",
       "en": "My feet are cold.",
       "pt": "Meus pés estão frios."
+    },
+    {
+      "id": "r-dc7b542388704d5d",
+      "version": 1,
+      "en": "Two mice are in the garden.",
+      "pt": "Dois camundongos estão no jardim."
+    },
+    {
+      "id": "r-2c67aeb52b0642cf",
+      "version": 1,
+      "en": "The leaves are yellow.",
+      "pt": "As folhas estão amarelas."
     }
   ],
   "words": [
@@ -347,6 +359,50 @@
       "usage": "Parte do corpo usada para apoiar o peso.",
       "error": "O plural muda a vogal para feet.",
       "tts": "foot"
+    },
+    {
+      "id": "r-d710c5b4b78142f5",
+      "version": 1,
+      "en": "mouse",
+      "pt": "camundongo",
+      "ipa": "/maʊs/",
+      "pronunciation": "máus",
+      "pos": "substantivo",
+      "collocation": "a field mouse",
+      "usage": "Pequeno roedor.",
+      "definition": "Pequeno roedor.",
+      "error": "Para mais de um animal, use mice.",
+      "level": "A1",
+      "category": "One or More?",
+      "tts": "mouse",
+      "example": "r-dc7b542388704d5d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mouse"
+      ]
+    },
+    {
+      "id": "r-a780719375ea4cf0",
+      "version": 1,
+      "en": "leaf",
+      "pt": "folha de planta",
+      "ipa": "/lif/",
+      "pronunciation": "líf",
+      "pos": "substantivo",
+      "collocation": "green leaf",
+      "usage": "Parte da planta que nasce nos ramos.",
+      "definition": "Parte da planta que nasce nos ramos.",
+      "error": "No plural use leaves.",
+      "level": "A1",
+      "category": "One or More?",
+      "tts": "leaf",
+      "example": "r-2c67aeb52b0642cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "leaf"
+      ]
     }
   ],
   "cards": [
@@ -469,6 +525,30 @@
       "back": "pé",
       "category": "One or More?",
       "why": "Parte do corpo usada para apoiar o peso."
+    },
+    {
+      "id": "r-27290ba2d5ce4d46",
+      "version": 1,
+      "lesson": "a1-u03-plurals",
+      "word": "r-d710c5b4b78142f5",
+      "example": "r-dc7b542388704d5d",
+      "front": "mouse",
+      "back": "camundongo",
+      "category": "One or More?",
+      "level": "A1",
+      "why": "Pequeno roedor."
+    },
+    {
+      "id": "r-1899ccc617e14bfd",
+      "version": 1,
+      "lesson": "a1-u03-plurals",
+      "word": "r-a780719375ea4cf0",
+      "example": "r-2c67aeb52b0642cf",
+      "front": "leaf",
+      "back": "folha de planta",
+      "category": "One or More?",
+      "level": "A1",
+      "why": "Parte da planta que nasce nos ramos."
     }
   ],
   "exercises": [

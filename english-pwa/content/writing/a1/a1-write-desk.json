@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-desk",
+  "level": "A1",
+  "topic": "Minha mesa de estudo",
+  "objective": "Seu desafio é localizar a mesa, listar materiais e explicar o uso de um deles.",
+  "words": 19,
+  "questions": [
+    "O que se vê de sua mesa?",
+    "Quais objetos ficam sobre ela?",
+    "Para que usa um desses objetos?"
+  ],
+  "vocabulary": [
+    "desk · escrivaninha",
+    "notebook · caderno"
+  ],
+  "connectors": [
+    "and"
+  ],
+  "outline": [
+    "Localizar a mesa",
+    "Listar materiais",
+    "Explicar o uso de um deles"
+  ],
+  "starters": [
+    "My desk is …",
+    "I use …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como and?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-desk-model",
+    "en": "My desk is by the window. I have a pen and a notebook. I draw maps in the notebook.",
+    "pt": "Minha escrivaninha fica perto da janela. Tenho uma caneta e um caderno. Desenho mapas no caderno.",
+    "intro": "A janela ajuda o leitor a visualizar o lugar da mesa.",
+    "development": "A aparece antes de cada objeto contado separadamente.",
+    "ending": "The notebook recupera o caderno da lista e mostra sua função.",
+    "grammar": "A notebook introduz o objeto. The notebook retoma o mesmo caderno.",
+    "rewrite": "Mude a localização e o desenho."
+  }
+}

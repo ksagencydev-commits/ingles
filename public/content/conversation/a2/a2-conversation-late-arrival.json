@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-late-arrival",
+  "title": "Chegada depois da meia-noite",
+  "level": "A2",
+  "context": "Seu voo atrasou e o hotel está ligando.",
+  "objective": "Confirme a reserva ou pergunte se há transporte.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-late-arrival-start",
+      "speaker": "Recepcionista",
+      "en": "Are you still coming to the hotel tonight?",
+      "pt": "Você ainda vem ao hotel hoje à noite?",
+      "next": [
+        "a2-conversation-late-arrival-a",
+        "a2-conversation-late-arrival-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-late-arrival-a",
+      "speaker": "Você",
+      "en": "Yes, my flight was late. Please keep my room.",
+      "pt": "Sim, meu voo atrasou. Por favor, mantenha minha reserva.",
+      "next": [
+        "a2-conversation-late-arrival-aend"
+      ],
+      "why": "Was late explica o atraso. Keep my room confirma que ainda precisa do quarto."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-late-arrival-aend",
+      "speaker": "Recepcionista",
+      "en": "No problem. I'll leave your key at reception.",
+      "pt": "Sem problema. Vou deixar sua chave na recepção.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-late-arrival-b",
+      "speaker": "Você",
+      "en": "Yes. Does the airport shuttle run after midnight?",
+      "pt": "Sim. O transporte do aeroporto funciona depois da meia-noite?",
+      "next": [
+        "a2-conversation-late-arrival-bend"
+      ],
+      "why": "Does pede o verbo run sem s para consultar um horário."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-late-arrival-bend",
+      "speaker": "Recepcionista",
+      "en": "The last shuttle leaves at half past twelve.",
+      "pt": "O último transporte sai à meia-noite e meia.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Recepcionista",
+    "Você"
+  ],
+  "vocabulary": [
+    "flight=voo",
+    "shuttle=transporte entre locais"
+  ],
+  "expressions": [
+    "Yes, my flight was late. Please keep my room.=Sim, meu voo atrasou. Por favor, mantenha minha reserva.",
+    "Yes. Does the airport shuttle run after midnight?=Sim. O transporte do aeroporto funciona depois da meia-noite?"
+  ]
+}

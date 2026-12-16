@@ -4,7 +4,7 @@
   "level": "A1",
   "version": 1,
   "context": "Uma colega se apresenta na escola.",
-  "objective": "Diga seu nome ou apresente um amigo.",
+  "objective": "Diga seu nome e escolha entre cumprimentar Mia e apresentar um amigo.",
   "nodes": [
     {
       "id": "a1-conversation-school-start",
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Nice to meet you indica um primeiro encontro.",
-    "This is apresenta outra pessoa."
+    "name=nome",
+    "class=turma"
+  ],
+  "expressions": [
+    "Nice to meet you!=Prazer em conhecer você!",
+    "This is my friend Max.=Este é meu amigo Max."
+  ],
+  "characters": [
+    "Mia",
+    "Você"
   ]
 }

@@ -121,6 +121,18 @@
       "id": "r-066572f85ea340ef",
       "en": "I go to bed at ten.",
       "pt": "Vou dormir às dez."
+    },
+    {
+      "id": "r-e8fcfb00f03b4849",
+      "version": 1,
+      "en": "I make the bed before breakfast.",
+      "pt": "Arrumo a cama antes do café da manhã."
+    },
+    {
+      "id": "r-535a2a61cb004768",
+      "version": 1,
+      "en": "We get dressed at seven.",
+      "pt": "Nós nos vestimos às sete."
     }
   ],
   "words": [
@@ -343,6 +355,50 @@
       "usage": "Deitar-se para dormir.",
       "error": "Na expressão habitual não use the antes de bed.",
       "tts": "go to bed"
+    },
+    {
+      "id": "r-b350d578d1ae44c1",
+      "version": 1,
+      "en": "make the bed",
+      "pt": "arrumar a cama",
+      "ipa": "/meɪk ðə bɛd/",
+      "pronunciation": "mêik dha béd",
+      "pos": "expressão",
+      "collocation": "make the bed every morning",
+      "usage": "Organizar a roupa de cama depois de dormir.",
+      "definition": "Organizar a roupa de cama depois de dormir.",
+      "error": "Use make, não do, nessa combinação.",
+      "level": "A1",
+      "category": "A Day in My Life",
+      "tts": "make the bed",
+      "example": "r-e8fcfb00f03b4849",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make the bed"
+      ]
+    },
+    {
+      "id": "r-fae1b6ff26904c5d",
+      "version": 1,
+      "en": "get dressed",
+      "pt": "vestir-se",
+      "ipa": "/ɡɛt drɛst/",
+      "pronunciation": "guét drést",
+      "pos": "expressão",
+      "collocation": "get dressed quickly",
+      "usage": "Colocar roupa para sair ou começar o dia.",
+      "definition": "Colocar roupa para sair ou começar o dia.",
+      "error": "Não use dress myself quando basta get dressed.",
+      "level": "A1",
+      "category": "A Day in My Life",
+      "tts": "get dressed",
+      "example": "r-535a2a61cb004768",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get dressed"
+      ]
     }
   ],
   "cards": [
@@ -465,6 +521,30 @@
       "back": "ir dormir",
       "category": "A Day in My Life",
       "why": "Deitar-se para dormir."
+    },
+    {
+      "id": "r-d9640b39fe8d4a24",
+      "version": 1,
+      "lesson": "a1-u06-habits",
+      "word": "r-b350d578d1ae44c1",
+      "example": "r-e8fcfb00f03b4849",
+      "front": "make the bed",
+      "back": "arrumar a cama",
+      "category": "A Day in My Life",
+      "level": "A1",
+      "why": "Organizar a roupa de cama depois de dormir."
+    },
+    {
+      "id": "r-7b0bc7ed446d4356",
+      "version": 1,
+      "lesson": "a1-u06-habits",
+      "word": "r-fae1b6ff26904c5d",
+      "example": "r-535a2a61cb004768",
+      "front": "get dressed",
+      "back": "vestir-se",
+      "category": "A Day in My Life",
+      "level": "A1",
+      "why": "Colocar roupa para sair ou começar o dia."
     }
   ],
   "exercises": [

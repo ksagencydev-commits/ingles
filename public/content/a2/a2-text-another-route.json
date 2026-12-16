@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-another-route",
+  "version": 1,
+  "level": "A2",
+  "name": "Another Route",
+  "theme": "Viagem",
+  "size": "Muito curto",
+  "counts": [
+    24,
+    23
+  ],
+  "title": "Another Route",
+  "genre": "Mensagem",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 24,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-another-route-f22d8e5d",
+        "version": 1,
+        "en": "I missed the last bus, but I have already bought a subway ticket.",
+        "pt": "Perdi o último ônibus, mas já comprei uma passagem de metrô.",
+        "alternatives": [
+          "Perdi o último ônibus, mas já comprei um bilhete de metrô."
+        ],
+        "english": [
+          "I missed the last bus, but I've already bought a subway ticket."
+        ],
+        "synonyms": [
+          [
+            "missed",
+            "perdi"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Missed indica que o ônibus partiu sem a pessoa."
+      },
+      {
+        "id": "a2-text-another-route-df6d867a",
+        "version": 1,
+        "en": "Could you meet me outside the station instead of the hotel?",
+        "pt": "Você poderia me encontrar fora da estação em vez de no hotel?",
+        "alternatives": [
+          "Você poderia me encontrar do lado de fora da estação em vez de no hotel?"
+        ],
+        "english": [
+          "Can you meet me outside the station instead of the hotel?"
+        ],
+        "synonyms": [
+          [
+            "instead of",
+            "em vez de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Could you suaviza o pedido de mudança de local."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "missed · perdi",
+    "instead of · em vez de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-another-route-question",
+      "version": 1,
+      "prompt": "Qual é a alternativa ao ônibus?",
+      "value": "O metrô.",
+      "variants": [],
+      "why": "O remetente já comprou a passagem do metrô."
+    }
+  ]
+}

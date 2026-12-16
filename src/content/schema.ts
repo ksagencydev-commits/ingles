@@ -127,6 +127,8 @@ export const Flashcard = entry.extend({
   why: text,
 });
 export const PronunciationActivity = pair.extend({
+  title: text,
+  answer: text,
   level,
   ipa: text,
   instructions: text,
@@ -152,10 +154,11 @@ export const Assessment = entry.extend({
         prompt: text,
         mode: z.enum(["auto", "self"]),
         source: text.optional(),
+        options: list.optional(),
         answer: ExerciseAnswer,
       }),
     )
-    .length(7),
+    .min(7),
 });
 export const Lesson = entry.extend({
   unit: id,
@@ -200,3 +203,15 @@ export type Flashcard = z.infer<typeof Flashcard>;
 export type PronunciationActivity = z.infer<typeof PronunciationActivity>;
 export type Assessment = z.infer<typeof Assessment>;
 export type Lesson = z.infer<typeof Lesson>;
+export const Workshop = entry.extend({
+  key: id,
+  name: text,
+  title: text,
+  theory: text,
+  en: text,
+  pt: text,
+  question: text,
+  model: text,
+  why: text,
+});
+export type Workshop = z.infer<typeof Workshop>;

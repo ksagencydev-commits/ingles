@@ -3,15 +3,15 @@
   "title": "Na loja",
   "level": "A1",
   "version": 1,
-  "context": "Você prova uma camiseta.",
+  "context": "Você experimenta uma camisa na loja.",
   "objective": "Comente o tamanho.",
   "nodes": [
     {
       "id": "a1-conversation-size-start",
       "version": 1,
       "speaker": "Kim",
-      "en": "How is the shirt?",
-      "pt": "Como ficou a camiseta?",
+      "en": "How does the shirt fit?",
+      "pt": "Como ficou a camisa?",
       "next": [
         "a1-conversation-size-a",
         "a1-conversation-size-b"
@@ -57,7 +57,15 @@
     }
   ],
   "vocabulary": [
-    "Too indica excesso.",
-    "Fit descreve o ajuste da roupa."
+    "shirt=camisa",
+    "tag=etiqueta"
+  ],
+  "expressions": [
+    "It fits me well.=Ficou boa em mim.",
+    "It's too big.=É grande demais."
+  ],
+  "characters": [
+    "Kim",
+    "Você"
   ]
 }

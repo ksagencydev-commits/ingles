@@ -1,0 +1,165 @@
+{
+  "id": "a1-text-is-a-minute-long",
+  "version": 1,
+  "level": "A1",
+  "name": "Is a Minute Long?",
+  "theme": "Filosofia",
+  "size": "Longo",
+  "counts": [
+    107,
+    110
+  ],
+  "title": "Is a Minute Long?",
+  "genre": "Diálogo",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 107,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-is-a-minute-long-9c0eeb38",
+        "version": 1,
+        "en": "“Is a minute a long time?” my daughter asks at breakfast. I look at the clock and give her a small spoon.",
+        "pt": "“Um minuto é muito tempo?”, pergunta minha filha no café da manhã. Olho para o relógio e dou a ela uma colher pequena.",
+        "alternatives": [
+          "“Um minuto é muito tempo?”, pergunta minha filha no café da manhã. Olho para o relógio e dou a ela uma colherzinha."
+        ],
+        "english": [
+          "“Is a minute a long time?” my daughter asks at breakfast. I look at the clock and give her a little spoon."
+        ],
+        "synonyms": [
+          [
+            "spoon",
+            "colher"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "Give her a spoon coloca a pessoa antes do objeto."
+      },
+      {
+        "id": "a1-text-is-a-minute-long-c7093c58",
+        "version": 1,
+        "en": "“Hold this spoon in the air for one minute. Keep your arm straight.” She starts to count. After twenty seconds she wants to stop.",
+        "pt": "“Segure esta colher no ar por um minuto. Mantenha o braço esticado.” Ela começa a contar. Depois de vinte segundos quer parar.",
+        "alternatives": [
+          "“Segure esta colher no ar por um minuto. Mantenha o braço esticado.” Ela começa a contar. Após vinte segundos quer parar."
+        ],
+        "english": [
+          "“Hold this spoon in the air for a minute. Keep your arm straight.” She starts to count. After twenty seconds she wants to stop."
+        ],
+        "synonyms": [
+          [
+            "hold",
+            "segurar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one",
+          "twenty"
+        ],
+        "weight": 20,
+        "why": "For indica a duração da tarefa."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-is-a-minute-long-f2980bac",
+        "version": 1,
+        "en": "When the minute ends, I give her some paper. “Now draw a house for our dog. You have one minute.”",
+        "pt": "Quando o minuto termina, dou a ela um pouco de papel. “Agora desenhe uma casa para nosso cachorro. Você tem um minuto.”",
+        "alternatives": [
+          "Quando o minuto acaba, dou a ela um pouco de papel. “Agora desenhe uma casa para nosso cachorro. Você tem um minuto.”"
+        ],
+        "english": [
+          "When the minute is over, I give her some paper. “Now draw a house for our dog. You have one minute.”"
+        ],
+        "synonyms": [
+          [
+            "draw",
+            "desenhar"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 20,
+        "why": "Draw é um pedido direto que inicia a nova tarefa."
+      },
+      {
+        "id": "a1-text-is-a-minute-long-086e227e",
+        "version": 1,
+        "en": "She draws a door and two windows. The clock rings before she can draw the roof. “Already? I need more time!”",
+        "pt": "Ela desenha uma porta e duas janelas. O relógio toca antes que ela consiga desenhar o telhado. “Já? Preciso de mais tempo!”",
+        "alternatives": [
+          "Ela desenha uma porta e duas janelas. O relógio soa antes que ela consiga desenhar o telhado. “Já? Preciso de mais tempo!”"
+        ],
+        "english": [
+          "She draws a door and two windows. The clock rings before she can draw the roof. “Already? I need some more time!”"
+        ],
+        "synonyms": [
+          [
+            "already",
+            "já"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 20,
+        "why": "Already pode mostrar surpresa por algo acontecer cedo."
+      }
+    ],
+    [
+      {
+        "id": "a1-text-is-a-minute-long-d2b09591",
+        "version": 1,
+        "en": "We look at the clock together. “A minute is long for my arm,” she says, “but short for my pencil.”",
+        "pt": "Olhamos juntas para o relógio. “Um minuto é longo para o meu braço”, ela diz, “mas curto para o meu lápis”.",
+        "alternatives": [
+          "Olhamos juntos para o relógio. “Um minuto é longo para o meu braço”, ela diz, “mas curto para o meu lápis”."
+        ],
+        "english": [
+          "We look at the clock together. “A minute is long for my arm,” she tells me, “but short for my pencil.”"
+        ],
+        "synonyms": [
+          [
+            "short",
+            "curto"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 20,
+        "why": "But liga duas maneiras diferentes de perceber o mesmo minuto."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "spoon · colher",
+    "hold · segurar",
+    "draw · desenhar",
+    "already · já",
+    "short · curto"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-is-a-minute-long-question",
+      "version": 1,
+      "prompt": "Qual é a diferença entre os dois minutos?",
+      "value": "O que cada pessoa faz enquanto o tempo passa.",
+      "variants": [],
+      "why": "O relógio conta a mesma duração, mas a experiência muda."
+    }
+  ]
+}

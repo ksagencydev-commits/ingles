@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-snow",
+  "level": "A1",
+  "topic": "Primeira neve",
+  "objective": "Seu desafio é indicar o tempo passado, narrar uma brincadeira e comentar a sensação.",
+  "words": 18,
+  "questions": [
+    "Como estava a temperatura?",
+    "Que atividade era possível naquele clima?",
+    "Você gostou da experiência apesar do frio?"
+  ],
+  "vocabulary": [
+    "snow · neve",
+    "cold · frio"
+  ],
+  "connectors": [
+    "but"
+  ],
+  "outline": [
+    "Indicar o tempo passado",
+    "Narrar uma brincadeira",
+    "Comentar a sensação"
+  ],
+  "starters": [
+    "Yesterday it was …",
+    "We played …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como but?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-snow-model",
+    "en": "It was very cold yesterday. We played in the snow. My hands were cold, but I was happy.",
+    "pt": "Ontem fez muito frio. Brincamos na neve. Minhas mãos estavam frias, mas eu estava feliz.",
+    "intro": "Yesterday e was situam o frio no passado.",
+    "development": "Played dá ao leitor uma ação para imaginar na neve.",
+    "ending": "But contrasta o desconforto das mãos com a alegria.",
+    "grammar": "Were acompanha hands no plural. Was acompanha I.",
+    "rewrite": "Reconte a cena usando we na última frase."
+  }
+}

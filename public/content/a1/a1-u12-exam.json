@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "a1-u12-exam",
+  "level": "A1",
+  "target": "a1-u12",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-f32ca21e78fe4765",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Use sit. Leo is ___ on the grass.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a1d83de79c2741aa",
+        "value": "sitting",
+        "variants": [],
+        "why": "A última consoante dobra antes de ing."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-59314e44b65540d4",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual verbo significa pegar emprestado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-14f153585b8b49b0",
+        "value": "borrow",
+        "variants": [],
+        "why": "Borrow descreve a pessoa que recebe."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9b09ef0b5c7b46ba",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I normally read at home. Today I am writing at school. O que faço hoje?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0940156bc74840cc",
+        "value": "escrevo",
+        "variants": [
+          "escrevendo",
+          "escrever",
+          "writing"
+        ],
+        "why": "Today introduz a atividade desta vez."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-462774ac780e452d",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Descreva duas pessoas na praia com uma ação afirmativa e uma negativa.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-c09f5e9321af445b",
+        "value": "Jo is swimming. Ana isn't swimming. She's reading.",
+        "variants": [],
+        "why": "Verifique be, not e as duas formas em ing."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8c1e2882a9364fd0",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza usando rain. Está chovendo agora?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-05c14db1429f4737",
+        "value": "Is it raining now?",
+        "variants": [
+          "Is it raining right now?"
+        ],
+        "why": "Is vem antes de it na pergunta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f0209d3148b844ea",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Que ação acontece agora?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9677b59a48204285",
+        "value": "dança",
+        "variants": [
+          "dançar",
+          "dançando",
+          "dancing"
+        ],
+        "why": "Are dancing é a atividade atual."
+      },
+      "source": "We sing on Mondays, but right now we are dancing."
+    },
+    {
+      "version": 1,
+      "id": "r-51f796fe25b04408",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Transforme uma descrição de rotina em relato ao vivo.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-679a585184214897",
+        "value": "I play chess on Sundays. I'm playing chess now.",
+        "variants": [],
+        "why": "Mostre a mudança de perspectiva pelo verbo e pelo tempo."
+      }
+    }
+  ]
+}

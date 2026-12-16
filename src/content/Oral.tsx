@@ -57,7 +57,7 @@ export default function Oral({
       <>
         <h1>{speaking ? "Speaking" : "Listening"}</h1>
         <p>
-          A1 · {index.filter((m) => s["oral:" + m.id]).length} de {index.length}{" "}
+          {index.filter((m) => s["oral:" + m.id]).length} de {index.length}{" "}
           atividades concluídas
         </p>
         <label>
@@ -82,7 +82,7 @@ export default function Oral({
         {!matches.length && <p>Nenhuma atividade encontrada.</p>}
         {matches.map((m) => (
           <button key={m.id} onClick={() => choose(m.id)}>
-            {m.title}
+            {m.title} <small>{m.level}</small>
             {s["oral:" + m.id] && <small>Concluída</small>}
           </button>
         ))}

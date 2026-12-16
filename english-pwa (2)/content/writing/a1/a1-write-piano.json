@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "a1-write-piano",
+  "level": "A1",
+  "topic": "Som na vizinhança",
+  "objective": "Seu desafio é indicar a origem de um som, dizer por que gosta dele e agradecer ao músico.",
+  "words": 18,
+  "questions": [
+    "Que instrumento você ouve?",
+    "Qual lembrança a música traz?",
+    "Como agradecer ao músico?"
+  ],
+  "vocabulary": [
+    "neighbor · vizinho",
+    "song · canção"
+  ],
+  "connectors": [
+    "because"
+  ],
+  "outline": [
+    "Indicar a origem de um som",
+    "Dizer por que gosta dele",
+    "Agradecer ao músico"
+  ],
+  "starters": [
+    "My neighbor …",
+    "Thank you for …"
+  ],
+  "criteria": [
+    "O texto responde às três perguntas de planejamento?",
+    "A ordem das ideias ajuda o leitor a acompanhar a mensagem?",
+    "Conferi a concordância entre sujeito e verbo nas frases completas?",
+    "Escolhi ponto, exclamação ou interrogação de acordo com a intenção?",
+    "Usei uma ligação adequada entre as ideias, como because?"
+  ],
+  "model": {
+    "version": 1,
+    "id": "a1-write-piano-model",
+    "en": "My neighbor plays the piano. I smile because I know the song. Thank you for the music, Tom!",
+    "pt": "Meu vizinho toca piano. Sorrio porque conheço a canção. Obrigado pela música, Tom!",
+    "intro": "My neighbor apresenta o músico e o instrumento na mesma frase.",
+    "development": "Because explica o sorriso pela familiaridade com a música.",
+    "ending": "O nome Tom transforma a descrição em agradecimento pessoal.",
+    "grammar": "Play the piano inclui the antes do instrumento.",
+    "rewrite": "Escolha outro instrumento e outra reação."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a1-listening-recado-encomenda",
+  "title": "Recado · Encomenda",
+  "level": "A1",
+  "version": 1,
+  "en": "The package is not at the shop. Our neighbor across the street has it.",
+  "pt": "O pacote não está na loja. Nosso vizinho do outro lado da rua está com ele.",
+  "seconds": 9,
+  "difficulty": "Em progresso",
+  "question": "Com quem está a encomenda?",
+  "answer": {
+    "id": "a1-listening-recado-encomenda-answer",
+    "version": 1,
+    "value": "Com o vizinho do outro lado da rua.",
+    "variants": [],
+    "why": "It substitui package e has indica posse."
+  }
+}

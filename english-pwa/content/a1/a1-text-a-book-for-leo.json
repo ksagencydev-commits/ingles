@@ -1,0 +1,89 @@
+{
+  "id": "a1-text-a-book-for-leo",
+  "version": 1,
+  "level": "A1",
+  "name": "A Book for Leo",
+  "theme": "Literatura",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    10
+  ],
+  "title": "A Book for Leo",
+  "genre": "Microtexto narrativo",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-book-for-leo-opening",
+        "en": "Leo loves funny short stories.",
+        "pt": "Leo adora contos engraçados.",
+        "alternatives": [
+          "Leo ama histórias curtas engraçadas."
+        ],
+        "english": [
+          "Leo loves funny short tales."
+        ],
+        "synonyms": [
+          [
+            "short stories",
+            "contos",
+            "histórias curtas"
+          ]
+        ],
+        "required": [
+          "short stories"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "O plural stories vem de story."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-book-for-leo-ending",
+        "en": "He reads one before bed.",
+        "pt": "Ele lê um antes de dormir.",
+        "alternatives": [
+          "Ele lê uma história antes de dormir."
+        ],
+        "english": [
+          "He reads one before bedtime."
+        ],
+        "synonyms": [
+          [
+            "before",
+            "antes de"
+          ]
+        ],
+        "required": [
+          "before"
+        ],
+        "negative": false,
+        "numbers": [
+          "1"
+        ],
+        "weight": 50,
+        "why": "One retoma um conto."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "short stories · contos · histórias curtas",
+    "before · antes de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-book-for-leo-question",
+      "version": 1,
+      "prompt": "O que Leo lê antes de dormir?",
+      "value": "Um conto.",
+      "variants": [],
+      "why": "Leo adora contos engraçados. Ele lê um antes de dormir."
+    }
+  ]
+}

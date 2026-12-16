@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-color",
+  "title": "The Color Button",
+  "level": "A1",
+  "version": 1,
+  "genre": "Manual",
+  "synopsis": "Uma ferramenta de desenho simples.",
+  "en": "Open the drawing app. Tap the circle at the top. Choose a color. Move your finger across the screen. To start again, tap the empty page at the bottom.",
+  "pt": "Abra o aplicativo de desenho. Toque no círculo na parte de cima. Escolha uma cor. Mova o dedo pela tela. Para recomeçar, toque na página vazia na parte de baixo.",
+  "minutes": 1,
+  "vocabulary": [
+    "tap=tocar",
+    "screen=tela"
+  ],
+  "question": "Qual símbolo permite recomeçar?",
+  "answer": {
+    "id": "a1-reading-color-detail",
+    "version": 1,
+    "value": "A página vazia na parte inferior",
+    "why": "To start again apresenta a instrução para reiniciar o desenho.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Como sabemos que a tela aceita toque?",
+    "answer": {
+      "id": "a1-reading-color-infer",
+      "version": 1,
+      "value": "As instruções pedem que a pessoa mova o dedo sobre a tela",
+      "why": "Tap e move your finger descrevem ações feitas diretamente sobre a tela.",
+      "variants": []
+    }
+  }
+}

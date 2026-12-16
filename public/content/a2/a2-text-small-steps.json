@@ -1,0 +1,84 @@
+{
+  "id": "a2-text-small-steps",
+  "version": 1,
+  "level": "A2",
+  "name": "Small Steps",
+  "theme": "Psicologia",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    23
+  ],
+  "title": "Small Steps",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-small-steps-51e93e5d",
+        "version": 1,
+        "en": "Yesterday I practiced my speech alone in the kitchen. Today I spoke in front of three friends.",
+        "pt": "Ontem ensaiei meu discurso sozinho na cozinha. Hoje falei diante de três amigos.",
+        "alternatives": [
+          "Ontem ensaiei meu discurso sozinha na cozinha. Hoje falei diante de três amigos."
+        ],
+        "english": [
+          "Yesterday I rehearsed my speech alone in the kitchen. Today I spoke in front of three friends."
+        ],
+        "synonyms": [
+          [
+            "speech",
+            "discurso"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "three"
+        ],
+        "weight": 50,
+        "why": "Yesterday situa practiced em um momento passado definido."
+      },
+      {
+        "id": "a2-text-small-steps-f3e4cd8d",
+        "version": 1,
+        "en": "I was nervous, but nobody laughed and everyone asked questions.",
+        "pt": "Eu estava nervoso, mas ninguém riu e todos fizeram perguntas.",
+        "alternatives": [
+          "Eu estava nervosa, mas ninguém riu e todos fizeram perguntas."
+        ],
+        "english": [
+          "I was nervous, but nobody laughed and everybody asked questions."
+        ],
+        "synonyms": [
+          [
+            "nobody",
+            "ninguém"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "Nobody já tem valor negativo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "speech · discurso",
+    "nobody · ninguém"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-small-steps-question",
+      "version": 1,
+      "prompt": "Qual foi a mudança na segunda tentativa?",
+      "value": "A pessoa falou na frente de um grupo pequeno.",
+      "variants": [],
+      "why": "Primeiro ela ensaiou sozinha."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "a1-text-a-friendly-note",
+  "version": 1,
+  "level": "A1",
+  "name": "A Friendly Note",
+  "theme": "Escola",
+  "size": "Muito curto",
+  "counts": [
+    10,
+    10
+  ],
+  "title": "A Friendly Note",
+  "genre": "Pedido",
+  "direction": "EN ↔ PT",
+  "difficulty": "Inicial",
+  "words": 10,
+  "paragraphs": [
+    [
+      {
+        "version": 1,
+        "id": "a1-text-a-friendly-note-opening",
+        "en": "Please meet me at the library.",
+        "pt": "Por favor, encontre-me na biblioteca.",
+        "alternatives": [
+          "Por favor, me encontre na biblioteca."
+        ],
+        "english": [
+          "Meet me at the library, please."
+        ],
+        "synonyms": [
+          [
+            "library",
+            "biblioteca"
+          ]
+        ],
+        "required": [
+          "library"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Library é biblioteca, não livraria."
+      },
+      {
+        "version": 1,
+        "id": "a1-text-a-friendly-note-ending",
+        "en": "Bring your English book.",
+        "pt": "Traga seu livro de inglês.",
+        "alternatives": [
+          "Traga o seu livro de inglês."
+        ],
+        "english": [
+          "Bring your English textbook."
+        ],
+        "synonyms": [
+          [
+            "bring",
+            "traga"
+          ]
+        ],
+        "required": [
+          "bring"
+        ],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "O imperativo começa pelo verbo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "library · biblioteca",
+    "bring · traga"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-friendly-note-question",
+      "version": 1,
+      "prompt": "Onde o encontro foi marcado?",
+      "value": "Na biblioteca.",
+      "variants": [],
+      "why": "Por favor, encontre-me na biblioteca. Traga seu livro de inglês."
+    }
+  ]
+}

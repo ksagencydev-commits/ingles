@@ -1,0 +1,18 @@
+{
+  "id": "a1-speaking-resposta-espontanea-uma-escolha",
+  "title": "Resposta espontânea · Uma escolha",
+  "level": "A1",
+  "version": 1,
+  "en": "I want the window seat because I like the view.",
+  "pt": "Quero o assento da janela porque gosto da vista.",
+  "prompt": "Escolha entre janela e corredor e explique o motivo.",
+  "seconds": 20,
+  "vocabulary": [
+    "window = janela",
+    "aisle = corredor"
+  ],
+  "criteria": [
+    "A escolha ficou clara?",
+    "Usei because para explicar?"
+  ]
+}

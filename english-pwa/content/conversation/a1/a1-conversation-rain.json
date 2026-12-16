@@ -1,0 +1,71 @@
+{
+  "id": "a1-conversation-rain",
+  "title": "Chuva inesperada",
+  "level": "A1",
+  "version": 1,
+  "context": "Vocês estão na saída da escola.",
+  "objective": "Encontre uma solução.",
+  "nodes": [
+    {
+      "id": "a1-conversation-rain-start",
+      "version": 1,
+      "speaker": "Pat",
+      "en": "Oh no! It's raining!",
+      "pt": "Ah, não! Está chovendo!",
+      "next": [
+        "a1-conversation-rain-a",
+        "a1-conversation-rain-b"
+      ]
+    },
+    {
+      "id": "a1-conversation-rain-a",
+      "version": 1,
+      "speaker": "Você",
+      "en": "We can share my umbrella.",
+      "pt": "Podemos dividir meu guarda-chuva.",
+      "next": [
+        "a1-conversation-rain-aend"
+      ],
+      "why": "Share permite oferecer um único guarda-chuva para as duas pessoas."
+    },
+    {
+      "id": "a1-conversation-rain-aend",
+      "version": 1,
+      "speaker": "Pat",
+      "en": "Thanks! Let's walk together.",
+      "pt": "Obrigado! Vamos caminhar juntos.",
+      "next": []
+    },
+    {
+      "id": "a1-conversation-rain-b",
+      "version": 1,
+      "speaker": "Você",
+      "en": "Let's wait here.",
+      "pt": "Vamos esperar aqui.",
+      "next": [
+        "a1-conversation-rain-bend"
+      ],
+      "why": "Let's sugere uma ação em grupo."
+    },
+    {
+      "id": "a1-conversation-rain-bend",
+      "version": 1,
+      "speaker": "Pat",
+      "en": "Good idea. There are seats inside.",
+      "pt": "Boa ideia. Há assentos lá dentro.",
+      "next": []
+    }
+  ],
+  "vocabulary": [
+    "umbrella=guarda-chuva",
+    "seats=assentos"
+  ],
+  "expressions": [
+    "It's raining!=Está chovendo!",
+    "Let's wait here.=Vamos esperar aqui."
+  ],
+  "characters": [
+    "Pat",
+    "Você"
+  ]
+}

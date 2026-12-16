@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-library",
+  "title": "Renovação de empréstimo",
+  "level": "A2",
+  "context": "Seu livro precisa ser devolvido amanhã.",
+  "objective": "Solicite mais tempo ou pergunte onde devolver.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-library-start",
+      "speaker": "Bibliotecário",
+      "en": "Your book is due tomorrow. Have you finished it yet?",
+      "pt": "Seu livro vence amanhã. Já terminou de ler?",
+      "next": [
+        "a2-conversation-library-a",
+        "a2-conversation-library-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-library-a",
+      "speaker": "Você",
+      "en": "Not yet. Could I renew it for a week?",
+      "pt": "Ainda não. Posso renovar por uma semana?",
+      "next": [
+        "a2-conversation-library-aend"
+      ],
+      "why": "For indica a duração da renovação."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-library-aend",
+      "speaker": "Bibliotecário",
+      "en": "Yes, nobody else has asked for it.",
+      "pt": "Sim, ninguém mais pediu o livro.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-library-b",
+      "speaker": "Você",
+      "en": "Yes, I finished it last night. Where can I return it?",
+      "pt": "Sim, terminei ontem à noite. Onde posso devolver?",
+      "next": [
+        "a2-conversation-library-bend"
+      ],
+      "why": "Last night indica exatamente quando a leitura terminou."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-library-bend",
+      "speaker": "Bibliotecário",
+      "en": "Please use the box next to the front door.",
+      "pt": "Use a caixa ao lado da porta da frente, por favor.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Bibliotecário",
+    "Você"
+  ],
+  "vocabulary": [
+    "due=com devolução prevista",
+    "renew=renovar"
+  ],
+  "expressions": [
+    "Not yet. Could I renew it for a week?=Ainda não. Posso renovar por uma semana?",
+    "Yes, I finished it last night. Where can I return it?=Sim, terminei ontem à noite. Onde posso devolver?"
+  ]
+}

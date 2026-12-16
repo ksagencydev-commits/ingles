@@ -1,0 +1,1172 @@
+{
+  "version": 1,
+  "id": "a1-u11-movement",
+  "level": "A1",
+  "unit": "a1-u11",
+  "title": "Move and Play",
+  "pt": "Verbos de ação",
+  "objectives": [
+    "Descrever ações físicas e combinar instruções"
+  ],
+  "requires": [
+    "a1-u11-requests"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b1a17c9f5f0b4087",
+      "title": "Para que serve",
+      "body": "Verbos de ação dizem o que alguém faz. Em um jogo, escolha a ação exata. Throw indica lançar e catch indica agarrar algo em movimento. Compare I throw the ball to Ana com Ana catches the ball. To aponta o destino do lançamento. Catch recebe diretamente o objeto, sem preposição."
+    },
+    {
+      "version": 1,
+      "id": "r-0852a2b090ab464e",
+      "title": "Como usar",
+      "body": "Alguns verbos já formam uma instrução sozinhos. Jump! é uma ordem completa. Outros precisam de um objeto para esclarecer a tarefa. Push the door e Pull the door pedem movimentos opostos. Ao orientar alguém, use a forma básica sem sujeito. Para perguntar por habilidade, mantenha essa forma depois de can em Can you jump high?"
+    },
+    {
+      "version": 1,
+      "id": "r-8b44069a3e884ba2",
+      "title": "Compare e pratique",
+      "body": "Para encadear etapas, use first e then. First pick up the ball. Then kick it. It evita repetir the ball. Com pick up, você pode dizer pick up the ball ou pick the ball up. Com pronome, use pick it up. Já em Look at the ball, a preposição at vem antes de the ball e também antes de it."
+    }
+  ],
+  "table": [
+    [
+      "Lançar",
+      "Throw the ball."
+    ],
+    [
+      "Receber",
+      "Catch it."
+    ],
+    [
+      "Pegar do chão",
+      "Pick it up."
+    ],
+    [
+      "Olhar",
+      "Look at it."
+    ]
+  ],
+  "summary": "Escolha o movimento, indique o objeto se necessário e marque a sequência com first e then.",
+  "mistakes": [
+    "Evite pick up it. Diga pick it up.",
+    "Não troque push por pull ao ler uma placa de porta."
+  ],
+  "expressions": [
+    "Catch it!",
+    "Try again.",
+    "Your turn!"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b4dec7288e0f4934",
+      "en": "Throw the ball to me.",
+      "pt": "Jogue a bola para mim."
+    },
+    {
+      "version": 1,
+      "id": "r-74fd211e8f094efc",
+      "en": "Can you catch it?",
+      "pt": "Consegue pegar?"
+    },
+    {
+      "version": 1,
+      "id": "r-2e3572792e4b4b76",
+      "en": "He can kick the ball far.",
+      "pt": "Ele consegue chutar a bola longe."
+    },
+    {
+      "version": 1,
+      "id": "r-f7a71687779d4df8",
+      "en": "The dog can jump high.",
+      "pt": "O cachorro consegue pular alto."
+    },
+    {
+      "version": 1,
+      "id": "r-9874238d4c4848ed",
+      "en": "Push this button.",
+      "pt": "Aperte este botão."
+    },
+    {
+      "version": 1,
+      "id": "r-c220dc61029f448d",
+      "en": "Pull the rope slowly.",
+      "pt": "Puxe a corda devagar."
+    },
+    {
+      "version": 1,
+      "id": "r-57309af9da714a67",
+      "en": "Pick up your toys.",
+      "pt": "Pegue seus brinquedos."
+    },
+    {
+      "version": 1,
+      "id": "r-c8b7564ec4404de9",
+      "en": "Bend your knees a little.",
+      "pt": "Dobre um pouco os joelhos."
+    },
+    {
+      "version": 1,
+      "id": "r-5c6127d74b644702",
+      "en": "Stretch your arms.",
+      "pt": "Estique os braços."
+    },
+    {
+      "version": 1,
+      "id": "r-80b446eae9064f8a",
+      "en": "Turn around and smile.",
+      "pt": "Vire-se e sorria."
+    },
+    {
+      "id": "r-5656580c5e1b427c",
+      "version": 1,
+      "en": "Turn around and look at me.",
+      "pt": "Vire-se e olhe para mim."
+    },
+    {
+      "id": "r-ea323d298edc4e1d",
+      "version": 1,
+      "en": "We jump rope at school.",
+      "pt": "Pulamos corda na escola."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-846c48bbe4ad4d1f",
+      "level": "A1",
+      "en": "throw",
+      "pt": "lançar",
+      "definition": "Enviar algo pelo ar com a mão.",
+      "pronunciation": "thrôu",
+      "ipa": "/θroʊ/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-b4dec7288e0f4934",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "throw"
+      ],
+      "collocation": "throw a ball",
+      "usage": "Enviar algo pelo ar com a mão.",
+      "error": "Não confunda com through, através de.",
+      "tts": "throw"
+    },
+    {
+      "version": 1,
+      "id": "r-33063cd3eb6f4275",
+      "level": "A1",
+      "en": "catch",
+      "pt": "pegar no ar",
+      "definition": "Segurar algo em movimento.",
+      "pronunciation": "kétch",
+      "ipa": "/kætʃ/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-74fd211e8f094efc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "catch"
+      ],
+      "collocation": "catch a ball",
+      "usage": "Segurar algo em movimento.",
+      "error": "A forma com she é catches.",
+      "tts": "catch"
+    },
+    {
+      "version": 1,
+      "id": "r-ac24502c631243c9",
+      "level": "A1",
+      "en": "kick",
+      "pt": "chutar",
+      "definition": "Mover algo com o pé.",
+      "pronunciation": "kik",
+      "ipa": "/kɪk/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-2e3572792e4b4b76",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "kick"
+      ],
+      "collocation": "kick a ball",
+      "usage": "Mover algo com o pé.",
+      "error": "Não acrescente uma vogal após o k final.",
+      "tts": "kick"
+    },
+    {
+      "version": 1,
+      "id": "r-db1c6bdffc034f64",
+      "level": "A1",
+      "en": "jump",
+      "pt": "pular",
+      "definition": "Sair do chão por impulso.",
+      "pronunciation": "djâmp",
+      "ipa": "/dʒʌmp/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-f7a71687779d4df8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jump"
+      ],
+      "collocation": "jump high",
+      "usage": "Sair do chão por impulso.",
+      "error": "Não confunda com bump, bater em algo.",
+      "tts": "jump"
+    },
+    {
+      "version": 1,
+      "id": "r-37b9781a650745f8",
+      "level": "A1",
+      "en": "push",
+      "pt": "empurrar",
+      "definition": "Mover algo para longe de si.",
+      "pronunciation": "puch",
+      "ipa": "/pʊʃ/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-9874238d4c4848ed",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "push"
+      ],
+      "collocation": "push the door",
+      "usage": "Mover algo para longe de si.",
+      "error": "Em placas, push não significa puxe.",
+      "tts": "push"
+    },
+    {
+      "version": 1,
+      "id": "r-52e263b9d28647a5",
+      "level": "A1",
+      "en": "pull",
+      "pt": "puxar",
+      "definition": "Trazer algo para perto de si.",
+      "pronunciation": "pul",
+      "ipa": "/pʊl/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-c220dc61029f448d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pull"
+      ],
+      "collocation": "pull a rope",
+      "usage": "Trazer algo para perto de si.",
+      "error": "Não confunda com pool, piscina.",
+      "tts": "pull"
+    },
+    {
+      "version": 1,
+      "id": "r-bc65e971ace84a26",
+      "level": "A1",
+      "en": "pick up",
+      "pt": "pegar",
+      "definition": "Tirar algo de uma superfície.",
+      "pronunciation": "pik âp",
+      "ipa": "/pɪk ʌp/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-57309af9da714a67",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pick up"
+      ],
+      "collocation": "pick up a toy",
+      "usage": "Tirar algo de uma superfície.",
+      "error": "Com it, use pick it up.",
+      "tts": "pick up"
+    },
+    {
+      "version": 1,
+      "id": "r-e7a042e146004ff7",
+      "level": "A1",
+      "en": "bend",
+      "pt": "dobrar",
+      "definition": "Flexionar algo.",
+      "pronunciation": "bénd",
+      "ipa": "/bɛnd/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-c8b7564ec4404de9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bend"
+      ],
+      "collocation": "bend your knees",
+      "usage": "Flexionar algo.",
+      "error": "Não confunda com band, banda.",
+      "tts": "bend"
+    },
+    {
+      "version": 1,
+      "id": "r-ed8553e747434fff",
+      "level": "A1",
+      "en": "stretch",
+      "pt": "alongar",
+      "definition": "Estender uma parte do corpo.",
+      "pronunciation": "strétch",
+      "ipa": "/strɛtʃ/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-5c6127d74b644702",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stretch"
+      ],
+      "collocation": "stretch your arms",
+      "usage": "Estender uma parte do corpo.",
+      "error": "Comece sem vogal antes de s.",
+      "tts": "stretch"
+    },
+    {
+      "version": 1,
+      "id": "r-db0f8d99edaf4378",
+      "level": "A1",
+      "en": "turn",
+      "pt": "virar",
+      "definition": "Mudar de direção.",
+      "pronunciation": "târn",
+      "ipa": "/tɝn/",
+      "pos": "verbo",
+      "category": "Move and Play",
+      "example": "r-80b446eae9064f8a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn"
+      ],
+      "collocation": "turn around",
+      "usage": "Mudar de direção.",
+      "error": "Como nome pode indicar vez.",
+      "tts": "turn"
+    },
+    {
+      "id": "r-b72cf28e0b2244f7",
+      "version": 1,
+      "en": "turn around",
+      "pt": "virar-se",
+      "ipa": "/tɝn əˈraʊnd/",
+      "pronunciation": "târn a-ráund",
+      "pos": "expressão",
+      "collocation": "turn around slowly",
+      "usage": "Mudar a orientação do corpo.",
+      "definition": "Mudar a orientação do corpo.",
+      "error": "Não precisa acrescentar yourself.",
+      "level": "A1",
+      "category": "Move and Play",
+      "tts": "turn around",
+      "example": "r-5656580c5e1b427c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn around"
+      ]
+    },
+    {
+      "id": "r-d8f914a8f56e4ed6",
+      "version": 1,
+      "en": "jump rope",
+      "pt": "pular corda",
+      "ipa": "/dʒʌmp roʊp/",
+      "pronunciation": "djâmp rôup",
+      "pos": "expressão",
+      "collocation": "jump rope outside",
+      "usage": "Brincar de pular uma corda.",
+      "definition": "Brincar de pular uma corda.",
+      "error": "Nesta expressão americana, dispense a antes de rope.",
+      "level": "A1",
+      "category": "Move and Play",
+      "tts": "jump rope",
+      "example": "r-ea323d298edc4e1d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jump rope"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ee3d2b29b7854b7e",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-846c48bbe4ad4d1f",
+      "example": "r-b4dec7288e0f4934",
+      "front": "throw",
+      "back": "lançar",
+      "category": "Move and Play",
+      "why": "Enviar algo pelo ar com a mão."
+    },
+    {
+      "version": 1,
+      "id": "r-5f50984bd5b24fee",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-33063cd3eb6f4275",
+      "example": "r-74fd211e8f094efc",
+      "front": "catch",
+      "back": "pegar no ar",
+      "category": "Move and Play",
+      "why": "Segurar algo em movimento."
+    },
+    {
+      "version": 1,
+      "id": "r-cdb599039b274160",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-ac24502c631243c9",
+      "example": "r-2e3572792e4b4b76",
+      "front": "kick",
+      "back": "chutar",
+      "category": "Move and Play",
+      "why": "Mover algo com o pé."
+    },
+    {
+      "version": 1,
+      "id": "r-f9505681fdc24dc8",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-db1c6bdffc034f64",
+      "example": "r-f7a71687779d4df8",
+      "front": "jump",
+      "back": "pular",
+      "category": "Move and Play",
+      "why": "Sair do chão por impulso."
+    },
+    {
+      "version": 1,
+      "id": "r-f9a63cbe48b24d60",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-37b9781a650745f8",
+      "example": "r-9874238d4c4848ed",
+      "front": "push",
+      "back": "empurrar",
+      "category": "Move and Play",
+      "why": "Mover algo para longe de si."
+    },
+    {
+      "version": 1,
+      "id": "r-0b048cac47a74887",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-52e263b9d28647a5",
+      "example": "r-c220dc61029f448d",
+      "front": "pull",
+      "back": "puxar",
+      "category": "Move and Play",
+      "why": "Trazer algo para perto de si."
+    },
+    {
+      "version": 1,
+      "id": "r-61985a162cb642f8",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-bc65e971ace84a26",
+      "example": "r-57309af9da714a67",
+      "front": "pick up",
+      "back": "pegar",
+      "category": "Move and Play",
+      "why": "Tirar algo de uma superfície."
+    },
+    {
+      "version": 1,
+      "id": "r-ed183fcc40f94852",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-e7a042e146004ff7",
+      "example": "r-c8b7564ec4404de9",
+      "front": "bend",
+      "back": "dobrar",
+      "category": "Move and Play",
+      "why": "Flexionar algo."
+    },
+    {
+      "version": 1,
+      "id": "r-91446bc324204da2",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-ed8553e747434fff",
+      "example": "r-5c6127d74b644702",
+      "front": "stretch",
+      "back": "alongar",
+      "category": "Move and Play",
+      "why": "Estender uma parte do corpo."
+    },
+    {
+      "version": 1,
+      "id": "r-ce1cb75d697f4b02",
+      "level": "A1",
+      "lesson": "a1-u11-movement",
+      "word": "r-db0f8d99edaf4378",
+      "example": "r-80b446eae9064f8a",
+      "front": "turn",
+      "back": "virar",
+      "category": "Move and Play",
+      "why": "Mudar de direção."
+    },
+    {
+      "id": "r-0af505b750504994",
+      "version": 1,
+      "lesson": "a1-u11-movement",
+      "word": "r-b72cf28e0b2244f7",
+      "example": "r-5656580c5e1b427c",
+      "front": "turn around",
+      "back": "virar-se",
+      "category": "Move and Play",
+      "level": "A1",
+      "why": "Mudar a orientação do corpo."
+    },
+    {
+      "id": "r-676c0929b1a248e4",
+      "version": 1,
+      "lesson": "a1-u11-movement",
+      "word": "r-d8f914a8f56e4ed6",
+      "example": "r-ea323d298edc4e1d",
+      "front": "jump rope",
+      "back": "pular corda",
+      "category": "Move and Play",
+      "level": "A1",
+      "why": "Brincar de pular uma corda."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8ee13abc6a7842b7",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escolha",
+      "prompt": "Uma porta diz PUSH. O que fazer?",
+      "difficulty": 1,
+      "options": [
+        "Puxar",
+        "Empurrar",
+        "Esperar"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3d65f2a67c48489f",
+        "value": "Empurrar",
+        "variants": [],
+        "why": "Push indica mover para longe."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4bd7277b468240e6",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escolha",
+      "prompt": "Qual verbo indica pegar uma bola no ar?",
+      "difficulty": 1,
+      "options": [
+        "throw",
+        "kick",
+        "catch"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b7aedc98067c4bf9",
+        "value": "catch",
+        "variants": [],
+        "why": "Catch descreve a recepção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-51a5c030b7e04064",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escolha",
+      "prompt": "Substitua the ball por it em Pick up the ball.",
+      "difficulty": 1,
+      "options": [
+        "Pick it up.",
+        "Pick up it.",
+        "Pick it."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6db0105a24be4df8",
+        "value": "Pick it up.",
+        "variants": [],
+        "why": "It vem entre pick e up."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bca439873f54bfe",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escolha",
+      "prompt": "Qual instrução envolve o pé?",
+      "difficulty": 1,
+      "options": [
+        "Throw the ball.",
+        "Kick the ball.",
+        "Catch the ball."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e3daeb7d56444f5c",
+        "value": "Kick the ball.",
+        "variants": [],
+        "why": "Kick significa chutar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d639ed5b2d74dc5",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escolha",
+      "prompt": "Que palavra marca uma etapa seguinte?",
+      "difficulty": 1,
+      "options": [
+        "then",
+        "first",
+        "before"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8d976fb5bdaa41ca",
+        "value": "then",
+        "variants": [],
+        "why": "Then indica depois."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3081364eaf844754",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Lacuna",
+      "prompt": "Throw the ball ___ me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fc8b1aa5de9a4bca",
+        "value": "to",
+        "variants": [],
+        "why": "To indica a pessoa que recebe."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2e03459dd6b4292",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Lacuna",
+      "prompt": "Look ___ the ball.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f935c3db0447427f",
+        "value": "at",
+        "variants": [],
+        "why": "Look at direciona o olhar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9cb936efc49a48d2",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Lacuna",
+      "prompt": "Pick it ___. Complete para pegar do chão.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2bde95be4b29406a",
+        "value": "up",
+        "variants": [],
+        "why": "Up vem após it."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f47fa639df94d0b",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Lacuna",
+      "prompt": "Complete com pular. Can the cat ___ high?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9c71da8aa0c54f6c",
+        "value": "jump",
+        "variants": [],
+        "why": "Jump permanece sem flexão."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-24d1ea494ae44600",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escrita",
+      "prompt": "Organize. the rope / pull / slowly",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ee8eb93bb3644f6",
+        "value": "Pull the rope slowly.",
+        "variants": [],
+        "why": "A instrução começa pelo verbo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29de249abcda4260",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escrita",
+      "prompt": "Passe para instrução negativa com don't. Push the door.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc0d45f70cea4058",
+        "value": "Don't push the door.",
+        "variants": [],
+        "why": "Don't precede o verbo básico."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-785521b836cb46e9",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Escrita",
+      "prompt": "Troque the toy por it. Pick the toy up.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-487be847a4644d59",
+        "value": "Pick it up.",
+        "variants": [],
+        "why": "O pronome mantém a posição intermediária."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b83da8b21914d51",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza. Bend your knees.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6335f65229dc4670",
+        "value": "Dobre os joelhos.",
+        "variants": [
+          "Flexione os joelhos.",
+          "Dobre seus joelhos."
+        ],
+        "why": "Knees são os joelhos."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-af7715549aa54d6f",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza usando catch. Você consegue pegar a bola?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4dc98006ec84c15",
+        "value": "Can you catch the ball?",
+        "variants": [],
+        "why": "Can vem antes de you."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb3653b6fb4d474b",
+      "level": "A1",
+      "unit": "a1-u11",
+      "lesson": "a1-u11-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza. First jump, then turn around.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-29911a03fdb74909",
+        "value": "Primeiro pule, depois vire-se.",
+        "variants": [
+          "Primeiro pule, depois se vire.",
+          "Primeiro salte, depois vire-se."
+        ],
+        "why": "Then marca a segunda ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-230485b64e914670",
+    "en": "First pick up the ball. Then throw it to your partner. Can your partner catch it with one hand?",
+    "pt": "Primeiro pegue a bola. Depois jogue para sua dupla. Sua dupla consegue pegar com uma mão?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-3251fb9614464812",
+    "level": "A1",
+    "title": "A new game",
+    "en": "We play in pairs. One person throws a ball. The other person claps twice and catches it. Then we change places.",
+    "pt": "Jogamos em duplas. Uma pessoa joga uma bola. A outra bate palmas duas vezes e pega a bola. Depois trocamos de lugar.",
+    "question": "Quantas vezes a pessoa bate palmas?",
+    "answer": {
+      "version": 1,
+      "id": "r-40ae446a3b3b4173",
+      "value": "duas",
+      "variants": [
+        "2",
+        "twice"
+      ],
+      "why": "Twice indica duas vezes."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Twice indica duas vezes.",
+    "minutes": 1,
+    "vocabulary": [
+      "throw",
+      "catch",
+      "kick",
+      "jump",
+      "push",
+      "pull",
+      "pick up",
+      "bend",
+      "stretch",
+      "turn"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6115ee9c996b4890",
+    "level": "A1",
+    "en": "First stretch your arms. Then bend your knees.",
+    "pt": "Primeiro estique os braços. Depois dobre os joelhos.",
+    "question": "Que parte do corpo é mencionada primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-d461745e2f2a4efe",
+      "value": "braços",
+      "variants": [
+        "arms",
+        "os braços"
+      ],
+      "why": "First apresenta a ação com os braços."
+    },
+    "seconds": 5,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d9e542fd087648ca",
+    "level": "A1",
+    "prompt": "Dê duas instruções com uma bola.",
+    "en": "First pick up the ball. Then kick it.",
+    "pt": "Primeiro pegue a bola. Depois chute-a.",
+    "criteria": [
+      "Comecei pelo verbo após first?",
+      "Usei it na segunda ação?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "throw",
+      "catch",
+      "kick",
+      "jump",
+      "push",
+      "pull",
+      "pick up",
+      "bend",
+      "stretch",
+      "turn"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-42ad4c49d7ea436c",
+    "level": "A1",
+    "context": "No treino",
+    "objective": "Descrever ações físicas e combinar instruções",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-90d38d1543004779",
+        "en": "Can you catch this ball?",
+        "pt": "Consegue pegar esta bola?",
+        "speaker": "A",
+        "next": [
+          "r-8bb7362f501a43d9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8bb7362f501a43d9",
+        "en": "Yes, throw it to me!",
+        "pt": "Sim, jogue para mim!",
+        "speaker": "B",
+        "next": [
+          "r-6fe10b453ff4426e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6fe10b453ff4426e",
+        "en": "Ready?",
+        "pt": "Pronto?",
+        "speaker": "A",
+        "next": [
+          "r-6823ab56d8de432d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6823ab56d8de432d",
+        "en": "Yes!",
+        "pt": "Sim!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u11-movement-exam",
+    "level": "A1",
+    "target": "a1-u11-movement",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1943311977d24448",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete. He can ___ the ball. Use chutar.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9fd0e95139ae4fb7",
+          "value": "kick",
+          "variants": [],
+          "why": "Após can use a forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ee037e158014a23",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual é o oposto de push?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c01e29b616d24b18",
+          "value": "pull",
+          "variants": [],
+          "why": "Pull traz o objeto na sua direção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-715db6710d464a44",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ana throws the ball to Eva. Eva catches it. Quem recebe?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ee49862cd4944927",
+          "value": "Eva",
+          "variants": [],
+          "why": "Eva é o sujeito de catches."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-beced23873384e4d",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas etapas para um jogo com uma corda.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-969b2856e7e942c3",
+          "value": "First pick up the rope. Then pull it.",
+          "variants": [],
+          "why": "Confira a sequência e o pronome it."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-59b26c52f3494769",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Estique os braços.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-05a6b193ab684ce1",
+          "value": "Stretch your arms.",
+          "variants": [],
+          "why": "Use o imperativo e o possessivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-270a57622c21449b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que é preciso puxar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8656161576b74f7c",
+          "value": "corda",
+          "variants": [
+            "a corda",
+            "rope"
+          ],
+          "why": "Rope acompanha pull."
+        },
+        "source": "Don't push the box. Pull the rope."
+      },
+      {
+        "version": 1,
+        "id": "r-3f38d05772fc4301",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga três ações que consegue executar com uma bola.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-97a6e5bda449466d",
+          "value": "I can throw, catch and kick a ball.",
+          "variants": [],
+          "why": "Use os três verbos na forma básica."
+        }
+      }
+    ]
+  }
+}

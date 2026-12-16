@@ -51,13 +51,21 @@
       "id": "a1-conversation-phone-bend",
       "version": 1,
       "speaker": "Mel",
-      "en": "Try after dinner.",
-      "pt": "Tente depois do jantar.",
+      "en": "Try again after dinner.",
+      "pt": "Tente de novo depois do jantar.",
       "next": []
     }
   ],
   "vocabulary": [
-    "Tell him indica quem recebe o recado.",
-    "Call back indica ligar de novo."
+    "message=recado",
+    "dinner=jantar"
+  ],
+  "expressions": [
+    "Can I take a message?=Quer deixar recado?",
+    "I'll call back later.=Vou ligar de novo depois."
+  ],
+  "characters": [
+    "Mel",
+    "Você"
   ]
 }

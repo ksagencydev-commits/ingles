@@ -1,0 +1,82 @@
+{
+  "id": "a2-text-the-warmest-room",
+  "version": 1,
+  "level": "A2",
+  "name": "The Warmest Room",
+  "theme": "Casa",
+  "size": "Muito curto",
+  "counts": [
+    27,
+    27
+  ],
+  "title": "The Warmest Room",
+  "genre": "Descrição",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 27,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-warmest-room-7aac66ea",
+        "version": 1,
+        "en": "Our kitchen is warmer than the living room because we use the oven every morning.",
+        "pt": "Nossa cozinha é mais quente que a sala porque usamos o forno toda manhã.",
+        "alternatives": [
+          "Nossa cozinha é mais quente do que a sala porque usamos o forno toda manhã."
+        ],
+        "english": [
+          "Our kitchen is warmer than the living room because we use the oven each morning."
+        ],
+        "synonyms": [
+          [
+            "warmer",
+            "mais quente"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Adicione er a warm para comparar dois lugares."
+      },
+      {
+        "id": "a2-text-the-warmest-room-3a241783",
+        "version": 1,
+        "en": "In winter even the cat prefers to sleep beside the kitchen door.",
+        "pt": "No inverno até o gato prefere dormir ao lado da porta da cozinha.",
+        "alternatives": [
+          "No inverno até o gato prefere dormir junto à porta da cozinha."
+        ],
+        "english": [
+          "In winter even the cat prefers to sleep next to the kitchen door."
+        ],
+        "synonyms": [
+          [
+            "even",
+            "até"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Even destaca uma escolha que chama a atenção."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "warmer · mais quente",
+    "even · até"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-warmest-room-question",
+      "version": 1,
+      "prompt": "Qual cômodo é mais quente?",
+      "value": "A cozinha.",
+      "variants": [],
+      "why": "O forno aquece o ambiente."
+    }
+  ]
+}

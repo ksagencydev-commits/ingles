@@ -1,0 +1,1173 @@
+{
+  "version": 1,
+  "id": "a1-u10-commands",
+  "level": "A1",
+  "unit": "a1-u10",
+  "title": "Welcome to Town",
+  "pt": "Imperativo afirmativo",
+  "objectives": [
+    "Dar instruções diretas",
+    "Suavizar pedidos com please"
+  ],
+  "requires": [
+    "a1-u09-orders"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7ea10f4209af4cc1",
+      "title": "Para que serve",
+      "body": "Na entrada de um museu, uma placa diz Show your ticket (Mostre seu ingresso). Não falta uma palavra antes de Show. A forma verbal já indica que o leitor deve agir. O imperativo afirmativo serve para orientar, convidar ou pedir uma ação. A forma não muda se você falar com uma pessoa ou com dez visitantes."
+    },
+    {
+      "version": 1,
+      "id": "r-e204b4a073964d64",
+      "title": "Como usar",
+      "body": "Comece com o verbo na forma básica. Use Open the gate para abrir o portão e Turn left para virar à esquerda. O verbo be também aparece sem mudança em Be careful (Tenha cuidado). Compare She turns left, que conta o que ela faz, com Turn left, que orienta o ouvinte."
+    },
+    {
+      "version": 1,
+      "id": "r-9fab097ee18144de",
+      "title": "Compare e pratique",
+      "body": "Uma instrução curta é natural em placas. Ao falar com alguém, acrescente please no início ou no fim, como em Please follow me e Wait here, please. Se houver duas ações em ordem, separe-as com then. Em Take a map, then follow me, primeiro se pega o mapa. Em conversa com desconhecidos, uma pergunta com could pode soar mais gentil."
+    }
+  ],
+  "table": [
+    [
+      "Ação",
+      "Show your ticket."
+    ],
+    [
+      "Convite",
+      "Come in!"
+    ],
+    [
+      "Pedido",
+      "Please wait here."
+    ],
+    [
+      "Cuidado",
+      "Be careful."
+    ]
+  ],
+  "summary": "Use a forma básica sem sujeito explícito nas instruções neutras.",
+  "mistakes": [
+    "Não comece com to em To turn left quando a intenção é dar uma ordem direta.",
+    "Não use turns como ordem para uma pessoa."
+  ],
+  "expressions": [
+    "Follow me, please.",
+    "Take a seat.",
+    "Come this way."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b2e756a4df2f490d",
+      "en": "Turn left here.",
+      "pt": "Vire à esquerda aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-a919ade0dbe5434b",
+      "en": "Follow me, please.",
+      "pt": "Siga-me, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-b5410f4273e14e1a",
+      "en": "Show your pass.",
+      "pt": "Mostre seu passe."
+    },
+    {
+      "version": 1,
+      "id": "r-cd3ff6c1af7341b9",
+      "en": "Take a free map.",
+      "pt": "Pegue um mapa gratuito."
+    },
+    {
+      "version": 1,
+      "id": "r-d4f6f849a64c44ed",
+      "en": "Enter the museum here.",
+      "pt": "Entre no museu por aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-f74d2cc4697a48e9",
+      "en": "Close the gate.",
+      "pt": "Feche o portão."
+    },
+    {
+      "version": 1,
+      "id": "r-23f10ba52e6e4923",
+      "en": "Keep your pass.",
+      "pt": "Guarde seu passe."
+    },
+    {
+      "version": 1,
+      "id": "r-8da085790aca4bd9",
+      "en": "Visit the art museum.",
+      "pt": "Visite o museu de arte."
+    },
+    {
+      "version": 1,
+      "id": "r-a3c2857d988a4f15",
+      "en": "Be careful on the stairs.",
+      "pt": "Tenha cuidado na escada."
+    },
+    {
+      "version": 1,
+      "id": "r-acecf3a6a24c43eb",
+      "en": "Read the sign.",
+      "pt": "Leia a placa."
+    },
+    {
+      "id": "r-e6fd8994b47c4ac9",
+      "version": 1,
+      "en": "Go upstairs and turn left.",
+      "pt": "Suba as escadas e vire à esquerda."
+    },
+    {
+      "id": "r-2ec66cca2b774a6a",
+      "version": 1,
+      "en": "Use the crosswalk near the park.",
+      "pt": "Use a faixa perto do parque."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ff98d30ea4194a99",
+      "level": "A1",
+      "en": "turn",
+      "pt": "virar",
+      "definition": "Mudar a direção de um percurso.",
+      "pronunciation": "târn",
+      "ipa": "/tɝn/",
+      "pos": "verbo",
+      "category": "Welcome to Town",
+      "example": "r-b2e756a4df2f490d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn"
+      ],
+      "collocation": "turn left",
+      "usage": "Mudar a direção de um percurso.",
+      "error": "Não acrescente to antes de left em turn left.",
+      "tts": "turn"
+    },
+    {
+      "version": 1,
+      "id": "r-3d07059f7dc941c5",
+      "level": "A1",
+      "en": "follow",
+      "pt": "seguir",
+      "definition": "Ir pelo caminho indicado.",
+      "pronunciation": "fá-lou",
+      "ipa": "/ˈfɑloʊ/",
+      "pos": "verbo",
+      "category": "Welcome to Town",
+      "example": "r-a919ade0dbe5434b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "follow"
+      ],
+      "collocation": "follow the signs",
+      "usage": "Ir pelo caminho indicado.",
+      "error": "Não inclua to antes de me.",
+      "tts": "follow"
+    },
+    {
+      "version": 1,
+      "id": "r-65c94a45ee724589",
+      "level": "A1",
+      "en": "show",
+      "pt": "mostrar",
+      "definition": "Apresentar algo para alguém ver.",
+      "pronunciation": "chôu",
+      "ipa": "/ʃoʊ/",
+      "pos": "verbo",
+      "category": "Welcome to Town",
+      "example": "r-b5410f4273e14e1a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "show"
+      ],
+      "collocation": "show a ticket",
+      "usage": "Apresentar algo para alguém ver.",
+      "error": "Aqui show é verbo, não espetáculo.",
+      "tts": "show"
+    },
+    {
+      "version": 1,
+      "id": "r-84d3b975e5e2418b",
+      "level": "A1",
+      "en": "take",
+      "pt": "pegar",
+      "definition": "Retirar ou levar algo.",
+      "pronunciation": "têik",
+      "ipa": "/teɪk/",
+      "pos": "verbo",
+      "category": "Welcome to Town",
+      "example": "r-cd3ff6c1af7341b9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take"
+      ],
+      "collocation": "take a map",
+      "usage": "Retirar ou levar algo.",
+      "error": "Para trazer em direção a quem fala use bring.",
+      "tts": "take"
+    },
+    {
+      "version": 1,
+      "id": "r-4285974a48bd4463",
+      "level": "A1",
+      "en": "enter",
+      "pt": "entrar",
+      "definition": "Passar para o interior.",
+      "pronunciation": "én-ter",
+      "ipa": "/ˈɛntər/",
+      "pos": "verbo",
+      "category": "Welcome to Town",
+      "example": "r-d4f6f849a64c44ed",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enter"
+      ],
+      "collocation": "enter the building",
+      "usage": "Passar para o interior.",
+      "error": "Use enter the room sem in.",
+      "tts": "enter"
+    },
+    {
+      "version": 1,
+      "id": "r-3139c698d11146d3",
+      "level": "A1",
+      "en": "gate",
+      "pt": "portão",
+      "definition": "Passagem que abre ou fecha o acesso.",
+      "pronunciation": "guêit",
+      "ipa": "/ɡeɪt/",
+      "pos": "substantivo",
+      "category": "Welcome to Town",
+      "example": "r-f74d2cc4697a48e9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gate"
+      ],
+      "collocation": "main gate",
+      "usage": "Passagem que abre ou fecha o acesso.",
+      "error": "Não confunda com get, obter.",
+      "tts": "gate"
+    },
+    {
+      "version": 1,
+      "id": "r-733c941fe1c14a99",
+      "level": "A1",
+      "en": "pass",
+      "pt": "passe",
+      "definition": "Documento de acesso ou transporte.",
+      "pronunciation": "pés",
+      "ipa": "/pæs/",
+      "pos": "substantivo",
+      "category": "Welcome to Town",
+      "example": "r-23f10ba52e6e4923",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pass"
+      ],
+      "collocation": "bus pass",
+      "usage": "Documento de acesso ou transporte.",
+      "error": "Pass também pode indicar passar.",
+      "tts": "pass"
+    },
+    {
+      "version": 1,
+      "id": "r-c3f34420798c4c83",
+      "level": "A1",
+      "en": "museum",
+      "pt": "museu",
+      "definition": "Local de exposição de obras e objetos.",
+      "pronunciation": "miu-zí-am",
+      "ipa": "/mjuˈziəm/",
+      "pos": "substantivo",
+      "category": "Welcome to Town",
+      "example": "r-8da085790aca4bd9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "museum"
+      ],
+      "collocation": "art museum",
+      "usage": "Local de exposição de obras e objetos.",
+      "error": "A sílaba forte é a segunda.",
+      "tts": "museum"
+    },
+    {
+      "version": 1,
+      "id": "r-d9527f760a6f4835",
+      "level": "A1",
+      "en": "careful",
+      "pt": "cuidadoso",
+      "definition": "Que age com atenção.",
+      "pronunciation": "kér-fol",
+      "ipa": "/ˈkɛrfəl/",
+      "pos": "adjetivo",
+      "category": "Welcome to Town",
+      "example": "r-a3c2857d988a4f15",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "careful"
+      ],
+      "collocation": "be careful",
+      "usage": "Que age com atenção.",
+      "error": "Inclua be para formar uma instrução completa.",
+      "tts": "careful"
+    },
+    {
+      "version": 1,
+      "id": "r-5d571afcccb2499c",
+      "level": "A1",
+      "en": "sign",
+      "pt": "placa",
+      "definition": "Aviso escrito ou visual.",
+      "pronunciation": "sáin",
+      "ipa": "/saɪn/",
+      "pos": "substantivo",
+      "category": "Welcome to Town",
+      "example": "r-acecf3a6a24c43eb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sign"
+      ],
+      "collocation": "street sign",
+      "usage": "Aviso escrito ou visual.",
+      "error": "O g não tem som.",
+      "tts": "sign"
+    },
+    {
+      "id": "r-9a71e82de8a04173",
+      "version": 1,
+      "en": "go upstairs",
+      "pt": "subir as escadas",
+      "ipa": "/ɡoʊ ʌpˈstɛrz/",
+      "pronunciation": "gôu âp-stérz",
+      "pos": "expressão",
+      "collocation": "go upstairs now",
+      "usage": "Ir ao andar de cima.",
+      "definition": "Ir ao andar de cima.",
+      "error": "Não acrescente to antes de upstairs.",
+      "level": "A1",
+      "category": "Welcome to Town",
+      "tts": "go upstairs",
+      "example": "r-e6fd8994b47c4ac9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go upstairs"
+      ]
+    },
+    {
+      "id": "r-1a38ff4fbe97440f",
+      "version": 1,
+      "en": "crosswalk",
+      "pt": "faixa de pedestres",
+      "ipa": "/ˈkrɔswɔk/",
+      "pronunciation": "crós-uók",
+      "pos": "substantivo",
+      "collocation": "use the crosswalk",
+      "usage": "Área marcada para atravessar uma rua.",
+      "definition": "Área marcada para atravessar uma rua.",
+      "error": "Em inglês britânico também se usa pedestrian crossing.",
+      "level": "A1",
+      "category": "Welcome to Town",
+      "tts": "crosswalk",
+      "example": "r-2ec66cca2b774a6a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "crosswalk"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-13727caeef1b41a5",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-ff98d30ea4194a99",
+      "example": "r-b2e756a4df2f490d",
+      "front": "turn",
+      "back": "virar",
+      "category": "Welcome to Town",
+      "why": "Mudar a direção de um percurso."
+    },
+    {
+      "version": 1,
+      "id": "r-ed4adfe6360a49a5",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-3d07059f7dc941c5",
+      "example": "r-a919ade0dbe5434b",
+      "front": "follow",
+      "back": "seguir",
+      "category": "Welcome to Town",
+      "why": "Ir pelo caminho indicado."
+    },
+    {
+      "version": 1,
+      "id": "r-4b1f65a4f14544fe",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-65c94a45ee724589",
+      "example": "r-b5410f4273e14e1a",
+      "front": "show",
+      "back": "mostrar",
+      "category": "Welcome to Town",
+      "why": "Apresentar algo para alguém ver."
+    },
+    {
+      "version": 1,
+      "id": "r-c34772b90848430e",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-84d3b975e5e2418b",
+      "example": "r-cd3ff6c1af7341b9",
+      "front": "take",
+      "back": "pegar",
+      "category": "Welcome to Town",
+      "why": "Retirar ou levar algo."
+    },
+    {
+      "version": 1,
+      "id": "r-623bede0538f49d2",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-4285974a48bd4463",
+      "example": "r-d4f6f849a64c44ed",
+      "front": "enter",
+      "back": "entrar",
+      "category": "Welcome to Town",
+      "why": "Passar para o interior."
+    },
+    {
+      "version": 1,
+      "id": "r-edc342f1080142a0",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-3139c698d11146d3",
+      "example": "r-f74d2cc4697a48e9",
+      "front": "gate",
+      "back": "portão",
+      "category": "Welcome to Town",
+      "why": "Passagem que abre ou fecha o acesso."
+    },
+    {
+      "version": 1,
+      "id": "r-d978a7d680ea4f8b",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-733c941fe1c14a99",
+      "example": "r-23f10ba52e6e4923",
+      "front": "pass",
+      "back": "passe",
+      "category": "Welcome to Town",
+      "why": "Documento de acesso ou transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-7180143b508f46b9",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-c3f34420798c4c83",
+      "example": "r-8da085790aca4bd9",
+      "front": "museum",
+      "back": "museu",
+      "category": "Welcome to Town",
+      "why": "Local de exposição de obras e objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-cc2bd70bd05a4ab6",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-d9527f760a6f4835",
+      "example": "r-a3c2857d988a4f15",
+      "front": "careful",
+      "back": "cuidadoso",
+      "category": "Welcome to Town",
+      "why": "Que age com atenção."
+    },
+    {
+      "version": 1,
+      "id": "r-02dd822baead453b",
+      "level": "A1",
+      "lesson": "a1-u10-commands",
+      "word": "r-5d571afcccb2499c",
+      "example": "r-acecf3a6a24c43eb",
+      "front": "sign",
+      "back": "placa",
+      "category": "Welcome to Town",
+      "why": "Aviso escrito ou visual."
+    },
+    {
+      "id": "r-30c40ab3b75b4635",
+      "version": 1,
+      "lesson": "a1-u10-commands",
+      "word": "r-9a71e82de8a04173",
+      "example": "r-e6fd8994b47c4ac9",
+      "front": "go upstairs",
+      "back": "subir as escadas",
+      "category": "Welcome to Town",
+      "level": "A1",
+      "why": "Ir ao andar de cima."
+    },
+    {
+      "id": "r-838b8dfa100b4d29",
+      "version": 1,
+      "lesson": "a1-u10-commands",
+      "word": "r-1a38ff4fbe97440f",
+      "example": "r-2ec66cca2b774a6a",
+      "front": "crosswalk",
+      "back": "faixa de pedestres",
+      "category": "Welcome to Town",
+      "level": "A1",
+      "why": "Área marcada para atravessar uma rua."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6f04511d718a4bf5",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escolha",
+      "prompt": "Que placa pede um ingresso?",
+      "difficulty": 1,
+      "options": [
+        "Keep your ticket.",
+        "Show your ticket.",
+        "Buy your ticket."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aef078403fae47ad",
+        "value": "Show your ticket.",
+        "variants": [],
+        "why": "Show pede que o visitante apresente algo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "commands",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0d132bf4ce54573",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escolha",
+      "prompt": "Como orientar para a esquerda?",
+      "difficulty": 1,
+      "options": [
+        "Turn left.",
+        "Turns left.",
+        "Turning left."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-039e861a51b74a7a",
+        "value": "Turn left.",
+        "variants": [],
+        "why": "O verbo inicia a orientação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "commands",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0c34e2083754803",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escolha",
+      "prompt": "Qual pedido inclui uma marca de cortesia?",
+      "difficulty": 1,
+      "options": [
+        "Enter here.",
+        "Come in.",
+        "Please enter here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0790142d1c9b4241",
+        "value": "Please enter here.",
+        "variants": [],
+        "why": "Please torna o pedido mais gentil."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "commands",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61b71b592eff4a07",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escolha",
+      "prompt": "Qual instrução usa be corretamente?",
+      "difficulty": 1,
+      "options": [
+        "Are careful.",
+        "Be careful.",
+        "Is careful."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-deb7b12f999444c6",
+        "value": "Be careful.",
+        "variants": [],
+        "why": "Be fica na forma básica."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "commands",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c79e1936670047bc",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escolha",
+      "prompt": "Que frase descreve uma ação em vez de pedir algo?",
+      "difficulty": 1,
+      "options": [
+        "Open the gate.",
+        "Please open it.",
+        "She opens the gate."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d120913ac0c344a2",
+        "value": "She opens the gate.",
+        "variants": [],
+        "why": "She identifica quem age e opens descreve sua ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "commands",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0cbb5e18eb474634",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Lacuna",
+      "prompt": "Complete com siga. ___ the signs.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-144dc40cda0a4c8c",
+        "value": "Follow",
+        "variants": [],
+        "why": "Follow vem antes do caminho indicado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "commands",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ae4961f1063f4710",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Lacuna",
+      "prompt": "Complete com mostre. ___ your bus pass.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-45c1d5d4378a4509",
+        "value": "Show",
+        "variants": [],
+        "why": "Show pede a apresentação do passe."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "commands",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-744cd0d8cc2942d9",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Lacuna",
+      "prompt": "Use o verbo be. ___ quiet, please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d5cade41a9aa46ec",
+        "value": "Be",
+        "variants": [],
+        "why": "Be inicia a instrução."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "commands",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-694f8720e0ea49b2",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Lacuna",
+      "prompt": "Use depois. Take a map, ___ enter the museum.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c2b566eb7b0a4db2",
+        "value": "then",
+        "variants": [],
+        "why": "Then apresenta a segunda ação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "commands",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f6b1968e0d64eb1",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escrita",
+      "prompt": "Organize. here / please / wait. Comece com Please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1bc8881ac04c4688",
+        "value": "Please wait here.",
+        "variants": [],
+        "why": "O pedido aparece antes do lugar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "commands",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5910178973144d0d",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escrita",
+      "prompt": "Transforme em instrução sem sujeito. He closes the gate.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0bdc9b4cdbb74497",
+        "value": "Close the gate.",
+        "variants": [],
+        "why": "Retire he e use close."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "commands",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c6c17d8255542c9",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Escrita",
+      "prompt": "Corrija a orientação. To follow me, please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-af37fb70871f426d",
+        "value": "Follow me, please.",
+        "variants": [],
+        "why": "O imperativo começa sem to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "commands",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-110195b1bf654e09",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Tradução",
+      "prompt": "Traduza. Pegue um mapa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7f320efd05624cad",
+        "value": "Take a map.",
+        "variants": [
+          "Get a map."
+        ],
+        "why": "Take indica pegar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "commands",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1bf587fa12474e4c",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Tradução",
+      "prompt": "Traduza. Be careful here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47690056115e4a16",
+        "value": "Tenha cuidado aqui.",
+        "variants": [
+          "Cuidado aqui.",
+          "Tome cuidado aqui."
+        ],
+        "why": "Be careful é um aviso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "commands",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-367ff02b4af04cba",
+      "level": "A1",
+      "unit": "a1-u10",
+      "lesson": "a1-u10-commands",
+      "kind": "Tradução",
+      "prompt": "Traduza usando please no final. Entre, por favor. Use come.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e184b29bc94f4d4d",
+        "value": "Come in, please.",
+        "variants": [],
+        "why": "Come in convida a entrar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "commands",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-3b85726b4591446a",
+    "en": "Welcome to the museum. Show your ticket at the gate. Take a map and follow the blue signs.",
+    "pt": "Bem-vindo ao museu. Mostre seu ingresso no portão. Pegue um mapa e siga as placas azuis."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-09690e9d78a74ba5",
+    "level": "A1",
+    "title": "A school trip",
+    "en": "The children arrive at the zoo. The guide says, “Wait here. Take a hat and some water. Follow me to the birds.” The children walk together.",
+    "pt": "As crianças chegam ao zoológico. O guia diz “Esperem aqui. Peguem um chapéu e um pouco de água. Sigam-me até as aves.” As crianças caminham juntas.",
+    "question": "Qual grupo de animais vão ver?",
+    "answer": {
+      "version": 1,
+      "id": "r-190a6b450ac8488d",
+      "value": "aves",
+      "variants": [
+        "as aves",
+        "pássaros",
+        "birds"
+      ],
+      "why": "To the birds indica o destino."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "To the birds indica o destino.",
+    "minutes": 1,
+    "vocabulary": [
+      "turn",
+      "follow",
+      "show",
+      "take",
+      "enter",
+      "gate",
+      "pass",
+      "museum",
+      "careful",
+      "sign"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-9d29ec4ba52b472f",
+    "level": "A1",
+    "en": "Please enter at the green gate. Show your pass to Leo.",
+    "pt": "Entre pelo portão verde, por favor. Mostre seu passe ao Leo.",
+    "question": "Qual é a cor do portão?",
+    "answer": {
+      "version": 1,
+      "id": "r-cf8497aaa470493c",
+      "value": "verde",
+      "variants": [
+        "green"
+      ],
+      "why": "Green modifica gate."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-99c2f0e538ad4a61",
+    "level": "A1",
+    "prompt": "Oriente dois visitantes a pegar um mapa e esperar.",
+    "en": "Take a map, then wait here, please.",
+    "pt": "Peguem um mapa e depois esperem aqui, por favor.",
+    "criteria": [
+      "Usei verbos básicos?",
+      "Indiquei a sequência?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "turn",
+      "follow",
+      "show",
+      "take",
+      "enter",
+      "gate",
+      "pass",
+      "museum",
+      "careful",
+      "sign"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d9b6b5e2b49c453b",
+    "level": "A1",
+    "context": "Visita guiada",
+    "objective": "Dar instruções diretas;Suavizar pedidos com please",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-dfcd8b23d0644c3b",
+        "en": "Where do we start?",
+        "pt": "Onde começamos?",
+        "speaker": "A",
+        "next": [
+          "r-ef409673b4884195"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ef409673b4884195",
+        "en": "Take a map here.",
+        "pt": "Peguem um mapa aqui.",
+        "speaker": "B",
+        "next": [
+          "r-577a969e89274f3a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-577a969e89274f3a",
+        "en": "What next?",
+        "pt": "E depois?",
+        "speaker": "A",
+        "next": [
+          "r-6ecdb7836b2d43fc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6ecdb7836b2d43fc",
+        "en": "Follow the red signs.",
+        "pt": "Sigam as placas vermelhas.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u10-commands-exam",
+    "level": "A1",
+    "target": "a1-u10-commands",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9b5d1eb3b4b74f56",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete a ordem com take. ___ a seat.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e8fc23354f674b87",
+          "value": "Take",
+          "variants": [],
+          "why": "A forma básica introduz o convite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eed93fa79a124b5e",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa portão?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-821485cbecf8493e",
+          "value": "gate",
+          "variants": [],
+          "why": "Gate é uma passagem de acesso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-94ef869f7161419b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Read the sign, then turn left. Qual é a primeira ação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ca9191f017834cfd",
+          "value": "ler a placa",
+          "variants": [
+            "read the sign"
+          ],
+          "why": "Then separa a leitura da curva."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-38e3726020f94b8e",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas orientações para visitantes de um parque.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9c2cd12bb5484e03",
+          "value": "Enter here. Follow the path.",
+          "variants": [],
+          "why": "Confira se cada frase começa com um verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8ace3bb16cff4b38",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza usando show. Mostre sua foto.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-631036594b454131",
+          "value": "Show your photo.",
+          "variants": [
+            "Show your picture."
+          ],
+          "why": "Show pede que a outra pessoa exiba a foto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3352b409864447b3",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem os alunos devem seguir?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-84d44216187a4a04",
+          "value": "Ana",
+          "variants": [],
+          "why": "Follow antecede o nome da guia."
+        },
+        "source": "Class, please follow Ana to the bus."
+      },
+      {
+        "version": 1,
+        "id": "r-3c7b75c3d47349fc",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Convide uma pessoa a entrar e sentar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-998691415f5e41a9",
+          "value": "Come in and take a seat.",
+          "variants": [],
+          "why": "Ligue dois imperativos com and."
+        }
+      }
+    ]
+  }
+}

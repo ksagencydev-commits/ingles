@@ -1,0 +1,82 @@
+{
+  "id": "a1-text-a-different-breakfast",
+  "version": 1,
+  "level": "A1",
+  "name": "A Different Breakfast",
+  "theme": "Alimentação",
+  "size": "Curto",
+  "counts": [
+    23,
+    24
+  ],
+  "title": "A Different Breakfast",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A1",
+  "words": 23,
+  "paragraphs": [
+    [
+      {
+        "id": "a1-text-a-different-breakfast-98a5d778",
+        "version": 1,
+        "en": "There is no bread today, but we have rice and eggs.",
+        "pt": "Hoje não há pão, mas temos arroz e ovos.",
+        "alternatives": [
+          "Não tem pão hoje, mas temos arroz e ovos."
+        ],
+        "english": [
+          "We have no bread today, but we have rice and eggs."
+        ],
+        "synonyms": [
+          [
+            "bread",
+            "pão"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 50,
+        "why": "But apresenta uma alternativa ao problema inicial."
+      },
+      {
+        "id": "a1-text-a-different-breakfast-ac695863",
+        "version": 1,
+        "en": "My uncle makes breakfast. I like the rice with a little butter.",
+        "pt": "Meu tio prepara o café da manhã. Gosto do arroz com um pouco de manteiga.",
+        "alternatives": [
+          "Meu tio faz o café da manhã. Eu gosto do arroz com um pouquinho de manteiga."
+        ],
+        "english": [
+          "My uncle prepares breakfast. I like the rice with a bit of butter."
+        ],
+        "synonyms": [
+          [
+            "a little",
+            "um pouco de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "A little indica pequena quantidade de algo não contado por unidade."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bread · pão",
+    "a little · um pouco de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a1-text-a-different-breakfast-question",
+      "version": 1,
+      "prompt": "Por que a pessoa come arroz de manhã?",
+      "value": "O pão acabou.",
+      "variants": [],
+      "why": "A primeira frase explica a mudança."
+    }
+  ]
+}

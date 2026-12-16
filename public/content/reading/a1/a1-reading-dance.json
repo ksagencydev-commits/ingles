@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-dance-detail",
     "version": 1,
-    "value": "O avô ensina a dança de sua cidade.",
-    "why": "O avô ensina a dança de sua cidade.",
+    "value": "O avô ensina a dança de sua cidade",
+    "why": "O possessivo his mostra que a dança é da cidade do avô.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-dance-infer",
       "version": 1,
-      "value": "O avô passa de professor a aluno quando aprende a dança da escola.",
-      "why": "O avô passa de professor a aluno quando aprende a dança da escola.",
+      "value": "O avô passa de professor a aluno quando aprende a dança da escola",
+      "why": "Compare teaches me com I show him. Quem aprendia passa a ensinar.",
       "variants": []
     }
   }

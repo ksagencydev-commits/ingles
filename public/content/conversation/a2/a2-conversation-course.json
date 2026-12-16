@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-course",
+  "title": "Escolha de curso",
+  "level": "A2",
+  "context": "Uma colega pergunta sobre sua experiência com aulas de arte.",
+  "objective": "Conte uma experiência ou explique que será a primeira vez.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-course-start",
+      "speaker": "Iris",
+      "en": "Have you ever taken a painting course?",
+      "pt": "Já fez um curso de pintura?",
+      "next": [
+        "a2-conversation-course-a",
+        "a2-conversation-course-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-course-a",
+      "speaker": "Você",
+      "en": "Yes, I took one last summer. It was lots of fun.",
+      "pt": "Sim, fiz um no verão passado. Foi muito divertido.",
+      "next": [
+        "a2-conversation-course-aend"
+      ],
+      "why": "Last summer situa o curso em um período encerrado e pede took."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-course-aend",
+      "speaker": "Iris",
+      "en": "Great! Maybe you can help me choose some brushes.",
+      "pt": "Legal! Talvez você possa me ajudar a escolher pincéis.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-course-b",
+      "speaker": "Você",
+      "en": "No, I've never tried it. Is there a class for beginners?",
+      "pt": "Não, nunca tentei. Tem uma aula para iniciantes?",
+      "next": [
+        "a2-conversation-course-bend"
+      ],
+      "why": "Never expressa ausência de experiência até agora."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-course-bend",
+      "speaker": "Iris",
+      "en": "Yes, we can start together on Monday.",
+      "pt": "Sim, podemos começar juntas na segunda.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Iris",
+    "Você"
+  ],
+  "vocabulary": [
+    "course=curso",
+    "beginner=iniciante"
+  ],
+  "expressions": [
+    "Yes, I took one last summer. It was lots of fun.=Sim, fiz um no verão passado. Foi muito divertido.",
+    "No, I've never tried it. Is there a class for beginners?=Não, nunca tentei. Tem uma aula para iniciantes?"
+  ]
+}

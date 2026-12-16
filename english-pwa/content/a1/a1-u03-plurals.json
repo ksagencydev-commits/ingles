@@ -1,0 +1,1178 @@
+{
+  "version": 1,
+  "id": "a1-u03-plurals",
+  "level": "A1",
+  "unit": "a1-u03",
+  "title": "One or More?",
+  "pt": "Singular e plural",
+  "objectives": [
+    "Contar objetos e pessoas",
+    "Ajustar a escrita do plural e a forma de be"
+  ],
+  "requires": [
+    "a1-u03-definite"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-5727fa4032d0422c",
+      "title": "Para que serve",
+      "body": "Ao fazer uma lista, diferencie uma unidade de várias. One cup indica uma xícara. Two cups indica duas. Para a maioria dos nomes contáveis, acrescente s ao singular. Retire a ou an ao passar para o plural. A cup is here vira Two cups are here. O verbo também muda porque o sujeito agora indica mais de uma coisa."
+    },
+    {
+      "version": 1,
+      "id": "r-4a65a5a6d8d84465",
+      "title": "Como usar",
+      "body": "Após s, ss, sh, ch com som de tch e x, costuma entrar es. Compare bus e buses, dish e dishes, box e boxes. Você ouve uma sílaba a mais nessas formas. Quando uma consoante vem antes de y, troque y por ies em palavras como baby e babies. Se vier uma vogal antes do y, mantenha o y e acrescente s, como em toy e toys."
+    },
+    {
+      "version": 1,
+      "id": "r-2279a748cacc4b7d",
+      "title": "Compare e pratique",
+      "body": "Certos plurais precisam ser aprendidos com a palavra. Uma criança é a child. Duas são two children. Uma pessoa é a person. Para duas pessoas, o mais comum é two people. Sheep não muda na escrita. Descubra a quantidade pelo contexto em One sheep is here e Three sheep are here. Não acrescente s a um plural que já está completo."
+    }
+  ],
+  "table": [
+    [
+      "Regra comum",
+      "cup ganha s e vira cups"
+    ],
+    [
+      "Após x",
+      "box vira boxes"
+    ],
+    [
+      "Consoante antes de y",
+      "baby vira babies"
+    ],
+    [
+      "Vogal antes de y",
+      "toy vira toys"
+    ],
+    [
+      "Forma especial",
+      "child vira children"
+    ]
+  ],
+  "summary": "Observe o final da palavra e confira se há plural irregular. Com dois ou mais itens, use are no presente de be.",
+  "mistakes": [
+    "Evite childrens. Children já é plural.",
+    "Não troque o y quando há uma vogal logo antes, como em days."
+  ],
+  "expressions": [
+    "How many?",
+    "Just one.",
+    "Two more, please."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8446a5eaad5f465a",
+      "en": "One child is outside.",
+      "pt": "Uma criança está lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-49a3a9e9c8f247e4",
+      "en": "Two people are at the gate.",
+      "pt": "Duas pessoas estão no portão."
+    },
+    {
+      "version": 1,
+      "id": "r-f314f597b7104909",
+      "en": "The toys are in a basket.",
+      "pt": "Os brinquedos estão em uma cesta."
+    },
+    {
+      "version": 1,
+      "id": "r-5f2534d1f77b4ce8",
+      "en": "The babies are asleep.",
+      "pt": "Os bebês estão dormindo."
+    },
+    {
+      "version": 1,
+      "id": "r-7c93df8376fa47f5",
+      "en": "I wash three dishes.",
+      "pt": "Lavo três pratos."
+    },
+    {
+      "version": 1,
+      "id": "r-f25b3294deba4d02",
+      "en": "We sell watches.",
+      "pt": "Vendemos relógios de pulso."
+    },
+    {
+      "version": 1,
+      "id": "r-4d23f7927dac4644",
+      "en": "Two buses stop here.",
+      "pt": "Dois ônibus param aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-1d83729ca675421d",
+      "en": "We stay for five days.",
+      "pt": "Ficamos cinco dias."
+    },
+    {
+      "version": 1,
+      "id": "r-054b3b71241c4a62",
+      "en": "The baskets are full.",
+      "pt": "As cestas estão cheias."
+    },
+    {
+      "version": 1,
+      "id": "r-9d3e914845b44fcc",
+      "en": "My feet are cold.",
+      "pt": "Meus pés estão frios."
+    },
+    {
+      "id": "r-dc7b542388704d5d",
+      "version": 1,
+      "en": "Two mice are in the garden.",
+      "pt": "Dois camundongos estão no jardim."
+    },
+    {
+      "id": "r-2c67aeb52b0642cf",
+      "version": 1,
+      "en": "The leaves are yellow.",
+      "pt": "As folhas estão amarelas."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-2d699a8eba954c4e",
+      "level": "A1",
+      "en": "child",
+      "pt": "criança",
+      "definition": "Pessoa na infância.",
+      "pronunciation": "tcháild",
+      "ipa": "/tʃaɪld/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-8446a5eaad5f465a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "child"
+      ],
+      "collocation": "only child",
+      "usage": "Pessoa na infância.",
+      "error": "Use children para várias crianças.",
+      "tts": "child"
+    },
+    {
+      "version": 1,
+      "id": "r-f63802a77e324bfe",
+      "level": "A1",
+      "en": "person",
+      "pt": "pessoa",
+      "definition": "Indivíduo do grupo.",
+      "pronunciation": "pâr-san",
+      "ipa": "/ˈpɝsən/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-49a3a9e9c8f247e4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "person"
+      ],
+      "collocation": "one person",
+      "usage": "Indivíduo do grupo.",
+      "error": "Na fala cotidiana, prefira people para várias pessoas.",
+      "tts": "person"
+    },
+    {
+      "version": 1,
+      "id": "r-f9e5a9fd38b34458",
+      "level": "A1",
+      "en": "toy",
+      "pt": "brinquedo",
+      "definition": "Objeto usado para brincar.",
+      "pronunciation": "tói",
+      "ipa": "/tɔɪ/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-f314f597b7104909",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "toy"
+      ],
+      "collocation": "toy car",
+      "usage": "Objeto usado para brincar.",
+      "error": "O plural mantém o y.",
+      "tts": "toy"
+    },
+    {
+      "version": 1,
+      "id": "r-21af5a30829a4af7",
+      "level": "A1",
+      "en": "baby",
+      "pt": "bebê",
+      "definition": "Criança muito pequena.",
+      "pronunciation": "bêi-bi",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-5f2534d1f77b4ce8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "baby"
+      ],
+      "collocation": "baby clothes",
+      "usage": "Criança muito pequena.",
+      "error": "O plural se escreve babies.",
+      "tts": "baby"
+    },
+    {
+      "version": 1,
+      "id": "r-a6bd760ce5c44e03",
+      "level": "A1",
+      "en": "dish",
+      "pt": "prato",
+      "definition": "Recipiente para comida ou prato preparado.",
+      "pronunciation": "dich",
+      "ipa": "/dɪʃ/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-7c93df8376fa47f5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dish"
+      ],
+      "collocation": "wash the dishes",
+      "usage": "Recipiente para comida ou prato preparado.",
+      "error": "No plural, acrescente es.",
+      "tts": "dish"
+    },
+    {
+      "version": 1,
+      "id": "r-f631ba2814f349cf",
+      "level": "A1",
+      "en": "watch",
+      "pt": "relógio de pulso",
+      "definition": "Relógio que se usa no pulso.",
+      "pronunciation": "uótch",
+      "ipa": "/wɑtʃ/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-f25b3294deba4d02",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watch"
+      ],
+      "collocation": "wear a watch",
+      "usage": "Relógio que se usa no pulso.",
+      "error": "Clock costuma indicar relógio de parede ou mesa.",
+      "tts": "watch"
+    },
+    {
+      "version": 1,
+      "id": "r-a81c7d5dad854545",
+      "level": "A1",
+      "en": "bus",
+      "pt": "ônibus",
+      "definition": "Veículo de transporte coletivo.",
+      "pronunciation": "bâs",
+      "ipa": "/bʌs/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-4d23f7927dac4644",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bus"
+      ],
+      "collocation": "city bus",
+      "usage": "Veículo de transporte coletivo.",
+      "error": "Em inglês o plural comum é buses.",
+      "tts": "bus"
+    },
+    {
+      "version": 1,
+      "id": "r-5a28d9e4910244ae",
+      "level": "A1",
+      "en": "day",
+      "pt": "dia",
+      "definition": "Período de vinte e quatro horas.",
+      "pronunciation": "dêi",
+      "ipa": "/deɪ/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-1d83729ca675421d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "day"
+      ],
+      "collocation": "every day",
+      "usage": "Período de vinte e quatro horas.",
+      "error": "O plural é days, sem trocar o y.",
+      "tts": "day"
+    },
+    {
+      "version": 1,
+      "id": "r-d33db54130224210",
+      "level": "A1",
+      "en": "basket",
+      "pt": "cesta",
+      "definition": "Recipiente usado para carregar ou guardar coisas.",
+      "pronunciation": "bés-kit",
+      "ipa": "/ˈbæskɪt/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-054b3b71241c4a62",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "basket"
+      ],
+      "collocation": "picnic basket",
+      "usage": "Recipiente usado para carregar ou guardar coisas.",
+      "error": "Não confunda com o esporte basketball.",
+      "tts": "basket"
+    },
+    {
+      "version": 1,
+      "id": "r-14d2f470f9f643e7",
+      "level": "A1",
+      "en": "foot",
+      "pt": "pé",
+      "definition": "Parte do corpo usada para apoiar o peso.",
+      "pronunciation": "fut",
+      "ipa": "/fʊt/",
+      "pos": "substantivo",
+      "category": "One or More?",
+      "example": "r-9d3e914845b44fcc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "foot"
+      ],
+      "collocation": "left foot",
+      "usage": "Parte do corpo usada para apoiar o peso.",
+      "error": "O plural muda a vogal para feet.",
+      "tts": "foot"
+    },
+    {
+      "id": "r-d710c5b4b78142f5",
+      "version": 1,
+      "en": "mouse",
+      "pt": "camundongo",
+      "ipa": "/maʊs/",
+      "pronunciation": "máus",
+      "pos": "substantivo",
+      "collocation": "a field mouse",
+      "usage": "Pequeno roedor.",
+      "definition": "Pequeno roedor.",
+      "error": "Para mais de um animal, use mice.",
+      "level": "A1",
+      "category": "One or More?",
+      "tts": "mouse",
+      "example": "r-dc7b542388704d5d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mouse"
+      ]
+    },
+    {
+      "id": "r-a780719375ea4cf0",
+      "version": 1,
+      "en": "leaf",
+      "pt": "folha de planta",
+      "ipa": "/lif/",
+      "pronunciation": "líf",
+      "pos": "substantivo",
+      "collocation": "green leaf",
+      "usage": "Parte da planta que nasce nos ramos.",
+      "definition": "Parte da planta que nasce nos ramos.",
+      "error": "No plural use leaves.",
+      "level": "A1",
+      "category": "One or More?",
+      "tts": "leaf",
+      "example": "r-2c67aeb52b0642cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "leaf"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-33523f6e9c2f4cd5",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-2d699a8eba954c4e",
+      "example": "r-8446a5eaad5f465a",
+      "front": "child",
+      "back": "criança",
+      "category": "One or More?",
+      "why": "Pessoa na infância."
+    },
+    {
+      "version": 1,
+      "id": "r-e2ec6d8ccaa04bda",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-f63802a77e324bfe",
+      "example": "r-49a3a9e9c8f247e4",
+      "front": "person",
+      "back": "pessoa",
+      "category": "One or More?",
+      "why": "Indivíduo do grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-3048e304c49c4bb9",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-f9e5a9fd38b34458",
+      "example": "r-f314f597b7104909",
+      "front": "toy",
+      "back": "brinquedo",
+      "category": "One or More?",
+      "why": "Objeto usado para brincar."
+    },
+    {
+      "version": 1,
+      "id": "r-e2e3683d784b4492",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-21af5a30829a4af7",
+      "example": "r-5f2534d1f77b4ce8",
+      "front": "baby",
+      "back": "bebê",
+      "category": "One or More?",
+      "why": "Criança muito pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-e89853ca498142c4",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-a6bd760ce5c44e03",
+      "example": "r-7c93df8376fa47f5",
+      "front": "dish",
+      "back": "prato",
+      "category": "One or More?",
+      "why": "Recipiente para comida ou prato preparado."
+    },
+    {
+      "version": 1,
+      "id": "r-4a57293a90a141d0",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-f631ba2814f349cf",
+      "example": "r-f25b3294deba4d02",
+      "front": "watch",
+      "back": "relógio de pulso",
+      "category": "One or More?",
+      "why": "Relógio que se usa no pulso."
+    },
+    {
+      "version": 1,
+      "id": "r-d0ee1c5f25f04495",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-a81c7d5dad854545",
+      "example": "r-4d23f7927dac4644",
+      "front": "bus",
+      "back": "ônibus",
+      "category": "One or More?",
+      "why": "Veículo de transporte coletivo."
+    },
+    {
+      "version": 1,
+      "id": "r-f065b5fb76284281",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-5a28d9e4910244ae",
+      "example": "r-1d83729ca675421d",
+      "front": "day",
+      "back": "dia",
+      "category": "One or More?",
+      "why": "Período de vinte e quatro horas."
+    },
+    {
+      "version": 1,
+      "id": "r-b4b780086251450d",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-d33db54130224210",
+      "example": "r-054b3b71241c4a62",
+      "front": "basket",
+      "back": "cesta",
+      "category": "One or More?",
+      "why": "Recipiente usado para carregar ou guardar coisas."
+    },
+    {
+      "version": 1,
+      "id": "r-188693f015354dd1",
+      "level": "A1",
+      "lesson": "a1-u03-plurals",
+      "word": "r-14d2f470f9f643e7",
+      "example": "r-9d3e914845b44fcc",
+      "front": "foot",
+      "back": "pé",
+      "category": "One or More?",
+      "why": "Parte do corpo usada para apoiar o peso."
+    },
+    {
+      "id": "r-27290ba2d5ce4d46",
+      "version": 1,
+      "lesson": "a1-u03-plurals",
+      "word": "r-d710c5b4b78142f5",
+      "example": "r-dc7b542388704d5d",
+      "front": "mouse",
+      "back": "camundongo",
+      "category": "One or More?",
+      "level": "A1",
+      "why": "Pequeno roedor."
+    },
+    {
+      "id": "r-1899ccc617e14bfd",
+      "version": 1,
+      "lesson": "a1-u03-plurals",
+      "word": "r-a780719375ea4cf0",
+      "example": "r-2c67aeb52b0642cf",
+      "front": "leaf",
+      "back": "folha de planta",
+      "category": "One or More?",
+      "level": "A1",
+      "why": "Parte da planta que nasce nos ramos."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f68ebdc3defe42d3",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escolha",
+      "prompt": "Qual etiqueta serve para duas caixas?",
+      "difficulty": 1,
+      "options": [
+        "two boxs",
+        "two boxes",
+        "two box"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9b2131c5b9774e99",
+        "value": "two boxes",
+        "variants": [],
+        "why": "Box termina em x e ganha es."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "plurals",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18b3204bb65c4b9d",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escolha",
+      "prompt": "Qual par mantém o y?",
+      "difficulty": 1,
+      "options": [
+        "toy e toys",
+        "city e citys",
+        "baby e babys"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dfd3199ac3b2418c",
+        "value": "toy e toys",
+        "variants": [],
+        "why": "Antes do y de toy há uma vogal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "plurals",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d4a1c902b55041a2",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escolha",
+      "prompt": "Escolha a frase correta sobre três crianças.",
+      "difficulty": 1,
+      "options": [
+        "Three childs are here.",
+        "Three children is here.",
+        "Three children are here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f829120f14964c8c",
+        "value": "Three children are here.",
+        "variants": [],
+        "why": "Children já é plural e pede are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "plurals",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6ada4df662c84e96",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escolha",
+      "prompt": "Qual plural não muda na escrita?",
+      "difficulty": 1,
+      "options": [
+        "bus",
+        "sheep",
+        "foot"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-51c8e494dc7a45d3",
+        "value": "sheep",
+        "variants": [],
+        "why": "One sheep e two sheep têm a mesma forma."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "plurals",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd1635293df74323",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escolha",
+      "prompt": "Como contar quatro pessoas em uma conversa?",
+      "difficulty": 1,
+      "options": [
+        "four people",
+        "four peoples",
+        "four person"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-69187806e213457b",
+        "value": "four people",
+        "variants": [],
+        "why": "People é o plural cotidiano de person."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "plurals",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9e4b41522d824d6e",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Lacuna",
+      "prompt": "Use o plural de dish. Six ___ are clean.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cb752c08c105453f",
+        "value": "dishes",
+        "variants": [],
+        "why": "A terminação sh recebe es."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "plurals",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91270f76f0464442",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Lacuna",
+      "prompt": "Complete com o plural de city. Two ___ in Brazil.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fed37e78b3174b3b",
+        "value": "cities",
+        "variants": [],
+        "why": "Antes do y há uma consoante."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "plurals",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b89342e8dd01462e",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Lacuna",
+      "prompt": "Complete com o plural de watch. I have two ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc5e7491ab3d4a98",
+        "value": "watches",
+        "variants": [],
+        "why": "O ch com som de tch pede es."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "plurals",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d5a397042b874090",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Lacuna",
+      "prompt": "Escolha is ou are. My feet ___ warm.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-553171a26e1f4050",
+        "value": "are",
+        "variants": [],
+        "why": "Feet indica mais de um pé."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "plurals",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ea1bbe859f84e80",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escrita",
+      "prompt": "Passe para o plural com two. A bus is late.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b0028eda29948c9",
+        "value": "Two buses are late.",
+        "variants": [],
+        "why": "Troque a por two, bus por buses e is por are."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "plurals",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b550ab24520489f",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escrita",
+      "prompt": "Volte ao singular usando one. Three babies are here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff1f91a665b84b9e",
+        "value": "One baby is here.",
+        "variants": [],
+        "why": "Retome y e is no singular."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "plurals",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f73d69bed3841f3",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Escrita",
+      "prompt": "Corrija apenas o plural. The childrens play outside.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5d4967b2a7874a62",
+        "value": "The children play outside.",
+        "variants": [],
+        "why": "Children não recebe outro s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "plurals",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b1b8ec651d5b46ed",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Tradução",
+      "prompt": "Traduza. Dois dias.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-835b8ac6704e428d",
+        "value": "Two days.",
+        "variants": [],
+        "why": "Day termina em vogal e y."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "plurals",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3f0989f9f1f4042",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Tradução",
+      "prompt": "Traduza. My feet are cold.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3e79561b87c74d9c",
+        "value": "Meus pés estão frios.",
+        "variants": [
+          "Estou com os pés frios."
+        ],
+        "why": "Feet significa pés."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "plurals",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-40e3fcce09d34464",
+      "level": "A1",
+      "unit": "a1-u03",
+      "lesson": "a1-u03-plurals",
+      "kind": "Tradução",
+      "prompt": "Traduza. As caixas estão vazias.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-98e5e226d15f45f1",
+        "value": "The boxes are empty.",
+        "variants": [],
+        "why": "Boxes pede are e o adjetivo não varia."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "plurals",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7331d98f31b742c4",
+    "en": "One basket is for the baby. Two baskets are for the children. All the baskets are full.",
+    "pt": "Uma cesta é para o bebê. Duas cestas são para as crianças. Todas as cestas estão cheias."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-96fa33bcfa384d1a",
+    "level": "A1",
+    "title": "The toy shelf",
+    "en": "Two children share a shelf. Lia puts three toy cars on it. Paulo puts two toy buses there. A small box stays empty.",
+    "pt": "Duas crianças dividem uma prateleira. Lia coloca três carrinhos nela. Paulo põe dois ônibus de brinquedo ali. Uma pequena caixa fica vazia.",
+    "question": "Quantos brinquedos estão na prateleira?",
+    "answer": {
+      "version": 1,
+      "id": "r-fda647e7183c41e5",
+      "value": "cinco",
+      "variants": [
+        "5",
+        "five"
+      ],
+      "why": "São três carros e dois ônibus. A caixa está vazia."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "São três carros e dois ônibus. A caixa está vazia.",
+    "minutes": 1,
+    "vocabulary": [
+      "child",
+      "person",
+      "toy",
+      "baby",
+      "dish",
+      "watch",
+      "bus",
+      "day",
+      "basket",
+      "foot"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-92a91cf7d5d14d14",
+    "level": "A1",
+    "en": "I see one bus at the school and two buses near the park.",
+    "pt": "Vejo um ônibus na escola e dois ônibus perto do parque.",
+    "question": "Quantos ônibus estão perto do parque?",
+    "answer": {
+      "version": 1,
+      "id": "r-fdb54323482a4246",
+      "value": "dois",
+      "variants": [
+        "2",
+        "two"
+      ],
+      "why": "O segundo número está ligado ao parque."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-087593dcc37e4d99",
+    "level": "A1",
+    "prompt": "Compare os brinquedos de uma criança e de duas crianças.",
+    "en": "One child has two toys. Two children have three boxes.",
+    "pt": "Uma criança tem dois brinquedos. Duas crianças têm três caixas.",
+    "criteria": [
+      "Mudei child para children?",
+      "Acrescentei es a box?"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "child",
+      "person",
+      "toy",
+      "baby",
+      "dish",
+      "watch",
+      "bus",
+      "day",
+      "basket",
+      "foot"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-191da97bf16244c2",
+    "level": "A1",
+    "context": "Na loja de utensílios",
+    "objective": "Contar objetos e pessoas;Ajustar a escrita do plural e a forma de be",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-cd8dcf286b834e16",
+        "en": "How many dishes do you need?",
+        "pt": "De quantos pratos você precisa?",
+        "speaker": "A",
+        "next": [
+          "r-1b6369ca6ff04b59"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1b6369ca6ff04b59",
+        "en": "Four dishes and two cups.",
+        "pt": "Quatro pratos e duas xícaras.",
+        "speaker": "B",
+        "next": [
+          "r-8f343c6d7d0c4a80"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8f343c6d7d0c4a80",
+        "en": "Do you need a box?",
+        "pt": "Precisa de uma caixa?",
+        "speaker": "A",
+        "next": [
+          "r-71903fc914f14507"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-71903fc914f14507",
+        "en": "Yes, please.",
+        "pt": "Sim, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a1-u03-plurals-exam",
+    "level": "A1",
+    "target": "a1-u03-plurals",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d691059fdcd44f26",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com o plural. One foot, two ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-923b4428b0dd44fd",
+          "value": "feet",
+          "variants": [],
+          "why": "Foot tem plural irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0dfe31a725944b22",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra inglesa significa uma cesta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5069e4e1a2f341a3",
+          "value": "basket",
+          "variants": [
+            "a basket"
+          ],
+          "why": "Basket é o recipiente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-64351cf26c644e15",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "One person leaves. Two people stay. Quantas pessoas ficam?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-654dab427ba54f7f",
+          "value": "2",
+          "variants": [
+            "duas",
+            "two"
+          ],
+          "why": "O verbo stay indica quem permanece."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31ca5b2f31194dfd",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva duas frases com um e vários brinquedos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5c1fae06b1734432",
+          "value": "One toy is new. Two toys are old.",
+          "variants": [],
+          "why": "Confira o s em toys e a troca de is por are."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-83cc836037c348ca",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza. Três bebês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a04a2ea1565147a4",
+          "value": "Three babies.",
+          "variants": [],
+          "why": "Troque y por ies após consoante."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8616d7f2e5ef41f1",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é a quantidade de relógios de pulso?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d3546ba1f0fc4f43",
+          "value": "4",
+          "variants": [
+            "quatro",
+            "four"
+          ],
+          "why": "Four vem antes de watches."
+        },
+        "source": "There are four watches and five rings in the box."
+      },
+      {
+        "version": 1,
+        "id": "r-4b20d803827f4cad",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga quantas pessoas há em dois locais imaginários.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-92662b7d9f184cef",
+          "value": "One person is here. Three people are there.",
+          "variants": [],
+          "why": "Compare person com people e is com are."
+        }
+      }
+    ]
+  }
+}

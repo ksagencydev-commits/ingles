@@ -1,0 +1,33 @@
+{
+  "id": "a1-reading-field",
+  "title": "Game Day",
+  "level": "A1",
+  "version": 1,
+  "genre": "Esporte",
+  "synopsis": "O tempo muda antes da partida.",
+  "en": "Our team is ready. We have a ball and new shirts. Then heavy rain starts. The field is full of water. Our coach takes us to the school gym.",
+  "pt": "Nossa equipe está pronta. Temos uma bola e camisetas novas. Então começa uma chuva forte. O campo fica cheio de água. Nosso treinador nos leva para o ginásio da escola.",
+  "minutes": 1,
+  "vocabulary": [
+    "field=campo",
+    "coach=treinador"
+  ],
+  "question": "Quem leva a equipe ao ginásio?",
+  "answer": {
+    "id": "a1-reading-field-detail",
+    "version": 1,
+    "value": "O treinador, identificado por coach",
+    "why": "O treinador é o sujeito de takes us, que descreve a mudança de lugar.",
+    "variants": []
+  },
+  "inference": {
+    "question": "Por que mudar de local?",
+    "answer": {
+      "id": "a1-reading-field-infer",
+      "version": 1,
+      "value": "O campo alagado dificulta a partida ao ar livre",
+      "why": "A chuva enche o campo de água antes da decisão do treinador.",
+      "variants": []
+    }
+  }
+}

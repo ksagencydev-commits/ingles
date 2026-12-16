@@ -16,8 +16,8 @@
   "answer": {
     "id": "a1-reading-gift-detail",
     "version": 1,
-    "value": "Ela lê na cama enquanto a cozinha é limpa.",
-    "why": "Ela lê na cama enquanto a cozinha é limpa.",
+    "value": "Ela lê na cama enquanto a cozinha é limpa",
+    "why": "While liga duas ações ao mesmo tempo, a leitura da mãe e o trabalho de quem oferece o presente.",
     "variants": []
   },
   "inference": {
@@ -25,8 +25,8 @@
     "answer": {
       "id": "a1-reading-gift-infer",
       "version": 1,
-      "value": "Tempo de descanso, oferecido por quem assume as tarefas domésticas.",
-      "why": "Tempo de descanso, oferecido por quem assume as tarefas domésticas.",
+      "value": "Tempo de descanso, oferecido por quem assume as tarefas domésticas",
+      "why": "O cartão não contém dinheiro. O presente se concretiza quando o narrador assume o trabalho da manhã.",
       "variants": []
     }
   }
