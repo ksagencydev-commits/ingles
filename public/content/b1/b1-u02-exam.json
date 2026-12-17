@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "b1-u02-exam",
+  "level": "B1",
+  "target": "b1-u02",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-833a42b006ca430d",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete — I've known the artist ___ we met in 2018.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ad19a8de0c6845a2",
+        "value": "since",
+        "variants": [],
+        "why": "O encontro marca o início."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b78b2b04bd1c4387",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Qual é o particípio de give?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-bcf2abeb22294d4b",
+        "value": "given",
+        "variants": [],
+        "why": "Given aparece após have ou has."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-14a7ad52c9574285",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We've received twelve entries since Monday. Three arrived yesterday. Quantos trabalhos recebemos no período inteiro?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1c60cfd05ad74f61",
+        "value": "Doze.",
+        "variants": [
+          "12"
+        ],
+        "why": "Yesterday representa apenas parte do total."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-938892f5126c464d",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Relate uma experiência e acrescente um detalhe de quando aconteceu.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-9677d4c2653443c5",
+        "value": "I've led a volunteer team. We restored a library last year.",
+        "variants": [],
+        "why": "Use Present Perfect e depois Simple Past."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3b081d262bd54e69",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com yet — Ainda não escolhemos o vencedor.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-53b3beab21314ca6",
+        "value": "We haven't chosen the winner yet.",
+        "variants": [
+          "We have not chosen the winner yet."
+        ],
+        "why": "Use chosen e yet para marcar a pendência."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9d25ebc9d44b4a47",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Há quantos anos a pessoa trabalha no estúdio atual?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a4051a5d4c6f4b85",
+        "value": "Dois.",
+        "variants": [
+          "2"
+        ],
+        "why": "O segundo período se refere ao estúdio atual."
+      },
+      "source": "I've worked in design for nine years, but I've been at this studio for only two."
+    },
+    {
+      "version": 1,
+      "id": "r-3a261905247945dc",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Apresente um resultado até agora e uma próxima tarefa.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-10d9aeed102d4ac5",
+        "value": "We've collected fifty books so far. We still need to sort them.",
+        "variants": [],
+        "why": "Inclua quantidade e uma tarefa ainda necessária."
+      }
+    }
+  ]
+}

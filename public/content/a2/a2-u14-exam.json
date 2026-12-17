@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a2-u14-exam",
+  "level": "A2",
+  "target": "a2-u14",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-6c555169e1674bd9",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija Could you tell me where is the station?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-add22e8ee7984117",
+        "value": "Could you tell me where the station is?",
+        "variants": [],
+        "why": "A ordem interna é sujeito e verbo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3280fab43dce4d1c",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como se diz assento no corredor?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3e3aa31c727e443c",
+        "value": "aisle seat",
+        "variants": [],
+        "why": "Aisle indica a passagem entre assentos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-eef1511e05cd4405",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The shuttle leaves at six. Meet me in the lobby at five. Qual é a hora do encontro?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c083d61b47f04561",
+        "value": "Cinco.",
+        "variants": [
+          "Às cinco.",
+          "5"
+        ],
+        "why": "O encontro antecede a partida."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6d05e5eb71944ad9",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Sugira um passeio e peça uma informação sobre o horário.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-1c61e7f23b8a4be0",
+        "value": "Let's visit the gallery. Do you know when it opens?",
+        "variants": [],
+        "why": "Use let's e uma pergunta indireta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-02ff693f1db64daf",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com mind — Você se importaria de fechar a janela?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-53012e0a9b5a43dc",
+        "value": "Would you mind closing the window?",
+        "variants": [],
+        "why": "Closing segue mind."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-46f7da04bb1642cc",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual tipo de água o passageiro escolhe?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-58dcdaaa32184c47",
+        "value": "Água sem gás.",
+        "variants": [
+          "Sem gás.",
+          "Still water."
+        ],
+        "why": "Still distingue a opção escolhida."
+      },
+      "source": "Would you like sparkling water? No, thank you. Still water, please."
+    },
+    {
+      "version": 1,
+      "id": "r-7e98063a83444894",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Solicite uma passagem e pergunte a plataforma educadamente.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b67863a69ee74672",
+        "value": "Could I have a ticket to York? Could you tell me which platform I need?",
+        "variants": [],
+        "why": "Use I para receber e you para pedir informação."
+      }
+    }
+  ]
+}

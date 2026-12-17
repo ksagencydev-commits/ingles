@@ -1,0 +1,1101 @@
+{
+  "version": 1,
+  "id": "b1-u02-results",
+  "level": "B1",
+  "unit": "b1-u02",
+  "title": "Experiências e resultados",
+  "pt": "Um mutirão comunitário",
+  "objectives": [
+    "Apresentar resultados verificáveis",
+    "Explicar efeitos no presente"
+  ],
+  "requires": [
+    "b1-u02-past-choice"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b46ef2bb8d7c4f42",
+      "title": "Para que serve",
+      "body": "The team has repaired ten chairs informa um resultado acumulado. Acrescente Now we can use the hall para explicar o efeito prático. O ouvinte entende tanto o trabalho concluído quanto sua importância atual."
+    },
+    {
+      "version": 1,
+      "id": "r-35cee0a1ead0459d",
+      "title": "Como usar",
+      "body": "Uma ação recente pode justificar uma decisão imediata. I've lost the key, so we can't open the door liga uma perda à dificuldade de entrar. Para informar uma etapa pendente, use We haven't replaced the lock yet."
+    },
+    {
+      "version": 1,
+      "id": "r-4f66c2ed07e8482a",
+      "title": "Compare e pratique",
+      "body": "Observe a diferença entre How many chairs have you repaired? e When did you repair the chairs? A primeira pergunta busca o total até agora. A segunda localiza o trabalho no passado. Faça um balanço com um número, uma consequência e algo por concluir."
+    }
+  ],
+  "table": [
+    [
+      "total",
+      "We've fixed ten chairs."
+    ],
+    [
+      "resultado",
+      "We can sit down now."
+    ],
+    [
+      "pendência",
+      "We haven't painted them yet."
+    ],
+    [
+      "pergunta",
+      "How many have you fixed?"
+    ]
+  ],
+  "summary": "Combine uma ação com o efeito que ela produz hoje.",
+  "mistakes": [
+    "Use have com sujeito plural.",
+    "Evite particípios inventados como breaked."
+  ],
+  "expressions": [
+    "as a result",
+    "so far this week",
+    "thanks to"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0989e489af2c42da",
+      "en": "We've organized a fundraiser.",
+      "pt": "Organizamos um evento beneficente."
+    },
+    {
+      "version": 1,
+      "id": "r-a79c0ec83bb64dc8",
+      "en": "They've raised funds for repairs.",
+      "pt": "Arrecadaram recursos para os reparos."
+    },
+    {
+      "version": 1,
+      "id": "r-cadbfed2b2c047e3",
+      "en": "We've found a sponsor.",
+      "pt": "Encontramos um patrocinador."
+    },
+    {
+      "version": 1,
+      "id": "r-5b20c9f92484429a",
+      "en": "We've repaired the roof.",
+      "pt": "Consertamos o telhado."
+    },
+    {
+      "version": 1,
+      "id": "r-0e9a4e23d55f436a",
+      "en": "They've replaced the lock.",
+      "pt": "Trocaram a fechadura."
+    },
+    {
+      "version": 1,
+      "id": "r-e380d2406b7744e2",
+      "en": "We've restored the old hall.",
+      "pt": "Restauramos o salão antigo."
+    },
+    {
+      "version": 1,
+      "id": "r-141b4c76b531462b",
+      "en": "We've received school supplies.",
+      "pt": "Recebemos materiais escolares."
+    },
+    {
+      "version": 1,
+      "id": "r-a056b8fbaf774d49",
+      "en": "A shortage of tools has delayed us.",
+      "pt": "A falta de ferramentas nos atrasou."
+    },
+    {
+      "version": 1,
+      "id": "r-cfde9b5574a34eb0",
+      "en": "The project has had a real impact.",
+      "pt": "O projeto teve impacto real."
+    },
+    {
+      "version": 1,
+      "id": "r-7d68c101c3064794",
+      "en": "We've made steady progress.",
+      "pt": "Progredimos de forma constante."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7306fe1c31f44819",
+      "level": "B1",
+      "en": "fundraiser",
+      "pt": "evento beneficente",
+      "definition": "Evento para arrecadar recursos.",
+      "pronunciation": "fând-rêi-zer",
+      "ipa": "/ˈfʌndreɪzər/",
+      "pos": "substantivo",
+      "category": "Experiências e resultados",
+      "example": "r-0989e489af2c42da",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fundraiser"
+      ],
+      "collocation": "organize a fundraiser",
+      "usage": "Evento para arrecadar recursos.",
+      "error": "Aqui designa um evento.",
+      "tts": "fundraiser"
+    },
+    {
+      "version": 1,
+      "id": "r-d42694db050444fe",
+      "level": "B1",
+      "en": "raise funds",
+      "pt": "arrecadar recursos",
+      "definition": "Obter dinheiro para um projeto.",
+      "pronunciation": "rêiz fândz",
+      "ipa": "/reɪz fʌndz/",
+      "pos": "expressão",
+      "category": "Experiências e resultados",
+      "example": "r-a79c0ec83bb64dc8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "raise funds"
+      ],
+      "collocation": "raise funds for repairs",
+      "usage": "Obter dinheiro para um projeto.",
+      "error": "Use raise e não rise.",
+      "tts": "raise funds"
+    },
+    {
+      "version": 1,
+      "id": "r-462fd5a21c594674",
+      "level": "B1",
+      "en": "sponsor",
+      "pt": "patrocinador",
+      "definition": "Quem financia uma iniciativa.",
+      "pronunciation": "spón-ser",
+      "ipa": "/ˈspɑnsər/",
+      "pos": "substantivo",
+      "category": "Experiências e resultados",
+      "example": "r-cadbfed2b2c047e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sponsor"
+      ],
+      "collocation": "find a sponsor",
+      "usage": "Quem financia uma iniciativa.",
+      "error": "Não confunda com spectator.",
+      "tts": "sponsor"
+    },
+    {
+      "version": 1,
+      "id": "r-46714cbe7d40495a",
+      "level": "B1",
+      "en": "repair",
+      "pt": "consertar",
+      "definition": "Restaurar o funcionamento de algo.",
+      "pronunciation": "ri-pér",
+      "ipa": "/rɪˈpɛr/",
+      "pos": "verbo",
+      "category": "Experiências e resultados",
+      "example": "r-5b20c9f92484429a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "repair"
+      ],
+      "collocation": "repair a roof",
+      "usage": "Restaurar o funcionamento de algo.",
+      "error": "Repair pede objeto direto.",
+      "tts": "repair"
+    },
+    {
+      "version": 1,
+      "id": "r-7f26afc831ea47a8",
+      "level": "B1",
+      "en": "replace",
+      "pt": "substituir",
+      "definition": "Pôr algo novo no lugar de outro.",
+      "pronunciation": "ri-plêis",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "verbo",
+      "category": "Experiências e resultados",
+      "example": "r-0e9a4e23d55f436a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "replace"
+      ],
+      "collocation": "replace a lock",
+      "usage": "Pôr algo novo no lugar de outro.",
+      "error": "Use with para indicar o novo item.",
+      "tts": "replace"
+    },
+    {
+      "version": 1,
+      "id": "r-cff0020c11544fec",
+      "level": "B1",
+      "en": "restore",
+      "pt": "restaurar",
+      "definition": "Recuperar a condição anterior.",
+      "pronunciation": "ri-stór",
+      "ipa": "/rɪˈstɔr/",
+      "pos": "verbo",
+      "category": "Experiências e resultados",
+      "example": "r-e380d2406b7744e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "restore"
+      ],
+      "collocation": "restore a building",
+      "usage": "Recuperar a condição anterior.",
+      "error": "Não confunda com store.",
+      "tts": "restore"
+    },
+    {
+      "version": 1,
+      "id": "r-f5d34cc24cf94c3b",
+      "level": "B1",
+      "en": "supplies",
+      "pt": "materiais",
+      "definition": "Itens necessários para uma atividade.",
+      "pronunciation": "sa-pláiz",
+      "ipa": "/səˈplaɪz/",
+      "pos": "substantivo",
+      "category": "Experiências e resultados",
+      "example": "r-141b4c76b531462b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "supplies"
+      ],
+      "collocation": "school supplies",
+      "usage": "Itens necessários para uma atividade.",
+      "error": "Plural de supply termina em ies.",
+      "tts": "supplies"
+    },
+    {
+      "version": 1,
+      "id": "r-c1504c81bd144c80",
+      "level": "B1",
+      "en": "shortage",
+      "pt": "escassez",
+      "definition": "Falta de quantidade suficiente.",
+      "pronunciation": "chór-tidj",
+      "ipa": "/ˈʃɔrtɪdʒ/",
+      "pos": "substantivo",
+      "category": "Experiências e resultados",
+      "example": "r-a056b8fbaf774d49",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortage"
+      ],
+      "collocation": "shortage of tools",
+      "usage": "Falta de quantidade suficiente.",
+      "error": "Use of antes do item em falta.",
+      "tts": "shortage"
+    },
+    {
+      "version": 1,
+      "id": "r-3c5d0db78dfd4d80",
+      "level": "B1",
+      "en": "impact",
+      "pt": "impacto",
+      "definition": "Efeito de uma ação em algo.",
+      "pronunciation": "ím-pékt",
+      "ipa": "/ˈɪmpækt/",
+      "pos": "substantivo",
+      "category": "Experiências e resultados",
+      "example": "r-cfde9b5574a34eb0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "impact"
+      ],
+      "collocation": "have an impact on",
+      "usage": "Efeito de uma ação em algo.",
+      "error": "Use on antes do alvo.",
+      "tts": "impact"
+    },
+    {
+      "version": 1,
+      "id": "r-f5e2913fe14d48e8",
+      "level": "B1",
+      "en": "make progress",
+      "pt": "progredir",
+      "definition": "Avançar aos poucos.",
+      "pronunciation": "mêik pró-gres",
+      "ipa": "/meɪk ˈprɑɡrɛs/",
+      "pos": "expressão",
+      "category": "Experiências e resultados",
+      "example": "r-7d68c101c3064794",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make progress"
+      ],
+      "collocation": "make steady progress",
+      "usage": "Avançar aos poucos.",
+      "error": "Progress é incontável.",
+      "tts": "make progress"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-fa106b572d9741d6",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-7306fe1c31f44819",
+      "example": "r-0989e489af2c42da",
+      "front": "fundraiser",
+      "back": "evento beneficente",
+      "category": "Experiências e resultados",
+      "why": "Evento para arrecadar recursos."
+    },
+    {
+      "version": 1,
+      "id": "r-8faa821568d34804",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-d42694db050444fe",
+      "example": "r-a79c0ec83bb64dc8",
+      "front": "raise funds",
+      "back": "arrecadar recursos",
+      "category": "Experiências e resultados",
+      "why": "Obter dinheiro para um projeto."
+    },
+    {
+      "version": 1,
+      "id": "r-904116dfc54741b4",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-462fd5a21c594674",
+      "example": "r-cadbfed2b2c047e3",
+      "front": "sponsor",
+      "back": "patrocinador",
+      "category": "Experiências e resultados",
+      "why": "Quem financia uma iniciativa."
+    },
+    {
+      "version": 1,
+      "id": "r-1c6462ef5ee64af7",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-46714cbe7d40495a",
+      "example": "r-5b20c9f92484429a",
+      "front": "repair",
+      "back": "consertar",
+      "category": "Experiências e resultados",
+      "why": "Restaurar o funcionamento de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-a27715f429d448f8",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-7f26afc831ea47a8",
+      "example": "r-0e9a4e23d55f436a",
+      "front": "replace",
+      "back": "substituir",
+      "category": "Experiências e resultados",
+      "why": "Pôr algo novo no lugar de outro."
+    },
+    {
+      "version": 1,
+      "id": "r-b34d7646edf442c8",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-cff0020c11544fec",
+      "example": "r-e380d2406b7744e2",
+      "front": "restore",
+      "back": "restaurar",
+      "category": "Experiências e resultados",
+      "why": "Recuperar a condição anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-5a1f675ca14f4b66",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-f5d34cc24cf94c3b",
+      "example": "r-141b4c76b531462b",
+      "front": "supplies",
+      "back": "materiais",
+      "category": "Experiências e resultados",
+      "why": "Itens necessários para uma atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-ab23e0a2f0af45c1",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-c1504c81bd144c80",
+      "example": "r-a056b8fbaf774d49",
+      "front": "shortage",
+      "back": "escassez",
+      "category": "Experiências e resultados",
+      "why": "Falta de quantidade suficiente."
+    },
+    {
+      "version": 1,
+      "id": "r-778d7a17f8454e33",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-3c5d0db78dfd4d80",
+      "example": "r-cfde9b5574a34eb0",
+      "front": "impact",
+      "back": "impacto",
+      "category": "Experiências e resultados",
+      "why": "Efeito de uma ação em algo."
+    },
+    {
+      "version": 1,
+      "id": "r-9b6e45d7c1d0497b",
+      "level": "B1",
+      "lesson": "b1-u02-results",
+      "word": "r-f5e2913fe14d48e8",
+      "example": "r-7d68c101c3064794",
+      "front": "make progress",
+      "back": "progredir",
+      "category": "Experiências e resultados",
+      "why": "Avançar aos poucos."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-78cf2fd75ea24b0d",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escolha",
+      "prompt": "The workers have ___ the broken windows.",
+      "difficulty": 2,
+      "options": [
+        "replace",
+        "replaced",
+        "replacing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c4502675992746a3",
+        "value": "replaced",
+        "variants": [],
+        "why": "O auxiliar pede particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d89054b1668746f7",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escolha",
+      "prompt": "Which question asks for a total so far?",
+      "difficulty": 2,
+      "options": [
+        "When did you start?",
+        "Where are they?",
+        "How many have you fixed?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0031673d392143ba",
+        "value": "How many have you fixed?",
+        "variants": [],
+        "why": "How many pede quantidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3f5a612b1624947",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escolha",
+      "prompt": "We've ___ steady progress this week.",
+      "difficulty": 2,
+      "options": [
+        "made",
+        "done",
+        "taken"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7cb556c206c24a9c",
+        "value": "made",
+        "variants": [],
+        "why": "A combinação é make progress."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5dbc14d1526f4021",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escolha",
+      "prompt": "I've lost my key, so I ___ open the door. Indique impedimento.",
+      "difficulty": 2,
+      "options": [
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-320909e32a504610",
+        "value": "can't",
+        "variants": [],
+        "why": "A falta da chave bloqueia a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-975ce3313ef74d73",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escolha",
+      "prompt": "Qual forma indica tarefa pendente?",
+      "difficulty": 2,
+      "options": [
+        "We've just finished.",
+        "We've already finished.",
+        "We haven't finished yet."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4a02abee49eb40c4",
+        "value": "We haven't finished yet.",
+        "variants": [],
+        "why": "Yet aponta a pendência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5dd0c89c12924089",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Lacuna",
+      "prompt": "The project has ___ (have) a positive impact.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86f3f2e2f9e944c9",
+        "value": "had",
+        "variants": [],
+        "why": "O segundo have é verbo principal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-adfee7a380f146d8",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Lacuna",
+      "prompt": "Our sponsors have ___ (give) us paint.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-87aa955eb01b4594",
+        "value": "given",
+        "variants": [],
+        "why": "Use given após have."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e9835c16b0a48fc",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Lacuna",
+      "prompt": "How many desks have you ___ (repair)?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e5a5569bc8a4b7f",
+        "value": "repaired",
+        "variants": [],
+        "why": "Use a forma regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be1624bdfd7d45d2",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Lacuna",
+      "prompt": "A shortage of chairs ___ (has ou have) caused a delay.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c59aa88867b04cc9",
+        "value": "has",
+        "variants": [],
+        "why": "O núcleo é shortage."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0a5968d5c95e4be9",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escrita",
+      "prompt": "Corrija We have did a lot mantendo have.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d984b82668874b8c",
+        "value": "We have done a lot.",
+        "variants": [
+          "We've done a lot."
+        ],
+        "why": "Done é o particípio de do."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-55aaf2cb91564101",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escrita",
+      "prompt": "Pergunte pelo número em We've restored six rooms usando How many rooms have you.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-631f3b6020684f19",
+        "value": "How many rooms have you restored?",
+        "variants": [],
+        "why": "Coloque rooms após how many."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6c80190a71f4bf5",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Escrita",
+      "prompt": "Una com so — We've fixed the roof. The hall is dry now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3604f3b398b14eee",
+        "value": "We've fixed the roof, so the hall is dry now.",
+        "variants": [
+          "We have fixed the roof, so the hall is dry now."
+        ],
+        "why": "So apresenta a consequência."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-05bc278f2ef94741",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Tradução",
+      "prompt": "Traduza — We've found a sponsor.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3ba07f7788bb45b5",
+        "value": "Encontramos um patrocinador.",
+        "variants": [
+          "Nós encontramos um patrocinador.",
+          "Conseguimos um patrocinador."
+        ],
+        "why": "Found é o particípio de find."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8934b4b18a64555",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Tradução",
+      "prompt": "Traduza com Present Perfect — Eles fizeram progresso. Use make.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aea28c9cc3404dd3",
+        "value": "They've made progress.",
+        "variants": [
+          "They have made progress."
+        ],
+        "why": "Progress dispensa artigo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8ef002d13d444bd",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-results",
+      "kind": "Tradução",
+      "prompt": "Traduza — Have you replaced the lock yet?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9fd857130737466f",
+        "value": "Você já trocou a fechadura?",
+        "variants": [
+          "Já trocaram a fechadura?",
+          "Você já substituiu a fechadura?",
+          "Já trocou a fechadura?"
+        ],
+        "why": "A pergunta verifica uma etapa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-51e91d87321e4ee0",
+    "en": "We've raised enough money to repair the roof. As a result, the children can use the hall again, even on rainy days.",
+    "pt": "Arrecadamos dinheiro suficiente para consertar o telhado. Como resultado, as crianças podem usar o salão de novo, mesmo em dias de chuva."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-63972b922fe1493b",
+    "level": "B1",
+    "title": "A reading space",
+    "en": "Our neighbors have donated eighty books. We've sorted fifty of them and put them on shelves. The rest are still in boxes because we haven't found a second bookcase yet.",
+    "pt": "Nossos vizinhos doaram oitenta livros. Organizamos cinquenta e os colocamos nas prateleiras. Os demais continuam em caixas porque ainda não encontramos uma segunda estante.",
+    "question": "Quantos livros continuam em caixas?",
+    "answer": {
+      "version": 1,
+      "id": "r-378ba0feeb954bdd",
+      "value": "Trinta.",
+      "variants": [
+        "30"
+      ],
+      "why": "Retire cinquenta dos oitenta doados."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Retire cinquenta dos oitenta doados.",
+    "minutes": 1,
+    "vocabulary": [
+      "fundraiser",
+      "raise funds",
+      "sponsor",
+      "repair",
+      "replace",
+      "restore",
+      "supplies",
+      "shortage",
+      "impact",
+      "make progress"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d87adf98eaad4699",
+    "level": "B1",
+    "en": "We've painted all four rooms, but only two have lights. We need more lamps before we can open in the evening.",
+    "pt": "Pintamos as quatro salas, mas apenas duas têm luz. Precisamos de mais lâmpadas para abrir à noite.",
+    "question": "O que ainda precisamos conseguir?",
+    "answer": {
+      "version": 1,
+      "id": "r-ee2f160db61846a9",
+      "value": "Lâmpadas.",
+      "variants": [
+        "Mais lâmpadas."
+      ],
+      "why": "Need indica o material em falta."
+    },
+    "seconds": 14,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-476d12c4a3dc4d73",
+    "level": "B1",
+    "prompt": "Apresente um resultado e o efeito na comunidade.",
+    "en": "We've repaired the benches, so people can sit outside again.",
+    "pt": "Consertamos os bancos, então as pessoas podem sentar lá fora novamente.",
+    "criteria": [
+      "Use particípio",
+      "Mostre o efeito atual com so"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "fundraiser",
+      "raise funds",
+      "sponsor",
+      "repair",
+      "replace",
+      "restore",
+      "supplies",
+      "shortage",
+      "impact",
+      "make progress"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-a60a898d046044a3",
+    "level": "B1",
+    "context": "No mutirão",
+    "objective": "Apresentar resultados verificáveis;Explicar efeitos no presente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-062deed855934806",
+        "en": "How many doors have you painted?",
+        "pt": "Quantas portas vocês pintaram?",
+        "speaker": "A",
+        "next": [
+          "r-fa8b961dcfc04c2f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fa8b961dcfc04c2f",
+        "en": "We've painted five so far.",
+        "pt": "Pintamos cinco até agora.",
+        "speaker": "B",
+        "next": [
+          "r-599357c944be47c6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-599357c944be47c6",
+        "en": "Can we open the hall now?",
+        "pt": "Já podemos abrir o salão?",
+        "speaker": "A",
+        "next": [
+          "r-e1a82bd11ec34305"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e1a82bd11ec34305",
+        "en": "Not yet. The paint is still wet.",
+        "pt": "Ainda não. A tinta continua molhada.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u02-results-exam",
+    "level": "B1",
+    "target": "b1-u02-results",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2cd9ad7bd8be4dae",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — We've ___ (find) a new sponsor.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f08e9a0f07c243be",
+          "value": "found",
+          "variants": [],
+          "why": "Found é o particípio irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-19ebc1aea2364b8d",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga arrecadar recursos usando funds.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0f3055474ba4e73",
+          "value": "raise funds",
+          "variants": [],
+          "why": "Raise indica obtenção de recursos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9c018c6018e34d1d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We've repaired four of six desks. Quantas mesas faltam consertar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-93ed4926eb38478d",
+          "value": "Duas.",
+          "variants": [
+            "2"
+          ],
+          "why": "Subtraia quatro de seis."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5c4cce7235224db6",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma conquista do grupo e uma pendência.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7d6e42e55cc140dc",
+          "value": "We've painted the hall, but we haven't washed the floor yet.",
+          "variants": [],
+          "why": "Mostre conclusão e pendência em contraste."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fb5ab4710a0d469e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The project has made a difference.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1ca46a4194ad4a14",
+          "value": "O projeto fez diferença.",
+          "variants": [
+            "O projeto fez a diferença."
+          ],
+          "why": "A expressão indica efeito relevante."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0b9204432e3049d4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que a equipe substituiu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4bdf506be4749d2",
+          "value": "As janelas.",
+          "variants": [
+            "Janelas."
+          ],
+          "why": "Replaced acompanha windows."
+        },
+        "source": "We've repaired the roof and replaced the windows."
+      },
+      {
+        "version": 1,
+        "id": "r-a6839488e51141da",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique por que a sala já pode abrir.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-60d3b0491e9743ad",
+          "value": "We've finished the repairs, so we can open the room now.",
+          "variants": [],
+          "why": "Relacione o resultado à possibilidade atual."
+        }
+      }
+    ]
+  }
+}

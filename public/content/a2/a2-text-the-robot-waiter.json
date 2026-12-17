@@ -1,0 +1,108 @@
+{
+  "id": "a2-text-the-robot-waiter",
+  "version": 1,
+  "level": "A2",
+  "name": "The Robot Waiter",
+  "theme": "Robótica",
+  "size": "Curto",
+  "counts": [
+    46,
+    44
+  ],
+  "title": "The Robot Waiter",
+  "genre": "Avaliação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 46,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-robot-waiter-85be36b4",
+        "version": 1,
+        "en": "A robot brought our lunch to the table at the new café. It was faster than a person, but it couldn't see my bag.",
+        "pt": "Um robô trouxe nosso almoço até a mesa no café novo. Era mais rápido que uma pessoa, mas não conseguia ver minha bolsa.",
+        "alternatives": [
+          "Um robô trouxe nosso almoço até a mesa no café novo. Era mais rápido que uma pessoa, mas não conseguia ver a minha bolsa."
+        ],
+        "english": [
+          "A robot brought our lunch to the table at the new café. It was faster than a person, but it could not see my bag."
+        ],
+        "synonyms": [
+          [
+            "faster",
+            "mais rápido"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Than introduz o segundo elemento da comparação."
+      },
+      {
+        "id": "a2-text-the-robot-waiter-b74cefd2",
+        "version": 1,
+        "en": "It hit the bag and dropped a bowl of soup.",
+        "pt": "Bateu na bolsa e derrubou uma tigela de sopa.",
+        "alternatives": [
+          "Esbarrou na bolsa e derrubou uma tigela de sopa."
+        ],
+        "english": [
+          "It bumped into the bag and dropped a bowl of soup."
+        ],
+        "synonyms": [
+          [
+            "dropped",
+            "derrubou"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Dropped descreve uma queda causada pelo robô."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-robot-waiter-0d6f108d",
+        "version": 1,
+        "en": "The manager cleaned the floor and gave us another bowl for free.",
+        "pt": "O gerente limpou o chão e nos deu outra tigela de graça.",
+        "alternatives": [
+          "O gerente limpou o chão e nos deu outra tigela sem cobrar."
+        ],
+        "english": [
+          "The manager cleaned the floor and gave us another bowl at no extra cost."
+        ],
+        "synonyms": [
+          [
+            "floor",
+            "chão"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "For free informa que não houve cobrança pela reposição."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "faster · mais rápido",
+    "dropped · derrubou",
+    "floor · chão"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-robot-waiter-question",
+      "version": 1,
+      "prompt": "Quem limpou o chão?",
+      "value": "O gerente.",
+      "variants": [],
+      "why": "O robô trouxe a comida, mas o gerente precisou cuidar do chão."
+    }
+  ]
+}

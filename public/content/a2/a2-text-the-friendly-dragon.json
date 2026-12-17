@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-friendly-dragon",
+  "version": 1,
+  "level": "A2",
+  "name": "The Friendly Dragon",
+  "theme": "Fantasia",
+  "size": "Curto",
+  "counts": [
+    53,
+    51
+  ],
+  "title": "The Friendly Dragon",
+  "genre": "Fábula",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 53,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-friendly-dragon-a87c32b5",
+        "version": 1,
+        "en": "People in the village were afraid of the dragon because it had very large teeth.",
+        "pt": "As pessoas da vila tinham medo do dragão porque ele tinha dentes muito grandes.",
+        "alternatives": [
+          "As pessoas da vila tinham medo do dragão porque ele tinha dentes enormes."
+        ],
+        "english": [
+          "People in the village were afraid of the dragon because it had huge teeth."
+        ],
+        "synonyms": [
+          [
+            "teeth",
+            "dentes"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Teeth é o plural irregular de tooth."
+      },
+      {
+        "id": "a2-text-the-friendly-dragon-d5b649fa",
+        "version": 1,
+        "en": "One cold morning, it came to the bakery with a bag of flour. It wanted to learn how to make bread.",
+        "pt": "Em uma manhã fria, ele veio à padaria com um saco de farinha. Queria aprender a fazer pão.",
+        "alternatives": [
+          "Numa manhã fria, ele veio à padaria com um saco de farinha. Queria aprender a fazer pão."
+        ],
+        "english": [
+          "One cold morning, it came to the bakery with a sack of flour. It wanted to learn how to make bread."
+        ],
+        "synonyms": [
+          [
+            "flour",
+            "farinha"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "How to make equivale a como fazer."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-friendly-dragon-73ddf017",
+        "version": 1,
+        "en": "Now the dragon heats the village oven and the baker teaches it a new recipe every week.",
+        "pt": "Agora o dragão aquece o forno da vila e a padeira ensina a ele uma receita nova toda semana.",
+        "alternatives": [
+          "Agora o dragão aquece o forno da vila e a padeira ensina a ele uma receita nova todas as semanas."
+        ],
+        "english": [
+          "Now the dragon heats the village oven and the baker teaches it a new recipe each week."
+        ],
+        "synonyms": [
+          [
+            "oven",
+            "forno"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Heats e teaches mostram duas rotinas atuais."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "teeth · dentes",
+    "flour · farinha",
+    "oven · forno"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-friendly-dragon-question",
+      "version": 1,
+      "prompt": "O que o dragão queria aprender?",
+      "value": "A fazer pão.",
+      "variants": [],
+      "why": "O dragão queria usar o fogo no forno da vila."
+    }
+  ]
+}

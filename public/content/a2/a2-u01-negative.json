@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u01-negative",
+  "level": "A2",
+  "unit": "a2-u01",
+  "title": "Simple Past negativo",
+  "pt": "O que ficou por fazer",
+  "objectives": [
+    "Negar ações passadas",
+    "Distinguir didn't e wasn't"
+  ],
+  "requires": [
+    "a2-u01-irregular"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7118a0cdd2834c7c",
+      "title": "Para que serve",
+      "body": "Um plano não garante que algo aconteceu. Se planejou cozinhar mas acabou pedindo comida, diga I didn't cook. O auxiliar did situa a ação no passado e not faz a negação. Na fala, os dois costumam se juntar em didn't."
+    },
+    {
+      "version": 1,
+      "id": "r-e23662e7645148cb",
+      "title": "Como usar",
+      "body": "Use sujeito, didn't e a forma básica do verbo. Em He didn't call, não há ed em call. Em We didn't go, went volta a ser go. A mesma estrutura serve para todas as pessoas. Para dar ênfase ou escrever por extenso, use did not."
+    },
+    {
+      "version": 1,
+      "id": "r-6e6515bb7efc48d8",
+      "title": "Compare e pratique",
+      "body": "Com be, escolha wasn't para I, he, she ou it e weren't para we, you ou they. Compare The shop wasn't open com The shop didn't open. A primeira frase descreve o estado da loja e a segunda fala da ação de abrir. Pense em um plano de ontem e explique o que impediu sua realização."
+    }
+  ],
+  "table": [
+    [
+      "called",
+      "didn't call"
+    ],
+    [
+      "went",
+      "didn't go"
+    ],
+    [
+      "was",
+      "wasn't"
+    ],
+    [
+      "were",
+      "weren't"
+    ]
+  ],
+  "summary": "Depois de didn't use o verbo na forma básica.",
+  "mistakes": [
+    "Evite didn't went.",
+    "Com they use weren't para negar were."
+  ],
+  "expressions": [
+    "did not",
+    "after all",
+    "as planned"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-00a7fc991a104d85",
+      "en": "I didn't attend the meeting.",
+      "pt": "Não compareci à reunião."
+    },
+    {
+      "version": 1,
+      "id": "r-4388f0c62c8d4505",
+      "en": "He didn't reply to my message.",
+      "pt": "Ele não respondeu à minha mensagem."
+    },
+    {
+      "version": 1,
+      "id": "r-ae8421e6583e43f5",
+      "en": "We didn't notice the change.",
+      "pt": "Não percebemos a mudança."
+    },
+    {
+      "version": 1,
+      "id": "r-db1f79b2e8524248",
+      "en": "I didn't manage to finish.",
+      "pt": "Não consegui terminar."
+    },
+    {
+      "version": 1,
+      "id": "r-04aabcc956414560",
+      "en": "They didn't cancel the booking.",
+      "pt": "Eles não cancelaram a reserva."
+    },
+    {
+      "version": 1,
+      "id": "r-f672429bf1c5451f",
+      "en": "The form wasn't available online.",
+      "pt": "O formulário não estava disponível na internet."
+    },
+    {
+      "version": 1,
+      "id": "r-9689654c35754d17",
+      "en": "We weren't ready to leave.",
+      "pt": "Não estávamos prontos para sair."
+    },
+    {
+      "version": 1,
+      "id": "r-0c719b48c4aa45a4",
+      "en": "I didn't have enough time.",
+      "pt": "Não tive tempo suficiente."
+    },
+    {
+      "version": 1,
+      "id": "r-5a55f6b9c04c46a8",
+      "en": "She didn't come either.",
+      "pt": "Ela também não veio."
+    },
+    {
+      "version": 1,
+      "id": "r-0d25f3249cd34934",
+      "en": "I didn't do it on purpose.",
+      "pt": "Não fiz isso de propósito."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-a1eff1ed59034cb1",
+      "level": "A2",
+      "en": "attend",
+      "pt": "comparecer a",
+      "definition": "Estar presente em um evento.",
+      "pronunciation": "a-ténd",
+      "ipa": "/əˈtɛnd/",
+      "pos": "verbo",
+      "category": "Simple Past negativo",
+      "example": "r-00a7fc991a104d85",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attend"
+      ],
+      "collocation": "attend a meeting",
+      "usage": "Estar presente em um evento.",
+      "error": "Não acrescente to antes de meeting.",
+      "tts": "attend"
+    },
+    {
+      "version": 1,
+      "id": "r-f4d10ef336de41a5",
+      "level": "A2",
+      "en": "reply",
+      "pt": "responder",
+      "definition": "Dar uma resposta por escrito ou em voz alta.",
+      "pronunciation": "ri-plái",
+      "ipa": "/rɪˈplaɪ/",
+      "pos": "verbo",
+      "category": "Simple Past negativo",
+      "example": "r-4388f0c62c8d4505",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reply"
+      ],
+      "collocation": "reply to a message",
+      "usage": "Dar uma resposta por escrito ou em voz alta.",
+      "error": "Mantenha to antes da mensagem.",
+      "tts": "reply"
+    },
+    {
+      "version": 1,
+      "id": "r-155aabe571744b75",
+      "level": "A2",
+      "en": "notice",
+      "pt": "perceber",
+      "definition": "Tomar consciência de algo.",
+      "pronunciation": "nôu-tis",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "verbo",
+      "category": "Simple Past negativo",
+      "example": "r-ae8421e6583e43f5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notice"
+      ],
+      "collocation": "notice a change",
+      "usage": "Tomar consciência de algo.",
+      "error": "Não use know para o ato de perceber.",
+      "tts": "notice"
+    },
+    {
+      "version": 1,
+      "id": "r-688669061b9f4160",
+      "level": "A2",
+      "en": "manage",
+      "pt": "conseguir",
+      "definition": "Conseguir algo apesar de dificuldades.",
+      "pronunciation": "mé-nidj",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "verbo",
+      "category": "Simple Past negativo",
+      "example": "r-db1f79b2e8524248",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "manage"
+      ],
+      "collocation": "manage to finish",
+      "usage": "Conseguir algo apesar de dificuldades.",
+      "error": "Use to antes do outro verbo.",
+      "tts": "manage"
+    },
+    {
+      "version": 1,
+      "id": "r-f17b9eb1910e498a",
+      "level": "A2",
+      "en": "cancel",
+      "pt": "cancelar",
+      "definition": "Desfazer uma reserva ou compromisso.",
+      "pronunciation": "kén-sal",
+      "ipa": "/ˈkænsəl/",
+      "pos": "verbo",
+      "category": "Simple Past negativo",
+      "example": "r-04aabcc956414560",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cancel"
+      ],
+      "collocation": "cancel a booking",
+      "usage": "Desfazer uma reserva ou compromisso.",
+      "error": "Depois de didn't mantenha cancel.",
+      "tts": "cancel"
+    },
+    {
+      "version": 1,
+      "id": "r-074517c7e33d4334",
+      "level": "A2",
+      "en": "available",
+      "pt": "disponível",
+      "definition": "Que pode ser acessado ou usado.",
+      "pronunciation": "a-vêi-la-bal",
+      "ipa": "/əˈveɪləbəl/",
+      "pos": "adjetivo",
+      "category": "Simple Past negativo",
+      "example": "r-f672429bf1c5451f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ],
+      "collocation": "available online",
+      "usage": "Que pode ser acessado ou usado.",
+      "error": "Use be para indicar disponibilidade.",
+      "tts": "available"
+    },
+    {
+      "version": 1,
+      "id": "r-4996572823fc4141",
+      "level": "A2",
+      "en": "ready",
+      "pt": "pronto",
+      "definition": "Preparado para agir.",
+      "pronunciation": "ré-di",
+      "ipa": "/ˈrɛdi/",
+      "pos": "adjetivo",
+      "category": "Simple Past negativo",
+      "example": "r-9689654c35754d17",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ready"
+      ],
+      "collocation": "ready to leave",
+      "usage": "Preparado para agir.",
+      "error": "Não confunda ready com read.",
+      "tts": "ready"
+    },
+    {
+      "version": 1,
+      "id": "r-c437afeca9c94a59",
+      "level": "A2",
+      "en": "enough",
+      "pt": "suficiente",
+      "definition": "Quantidade necessária para uma tarefa.",
+      "pronunciation": "i-nâf",
+      "ipa": "/ɪˈnʌf/",
+      "pos": "determinante",
+      "category": "Simple Past negativo",
+      "example": "r-0c719b48c4aa45a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enough"
+      ],
+      "collocation": "enough time",
+      "usage": "Quantidade necessária para uma tarefa.",
+      "error": "Coloque enough antes do substantivo.",
+      "tts": "enough"
+    },
+    {
+      "version": 1,
+      "id": "r-73655ffcf8064396",
+      "level": "A2",
+      "en": "either",
+      "pt": "também não",
+      "definition": "Acrescenta outra informação negativa ao final da frase.",
+      "pronunciation": "í-dher",
+      "ipa": "/ˈiːðər/",
+      "pos": "advérbio",
+      "category": "Simple Past negativo",
+      "example": "r-5a55f6b9c04c46a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "either"
+      ],
+      "collocation": "not either",
+      "usage": "Acrescenta outra informação negativa ao final da frase.",
+      "error": "Evite too nesse uso negativo.",
+      "tts": "either"
+    },
+    {
+      "version": 1,
+      "id": "r-7a27bbe6fa1e4688",
+      "level": "A2",
+      "en": "on purpose",
+      "pt": "de propósito",
+      "definition": "Fazer algo intencionalmente.",
+      "pronunciation": "on pâr-pas",
+      "ipa": "/ɑn ˈpɜrpəs/",
+      "pos": "expressão",
+      "category": "Simple Past negativo",
+      "example": "r-0d25f3249cd34934",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "on purpose"
+      ],
+      "collocation": "do it on purpose",
+      "usage": "Fazer algo intencionalmente.",
+      "error": "A expressão começa com on.",
+      "tts": "on purpose"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-cfd5925b89dd426a",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-a1eff1ed59034cb1",
+      "example": "r-00a7fc991a104d85",
+      "front": "attend",
+      "back": "comparecer a",
+      "category": "Simple Past negativo",
+      "why": "Estar presente em um evento."
+    },
+    {
+      "version": 1,
+      "id": "r-b91b65b070004bab",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-f4d10ef336de41a5",
+      "example": "r-4388f0c62c8d4505",
+      "front": "reply",
+      "back": "responder",
+      "category": "Simple Past negativo",
+      "why": "Dar uma resposta por escrito ou em voz alta."
+    },
+    {
+      "version": 1,
+      "id": "r-474a436443504677",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-155aabe571744b75",
+      "example": "r-ae8421e6583e43f5",
+      "front": "notice",
+      "back": "perceber",
+      "category": "Simple Past negativo",
+      "why": "Tomar consciência de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-0e46a33aff7c410d",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-688669061b9f4160",
+      "example": "r-db1f79b2e8524248",
+      "front": "manage",
+      "back": "conseguir",
+      "category": "Simple Past negativo",
+      "why": "Conseguir algo apesar de dificuldades."
+    },
+    {
+      "version": 1,
+      "id": "r-6a9d90db43904273",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-f17b9eb1910e498a",
+      "example": "r-04aabcc956414560",
+      "front": "cancel",
+      "back": "cancelar",
+      "category": "Simple Past negativo",
+      "why": "Desfazer uma reserva ou compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-70c6c0c5f7e94eac",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-074517c7e33d4334",
+      "example": "r-f672429bf1c5451f",
+      "front": "available",
+      "back": "disponível",
+      "category": "Simple Past negativo",
+      "why": "Que pode ser acessado ou usado."
+    },
+    {
+      "version": 1,
+      "id": "r-a2034e88e8f54106",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-4996572823fc4141",
+      "example": "r-9689654c35754d17",
+      "front": "ready",
+      "back": "pronto",
+      "category": "Simple Past negativo",
+      "why": "Preparado para agir."
+    },
+    {
+      "version": 1,
+      "id": "r-f6143b84e2b44b97",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-c437afeca9c94a59",
+      "example": "r-0c719b48c4aa45a4",
+      "front": "enough",
+      "back": "suficiente",
+      "category": "Simple Past negativo",
+      "why": "Quantidade necessária para uma tarefa."
+    },
+    {
+      "version": 1,
+      "id": "r-51b6e1a6875d435c",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-73655ffcf8064396",
+      "example": "r-5a55f6b9c04c46a8",
+      "front": "either",
+      "back": "também não",
+      "category": "Simple Past negativo",
+      "why": "Acrescenta outra informação negativa ao final da frase."
+    },
+    {
+      "version": 1,
+      "id": "r-cfa4bfbffdda4c71",
+      "level": "A2",
+      "lesson": "a2-u01-negative",
+      "word": "r-7a27bbe6fa1e4688",
+      "example": "r-0d25f3249cd34934",
+      "front": "on purpose",
+      "back": "de propósito",
+      "category": "Simple Past negativo",
+      "why": "Fazer algo intencionalmente."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-1d823d5178ac45de",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escolha",
+      "prompt": "Leo didn't ___ home.",
+      "difficulty": 1,
+      "options": [
+        "went",
+        "go",
+        "goes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-df7919df677f4254",
+        "value": "go",
+        "variants": [],
+        "why": "O auxiliar já marca o passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5343314e8e8f407e",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escolha",
+      "prompt": "The doors ___ open last night. Negue o estado.",
+      "difficulty": 1,
+      "options": [
+        "wasn't",
+        "weren't",
+        "didn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8a6c3593ad694985",
+        "value": "weren't",
+        "variants": [],
+        "why": "Doors é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-103a09bbc5344e1b",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escolha",
+      "prompt": "Qual é a forma longa de didn't?",
+      "difficulty": 1,
+      "options": [
+        "does not",
+        "do not",
+        "did not"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5eb3003631e843f9",
+        "value": "did not",
+        "variants": [],
+        "why": "A contração reúne did e not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0f40e7b809f54ca3",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escolha",
+      "prompt": "I ___ ready yesterday. Negue com be.",
+      "difficulty": 1,
+      "options": [
+        "didn't",
+        "weren't",
+        "wasn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-13178465410d4b92",
+        "value": "wasn't",
+        "variants": [],
+        "why": "I combina com was."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c87a5389ce040a7",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escolha",
+      "prompt": "Complete a segunda negativa — I didn't go. Sue didn't go ___.",
+      "difficulty": 1,
+      "options": [
+        "too",
+        "either",
+        "also"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b922949529fb498e",
+        "value": "either",
+        "variants": [],
+        "why": "Either encerra outra negativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-48ea48fac6ed4a1d",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Lacuna",
+      "prompt": "We didn't ___ (buy) the tickets.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0d8499d705984863",
+        "value": "buy",
+        "variants": [],
+        "why": "Use a base de bought."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e4d71e5ec6a42ba",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Lacuna",
+      "prompt": "She ___ (be, negativa contraída) at home yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4b3e16b273a41e5",
+        "value": "wasn't",
+        "variants": [],
+        "why": "She pede was no passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eaa95644f0684f17",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Lacuna",
+      "prompt": "They ___ (be, negativa contraída) busy last night.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0df7e659322145bd",
+        "value": "weren't",
+        "variants": [],
+        "why": "O plural pede were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ccc9d99ab1b34635",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Lacuna",
+      "prompt": "I didn't ___ (have) my phone with me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce30adbc5fc34fb9",
+        "value": "have",
+        "variants": [],
+        "why": "Evite had depois de didn't."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94f864261b844387",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escrita",
+      "prompt": "Negue no passado — Tom called.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8bde55ee24d5427e",
+        "value": "Tom didn't call.",
+        "variants": [
+          "Tom did not call."
+        ],
+        "why": "Called volta a call."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-42960c5164534a46",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escrita",
+      "prompt": "Negue — We were late.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2b9e870d217c46e6",
+        "value": "We weren't late.",
+        "variants": [
+          "We were not late."
+        ],
+        "why": "Acrescente not a were."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41529469efcf4241",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Escrita",
+      "prompt": "Corrija apenas o verbo final — I didn't saw Mia.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c438e76382994422",
+        "value": "I didn't see Mia.",
+        "variants": [],
+        "why": "Saw volta a see."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3eb779e56aae4eaf",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza — Eu não fui à escola.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d57b72b4524f41d9",
+        "value": "I didn't go to school.",
+        "variants": [
+          "I did not go to school."
+        ],
+        "why": "Go to school descreve a rotina escolar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-338aa010fa204364",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza — They weren't ready.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-25a45ccc826c4e89",
+        "value": "Eles não estavam prontos.",
+        "variants": [
+          "Elas não estavam prontas."
+        ],
+        "why": "Weren't nega um estado passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea0734ce73804b12",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-negative",
+      "kind": "Tradução",
+      "prompt": "Traduza com reply — Ela não respondeu.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-06cc3b53ee1043be",
+        "value": "She didn't reply.",
+        "variants": [
+          "She did not reply."
+        ],
+        "why": "Reply fica na base."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-27c25989da124bca",
+    "en": "I didn't finish the report because the figures weren't available.",
+    "pt": "Não terminei o relatório porque os números não estavam disponíveis."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-12166bfcd8b14272",
+    "level": "A2",
+    "title": "An empty room",
+    "en": "I arrived at the office early. My team wasn't there. I didn't check my email last night, so I missed the news about the new meeting room.",
+    "pt": "Cheguei cedo ao escritório. Minha equipe não estava lá. Não verifiquei meu e-mail ontem à noite, então não vi a notícia sobre a nova sala de reunião.",
+    "question": "O que a pessoa não verificou?",
+    "answer": {
+      "version": 1,
+      "id": "r-2f6f7a2ede694525",
+      "value": "O e-mail.",
+      "variants": [
+        "Seu e-mail.",
+        "E-mail."
+      ],
+      "why": "Didn't check explica a falta de informação."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Didn't check explica a falta de informação.",
+    "minutes": 1,
+    "vocabulary": [
+      "attend",
+      "reply",
+      "notice",
+      "manage",
+      "cancel",
+      "available",
+      "ready",
+      "enough",
+      "either",
+      "on purpose"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-3097527842d34dba",
+    "level": "A2",
+    "en": "The shop wasn't closed. I just didn't have enough money for the lamp.",
+    "pt": "A loja não estava fechada. Eu só não tinha dinheiro suficiente para a luminária.",
+    "question": "O que faltou para comprar a luminária?",
+    "answer": {
+      "version": 1,
+      "id": "r-5d3d41b4c9ee4e36",
+      "value": "Dinheiro.",
+      "variants": [
+        "Dinheiro suficiente."
+      ],
+      "why": "Enough money aponta para o orçamento."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-9d920b038a194db2",
+    "level": "A2",
+    "prompt": "Explique por que não participou de um evento.",
+    "en": "I didn't attend the party because I wasn't well.",
+    "pt": "Não fui à festa porque não estava bem.",
+    "criteria": [
+      "Negue a ação",
+      "Explique o estado com wasn't"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "attend",
+      "reply",
+      "notice",
+      "manage",
+      "cancel",
+      "available",
+      "ready",
+      "enough",
+      "either",
+      "on purpose"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-5446cd96d24042fc",
+    "level": "A2",
+    "context": "Uma ligação perdida",
+    "objective": "Negar ações passadas;Distinguir didn't e wasn't",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4101d65860774c2c",
+        "en": "I called you yesterday.",
+        "pt": "Liguei para você ontem.",
+        "speaker": "A",
+        "next": [
+          "r-e1549accf4aa474e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e1549accf4aa474e",
+        "en": "Sorry, I didn't hear the phone.",
+        "pt": "Desculpe, não ouvi o telefone.",
+        "speaker": "B",
+        "next": [
+          "r-95e287148ec146ae"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-95e287148ec146ae",
+        "en": "Were you outside?",
+        "pt": "Você estava lá fora?",
+        "speaker": "A",
+        "next": [
+          "r-4279c32a42394cb7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4279c32a42394cb7",
+        "en": "No, I was asleep.",
+        "pt": "Não, eu estava dormindo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u01-negative-exam",
+    "level": "A2",
+    "target": "a2-u01-negative",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1250ab2e81204504",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com a base de ate — She didn't ___ lunch.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d4af257c5754477c",
+          "value": "eat",
+          "variants": [],
+          "why": "Eat é a forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ee927d190e3e49af",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer de propósito em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-668eeaf0b7864ea8",
+          "value": "on purpose",
+          "variants": [],
+          "why": "Use a expressão completa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1b87b03abed54064",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The key didn't work. We waited outside. O que falhou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7ab3c2d979904fb1",
+          "value": "A chave.",
+          "variants": [
+            "Chave."
+          ],
+          "why": "Key é o sujeito da negativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d9f2c4a647544de1",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva algo que não fez ontem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d0b72ab7632c4a34",
+          "value": "I didn't watch TV yesterday.",
+          "variants": [],
+          "why": "Depois de didn't use a base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e98f613b76524547",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Ele não estava pronto.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6d92970a93c340e8",
+          "value": "He wasn't ready.",
+          "variants": [
+            "He was not ready."
+          ],
+          "why": "Ready descreve estado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-988d443f43514146",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem não chegou, em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9323a9fb67d24d53",
+          "value": "Max",
+          "variants": [],
+          "why": "Ouça a negativa após o segundo nome."
+        },
+        "source": "Rita arrived early but Max didn't come."
+      },
+      {
+        "version": 1,
+        "id": "r-3d7c75c19dd042be",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Recuse a ideia de que comprou um carro.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1fbfc94d933943f8",
+          "value": "I didn't buy a car.",
+          "variants": [],
+          "why": "Use buy após a negativa."
+        }
+      }
+    ]
+  }
+}

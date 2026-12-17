@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-last-jar",
+  "version": 1,
+  "level": "A2",
+  "name": "The Last Jar",
+  "theme": "Alimentação",
+  "size": "Curto",
+  "counts": [
+    45,
+    41
+  ],
+  "title": "The Last Jar",
+  "genre": "Bilhete",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 45,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-last-jar-49b4eff3",
+        "version": 1,
+        "en": "We made a lot of strawberry jam in June, but there's only one jar left in the cupboard.",
+        "pt": "Fizemos muita geleia de morango em junho, mas só sobrou um pote no armário.",
+        "alternatives": [
+          "Fizemos muita geleia de morango em junho, mas restou apenas um pote no armário."
+        ],
+        "english": [
+          "We made a lot of strawberry jam in June, but there is only one jar left in the cupboard."
+        ],
+        "synonyms": [
+          [
+            "jar",
+            "pote"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "Jam é incontável, mas é possível contar os potes."
+      },
+      {
+        "id": "a2-text-the-last-jar-1b4aa900",
+        "version": 1,
+        "en": "Please save it for Grandma. She hasn't tried this year's jam yet.",
+        "pt": "Por favor, guarde para a vovó. Ela ainda não provou a geleia deste ano.",
+        "alternatives": [
+          "Por favor, guarde para a vovó. Ela ainda não experimentou a geleia deste ano."
+        ],
+        "english": [
+          "Please save it for Grandma. She has not tried this year's jam yet."
+        ],
+        "synonyms": [
+          [
+            "save",
+            "guardar"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Save aqui significa reservar para outra pessoa."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-last-jar-0e3768cb",
+        "version": 1,
+        "en": "If you want something sweet for breakfast, there are a few pears in the fridge.",
+        "pt": "Se quiser algo doce no café da manhã, há algumas peras na geladeira.",
+        "alternatives": [
+          "Se você quiser algo doce no café da manhã, há algumas peras na geladeira."
+        ],
+        "english": [
+          "If you want something sweet for breakfast, there are a few pears in the refrigerator."
+        ],
+        "synonyms": [
+          [
+            "a few",
+            "algumas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "A few indica que existem algumas unidades disponíveis."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "jar · pote",
+    "save · guardar",
+    "a few · algumas"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-last-jar-question",
+      "version": 1,
+      "prompt": "Para quem é o último pote?",
+      "value": "Para a avó.",
+      "variants": [],
+      "why": "O bilhete pede que o pote seja guardado para ela."
+    }
+  ]
+}

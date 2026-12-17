@@ -1,0 +1,1084 @@
+{
+  "version": 1,
+  "id": "a2-u02-when-while",
+  "level": "A2",
+  "unit": "a2-u02",
+  "title": "When and while",
+  "pt": "When e While",
+  "objectives": [
+    "Ligar ações simultâneas",
+    "Indicar o momento de uma mudança"
+  ],
+  "requires": [
+    "a2-u02-past-contrast"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-8dd1c24c33a542f3",
+      "title": "Para que serve",
+      "body": "Num acampamento, duas pessoas dividem tarefas. While I was cooking, Leo was collecting wood mostra atividades que coincidiram no tempo. When Leo arrived, we started dinner situa o início do jantar no momento da chegada."
+    },
+    {
+      "version": 1,
+      "id": "r-6dc8aba6319b4f42",
+      "title": "Como usar",
+      "body": "Use while para destacar um intervalo durante o qual outra coisa acontece. Use when para situar algo no tempo, inclusive com uma ação curta. Quando a oração com while ou when abre a frase, termine essa parte com vírgula. Na ordem inversa, geralmente dispense a vírgula."
+    },
+    {
+      "version": 1,
+      "id": "r-d0b98669b9634028",
+      "title": "Compare e pratique",
+      "body": "I heard a noise while I was cooking destaca a duração do preparo. I was cooking when I heard a noise destaca o instante do ruído. When também pode acompanhar uma atividade em curso, como em When I was walking home, I saw a fox. Experimente contar a mesma cena começando por outra ação."
+    }
+  ],
+  "table": [
+    [
+      "while we were walking",
+      "enquanto caminhávamos"
+    ],
+    [
+      "when we arrived",
+      "quando chegamos"
+    ],
+    [
+      "while it was raining",
+      "enquanto chovia"
+    ]
+  ],
+  "summary": "While destaca o intervalo e when situa um acontecimento no tempo.",
+  "mistakes": [
+    "Não confunda while com during antes de uma oração.",
+    "Não use when e while juntos para a mesma ligação."
+  ],
+  "expressions": [
+    "while I was away",
+    "when we got back",
+    "at the same time"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-e184362936f0490d",
+      "en": "It was dark when we reached the campsite.",
+      "pt": "Já estava escuro quando chegamos ao acampamento."
+    },
+    {
+      "version": 1,
+      "id": "r-0e293dc8a9754ef4",
+      "en": "While I was cooking, Jo put up the tent.",
+      "pt": "Enquanto eu cozinhava, Jo montou a barraca."
+    },
+    {
+      "version": 1,
+      "id": "r-086169a0a3504c01",
+      "en": "We found a key while we were collecting firewood.",
+      "pt": "Achamos uma chave enquanto juntávamos lenha."
+    },
+    {
+      "version": 1,
+      "id": "r-9edf265330b94576",
+      "en": "We were following a trail when it started to snow.",
+      "pt": "Seguíamos uma trilha quando começou a nevar."
+    },
+    {
+      "version": 1,
+      "id": "r-4fe0dad73c1c480a",
+      "en": "I turned on my flashlight when I heard a noise.",
+      "pt": "Liguei a lanterna quando ouvi um barulho."
+    },
+    {
+      "version": 1,
+      "id": "r-997cf31a31ea456d",
+      "en": "A fox appeared while we were eating.",
+      "pt": "Uma raposa apareceu enquanto comíamos."
+    },
+    {
+      "version": 1,
+      "id": "r-89632df623294aad",
+      "en": "I slipped while I was crossing a stream.",
+      "pt": "Escorreguei enquanto atravessava um riacho."
+    },
+    {
+      "version": 1,
+      "id": "r-914cd94d8c6a4bb2",
+      "en": "When Sam slipped, I grabbed his hand.",
+      "pt": "Quando Sam escorregou, segurei a mão dele."
+    },
+    {
+      "version": 1,
+      "id": "r-91b2cf3d82d94783",
+      "en": "I was carrying two backpacks when we met.",
+      "pt": "Eu carregava duas mochilas quando nos encontramos."
+    },
+    {
+      "version": 1,
+      "id": "r-cd4bb926f0be41d7",
+      "en": "I noticed a bird while I was resting.",
+      "pt": "Percebi um pássaro enquanto descansava."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-979caca661cc4931",
+      "level": "A2",
+      "en": "campsite",
+      "pt": "local de acampamento",
+      "definition": "Área onde se acampa.",
+      "pronunciation": "kémp-sáit",
+      "ipa": "/ˈkæmpsaɪt/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-e184362936f0490d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "campsite"
+      ],
+      "collocation": "reach the campsite",
+      "usage": "Área onde se acampa.",
+      "error": "Escreva site, não sight.",
+      "tts": "campsite"
+    },
+    {
+      "version": 1,
+      "id": "r-9c77c9b52dae4210",
+      "level": "A2",
+      "en": "tent",
+      "pt": "barraca",
+      "definition": "Abrigo de tecido.",
+      "pronunciation": "tént",
+      "ipa": "/tɛnt/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-0e293dc8a9754ef4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tent"
+      ],
+      "collocation": "put up a tent",
+      "usage": "Abrigo de tecido.",
+      "error": "Use put up para montar.",
+      "tts": "tent"
+    },
+    {
+      "version": 1,
+      "id": "r-05455e0e99ca494a",
+      "level": "A2",
+      "en": "firewood",
+      "pt": "lenha",
+      "definition": "Madeira usada para fazer fogo.",
+      "pronunciation": "fái-er-uud",
+      "ipa": "/ˈfaɪərwʊd/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-086169a0a3504c01",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "firewood"
+      ],
+      "collocation": "collect firewood",
+      "usage": "Madeira usada para fazer fogo.",
+      "error": "Evite firewoods.",
+      "tts": "firewood"
+    },
+    {
+      "version": 1,
+      "id": "r-0cf1b4fe38a34a48",
+      "level": "A2",
+      "en": "trail",
+      "pt": "trilha",
+      "definition": "Caminho na natureza.",
+      "pronunciation": "trêil",
+      "ipa": "/treɪl/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-9edf265330b94576",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trail"
+      ],
+      "collocation": "follow a trail",
+      "usage": "Caminho na natureza.",
+      "error": "Não confunda com train.",
+      "tts": "trail"
+    },
+    {
+      "version": 1,
+      "id": "r-85b09d41930b4819",
+      "level": "A2",
+      "en": "flashlight",
+      "pt": "lanterna",
+      "definition": "Luz portátil no inglês americano.",
+      "pronunciation": "flésh-láit",
+      "ipa": "/ˈflæʃlaɪt/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-4fe0dad73c1c480a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flashlight"
+      ],
+      "collocation": "turn on a flashlight",
+      "usage": "Luz portátil no inglês americano.",
+      "error": "Escreva em uma palavra.",
+      "tts": "flashlight"
+    },
+    {
+      "version": 1,
+      "id": "r-c4afc14e62a544e4",
+      "level": "A2",
+      "en": "fox",
+      "pt": "raposa",
+      "definition": "Animal de cauda peluda.",
+      "pronunciation": "fóks",
+      "ipa": "/fɑks/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-997cf31a31ea456d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fox"
+      ],
+      "collocation": "see a fox",
+      "usage": "Animal de cauda peluda.",
+      "error": "Plural foxes.",
+      "tts": "fox"
+    },
+    {
+      "version": 1,
+      "id": "r-1e72c2260eea4eb0",
+      "level": "A2",
+      "en": "stream",
+      "pt": "riacho",
+      "definition": "Pequeno curso de água.",
+      "pronunciation": "strím",
+      "ipa": "/striːm/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-89632df623294aad",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stream"
+      ],
+      "collocation": "cross a stream",
+      "usage": "Pequeno curso de água.",
+      "error": "Aqui não significa transmissão.",
+      "tts": "stream"
+    },
+    {
+      "version": 1,
+      "id": "r-47a3b388a2f44c52",
+      "level": "A2",
+      "en": "slip",
+      "pt": "escorregar",
+      "definition": "Perder o apoio dos pés.",
+      "pronunciation": "slíp",
+      "ipa": "/slɪp/",
+      "pos": "verbo",
+      "category": "When and while",
+      "example": "r-914cd94d8c6a4bb2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slip"
+      ],
+      "collocation": "slip on a rock",
+      "usage": "Perder o apoio dos pés.",
+      "error": "Dobre o p em slipped.",
+      "tts": "slip"
+    },
+    {
+      "version": 1,
+      "id": "r-36523f9d0abe4428",
+      "level": "A2",
+      "en": "backpack",
+      "pt": "mochila",
+      "definition": "Bolsa usada nas costas.",
+      "pronunciation": "bék-pék",
+      "ipa": "/ˈbækpæk/",
+      "pos": "substantivo",
+      "category": "When and while",
+      "example": "r-91b2cf3d82d94783",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backpack"
+      ],
+      "collocation": "carry a backpack",
+      "usage": "Bolsa usada nas costas.",
+      "error": "Não separe back e pack.",
+      "tts": "backpack"
+    },
+    {
+      "version": 1,
+      "id": "r-ef97ec37f5bf498e",
+      "level": "A2",
+      "en": "notice",
+      "pt": "perceber",
+      "definition": "Dar-se conta de algo.",
+      "pronunciation": "nôu-tis",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "verbo",
+      "category": "When and while",
+      "example": "r-cd4bb926f0be41d7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notice"
+      ],
+      "collocation": "notice a change",
+      "usage": "Dar-se conta de algo.",
+      "error": "Use noticed no passado.",
+      "tts": "notice"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2e863bcd4c014e55",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-979caca661cc4931",
+      "example": "r-e184362936f0490d",
+      "front": "campsite",
+      "back": "local de acampamento",
+      "category": "When and while",
+      "why": "Área onde se acampa."
+    },
+    {
+      "version": 1,
+      "id": "r-45dcbb66ea124336",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-9c77c9b52dae4210",
+      "example": "r-0e293dc8a9754ef4",
+      "front": "tent",
+      "back": "barraca",
+      "category": "When and while",
+      "why": "Abrigo de tecido."
+    },
+    {
+      "version": 1,
+      "id": "r-acc70a7652d141f3",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-05455e0e99ca494a",
+      "example": "r-086169a0a3504c01",
+      "front": "firewood",
+      "back": "lenha",
+      "category": "When and while",
+      "why": "Madeira usada para fazer fogo."
+    },
+    {
+      "version": 1,
+      "id": "r-6a55aedc4aac4c10",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-0cf1b4fe38a34a48",
+      "example": "r-9edf265330b94576",
+      "front": "trail",
+      "back": "trilha",
+      "category": "When and while",
+      "why": "Caminho na natureza."
+    },
+    {
+      "version": 1,
+      "id": "r-fb1b1f85c4464f2b",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-85b09d41930b4819",
+      "example": "r-4fe0dad73c1c480a",
+      "front": "flashlight",
+      "back": "lanterna",
+      "category": "When and while",
+      "why": "Luz portátil no inglês americano."
+    },
+    {
+      "version": 1,
+      "id": "r-5155c6a892044d5a",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-c4afc14e62a544e4",
+      "example": "r-997cf31a31ea456d",
+      "front": "fox",
+      "back": "raposa",
+      "category": "When and while",
+      "why": "Animal de cauda peluda."
+    },
+    {
+      "version": 1,
+      "id": "r-792e6682ca224abb",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-1e72c2260eea4eb0",
+      "example": "r-89632df623294aad",
+      "front": "stream",
+      "back": "riacho",
+      "category": "When and while",
+      "why": "Pequeno curso de água."
+    },
+    {
+      "version": 1,
+      "id": "r-915d084163eb4b25",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-47a3b388a2f44c52",
+      "example": "r-914cd94d8c6a4bb2",
+      "front": "slip",
+      "back": "escorregar",
+      "category": "When and while",
+      "why": "Perder o apoio dos pés."
+    },
+    {
+      "version": 1,
+      "id": "r-e82758755b274ec1",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-36523f9d0abe4428",
+      "example": "r-91b2cf3d82d94783",
+      "front": "backpack",
+      "back": "mochila",
+      "category": "When and while",
+      "why": "Bolsa usada nas costas."
+    },
+    {
+      "version": 1,
+      "id": "r-91da994331ec46cb",
+      "level": "A2",
+      "lesson": "a2-u02-when-while",
+      "word": "r-ef97ec37f5bf498e",
+      "example": "r-cd4bb926f0be41d7",
+      "front": "notice",
+      "back": "perceber",
+      "category": "When and while",
+      "why": "Dar-se conta de algo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4485f412a82c456f",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escolha",
+      "prompt": "Qual significa enquanto?",
+      "difficulty": 1,
+      "options": [
+        "when",
+        "while",
+        "then"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a9fcea29c5a440a7",
+        "value": "while",
+        "variants": [],
+        "why": "While destaca duração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "when-while",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fbb3bc743d0042bb",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escolha",
+      "prompt": "We were eating ___ the bell rang.",
+      "difficulty": 1,
+      "options": [
+        "during",
+        "when",
+        "until then"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e35749006ae44458",
+        "value": "when",
+        "variants": [],
+        "why": "Rang marca um instante."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "when-while",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e01587bef2264993",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escolha",
+      "prompt": "___ I was packing, he was cooking. Destaque simultaneidade.",
+      "difficulty": 1,
+      "options": [
+        "During",
+        "While",
+        "Before long"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eb4e10d3968b4a46",
+        "value": "While",
+        "variants": [],
+        "why": "While liga duas atividades."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "when-while",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-50ebc017c6824dcb",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escolha",
+      "prompt": "Qual tem a vírgula após a oração inicial?",
+      "difficulty": 1,
+      "options": [
+        "When, we arrived it was dark.",
+        "When we arrived, it was dark.",
+        "When we, arrived it was dark."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-efd69bedb1e446d3",
+        "value": "When we arrived, it was dark.",
+        "variants": [],
+        "why": "A vírgula vem após arrived."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "when-while",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f8dce4e22ea46d3",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escolha",
+      "prompt": "Qual descreve tarefas simultâneas?",
+      "difficulty": 1,
+      "options": [
+        "I cooked before Jo read.",
+        "I cooked while Jo read.",
+        "I cooked after Jo read."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4ea35869f7404a91",
+        "value": "I cooked while Jo read.",
+        "variants": [],
+        "why": "While liga ações que coincidem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "when-while",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8e753dc984814294",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Lacuna",
+      "prompt": "___ (Enquanto) we were walking, Ana was singing.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01cdf18b47034b0f",
+        "value": "While",
+        "variants": [],
+        "why": "While indica sobreposição."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "when-while",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cffc0d54a1ef4370",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Lacuna",
+      "prompt": "I was resting ___ (quando) Dad arrived.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c8e59eded5c4644",
+        "value": "when",
+        "variants": [],
+        "why": "A chegada marca o instante."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "when-while",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-389ea7e3eb194c03",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Lacuna",
+      "prompt": "While I ___ packing, Tom called.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-850a6647010b437c",
+        "value": "was",
+        "variants": [],
+        "why": "I combina com was."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "when-while",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe52d1fef3ff458f",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Lacuna",
+      "prompt": "They were fishing when I ___ (arrive, passado simples).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3e3297e926974582",
+        "value": "arrived",
+        "variants": [],
+        "why": "Acrescente d a arrive."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "when-while",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b80eda6e93f4570",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escrita",
+      "prompt": "Una com when. I was walking. It started to rain.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e561572c107240c1",
+        "value": "I was walking when it started to rain.",
+        "variants": [
+          "When it started to rain, I was walking."
+        ],
+        "why": "When introduz a mudança."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "when-while",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9036a53e8af046ab",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escrita",
+      "prompt": "Comece com While. Tom was reading while I was cooking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-739b031811864145",
+        "value": "While I was cooking, Tom was reading.",
+        "variants": [],
+        "why": "Mova toda a oração com while."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "when-while",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8f379e79bb994b1f",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Escrita",
+      "prompt": "Ordene arrived / we / when / it / dark / was. Comece com When.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dfefd67bc0d7461c",
+        "value": "When we arrived, it was dark.",
+        "variants": [],
+        "why": "Separe a primeira oração com vírgula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "when-while",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-423dcf42cad54d52",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês com while. Eu li enquanto ela dormia.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aa205fb1220a4e49",
+        "value": "I read while she slept.",
+        "variants": [
+          "I read while she was sleeping."
+        ],
+        "why": "While introduz o intervalo do sono."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "when-while",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6ae886d82c7642f8",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Quando cheguei, ele estava comendo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-66b39b0c9dc84c9f",
+        "value": "When I arrived, he was eating.",
+        "variants": [
+          "When I got there, he was eating."
+        ],
+        "why": "When situa a chegada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "when-while",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8108854f076a4866",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-when-while",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês com when. Eu estava andando quando caí.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a04b7fd9e7c4f14",
+        "value": "I was walking when I fell.",
+        "variants": [],
+        "why": "Fell é passado de fall."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "when-while",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f678ac3c9d3c4156",
+    "en": "While we were looking for the trail, a fox ran past our tent.",
+    "pt": "Enquanto procurávamos a trilha, uma raposa passou correndo pela nossa barraca."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-2cd13128ba574274",
+    "level": "A2",
+    "title": "A wet afternoon",
+    "en": "While my sister was putting up the tent, I was looking for firewood. When the rain started, we ran back to the car and ate our sandwiches there.",
+    "pt": "Enquanto minha irmã montava a barraca, eu procurava lenha. Quando a chuva começou, corremos de volta para o carro e comemos nossos sanduíches lá.",
+    "question": "Onde comemos? Use três palavras em inglês.",
+    "answer": {
+      "version": 1,
+      "id": "r-719668008e0549da",
+      "value": "in the car",
+      "variants": [],
+      "why": "There retoma o carro."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "There retoma o carro.",
+    "minutes": 1,
+    "vocabulary": [
+      "campsite",
+      "tent",
+      "firewood",
+      "trail",
+      "flashlight",
+      "fox",
+      "stream",
+      "slip",
+      "backpack",
+      "notice"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-54d2e02b80a84deb",
+    "level": "A2",
+    "en": "When we reached the stream, a dog was drinking water. We took a photo while it was drinking.",
+    "pt": "Quando chegamos ao riacho, um cachorro estava bebendo água. Tiramos uma foto enquanto ele bebia.",
+    "question": "Qual animal apareceu? Responda em inglês.",
+    "answer": {
+      "version": 1,
+      "id": "r-8eced905be054a7a",
+      "value": "dog",
+      "variants": [
+        "a dog"
+      ],
+      "why": "O cachorro bebia água."
+    },
+    "seconds": 12,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-686f5a8b8fa24dbd",
+    "level": "A2",
+    "prompt": "Descreva duas tarefas simultâneas no acampamento.",
+    "en": "While I was cooking, my friends were collecting firewood.",
+    "pt": "Enquanto eu cozinhava, meus amigos juntavam lenha.",
+    "criteria": [
+      "Use while",
+      "Indique os dois sujeitos"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "campsite",
+      "tent",
+      "firewood",
+      "trail",
+      "flashlight",
+      "fox",
+      "stream",
+      "slip",
+      "backpack",
+      "notice"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-fc6818a090b647bb",
+    "level": "A2",
+    "context": "Na trilha",
+    "objective": "Ligar ações simultâneas;Indicar o momento de uma mudança",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-21696579957c4590",
+        "en": "When did you lose your map?",
+        "pt": "Quando você perdeu o mapa?",
+        "speaker": "A",
+        "next": [
+          "r-f62b1c8e0f624c92"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f62b1c8e0f624c92",
+        "en": "While I was crossing the stream.",
+        "pt": "Enquanto atravessava o riacho.",
+        "speaker": "B",
+        "next": [
+          "r-ea64d5574ae94112"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ea64d5574ae94112",
+        "en": "What did you do when you noticed?",
+        "pt": "O que fez quando percebeu?",
+        "speaker": "A",
+        "next": [
+          "r-f093da207f27424b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f093da207f27424b",
+        "en": "I went back.",
+        "pt": "Voltei.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u02-when-while-exam",
+    "level": "A2",
+    "target": "a2-u02-when-while",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-e721901d4ce74c7e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "I was resting ___ the phone rang. Use quando.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-27ea8b5f4ae04986",
+          "value": "when",
+          "variants": [],
+          "why": "When introduz o toque."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-154a326d6fec402b",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer trilha em inglês com cinco letras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-645d5ceef35f452b",
+          "value": "trail",
+          "variants": [],
+          "why": "Trail é um caminho na natureza."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3d6a84650d604df3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "While I was singing, Jo was cooking. Who was cooking?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2bf5fffef4df45e2",
+          "value": "Jo",
+          "variants": [],
+          "why": "Jo fazia a segunda atividade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-de156b757fe5431b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva duas atividades ao mesmo tempo com while.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fe3f702480624fa4",
+          "value": "I was reading while Kim was drawing.",
+          "variants": [],
+          "why": "Confira os sujeitos e a ligação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8ffb7ba54693493f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza Quando cheguei, estava chovendo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-df54467c16564fca",
+          "value": "When I arrived, it was raining.",
+          "variants": [
+            "When I got there, it was raining."
+          ],
+          "why": "Use it para o clima."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f72bbc6d409f44ad",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem dormia quando começou a chover?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a7f13f97d2a64c56",
+          "value": "Alex",
+          "variants": [],
+          "why": "Alex dormia naquele instante."
+        },
+        "source": "When it started to rain, Alex was sleeping."
+      },
+      {
+        "version": 1,
+        "id": "r-d05bffdde4a84fc6",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Conte algo que viu enquanto caminhava.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-90e13afe9879404c",
+          "value": "I saw a fox while I was walking.",
+          "variants": [],
+          "why": "Use saw e uma oração com while."
+        }
+      }
+    ]
+  }
+}

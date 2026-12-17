@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a2-u10-exam",
+  "level": "A2",
+  "target": "a2-u10",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-fd7b495a26bf45ff",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija — We enjoy to draw.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-82f711763cfc4244",
+        "value": "We enjoy drawing.",
+        "variants": [],
+        "why": "Use ing depois de enjoy."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-58dd8f46f0e24dec",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer acorde musical?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c40120a149a84f89",
+        "value": "chord",
+        "variants": [],
+        "why": "Notas tocadas em conjunto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d4df72ca379e4f53",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I went to the studio to record a song. Para que fui ao estúdio?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1a602266b6df49dd",
+        "value": "Para gravar uma música.",
+        "variants": [
+          "Gravar uma música.",
+          "Para gravar uma canção."
+        ],
+        "why": "To record expressa finalidade."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d274be3d221e4e94",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Convide alguém para um passeio e diga sua finalidade.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-22bf4abfb5634c93",
+        "value": "Would you like to go outside to see the stars?",
+        "variants": [],
+        "why": "Convide com would like e dê um objetivo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-df426e5b00a143df",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com need — Precisamos ensaiar juntos.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-cdfc092a145941a3",
+        "value": "We need to rehearse together.",
+        "variants": [],
+        "why": "Need liga com to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ef80537a2e1945dd",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual instrumento ela deseja aprender?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a2de5c4f9c644cbd",
+        "value": "Violão.",
+        "variants": [
+          "Guitarra.",
+          "O violão."
+        ],
+        "why": "Guitar vem no desejo."
+      },
+      "source": "She enjoys playing the piano but wants to learn the guitar."
+    },
+    {
+      "version": 1,
+      "id": "r-d0a0b8e267234bb1",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Fale de uma preferência e uma expectativa.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-7e54743877b44070",
+        "value": "I love dancing. I hope to perform soon.",
+        "variants": [],
+        "why": "Alterne ing e to."
+      }
+    }
+  ]
+}

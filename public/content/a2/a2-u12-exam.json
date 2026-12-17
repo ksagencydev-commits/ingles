@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a2-u12-exam",
+  "level": "A2",
+  "target": "a2-u12",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-96beed2370714934",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija a posição em Pick up them.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3f1963c26c234828",
+        "value": "Pick them up.",
+        "variants": [],
+        "why": "O pronome separa pick e up."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-63174bb708944272",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer ligar de volta com call?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0b5eb768bd8c462b",
+        "value": "call back",
+        "variants": [],
+        "why": "Back indica retorno."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f8aae416d952453a",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The train broke down, so we got on a bus. Como seguimos viagem?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2fa1f4ef65bf495c",
+        "value": "Ônibus.",
+        "variants": [
+          "De ônibus."
+        ],
+        "why": "Get on indica embarque."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-836461d910594cf9",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Relate sua manhã com wake up e get up no passado.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-6948da607afb4d74",
+        "value": "I woke up at six and got up at seven.",
+        "variants": [],
+        "why": "Use woke e got."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bad4e105c1104ef9",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Please write it down.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1e51a46009864be7",
+        "value": "Por favor, anote isso.",
+        "variants": [
+          "Anote isso, por favor.",
+          "Por favor, anote."
+        ],
+        "why": "Write down é anotar."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d8a8ef78d54a421d",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Onde descer do trem?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-48a11d5fde4d4b3c",
+        "value": "Na segunda estação.",
+        "variants": [
+          "Segunda estação."
+        ],
+        "why": "Second indica ordem."
+      },
+      "source": "Get off the train at the second station."
+    },
+    {
+      "version": 1,
+      "id": "r-a737bdb3dfb44ad9",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Peça que alguém espere e ofereça retornar a ligação.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b40631bb6ddb4735",
+        "value": "Hold on, please. I'll call you back.",
+        "variants": [],
+        "why": "Use hold on e call you back."
+      }
+    }
+  ]
+}

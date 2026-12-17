@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "id": "a2-u05-equal",
+  "level": "A2",
+  "unit": "a2-u05",
+  "title": "As...As",
+  "pt": "Produtos lado a lado",
+  "objectives": [
+    "Indicar igualdade",
+    "Expressar diferença pela negativa"
+  ],
+  "requires": [
+    "a2-u05-irregular"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-13b8afac1253430b",
+      "title": "Para que serve",
+      "body": "Na loja, duas mochilas pesam o mesmo. Diga This bag is as heavy as that one. O primeiro as abre a comparação e o segundo apresenta a referência. Em português, dizemos tão pesada quanto aquela."
+    },
+    {
+      "version": 1,
+      "id": "r-ea9c4dd82e424814",
+      "title": "Como usar",
+      "body": "Coloque o adjetivo na forma básica entre as duas ocorrências de as, mesmo se ele for longo. As comfortable as funciona como as soft as. Para evitar repetir um substantivo contável no singular, use one. Com itens no plural, use ones."
+    },
+    {
+      "version": 1,
+      "id": "r-52c61d0572394084",
+      "title": "Compare e pratique",
+      "body": "This bag isn't as heavy as mine significa que esta bolsa pesa menos que a minha. A ordem importa na negativa. Para indicar a mesma diferença começando por mine, diga Mine is heavier than this bag. Teste a inversão com dois objetos da mesa."
+    }
+  ],
+  "table": [
+    [
+      "igualdade",
+      "as light as"
+    ],
+    [
+      "inferioridade",
+      "not as light as"
+    ],
+    [
+      "singular",
+      "that one"
+    ],
+    [
+      "plural",
+      "those ones"
+    ]
+  ],
+  "summary": "Use as dos dois lados da qualidade na forma básica.",
+  "mistakes": [
+    "Evite as heavier as.",
+    "Não troque o segundo as por than."
+  ],
+  "expressions": [
+    "just as good as",
+    "not as big as",
+    "as soft as"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-99152da477464e39",
+      "en": "This strap is longer.",
+      "pt": "Esta alça é mais comprida."
+    },
+    {
+      "version": 1,
+      "id": "r-6e0922f933684bf5",
+      "en": "The zipper is broken.",
+      "pt": "O zíper está quebrado."
+    },
+    {
+      "version": 1,
+      "id": "r-09f0e829a23f4cf1",
+      "en": "The lining is soft.",
+      "pt": "O forro é macio."
+    },
+    {
+      "version": 1,
+      "id": "r-6f717cf7c7224ca7",
+      "en": "Use this pouch for coins.",
+      "pt": "Use esta bolsinha para moedas."
+    },
+    {
+      "version": 1,
+      "id": "r-3c11b8fb6ff04c0e",
+      "en": "The fabric feels thick.",
+      "pt": "O tecido parece grosso ao toque."
+    },
+    {
+      "version": 1,
+      "id": "r-f3bed429aca3483a",
+      "en": "Is this bag waterproof?",
+      "pt": "Esta bolsa é impermeável?"
+    },
+    {
+      "version": 1,
+      "id": "r-5d1f325604384d0b",
+      "en": "This material is durable.",
+      "pt": "Este material é durável."
+    },
+    {
+      "version": 1,
+      "id": "r-715040d01c9b4369",
+      "en": "This fabric is stretchy.",
+      "pt": "Este tecido é elástico."
+    },
+    {
+      "version": 1,
+      "id": "r-b29e980ca7144aee",
+      "en": "I like padded straps.",
+      "pt": "Gosto de alças acolchoadas."
+    },
+    {
+      "version": 1,
+      "id": "r-a0ab995f6ed7482b",
+      "en": "Try this lightweight backpack.",
+      "pt": "Experimente esta mochila leve."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-01bf271a2b564c6f",
+      "level": "A2",
+      "en": "strap",
+      "pt": "alça",
+      "definition": "Tira usada para prender ou carregar.",
+      "pronunciation": "strép",
+      "ipa": "/stræp/",
+      "pos": "substantivo",
+      "category": "As...As",
+      "example": "r-99152da477464e39",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strap"
+      ],
+      "collocation": "adjustable strap",
+      "usage": "Tira usada para prender ou carregar.",
+      "error": "Não confunda com strip.",
+      "tts": "strap"
+    },
+    {
+      "version": 1,
+      "id": "r-d5c7895835b94475",
+      "level": "A2",
+      "en": "zipper",
+      "pt": "zíper",
+      "definition": "Fecho de dentes encaixados.",
+      "pronunciation": "zí-per",
+      "ipa": "/ˈzɪpər/",
+      "pos": "substantivo",
+      "category": "As...As",
+      "example": "r-6e0922f933684bf5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "zipper"
+      ],
+      "collocation": "broken zipper",
+      "usage": "Fecho de dentes encaixados.",
+      "error": "Em inglês use dois p.",
+      "tts": "zipper"
+    },
+    {
+      "version": 1,
+      "id": "r-d1c3a63c79d84723",
+      "level": "A2",
+      "en": "lining",
+      "pt": "forro",
+      "definition": "Camada interna de uma peça.",
+      "pronunciation": "lái-ning",
+      "ipa": "/ˈlaɪnɪŋ/",
+      "pos": "substantivo",
+      "category": "As...As",
+      "example": "r-09f0e829a23f4cf1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lining"
+      ],
+      "collocation": "cotton lining",
+      "usage": "Camada interna de uma peça.",
+      "error": "Não confunda com linen.",
+      "tts": "lining"
+    },
+    {
+      "version": 1,
+      "id": "r-80cc0b778fb5416f",
+      "level": "A2",
+      "en": "pouch",
+      "pt": "bolsinha",
+      "definition": "Saco pequeno para objetos.",
+      "pronunciation": "páutch",
+      "ipa": "/paʊtʃ/",
+      "pos": "substantivo",
+      "category": "As...As",
+      "example": "r-6f717cf7c7224ca7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pouch"
+      ],
+      "collocation": "small pouch",
+      "usage": "Saco pequeno para objetos.",
+      "error": "O plural é pouches.",
+      "tts": "pouch"
+    },
+    {
+      "version": 1,
+      "id": "r-74c74db8cad54913",
+      "level": "A2",
+      "en": "fabric",
+      "pt": "tecido",
+      "definition": "Material têxtil.",
+      "pronunciation": "fé-brik",
+      "ipa": "/ˈfæbrɪk/",
+      "pos": "substantivo",
+      "category": "As...As",
+      "example": "r-3c11b8fb6ff04c0e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fabric"
+      ],
+      "collocation": "thick fabric",
+      "usage": "Material têxtil.",
+      "error": "Fábrica é factory.",
+      "tts": "fabric"
+    },
+    {
+      "version": 1,
+      "id": "r-81d2c061e1574f65",
+      "level": "A2",
+      "en": "waterproof",
+      "pt": "impermeável",
+      "definition": "Que impede a passagem de água.",
+      "pronunciation": "uó-ter-prúf",
+      "ipa": "/ˈwɔtərpruːf/",
+      "pos": "adjetivo",
+      "category": "As...As",
+      "example": "r-f3bed429aca3483a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "waterproof"
+      ],
+      "collocation": "waterproof bag",
+      "usage": "Que impede a passagem de água.",
+      "error": "Escreva junto.",
+      "tts": "waterproof"
+    },
+    {
+      "version": 1,
+      "id": "r-3e6d615bee6b47d3",
+      "level": "A2",
+      "en": "durable",
+      "pt": "durável",
+      "definition": "Que resiste ao uso prolongado.",
+      "pronunciation": "dú-ra-bol",
+      "ipa": "/ˈdʊrəbəl/",
+      "pos": "adjetivo",
+      "category": "As...As",
+      "example": "r-5d1f325604384d0b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "durable"
+      ],
+      "collocation": "durable material",
+      "usage": "Que resiste ao uso prolongado.",
+      "error": "Use as durable as na igualdade.",
+      "tts": "durable"
+    },
+    {
+      "version": 1,
+      "id": "r-6a5361267016443a",
+      "level": "A2",
+      "en": "stretchy",
+      "pt": "elástico",
+      "definition": "Que se estica com facilidade.",
+      "pronunciation": "stré-tchi",
+      "ipa": "/ˈstrɛtʃi/",
+      "pos": "adjetivo",
+      "category": "As...As",
+      "example": "r-715040d01c9b4369",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stretchy"
+      ],
+      "collocation": "stretchy fabric",
+      "usage": "Que se estica com facilidade.",
+      "error": "Conserve o y na igualdade.",
+      "tts": "stretchy"
+    },
+    {
+      "version": 1,
+      "id": "r-9f3dc8e7ed584003",
+      "level": "A2",
+      "en": "padded",
+      "pt": "acolchoado",
+      "definition": "Com enchimento protetor.",
+      "pronunciation": "pé-did",
+      "ipa": "/ˈpædɪd/",
+      "pos": "adjetivo",
+      "category": "As...As",
+      "example": "r-b29e980ca7144aee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "padded"
+      ],
+      "collocation": "padded straps",
+      "usage": "Com enchimento protetor.",
+      "error": "Dobre o d na escrita.",
+      "tts": "padded"
+    },
+    {
+      "version": 1,
+      "id": "r-3502dcb04942494a",
+      "level": "A2",
+      "en": "lightweight",
+      "pt": "leve",
+      "definition": "De pouco peso.",
+      "pronunciation": "láit-uêit",
+      "ipa": "/ˈlaɪtweɪt/",
+      "pos": "adjetivo",
+      "category": "As...As",
+      "example": "r-a0ab995f6ed7482b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lightweight"
+      ],
+      "collocation": "lightweight backpack",
+      "usage": "De pouco peso.",
+      "error": "Não pronuncie gh.",
+      "tts": "lightweight"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5b6dc86cb3484c18",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-01bf271a2b564c6f",
+      "example": "r-99152da477464e39",
+      "front": "strap",
+      "back": "alça",
+      "category": "As...As",
+      "why": "Tira usada para prender ou carregar."
+    },
+    {
+      "version": 1,
+      "id": "r-15a15009bdd842c5",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-d5c7895835b94475",
+      "example": "r-6e0922f933684bf5",
+      "front": "zipper",
+      "back": "zíper",
+      "category": "As...As",
+      "why": "Fecho de dentes encaixados."
+    },
+    {
+      "version": 1,
+      "id": "r-ecf8cb6efa3b4869",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-d1c3a63c79d84723",
+      "example": "r-09f0e829a23f4cf1",
+      "front": "lining",
+      "back": "forro",
+      "category": "As...As",
+      "why": "Camada interna de uma peça."
+    },
+    {
+      "version": 1,
+      "id": "r-dfdf43931444469e",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-80cc0b778fb5416f",
+      "example": "r-6f717cf7c7224ca7",
+      "front": "pouch",
+      "back": "bolsinha",
+      "category": "As...As",
+      "why": "Saco pequeno para objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-b8e4111a251a498b",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-74c74db8cad54913",
+      "example": "r-3c11b8fb6ff04c0e",
+      "front": "fabric",
+      "back": "tecido",
+      "category": "As...As",
+      "why": "Material têxtil."
+    },
+    {
+      "version": 1,
+      "id": "r-8889d9ff64a74fd6",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-81d2c061e1574f65",
+      "example": "r-f3bed429aca3483a",
+      "front": "waterproof",
+      "back": "impermeável",
+      "category": "As...As",
+      "why": "Que impede a passagem de água."
+    },
+    {
+      "version": 1,
+      "id": "r-6b049ed3d67747aa",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-3e6d615bee6b47d3",
+      "example": "r-5d1f325604384d0b",
+      "front": "durable",
+      "back": "durável",
+      "category": "As...As",
+      "why": "Que resiste ao uso prolongado."
+    },
+    {
+      "version": 1,
+      "id": "r-5bae25c73cee48b6",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-6a5361267016443a",
+      "example": "r-715040d01c9b4369",
+      "front": "stretchy",
+      "back": "elástico",
+      "category": "As...As",
+      "why": "Que se estica com facilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-7a1d626eb5904c28",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-9f3dc8e7ed584003",
+      "example": "r-b29e980ca7144aee",
+      "front": "padded",
+      "back": "acolchoado",
+      "category": "As...As",
+      "why": "Com enchimento protetor."
+    },
+    {
+      "version": 1,
+      "id": "r-38b204b391ca44ce",
+      "level": "A2",
+      "lesson": "a2-u05-equal",
+      "word": "r-3502dcb04942494a",
+      "example": "r-a0ab995f6ed7482b",
+      "front": "lightweight",
+      "back": "leve",
+      "category": "As...As",
+      "why": "De pouco peso."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-762c9a0f338c48a2",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escolha",
+      "prompt": "This strap is as ___ as mine.",
+      "difficulty": 1,
+      "options": [
+        "longer",
+        "long",
+        "longest"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3c5820d930ca4717",
+        "value": "long",
+        "variants": [],
+        "why": "Use a forma básica."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "equal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96613df4d0664f95",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escolha",
+      "prompt": "The red bag is as light ___ the blue one.",
+      "difficulty": 1,
+      "options": [
+        "than",
+        "like",
+        "as"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-98c38f444a844271",
+        "value": "as",
+        "variants": [],
+        "why": "Repita as."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "equal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6a524d3ff1ae4c97",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica igualdade de preço?",
+      "difficulty": 1,
+      "options": [
+        "It's as expensive as mine.",
+        "It's cheaper than mine.",
+        "It's less expensive."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f7bbad7fbb004fab",
+        "value": "It's as expensive as mine.",
+        "variants": [],
+        "why": "As envolve expensive."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "equal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-98db1d6dbf6f4c9d",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escolha",
+      "prompt": "A isn't as heavy as B. Qual pesa mais?",
+      "difficulty": 1,
+      "options": [
+        "A",
+        "B",
+        "Pesam igual"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1ade0485d7554428",
+        "value": "B",
+        "variants": [],
+        "why": "A é menos pesada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "equal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f3366b4896fe46e2",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escolha",
+      "prompt": "These shoes are as soft as the black ___.",
+      "difficulty": 1,
+      "options": [
+        "one",
+        "ones",
+        "it"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-46218dc97ba74411",
+        "value": "ones",
+        "variants": [],
+        "why": "Shoes está no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "equal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-389e58a9a6e44e00",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Lacuna",
+      "prompt": "My pouch is ___ soft as yours.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cf0dfa78ee904c61",
+        "value": "as",
+        "variants": [],
+        "why": "Abra a comparação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "equal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-06721a509e9a47c9",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Lacuna",
+      "prompt": "Our straps are as ___ (wide) as theirs.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1724a08b228a466e",
+        "value": "wide",
+        "variants": [],
+        "why": "Mantenha o adjetivo básico."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "equal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7476427d9fb4928",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Lacuna",
+      "prompt": "The lining is not as thick ___ before.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f14099cd2624e4b",
+        "value": "as",
+        "variants": [],
+        "why": "Before é a referência temporal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "equal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ed9ac298aa844a1",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Lacuna",
+      "prompt": "This zipper is as ___ (good) as that one.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f386e3f4b3f642bd",
+        "value": "good",
+        "variants": [],
+        "why": "Não use better na igualdade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "equal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-afb44cdb18ca4969",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escrita",
+      "prompt": "Corrija It's as bigger as mine.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-014d488f6dd64de3",
+        "value": "It's as big as mine.",
+        "variants": [
+          "It is as big as mine."
+        ],
+        "why": "Retire a marca de superioridade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "equal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-730d76590508485f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escrita",
+      "prompt": "Reescreva A is lighter than B começando por B e usando not as light.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0c259f1f3eac4578",
+        "value": "B is not as light as A.",
+        "variants": [
+          "B isn't as light as A."
+        ],
+        "why": "B é o item mais pesado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "equal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f11d6ef707954b50",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Escrita",
+      "prompt": "Substitua a última ocorrência de bag por one — My bag is as big as the red bag.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-12bff8f8516946f3",
+        "value": "My bag is as big as the red one.",
+        "variants": [],
+        "why": "One retoma bag."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "equal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b68dd7d8ecd2491f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Tradução",
+      "prompt": "Traduza com soft — É tão macio quanto algodão.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90ed575df69a46b4",
+        "value": "It's as soft as cotton.",
+        "variants": [
+          "It is as soft as cotton."
+        ],
+        "why": "Cotton indica material."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "equal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d509b9b394b46a1",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Tradução",
+      "prompt": "Traduza — This fabric isn't as thick as mine.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a7ffb104ac9f452d",
+        "value": "Este tecido não é tão grosso quanto o meu.",
+        "variants": [
+          "Esse tecido não é tão grosso quanto o meu."
+        ],
+        "why": "Mine substitui my fabric."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "equal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-873f58341d344851",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-equal",
+      "kind": "Tradução",
+      "prompt": "Traduza com durable — Esta bolsa é tão durável quanto aquela.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-03997b4ef5ef4613",
+        "value": "This bag is as durable as that one.",
+        "variants": [
+          "This bag is as durable as that bag."
+        ],
+        "why": "Durable fica entre as."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "equal",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-ad497e0a4a864a03",
+    "en": "The green backpack is as light as the gray one. Its straps are not as comfortable.",
+    "pt": "A mochila verde é tão leve quanto a cinza. As alças dela não são tão confortáveis."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-cc24a50396634812",
+    "level": "A2",
+    "title": "A present for Dad",
+    "en": "The brown wallet is as small as the black one. It has a coin pouch, but the black one doesn't. Dad often carries coins, so I buy the brown one.",
+    "pt": "A carteira marrom é tão pequena quanto a preta. Ela tem uma bolsinha para moedas, mas a preta não tem. Meu pai costuma levar moedas, então compro a marrom.",
+    "question": "Qual cor foi escolhida?",
+    "answer": {
+      "version": 1,
+      "id": "r-6724edac3e404db4",
+      "value": "Marrom.",
+      "variants": [
+        "A marrom."
+      ],
+      "why": "O compartimento para moedas decide a compra."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O compartimento para moedas decide a compra.",
+    "minutes": 1,
+    "vocabulary": [
+      "strap",
+      "zipper",
+      "lining",
+      "pouch",
+      "fabric",
+      "waterproof",
+      "durable",
+      "stretchy",
+      "padded",
+      "lightweight"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d868234774c04d00",
+    "level": "A2",
+    "en": "Both bags are waterproof. The yellow one isn't as expensive as the white one.",
+    "pt": "As duas bolsas são impermeáveis. A amarela não é tão cara quanto a branca.",
+    "question": "Qual é mais barata?",
+    "answer": {
+      "version": 1,
+      "id": "r-c13d22a70dff4c8d",
+      "value": "A amarela.",
+      "variants": [
+        "Amarela."
+      ],
+      "why": "A negativa reduz o preço relativo."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-cc97251460b14359",
+    "level": "A2",
+    "prompt": "Compare dois objetos de peso igual.",
+    "en": "My bag is as heavy as yours.",
+    "pt": "Minha bolsa é tão pesada quanto a sua.",
+    "criteria": [
+      "Repita as",
+      "Use heavy sem alteração"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "strap",
+      "zipper",
+      "lining",
+      "pouch",
+      "fabric",
+      "waterproof",
+      "durable",
+      "stretchy",
+      "padded",
+      "lightweight"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-daa2e682bd234a23",
+    "level": "A2",
+    "context": "Na loja",
+    "objective": "Indicar igualdade;Expressar diferença pela negativa",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9df593e257f5432e",
+        "en": "Is this coat as warm as that one?",
+        "pt": "Este casaco é tão quente quanto aquele?",
+        "speaker": "A",
+        "next": [
+          "r-77102a1cd1444c88"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-77102a1cd1444c88",
+        "en": "Yes, and it's lighter.",
+        "pt": "Sim, e é mais leve.",
+        "speaker": "B",
+        "next": [
+          "r-6d11ccff158749f6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6d11ccff158749f6",
+        "en": "Is it waterproof too?",
+        "pt": "É impermeável também?",
+        "speaker": "A",
+        "next": [
+          "r-9552051fec53499d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9552051fec53499d",
+        "en": "Only the blue one is.",
+        "pt": "Só o azul é.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u05-equal-exam",
+    "level": "A2",
+    "target": "a2-u05-equal",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-0ec2b8902a8e495b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — This belt is as ___ (long) as mine.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-303a9f3813284438",
+          "value": "long",
+          "variants": [],
+          "why": "Use a base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c570b5fe76c74fad",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa forro de uma bolsa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fe9956b09e374218",
+          "value": "lining",
+          "variants": [],
+          "why": "É a camada de dentro."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8b476729ffb74d83",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The red strap isn't as wide as the blue one. Qual é mais larga?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7dfde83efa7442fa",
+          "value": "A azul.",
+          "variants": [
+            "Azul."
+          ],
+          "why": "A vermelha é mais estreita."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0f656500128e4def",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Compare dois casacos igualmente confortáveis.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6f39b752a1f04bcf",
+          "value": "This coat is as comfortable as that one.",
+          "variants": [],
+          "why": "Mantenha comfortable entre as."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ce5f79d4520747fc",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It is as good as new.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6ea699f8d47e4678",
+          "value": "Está como novo.",
+          "variants": [
+            "Está tão bom quanto novo.",
+            "Está como nova."
+          ],
+          "why": "A expressão indica ótimo estado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31ebd6cf2d0c4ccf",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual mochila é mais pesada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b2ff70159401445a",
+          "value": "A preta.",
+          "variants": [
+            "Preta."
+          ],
+          "why": "A azul pesa menos."
+        },
+        "source": "The blue backpack isn't as heavy as the black one."
+      },
+      {
+        "version": 1,
+        "id": "r-3f87223080fa415b",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Indique uma diferença com not as.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6f9c6d7bd8064514",
+          "value": "My bag is not as big as yours.",
+          "variants": [],
+          "why": "Negue a igualdade e cite a referência."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "a2-u03-going",
+  "level": "A2",
+  "unit": "a2-u03",
+  "title": "Going To",
+  "pt": "Intenções e indícios",
+  "objectives": [
+    "Apresentar um plano",
+    "Prever com base em sinais"
+  ],
+  "requires": [
+    "a2-u03-questions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1913101df7fc40b7",
+      "title": "Para que serve",
+      "body": "Você já decidiu cultivar ervas na varanda. Para contar o plano a alguém, diga I'm going to grow herbs. A decisão veio antes da conversa. Também é possível usar a estrutura quando algo visível aponta para um resultado, como um vaso na beirada prestes a cair."
+    },
+    {
+      "version": 1,
+      "id": "r-54c59f1b586f4bc9",
+      "title": "Como usar",
+      "body": "Escolha am com I, is com he, she ou it e are com you, we ou they. Acrescente going to e a ação na forma básica. Para negar, insira not logo após am, is ou are. Para perguntar, desloque esse primeiro verbo para antes do sujeito."
+    },
+    {
+      "version": 1,
+      "id": "r-b6f431aeb1d04267",
+      "title": "Compare e pratique",
+      "body": "Compare I'm going to the garden (estou indo ao jardim) e I'm going to plant beans (vou plantar feijão). Na primeira frase, the garden indica destino. Na segunda, plant indica a ação planejada. Diga o que você vai plantar e onde."
+    }
+  ],
+  "table": [
+    [
+      "I'm going to plant.",
+      "Vou plantar."
+    ],
+    [
+      "It's going to fall.",
+      "Vai cair."
+    ],
+    [
+      "Are you going to help?",
+      "Você vai ajudar?"
+    ]
+  ],
+  "summary": "Use be + going to + verbo para planos e previsões com indícios.",
+  "mistakes": [
+    "Não omita am em I'm going to.",
+    "Use going to grow e não going to growing."
+  ],
+  "expressions": [
+    "Look out!",
+    "I'm going to try."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9fa472350aa64c8a",
+      "en": "We're going to grow herbs.",
+      "pt": "Vamos cultivar ervas."
+    },
+    {
+      "version": 1,
+      "id": "r-c15ef96f842d46c3",
+      "en": "I'm going to buy seeds.",
+      "pt": "Vou comprar sementes."
+    },
+    {
+      "version": 1,
+      "id": "r-84f503afa45e409d",
+      "en": "The soil is going to dry out.",
+      "pt": "A terra vai secar."
+    },
+    {
+      "version": 1,
+      "id": "r-61648d6248674ac5",
+      "en": "That pot is going to fall!",
+      "pt": "Aquele vaso vai cair!"
+    },
+    {
+      "version": 1,
+      "id": "r-29881976291544f2",
+      "en": "I'm going to sit on the balcony.",
+      "pt": "Vou sentar na varanda."
+    },
+    {
+      "version": 1,
+      "id": "r-96d4f07ee5cd4006",
+      "en": "Are you going to plant beans?",
+      "pt": "Você vai plantar feijão?"
+    },
+    {
+      "version": 1,
+      "id": "r-c0cb15afa47d4715",
+      "en": "He's going to water the plants.",
+      "pt": "Ele vai regar as plantas."
+    },
+    {
+      "version": 1,
+      "id": "r-6c1f105b0104493c",
+      "en": "They're going to stay in the shade.",
+      "pt": "Eles vão ficar na sombra."
+    },
+    {
+      "version": 1,
+      "id": "r-e89c74cbd661455f",
+      "en": "I'm going to dig a hole.",
+      "pt": "Vou cavar um buraco."
+    },
+    {
+      "version": 1,
+      "id": "r-989075d3da2c4835",
+      "en": "We're going to paint the fence.",
+      "pt": "Vamos pintar a cerca."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ce08bf0fc0e547db",
+      "level": "A2",
+      "en": "grow",
+      "pt": "cultivar",
+      "definition": "Cuidar do crescimento de plantas.",
+      "pronunciation": "grôu",
+      "ipa": "/ɡroʊ/",
+      "pos": "verbo",
+      "category": "Going To",
+      "example": "r-9fa472350aa64c8a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grow"
+      ],
+      "collocation": "grow herbs",
+      "usage": "Cuidar do crescimento de plantas.",
+      "error": "Não use grows depois de to.",
+      "tts": "grow"
+    },
+    {
+      "version": 1,
+      "id": "r-d6829075676e460f",
+      "level": "A2",
+      "en": "seed",
+      "pt": "semente",
+      "definition": "Parte que pode dar origem a uma planta.",
+      "pronunciation": "síd",
+      "ipa": "/siːd/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-c15ef96f842d46c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seed"
+      ],
+      "collocation": "flower seeds",
+      "usage": "Parte que pode dar origem a uma planta.",
+      "error": "Não confunda com seat, assento.",
+      "tts": "seed"
+    },
+    {
+      "version": 1,
+      "id": "r-f1ec153fb4d64d9d",
+      "level": "A2",
+      "en": "soil",
+      "pt": "terra de plantio",
+      "definition": "Material onde crescem as raízes.",
+      "pronunciation": "sóil",
+      "ipa": "/sɔɪl/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-84f503afa45e409d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soil"
+      ],
+      "collocation": "wet soil",
+      "usage": "Material onde crescem as raízes.",
+      "error": "Neste uso não conte como soils.",
+      "tts": "soil"
+    },
+    {
+      "version": 1,
+      "id": "r-d48c131909bd41ac",
+      "level": "A2",
+      "en": "pot",
+      "pt": "vaso",
+      "definition": "Recipiente para cultivar plantas.",
+      "pronunciation": "pót",
+      "ipa": "/pɑt/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-61648d6248674ac5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pot"
+      ],
+      "collocation": "flower pot",
+      "usage": "Recipiente para cultivar plantas.",
+      "error": "Também pode ser panela em outro contexto.",
+      "tts": "pot"
+    },
+    {
+      "version": 1,
+      "id": "r-76bc91752b0d4261",
+      "level": "A2",
+      "en": "balcony",
+      "pt": "varanda",
+      "definition": "Área externa elevada de um apartamento.",
+      "pronunciation": "bél-ca-ni",
+      "ipa": "/ˈbælkəni/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-29881976291544f2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "balcony"
+      ],
+      "collocation": "on the balcony",
+      "usage": "Área externa elevada de um apartamento.",
+      "error": "Use on para indicar a posição.",
+      "tts": "balcony"
+    },
+    {
+      "version": 1,
+      "id": "r-5bb610ff71284605",
+      "level": "A2",
+      "en": "plant",
+      "pt": "plantar",
+      "definition": "Colocar sementes ou mudas na terra.",
+      "pronunciation": "plént",
+      "ipa": "/plænt/",
+      "pos": "verbo",
+      "category": "Going To",
+      "example": "r-96d4f07ee5cd4006",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "plant"
+      ],
+      "collocation": "plant beans",
+      "usage": "Colocar sementes ou mudas na terra.",
+      "error": "Aqui é ação, não substantivo.",
+      "tts": "plant"
+    },
+    {
+      "version": 1,
+      "id": "r-f21f916468544a5c",
+      "level": "A2",
+      "en": "water",
+      "pt": "regar",
+      "definition": "Dar água às plantas.",
+      "pronunciation": "uó-ter",
+      "ipa": "/ˈwɔtər/",
+      "pos": "verbo",
+      "category": "Going To",
+      "example": "r-c0cb15afa47d4715",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "water"
+      ],
+      "collocation": "water the plants",
+      "usage": "Dar água às plantas.",
+      "error": "Dispensa to antes do objeto.",
+      "tts": "water"
+    },
+    {
+      "version": 1,
+      "id": "r-3b4cf63ec86c4844",
+      "level": "A2",
+      "en": "shade",
+      "pt": "sombra",
+      "definition": "Área protegida do sol.",
+      "pronunciation": "shêid",
+      "ipa": "/ʃeɪd/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-6c1f105b0104493c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shade"
+      ],
+      "collocation": "in the shade",
+      "usage": "Área protegida do sol.",
+      "error": "Shadow designa a silhueta projetada.",
+      "tts": "shade"
+    },
+    {
+      "version": 1,
+      "id": "r-fff9c6b347a34c02",
+      "level": "A2",
+      "en": "dig",
+      "pt": "cavar",
+      "definition": "Abrir espaço na terra.",
+      "pronunciation": "díg",
+      "ipa": "/dɪɡ/",
+      "pos": "verbo",
+      "category": "Going To",
+      "example": "r-e89c74cbd661455f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dig"
+      ],
+      "collocation": "dig a hole",
+      "usage": "Abrir espaço na terra.",
+      "error": "Não use dug após going to.",
+      "tts": "dig"
+    },
+    {
+      "version": 1,
+      "id": "r-458e30be030b4765",
+      "level": "A2",
+      "en": "fence",
+      "pt": "cerca",
+      "definition": "Barreira que delimita um terreno.",
+      "pronunciation": "féns",
+      "ipa": "/fens/",
+      "pos": "substantivo",
+      "category": "Going To",
+      "example": "r-989075d3da2c4835",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fence"
+      ],
+      "collocation": "wooden fence",
+      "usage": "Barreira que delimita um terreno.",
+      "error": "Não significa parede interna.",
+      "tts": "fence"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6142021e5cd04282",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-ce08bf0fc0e547db",
+      "example": "r-9fa472350aa64c8a",
+      "front": "grow",
+      "back": "cultivar",
+      "category": "Going To",
+      "why": "Cuidar do crescimento de plantas."
+    },
+    {
+      "version": 1,
+      "id": "r-946a58420bda4cb4",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-d6829075676e460f",
+      "example": "r-c15ef96f842d46c3",
+      "front": "seed",
+      "back": "semente",
+      "category": "Going To",
+      "why": "Parte que pode dar origem a uma planta."
+    },
+    {
+      "version": 1,
+      "id": "r-4321615b7aec4ae3",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-f1ec153fb4d64d9d",
+      "example": "r-84f503afa45e409d",
+      "front": "soil",
+      "back": "terra de plantio",
+      "category": "Going To",
+      "why": "Material onde crescem as raízes."
+    },
+    {
+      "version": 1,
+      "id": "r-cbb9e375b5d64302",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-d48c131909bd41ac",
+      "example": "r-61648d6248674ac5",
+      "front": "pot",
+      "back": "vaso",
+      "category": "Going To",
+      "why": "Recipiente para cultivar plantas."
+    },
+    {
+      "version": 1,
+      "id": "r-18163e978e9f46bb",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-76bc91752b0d4261",
+      "example": "r-29881976291544f2",
+      "front": "balcony",
+      "back": "varanda",
+      "category": "Going To",
+      "why": "Área externa elevada de um apartamento."
+    },
+    {
+      "version": 1,
+      "id": "r-0cd6634f4b6a4c7a",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-5bb610ff71284605",
+      "example": "r-96d4f07ee5cd4006",
+      "front": "plant",
+      "back": "plantar",
+      "category": "Going To",
+      "why": "Colocar sementes ou mudas na terra."
+    },
+    {
+      "version": 1,
+      "id": "r-3542fa5ab1554761",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-f21f916468544a5c",
+      "example": "r-c0cb15afa47d4715",
+      "front": "water",
+      "back": "regar",
+      "category": "Going To",
+      "why": "Dar água às plantas."
+    },
+    {
+      "version": 1,
+      "id": "r-5e3e39b1001f464e",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-3b4cf63ec86c4844",
+      "example": "r-6c1f105b0104493c",
+      "front": "shade",
+      "back": "sombra",
+      "category": "Going To",
+      "why": "Área protegida do sol."
+    },
+    {
+      "version": 1,
+      "id": "r-d6f69e62f61f4ff6",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-fff9c6b347a34c02",
+      "example": "r-e89c74cbd661455f",
+      "front": "dig",
+      "back": "cavar",
+      "category": "Going To",
+      "why": "Abrir espaço na terra."
+    },
+    {
+      "version": 1,
+      "id": "r-4b7b0ffd82c04a8e",
+      "level": "A2",
+      "lesson": "a2-u03-going",
+      "word": "r-458e30be030b4765",
+      "example": "r-989075d3da2c4835",
+      "front": "fence",
+      "back": "cerca",
+      "category": "Going To",
+      "why": "Barreira que delimita um terreno."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-dbb13a9f8de5408a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escolha",
+      "prompt": "They ___ going to plant beans.",
+      "difficulty": 1,
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c254555e173045dc",
+        "value": "are",
+        "variants": [],
+        "why": "They pede are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f96a5fbb46cf4891",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escolha",
+      "prompt": "Is it going to ___?",
+      "difficulty": 1,
+      "options": [
+        "fall",
+        "falls",
+        "fell"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dedbbc345abc45aa",
+        "value": "fall",
+        "variants": [],
+        "why": "Use verbo básico."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18376f44543d4f9b",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escolha",
+      "prompt": "Onde going indica destino?",
+      "difficulty": 1,
+      "options": [
+        "I'm going to dig.",
+        "I'm going to the park.",
+        "I'm going to sit."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-75f337a9a4554ed4",
+        "value": "I'm going to the park.",
+        "variants": [],
+        "why": "The park é lugar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61c2a618a5c9488a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escolha",
+      "prompt": "Forma negativa correta",
+      "difficulty": 1,
+      "options": [
+        "She not going to dig.",
+        "She doesn't going to dig.",
+        "She's not going to dig."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3d1f72effaa049a6",
+        "value": "She's not going to dig.",
+        "variants": [],
+        "why": "Not vem após is."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5466886cd10b49a6",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escolha",
+      "prompt": "Qual é o verbo regar?",
+      "difficulty": 1,
+      "options": [
+        "shade",
+        "water",
+        "soil"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b040ef384286435c",
+        "value": "water",
+        "variants": [],
+        "why": "Water pode indicar uma ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-770f0ed09e04412a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Lacuna",
+      "prompt": "I ___ going to grow mint. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3f607d57fb074a73",
+        "value": "am",
+        "variants": [],
+        "why": "I combina com am."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e57f82f1c454009",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Lacuna",
+      "prompt": "He is going ___ plant roses.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a99193f3e590476f",
+        "value": "to",
+        "variants": [],
+        "why": "To antecede plant."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-113bcc0f88364ece",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Lacuna",
+      "prompt": "___ we going to paint? Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-318c9daa9b5944f4",
+        "value": "Are",
+        "variants": [],
+        "why": "We exige are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b311ef37edd3412a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Lacuna",
+      "prompt": "It ___ going to rain. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88932ac78d8b498e",
+        "value": "is",
+        "variants": [],
+        "why": "It combina com is."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-31153bdfd7da47cd",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escrita",
+      "prompt": "Negue I'm going to dig mantendo I'm.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-af809c3956a0459d",
+        "value": "I'm not going to dig.",
+        "variants": [],
+        "why": "Insira not após I'm."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5acbf56fffc5409a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escrita",
+      "prompt": "Ordene going / are / to / we / sit como afirmação.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-746b95c23d86469e",
+        "value": "We are going to sit.",
+        "variants": [],
+        "why": "We are inicia a construção."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bd53d97b4f214a31",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Escrita",
+      "prompt": "Pergunte a partir de She is going to help.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d6af64a8a2d14991",
+        "value": "Is she going to help?",
+        "variants": [],
+        "why": "Is passa ao início."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b514a75bb85c4367",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Tradução",
+      "prompt": "Vou plantar rosas. Use going to.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cefb3c4d15d740c0",
+        "value": "I'm going to plant roses.",
+        "variants": [
+          "I am going to plant roses."
+        ],
+        "why": "Plant segue to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "going",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c01378e7a5a43af",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Tradução",
+      "prompt": "Traduza Is it going to rain?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9ef3979eb14444fd",
+        "value": "Vai chover?",
+        "variants": [
+          "Será que vai chover?"
+        ],
+        "why": "A pergunta busca uma previsão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "going",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-83cbc20916ad4769",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-going",
+      "kind": "Tradução",
+      "prompt": "Eles vão cavar. Use going to.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3a6c8b2625da42bd",
+        "value": "They're going to dig.",
+        "variants": [
+          "They are going to dig."
+        ],
+        "why": "They requer are."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "going",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-d09fb06ca52c403b",
+    "en": "Look at that branch! It's going to break under the weight of the fruit.",
+    "pt": "Olhe aquele galho! Vai quebrar com o peso das frutas."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-fba77e6728ab4efb",
+    "level": "A2",
+    "title": "Horta em casa",
+    "en": "Rita has two pots. She's going to grow mint in one and beans in the other. Her son is going to water both plants before school.",
+    "pt": "Rita tem dois vasos. Vai cultivar hortelã em um e feijão no outro. Seu filho vai regar as duas plantas antes da escola.",
+    "question": "Quem vai regar as plantas?",
+    "answer": {
+      "version": 1,
+      "id": "r-b7e7d0b1bc444073",
+      "value": "o filho de Rita",
+      "variants": [
+        "o filho dela",
+        "o filho"
+      ],
+      "why": "Her son identifica o responsável."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Her son identifica o responsável.",
+    "minutes": 1,
+    "vocabulary": [
+      "grow",
+      "seed",
+      "soil",
+      "pot",
+      "balcony",
+      "plant",
+      "water",
+      "shade",
+      "dig",
+      "fence"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-27e67bbaf7754127",
+    "level": "A2",
+    "en": "I'm going to buy soil today and seeds tomorrow. The shop closes at six.",
+    "pt": "Vou comprar terra hoje e sementes amanhã. A loja fecha às seis.",
+    "question": "O que fica para amanhã?",
+    "answer": {
+      "version": 1,
+      "id": "r-c658c6eb4bad42d8",
+      "value": "sementes",
+      "variants": [
+        "as sementes"
+      ],
+      "why": "Tomorrow acompanha seeds."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7da886ef53774757",
+    "level": "A2",
+    "prompt": "Anuncie seu plano para o jardim.",
+    "en": "I'm going to paint the fence blue.",
+    "pt": "Vou pintar a cerca de azul.",
+    "criteria": [
+      "Inclua am",
+      "Informe uma ação e uma cor"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "grow",
+      "seed",
+      "soil",
+      "pot",
+      "balcony",
+      "plant",
+      "water",
+      "shade",
+      "dig",
+      "fence"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-6e881953aca84aa2",
+    "level": "A2",
+    "context": "Na varanda",
+    "objective": "Apresentar um plano;Prever com base em sinais",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-32b7ed8cc5a64c90",
+        "en": "What are you going to grow?",
+        "pt": "O que você vai cultivar?",
+        "speaker": "A",
+        "next": [
+          "r-d65ebaf93f104bc5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d65ebaf93f104bc5",
+        "en": "I'm going to grow mint.",
+        "pt": "Vou cultivar hortelã.",
+        "speaker": "B",
+        "next": [
+          "r-389b26c61ed64382"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-389b26c61ed64382",
+        "en": "Are you going to use this pot?",
+        "pt": "Você vai usar este vaso?",
+        "speaker": "A",
+        "next": [
+          "r-e28f6eca4aa54dda"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e28f6eca4aa54dda",
+        "en": "No, it's too small.",
+        "pt": "Não, é pequeno demais.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u03-going-exam",
+    "level": "A2",
+    "target": "a2-u03-going",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d551ec386ec74e24",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete ___ he going to dig? com be.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1b18aa157706414e",
+          "value": "Is",
+          "variants": [],
+          "why": "He usa is."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-75b79d74a5564dc7",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer sementes com s?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f849b37a772a4738",
+          "value": "seeds",
+          "variants": [],
+          "why": "Acrescente s a seed."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0328ee200f7644b1",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leia We're going to sit in the shade. Onde vamos sentar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0e14a09ae3fd48f2",
+          "value": "na sombra",
+          "variants": [
+            "à sombra"
+          ],
+          "why": "Shade indica abrigo do sol."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0c6cfaad2249484b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva uma tarefa planejada para amanhã.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-feff1b8c6c9045f5",
+          "value": "I'm going to water the roses tomorrow.",
+          "variants": [],
+          "why": "Indique intenção e data."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-51431b411c2c4495",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza That pot is going to fall.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-76bde3350bd5446c",
+          "value": "Aquele vaso vai cair.",
+          "variants": [
+            "Esse vaso vai cair."
+          ],
+          "why": "That aponta para o vaso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5332cd8b068d4cb4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que cor terá a cerca?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-53d85698cd834b6e",
+          "value": "branca",
+          "variants": [
+            "branco"
+          ],
+          "why": "White indica a cor final."
+        },
+        "source": "We're going to paint the fence white."
+      },
+      {
+        "version": 1,
+        "id": "r-f3f3edf1ba5546e0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Faça uma pergunta sobre plantar árvores.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2f920bb0c1fc4983",
+          "value": "Are you going to plant trees?",
+          "variants": [],
+          "why": "Comece com are."
+        }
+      }
+    ]
+  }
+}

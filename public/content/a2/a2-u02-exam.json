@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "id": "a2-u02-exam",
+  "level": "A2",
+  "target": "a2-u02",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-b3bb26dc0e9a46c0",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "What ___ you doing when the bus arrived?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7a835dfa5a2e4f3b",
+        "value": "were",
+        "variants": [],
+        "why": "You exige were antes do sujeito na pergunta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bcd9fb4cccf5478b",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer bandeja em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f5b322c3a8004847",
+        "value": "tray",
+        "variants": [],
+        "why": "Tray é usada para levar objetos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e9c2fcfd7fd74fe5",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "While Ben was signing a form, Rita was weighing a parcel. Who was signing?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8f62fd16cb5e4f30",
+        "value": "Ben",
+        "variants": [],
+        "why": "Ben assinava e Rita pesava."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d44690b529ee48bf",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva uma cena com duas atividades simultâneas e uma ação negada.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a484a64c09eb4a8c",
+        "value": "While I was reading, Jo was drawing. We weren't sleeping.",
+        "variants": [],
+        "why": "Use while para ligar as ações e negue com wasn't ou weren't."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d06acde38a084817",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza Ela estava cozinhando quando eu cheguei.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4a9882392230461f",
+        "value": "She was cooking when I arrived.",
+        "variants": [
+          "She was cooking when I got there."
+        ],
+        "why": "A chegada ocorre durante o preparo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e3c069c5e51043b9",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem não estava cantando?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-6f1e87d70ba24d69",
+        "value": "Pat",
+        "variants": [],
+        "why": "Pat tocava violão."
+      },
+      "source": "Ray and Kim were singing. Pat wasn't singing. He was playing the guitar."
+    },
+    {
+      "version": 1,
+      "id": "r-545e6a287bf64757",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte se alguém estava trabalhando às seis e responda negativamente em primeira pessoa.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b2f25f1fec3f4637",
+        "value": "Were you working at six? No, I wasn't.",
+        "variants": [],
+        "why": "Use were na pergunta e wasn't na resposta."
+      }
+    }
+  ]
+}

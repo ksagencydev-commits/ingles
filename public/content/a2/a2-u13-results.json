@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "a2-u13-results",
+  "level": "A2",
+  "unit": "a2-u13",
+  "title": "Condições e consequências",
+  "pt": "Organizar uma apresentação",
+  "objectives": [
+    "Dar instruções condicionais",
+    "Prever alternativas"
+  ],
+  "requires": [
+    "a2-u13-unless"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d5cdc64201044a69",
+      "title": "Para que serve",
+      "body": "A equipe vai apresentar um espetáculo. If the hall is full, open the side room dá uma instrução para o caso de lotação. If the hall is full, we'll open the side room prevê a ação do grupo. A condição é a mesma e o resultado muda de função."
+    },
+    {
+      "version": 1,
+      "id": "r-20c350074ce44b15",
+      "title": "Como usar",
+      "body": "Depois da condição no presente, use a base sem sujeito para dar uma instrução. Use can com a base para oferecer uma opção. If you're early, you can help backstage mostra uma possibilidade disponível."
+    },
+    {
+      "version": 1,
+      "id": "r-fc192d9ca8df4a49",
+      "title": "Compare e pratique",
+      "body": "Pense em três perguntas. O que sempre acontece? O que vamos fazer amanhã? O que a outra pessoa deve fazer? Escolha presente para a regra, will para o plano e imperativo para a orientação. Leia cada parte e confira quem realiza a ação."
+    }
+  ],
+  "table": [
+    [
+      "If you're early, wait.",
+      "Se chegar cedo, espere."
+    ],
+    [
+      "If you're early, you can help.",
+      "Se chegar cedo, pode ajudar."
+    ],
+    [
+      "If you're early, I'll meet you.",
+      "Se chegar cedo, vou encontrar você."
+    ]
+  ],
+  "summary": "O resultado pode ser regra, previsão, opção ou instrução.",
+  "mistakes": [
+    "Evite can to help.",
+    "Não use will na condição deste padrão."
+  ],
+  "expressions": [
+    "if necessary",
+    "if you're ready",
+    "in that case"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-233c5cc42c1543c6",
+      "en": "If you're ready, wait backstage.",
+      "pt": "Se estiver pronto, espere nos bastidores."
+    },
+    {
+      "version": 1,
+      "id": "r-661b97f86baa4ccd",
+      "en": "If I wave, open the curtain.",
+      "pt": "Se eu acenar, abra a cortina."
+    },
+    {
+      "version": 1,
+      "id": "r-5b672b74412a4429",
+      "en": "If she sings, turn on the spotlight.",
+      "pt": "Se ela cantar, ligue o holofote."
+    },
+    {
+      "version": 1,
+      "id": "r-1ac5f802016b4e14",
+      "en": "If we have time, we'll do a sound check.",
+      "pt": "Se tivermos tempo, faremos uma passagem de som."
+    },
+    {
+      "version": 1,
+      "id": "r-3c926713bce04233",
+      "en": "If you need a costume, ask Mia.",
+      "pt": "Se precisar de figurino, peça à Mia."
+    },
+    {
+      "version": 1,
+      "id": "r-3bc5a5acc4f64065",
+      "en": "If you're free, read the script.",
+      "pt": "Se estiver livre, leia o roteiro."
+    },
+    {
+      "version": 1,
+      "id": "r-43808d97aaaf4af0",
+      "en": "If you're late, you'll miss rehearsal.",
+      "pt": "Se atrasar, perderá o ensaio."
+    },
+    {
+      "version": 1,
+      "id": "r-c39165f517ee4b7f",
+      "en": "If you want, sit in the front row.",
+      "pt": "Se quiser, sente na primeira fila."
+    },
+    {
+      "version": 1,
+      "id": "r-35230610b8d04814",
+      "en": "If you're hungry, eat during intermission.",
+      "pt": "Se tiver fome, coma no intervalo."
+    },
+    {
+      "version": 1,
+      "id": "r-1e3d11c11444433f",
+      "en": "If you're lost, ask an usher.",
+      "pt": "Se estiver perdido, pergunte a um lanterninha."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-24f2bf6423954320",
+      "level": "A2",
+      "en": "backstage",
+      "pt": "nos bastidores",
+      "definition": "Área atrás do palco.",
+      "pronunciation": "bék-stêidj",
+      "ipa": "/ˌbækˈsteɪdʒ/",
+      "pos": "advérbio",
+      "category": "Condições e consequências",
+      "example": "r-233c5cc42c1543c6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backstage"
+      ],
+      "collocation": "wait backstage",
+      "usage": "Área atrás do palco.",
+      "error": "Dispensa in.",
+      "tts": "backstage"
+    },
+    {
+      "version": 1,
+      "id": "r-9e6331b445c14998",
+      "level": "A2",
+      "en": "curtain",
+      "pt": "cortina",
+      "definition": "Pano que cobre o palco.",
+      "pronunciation": "câr-ten",
+      "ipa": "/ˈkɜrtən/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-661b97f86baa4ccd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "curtain"
+      ],
+      "collocation": "open the curtain",
+      "usage": "Pano que cobre o palco.",
+      "error": "Curtain é contável.",
+      "tts": "curtain"
+    },
+    {
+      "version": 1,
+      "id": "r-8ea91e8c822a4608",
+      "level": "A2",
+      "en": "spotlight",
+      "pt": "holofote",
+      "definition": "Luz dirigida.",
+      "pronunciation": "spót-lait",
+      "ipa": "/ˈspɑtlaɪt/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-5b672b74412a4429",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spotlight"
+      ],
+      "collocation": "turn on the spotlight",
+      "usage": "Luz dirigida.",
+      "error": "Uma palavra.",
+      "tts": "spotlight"
+    },
+    {
+      "version": 1,
+      "id": "r-3f0ce1623d5943cf",
+      "level": "A2",
+      "en": "sound check",
+      "pt": "passagem de som",
+      "definition": "Teste de áudio.",
+      "pronunciation": "sáund tchék",
+      "ipa": "/saʊnd tʃɛk/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-1ac5f802016b4e14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sound check"
+      ],
+      "collocation": "do a sound check",
+      "usage": "Teste de áudio.",
+      "error": "Use do.",
+      "tts": "sound check"
+    },
+    {
+      "version": 1,
+      "id": "r-5a95fa2cd4944f47",
+      "level": "A2",
+      "en": "costume",
+      "pt": "figurino",
+      "definition": "Roupa de personagem.",
+      "pronunciation": "cós-tum",
+      "ipa": "/ˈkɑstuːm/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-3c926713bce04233",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "costume"
+      ],
+      "collocation": "wear a costume",
+      "usage": "Roupa de personagem.",
+      "error": "Não significa costume habitual.",
+      "tts": "costume"
+    },
+    {
+      "version": 1,
+      "id": "r-a9cbd83920ce400a",
+      "level": "A2",
+      "en": "script",
+      "pt": "roteiro",
+      "definition": "Texto de apresentação.",
+      "pronunciation": "script",
+      "ipa": "/skrɪpt/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-3bc5a5acc4f64065",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "script"
+      ],
+      "collocation": "read the script",
+      "usage": "Texto de apresentação.",
+      "error": "Preserve o t final.",
+      "tts": "script"
+    },
+    {
+      "version": 1,
+      "id": "r-c0b1c40a71044b63",
+      "level": "A2",
+      "en": "rehearsal",
+      "pt": "ensaio",
+      "definition": "Prática de uma apresentação.",
+      "pronunciation": "ri-hâr-sal",
+      "ipa": "/rɪˈhɜrsəl/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-43808d97aaaf4af0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rehearsal"
+      ],
+      "collocation": "attend a rehearsal",
+      "usage": "Prática de uma apresentação.",
+      "error": "Rehearse é verbo.",
+      "tts": "rehearsal"
+    },
+    {
+      "version": 1,
+      "id": "r-4c1296d2b7164cf6",
+      "level": "A2",
+      "en": "front row",
+      "pt": "primeira fila",
+      "definition": "Fila mais próxima do palco.",
+      "pronunciation": "frânt rôu",
+      "ipa": "/frʌnt roʊ/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-c39165f517ee4b7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "front row"
+      ],
+      "collocation": "in the front row",
+      "usage": "Fila mais próxima do palco.",
+      "error": "Use in para a fila.",
+      "tts": "front row"
+    },
+    {
+      "version": 1,
+      "id": "r-f3de3120d212401a",
+      "level": "A2",
+      "en": "intermission",
+      "pt": "intervalo",
+      "definition": "Pausa no espetáculo.",
+      "pronunciation": "in-ter-mí-shan",
+      "ipa": "/ˌɪntərˈmɪʃən/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-35230610b8d04814",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "intermission"
+      ],
+      "collocation": "during intermission",
+      "usage": "Pausa no espetáculo.",
+      "error": "Dobre s.",
+      "tts": "intermission"
+    },
+    {
+      "version": 1,
+      "id": "r-a78d5a925da14cf9",
+      "level": "A2",
+      "en": "usher",
+      "pt": "lanterninha",
+      "definition": "Pessoa que orienta o público.",
+      "pronunciation": "â-sher",
+      "ipa": "/ˈʌʃər/",
+      "pos": "substantivo",
+      "category": "Condições e consequências",
+      "example": "r-1e3d11c11444433f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "usher"
+      ],
+      "collocation": "ask an usher",
+      "usage": "Pessoa que orienta o público.",
+      "error": "Use an.",
+      "tts": "usher"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ad269f46e025431b",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-24f2bf6423954320",
+      "example": "r-233c5cc42c1543c6",
+      "front": "backstage",
+      "back": "nos bastidores",
+      "category": "Condições e consequências",
+      "why": "Área atrás do palco."
+    },
+    {
+      "version": 1,
+      "id": "r-014cce0f550948ae",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-9e6331b445c14998",
+      "example": "r-661b97f86baa4ccd",
+      "front": "curtain",
+      "back": "cortina",
+      "category": "Condições e consequências",
+      "why": "Pano que cobre o palco."
+    },
+    {
+      "version": 1,
+      "id": "r-604cfeb45d5a4e1b",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-8ea91e8c822a4608",
+      "example": "r-5b672b74412a4429",
+      "front": "spotlight",
+      "back": "holofote",
+      "category": "Condições e consequências",
+      "why": "Luz dirigida."
+    },
+    {
+      "version": 1,
+      "id": "r-2f60a25413a24670",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-3f0ce1623d5943cf",
+      "example": "r-1ac5f802016b4e14",
+      "front": "sound check",
+      "back": "passagem de som",
+      "category": "Condições e consequências",
+      "why": "Teste de áudio."
+    },
+    {
+      "version": 1,
+      "id": "r-df6c13fd89a5450b",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-5a95fa2cd4944f47",
+      "example": "r-3c926713bce04233",
+      "front": "costume",
+      "back": "figurino",
+      "category": "Condições e consequências",
+      "why": "Roupa de personagem."
+    },
+    {
+      "version": 1,
+      "id": "r-4db7e9eb882e492b",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-a9cbd83920ce400a",
+      "example": "r-3bc5a5acc4f64065",
+      "front": "script",
+      "back": "roteiro",
+      "category": "Condições e consequências",
+      "why": "Texto de apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-2fa934e65e3e4b7d",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-c0b1c40a71044b63",
+      "example": "r-43808d97aaaf4af0",
+      "front": "rehearsal",
+      "back": "ensaio",
+      "category": "Condições e consequências",
+      "why": "Prática de uma apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-5c0c895baa974060",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-4c1296d2b7164cf6",
+      "example": "r-c39165f517ee4b7f",
+      "front": "front row",
+      "back": "primeira fila",
+      "category": "Condições e consequências",
+      "why": "Fila mais próxima do palco."
+    },
+    {
+      "version": 1,
+      "id": "r-2564e8b316dd4479",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-f3de3120d212401a",
+      "example": "r-35230610b8d04814",
+      "front": "intermission",
+      "back": "intervalo",
+      "category": "Condições e consequências",
+      "why": "Pausa no espetáculo."
+    },
+    {
+      "version": 1,
+      "id": "r-64456533f0fa4e46",
+      "level": "A2",
+      "lesson": "a2-u13-results",
+      "word": "r-a78d5a925da14cf9",
+      "example": "r-1e3d11c11444433f",
+      "front": "usher",
+      "back": "lanterninha",
+      "category": "Condições e consequências",
+      "why": "Pessoa que orienta o público."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a8b9b329e5c8429f",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escolha",
+      "prompt": "If you need help, ___ Jo. (ordem)",
+      "difficulty": 1,
+      "options": [
+        "call",
+        "calls",
+        "calling"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0bc7d7f857c74375",
+        "value": "call",
+        "variants": [],
+        "why": "Imperativo usa base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92d26f0267da4901",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escolha",
+      "prompt": "If you're early, you can ___ here.",
+      "difficulty": 1,
+      "options": [
+        "wait",
+        "to wait",
+        "waiting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b4a0e7363a51451c",
+        "value": "wait",
+        "variants": [],
+        "why": "Can pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a4c09df0d42b4074",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escolha",
+      "prompt": "Qual resultado é uma instrução?",
+      "difficulty": 1,
+      "options": [
+        "We'll open it.",
+        "Open the door.",
+        "It opens."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7e8a81d906424c8d",
+        "value": "Open the door.",
+        "variants": [],
+        "why": "Começa com verbo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea91043fb82d4965",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escolha",
+      "prompt": "If the show ___ late, we'll take a taxi.",
+      "difficulty": 1,
+      "options": [
+        "end",
+        "ends",
+        "will end"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b2252da2f61c4fc7",
+        "value": "ends",
+        "variants": [],
+        "why": "Show é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13a731bbc5164c1e",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escolha",
+      "prompt": "Qual oferece uma opção?",
+      "difficulty": 1,
+      "options": [
+        "You sat here.",
+        "You can sit here.",
+        "Sit here now."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0ecc73e5e99b4df5",
+        "value": "You can sit here.",
+        "variants": [],
+        "why": "Can oferece possibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "results",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2573ace99d354f9f",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Lacuna",
+      "prompt": "If you see Mia, ___ (tell) her.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68fe0b7b627148a1",
+        "value": "tell",
+        "variants": [],
+        "why": "Imperativo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dac5ddfb89094751",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Lacuna",
+      "prompt": "If he ___ (forget) his lines, I'll help.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d5b45874db4d468b",
+        "value": "forgets",
+        "variants": [],
+        "why": "He pede s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-83dd85d528ab4d93",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Lacuna",
+      "prompt": "If you're tired, you can ___ (sit).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-133232c1cc4a4c48",
+        "value": "sit",
+        "variants": [],
+        "why": "Após can use base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fa2a019efdc4915",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Lacuna",
+      "prompt": "___ (quando) the show ends, we'll leave.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-097574d9c9b34fc1",
+        "value": "When",
+        "variants": [],
+        "why": "Momento previsto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "results",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f327e76ae0cf4c6d",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escrita",
+      "prompt": "Corrija — If you arrive early, you can to help.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d69404ead2904533",
+        "value": "If you arrive early, you can help.",
+        "variants": [],
+        "why": "Retire to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2fd7fff947104323",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escrita",
+      "prompt": "Comece com If — Call me if you need help.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc7cf5147628465b",
+        "value": "If you need help, call me.",
+        "variants": [],
+        "why": "Separe por vírgula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-027ba39235a04a7c",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Escrita",
+      "prompt": "Torne Wait here uma opção usando You can.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1c566c088f474699",
+        "value": "You can wait here.",
+        "variants": [],
+        "why": "Can indica escolha."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "results",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-229d636aaebf4032",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Tradução",
+      "prompt": "Traduza — If you're ready, come in.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-472cc1864f134bfd",
+        "value": "Se estiver pronto, entre.",
+        "variants": [
+          "Se estiver pronta, entre."
+        ],
+        "why": "Come in é convite a entrar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d0146b3ce63450e",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Tradução",
+      "prompt": "Traduza com will — Se ele ligar, vou esperar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94826f12650745a8",
+        "value": "If he calls, I'll wait.",
+        "variants": [
+          "If he calls, I will wait."
+        ],
+        "why": "Calls marca a condição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5968dc7e33604344",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-results",
+      "kind": "Tradução",
+      "prompt": "Traduza — You can help if you want.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4890a13381e14649",
+        "value": "Você pode ajudar se quiser.",
+        "variants": [
+          "Pode ajudar se quiser."
+        ],
+        "why": "Can oferece opção."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "results",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-df5c5b32b29e4969",
+    "en": "If the front row is full, ask an usher. They can find another seat for you.",
+    "pt": "Se a primeira fila estiver cheia, pergunte a um lanterninha. Ele pode encontrar outro lugar para você."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-1fae0197f24346de",
+    "level": "A2",
+    "title": "The final scene",
+    "en": "If the lights turn blue, the dancers enter. Tonight, if the lights fail, Leo will wave a flag instead.",
+    "pt": "Se as luzes ficam azuis, os dançarinos entram. Hoje à noite, se as luzes falharem, Leo vai acenar com uma bandeira.",
+    "question": "O que Leo usará se as luzes falharem?",
+    "answer": {
+      "version": 1,
+      "id": "r-8ee2ef8ab7e54716",
+      "value": "Uma bandeira.",
+      "variants": [
+        "Bandeira."
+      ],
+      "why": "Flag é o sinal alternativo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Flag é o sinal alternativo.",
+    "minutes": 1,
+    "vocabulary": [
+      "backstage",
+      "curtain",
+      "spotlight",
+      "sound check",
+      "costume",
+      "script",
+      "rehearsal",
+      "front row",
+      "intermission",
+      "usher"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-acafe1783a194bdf",
+    "level": "A2",
+    "en": "If you need a costume, go backstage and ask for Kim.",
+    "pt": "Se precisar de figurino, vá aos bastidores e procure Kim.",
+    "question": "Quem devemos procurar?",
+    "answer": {
+      "version": 1,
+      "id": "r-2aaaab2e2642467f",
+      "value": "Kim.",
+      "variants": [],
+      "why": "Ask for indica a pessoa."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a2f4e76143244cfa",
+    "level": "A2",
+    "prompt": "Dê uma instrução e ofereça ajuda.",
+    "en": "If you're lost, call me. I can help.",
+    "pt": "Se estiver perdido, me ligue. Posso ajudar.",
+    "criteria": [
+      "Use imperativo",
+      "Ofereça ajuda com can"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "backstage",
+      "curtain",
+      "spotlight",
+      "sound check",
+      "costume",
+      "script",
+      "rehearsal",
+      "front row",
+      "intermission",
+      "usher"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ca5ed7042fdb44e2",
+    "level": "A2",
+    "context": "Na plateia",
+    "objective": "Dar instruções condicionais;Prever alternativas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-05e1e2b5fe36473b",
+        "en": "Can I sit here?",
+        "pt": "Posso sentar aqui?",
+        "speaker": "A",
+        "next": [
+          "r-914495b311b2478f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-914495b311b2478f",
+        "en": "Yes, if the seat is free.",
+        "pt": "Sim, se o lugar estiver livre.",
+        "speaker": "B",
+        "next": [
+          "r-5acace4525794ab8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5acace4525794ab8",
+        "en": "What if it's taken?",
+        "pt": "E se estiver ocupado?",
+        "speaker": "A",
+        "next": [
+          "r-33f8101d023148e5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-33f8101d023148e5",
+        "en": "Ask an usher.",
+        "pt": "Pergunte ao lanterninha.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u13-results-exam",
+    "level": "A2",
+    "target": "a2-u13-results",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1cb8838bcfe5468b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — If she asks, ___ (help) her. Use imperativo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e93fd9d2e70b42a4",
+          "value": "help",
+          "variants": [],
+          "why": "A base indica orientação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bf9716c5a7134172",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga roteiro em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-76cb6992a94947da",
+          "value": "script",
+          "variants": [],
+          "why": "Texto do espetáculo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-be324915309748ce",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "If the curtain opens, start singing. Quando começar a cantar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b191610ccaad46ca",
+          "value": "Quando a cortina abrir.",
+          "variants": [
+            "Se a cortina abrir."
+          ],
+          "why": "A cortina é o sinal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ea8f19f80b464330",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Ofereça uma opção com if e can.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ff9390d0b5744f90",
+          "value": "If you want, you can sit here.",
+          "variants": [],
+          "why": "Use can com base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-98f59a114f3f462c",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — If you're late, wait outside.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb6ea80da9c8400f",
+          "value": "Se estiver atrasado, espere lá fora.",
+          "variants": [
+            "Se estiver atrasada, espere lá fora."
+          ],
+          "why": "Wait é imperativo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d4d0a55a48054eb5",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual fila deve usar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7b6046ebb5fa4a55",
+          "value": "Primeira.",
+          "variants": [
+            "Primeira fila.",
+            "A primeira fila."
+          ],
+          "why": "Front row é a primeira."
+        },
+        "source": "If you have a blue ticket, use the front row."
+      },
+      {
+        "version": 1,
+        "id": "r-8cd262a58174430c",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga seu plano se o espetáculo atrasar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-13e2bbc9bab4485f",
+          "value": "If the show starts late, I'll wait.",
+          "variants": [],
+          "why": "Use starts e will."
+        }
+      }
+    ]
+  }
+}

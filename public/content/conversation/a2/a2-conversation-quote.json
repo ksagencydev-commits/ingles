@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-quote",
+  "title": "Orçamento de impressão",
+  "level": "A2",
+  "context": "A gráfica oferece cartazes para uma festa.",
+  "objective": "Confira o preço ou o prazo antes de fechar o pedido.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-quote-start",
+      "speaker": "Vendedor",
+      "en": "We can print fifty posters for forty pounds.",
+      "pt": "Podemos imprimir cinquenta cartazes por quarenta libras.",
+      "next": [
+        "a2-conversation-quote-a",
+        "a2-conversation-quote-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-quote-a",
+      "speaker": "Você",
+      "en": "Does that include delivery?",
+      "pt": "Isso inclui a entrega?",
+      "next": [
+        "a2-conversation-quote-aend"
+      ],
+      "why": "That retoma o valor total que o vendedor informou."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-quote-aend",
+      "speaker": "Vendedor",
+      "en": "No, delivery costs five pounds extra.",
+      "pt": "Não, a entrega custa mais cinco libras.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-quote-b",
+      "speaker": "Você",
+      "en": "Will they be ready by Thursday?",
+      "pt": "Vão ficar prontos até quinta-feira?",
+      "next": [
+        "a2-conversation-quote-bend"
+      ],
+      "why": "By indica o prazo máximo aceitável."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-quote-bend",
+      "speaker": "Vendedor",
+      "en": "Yes, you can collect them on Wednesday afternoon.",
+      "pt": "Sim, você pode retirar na quarta à tarde.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Vendedor",
+    "Você"
+  ],
+  "vocabulary": [
+    "poster=cartaz",
+    "ready=pronto"
+  ],
+  "expressions": [
+    "Does that include delivery?=Isso inclui a entrega?",
+    "Will they be ready by Thursday?=Vão ficar prontos até quinta-feira?"
+  ]
+}

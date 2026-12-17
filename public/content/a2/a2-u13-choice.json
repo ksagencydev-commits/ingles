@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "a2-u13-choice",
+  "level": "A2",
+  "unit": "a2-u13",
+  "title": "If versus When",
+  "pt": "Uma visita à cidade",
+  "objectives": [
+    "Distinguir dúvida e expectativa",
+    "Marcar o momento de uma ação"
+  ],
+  "requires": [
+    "a2-u13-first"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-2d7bc8aff2fe4823",
+      "title": "Para que serve",
+      "body": "Uma amiga já está no trem. When you arrive, I'll meet you mostra que você espera a chegada e combina o que fazer nesse momento. Se a viagem depende de uma decisão, If you come, I'll meet you deixa a visita em aberto."
+    },
+    {
+      "version": 1,
+      "id": "r-2dc089e0f20a4739",
+      "title": "Como usar",
+      "body": "Nas duas formas, use presente simples na parte que começa com if ou when para falar do futuro. O resultado pode trazer will. If é se e abre uma condição. When é quando e situa uma ação no tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-d13c7f29290c4160",
+      "title": "Compare e pratique",
+      "body": "Quando o trem está confirmado, diga When it stops, I'll get off. Para uma parada extra incerta, diga If it stops here, I'll get off. Escolha uma ação prevista e uma possibilidade para sua próxima viagem."
+    }
+  ],
+  "table": [
+    [
+      "if you come",
+      "se você vier"
+    ],
+    [
+      "when you come",
+      "quando você vier"
+    ],
+    [
+      "when he arrives",
+      "quando ele chegar"
+    ]
+  ],
+  "summary": "If apresenta condição e when marca um momento esperado.",
+  "mistakes": [
+    "Evite when he will arrive na oração temporal.",
+    "Com it use stops."
+  ],
+  "expressions": [
+    "on arrival",
+    "if needed",
+    "when ready"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c253538f56354993",
+      "en": "When I know the arrival time, I'll call.",
+      "pt": "Quando souber a hora de chegada, ligarei."
+    },
+    {
+      "version": 1,
+      "id": "r-193d7eea243d4f1b",
+      "en": "When we get off, we'll call.",
+      "pt": "Quando descermos, ligaremos."
+    },
+    {
+      "version": 1,
+      "id": "r-be344d08195843d9",
+      "en": "If we need a transfer, I'll ask.",
+      "pt": "Se precisarmos de baldeação, vou perguntar."
+    },
+    {
+      "version": 1,
+      "id": "r-0db7d71580cc438d",
+      "en": "If there's a direct train, we'll take it.",
+      "pt": "Se houver trem direto, vamos pegá-lo."
+    },
+    {
+      "version": 1,
+      "id": "r-05211dc52b774880",
+      "en": "When you reach the station exit, turn left.",
+      "pt": "Quando chegar à saída da estação, vire à esquerda."
+    },
+    {
+      "version": 1,
+      "id": "r-2ff5eab1e3294b90",
+      "en": "If you see a landmark, tell me.",
+      "pt": "Se vir um ponto de referência, me diga."
+    },
+    {
+      "version": 1,
+      "id": "r-9d21a6cc90dc4b6f",
+      "en": "When you arrive, wait by the clock tower.",
+      "pt": "Quando chegar, espere junto à torre do relógio."
+    },
+    {
+      "version": 1,
+      "id": "r-f82247c07b7e4ca9",
+      "en": "If we make a round trip, we'll need more time.",
+      "pt": "Se fizermos ida e volta, precisaremos de mais tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-0c69a0698c044bba",
+      "en": "When you come, I'll show you around.",
+      "pt": "Quando vier, vou mostrar o lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-c4231b773a834607",
+      "en": "If you get lost, call me.",
+      "pt": "Se você se perder, me ligue."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-2119d3a4d560434a",
+      "level": "A2",
+      "en": "arrival time",
+      "pt": "hora de chegada",
+      "definition": "Horário previsto de chegada.",
+      "pronunciation": "a-rái-val táim",
+      "ipa": "/əˈraɪvəl taɪm/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-c253538f56354993",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "arrival time"
+      ],
+      "collocation": "confirm the arrival time",
+      "usage": "Horário previsto de chegada.",
+      "error": "Arrival antecede time.",
+      "tts": "arrival time"
+    },
+    {
+      "version": 1,
+      "id": "r-df48826d0c6044e0",
+      "level": "A2",
+      "en": "get off",
+      "pt": "descer",
+      "definition": "Sair de um transporte coletivo.",
+      "pronunciation": "guét óf",
+      "ipa": "/ɡɛt ɔf/",
+      "pos": "expressão",
+      "category": "If versus When",
+      "example": "r-193d7eea243d4f1b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get off"
+      ],
+      "collocation": "get off the train",
+      "usage": "Sair de um transporte coletivo.",
+      "error": "Use off com trem.",
+      "tts": "get off"
+    },
+    {
+      "version": 1,
+      "id": "r-a3e8697caec044ee",
+      "level": "A2",
+      "en": "transfer",
+      "pt": "baldeação",
+      "definition": "Troca de transporte.",
+      "pronunciation": "tréns-fer",
+      "ipa": "/ˈtrænsfɜr/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-be344d08195843d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "transfer"
+      ],
+      "collocation": "make a transfer",
+      "usage": "Troca de transporte.",
+      "error": "Como nome destaque a primeira sílaba.",
+      "tts": "transfer"
+    },
+    {
+      "version": 1,
+      "id": "r-bb5dd52707674778",
+      "level": "A2",
+      "en": "direct train",
+      "pt": "trem direto",
+      "definition": "Trem sem necessidade de troca.",
+      "pronunciation": "di-rékt trêin",
+      "ipa": "/dəˈrɛkt treɪn/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-0db7d71580cc438d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "direct train"
+      ],
+      "collocation": "take a direct train",
+      "usage": "Trem sem necessidade de troca.",
+      "error": "Não implica ausência de paradas.",
+      "tts": "direct train"
+    },
+    {
+      "version": 1,
+      "id": "r-a9118c25ea8b4814",
+      "level": "A2",
+      "en": "station exit",
+      "pt": "saída da estação",
+      "definition": "Ponto para sair da estação.",
+      "pronunciation": "stêi-shan ég-zit",
+      "ipa": "/ˈsteɪʃən ˈɛɡzɪt/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-05211dc52b774880",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "station exit"
+      ],
+      "collocation": "at the station exit",
+      "usage": "Ponto para sair da estação.",
+      "error": "Exit vem depois.",
+      "tts": "station exit"
+    },
+    {
+      "version": 1,
+      "id": "r-86276cc8e0e64a99",
+      "level": "A2",
+      "en": "landmark",
+      "pt": "ponto de referência",
+      "definition": "Lugar fácil de reconhecer.",
+      "pronunciation": "lénd-marc",
+      "ipa": "/ˈlændmɑrk/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-2ff5eab1e3294b90",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landmark"
+      ],
+      "collocation": "local landmark",
+      "usage": "Lugar fácil de reconhecer.",
+      "error": "Landmark é uma palavra.",
+      "tts": "landmark"
+    },
+    {
+      "version": 1,
+      "id": "r-b0c2004ccca7436b",
+      "level": "A2",
+      "en": "clock tower",
+      "pt": "torre do relógio",
+      "definition": "Torre com relógio.",
+      "pronunciation": "clók táu-er",
+      "ipa": "/klɑk ˈtaʊər/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-9d21a6cc90dc4b6f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clock tower"
+      ],
+      "collocation": "by the clock tower",
+      "usage": "Torre com relógio.",
+      "error": "Use by para proximidade.",
+      "tts": "clock tower"
+    },
+    {
+      "version": 1,
+      "id": "r-acfc1625b2354c49",
+      "level": "A2",
+      "en": "round trip",
+      "pt": "ida e volta",
+      "definition": "Viagem com retorno.",
+      "pronunciation": "ráund trip",
+      "ipa": "/raʊnd trɪp/",
+      "pos": "substantivo",
+      "category": "If versus When",
+      "example": "r-f82247c07b7e4ca9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "round trip"
+      ],
+      "collocation": "make a round trip",
+      "usage": "Viagem com retorno.",
+      "error": "One way é só ida.",
+      "tts": "round trip"
+    },
+    {
+      "version": 1,
+      "id": "r-41fb9ac1a54a494b",
+      "level": "A2",
+      "en": "show around",
+      "pt": "mostrar o lugar",
+      "definition": "Guiar alguém pelo local.",
+      "pronunciation": "shôu a-ráund",
+      "ipa": "/ʃoʊ əˈraʊnd/",
+      "pos": "expressão",
+      "category": "If versus When",
+      "example": "r-0c69a0698c044bba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "show around"
+      ],
+      "collocation": "show someone around",
+      "usage": "Guiar alguém pelo local.",
+      "error": "Insira me entre os termos.",
+      "tts": "show around"
+    },
+    {
+      "version": 1,
+      "id": "r-09e15204dd0d49d2",
+      "level": "A2",
+      "en": "get lost",
+      "pt": "perder-se",
+      "definition": "Não saber o caminho.",
+      "pronunciation": "guét lóst",
+      "ipa": "/ɡɛt lɔst/",
+      "pos": "expressão",
+      "category": "If versus When",
+      "example": "r-c4231b773a834607",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get lost"
+      ],
+      "collocation": "get lost downtown",
+      "usage": "Não saber o caminho.",
+      "error": "Use get em vez de lose sozinho.",
+      "tts": "get lost"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-52ac579d63034c04",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-2119d3a4d560434a",
+      "example": "r-c253538f56354993",
+      "front": "arrival time",
+      "back": "hora de chegada",
+      "category": "If versus When",
+      "why": "Horário previsto de chegada."
+    },
+    {
+      "version": 1,
+      "id": "r-957a996cae0e4875",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-df48826d0c6044e0",
+      "example": "r-193d7eea243d4f1b",
+      "front": "get off",
+      "back": "descer",
+      "category": "If versus When",
+      "why": "Sair de um transporte coletivo."
+    },
+    {
+      "version": 1,
+      "id": "r-a8557337d51742ff",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-a3e8697caec044ee",
+      "example": "r-be344d08195843d9",
+      "front": "transfer",
+      "back": "baldeação",
+      "category": "If versus When",
+      "why": "Troca de transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-a702a02c11b54982",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-bb5dd52707674778",
+      "example": "r-0db7d71580cc438d",
+      "front": "direct train",
+      "back": "trem direto",
+      "category": "If versus When",
+      "why": "Trem sem necessidade de troca."
+    },
+    {
+      "version": 1,
+      "id": "r-39690d85ad1340d5",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-a9118c25ea8b4814",
+      "example": "r-05211dc52b774880",
+      "front": "station exit",
+      "back": "saída da estação",
+      "category": "If versus When",
+      "why": "Ponto para sair da estação."
+    },
+    {
+      "version": 1,
+      "id": "r-f282039a8b05478e",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-86276cc8e0e64a99",
+      "example": "r-2ff5eab1e3294b90",
+      "front": "landmark",
+      "back": "ponto de referência",
+      "category": "If versus When",
+      "why": "Lugar fácil de reconhecer."
+    },
+    {
+      "version": 1,
+      "id": "r-0e0df8909f8c460c",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-b0c2004ccca7436b",
+      "example": "r-9d21a6cc90dc4b6f",
+      "front": "clock tower",
+      "back": "torre do relógio",
+      "category": "If versus When",
+      "why": "Torre com relógio."
+    },
+    {
+      "version": 1,
+      "id": "r-9ebd648ebacc4eec",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-acfc1625b2354c49",
+      "example": "r-f82247c07b7e4ca9",
+      "front": "round trip",
+      "back": "ida e volta",
+      "category": "If versus When",
+      "why": "Viagem com retorno."
+    },
+    {
+      "version": 1,
+      "id": "r-127c1e4af0784826",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-41fb9ac1a54a494b",
+      "example": "r-0c69a0698c044bba",
+      "front": "show around",
+      "back": "mostrar o lugar",
+      "category": "If versus When",
+      "why": "Guiar alguém pelo local."
+    },
+    {
+      "version": 1,
+      "id": "r-faa518b87ca24a78",
+      "level": "A2",
+      "lesson": "a2-u13-choice",
+      "word": "r-09e15204dd0d49d2",
+      "example": "r-c4231b773a834607",
+      "front": "get lost",
+      "back": "perder-se",
+      "category": "If versus When",
+      "why": "Não saber o caminho."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-85d49b9b24f745bd",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escolha",
+      "prompt": "___ you come, I'll cook. (se, visita incerta)",
+      "difficulty": 1,
+      "options": [
+        "When",
+        "If",
+        "Who"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17d1458ef27141ba",
+        "value": "If",
+        "variants": [],
+        "why": "Visita incerta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3beabb395fe64dc6",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escolha",
+      "prompt": "___ we arrive, we'll call. (quando)",
+      "difficulty": 1,
+      "options": [
+        "If",
+        "When",
+        "What"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0188708608fc42e2",
+        "value": "When",
+        "variants": [],
+        "why": "Momento previsto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-737af9d2c333431c",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escolha",
+      "prompt": "When she ___, we'll leave.",
+      "difficulty": 1,
+      "options": [
+        "will arrive",
+        "arrives",
+        "arrive"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2d0ab154d61541a6",
+        "value": "arrives",
+        "variants": [],
+        "why": "Use presente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35d3485ef42a4414",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escolha",
+      "prompt": "If they ___ lost, they'll text.",
+      "difficulty": 1,
+      "options": [
+        "get",
+        "gets",
+        "will get"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5b8c11bd791943c0",
+        "value": "get",
+        "variants": [],
+        "why": "They pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10758ab478f4463e",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escolha",
+      "prompt": "Qual pressupõe que a viagem ocorrerá?",
+      "difficulty": 1,
+      "options": [
+        "If you travel, call me.",
+        "When you travel, call me.",
+        "You may travel."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f652e943b714404f",
+        "value": "When you travel, call me.",
+        "variants": [],
+        "why": "When projeta o momento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a3efc9225ae4dc8",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Lacuna",
+      "prompt": "___ (se) we miss the train, we'll walk.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d9dae17775b4fed",
+        "value": "If",
+        "variants": [],
+        "why": "Perder o trem é possível."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-87c55574f1e54bdb",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Lacuna",
+      "prompt": "___ (quando) I arrive, I'll text.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a9404d9e09aa40ae",
+        "value": "When",
+        "variants": [],
+        "why": "Marca tempo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-23a0adf2e215489b",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Lacuna",
+      "prompt": "When it ___ (stop), we'll get off.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c3b0734124ab4d65",
+        "value": "stops",
+        "variants": [],
+        "why": "It pede s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79fc2539dfaf4896",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Lacuna",
+      "prompt": "If Jo ___ (need) help, I'll go.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7d7773a6a3a34062",
+        "value": "needs",
+        "variants": [],
+        "why": "Jo é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-49bf3485062141bc",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escrita",
+      "prompt": "Corrija a oração temporal — When he will come, I'll call.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9928ea33dd7a46c4",
+        "value": "When he comes, I'll call.",
+        "variants": [],
+        "why": "Use comes."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dfef5dc72fc34fc4",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escrita",
+      "prompt": "Torne a visita incerta trocando When em When you visit, I'll cook.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cb3b4a8450e041cd",
+        "value": "If you visit, I'll cook.",
+        "variants": [],
+        "why": "If abre a possibilidade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6eed0c80d51242f9",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Escrita",
+      "prompt": "Comece por When — I'll text when I arrive.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0fb4e3718e0a4abf",
+        "value": "When I arrive, I'll text.",
+        "variants": [
+          "When I arrive, I will text."
+        ],
+        "why": "Separe por vírgula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9efdf26b989d4707",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza — If you get lost, call me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d8665e15fc0443db",
+        "value": "Se você se perder, me ligue.",
+        "variants": [
+          "Se se perder, me ligue."
+        ],
+        "why": "If indica possibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0c4c1a77c6524183",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza com when — Quando ele chegar, vou sair.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-55c2723614484b5d",
+        "value": "When he arrives, I'll leave.",
+        "variants": [
+          "When he arrives, I will leave."
+        ],
+        "why": "Presente com when."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c4c57a2c91264bf1",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza — I'll help if you ask.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e5ffe1dcfd634854",
+        "value": "Vou ajudar se você pedir.",
+        "variants": [
+          "Ajudarei se você pedir."
+        ],
+        "why": "A ajuda depende do pedido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choice",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-ee4b7a0dcc0842d6",
+    "en": "When the train stops, we'll get off. If it's raining, we'll take a taxi.",
+    "pt": "Quando o trem parar, vamos descer. Se estiver chovendo, pegaremos um táxi."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-82a23c411fb84eb9",
+    "level": "A2",
+    "title": "Meet at noon",
+    "en": "When Ana arrives, I'll meet her by the clock tower. If she has time, we'll walk through the old town before lunch.",
+    "pt": "Quando Ana chegar, vou encontrá-la junto à torre do relógio. Se ela tiver tempo, passearemos pelo centro histórico antes do almoço.",
+    "question": "De que depende o passeio?",
+    "answer": {
+      "version": 1,
+      "id": "r-b214ead5744c487b",
+      "value": "Do tempo de Ana.",
+      "variants": [
+        "De Ana ter tempo.",
+        "De ela ter tempo."
+      ],
+      "why": "If she has time torna o passeio incerto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "If she has time torna o passeio incerto.",
+    "minutes": 1,
+    "vocabulary": [
+      "arrival time",
+      "get off",
+      "transfer",
+      "direct train",
+      "station exit",
+      "landmark",
+      "clock tower",
+      "round trip",
+      "show around",
+      "get lost"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0e56a90531794406",
+    "level": "A2",
+    "en": "When we reach the station, we'll buy tickets. If there's a line, I'll wait.",
+    "pt": "Quando chegarmos à estação, compraremos passagens. Se houver fila, vou esperar.",
+    "question": "O que vão comprar?",
+    "answer": {
+      "version": 1,
+      "id": "r-6f3a72eacd28426d",
+      "value": "Passagens.",
+      "variants": [
+        "Bilhetes."
+      ],
+      "why": "Buy tickets é comprar passagens."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a9bb4d095d5547ec",
+    "level": "A2",
+    "prompt": "Combine uma chegada e uma possibilidade.",
+    "en": "When I arrive, I'll call. If you're free, we'll meet.",
+    "pt": "Quando chegar, ligarei. Se estiver livre, vamos nos encontrar.",
+    "criteria": [
+      "Use when para o previsto",
+      "Use if para a dúvida"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "arrival time",
+      "get off",
+      "transfer",
+      "direct train",
+      "station exit",
+      "landmark",
+      "clock tower",
+      "round trip",
+      "show around",
+      "get lost"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3d939e8e4380496d",
+    "level": "A2",
+    "context": "Na estação",
+    "objective": "Distinguir dúvida e expectativa;Marcar o momento de uma ação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6a7d8894e363446d",
+        "en": "When will you call?",
+        "pt": "Quando vai ligar?",
+        "speaker": "A",
+        "next": [
+          "r-ee18596fa50f4012"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ee18596fa50f4012",
+        "en": "When I get off.",
+        "pt": "Quando descer.",
+        "speaker": "B",
+        "next": [
+          "r-b09e1696471f41f0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b09e1696471f41f0",
+        "en": "What if I'm busy?",
+        "pt": "E se eu estiver ocupado?",
+        "speaker": "A",
+        "next": [
+          "r-b08e2605b57946cf"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b08e2605b57946cf",
+        "en": "I'll send a message.",
+        "pt": "Vou mandar uma mensagem.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u13-choice-exam",
+    "level": "A2",
+    "target": "a2-u13-choice",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-c5d7288580ad4004",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — When Jo ___ (arrive), we'll eat.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6a27b31ae5c54132",
+          "value": "arrives",
+          "variants": [],
+          "why": "Use o presente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-742df3f8ed204053",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga torre do relógio em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-eb5ca3b7b6ef4aa3",
+          "value": "clock tower",
+          "variants": [],
+          "why": "Clock vem primeiro."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-35ec5a88a870404e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "If I'm free, I'll visit. A visita está garantida?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d372169553144c61",
+          "value": "Não.",
+          "variants": [
+            "Não"
+          ],
+          "why": "Depende de tempo livre."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b60fe26df6194d87",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Combine um telefonema para quando chegar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3d436413d23248cd",
+          "value": "When I arrive, I'll call you.",
+          "variants": [],
+          "why": "Use when com presente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-14b9b84503b44897",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — When I leave, I'll text.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3c8c746cddd04ac9",
+          "value": "Quando eu sair, vou mandar mensagem.",
+          "variants": [
+            "Quando sair, mandarei uma mensagem."
+          ],
+          "why": "Text é enviar mensagem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2f37e67db3a34543",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde esperar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7815120acdd74d97",
+          "value": "Na saída.",
+          "variants": [
+            "Saída.",
+            "Junto à saída."
+          ],
+          "why": "Exit indica lugar."
+        },
+        "source": "When you get off, wait by the exit."
+      },
+      {
+        "version": 1,
+        "id": "r-0d4412f5e01a41f6",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Ofereça ajuda se alguém se perder.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6d1ceb8f2ca143ab",
+          "value": "If you get lost, I'll help you.",
+          "variants": [],
+          "why": "Use if para a hipótese."
+        }
+      }
+    ]
+  }
+}

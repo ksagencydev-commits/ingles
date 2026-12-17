@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-a-second-chance",
+  "version": 1,
+  "level": "A2",
+  "name": "A Second Chance",
+  "theme": "Esportes",
+  "size": "Curto",
+  "counts": [
+    46,
+    46
+  ],
+  "title": "A Second Chance",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 46,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-second-chance-c2680666",
+        "version": 1,
+        "en": "Last year I tried to join the school football team. I was fast, but I often missed the ball.",
+        "pt": "Ano passado tentei entrar no time de futebol da escola. Eu era rápida, mas muitas vezes errava a bola.",
+        "alternatives": [
+          "No ano passado tentei entrar no time de futebol da escola. Eu era rápida, mas muitas vezes errava a bola."
+        ],
+        "english": [
+          "Last year I tried to join the school football team. I was fast, but I frequently missed the ball."
+        ],
+        "synonyms": [
+          [
+            "team",
+            "time"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Missed the ball significa que ela não acertou a bola."
+      },
+      {
+        "id": "a2-text-a-second-chance-f1b512d5",
+        "version": 1,
+        "en": "Since then, I've practiced with my cousin every Sunday.",
+        "pt": "Desde então, tenho treinado com minha prima todos os domingos.",
+        "alternatives": [
+          "Desde então, tenho treinado com minha prima todo domingo."
+        ],
+        "english": [
+          "Since then, I have practiced with my cousin every Sunday."
+        ],
+        "synonyms": [
+          [
+            "since then",
+            "desde então"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Since then liga a tentativa anterior à rotina que continua."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-second-chance-6ccef6d1",
+        "version": 1,
+        "en": "Today the coach finally gave me a chance. I played for ten minutes and scored my first goal!",
+        "pt": "Hoje a treinadora finalmente me deu uma chance. Joguei por dez minutos e marquei meu primeiro gol!",
+        "alternatives": [
+          "Hoje a treinadora finalmente me deu uma chance. Joguei por dez minutos e fiz meu primeiro gol!"
+        ],
+        "english": [
+          "Today the coach finally gave me an opportunity. I played for ten minutes and scored my first goal!"
+        ],
+        "synonyms": [
+          [
+            "coach",
+            "treinadora"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "ten"
+        ],
+        "weight": 34,
+        "why": "For indica a duração da participação no jogo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "team · time",
+    "since then · desde então",
+    "coach · treinadora"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-second-chance-question",
+      "version": 1,
+      "prompt": "Quantos minutos a narradora jogou?",
+      "value": "Dez minutos.",
+      "variants": [],
+      "why": "A duração aparece logo depois da entrada em campo."
+    }
+  ]
+}

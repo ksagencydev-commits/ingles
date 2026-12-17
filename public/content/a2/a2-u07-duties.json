@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "a2-u07-duties",
+  "level": "A2",
+  "unit": "a2-u07",
+  "title": "Diferenças entre obrigação e conselho",
+  "pt": "Na clínica",
+  "objectives": [
+    "Separar regras de recomendações",
+    "Interpretar avisos"
+  ],
+  "requires": [
+    "a2-u07-have-to"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b816f7ffec7c44aa",
+      "title": "Para que serve",
+      "body": "Na clínica o aviso diz You must show your ID. É uma exigência. Uma amiga comenta You should bring a book. Ela pensa no tempo de espera e oferece uma ideia útil. O livro não é condição para entrar."
+    },
+    {
+      "version": 1,
+      "id": "r-8a73f619cd784bf9",
+      "title": "Como usar",
+      "body": "Must e have to podem expressar a mesma obrigação. Have to é comum ao explicar procedimentos. Should comunica o que parece uma boa ideia. Observe se a pessoa está lendo uma regra ou oferecendo uma sugestão."
+    },
+    {
+      "version": 1,
+      "id": "r-58f7ce2092174c45",
+      "title": "Compare e pratique",
+      "body": "You shouldn't call late desaconselha uma ligação. You mustn't call late a proíbe. You don't have to call dispensa a ligação. Antes de traduzir, pergunte se a ação é proibida, opcional ou apenas pouco recomendada."
+    }
+  ],
+  "table": [
+    [
+      "must sign",
+      "assinatura obrigatória"
+    ],
+    [
+      "should sign",
+      "assinatura recomendada"
+    ],
+    [
+      "don't have to sign",
+      "assinatura opcional"
+    ]
+  ],
+  "summary": "O contexto determina a força do pedido.",
+  "mistakes": [
+    "Should não torna uma escolha obrigatória.",
+    "Don't have to permite agir."
+  ],
+  "expressions": [
+    "by law",
+    "as a rule",
+    "in my opinion"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8046aa2cb6154e17",
+      "en": "You must stay in the waiting room.",
+      "pt": "Você deve ficar na sala de espera."
+    },
+    {
+      "version": 1,
+      "id": "r-eda0fa78f1b344fd",
+      "en": "You should bring your appointment card.",
+      "pt": "Convém trazer seu cartão de consulta."
+    },
+    {
+      "version": 1,
+      "id": "r-4fb83f53ea744c83",
+      "en": "Visitors must show ID.",
+      "pt": "Visitantes devem mostrar identificação."
+    },
+    {
+      "version": 1,
+      "id": "r-aaea6673f9474224",
+      "en": "We must get a signature.",
+      "pt": "Devemos obter uma assinatura."
+    },
+    {
+      "version": 1,
+      "id": "r-ea0f3105e3f94e3d",
+      "en": "You should join the queue.",
+      "pt": "Você deveria entrar na fila."
+    },
+    {
+      "version": 1,
+      "id": "r-d2819551b3ab472c",
+      "en": "You must silence your phone.",
+      "pt": "É preciso silenciar o celular."
+    },
+    {
+      "version": 1,
+      "id": "r-8a6981eee6e945ca",
+      "en": "You have to wear a visitor badge.",
+      "pt": "É preciso usar crachá de visitante."
+    },
+    {
+      "version": 1,
+      "id": "r-b4f10005a2a94761",
+      "en": "ID is required.",
+      "pt": "A identificação é obrigatória."
+    },
+    {
+      "version": 1,
+      "id": "r-b4c0e525b7ce4d02",
+      "en": "Early arrival is recommended.",
+      "pt": "Recomenda-se chegar cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-9e50108a5f3849d8",
+      "en": "You must ask for permission.",
+      "pt": "Você deve pedir permissão."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-44a97055399c474e",
+      "level": "A2",
+      "en": "waiting room",
+      "pt": "sala de espera",
+      "definition": "Espaço para aguardar.",
+      "pronunciation": "uêi-tin rúm",
+      "ipa": "/ˈweɪtɪŋ ruːm/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-8046aa2cb6154e17",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "waiting room"
+      ],
+      "collocation": "in the waiting room",
+      "usage": "Espaço para aguardar.",
+      "error": "Mantenha ing.",
+      "tts": "waiting room"
+    },
+    {
+      "version": 1,
+      "id": "r-9cb2602f1357471f",
+      "level": "A2",
+      "en": "appointment card",
+      "pt": "cartão de consulta",
+      "definition": "Registro do horário.",
+      "pronunciation": "a-póint-ment card",
+      "ipa": "/əˈpɔɪntmənt kɑrd/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-eda0fa78f1b344fd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "appointment card"
+      ],
+      "collocation": "bring an appointment card",
+      "usage": "Registro do horário.",
+      "error": "Use an.",
+      "tts": "appointment card"
+    },
+    {
+      "version": 1,
+      "id": "r-3e546dba0c724685",
+      "level": "A2",
+      "en": "ID",
+      "pt": "identificação",
+      "definition": "Documento de identificação.",
+      "pronunciation": "ái dí",
+      "ipa": "/aɪ diː/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-4fb83f53ea744c83",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ID"
+      ],
+      "collocation": "show ID",
+      "usage": "Documento de identificação.",
+      "error": "Leia as letras separadas.",
+      "tts": "ID"
+    },
+    {
+      "version": 1,
+      "id": "r-8ec2d28a33ac4ec4",
+      "level": "A2",
+      "en": "signature",
+      "pt": "assinatura",
+      "definition": "Nome assinado.",
+      "pronunciation": "síg-na-tcher",
+      "ipa": "/ˈsɪɡnətʃər/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-aaea6673f9474224",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signature"
+      ],
+      "collocation": "need a signature",
+      "usage": "Nome assinado.",
+      "error": "Pronuncie o g.",
+      "tts": "signature"
+    },
+    {
+      "version": 1,
+      "id": "r-e70d6849f15a431a",
+      "level": "A2",
+      "en": "queue",
+      "pt": "fila",
+      "definition": "Pessoas aguardando em ordem.",
+      "pronunciation": "quiú",
+      "ipa": "/kjuː/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-ea0f3105e3f94e3d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "queue"
+      ],
+      "collocation": "join the queue",
+      "usage": "Pessoas aguardando em ordem.",
+      "error": "Uma só sílaba.",
+      "tts": "queue"
+    },
+    {
+      "version": 1,
+      "id": "r-99b78c286ada4796",
+      "level": "A2",
+      "en": "silence",
+      "pt": "silenciar",
+      "definition": "Desativar o som.",
+      "pronunciation": "sái-lans",
+      "ipa": "/ˈsaɪləns/",
+      "pos": "verbo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-d2819551b3ab472c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "silence"
+      ],
+      "collocation": "silence a phone",
+      "usage": "Desativar o som.",
+      "error": "Silent é adjetivo.",
+      "tts": "silence"
+    },
+    {
+      "version": 1,
+      "id": "r-39d1c0e1e32743ba",
+      "level": "A2",
+      "en": "visitor badge",
+      "pt": "crachá de visitante",
+      "definition": "Identifica quem visita.",
+      "pronunciation": "ví-zi-ter bédj",
+      "ipa": "/ˈvɪzɪtər bædʒ/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-8a6981eee6e945ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "visitor badge"
+      ],
+      "collocation": "wear a visitor badge",
+      "usage": "Identifica quem visita.",
+      "error": "Visitor fica no singular.",
+      "tts": "visitor badge"
+    },
+    {
+      "version": 1,
+      "id": "r-7e6ddf2a6e534094",
+      "level": "A2",
+      "en": "required",
+      "pt": "obrigatório",
+      "definition": "Exigido pelo local.",
+      "pronunciation": "ri-cuái-erd",
+      "ipa": "/rɪˈkwaɪərd/",
+      "pos": "adjetivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-b4f10005a2a94761",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "required"
+      ],
+      "collocation": "required document",
+      "usage": "Exigido pelo local.",
+      "error": "Não significa sugerido.",
+      "tts": "required"
+    },
+    {
+      "version": 1,
+      "id": "r-0f71a51d24304d67",
+      "level": "A2",
+      "en": "recommended",
+      "pt": "recomendado",
+      "definition": "Considerado conveniente.",
+      "pronunciation": "re-ca-mén-did",
+      "ipa": "/ˌrɛkəˈmɛndɪd/",
+      "pos": "adjetivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-b4c0e525b7ce4d02",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recommended"
+      ],
+      "collocation": "recommended time",
+      "usage": "Considerado conveniente.",
+      "error": "Dobre o m.",
+      "tts": "recommended"
+    },
+    {
+      "version": 1,
+      "id": "r-c1360552127f49a9",
+      "level": "A2",
+      "en": "permission",
+      "pt": "permissão",
+      "definition": "Autorização para agir.",
+      "pronunciation": "per-mí-shan",
+      "ipa": "/pərˈmɪʃən/",
+      "pos": "substantivo",
+      "category": "Diferenças entre obrigação e conselho",
+      "example": "r-9e50108a5f3849d8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "permission"
+      ],
+      "collocation": "ask for permission",
+      "usage": "Autorização para agir.",
+      "error": "Evite a permission.",
+      "tts": "permission"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-7ad0b3eeccc44268",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-44a97055399c474e",
+      "example": "r-8046aa2cb6154e17",
+      "front": "waiting room",
+      "back": "sala de espera",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Espaço para aguardar."
+    },
+    {
+      "version": 1,
+      "id": "r-171790c19c80436c",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-9cb2602f1357471f",
+      "example": "r-eda0fa78f1b344fd",
+      "front": "appointment card",
+      "back": "cartão de consulta",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Registro do horário."
+    },
+    {
+      "version": 1,
+      "id": "r-211763b374df4681",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-3e546dba0c724685",
+      "example": "r-4fb83f53ea744c83",
+      "front": "ID",
+      "back": "identificação",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Documento de identificação."
+    },
+    {
+      "version": 1,
+      "id": "r-6f5032eecbf4424b",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-8ec2d28a33ac4ec4",
+      "example": "r-aaea6673f9474224",
+      "front": "signature",
+      "back": "assinatura",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Nome assinado."
+    },
+    {
+      "version": 1,
+      "id": "r-04d557b3ce834295",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-e70d6849f15a431a",
+      "example": "r-ea0f3105e3f94e3d",
+      "front": "queue",
+      "back": "fila",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Pessoas aguardando em ordem."
+    },
+    {
+      "version": 1,
+      "id": "r-8549b37e4f9248ca",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-99b78c286ada4796",
+      "example": "r-d2819551b3ab472c",
+      "front": "silence",
+      "back": "silenciar",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Desativar o som."
+    },
+    {
+      "version": 1,
+      "id": "r-2321f20faf0f4578",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-39d1c0e1e32743ba",
+      "example": "r-8a6981eee6e945ca",
+      "front": "visitor badge",
+      "back": "crachá de visitante",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Identifica quem visita."
+    },
+    {
+      "version": 1,
+      "id": "r-f7cec7e8f09a4553",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-7e6ddf2a6e534094",
+      "example": "r-b4f10005a2a94761",
+      "front": "required",
+      "back": "obrigatório",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Exigido pelo local."
+    },
+    {
+      "version": 1,
+      "id": "r-258669c3f44f4070",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-0f71a51d24304d67",
+      "example": "r-b4c0e525b7ce4d02",
+      "front": "recommended",
+      "back": "recomendado",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Considerado conveniente."
+    },
+    {
+      "version": 1,
+      "id": "r-f596174bf44442bc",
+      "level": "A2",
+      "lesson": "a2-u07-duties",
+      "word": "r-c1360552127f49a9",
+      "example": "r-9e50108a5f3849d8",
+      "front": "permission",
+      "back": "permissão",
+      "category": "Diferenças entre obrigação e conselho",
+      "why": "Autorização para agir."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7ed24645ca1641c3",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escolha",
+      "prompt": "Qual indica conselho?",
+      "difficulty": 1,
+      "options": [
+        "You must call.",
+        "You should call.",
+        "You have to call."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eec36c6f3c124abe",
+        "value": "You should call.",
+        "variants": [],
+        "why": "Should recomenda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duties",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-00a8f0386b96456c",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escolha",
+      "prompt": "Entry rule — You ___ show ID. (obrigação)",
+      "difficulty": 1,
+      "options": [
+        "should",
+        "must",
+        "can"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f6450846b6f54a8f",
+        "value": "must",
+        "variants": [],
+        "why": "A entrada exige documento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duties",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-584970e9df6d430b",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escolha",
+      "prompt": "Books are optional. You ___ bring one.",
+      "difficulty": 1,
+      "options": [
+        "mustn't",
+        "must",
+        "don't have to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2cac9ba5e4c346b1",
+        "value": "don't have to",
+        "variants": [],
+        "why": "Pode escolher."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duties",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-05a5d0c8822c40f1",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escolha",
+      "prompt": "Qual aviso expressa proibição?",
+      "difficulty": 1,
+      "options": [
+        "You mustn't enter.",
+        "You shouldn't enter.",
+        "You can enter."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-33a7256e27c94762",
+        "value": "You mustn't enter.",
+        "variants": [],
+        "why": "Mustn't impede."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duties",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5243b312cb3c4adb",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escolha",
+      "prompt": "Qual palavra indica exigência?",
+      "difficulty": 1,
+      "options": [
+        "optional",
+        "required",
+        "recommended"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2c9794457cb14b23",
+        "value": "required",
+        "variants": [],
+        "why": "É obrigatório."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duties",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95c4f53069c241b1",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Lacuna",
+      "prompt": "You ___ wait here. (conselho, use should)",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5b24e8f7dd014b17",
+        "value": "should",
+        "variants": [],
+        "why": "Should sugere."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duties",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d98de7f0e8b04410",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Lacuna",
+      "prompt": "We ___ (have) to sign in.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-809a20e8f17245b0",
+        "value": "have",
+        "variants": [],
+        "why": "We pede have."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duties",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c160ccb8eb774cbc",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Lacuna",
+      "prompt": "You ___ take photos. (proibição, contraia must not)",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ee6380f648c4d8a",
+        "value": "mustn't",
+        "variants": [],
+        "why": "Not proíbe."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duties",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bd8414aac914eca",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Lacuna",
+      "prompt": "She ___ (have) to show ID.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9119aec526364e76",
+        "value": "has",
+        "variants": [],
+        "why": "She pede has."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duties",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ec97926260c74138",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escrita",
+      "prompt": "Suavize You must leave usando should.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec6b6270818e4d48",
+        "value": "You should leave.",
+        "variants": [],
+        "why": "Passa a ser sugestão."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duties",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc64ca1e00d14c0b",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escrita",
+      "prompt": "Transforme You should listen em exigência com must.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-26aef57021474678",
+        "value": "You must listen.",
+        "variants": [],
+        "why": "Must reforça."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duties",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-32031725ef614cee",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Escrita",
+      "prompt": "Torne opcional You have to call usando don't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fb1fb688d5b141b8",
+        "value": "You don't have to call.",
+        "variants": [],
+        "why": "A necessidade desaparece."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duties",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b21803c60e14f1b",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — Você deveria ligar antes.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30a5efc16aee4d12",
+        "value": "You should call first.",
+        "variants": [
+          "You should call ahead."
+        ],
+        "why": "Conselho."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duties",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-411e8f2c97ae4b0a",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Tradução",
+      "prompt": "Traduza — ID is required.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30e9419d5ec54a79",
+        "value": "É obrigatório apresentar identificação.",
+        "variants": [
+          "A identificação é obrigatória."
+        ],
+        "why": "Required exige."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duties",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-094f3d1c2dae4675",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-duties",
+      "kind": "Tradução",
+      "prompt": "Traduza com mustn't — É proibido entrar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-20a457eda4544f77",
+        "value": "You mustn't enter.",
+        "variants": [
+          "You mustn't go in."
+        ],
+        "why": "Ação proibida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duties",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a861168852144889",
+    "en": "You must check in at the desk. You should keep your ticket handy.",
+    "pt": "Você precisa se apresentar no balcão. Convém deixar a senha à mão."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-bc89da125da544f7",
+    "level": "A2",
+    "title": "Morning visit",
+    "en": "A badge is required for every visitor. Staff recommend a small bag because there isn't much space beside the chairs.",
+    "pt": "Um crachá é obrigatório para cada visitante. A equipe recomenda uma bolsa pequena porque há pouco espaço junto às cadeiras.",
+    "question": "Qual item é obrigatório?",
+    "answer": {
+      "version": 1,
+      "id": "r-2fec9f6f5a4a48f2",
+      "value": "Crachá.",
+      "variants": [
+        "Um crachá."
+      ],
+      "why": "Bag é apenas sugestão."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Bag é apenas sugestão.",
+    "minutes": 1,
+    "vocabulary": [
+      "waiting room",
+      "appointment card",
+      "ID",
+      "signature",
+      "queue",
+      "silence",
+      "visitor badge",
+      "required",
+      "recommended",
+      "permission"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d12627c774cc4c38",
+    "level": "A2",
+    "en": "You must sign here. You should keep a copy at home.",
+    "pt": "Você deve assinar aqui. Convém guardar uma cópia em casa.",
+    "question": "Onde convém guardar a cópia?",
+    "answer": {
+      "version": 1,
+      "id": "r-15462e18141a461c",
+      "value": "Em casa.",
+      "variants": [
+        "Casa."
+      ],
+      "why": "At home indica o local."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a9375a1c055a4214",
+    "level": "A2",
+    "prompt": "Apresente uma regra e uma dica.",
+    "en": "You must register. You should arrive early.",
+    "pt": "Você precisa se cadastrar. Convém chegar cedo.",
+    "criteria": [
+      "Use must",
+      "Alterne para should"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "waiting room",
+      "appointment card",
+      "ID",
+      "signature",
+      "queue",
+      "silence",
+      "visitor badge",
+      "required",
+      "recommended",
+      "permission"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-831021357880411d",
+    "level": "A2",
+    "context": "No balcão",
+    "objective": "Separar regras de recomendações;Interpretar avisos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-72812293873e4671",
+        "en": "Must I sign both pages?",
+        "pt": "Preciso assinar as duas páginas?",
+        "speaker": "A",
+        "next": [
+          "r-73c6be23e7554213"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-73c6be23e7554213",
+        "en": "Just the first one.",
+        "pt": "Só a primeira.",
+        "speaker": "B",
+        "next": [
+          "r-e638acbe3cd74032"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e638acbe3cd74032",
+        "en": "Should I keep the second?",
+        "pt": "Devo guardar a segunda?",
+        "speaker": "A",
+        "next": [
+          "r-f91dfbdd598641ca"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f91dfbdd598641ca",
+        "en": "Yes, it has our number.",
+        "pt": "Sim, tem nosso número.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u07-duties-exam",
+    "level": "A2",
+    "target": "a2-u07-duties",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5e52bb3825694f46",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Torne You should stop obrigatório com must.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6cf1806b9d444f7b",
+          "value": "You must stop.",
+          "variants": [],
+          "why": "Must exige."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e71b89d23bc4b90",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer sala de espera?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fbf454ace00e4c9b",
+          "value": "waiting room",
+          "variants": [],
+          "why": "Espaço para aguardar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3bfd013b40f9419f",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "A photo is optional. A foto é obrigatória?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f32e1a48f67e4856",
+          "value": "Não.",
+          "variants": [
+            "Não"
+          ],
+          "why": "Optional deixa a escolha."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1e4091e1833b46b5",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma recomendação sobre a fila.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ca8f5560b7e748b0",
+          "value": "You should join the queue.",
+          "variants": [],
+          "why": "Use should."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4412957f59bf4a1d",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We must register.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a988238f975447cc",
+          "value": "Devemos nos cadastrar.",
+          "variants": [
+            "Temos que nos cadastrar."
+          ],
+          "why": "É necessário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e7f82ed111d143dd",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual objeto precisa ficar sem som?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6d85af4606704727",
+          "value": "Celular.",
+          "variants": [
+            "O celular.",
+            "Telefone."
+          ],
+          "why": "Silence significa silenciar."
+        },
+        "source": "You must silence your phone here."
+      },
+      {
+        "version": 1,
+        "id": "r-594750d7e8444cb0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Dispense a apresentação de foto.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-76f8e7c72cb249bf",
+          "value": "You don't have to show a photo.",
+          "variants": [],
+          "why": "Use don't have to."
+        }
+      }
+    ]
+  }
+}

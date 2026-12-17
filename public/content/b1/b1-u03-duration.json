@@ -1,0 +1,1103 @@
+{
+  "version": 1,
+  "id": "b1-u03-duration",
+  "level": "B1",
+  "unit": "b1-u03",
+  "title": "Duração e continuidade",
+  "pt": "Voluntariado de longo prazo",
+  "objectives": [
+    "Expressar início e duração",
+    "Contrastar períodos abertos e encerrados"
+  ],
+  "requires": [
+    "b1-u03-result"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b82ace20c0f64d5f",
+      "title": "Para que serve",
+      "body": "Em português, há pode introduzir tanto uma duração atual quanto um fato passado. Compare Trabalho aqui há três anos com Comecei aqui há três anos. Em inglês, diga I've been working here for three years e I started here three years ago."
+    },
+    {
+      "version": 1,
+      "id": "r-10ebdd118090447a",
+      "title": "Como usar",
+      "body": "Use since antes de uma data ou de uma oração que identifica o início. We've been helping since the center opened. A abertura ocorreu no passado e o trabalho continua."
+    },
+    {
+      "version": 1,
+      "id": "r-095deeeccc254109",
+      "title": "Compare e pratique",
+      "body": "For também cabe em períodos encerrados. I volunteered for a year and then moved indica um período terminado. Ao responder How long have you been volunteering?, deixe claro se continua ativo hoje."
+    }
+  ],
+  "table": [
+    [
+      "for three months",
+      "há três meses"
+    ],
+    [
+      "since March",
+      "desde março"
+    ],
+    [
+      "three months ago",
+      "três meses atrás"
+    ],
+    [
+      "since I moved",
+      "desde que me mudei"
+    ]
+  ],
+  "summary": "For mede duração, since aponta o início e ago situa um fato passado.",
+  "mistakes": [
+    "Evite since two years.",
+    "Não combine ago com o Present Perfect para datar um fato."
+  ],
+  "expressions": [
+    "ever since",
+    "for a while",
+    "since then"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-6ddf9c2e9eda4ab6",
+      "en": "I've been volunteering since June.",
+      "pt": "Faço trabalho voluntário desde junho."
+    },
+    {
+      "version": 1,
+      "id": "r-8c2cb721b83e4016",
+      "en": "Our shelter opened a year ago.",
+      "pt": "Nosso abrigo abriu há um ano."
+    },
+    {
+      "version": 1,
+      "id": "r-b1f3ee4e6a77459f",
+      "en": "We've been organizing fundraising events.",
+      "pt": "Temos organizado eventos beneficentes."
+    },
+    {
+      "version": 1,
+      "id": "r-da09916edda94e31",
+      "en": "We've been collecting donations for months.",
+      "pt": "Arrecadamos doações há meses."
+    },
+    {
+      "version": 1,
+      "id": "r-5b0e03af47d24542",
+      "en": "I've supported this charity since 2020.",
+      "pt": "Apoio essa instituição desde 2020."
+    },
+    {
+      "version": 1,
+      "id": "r-71e5632aeaff4587",
+      "en": "Our coordinator started last year.",
+      "pt": "Nosso coordenador começou no ano passado."
+    },
+    {
+      "version": 1,
+      "id": "r-1ba0e50bc22046b6",
+      "en": "The project is ongoing.",
+      "pt": "O projeto está em andamento."
+    },
+    {
+      "version": 1,
+      "id": "r-7fb266d8626d4ab6",
+      "en": "I've been doing temporary work.",
+      "pt": "Tenho feito trabalho temporário."
+    },
+    {
+      "version": 1,
+      "id": "r-7046dae3e823491f",
+      "en": "I've had a regular shift since May.",
+      "pt": "Tenho um turno fixo desde maio."
+    },
+    {
+      "version": 1,
+      "id": "r-0c25e5f54f1f4d0e",
+      "en": "We met in May and have worked together ever since.",
+      "pt": "Conhecemo-nos em maio e trabalhamos juntos desde então."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-23063afc30354df9",
+      "level": "B1",
+      "en": "volunteer",
+      "pt": "trabalhar como voluntário",
+      "definition": "Oferecer trabalho voluntário.",
+      "pronunciation": "vó-lan-tír",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "pos": "verbo",
+      "category": "Duração e continuidade",
+      "example": "r-6ddf9c2e9eda4ab6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "volunteer"
+      ],
+      "collocation": "volunteer at a shelter",
+      "usage": "Oferecer trabalho voluntário.",
+      "error": "Como nome indica pessoa.",
+      "tts": "volunteer"
+    },
+    {
+      "version": 1,
+      "id": "r-db3513beadd4451a",
+      "level": "B1",
+      "en": "shelter",
+      "pt": "abrigo",
+      "definition": "Local de proteção.",
+      "pronunciation": "chél-ter",
+      "ipa": "/ˈʃɛltɚ/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-8c2cb721b83e4016",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shelter"
+      ],
+      "collocation": "animal shelter",
+      "usage": "Local de proteção.",
+      "error": "Não significa apenas casa.",
+      "tts": "shelter"
+    },
+    {
+      "version": 1,
+      "id": "r-1c37b04263924dfc",
+      "level": "B1",
+      "en": "fundraising",
+      "pt": "arrecadação de fundos",
+      "definition": "Ação para obter recursos.",
+      "pronunciation": "fând-rêi-zing",
+      "ipa": "/ˈfʌndreɪzɪŋ/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-b1f3ee4e6a77459f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fundraising"
+      ],
+      "collocation": "fundraising event",
+      "usage": "Ação para obter recursos.",
+      "error": "Não é o dinheiro em si.",
+      "tts": "fundraising"
+    },
+    {
+      "version": 1,
+      "id": "r-86ca83194f364350",
+      "level": "B1",
+      "en": "donation",
+      "pt": "doação",
+      "definition": "Contribuição oferecida.",
+      "pronunciation": "dou-nêi-chan",
+      "ipa": "/doʊˈneɪʃən/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-da09916edda94e31",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "donation"
+      ],
+      "collocation": "collect donations",
+      "usage": "Contribuição oferecida.",
+      "error": "Donate é verbo.",
+      "tts": "donation"
+    },
+    {
+      "version": 1,
+      "id": "r-c8e5b4237bfe4b57",
+      "level": "B1",
+      "en": "charity",
+      "pt": "instituição beneficente",
+      "definition": "Organização de ajuda.",
+      "pronunciation": "tché-ra-ti",
+      "ipa": "/ˈtʃærəti/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-5b0e03af47d24542",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "charity"
+      ],
+      "collocation": "local charity",
+      "usage": "Organização de ajuda.",
+      "error": "Plural charities.",
+      "tts": "charity"
+    },
+    {
+      "version": 1,
+      "id": "r-e9c4b88388d64c98",
+      "level": "B1",
+      "en": "coordinator",
+      "pt": "coordenador",
+      "definition": "Pessoa que organiza ações.",
+      "pronunciation": "cou-ór-di-nei-ter",
+      "ipa": "/koʊˈɔrdəneɪtɚ/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-71e5632aeaff4587",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "coordinator"
+      ],
+      "collocation": "project coordinator",
+      "usage": "Pessoa que organiza ações.",
+      "error": "Não omita o segundo o.",
+      "tts": "coordinator"
+    },
+    {
+      "version": 1,
+      "id": "r-75de630d09eb46a1",
+      "level": "B1",
+      "en": "ongoing",
+      "pt": "em andamento",
+      "definition": "Ainda não concluído.",
+      "pronunciation": "ón-gou-ing",
+      "ipa": "/ˈɑnɡoʊɪŋ/",
+      "pos": "adjetivo",
+      "category": "Duração e continuidade",
+      "example": "r-1ba0e50bc22046b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ongoing"
+      ],
+      "collocation": "ongoing project",
+      "usage": "Ainda não concluído.",
+      "error": "Não significa permanente.",
+      "tts": "ongoing"
+    },
+    {
+      "version": 1,
+      "id": "r-b3a429a2dc754ba2",
+      "level": "B1",
+      "en": "temporary",
+      "pt": "temporário",
+      "definition": "Com prazo limitado.",
+      "pronunciation": "tém-pa-ré-ri",
+      "ipa": "/ˈtɛmpərɛri/",
+      "pos": "adjetivo",
+      "category": "Duração e continuidade",
+      "example": "r-7fb266d8626d4ab6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "temporary"
+      ],
+      "collocation": "temporary role",
+      "usage": "Com prazo limitado.",
+      "error": "Não significa atual.",
+      "tts": "temporary"
+    },
+    {
+      "version": 1,
+      "id": "r-b88cdcc75b994ca5",
+      "level": "B1",
+      "en": "regular shift",
+      "pt": "turno fixo",
+      "definition": "Período recorrente de trabalho.",
+      "pronunciation": "ré-guiu-ler chift",
+      "ipa": "/ˈrɛɡjəlɚ ʃɪft/",
+      "pos": "substantivo",
+      "category": "Duração e continuidade",
+      "example": "r-7046dae3e823491f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "regular shift"
+      ],
+      "collocation": "work a regular shift",
+      "usage": "Período recorrente de trabalho.",
+      "error": "Shift aqui não é tecla.",
+      "tts": "regular shift"
+    },
+    {
+      "version": 1,
+      "id": "r-003e9293d88a4a3b",
+      "level": "B1",
+      "en": "ever since",
+      "pt": "desde então",
+      "definition": "Destaca continuidade desde um evento.",
+      "pronunciation": "é-ver sins",
+      "ipa": "/ˈɛvɚ sɪns/",
+      "pos": "expressão",
+      "category": "Duração e continuidade",
+      "example": "r-0c25e5f54f1f4d0e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ever since"
+      ],
+      "collocation": "ever since then",
+      "usage": "Destaca continuidade desde um evento.",
+      "error": "Não significa para sempre.",
+      "tts": "ever since"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c8b1c90b94bd4047",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-23063afc30354df9",
+      "example": "r-6ddf9c2e9eda4ab6",
+      "front": "volunteer",
+      "back": "trabalhar como voluntário",
+      "category": "Duração e continuidade",
+      "why": "Oferecer trabalho voluntário."
+    },
+    {
+      "version": 1,
+      "id": "r-8235405c5b974351",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-db3513beadd4451a",
+      "example": "r-8c2cb721b83e4016",
+      "front": "shelter",
+      "back": "abrigo",
+      "category": "Duração e continuidade",
+      "why": "Local de proteção."
+    },
+    {
+      "version": 1,
+      "id": "r-e68f3e00d3714d26",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-1c37b04263924dfc",
+      "example": "r-b1f3ee4e6a77459f",
+      "front": "fundraising",
+      "back": "arrecadação de fundos",
+      "category": "Duração e continuidade",
+      "why": "Ação para obter recursos."
+    },
+    {
+      "version": 1,
+      "id": "r-af5b631b7770413f",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-86ca83194f364350",
+      "example": "r-da09916edda94e31",
+      "front": "donation",
+      "back": "doação",
+      "category": "Duração e continuidade",
+      "why": "Contribuição oferecida."
+    },
+    {
+      "version": 1,
+      "id": "r-73b1f5e6c63c4d1a",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-c8e5b4237bfe4b57",
+      "example": "r-5b0e03af47d24542",
+      "front": "charity",
+      "back": "instituição beneficente",
+      "category": "Duração e continuidade",
+      "why": "Organização de ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-8d7554a20a9d4b14",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-e9c4b88388d64c98",
+      "example": "r-71e5632aeaff4587",
+      "front": "coordinator",
+      "back": "coordenador",
+      "category": "Duração e continuidade",
+      "why": "Pessoa que organiza ações."
+    },
+    {
+      "version": 1,
+      "id": "r-8438a7dac4a94d84",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-75de630d09eb46a1",
+      "example": "r-1ba0e50bc22046b6",
+      "front": "ongoing",
+      "back": "em andamento",
+      "category": "Duração e continuidade",
+      "why": "Ainda não concluído."
+    },
+    {
+      "version": 1,
+      "id": "r-efa93919214f4038",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-b3a429a2dc754ba2",
+      "example": "r-7fb266d8626d4ab6",
+      "front": "temporary",
+      "back": "temporário",
+      "category": "Duração e continuidade",
+      "why": "Com prazo limitado."
+    },
+    {
+      "version": 1,
+      "id": "r-e7109362396f4ac9",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-b88cdcc75b994ca5",
+      "example": "r-7046dae3e823491f",
+      "front": "regular shift",
+      "back": "turno fixo",
+      "category": "Duração e continuidade",
+      "why": "Período recorrente de trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-9536054582424f2a",
+      "level": "B1",
+      "lesson": "b1-u03-duration",
+      "word": "r-003e9293d88a4a3b",
+      "example": "r-0c25e5f54f1f4d0e",
+      "front": "ever since",
+      "back": "desde então",
+      "category": "Duração e continuidade",
+      "why": "Destaca continuidade desde um evento."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-dae51e90c2c145f2",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escolha",
+      "prompt": "I've been volunteering ___ 2021.",
+      "difficulty": 2,
+      "options": [
+        "since",
+        "for",
+        "ago"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-513078d2969e4551",
+        "value": "since",
+        "variants": [],
+        "why": "Ano marca início."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df14a190874540c5",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escolha",
+      "prompt": "We started two years ___.",
+      "difficulty": 2,
+      "options": [
+        "ago",
+        "since",
+        "for"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-31cc697057394152",
+        "value": "ago",
+        "variants": [],
+        "why": "Ago vem após duração passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0510be4df7644d6a",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escolha",
+      "prompt": "She's been helping ___ six weeks.",
+      "difficulty": 2,
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-405ce48a13d34d9c",
+        "value": "for",
+        "variants": [],
+        "why": "Six weeks mede tempo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-68bb5a048e654ff6",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escolha",
+      "prompt": "We've worked here since the center ___. Use open.",
+      "difficulty": 2,
+      "options": [
+        "opened",
+        "opens",
+        "opening"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bbcf7cea3c184082",
+        "value": "opened",
+        "variants": [],
+        "why": "A abertura ocorreu no passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-121cbc2b964e430e",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escolha",
+      "prompt": "Qual indica atividade encerrada?",
+      "difficulty": 2,
+      "options": [
+        "I worked there for a year and left.",
+        "I've been working there since May.",
+        "I'm still working there."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0adb294035cc4026",
+        "value": "I worked there for a year and left.",
+        "variants": [],
+        "why": "Left confirma fim."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c8d3bfc5b7c14aba",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Lacuna",
+      "prompt": "I've known Jo ___ we met at school.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b1a8c87f74194c59",
+        "value": "since",
+        "variants": [],
+        "why": "A oração marca início."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ed82f6afde244798",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Lacuna",
+      "prompt": "How ___ have you been volunteering? Pergunte duração.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-664f5c9cf65d4380",
+        "value": "long",
+        "variants": [],
+        "why": "How long mede tempo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e7d584abf7724312",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Lacuna",
+      "prompt": "The shelter opened ten days ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-95299f8abb4a4e0a",
+        "value": "ago",
+        "variants": [],
+        "why": "A abertura está datada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7fde30ba56154552",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Lacuna",
+      "prompt": "They've been ___ (collect) donations since Friday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b6f65c27b7bf4354",
+        "value": "collecting",
+        "variants": [],
+        "why": "Use ing após been."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-189516b6a2e24f0d",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escrita",
+      "prompt": "Corrija I've been waiting since two hours.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7871dcc31f4646f1",
+        "value": "I've been waiting for two hours.",
+        "variants": [
+          "I have been waiting for two hours."
+        ],
+        "why": "Two hours é duração."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c92a7ef7b954e56",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escrita",
+      "prompt": "Ordene — since / I've / here / been / working / May.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5f2447e9e7b4178",
+        "value": "I've been working here since May.",
+        "variants": [],
+        "why": "Since introduz mês."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-354f6175d64f4b1c",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Escrita",
+      "prompt": "Passe We start today para o passado com yesterday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ac3939b604e34284",
+        "value": "We started yesterday.",
+        "variants": [],
+        "why": "Use Simple Past."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-afe6437a219a407a",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza — We met two years ago.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-93490510b5a54353",
+        "value": "Nós nos conhecemos há dois anos.",
+        "variants": [
+          "Nos conhecemos há dois anos.",
+          "Nós nos encontramos há dois anos."
+        ],
+        "why": "Ago situa o encontro."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b9c9ddeb1cc84b9b",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza com work — Trabalho aqui desde abril.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-64fc67e61dc943fa",
+        "value": "I've been working here since April.",
+        "variants": [
+          "I have been working here since April.",
+          "I've worked here since April.",
+          "I have worked here since April."
+        ],
+        "why": "Since indica início."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d757d2a451a42a7",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza — I've been waiting for an hour.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b682c28e7d0641b1",
+        "value": "Estou esperando há uma hora.",
+        "variants": [
+          "Espero há uma hora.",
+          "Estou aguardando há uma hora."
+        ],
+        "why": "For mede duração."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-889b601d70c94bc0",
+    "en": "I joined the shelter three years ago and I've been helping on Saturdays ever since.",
+    "pt": "Entrei para o abrigo há três anos e ajudo aos sábados desde então."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a1c1fca6839247d4",
+    "level": "B1",
+    "title": "Two roles",
+    "en": "I worked in the shelter kitchen for a year before I changed roles. For the past six months, I've been answering calls from families who want to adopt pets. I still cover the kitchen on busy weekends.",
+    "pt": "Trabalhei um ano na cozinha do abrigo antes de mudar de função. Nos últimos seis meses, tenho atendido ligações de famílias que querem adotar animais. Ainda cubro a cozinha em fins de semana movimentados.",
+    "question": "Há quanto tempo atende ligações?",
+    "answer": {
+      "version": 1,
+      "id": "r-a2da38fcbcdc4604",
+      "value": "Seis meses.",
+      "variants": [
+        "Há seis meses.",
+        "6 meses."
+      ],
+      "why": "For the past six months descreve a função atual."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "For the past six months descreve a função atual.",
+    "minutes": 1,
+    "vocabulary": [
+      "volunteer",
+      "shelter",
+      "fundraising",
+      "donation",
+      "charity",
+      "coordinator",
+      "ongoing",
+      "temporary",
+      "regular shift",
+      "ever since"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-764d9e23c6c84dd1",
+    "level": "B1",
+    "en": "We opened in January, but we've only been accepting donations since March.",
+    "pt": "Abrimos em janeiro, mas só aceitamos doações desde março.",
+    "question": "Desde quando aceitam doações?",
+    "answer": {
+      "version": 1,
+      "id": "r-b63318d33ac64cb6",
+      "value": "Março.",
+      "variants": [
+        "Desde março."
+      ],
+      "why": "March marca início da arrecadação."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e6d8bbb42cb747eb",
+    "level": "B1",
+    "prompt": "Informe quando começou e há quanto tempo continua.",
+    "en": "I started a year ago. I've been volunteering for a year.",
+    "pt": "Comecei há um ano. Faço trabalho voluntário há um ano.",
+    "criteria": [
+      "Use ago para início passado",
+      "Use for para duração"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "volunteer",
+      "shelter",
+      "fundraising",
+      "donation",
+      "charity",
+      "coordinator",
+      "ongoing",
+      "temporary",
+      "regular shift",
+      "ever since"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-357fcd222e15400b",
+    "level": "B1",
+    "context": "Abrigo",
+    "objective": "Expressar início e duração;Contrastar períodos abertos e encerrados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f469e4fead464bc9",
+        "en": "How long have you been helping here?",
+        "pt": "Há quanto tempo ajuda aqui?",
+        "speaker": "A",
+        "next": [
+          "r-d4394c545994427d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d4394c545994427d",
+        "en": "Since the shelter opened.",
+        "pt": "Desde que o abrigo abriu.",
+        "speaker": "B",
+        "next": [
+          "r-d0cd57a796894ccc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d0cd57a796894ccc",
+        "en": "When was that?",
+        "pt": "Quando foi isso?",
+        "speaker": "A",
+        "next": [
+          "r-17ea9b2b66124593"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-17ea9b2b66124593",
+        "en": "Two years ago.",
+        "pt": "Há dois anos.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u03-duration-exam",
+    "level": "B1",
+    "target": "b1-u03-duration",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-7d408970637c44c5",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete since ou for — He's been away ___ a week.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e2a9dfab56d94db3",
+          "value": "for",
+          "variants": [],
+          "why": "A week é duração."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-35130e6b4e644b5a",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz em andamento com uma palavra iniciada por on?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1b4f74002c604286",
+          "value": "ongoing",
+          "variants": [],
+          "why": "O processo continua."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c899234370c848ec",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I joined in March and left in June. Ainda sou membro segundo o relato?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cc1fc62c8e5444df",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Left indica saída."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f1076faffacb41ec",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma atividade contínua com since e uma oração.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-563c3f7f4e5c478b",
+          "value": "I've been volunteering since I moved here.",
+          "variants": [],
+          "why": "Use passado na oração de início."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-542b540afd3e412d",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We've been helping for months.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-224022690a3a4288",
+          "value": "Estamos ajudando há meses.",
+          "variants": [
+            "Temos ajudado há meses.",
+            "Ajudamos há meses."
+          ],
+          "why": "For mede duração."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-db1ddfa733784661",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Há quantas semanas coletam livros?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7b0b383147704890",
+          "value": "Quatro.",
+          "variants": [
+            "4",
+            "Quatro semanas."
+          ],
+          "why": "Four weeks mede a atividade."
+        },
+        "source": "We've been collecting books for four weeks."
+      },
+      {
+        "version": 1,
+        "id": "r-4a82c13e0703459f",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte há quanto tempo alguém trabalha no abrigo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-483405eed68d4a29",
+          "value": "How long have you been working at the shelter?",
+          "variants": [],
+          "why": "Comece com how long."
+        }
+      }
+    ]
+  }
+}

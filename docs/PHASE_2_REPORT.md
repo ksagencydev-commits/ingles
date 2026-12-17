@@ -29,3 +29,11 @@ O catálogo independente A1 contém 100 traduções (25 muito curtas, 30 curtas,
 A aplicação usa os JSON em public/content, os índices por banco e o dicionário derivado das fichas. Componentes novos em src/content atendem a leitura, conversação, escrita, prática oral, pronúncia, dicionário e oficinas. Os scripts de importação operam sobre material autoral, sem geração de aulas no navegador. O service worker baixa grupos de arquivos para limitar a concorrência. A distribuição de pacotes por nível deverá ser reavaliada à medida que o acervo crescer.
 
 Revisão por amostragem de uso dos artigos, concordância, grafias, perguntas, datas, quantidades, referências e alternativas. A checagem de grafias identifica usos repetidos e permite medir a cobertura conservadora do vocabulário. Revisão dos gabaritos de inferência, apoios ao diálogo e análises das redações. A validação interna não equivale a uma revisão externa de todos os textos, nem a uma certificação de proficiência. O áudio depende das vozes locais do aparelho e a fala é autoavaliada.
+
+## A2 · Marco da unidade 15
+
+As 15 unidades curriculares do A2 estão disponíveis. As unidades 7 a 15 acrescentam 45 aulas, 675 exercícios, 450 fichas e 54 avaliações de aula e unidade. A prova do nível tem 14 questões, com duas por competência. A parte de escrita e fala tem autoavaliação.
+
+O comando `node scripts/check-course.mjs a2` verifica as aulas e provas separadamente das metas de acervo. O teste em Chrome percorreu as 150 aulas de A1 e A2, as duas provas de nível e a opção de nova tentativa, com o navegador offline. O teste de interface não substitui a revisão pedagógica.
+
+A auditoria integral do A2 continua pendente. Há 760 fichas com 663 grafias distintas de 1.200, 49 textos de tradução de 150 e 30 diálogos de 30. Ainda faltam os bancos independentes de escrita, leitura, escuta e fala, as oficinas e o material específico de pronúncia. Concluir e revisar esses itens antes de iniciar B1.

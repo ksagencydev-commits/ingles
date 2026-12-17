@@ -1,0 +1,111 @@
+{
+  "id": "a2-text-a-bug-in-the-calendar",
+  "version": 1,
+  "level": "A2",
+  "name": "A Bug in the Calendar",
+  "theme": "Programação",
+  "size": "Curto",
+  "counts": [
+    44,
+    45
+  ],
+  "title": "A Bug in the Calendar",
+  "genre": "Relatório de teste",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 44,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-bug-in-the-calendar-7f771162",
+        "version": 1,
+        "en": "Our calendar app has a small problem. Each week starts on Sunday and ends on Sunday too.",
+        "pt": "Nosso aplicativo de calendário tem um pequeno problema. Cada semana começa no domingo e termina no domingo também.",
+        "alternatives": [
+          "Nosso app de calendário tem um pequeno problema. Cada semana começa no domingo e termina no domingo também."
+        ],
+        "english": [
+          "Our calendar app has a small problem. Every week starts on Sunday and ends on Sunday too."
+        ],
+        "synonyms": [
+          [
+            "week",
+            "semana"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Each destaca o que ocorre em cada semana."
+      },
+      {
+        "id": "a2-text-a-bug-in-the-calendar-f3e84bce",
+        "version": 1,
+        "en": "I've checked the dates on two phones. Both screens show eight days in a row.",
+        "pt": "Conferi as datas em dois celulares. As duas telas mostram oito dias em uma fileira.",
+        "alternatives": [
+          "Conferi as datas em dois celulares. Ambas as telas mostram oito dias em uma fileira."
+        ],
+        "english": [
+          "I have checked the dates on two phones. Both screens show eight days in a row."
+        ],
+        "synonyms": [
+          [
+            "in a row",
+            "em uma fileira"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two",
+          "eight"
+        ],
+        "weight": 33,
+        "why": "Both acompanha o substantivo plural screens."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-bug-in-the-calendar-91019d1a",
+        "version": 1,
+        "en": "Can you change the code so that the last day is Saturday?",
+        "pt": "Você pode mudar o código para que o último dia seja sábado?",
+        "alternatives": [
+          "Você pode alterar o código para que o último dia seja sábado?"
+        ],
+        "english": [
+          "Could you change the code so that the last day is Saturday?"
+        ],
+        "synonyms": [
+          [
+            "last day",
+            "último dia"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "So that apresenta o resultado desejado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "week · semana",
+    "in a row · em uma fileira",
+    "last day · último dia"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-bug-in-the-calendar-question",
+      "version": 1,
+      "prompt": "Qual dia aparece duas vezes?",
+      "value": "Domingo.",
+      "variants": [],
+      "why": "O calendário termina e começa com o mesmo dia."
+    }
+  ]
+}

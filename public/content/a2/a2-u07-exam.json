@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a2-u07-exam",
+  "level": "A2",
+  "target": "a2-u07",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-ea9e0b01ad1d444e",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija — She doesn't has to come.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4fb3ce42cc4c4a40",
+        "value": "She doesn't have to come.",
+        "variants": [],
+        "why": "Use have após doesn't."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8aef37eb1a074023",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer mensalidade?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-379580c4d95f417d",
+        "value": "monthly fee",
+        "variants": [],
+        "why": "Taxa paga por mês."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d24cfe20593d4016",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "You must wear a badge. A bag is optional. O que é obrigatório usar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1013483e05374a58",
+        "value": "Um crachá.",
+        "variants": [
+          "Crachá."
+        ],
+        "why": "Must marca a exigência."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8ac76c29038248c4",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva uma sugestão e uma proibição para uma biblioteca.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-3c267f82950a4f38",
+        "value": "You should bring a bag. You mustn't shout.",
+        "variants": [],
+        "why": "Diferencie should de mustn't."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e22d0357971744f2",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com have to — Não precisamos pagar.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-586db083bc91493c",
+        "value": "We don't have to pay.",
+        "variants": [
+          "We do not have to pay."
+        ],
+        "why": "Pagamento dispensado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-03694aca63764d2b",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual atividade é sugerida para amanhã?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-165b922ea79c4dd0",
+        "value": "Nadar.",
+        "variants": [
+          "Natação."
+        ],
+        "why": "Swimming segue How about."
+      },
+      "source": "How about swimming tomorrow instead of running?"
+    },
+    {
+      "version": 1,
+      "id": "r-a886a5baa98d4083",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Peça conselho e ofereça uma ideia.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-fccaee5d1e8b4cb7",
+        "value": "What should I do? You could join a club.",
+        "variants": [],
+        "why": "Use should na pergunta e could na sugestão."
+      }
+    }
+  ]
+}

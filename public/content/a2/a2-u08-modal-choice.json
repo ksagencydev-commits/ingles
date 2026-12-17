@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "a2-u08-modal-choice",
+  "level": "A2",
+  "unit": "a2-u08",
+  "title": "Comparação entre Modal Verbs",
+  "pt": "Equipe de voluntários",
+  "objectives": [
+    "Escolher modais pela intenção",
+    "Reconhecer quem age"
+  ],
+  "requires": [
+    "a2-u08-permission"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-88d2d25b74bf42f7",
+      "title": "Para que serve",
+      "body": "Ao organizar um evento, diferencie capacidade, licença e previsão. I can drive informa uma habilidade atual. I could drive at eighteen leva essa habilidade para o passado. I might drive tomorrow deixa o plano em aberto."
+    },
+    {
+      "version": 1,
+      "id": "r-adbadaa2ed904908",
+      "title": "Como usar",
+      "body": "Observe a pessoa depois do modal em perguntas. Could you bring chairs? pede uma ação ao interlocutor. Could I bring a friend? solicita autorização. A frase May I join? também pede licença e combina com um encontro formal."
+    },
+    {
+      "version": 1,
+      "id": "r-10fb7351d4b64923",
+      "title": "Compare e pratique",
+      "body": "You should arrive early apresenta um conselho. You must wear a badge comunica uma obrigação. Para recusar uma tarefa por falta de habilidade, diga I can't drive. Pense no que você sabe fazer, no que talvez faça e no que precisa pedir a outra pessoa."
+    }
+  ],
+  "table": [
+    [
+      "capacidade",
+      "I can help."
+    ],
+    [
+      "pedido",
+      "Could you help?"
+    ],
+    [
+      "possibilidade",
+      "I might help."
+    ],
+    [
+      "conselho",
+      "You should rest."
+    ],
+    [
+      "obrigação",
+      "You must register."
+    ]
+  ],
+  "summary": "O contexto e a pessoa indicam a função do modal.",
+  "mistakes": [
+    "Evite combinar can e might.",
+    "Não acrescente s ao modal."
+  ],
+  "expressions": [
+    "if possible",
+    "maybe later",
+    "you must"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-161711f6337c487f",
+      "en": "A volunteer can help.",
+      "pt": "Um voluntário pode ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-d50218f38cdf4e4c",
+      "en": "You must wear a badge.",
+      "pt": "Você deve usar crachá."
+    },
+    {
+      "version": 1,
+      "id": "r-c271a01e32624d6a",
+      "en": "Can I register online?",
+      "pt": "Posso me inscrever pela internet?"
+    },
+    {
+      "version": 1,
+      "id": "r-45dcd56e5a3741bc",
+      "en": "I can greet guests.",
+      "pt": "Sei receber convidados."
+    },
+    {
+      "version": 1,
+      "id": "r-e5d11efc7ea64df9",
+      "en": "Could you hand out maps?",
+      "pt": "Pode distribuir mapas?"
+    },
+    {
+      "version": 1,
+      "id": "r-8446793262944176",
+      "en": "We might print flyers.",
+      "pt": "Talvez a gente imprima panfletos."
+    },
+    {
+      "version": 1,
+      "id": "r-063bf40c83164b67",
+      "en": "May I make a donation?",
+      "pt": "Posso fazer uma doação?"
+    },
+    {
+      "version": 1,
+      "id": "r-7cc47da10a5f4c7e",
+      "en": "You should sign up early.",
+      "pt": "Você deveria se inscrever cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-b4e457dc6b0b4fa9",
+      "en": "Can you assist visitors?",
+      "pt": "Você pode auxiliar visitantes?"
+    },
+    {
+      "version": 1,
+      "id": "r-9fd1bbff9fa54a43",
+      "en": "Ask the organizer.",
+      "pt": "Pergunte ao organizador."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-57152d7533e24d1d",
+      "level": "A2",
+      "en": "volunteer",
+      "pt": "voluntário",
+      "definition": "Pessoa que oferece ajuda livremente.",
+      "pronunciation": "vo-lan-tír",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "pos": "substantivo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-161711f6337c487f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "volunteer"
+      ],
+      "collocation": "local volunteer",
+      "usage": "Pessoa que oferece ajuda livremente.",
+      "error": "A sílaba forte é a última.",
+      "tts": "volunteer"
+    },
+    {
+      "version": 1,
+      "id": "r-e33765fe292f43d3",
+      "level": "A2",
+      "en": "badge",
+      "pt": "crachá",
+      "definition": "Identificação presa à roupa.",
+      "pronunciation": "bédj",
+      "ipa": "/bædʒ/",
+      "pos": "substantivo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-d50218f38cdf4e4c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "badge"
+      ],
+      "collocation": "wear a badge",
+      "usage": "Identificação presa à roupa.",
+      "error": "Não confunda com bag.",
+      "tts": "badge"
+    },
+    {
+      "version": 1,
+      "id": "r-151cea456fef41bb",
+      "level": "A2",
+      "en": "register",
+      "pt": "inscrever-se",
+      "definition": "Informar dados para participar.",
+      "pronunciation": "ré-djis-ter",
+      "ipa": "/ˈrɛdʒɪstər/",
+      "pos": "verbo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-c271a01e32624d6a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "register"
+      ],
+      "collocation": "register online",
+      "usage": "Informar dados para participar.",
+      "error": "Use for antes do evento.",
+      "tts": "register"
+    },
+    {
+      "version": 1,
+      "id": "r-8e9790682fe54782",
+      "level": "A2",
+      "en": "greet",
+      "pt": "recepcionar",
+      "definition": "Dar boas-vindas a alguém.",
+      "pronunciation": "grít",
+      "ipa": "/ɡriːt/",
+      "pos": "verbo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-45dcd56e5a3741bc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "greet"
+      ],
+      "collocation": "greet guests",
+      "usage": "Dar boas-vindas a alguém.",
+      "error": "Dispensa to antes da pessoa.",
+      "tts": "greet"
+    },
+    {
+      "version": 1,
+      "id": "r-2217b3f8421941ba",
+      "level": "A2",
+      "en": "hand out",
+      "pt": "distribuir",
+      "definition": "Entregar a várias pessoas.",
+      "pronunciation": "hénd áut",
+      "ipa": "/hænd aʊt/",
+      "pos": "expressão",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-e5d11efc7ea64df9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hand out"
+      ],
+      "collocation": "hand out maps",
+      "usage": "Entregar a várias pessoas.",
+      "error": "Com pronome diga hand them out.",
+      "tts": "hand out"
+    },
+    {
+      "version": 1,
+      "id": "r-170844ec71cb4dcd",
+      "level": "A2",
+      "en": "flyer",
+      "pt": "panfleto",
+      "definition": "Folha de divulgação.",
+      "pronunciation": "flái-er",
+      "ipa": "/ˈflaɪər/",
+      "pos": "substantivo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-8446793262944176",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flyer"
+      ],
+      "collocation": "print flyers",
+      "usage": "Folha de divulgação.",
+      "error": "Use flyers no plural.",
+      "tts": "flyer"
+    },
+    {
+      "version": 1,
+      "id": "r-63d3675a95714443",
+      "level": "A2",
+      "en": "donation",
+      "pt": "doação",
+      "definition": "Contribuição voluntária.",
+      "pronunciation": "dou-nêi-chan",
+      "ipa": "/doʊˈneɪʃən/",
+      "pos": "substantivo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-063bf40c83164b67",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "donation"
+      ],
+      "collocation": "make a donation",
+      "usage": "Contribuição voluntária.",
+      "error": "Use make neste grupo.",
+      "tts": "donation"
+    },
+    {
+      "version": 1,
+      "id": "r-68f211ec5d3045f1",
+      "level": "A2",
+      "en": "sign up",
+      "pt": "inscrever-se",
+      "definition": "Entrar numa lista de participação.",
+      "pronunciation": "sáin âp",
+      "ipa": "/saɪn ʌp/",
+      "pos": "expressão",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-7cc47da10a5f4c7e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sign up"
+      ],
+      "collocation": "sign up for a shift",
+      "usage": "Entrar numa lista de participação.",
+      "error": "O g é mudo.",
+      "tts": "sign up"
+    },
+    {
+      "version": 1,
+      "id": "r-e929b4ebb7014da2",
+      "level": "A2",
+      "en": "assist",
+      "pt": "auxiliar",
+      "definition": "Ajudar em uma tarefa.",
+      "pronunciation": "a-síst",
+      "ipa": "/əˈsɪst/",
+      "pos": "verbo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-b4e457dc6b0b4fa9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assist"
+      ],
+      "collocation": "assist visitors",
+      "usage": "Ajudar em uma tarefa.",
+      "error": "Para assistir a um filme use watch.",
+      "tts": "assist"
+    },
+    {
+      "version": 1,
+      "id": "r-162524b5d0af4d5c",
+      "level": "A2",
+      "en": "organizer",
+      "pt": "organizador",
+      "definition": "Pessoa que coordena um evento.",
+      "pronunciation": "ór-ga-nái-zer",
+      "ipa": "/ˈɔrɡənaɪzər/",
+      "pos": "substantivo",
+      "category": "Comparação entre Modal Verbs",
+      "example": "r-9fd1bbff9fa54a43",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "organizer"
+      ],
+      "collocation": "event organizer",
+      "usage": "Pessoa que coordena um evento.",
+      "error": "Organize é o verbo.",
+      "tts": "organizer"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-05eddd5892ef459b",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-57152d7533e24d1d",
+      "example": "r-161711f6337c487f",
+      "front": "volunteer",
+      "back": "voluntário",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Pessoa que oferece ajuda livremente."
+    },
+    {
+      "version": 1,
+      "id": "r-2a846a82750c493d",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-e33765fe292f43d3",
+      "example": "r-d50218f38cdf4e4c",
+      "front": "badge",
+      "back": "crachá",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Identificação presa à roupa."
+    },
+    {
+      "version": 1,
+      "id": "r-8a11d5b6287f4e98",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-151cea456fef41bb",
+      "example": "r-c271a01e32624d6a",
+      "front": "register",
+      "back": "inscrever-se",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Informar dados para participar."
+    },
+    {
+      "version": 1,
+      "id": "r-c7cd147b16f34417",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-8e9790682fe54782",
+      "example": "r-45dcd56e5a3741bc",
+      "front": "greet",
+      "back": "recepcionar",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Dar boas-vindas a alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-31588abfce314a67",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-2217b3f8421941ba",
+      "example": "r-e5d11efc7ea64df9",
+      "front": "hand out",
+      "back": "distribuir",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Entregar a várias pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-e3bc1ebbaa214900",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-170844ec71cb4dcd",
+      "example": "r-8446793262944176",
+      "front": "flyer",
+      "back": "panfleto",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Folha de divulgação."
+    },
+    {
+      "version": 1,
+      "id": "r-8c62b0838bf34c93",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-63d3675a95714443",
+      "example": "r-063bf40c83164b67",
+      "front": "donation",
+      "back": "doação",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Contribuição voluntária."
+    },
+    {
+      "version": 1,
+      "id": "r-e67b287db4354a56",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-68f211ec5d3045f1",
+      "example": "r-7cc47da10a5f4c7e",
+      "front": "sign up",
+      "back": "inscrever-se",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Entrar numa lista de participação."
+    },
+    {
+      "version": 1,
+      "id": "r-2e4f96bf2d604f6a",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-e929b4ebb7014da2",
+      "example": "r-b4e457dc6b0b4fa9",
+      "front": "assist",
+      "back": "auxiliar",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Ajudar em uma tarefa."
+    },
+    {
+      "version": 1,
+      "id": "r-f1ab0a087c45416d",
+      "level": "A2",
+      "lesson": "a2-u08-modal-choice",
+      "word": "r-162524b5d0af4d5c",
+      "example": "r-9fd1bbff9fa54a43",
+      "front": "organizer",
+      "back": "organizador",
+      "category": "Comparação entre Modal Verbs",
+      "why": "Pessoa que coordena um evento."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-e479653653654025",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escolha",
+      "prompt": "Qual frase expressa habilidade atual?",
+      "difficulty": 1,
+      "options": [
+        "I might drive.",
+        "I can drive.",
+        "I could drive at ten."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-230fe147c0fd443d",
+        "value": "I can drive.",
+        "variants": [],
+        "why": "Can descreve capacidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2796532d70894ce2",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escolha",
+      "prompt": "Qual opção pede autorização formal?",
+      "difficulty": 1,
+      "options": [
+        "May I join?",
+        "I may join.",
+        "You must join."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4911e173e6f34a0a",
+        "value": "May I join?",
+        "variants": [],
+        "why": "May I indica licença."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f6f7abbf9ab645d5",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escolha",
+      "prompt": "Escolha um conselho para a equipe.",
+      "difficulty": 1,
+      "options": [
+        "You must rest.",
+        "You can rest.",
+        "You should rest."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-951396df646b404f",
+        "value": "You should rest.",
+        "variants": [],
+        "why": "Should recomenda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c842c1c0d21f4dfc",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escolha",
+      "prompt": "O que comunica uma regra obrigatória?",
+      "difficulty": 1,
+      "options": [
+        "You might register.",
+        "You must register.",
+        "You could register."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4fe2dbf9957543ef",
+        "value": "You must register.",
+        "variants": [],
+        "why": "Must indica obrigação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bf4d76ce3324f27",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escolha",
+      "prompt": "Qual opção deixa o plano em aberto?",
+      "difficulty": 1,
+      "options": [
+        "I helped.",
+        "I might help.",
+        "I always help."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-06c1dd06550a4ee4",
+        "value": "I might help.",
+        "variants": [],
+        "why": "Might mostra possibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0da5bbf86174c17",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Lacuna",
+      "prompt": "We ___ (talvez, use might) need more chairs.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e9d65972a8544683",
+        "value": "might",
+        "variants": [],
+        "why": "A quantidade é incerta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38f685f8113140ed",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Lacuna",
+      "prompt": "I ___ (sabia, use could) draw at five.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7962fc78858a4a93",
+        "value": "could",
+        "variants": [],
+        "why": "A idade indica o passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1cdb023cbd094562",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Lacuna",
+      "prompt": "___ (pedido gentil com could) you greet our guests?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d2ceeb02b42345de",
+        "value": "Could",
+        "variants": [],
+        "why": "You recebe o pedido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ebde31c390849dc",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Lacuna",
+      "prompt": "All volunteers ___ (obrigação com must) wear badges.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-53184fa645d84726",
+        "value": "must",
+        "variants": [],
+        "why": "A regra vale para todos."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d3b8164726314602",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escrita",
+      "prompt": "Corrija She cans assist visitors.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-52f86df50e7f4c3e",
+        "value": "She can assist visitors.",
+        "variants": [],
+        "why": "Can não recebe s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-627018970ae24295",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escrita",
+      "prompt": "Transforme I may enter em pergunta formal de licença.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-26456d007e8b4122",
+        "value": "May I enter?",
+        "variants": [],
+        "why": "Inverta may e I."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6eae73295ee347c2",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Escrita",
+      "prompt": "Troque a obrigação por conselho com should — You must sign up.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4649c9c271e54073",
+        "value": "You should sign up.",
+        "variants": [],
+        "why": "Should reduz a força da instrução."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ed27544da304225",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — Talvez eu ajude amanhã.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-129a3755c6584a9c",
+        "value": "I might help tomorrow.",
+        "variants": [],
+        "why": "O plano não está confirmado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-919aafef1f444dec",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you hand out flyers?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9afc00784a454d35",
+        "value": "Você poderia distribuir panfletos?",
+        "variants": [
+          "Poderia distribuir panfletos?",
+          "Pode distribuir panfletos?"
+        ],
+        "why": "You recebe o pedido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-34714e46bd9a44fa",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-modal-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza com can — Sei receber convidados. Use greet.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4a734b19af214612",
+        "value": "I can greet guests.",
+        "variants": [],
+        "why": "Can marca habilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-choice",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-fb4616fcc6c945b6",
+    "en": "I can carry boxes, but I can't drive. Could you take the donations to the school?",
+    "pt": "Consigo carregar caixas, mas não sei dirigir. Pode levar as doações para a escola?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-6faa38ab8a574261",
+    "level": "A2",
+    "title": "A busy team",
+    "en": "Ali can greet visitors in two languages. Jo might arrive late, so Ali must open the doors at nine. Jo can help after lunch.",
+    "pt": "Ali sabe receber visitantes em dois idiomas. Talvez Jo chegue tarde, então Ali deve abrir as portas às nove. Jo pode ajudar depois do almoço.",
+    "question": "Quem deve abrir as portas?",
+    "answer": {
+      "version": 1,
+      "id": "r-4a2beeefed8a49da",
+      "value": "Ali.",
+      "variants": [],
+      "why": "Must marca a tarefa obrigatória."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Must marca a tarefa obrigatória.",
+    "minutes": 1,
+    "vocabulary": [
+      "volunteer",
+      "badge",
+      "register",
+      "greet",
+      "hand out",
+      "flyer",
+      "donation",
+      "sign up",
+      "assist",
+      "organizer"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-052c8bfda65c455d",
+    "level": "A2",
+    "en": "You must register today. You can pick up your badge tomorrow.",
+    "pt": "Você deve se inscrever hoje. Pode buscar o crachá amanhã.",
+    "question": "Quando é preciso se inscrever?",
+    "answer": {
+      "version": 1,
+      "id": "r-8c504ed546b54c04",
+      "value": "Hoje.",
+      "variants": [
+        "Today."
+      ],
+      "why": "Must register today contém o prazo."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8ae4cbffb8a94561",
+    "level": "A2",
+    "prompt": "Ofereça uma habilidade e peça ajuda com outra tarefa.",
+    "en": "I can greet guests. Could you carry the boxes?",
+    "pt": "Sei receber convidados. Pode carregar as caixas?",
+    "criteria": [
+      "Use can e could",
+      "Mude o sujeito"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "volunteer",
+      "badge",
+      "register",
+      "greet",
+      "hand out",
+      "flyer",
+      "donation",
+      "sign up",
+      "assist",
+      "organizer"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-e7760947d8d34562",
+    "level": "A2",
+    "context": "Na equipe",
+    "objective": "Escolher modais pela intenção;Reconhecer quem age",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-88843b41100a408b",
+        "en": "May I join the team?",
+        "pt": "Posso entrar na equipe?",
+        "speaker": "A",
+        "next": [
+          "r-bd4ace7f733b4e18"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bd4ace7f733b4e18",
+        "en": "Yes, you can.",
+        "pt": "Sim, pode.",
+        "speaker": "B",
+        "next": [
+          "r-029b0df17f984bc7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-029b0df17f984bc7",
+        "en": "What should I bring?",
+        "pt": "O que devo levar?",
+        "speaker": "A",
+        "next": [
+          "r-f03a849ef6e34a83"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f03a849ef6e34a83",
+        "en": "You should bring water.",
+        "pt": "É bom levar água.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u08-modal-choice-exam",
+    "level": "A2",
+    "target": "a2-u08-modal-choice",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5f8e3146716e4516",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — She must ___ (wear) a badge.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bc73d22145274363",
+          "value": "wear",
+          "variants": [],
+          "why": "Use a forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4fa6a32bd4e44a8e",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz doação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5f017b1a105d4df0",
+          "value": "donation",
+          "variants": [],
+          "why": "É uma contribuição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1c6699be1c644dbb",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I might stay, but I must call home. Qual ação é obrigatória?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fa5d85015f8748ca",
+          "value": "Ligar para casa.",
+          "variants": [
+            "Telefonar para casa."
+          ],
+          "why": "Must marca a obrigação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cdfcbd6c5bcc40db",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma regra para visitantes com must.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f991d264306c41b8",
+          "value": "Visitors must register at the desk.",
+          "variants": [],
+          "why": "Indique quem deve cumprir a regra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-864e065a0db54d55",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We should arrive early.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5a41005e15bd4883",
+          "value": "Devemos chegar cedo.",
+          "variants": [
+            "Deveríamos chegar cedo.",
+            "Nós deveríamos chegar cedo."
+          ],
+          "why": "Should expressa conselho."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-176ec78c784544b7",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual tarefa talvez seja realizada amanhã?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-12e67d3f471245aa",
+          "value": "Imprimir mapas.",
+          "variants": [
+            "Imprimir os mapas."
+          ],
+          "why": "Might marca a incerteza."
+        },
+        "source": "We might print maps tomorrow. The flyers are ready."
+      },
+      {
+        "version": 1,
+        "id": "r-09d4f157f9584937",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça licença para entrar e ofereça ajuda.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0f5fe786307b44b2",
+          "value": "May I come in? I can help.",
+          "variants": [],
+          "why": "Combine uma pergunta e uma afirmação."
+        }
+      }
+    ]
+  }
+}

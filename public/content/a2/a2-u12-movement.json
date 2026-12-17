@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "a2-u12-movement",
+  "level": "A2",
+  "unit": "a2-u12",
+  "title": "Phrasal Verbs de movimento",
+  "pt": "Trajeto urbano",
+  "objectives": [
+    "Indicar embarque",
+    "Dar orientações"
+  ],
+  "requires": [
+    "a2-u12-communication"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0314b88dd5dc4e22",
+      "title": "Para que serve",
+      "body": "Use get on e get off para ônibus, trens e aviões. Com carros e táxis prefira get in e get out. Antes de mencionar o veículo na saída, diga get out of the car."
+    },
+    {
+      "version": 1,
+      "id": "r-068b4d93389842fe",
+      "title": "Como usar",
+      "body": "Go back indica voltar para outro lugar. Come back chama a pessoa de volta para perto de quem fala. Imagine onde está o falante para escolher."
+    },
+    {
+      "version": 1,
+      "id": "r-58518bc46e7c4846",
+      "title": "Compare e pratique",
+      "body": "Ao dar instruções, comece com o verbo. Get on the bus here. Get off at the library. Para narrar o trajeto de ontem, troque get por got e mantenha as partículas."
+    }
+  ],
+  "table": [
+    [
+      "get on the bus",
+      "entrar no ônibus"
+    ],
+    [
+      "get off the train",
+      "descer do trem"
+    ],
+    [
+      "get in the car",
+      "entrar no carro"
+    ],
+    [
+      "get out of the taxi",
+      "sair do táxi"
+    ]
+  ],
+  "summary": "O tipo de veículo orienta a partícula.",
+  "mistakes": [
+    "Evite get off the taxi para sair de dentro.",
+    "Use of após out antes do nome."
+  ],
+  "expressions": [
+    "get off here",
+    "come back soon",
+    "go back home"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c0f3d5701e1d4315",
+      "en": "Get on the bus.",
+      "pt": "Entre no ônibus."
+    },
+    {
+      "version": 1,
+      "id": "r-fd9e275caf154ec9",
+      "en": "We got off the train.",
+      "pt": "Descemos do trem."
+    },
+    {
+      "version": 1,
+      "id": "r-b01612012d094c96",
+      "en": "I got in the car.",
+      "pt": "Entrei no carro."
+    },
+    {
+      "version": 1,
+      "id": "r-425255334e02478d",
+      "en": "He got out of the taxi.",
+      "pt": "Ele saiu do táxi."
+    },
+    {
+      "version": 1,
+      "id": "r-2ff111aa07ba468a",
+      "en": "We went back home.",
+      "pt": "Voltamos para casa."
+    },
+    {
+      "version": 1,
+      "id": "r-8985073640294dc5",
+      "en": "Come back soon!",
+      "pt": "Volte logo!"
+    },
+    {
+      "version": 1,
+      "id": "r-528f283b2014480d",
+      "en": "We set off at dawn.",
+      "pt": "Partimos ao amanhecer."
+    },
+    {
+      "version": 1,
+      "id": "r-ed14a0dbaf48422f",
+      "en": "Turn around here.",
+      "pt": "Dê meia-volta aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-3c7043f776724d9b",
+      "en": "She walked away.",
+      "pt": "Ela se afastou a pé."
+    },
+    {
+      "version": 1,
+      "id": "r-6806e71d066c4609",
+      "en": "We headed for the station.",
+      "pt": "Seguimos para a estação."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c3f29ac934304e0e",
+      "level": "A2",
+      "en": "get on",
+      "pt": "embarcar",
+      "definition": "Entrar em transporte coletivo.",
+      "pronunciation": "guét ón",
+      "ipa": "/ɡɛt ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-c0f3d5701e1d4315",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get on"
+      ],
+      "collocation": "get on a bus",
+      "usage": "Entrar em transporte coletivo.",
+      "error": "Use in para um carro.",
+      "tts": "get on"
+    },
+    {
+      "version": 1,
+      "id": "r-74a6cee69e8b4088",
+      "level": "A2",
+      "en": "get off",
+      "pt": "desembarcar",
+      "definition": "Sair de transporte coletivo.",
+      "pronunciation": "guét óf",
+      "ipa": "/ɡɛt ɔf/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-fd9e275caf154ec9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get off"
+      ],
+      "collocation": "get off a train",
+      "usage": "Sair de transporte coletivo.",
+      "error": "Não troque por on.",
+      "tts": "get off"
+    },
+    {
+      "version": 1,
+      "id": "r-380a40b2fdb7461d",
+      "level": "A2",
+      "en": "get in",
+      "pt": "entrar",
+      "definition": "Entrar em veículo pequeno.",
+      "pronunciation": "guét in",
+      "ipa": "/ɡɛt ɪn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-b01612012d094c96",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get in"
+      ],
+      "collocation": "get in a taxi",
+      "usage": "Entrar em veículo pequeno.",
+      "error": "Não acrescente on.",
+      "tts": "get in"
+    },
+    {
+      "version": 1,
+      "id": "r-3728bbde1ae3437c",
+      "level": "A2",
+      "en": "get out of",
+      "pt": "sair de",
+      "definition": "Deixar o interior.",
+      "pronunciation": "guét áut av",
+      "ipa": "/ɡɛt aʊt əv/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-425255334e02478d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get out of"
+      ],
+      "collocation": "get out of a car",
+      "usage": "Deixar o interior.",
+      "error": "Mantenha of antes de car.",
+      "tts": "get out of"
+    },
+    {
+      "version": 1,
+      "id": "r-62377f7ad0064e3c",
+      "level": "A2",
+      "en": "go back",
+      "pt": "voltar",
+      "definition": "Retornar a outro lugar.",
+      "pronunciation": "gôu bék",
+      "ipa": "/ɡoʊ bæk/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-2ff111aa07ba468a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go back"
+      ],
+      "collocation": "go back home",
+      "usage": "Retornar a outro lugar.",
+      "error": "Sem to antes de home.",
+      "tts": "go back"
+    },
+    {
+      "version": 1,
+      "id": "r-722cb8aa58764fe4",
+      "level": "A2",
+      "en": "come back",
+      "pt": "voltar para cá",
+      "definition": "Voltar até quem fala.",
+      "pronunciation": "câm bék",
+      "ipa": "/kʌm bæk/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-8985073640294dc5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "come back"
+      ],
+      "collocation": "come back soon",
+      "usage": "Voltar até quem fala.",
+      "error": "Passado came back.",
+      "tts": "come back"
+    },
+    {
+      "version": 1,
+      "id": "r-14bcac344a8b437e",
+      "level": "A2",
+      "en": "set off",
+      "pt": "partir",
+      "definition": "Começar viagem.",
+      "pronunciation": "sét óf",
+      "ipa": "/sɛt ɔf/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-528f283b2014480d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "set off"
+      ],
+      "collocation": "set off early",
+      "usage": "Começar viagem.",
+      "error": "Set não muda no passado.",
+      "tts": "set off"
+    },
+    {
+      "version": 1,
+      "id": "r-44889de70cb74dbe",
+      "level": "A2",
+      "en": "turn around",
+      "pt": "dar meia-volta",
+      "definition": "Inverter direção.",
+      "pronunciation": "târn a-ráund",
+      "ipa": "/tɝn əˈraʊnd/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-ed14a0dbaf48422f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn around"
+      ],
+      "collocation": "turn around here",
+      "usage": "Inverter direção.",
+      "error": "Não indica só virar à direita.",
+      "tts": "turn around"
+    },
+    {
+      "version": 1,
+      "id": "r-4099271a74724519",
+      "level": "A2",
+      "en": "walk away",
+      "pt": "ir embora a pé",
+      "definition": "Afastar-se andando.",
+      "pronunciation": "uók a-uêi",
+      "ipa": "/wɔk əˈweɪ/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-3c7043f776724d9b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "walk away"
+      ],
+      "collocation": "walk away slowly",
+      "usage": "Afastar-se andando.",
+      "error": "O l de walk não soa.",
+      "tts": "walk away"
+    },
+    {
+      "version": 1,
+      "id": "r-7f5f0e0e32bd4857",
+      "level": "A2",
+      "en": "head for",
+      "pt": "seguir para",
+      "definition": "Ir em direção a algo.",
+      "pronunciation": "héd fór",
+      "ipa": "/hɛd fɔr/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de movimento",
+      "example": "r-6806e71d066c4609",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "head for"
+      ],
+      "collocation": "head for town",
+      "usage": "Ir em direção a algo.",
+      "error": "Não adicione to após for.",
+      "tts": "head for"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-dedc7474be304b5e",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-c3f29ac934304e0e",
+      "example": "r-c0f3d5701e1d4315",
+      "front": "get on",
+      "back": "embarcar",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Entrar em transporte coletivo."
+    },
+    {
+      "version": 1,
+      "id": "r-99ead255658a4954",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-74a6cee69e8b4088",
+      "example": "r-fd9e275caf154ec9",
+      "front": "get off",
+      "back": "desembarcar",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Sair de transporte coletivo."
+    },
+    {
+      "version": 1,
+      "id": "r-22c47241c06e418c",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-380a40b2fdb7461d",
+      "example": "r-b01612012d094c96",
+      "front": "get in",
+      "back": "entrar",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Entrar em veículo pequeno."
+    },
+    {
+      "version": 1,
+      "id": "r-48c2955a2377436e",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-3728bbde1ae3437c",
+      "example": "r-425255334e02478d",
+      "front": "get out of",
+      "back": "sair de",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Deixar o interior."
+    },
+    {
+      "version": 1,
+      "id": "r-c8a11b049b004e00",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-62377f7ad0064e3c",
+      "example": "r-2ff111aa07ba468a",
+      "front": "go back",
+      "back": "voltar",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Retornar a outro lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-74952f3aadd74467",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-722cb8aa58764fe4",
+      "example": "r-8985073640294dc5",
+      "front": "come back",
+      "back": "voltar para cá",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Voltar até quem fala."
+    },
+    {
+      "version": 1,
+      "id": "r-447e08033d2a45f5",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-14bcac344a8b437e",
+      "example": "r-528f283b2014480d",
+      "front": "set off",
+      "back": "partir",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Começar viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-c35f75d039b24746",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-44889de70cb74dbe",
+      "example": "r-ed14a0dbaf48422f",
+      "front": "turn around",
+      "back": "dar meia-volta",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Inverter direção."
+    },
+    {
+      "version": 1,
+      "id": "r-88883525cda7434d",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-4099271a74724519",
+      "example": "r-3c7043f776724d9b",
+      "front": "walk away",
+      "back": "ir embora a pé",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Afastar-se andando."
+    },
+    {
+      "version": 1,
+      "id": "r-c0524abc7910438e",
+      "level": "A2",
+      "lesson": "a2-u12-movement",
+      "word": "r-7f5f0e0e32bd4857",
+      "example": "r-6806e71d066c4609",
+      "front": "head for",
+      "back": "seguir para",
+      "category": "Phrasal Verbs de movimento",
+      "why": "Ir em direção a algo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-908d5718d24d4d14",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escolha",
+      "prompt": "Get ___ the bus to board it.",
+      "difficulty": 1,
+      "options": [
+        "on",
+        "off",
+        "away"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1aab717f54e84a65",
+        "value": "on",
+        "variants": [],
+        "why": "On indica embarque."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7618c85d48194053",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escolha",
+      "prompt": "Get ___ the taxi to enter it.",
+      "difficulty": 1,
+      "options": [
+        "in",
+        "off",
+        "away"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-02574474309f4ad2",
+        "value": "in",
+        "variants": [],
+        "why": "Táxi pede in."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-00384f1797624a81",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escolha",
+      "prompt": "Get out ___ the car.",
+      "difficulty": 1,
+      "options": [
+        "of",
+        "at",
+        "for"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d1f28cc3fd324e2a",
+        "value": "of",
+        "variants": [],
+        "why": "Of precede car."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0221206c929b476b",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escolha",
+      "prompt": "Qual indica partir cedo?",
+      "difficulty": 1,
+      "options": [
+        "set off early",
+        "come back late",
+        "get off here"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-46236dbbd9c44067",
+        "value": "set off early",
+        "variants": [],
+        "why": "Set off inicia viagem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bfde038043554771",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escolha",
+      "prompt": "She ___ back yesterday. Use come.",
+      "difficulty": 1,
+      "options": [
+        "came",
+        "come",
+        "comes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1e15a42da4e44078",
+        "value": "came",
+        "variants": [],
+        "why": "Come vira came."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "movement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb8cccc38d2a41f4",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Lacuna",
+      "prompt": "Get ___ the train here. Indique desembarque.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b668203d2dd34674",
+        "value": "off",
+        "variants": [],
+        "why": "Off indica saída."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de71843630da4c7d",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Lacuna",
+      "prompt": "We ___ (go) back last week.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-75e55f02155f4840",
+        "value": "went",
+        "variants": [],
+        "why": "Go vira went."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0f326352b0cb4442",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Lacuna",
+      "prompt": "Turn ___ here. Dê meia-volta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a0a018ddfe8b487e",
+        "value": "around",
+        "variants": [],
+        "why": "Turn around inverte direção."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1ab344b620de478d",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Lacuna",
+      "prompt": "They headed ___ the exit. Use for.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b4d64ff4ddb746d8",
+        "value": "for",
+        "variants": [],
+        "why": "For indica destino."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "movement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ef3113db12914803",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escrita",
+      "prompt": "Ordene — the taxi / out / get / of.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e97d6253db064ce1",
+        "value": "Get out of the taxi.",
+        "variants": [],
+        "why": "Of antes de taxi."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffbbe45f577c4e0e",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escrita",
+      "prompt": "Passe I get on the bus ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5179e5382f104c20",
+        "value": "I got on the bus.",
+        "variants": [],
+        "why": "Got substitui get."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e2ff5447c3d418f",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Escrita",
+      "prompt": "Corrija We went back to home.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f3e6396c982e42db",
+        "value": "We went back home.",
+        "variants": [],
+        "why": "Home dispensa to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "movement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c923ac7d5fa4885",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza — Come back soon!",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-48e25297c1194d42",
+        "value": "Volte logo!",
+        "variants": [
+          "Voltem logo!"
+        ],
+        "why": "Come aproxima."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-62fd58fe14f34d10",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza com get off — Desça do trem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-559c6650221a494f",
+        "value": "Get off the train.",
+        "variants": [],
+        "why": "Off indica saída."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-68de3fa819274a61",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-movement",
+      "kind": "Tradução",
+      "prompt": "Traduza — We set off early.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aa84b13acc6a44bd",
+        "value": "Partimos cedo.",
+        "variants": [
+          "Saímos cedo."
+        ],
+        "why": "Set off marca partida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "movement",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-3686585f00a44524",
+    "en": "Get on the bus at the square and get off near the hospital.",
+    "pt": "Entre no ônibus na praça e desça perto do hospital."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-acc516a878a54166",
+    "level": "A2",
+    "title": "Wrong stop",
+    "en": "We got off the bus near a bank. We wanted the park, so we turned around and walked back two blocks. The park was on our left.",
+    "pt": "Descemos do ônibus perto de um banco. Queríamos o parque, então demos meia-volta e voltamos dois quarteirões a pé. O parque estava à esquerda.",
+    "question": "Quantos quarteirões voltaram?",
+    "answer": {
+      "version": 1,
+      "id": "r-ec21c990b7054b4b",
+      "value": "Dois.",
+      "variants": [
+        "2"
+      ],
+      "why": "Two blocks indica distância."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Two blocks indica distância.",
+    "minutes": 1,
+    "vocabulary": [
+      "get on",
+      "get off",
+      "get in",
+      "get out of",
+      "go back",
+      "come back",
+      "set off",
+      "turn around",
+      "walk away",
+      "head for"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-196987dd101b4dc3",
+    "level": "A2",
+    "en": "Get off at the museum and head for the bridge.",
+    "pt": "Desça no museu e siga para a ponte.",
+    "question": "Para onde seguir depois de descer?",
+    "answer": {
+      "version": 1,
+      "id": "r-267244679fe244c9",
+      "value": "Ponte.",
+      "variants": [
+        "Para a ponte.",
+        "A ponte."
+      ],
+      "why": "Head for indica destino."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-94ffa46274114490",
+    "level": "A2",
+    "prompt": "Indique onde entrar e sair do ônibus.",
+    "en": "Get on here and get off at the park.",
+    "pt": "Entre aqui e desça no parque.",
+    "criteria": [
+      "Use on",
+      "Use off"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "get on",
+      "get off",
+      "get in",
+      "get out of",
+      "go back",
+      "come back",
+      "set off",
+      "turn around",
+      "walk away",
+      "head for"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-5f566cf76b074d1e",
+    "level": "A2",
+    "context": "Viagem",
+    "objective": "Indicar embarque;Dar orientações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-54143eed05ae4498",
+        "en": "When do we set off?",
+        "pt": "Quando partimos?",
+        "speaker": "A",
+        "next": [
+          "r-64ea18b2a1fd48ce"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-64ea18b2a1fd48ce",
+        "en": "At eight.",
+        "pt": "Às oito.",
+        "speaker": "B",
+        "next": [
+          "r-fd5d02c843e743ef"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fd5d02c843e743ef",
+        "en": "When do we come back?",
+        "pt": "Quando voltamos?",
+        "speaker": "A",
+        "next": [
+          "r-6693fa8e81dc485e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6693fa8e81dc485e",
+        "en": "On Sunday.",
+        "pt": "No domingo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u12-movement-exam",
+    "level": "A2",
+    "target": "a2-u12-movement",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3f49e7ea27744636",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Passe go back ao passado.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7ebacba1f7a24b34",
+          "value": "went back",
+          "variants": [],
+          "why": "Go vira went."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-59ab4aa6f3824516",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Que expressão com turn significa dar meia-volta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4b89067154de4dd5",
+          "value": "turn around",
+          "variants": [],
+          "why": "Inverte a direção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f478f2cb66ee4b57",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I got in a taxi and went home. Que veículo usei?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-45c03ad8600d4a9e",
+          "value": "Táxi.",
+          "variants": [
+            "Um táxi."
+          ],
+          "why": "Taxi é veículo pequeno."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-35d9ce3928464353",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma instrução para embarcar num trem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-74be849c51604b16",
+          "value": "Get on the train.",
+          "variants": [],
+          "why": "Use on."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5f4da2c15a554a7d",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She walked away.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c0588ce367ae4309",
+          "value": "Ela se afastou a pé.",
+          "variants": [
+            "Ela foi embora a pé."
+          ],
+          "why": "Away indica afastamento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bc195b3424a94472",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde descer do ônibus?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-815fb452435244d9",
+          "value": "Na biblioteca.",
+          "variants": [
+            "Biblioteca."
+          ],
+          "why": "Library é biblioteca."
+        },
+        "source": "Get off the bus at the library."
+      },
+      {
+        "version": 1,
+        "id": "r-b1331a4153954d2b",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça que alguém volte amanhã.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-74aa7a11ec3a473a",
+          "value": "Come back tomorrow.",
+          "variants": [],
+          "why": "Use come back."
+        }
+      }
+    ]
+  }
+}

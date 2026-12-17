@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "a2-u15-exam",
+  "level": "A2",
+  "target": "a2-u15",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-e29643dfe8614b1a",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Escolha left ou has left — Our bus ___ ten minutes ago.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e934445887574fb7",
+        "value": "left",
+        "variants": [],
+        "why": "Ago situa o evento no passado concluído."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bb51698405744a50",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer ponto de encontro em duas palavras?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2e826d78dc944192",
+        "value": "meeting point",
+        "variants": [],
+        "why": "Point é o local definido."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f9ce5d4c08734196",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The visit starts at noon. Please arrive half an hour early. Em números, a que horas chegar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f4a3090d560540f8",
+        "value": "11:30",
+        "variants": [
+          "11h30"
+        ],
+        "why": "Retire meia hora do meio-dia."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-93b55d49ec884c9d",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Aceite um convite e pergunte o que levar.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d5708bb3d0084c39",
+        "value": "Thanks for inviting me. I can come. What should I bring?",
+        "variants": [],
+        "why": "Confirme presença e peça orientação."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c332ef6f046b4162",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — You don't have to register again.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-63f5f8c559ef4b4a",
+        "value": "Você não precisa se inscrever de novo.",
+        "variants": [
+          "Não precisa se inscrever novamente.",
+          "Você não precisa se inscrever novamente."
+        ],
+        "why": "Não há obrigação de repetir a inscrição."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-eeb32d73e3d84d62",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual o número correto da sala em algarismos?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-03f262c9a05f4ac9",
+        "value": "40",
+        "variants": [],
+        "why": "Four zero confirma quarenta."
+      },
+      "source": "We're in room fourteen, sorry, forty. Four zero."
+    },
+    {
+      "version": 1,
+      "id": "r-3468758423cf4f08",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Relate uma experiência e diga quando ocorreu.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2396a09c9fa448d0",
+        "value": "I've visited London. I went there last year.",
+        "variants": [],
+        "why": "Use Present Perfect na experiência e Simple Past na data."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "a2-u04-updates",
+  "level": "A2",
+  "unit": "a2-u04",
+  "title": "Already, Yet e Just",
+  "pt": "Preparativos de viagem",
+  "objectives": [
+    "Informar novidades",
+    "Identificar tarefas pendentes"
+  ],
+  "requires": [
+    "a2-u04-ever"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b01bd31bc0454b2b",
+      "title": "Para que serve",
+      "body": "A saída do trem se aproxima. I've already packed informa que sua mala já está pronta, talvez antes do esperado. I've just packed destaca que você acabou de arrumar a mala. A tarefa terminou nos dois casos. O que muda é a informação que você quer destacar."
+    },
+    {
+      "version": 1,
+      "id": "r-835e4ea97f664515",
+      "title": "Como usar",
+      "body": "Coloque already e just entre have ou has e o particípio. Para conferir uma tarefa esperada, pergunte Have you packed yet? Aqui yet equivale a já. Na negativa I haven't packed yet, a palavra final significa ainda e deixa aberta a possibilidade de fazer isso depois."
+    },
+    {
+      "version": 1,
+      "id": "r-de42859ee43e471a",
+      "title": "Compare e pratique",
+      "body": "Compare Has she arrived yet? com Has she already arrived? A primeira pergunta acompanha um plano. A segunda pode expressar surpresa com a rapidez da chegada. Imagine três tarefas de viagem. Diga o que já fez, o que acabou de fazer e o que ainda falta."
+    }
+  ],
+  "table": [
+    [
+      "already",
+      "já"
+    ],
+    [
+      "just",
+      "agora mesmo"
+    ],
+    [
+      "not yet",
+      "ainda não"
+    ]
+  ],
+  "summary": "Use yet no fim das perguntas neutras e negativas deste contexto.",
+  "mistakes": [
+    "Evite traduzir just como apenas em I've just arrived.",
+    "Mantenha o auxiliar."
+  ],
+  "expressions": [
+    "not yet",
+    "just arrived",
+    "already packed"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-db52cbb7ffc24155",
+      "en": "I've just printed my boarding pass.",
+      "pt": "Acabei de imprimir meu cartão de embarque."
+    },
+    {
+      "version": 1,
+      "id": "r-ad5a12bf7b2c440a",
+      "en": "I've already locked my suitcase.",
+      "pt": "Já tranquei minha mala."
+    },
+    {
+      "version": 1,
+      "id": "r-b0f854677e3e4e0e",
+      "en": "I've attached a luggage tag.",
+      "pt": "Prendi uma etiqueta de bagagem."
+    },
+    {
+      "version": 1,
+      "id": "r-95956efdc96b43c1",
+      "en": "She's booked an aisle seat.",
+      "pt": "Ela reservou um assento no corredor."
+    },
+    {
+      "version": 1,
+      "id": "r-9ee0f53b9b104e4f",
+      "en": "Have you checked the departure board yet?",
+      "pt": "Já conferiu o painel de partidas?"
+    },
+    {
+      "version": 1,
+      "id": "r-0b53475b745a44fb",
+      "en": "They've just announced the platform number.",
+      "pt": "Acabaram de anunciar o número da plataforma."
+    },
+    {
+      "version": 1,
+      "id": "r-e240ee9e940349f3",
+      "en": "They've announced a delay.",
+      "pt": "Anunciaram um atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-9cc4ef9ad7b24077",
+      "en": "We haven't checked in yet.",
+      "pt": "Ainda não fizemos check-in."
+    },
+    {
+      "version": 1,
+      "id": "r-e7184eef18a34245",
+      "en": "I've already picked it up.",
+      "pt": "Já fui buscar."
+    },
+    {
+      "version": 1,
+      "id": "r-96a4c22cecb64a57",
+      "en": "Have you bought travel insurance yet?",
+      "pt": "Já comprou seguro viagem?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4e19e6b1089e47eb",
+      "level": "A2",
+      "en": "boarding pass",
+      "pt": "cartão de embarque",
+      "definition": "Documento para embarcar.",
+      "pronunciation": "bór-din pés",
+      "ipa": "/ˈbɔrdɪŋ pæs/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-db52cbb7ffc24155",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "boarding pass"
+      ],
+      "collocation": "print a boarding pass",
+      "usage": "Documento para embarcar.",
+      "error": "Não confunda com passaporte.",
+      "tts": "boarding pass"
+    },
+    {
+      "version": 1,
+      "id": "r-f37e91501a8a4890",
+      "level": "A2",
+      "en": "suitcase",
+      "pt": "mala",
+      "definition": "Mala para roupas.",
+      "pronunciation": "sút-kêis",
+      "ipa": "/ˈsuːtkeɪs/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-ad5a12bf7b2c440a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "suitcase"
+      ],
+      "collocation": "lock a suitcase",
+      "usage": "Mala para roupas.",
+      "error": "Escreva junto.",
+      "tts": "suitcase"
+    },
+    {
+      "version": 1,
+      "id": "r-4b63fdc52eaa4513",
+      "level": "A2",
+      "en": "luggage tag",
+      "pt": "etiqueta de bagagem",
+      "definition": "Identifica a mala.",
+      "pronunciation": "lâ-guidj tég",
+      "ipa": "/ˈlʌɡɪdʒ tæɡ/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-b0f854677e3e4e0e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "luggage tag"
+      ],
+      "collocation": "attach a luggage tag",
+      "usage": "Identifica a mala.",
+      "error": "Pluralize tag.",
+      "tts": "luggage tag"
+    },
+    {
+      "version": 1,
+      "id": "r-0e85f7d721a54645",
+      "level": "A2",
+      "en": "aisle seat",
+      "pt": "assento no corredor",
+      "definition": "Lugar junto à passagem.",
+      "pronunciation": "áil sít",
+      "ipa": "/aɪl siːt/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-95956efdc96b43c1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "aisle seat"
+      ],
+      "collocation": "book an aisle seat",
+      "usage": "Lugar junto à passagem.",
+      "error": "O s de aisle é mudo.",
+      "tts": "aisle seat"
+    },
+    {
+      "version": 1,
+      "id": "r-e0e16537c3824b86",
+      "level": "A2",
+      "en": "departure board",
+      "pt": "painel de partidas",
+      "definition": "Mostra saídas previstas.",
+      "pronunciation": "di-pár-tcher bórd",
+      "ipa": "/dɪˈpɑrtʃər bɔrd/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-9ee0f53b9b104e4f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "departure board"
+      ],
+      "collocation": "check the departure board",
+      "usage": "Mostra saídas previstas.",
+      "error": "Arrivals indica chegadas.",
+      "tts": "departure board"
+    },
+    {
+      "version": 1,
+      "id": "r-fdbd2a861a6b48fd",
+      "level": "A2",
+      "en": "platform number",
+      "pt": "número da plataforma",
+      "definition": "Indica onde embarcar.",
+      "pronunciation": "plét-form nâm-ber",
+      "ipa": "/ˈplætfɔrm ˈnʌmbər/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-0b53475b745a44fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "platform number"
+      ],
+      "collocation": "announce the platform number",
+      "usage": "Indica onde embarcar.",
+      "error": "Number vem no fim.",
+      "tts": "platform number"
+    },
+    {
+      "version": 1,
+      "id": "r-671744878dd54914",
+      "level": "A2",
+      "en": "delay",
+      "pt": "atraso",
+      "definition": "Espera além do horário.",
+      "pronunciation": "di-lêi",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-e240ee9e940349f3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "delay"
+      ],
+      "collocation": "a short delay",
+      "usage": "Espera além do horário.",
+      "error": "Delayed é o adjetivo.",
+      "tts": "delay"
+    },
+    {
+      "version": 1,
+      "id": "r-4cdbf58a5a044269",
+      "level": "A2",
+      "en": "check in",
+      "pt": "fazer check-in",
+      "definition": "Confirmar presença para embarcar.",
+      "pronunciation": "tchék in",
+      "ipa": "/tʃɛk ɪn/",
+      "pos": "expressão",
+      "category": "Already, Yet e Just",
+      "example": "r-9cc4ef9ad7b24077",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "check in"
+      ],
+      "collocation": "check in online",
+      "usage": "Confirmar presença para embarcar.",
+      "error": "Como verbo use duas palavras.",
+      "tts": "check in"
+    },
+    {
+      "version": 1,
+      "id": "r-8ffab3f5a4ca42ad",
+      "level": "A2",
+      "en": "pick up",
+      "pt": "buscar",
+      "definition": "Retirar algo em um local.",
+      "pronunciation": "pik âp",
+      "ipa": "/pɪk ʌp/",
+      "pos": "expressão",
+      "category": "Already, Yet e Just",
+      "example": "r-e7184eef18a34245",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pick up"
+      ],
+      "collocation": "pick up a ticket",
+      "usage": "Retirar algo em um local.",
+      "error": "Diga pick it up.",
+      "tts": "pick up"
+    },
+    {
+      "version": 1,
+      "id": "r-5b880a2e6536445f",
+      "level": "A2",
+      "en": "travel insurance",
+      "pt": "seguro viagem",
+      "definition": "Cobertura para viagem.",
+      "pronunciation": "tré-vol in-shú-rans",
+      "ipa": "/ˈtrævəl ɪnˈʃʊrəns/",
+      "pos": "substantivo",
+      "category": "Already, Yet e Just",
+      "example": "r-96a4c22cecb64a57",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "travel insurance"
+      ],
+      "collocation": "buy travel insurance",
+      "usage": "Cobertura para viagem.",
+      "error": "Insurance é incontável aqui.",
+      "tts": "travel insurance"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3dc6e7829dee44af",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-4e19e6b1089e47eb",
+      "example": "r-db52cbb7ffc24155",
+      "front": "boarding pass",
+      "back": "cartão de embarque",
+      "category": "Already, Yet e Just",
+      "why": "Documento para embarcar."
+    },
+    {
+      "version": 1,
+      "id": "r-f301ec6c1f9b4aa3",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-f37e91501a8a4890",
+      "example": "r-ad5a12bf7b2c440a",
+      "front": "suitcase",
+      "back": "mala",
+      "category": "Already, Yet e Just",
+      "why": "Mala para roupas."
+    },
+    {
+      "version": 1,
+      "id": "r-49d2d46fab484713",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-4b63fdc52eaa4513",
+      "example": "r-b0f854677e3e4e0e",
+      "front": "luggage tag",
+      "back": "etiqueta de bagagem",
+      "category": "Already, Yet e Just",
+      "why": "Identifica a mala."
+    },
+    {
+      "version": 1,
+      "id": "r-75fa8e3831a647bb",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-0e85f7d721a54645",
+      "example": "r-95956efdc96b43c1",
+      "front": "aisle seat",
+      "back": "assento no corredor",
+      "category": "Already, Yet e Just",
+      "why": "Lugar junto à passagem."
+    },
+    {
+      "version": 1,
+      "id": "r-22075cfb2f20409a",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-e0e16537c3824b86",
+      "example": "r-9ee0f53b9b104e4f",
+      "front": "departure board",
+      "back": "painel de partidas",
+      "category": "Already, Yet e Just",
+      "why": "Mostra saídas previstas."
+    },
+    {
+      "version": 1,
+      "id": "r-cf051a058ce24875",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-fdbd2a861a6b48fd",
+      "example": "r-0b53475b745a44fb",
+      "front": "platform number",
+      "back": "número da plataforma",
+      "category": "Already, Yet e Just",
+      "why": "Indica onde embarcar."
+    },
+    {
+      "version": 1,
+      "id": "r-f163fdc43f154b2f",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-671744878dd54914",
+      "example": "r-e240ee9e940349f3",
+      "front": "delay",
+      "back": "atraso",
+      "category": "Already, Yet e Just",
+      "why": "Espera além do horário."
+    },
+    {
+      "version": 1,
+      "id": "r-deb0f894363d40c8",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-4cdbf58a5a044269",
+      "example": "r-9cc4ef9ad7b24077",
+      "front": "check in",
+      "back": "fazer check-in",
+      "category": "Already, Yet e Just",
+      "why": "Confirmar presença para embarcar."
+    },
+    {
+      "version": 1,
+      "id": "r-9ed03ffbd44c4c13",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-8ffab3f5a4ca42ad",
+      "example": "r-e7184eef18a34245",
+      "front": "pick up",
+      "back": "buscar",
+      "category": "Already, Yet e Just",
+      "why": "Retirar algo em um local."
+    },
+    {
+      "version": 1,
+      "id": "r-2ce2525adeb841de",
+      "level": "A2",
+      "lesson": "a2-u04-updates",
+      "word": "r-5b880a2e6536445f",
+      "example": "r-96a4c22cecb64a57",
+      "front": "travel insurance",
+      "back": "seguro viagem",
+      "category": "Already, Yet e Just",
+      "why": "Cobertura para viagem."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c8f6b6244b70438d",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escolha",
+      "prompt": "I've ___ arrived. (acabei de chegar)",
+      "difficulty": 1,
+      "options": [
+        "just",
+        "yet",
+        "ago"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5c4ccb7bf58d462b",
+        "value": "just",
+        "variants": [],
+        "why": "Just marca recência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "updates",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-182409818c9e4bd0",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escolha",
+      "prompt": "We haven't paid ___.",
+      "difficulty": 1,
+      "options": [
+        "already ago",
+        "yet",
+        "yesterday"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f86d2b3e8ed54b50",
+        "value": "yet",
+        "variants": [],
+        "why": "Yet encerra a negativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "updates",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d332d189102415c",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica uma pendência?",
+      "difficulty": 1,
+      "options": [
+        "not yet",
+        "last week",
+        "just now"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c5f5532caef94800",
+        "value": "not yet",
+        "variants": [],
+        "why": "A tarefa ainda falta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "updates",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-209d441baaa54274",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escolha",
+      "prompt": "She has ___ booked it. (já)",
+      "difficulty": 1,
+      "options": [
+        "yet",
+        "already",
+        "ago"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-37370266d82a487c",
+        "value": "already",
+        "variants": [],
+        "why": "Already destaca conclusão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "updates",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cfacb2658705431e",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escolha",
+      "prompt": "Have they checked in ___? (já)",
+      "difficulty": 1,
+      "options": [
+        "yet",
+        "last",
+        "ago"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d2bb6ff655974c18",
+        "value": "yet",
+        "variants": [],
+        "why": "Pergunta neutra."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "updates",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7ab7b5571f7344ff",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Lacuna",
+      "prompt": "I have ___ (agora mesmo) printed it.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-35a67a9335f34b08",
+        "value": "just",
+        "variants": [],
+        "why": "Use just após have."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "updates",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65409314de7c4c2f",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Lacuna",
+      "prompt": "He hasn't called ___ (ainda).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-927f5108c1924d88",
+        "value": "yet",
+        "variants": [],
+        "why": "Feche com yet."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "updates",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25994cc915644dc5",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Lacuna",
+      "prompt": "They've ___ (já) left the station.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c89bdadc801b4820",
+        "value": "already",
+        "variants": [],
+        "why": "Already precede left."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "updates",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ccddfcae1474c63",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Lacuna",
+      "prompt": "Has she ___ (buy) insurance yet?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1e2bffb9d44e4906",
+        "value": "bought",
+        "variants": [],
+        "why": "Buy vira bought."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "updates",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26991f38d5034423",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escrita",
+      "prompt": "Insira just em We've arrived.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae4251d753504310",
+        "value": "We've just arrived.",
+        "variants": [
+          "We have just arrived."
+        ],
+        "why": "Just vem antes de arrived."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "updates",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d9c933150f0441a6",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escrita",
+      "prompt": "Coloque yet no fim de Have you paid?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a5ffde2f5c5483f",
+        "value": "Have you paid yet?",
+        "variants": [],
+        "why": "Yet acompanha a verificação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "updates",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bc2aff948c34ec1",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Escrita",
+      "prompt": "Contraia She has already left.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5b33ca8c01242fe",
+        "value": "She's already left.",
+        "variants": [],
+        "why": "She's representa she has."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "updates",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ae4707aa9d74456",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Tradução",
+      "prompt": "Traduza usando yet — Ainda não comi.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ea4dec70c311494c",
+        "value": "I haven't eaten yet.",
+        "variants": [
+          "I have not eaten yet."
+        ],
+        "why": "Use a negativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "updates",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7f1c0c6636043dc",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Tradução",
+      "prompt": "Traduza — They've just left.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-80281b7763c44353",
+        "value": "Eles acabaram de sair.",
+        "variants": [
+          "Elas acabaram de sair."
+        ],
+        "why": "Just marca saída recente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "updates",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fc6ddac4780642dd",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-updates",
+      "kind": "Tradução",
+      "prompt": "Traduza usando already — Já pagamos.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-273cb8f015bf4ad1",
+        "value": "We've already paid.",
+        "variants": [
+          "We have already paid."
+        ],
+        "why": "Use paid."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "updates",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-701a37e1135a4ab1",
+    "en": "I've just checked in, but I haven't printed my boarding pass yet.",
+    "pt": "Acabei de fazer check-in, mas ainda não imprimi meu cartão de embarque."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d3d2b0864c124084",
+    "level": "A2",
+    "title": "Platform change",
+    "en": "Our train has just changed platforms. I've already called Sue, but she hasn't answered yet. I'll send her a message.",
+    "pt": "Nosso trem acabou de mudar de plataforma. Já liguei para Sue, mas ela ainda não atendeu. Vou mandar uma mensagem para ela.",
+    "question": "Quem ainda não atendeu?",
+    "answer": {
+      "version": 1,
+      "id": "r-b1a8ac3c172d4d2a",
+      "value": "Sue.",
+      "variants": [],
+      "why": "She retoma Sue."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "She retoma Sue.",
+    "minutes": 1,
+    "vocabulary": [
+      "boarding pass",
+      "suitcase",
+      "luggage tag",
+      "aisle seat",
+      "departure board",
+      "platform number",
+      "delay",
+      "check in",
+      "pick up",
+      "travel insurance"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6cc3bd040dc94482",
+    "level": "A2",
+    "en": "I've already packed my clothes. I haven't packed my shoes yet.",
+    "pt": "Já arrumei as roupas. Ainda não guardei os sapatos.",
+    "question": "O que falta guardar?",
+    "answer": {
+      "version": 1,
+      "id": "r-a18d171bd48e44b9",
+      "value": "Sapatos.",
+      "variants": [
+        "Os sapatos."
+      ],
+      "why": "Yet indica a pendência."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-13980820b31442ff",
+    "level": "A2",
+    "prompt": "Dê duas notícias da estação.",
+    "en": "I've just arrived. I haven't seen Tom yet.",
+    "pt": "Acabei de chegar. Ainda não vi Tom.",
+    "criteria": [
+      "Use just",
+      "Finalize com yet"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "boarding pass",
+      "suitcase",
+      "luggage tag",
+      "aisle seat",
+      "departure board",
+      "platform number",
+      "delay",
+      "check in",
+      "pick up",
+      "travel insurance"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-6726b9dd14334bf1",
+    "level": "A2",
+    "context": "Na saída",
+    "objective": "Informar novidades;Identificar tarefas pendentes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-1e94d464eb0c4603",
+        "en": "Have you locked the door yet?",
+        "pt": "Já trancou a porta?",
+        "speaker": "A",
+        "next": [
+          "r-fbb368a421f545d2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fbb368a421f545d2",
+        "en": "Yes, I've just done it.",
+        "pt": "Sim, acabei de fazer isso.",
+        "speaker": "B",
+        "next": [
+          "r-f025e5d8a8984451"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f025e5d8a8984451",
+        "en": "Where's the taxi?",
+        "pt": "Cadê o táxi?",
+        "speaker": "A",
+        "next": [
+          "r-bfded87e24624938"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bfded87e24624938",
+        "en": "It's already here.",
+        "pt": "Já está aqui.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u04-updates-exam",
+    "level": "A2",
+    "target": "a2-u04-updates",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-20412c65530146f5",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete a negativa — We haven't left ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a990f852529b4190",
+          "value": "yet",
+          "variants": [],
+          "why": "Indica que a saída é esperada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1d78b0b94d5b4259",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer cartão de embarque?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-aa3d72ed40004ed9",
+          "value": "boarding pass",
+          "variants": [],
+          "why": "Documento de embarque."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c635ee1d3005483c",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben has just landed. Quem acabou de pousar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-aaa414cd31e6463b",
+          "value": "Ben.",
+          "variants": [],
+          "why": "Just mostra recência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1ebccdf6f12d4b0e",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Informe uma tarefa já feita usando already.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-19c1ee2542544110",
+          "value": "I've already called the hotel.",
+          "variants": [],
+          "why": "Coloque already após have."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-aedf0797597940f0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Has she arrived yet?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7dcd025883e7401c",
+          "value": "Ela já chegou?",
+          "variants": [
+            "Já chegou?"
+          ],
+          "why": "Yet significa já aqui."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88db865b94e44e5c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que foi anunciado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-22da4ec9fc984601",
+          "value": "Um atraso.",
+          "variants": [
+            "Atraso."
+          ],
+          "why": "Delay indica atraso."
+        },
+        "source": "They've just announced a delay."
+      },
+      {
+        "version": 1,
+        "id": "r-3b4a18bbb32d484e",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga o que falta fazer com yet.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-86a62eebb77d477b",
+          "value": "I haven't booked a seat yet.",
+          "variants": [],
+          "why": "Use negativa e yet final."
+        }
+      }
+    ]
+  }
+}

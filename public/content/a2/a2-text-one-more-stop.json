@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-one-more-stop",
+  "version": 1,
+  "level": "A2",
+  "name": "One More Stop",
+  "theme": "Sociedade",
+  "size": "Curto",
+  "counts": [
+    43,
+    43
+  ],
+  "title": "One More Stop",
+  "genre": "Carta ao jornal",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 43,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-one-more-stop-7ac22afa",
+        "version": 1,
+        "en": "The number six bus goes along North Street, but it doesn't stop there. People on our street have to walk to the bridge.",
+        "pt": "O ônibus da linha seis passa pela rua Norte, mas não para lá. Os moradores da nossa rua precisam andar até a ponte.",
+        "alternatives": [
+          "O ônibus da linha seis passa pela rua Norte, mas não para lá. Os moradores da nossa rua têm de caminhar até a ponte."
+        ],
+        "english": [
+          "The number six bus goes along North Street, but it does not stop there. People on our street have to walk to the bridge."
+        ],
+        "synonyms": [
+          [
+            "bridge",
+            "ponte"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "six"
+        ],
+        "weight": 33,
+        "why": "Have to expressa uma necessidade causada pela situação."
+      },
+      {
+        "id": "a2-text-one-more-stop-9750cd16",
+        "version": 1,
+        "en": "That's a long walk for some of our older neighbors.",
+        "pt": "É uma caminhada longa para alguns dos nossos vizinhos mais velhos.",
+        "alternatives": [
+          "É uma caminhada longa para alguns dos nossos vizinhos idosos."
+        ],
+        "english": [
+          "That is a long walk for some of our older neighbors."
+        ],
+        "synonyms": [
+          [
+            "neighbors",
+            "vizinhos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Some of seleciona uma parte de um grupo específico."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-one-more-stop-0bc513c0",
+        "version": 1,
+        "en": "Could we have a bus stop near the post office?",
+        "pt": "Poderíamos ter um ponto de ônibus perto dos correios?",
+        "alternatives": [
+          "Poderíamos ter um ponto de ônibus próximo aos correios?"
+        ],
+        "english": [
+          "Could we have a bus stop close to the post office?"
+        ],
+        "synonyms": [
+          [
+            "bus stop",
+            "ponto de ônibus"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Could we introduz um pedido educado."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bridge · ponte",
+    "neighbors · vizinhos",
+    "bus stop · ponto de ônibus"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-one-more-stop-question",
+      "version": 1,
+      "prompt": "Quem precisa andar até a ponte?",
+      "value": "Os moradores da rua Norte.",
+      "variants": [],
+      "why": "O ônibus passa pela rua sem parar."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-subtitles",
+  "title": "Uma sessão de cinema",
+  "level": "A2",
+  "context": "Há duas versões do mesmo filme.",
+  "objective": "Escolha como assistir e explique sua preferência.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-subtitles-start",
+      "speaker": "Davi",
+      "en": "Do you want to watch it in English or in Portuguese?",
+      "pt": "Você quer assistir em inglês ou em português?",
+      "next": [
+        "a2-conversation-subtitles-a",
+        "a2-conversation-subtitles-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-subtitles-a",
+      "speaker": "Você",
+      "en": "In English, if there are subtitles.",
+      "pt": "Em inglês, se tiver legendas.",
+      "next": [
+        "a2-conversation-subtitles-aend"
+      ],
+      "why": "If introduz a condição para aceitar a sessão."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-subtitles-aend",
+      "speaker": "Davi",
+      "en": "Good news! The seven o'clock show has them.",
+      "pt": "Boa notícia! A sessão das sete tem legendas.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-subtitles-b",
+      "speaker": "Você",
+      "en": "I'd prefer Portuguese. My little sister can't read yet.",
+      "pt": "Prefiro português. Minha irmãzinha ainda não sabe ler.",
+      "next": [
+        "a2-conversation-subtitles-bend"
+      ],
+      "why": "Yet no fim da negativa indica uma habilidade que pode vir mais tarde."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-subtitles-bend",
+      "speaker": "Davi",
+      "en": "Then let's book the earlier show.",
+      "pt": "Então vamos reservar a sessão mais cedo.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Davi",
+    "Você"
+  ],
+  "vocabulary": [
+    "subtitles=legendas",
+    "voice=voz"
+  ],
+  "expressions": [
+    "In English, if there are subtitles.=Em inglês, se tiver legendas.",
+    "I'd prefer Portuguese. My little sister can't read yet.=Prefiro português. Minha irmãzinha ainda não sabe ler."
+  ]
+}

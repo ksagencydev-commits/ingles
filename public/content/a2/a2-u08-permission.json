@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "a2-u08-permission",
+  "level": "A2",
+  "unit": "a2-u08",
+  "title": "Permissões",
+  "pt": "Visita ao museu",
+  "objectives": [
+    "Pedir autorização",
+    "Interpretar regras"
+  ],
+  "requires": [
+    "a2-u08-possibility"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-94331847aaab4e56",
+      "title": "Para que serve",
+      "body": "Na entrada de um museu, Can I take photos? verifica se existe permissão. May I take photos? é uma alternativa mais formal. Could I take photos? também funciona como pedido gentil."
+    },
+    {
+      "version": 1,
+      "id": "r-1e3e39ca14154ecb",
+      "title": "Como usar",
+      "body": "Para perguntar se você mesmo pode agir, coloque I depois do modal. Para pedir autorização para o grupo, use we. Na resposta, Yes, you can dá permissão e Sorry, you can't recusa. Também se usa Yes, you may em situações formais."
+    },
+    {
+      "version": 1,
+      "id": "r-b32c854f5df241ad",
+      "title": "Compare e pratique",
+      "body": "Compare Could I open the door? com Could you open the door? Na primeira, você quer agir. Na segunda, pede uma ação à outra pessoa. Em um aviso de regras, Visitors may not enter indica proibição. O contexto distingue esse uso de uma previsão."
+    }
+  ],
+  "table": [
+    [
+      "informal",
+      "Can I sit here?"
+    ],
+    [
+      "formal",
+      "May I sit here?"
+    ],
+    [
+      "grupo",
+      "Could we sit here?"
+    ],
+    [
+      "resposta",
+      "Yes, you can."
+    ]
+  ],
+  "summary": "Escolha I ou we para pedir licença e you para solicitar uma ação.",
+  "mistakes": [
+    "Não diga May I to enter.",
+    "Responda com can para liberar a ação."
+  ],
+  "expressions": [
+    "with permission",
+    "go ahead",
+    "I'm afraid not"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-76c7e6321d8f426c",
+      "en": "Ask for permission first.",
+      "pt": "Peça permissão primeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-fd13129de2b242d6",
+      "en": "Admission is free.",
+      "pt": "A entrada é gratuita."
+    },
+    {
+      "version": 1,
+      "id": "r-1bd2ddfffc67443d",
+      "en": "Can I touch this exhibit?",
+      "pt": "Posso tocar nesta peça?"
+    },
+    {
+      "version": 1,
+      "id": "r-6c2ca6bcf097472d",
+      "en": "May we enter the gallery?",
+      "pt": "Podemos entrar na galeria?"
+    },
+    {
+      "version": 1,
+      "id": "r-c7cdafc656604a8b",
+      "en": "You can't use flash.",
+      "pt": "Você não pode usar flash."
+    },
+    {
+      "version": 1,
+      "id": "r-9cbeafe64d9d4649",
+      "en": "Could I rent a locker?",
+      "pt": "Posso alugar um armário?"
+    },
+    {
+      "version": 1,
+      "id": "r-c74bd7fa6ede440a",
+      "en": "May I sketch here?",
+      "pt": "Posso desenhar aqui?"
+    },
+    {
+      "version": 1,
+      "id": "r-9481c4ccd4d549f1",
+      "en": "The sign says staff only.",
+      "pt": "A placa diz somente funcionários."
+    },
+    {
+      "version": 1,
+      "id": "r-12332c7b1dc049eb",
+      "en": "Sure, go ahead.",
+      "pt": "Claro, fique à vontade."
+    },
+    {
+      "version": 1,
+      "id": "r-c5a771d9e09f4b4b",
+      "en": "Is food allowed?",
+      "pt": "É permitido entrar com comida?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-01bc8ce04d164c0f",
+      "level": "A2",
+      "en": "permission",
+      "pt": "permissão",
+      "definition": "Autorização para agir.",
+      "pronunciation": "per-mí-chan",
+      "ipa": "/pərˈmɪʃən/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-76c7e6321d8f426c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "permission"
+      ],
+      "collocation": "ask for permission",
+      "usage": "Autorização para agir.",
+      "error": "Use ask for sem a.",
+      "tts": "permission"
+    },
+    {
+      "version": 1,
+      "id": "r-14863aa852494172",
+      "level": "A2",
+      "en": "admission",
+      "pt": "entrada",
+      "definition": "Acesso ao local.",
+      "pronunciation": "ad-mí-chan",
+      "ipa": "/ədˈmɪʃən/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-fd13129de2b242d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "admission"
+      ],
+      "collocation": "free admission",
+      "usage": "Acesso ao local.",
+      "error": "Não confunda com entrance, porta.",
+      "tts": "admission"
+    },
+    {
+      "version": 1,
+      "id": "r-5a8011b0f3b3430a",
+      "level": "A2",
+      "en": "exhibit",
+      "pt": "peça em exposição",
+      "definition": "Objeto exibido ao público.",
+      "pronunciation": "ig-zí-bit",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-1bd2ddfffc67443d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exhibit"
+      ],
+      "collocation": "touch an exhibit",
+      "usage": "Objeto exibido ao público.",
+      "error": "O h é mudo.",
+      "tts": "exhibit"
+    },
+    {
+      "version": 1,
+      "id": "r-6a7cbf262edb4dc4",
+      "level": "A2",
+      "en": "gallery",
+      "pt": "galeria",
+      "definition": "Espaço de exposição.",
+      "pronunciation": "gué-la-ri",
+      "ipa": "/ˈɡæləri/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-6c2ca6bcf097472d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gallery"
+      ],
+      "collocation": "art gallery",
+      "usage": "Espaço de exposição.",
+      "error": "Use dois l.",
+      "tts": "gallery"
+    },
+    {
+      "version": 1,
+      "id": "r-c3cc4de10d5049b0",
+      "level": "A2",
+      "en": "flash",
+      "pt": "flash",
+      "definition": "Luz breve da câmera.",
+      "pronunciation": "fléch",
+      "ipa": "/flæʃ/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-c7cdafc656604a8b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flash"
+      ],
+      "collocation": "use flash",
+      "usage": "Luz breve da câmera.",
+      "error": "Use sem artigo nesta expressão.",
+      "tts": "flash"
+    },
+    {
+      "version": 1,
+      "id": "r-61acdc347c2847e0",
+      "level": "A2",
+      "en": "locker",
+      "pt": "armário com chave",
+      "definition": "Compartimento para guardar itens.",
+      "pronunciation": "ló-ker",
+      "ipa": "/ˈlɑkər/",
+      "pos": "substantivo",
+      "category": "Permissões",
+      "example": "r-9cbeafe64d9d4649",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "locker"
+      ],
+      "collocation": "rent a locker",
+      "usage": "Compartimento para guardar itens.",
+      "error": "Lock é a fechadura.",
+      "tts": "locker"
+    },
+    {
+      "version": 1,
+      "id": "r-2e1ac43bf2174de8",
+      "level": "A2",
+      "en": "sketch",
+      "pt": "esboçar",
+      "definition": "Desenhar rapidamente.",
+      "pronunciation": "ské tch",
+      "ipa": "/skɛtʃ/",
+      "pos": "verbo",
+      "category": "Permissões",
+      "example": "r-c74bd7fa6ede440a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sketch"
+      ],
+      "collocation": "sketch a statue",
+      "usage": "Desenhar rapidamente.",
+      "error": "Preserve tch.",
+      "tts": "sketch"
+    },
+    {
+      "version": 1,
+      "id": "r-b66bc869f2e7466d",
+      "level": "A2",
+      "en": "staff only",
+      "pt": "somente funcionários",
+      "definition": "Aviso de acesso restrito.",
+      "pronunciation": "stéf ôun-li",
+      "ipa": "/stæf ˈoʊnli/",
+      "pos": "expressão",
+      "category": "Permissões",
+      "example": "r-9481c4ccd4d549f1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "staff only"
+      ],
+      "collocation": "staff only sign",
+      "usage": "Aviso de acesso restrito.",
+      "error": "Não use staffs nesse aviso.",
+      "tts": "staff only"
+    },
+    {
+      "version": 1,
+      "id": "r-3742c6d44ef74b36",
+      "level": "A2",
+      "en": "go ahead",
+      "pt": "vá em frente",
+      "definition": "Autoriza a ação solicitada.",
+      "pronunciation": "gôu a-héd",
+      "ipa": "/ɡoʊ əˈhɛd/",
+      "pos": "expressão",
+      "category": "Permissões",
+      "example": "r-12332c7b1dc049eb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go ahead"
+      ],
+      "collocation": "please go ahead",
+      "usage": "Autoriza a ação solicitada.",
+      "error": "Aqui não indica direção.",
+      "tts": "go ahead"
+    },
+    {
+      "version": 1,
+      "id": "r-383fef60297842bd",
+      "level": "A2",
+      "en": "allowed",
+      "pt": "permitido",
+      "definition": "Com autorização.",
+      "pronunciation": "a-láud",
+      "ipa": "/əˈlaʊd/",
+      "pos": "adjetivo",
+      "category": "Permissões",
+      "example": "r-c5a771d9e09f4b4b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "allowed"
+      ],
+      "collocation": "be allowed",
+      "usage": "Com autorização.",
+      "error": "Não confunda com aloud.",
+      "tts": "allowed"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-1e8b0529d2224ac9",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-01bc8ce04d164c0f",
+      "example": "r-76c7e6321d8f426c",
+      "front": "permission",
+      "back": "permissão",
+      "category": "Permissões",
+      "why": "Autorização para agir."
+    },
+    {
+      "version": 1,
+      "id": "r-d5752afcfdb14753",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-14863aa852494172",
+      "example": "r-fd13129de2b242d6",
+      "front": "admission",
+      "back": "entrada",
+      "category": "Permissões",
+      "why": "Acesso ao local."
+    },
+    {
+      "version": 1,
+      "id": "r-1b17059b81ed4996",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-5a8011b0f3b3430a",
+      "example": "r-1bd2ddfffc67443d",
+      "front": "exhibit",
+      "back": "peça em exposição",
+      "category": "Permissões",
+      "why": "Objeto exibido ao público."
+    },
+    {
+      "version": 1,
+      "id": "r-90efc664417444d5",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-6a7cbf262edb4dc4",
+      "example": "r-6c2ca6bcf097472d",
+      "front": "gallery",
+      "back": "galeria",
+      "category": "Permissões",
+      "why": "Espaço de exposição."
+    },
+    {
+      "version": 1,
+      "id": "r-e0035aa00269446f",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-c3cc4de10d5049b0",
+      "example": "r-c7cdafc656604a8b",
+      "front": "flash",
+      "back": "flash",
+      "category": "Permissões",
+      "why": "Luz breve da câmera."
+    },
+    {
+      "version": 1,
+      "id": "r-39854a61d3bb4240",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-61acdc347c2847e0",
+      "example": "r-9cbeafe64d9d4649",
+      "front": "locker",
+      "back": "armário com chave",
+      "category": "Permissões",
+      "why": "Compartimento para guardar itens."
+    },
+    {
+      "version": 1,
+      "id": "r-084eb6dbb1244537",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-2e1ac43bf2174de8",
+      "example": "r-c74bd7fa6ede440a",
+      "front": "sketch",
+      "back": "esboçar",
+      "category": "Permissões",
+      "why": "Desenhar rapidamente."
+    },
+    {
+      "version": 1,
+      "id": "r-8c46ffecf00a4bd1",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-b66bc869f2e7466d",
+      "example": "r-9481c4ccd4d549f1",
+      "front": "staff only",
+      "back": "somente funcionários",
+      "category": "Permissões",
+      "why": "Aviso de acesso restrito."
+    },
+    {
+      "version": 1,
+      "id": "r-6437de0574104109",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-3742c6d44ef74b36",
+      "example": "r-12332c7b1dc049eb",
+      "front": "go ahead",
+      "back": "vá em frente",
+      "category": "Permissões",
+      "why": "Autoriza a ação solicitada."
+    },
+    {
+      "version": 1,
+      "id": "r-b2afc241c6ef4d5d",
+      "level": "A2",
+      "lesson": "a2-u08-permission",
+      "word": "r-383fef60297842bd",
+      "example": "r-c5a771d9e09f4b4b",
+      "front": "allowed",
+      "back": "permitido",
+      "category": "Permissões",
+      "why": "Com autorização."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f805f5083ea045e2",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escolha",
+      "prompt": "Qual pedido de licença é mais formal?",
+      "difficulty": 1,
+      "options": [
+        "May I enter?",
+        "Can I enter?",
+        "I enter."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d4729f44ce9e4a12",
+        "value": "May I enter?",
+        "variants": [],
+        "why": "May I é convencional em situações formais."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "permission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9558ac3582844f7e",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escolha",
+      "prompt": "Could ___ take a photo? Peça licença para o grupo.",
+      "difficulty": 1,
+      "options": [
+        "you",
+        "we",
+        "they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e488d623fd854005",
+        "value": "we",
+        "variants": [],
+        "why": "We inclui quem fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "permission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8058db3e424430c",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escolha",
+      "prompt": "Qual resposta autoriza a ação?",
+      "difficulty": 1,
+      "options": [
+        "Not here.",
+        "Go ahead.",
+        "I'm afraid not."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-48cde4d5cced41ad",
+        "value": "Go ahead.",
+        "variants": [],
+        "why": "É um convite para prosseguir."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "permission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61dd30dfeba0437f",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escolha",
+      "prompt": "Can I sit here? Negue com educação.",
+      "difficulty": 1,
+      "options": [
+        "Yes, you can.",
+        "Yes, I can.",
+        "Sorry, you can't."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-51b99be1e7494a6e",
+        "value": "Sorry, you can't.",
+        "variants": [],
+        "why": "A resposta se dirige ao visitante."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "permission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3bcd1f75b8741a8",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escolha",
+      "prompt": "Staff only permite acesso a quem?",
+      "difficulty": 1,
+      "options": [
+        "Visitantes",
+        "Funcionários",
+        "Crianças"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-81ebbdb68fc24463",
+        "value": "Funcionários",
+        "variants": [],
+        "why": "Staff indica a equipe."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "permission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f1091066d254faa",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Lacuna",
+      "prompt": "May I ___ (use) this locker?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f29d1e709ab4a41",
+        "value": "use",
+        "variants": [],
+        "why": "Sem to após may."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "permission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-651f8396c98145f0",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Lacuna",
+      "prompt": "Can ___ (eu) bring water inside?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-61a8293a832b4f51",
+        "value": "I",
+        "variants": [],
+        "why": "I indica quem pede licença."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "permission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ff26947faf7c4f4e",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Lacuna",
+      "prompt": "Visitors may ___ (não) touch the art.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-578e59a768dd4100",
+        "value": "not",
+        "variants": [],
+        "why": "O aviso proíbe tocar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "permission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-acb5d11c85564d2e",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Lacuna",
+      "prompt": "Sure, go ___ (partícula de autorização).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-865e2af9eeca4274",
+        "value": "ahead",
+        "variants": [],
+        "why": "Go ahead permite prosseguir."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "permission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ce2a39634f14de8",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escrita",
+      "prompt": "Passe Can I enter? para um pedido com May.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e1429a23624e4a44",
+        "value": "May I enter?",
+        "variants": [],
+        "why": "Substitua apenas o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "permission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-acf0cd5904ac4367",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escrita",
+      "prompt": "Corrija Could we to sit here?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e720acf68fe4f3a",
+        "value": "Could we sit here?",
+        "variants": [],
+        "why": "Use sit diretamente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "permission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d201df5510e43f8",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Escrita",
+      "prompt": "Peça licença para você em vez de pedir ajuda — Could you open this?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-295349d54df64776",
+        "value": "Could I open this?",
+        "variants": [],
+        "why": "I passa a realizar a ação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "permission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-342f6efe0ad64735",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Tradução",
+      "prompt": "Traduza com may — Podemos entrar na galeria?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0be65904400e4c66",
+        "value": "May we enter the gallery?",
+        "variants": [],
+        "why": "We inclui o grupo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "permission",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-488ab534ac92441e",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Tradução",
+      "prompt": "Traduza — You can't use flash.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-034c8d39bb234338",
+        "value": "Você não pode usar flash.",
+        "variants": [
+          "Não pode usar flash.",
+          "Vocês não podem usar flash."
+        ],
+        "why": "A regra restringe a luz."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "permission",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fb3985d24b7441b",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-permission",
+      "kind": "Tradução",
+      "prompt": "Traduza com can — Posso desenhar aqui? Use sketch.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d48fc6e544004458",
+        "value": "Can I sketch here?",
+        "variants": [],
+        "why": "I representa o visitante."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "permission",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-fb846f2041d84307",
+    "en": "You can take photos without flash. Please ask for permission before you film.",
+    "pt": "Você pode tirar fotos sem flash. Por favor, peça permissão antes de filmar."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c8410f8c2b53455a",
+    "level": "A2",
+    "title": "Museum rules",
+    "en": "Small bags are allowed in the gallery. Large bags must stay in a locker. You can get a key at the front desk.",
+    "pt": "Bolsas pequenas são permitidas na galeria. Bolsas grandes devem ficar em um armário. Você pode pegar uma chave na recepção.",
+    "question": "Onde pegar a chave?",
+    "answer": {
+      "version": 1,
+      "id": "r-84d16bb1084248a9",
+      "value": "Na recepção.",
+      "variants": [
+        "Recepção.",
+        "No balcão de atendimento."
+      ],
+      "why": "Front desk é o balcão de atendimento."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Front desk é o balcão de atendimento.",
+    "minutes": 1,
+    "vocabulary": [
+      "permission",
+      "admission",
+      "exhibit",
+      "gallery",
+      "flash",
+      "locker",
+      "sketch",
+      "staff only",
+      "go ahead",
+      "allowed"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-541f2cc33e7042ac",
+    "level": "A2",
+    "en": "You may sketch with a pencil here. Please keep your paints in your bag.",
+    "pt": "Você pode desenhar com lápis aqui. Mantenha as tintas na bolsa, por favor.",
+    "question": "Que material de desenho é permitido?",
+    "answer": {
+      "version": 1,
+      "id": "r-370d89aa909645a4",
+      "value": "Lápis.",
+      "variants": [
+        "Um lápis."
+      ],
+      "why": "Pencil é o item autorizado."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-642fd0b3fd974dbd",
+    "level": "A2",
+    "prompt": "Peça licença para tirar uma foto sem flash.",
+    "en": "May I take a photo without flash?",
+    "pt": "Posso tirar uma foto sem flash?",
+    "criteria": [
+      "Comece com May I",
+      "Indique a restrição"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "permission",
+      "admission",
+      "exhibit",
+      "gallery",
+      "flash",
+      "locker",
+      "sketch",
+      "staff only",
+      "go ahead",
+      "allowed"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-91a74a266aa94490",
+    "level": "A2",
+    "context": "Na galeria",
+    "objective": "Pedir autorização;Interpretar regras",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fe387373990b4a9b",
+        "en": "Can we eat here?",
+        "pt": "Podemos comer aqui?",
+        "speaker": "A",
+        "next": [
+          "r-a13494e6f83747a2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a13494e6f83747a2",
+        "en": "Sorry, you can't.",
+        "pt": "Desculpe, não podem.",
+        "speaker": "B",
+        "next": [
+          "r-bf12b7af34e04f8f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bf12b7af34e04f8f",
+        "en": "What about the garden?",
+        "pt": "E no jardim?",
+        "speaker": "A",
+        "next": [
+          "r-d3d10ff3f0c84c80"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d3d10ff3f0c84c80",
+        "en": "Yes, that's fine.",
+        "pt": "Sim, tudo bem.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u08-permission-exam",
+    "level": "A2",
+    "target": "a2-u08-permission",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b78cd9114a43424d",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — May we ___ (enter) now?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-682d0f6fbe634967",
+          "value": "enter",
+          "variants": [],
+          "why": "Use a base verbal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08a669d3546d4342",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz permissão?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f7bb8394f4e6485c",
+          "value": "permission",
+          "variants": [],
+          "why": "É o substantivo de autorização."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bf0a3dde5df64c89",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "You may sit here, but you can't eat. O que está proibido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-97fccbd52d894970",
+          "value": "Comer.",
+          "variants": [
+            "Comer aqui."
+          ],
+          "why": "Can't indica a restrição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ddd7808540e4308",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça autorização para usar um armário.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-46f95d1cdae8428b",
+          "value": "Could I use a locker?",
+          "variants": [],
+          "why": "Use I para pedir licença."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c16002f4484a480a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — May I come in?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9cb4df19bc284e22",
+          "value": "Posso entrar?",
+          "variants": [
+            "Eu posso entrar?"
+          ],
+          "why": "Come in indica entrada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a49b321820ba4059",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde as fotos são permitidas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4fd215e95c2c4a36",
+          "value": "No jardim.",
+          "variants": [
+            "Jardim."
+          ],
+          "why": "A galeria é excluída."
+        },
+        "source": "You can take photos in the garden but not in the gallery."
+      },
+      {
+        "version": 1,
+        "id": "r-41c5f52419834273",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Autorize a entrada e proíba o uso de flash.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-690e0a4aedf049bf",
+          "value": "You can come in, but you can't use flash.",
+          "variants": [],
+          "why": "Contraste can e can't."
+        }
+      }
+    ]
+  }
+}

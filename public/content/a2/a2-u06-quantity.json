@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "id": "a2-u06-quantity",
+  "level": "A2",
+  "unit": "a2-u06",
+  "title": "Much, Many e A Lot Of",
+  "pt": "Na despensa",
+  "objectives": [
+    "Perguntar por quantidades",
+    "Distinguir unidades de materiais"
+  ],
+  "requires": [
+    "a2-u05-equal"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-97c2381ceda84ef4",
+      "title": "Para que serve",
+      "body": "Para organizar uma festa, pense no que se conta e no que se mede. Você conta os sacos de farinha, mas mede a farinha pelo peso. A escolha depende do substantivo usado na frase."
+    },
+    {
+      "version": 1,
+      "id": "r-a8bd2b18808a4a62",
+      "title": "Como usar",
+      "body": "Use how many com plural contável e how much com nomes incontáveis. Compare How many bags do we need? e How much flour do we need? Nas negativas, diga We don't have many bags ou We don't have much flour."
+    },
+    {
+      "version": 1,
+      "id": "r-9b8205334cbd4462",
+      "title": "Compare e pratique",
+      "body": "Em afirmações informais, a lot of funciona nos dois casos. Em There is a lot of flour e There are a lot of bags, é o substantivo depois de of que orienta a escolha entre is e are. Pergunte pelo suco e pelas garrafas da sua cozinha."
+    }
+  ],
+  "table": [
+    [
+      "how much flour",
+      "quanta farinha"
+    ],
+    [
+      "how many bags",
+      "quantos sacos"
+    ],
+    [
+      "a lot of oil",
+      "muito óleo"
+    ],
+    [
+      "a lot of jars",
+      "muitos potes"
+    ]
+  ],
+  "summary": "Conte unidades com many e meça com much.",
+  "mistakes": [
+    "Não use many antes de flour.",
+    "Mantenha of antes do substantivo em a lot of."
+  ],
+  "expressions": [
+    "how much",
+    "how many",
+    "a lot of"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ef61e8e1e27a40f7",
+      "en": "How much flour is left?",
+      "pt": "Quanta farinha sobrou?"
+    },
+    {
+      "version": 1,
+      "id": "r-0c673437562a4cbf",
+      "en": "We need a lot of jars.",
+      "pt": "Precisamos de muitos potes."
+    },
+    {
+      "version": 1,
+      "id": "r-a7aed47bfdf14bd8",
+      "en": "Is there much vinegar?",
+      "pt": "Há muito vinagre?"
+    },
+    {
+      "version": 1,
+      "id": "r-1e248541a7864df4",
+      "en": "We have a lot of lentils.",
+      "pt": "Temos muitas lentilhas."
+    },
+    {
+      "version": 1,
+      "id": "r-55d325a6f0c04495",
+      "en": "How many trays are clean?",
+      "pt": "Quantas bandejas estão limpas?"
+    },
+    {
+      "version": 1,
+      "id": "r-ab2ea63f5a624027",
+      "en": "Don't add much yeast.",
+      "pt": "Não adicione muito fermento biológico."
+    },
+    {
+      "version": 1,
+      "id": "r-97ab5319b2964baf",
+      "en": "There aren't many olives.",
+      "pt": "Não há muitas azeitonas."
+    },
+    {
+      "version": 1,
+      "id": "r-05c02c75cfb14fc6",
+      "en": "There's a lot of syrup.",
+      "pt": "Há muita calda."
+    },
+    {
+      "version": 1,
+      "id": "r-d840841ec14a4cc7",
+      "en": "How many tins are open?",
+      "pt": "Quantas latas estão abertas?"
+    },
+    {
+      "version": 1,
+      "id": "r-89f04facb38f49f8",
+      "en": "We bought a lot of oats.",
+      "pt": "Compramos muita aveia."
+    },
+    {
+      "id": "r-d2eaaa4a20a4406b",
+      "version": 1,
+      "en": "How much cornmeal is left?",
+      "pt": "Quanto fubá sobrou?"
+    },
+    {
+      "id": "r-ba7b236e8859439d",
+      "version": 1,
+      "en": "How many pitchers are full?",
+      "pt": "Quantas jarras estão cheias?"
+    },
+    {
+      "id": "r-04d2467081604553",
+      "version": 1,
+      "en": "How many saucers are clean?",
+      "pt": "Quantos pires estão limpos?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-718c2d75e007499e",
+      "level": "A2",
+      "en": "flour",
+      "pt": "farinha",
+      "definition": "Ingrediente em pó para massas.",
+      "pronunciation": "fláuer",
+      "ipa": "/flaʊɚ/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-ef61e8e1e27a40f7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flour"
+      ],
+      "collocation": "wheat flour",
+      "usage": "Ingrediente em pó para massas.",
+      "error": "Evite flours para uma quantidade comum.",
+      "tts": "flour"
+    },
+    {
+      "version": 1,
+      "id": "r-640da3b5925f413c",
+      "level": "A2",
+      "en": "jar",
+      "pt": "pote",
+      "definition": "Recipiente de boca larga.",
+      "pronunciation": "djár",
+      "ipa": "/dʒɑr/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-0c673437562a4cbf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jar"
+      ],
+      "collocation": "glass jar",
+      "usage": "Recipiente de boca larga.",
+      "error": "Conte jars no plural.",
+      "tts": "jar"
+    },
+    {
+      "version": 1,
+      "id": "r-d76240405a644490",
+      "level": "A2",
+      "en": "vinegar",
+      "pt": "vinagre",
+      "definition": "Líquido ácido para temperar.",
+      "pronunciation": "ví-ne-guer",
+      "ipa": "/ˈvɪnəɡɚ/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-a7aed47bfdf14bd8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vinegar"
+      ],
+      "collocation": "apple vinegar",
+      "usage": "Líquido ácido para temperar.",
+      "error": "Use much para a quantidade.",
+      "tts": "vinegar"
+    },
+    {
+      "version": 1,
+      "id": "r-d8660593fc514394",
+      "level": "A2",
+      "en": "lentil",
+      "pt": "lentilha",
+      "definition": "Grão usado em sopas.",
+      "pronunciation": "lén-tol",
+      "ipa": "/ˈlɛntəl/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-1e248541a7864df4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lentil"
+      ],
+      "collocation": "red lentils",
+      "usage": "Grão usado em sopas.",
+      "error": "Use plural para vários grãos.",
+      "tts": "lentil"
+    },
+    {
+      "version": 1,
+      "id": "r-d22232e61c584d33",
+      "level": "A2",
+      "en": "tray",
+      "pt": "bandeja",
+      "definition": "Base para levar comida.",
+      "pronunciation": "trêi",
+      "ipa": "/treɪ/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-55d325a6f0c04495",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tray"
+      ],
+      "collocation": "baking tray",
+      "usage": "Base para levar comida.",
+      "error": "Conserve y em trays.",
+      "tts": "tray"
+    },
+    {
+      "version": 1,
+      "id": "r-24d9e51905a14921",
+      "level": "A2",
+      "en": "yeast",
+      "pt": "fermento biológico",
+      "definition": "Faz o pão crescer.",
+      "pronunciation": "iíst",
+      "ipa": "/jist/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-ab2ea63f5a624027",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "yeast"
+      ],
+      "collocation": "dry yeast",
+      "usage": "Faz o pão crescer.",
+      "error": "Não confunda com fermento químico.",
+      "tts": "yeast"
+    },
+    {
+      "version": 1,
+      "id": "r-d7291db1721e4cd7",
+      "level": "A2",
+      "en": "olive",
+      "pt": "azeitona",
+      "definition": "Fruto usado em saladas.",
+      "pronunciation": "ó-liv",
+      "ipa": "/ˈɑlɪv/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-97ab5319b2964baf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "olive"
+      ],
+      "collocation": "green olives",
+      "usage": "Fruto usado em saladas.",
+      "error": "Olive oil significa azeite.",
+      "tts": "olive"
+    },
+    {
+      "version": 1,
+      "id": "r-fe135a6611e44945",
+      "level": "A2",
+      "en": "syrup",
+      "pt": "calda",
+      "definition": "Cobertura líquida doce.",
+      "pronunciation": "sí-rap",
+      "ipa": "/ˈsɪrəp/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-05c02c75cfb14fc6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "syrup"
+      ],
+      "collocation": "maple syrup",
+      "usage": "Cobertura líquida doce.",
+      "error": "Não conte o líquido com many.",
+      "tts": "syrup"
+    },
+    {
+      "version": 1,
+      "id": "r-b1de8df4c7b745a3",
+      "level": "A2",
+      "en": "tin",
+      "pt": "lata",
+      "definition": "Embalagem metálica no inglês britânico.",
+      "pronunciation": "tín",
+      "ipa": "/tɪn/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-d840841ec14a4cc7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tin"
+      ],
+      "collocation": "a tin of peas",
+      "usage": "Embalagem metálica no inglês britânico.",
+      "error": "Use of antes do conteúdo.",
+      "tts": "tin"
+    },
+    {
+      "version": 1,
+      "id": "r-7906b62b5d254eec",
+      "level": "A2",
+      "en": "oat",
+      "pt": "aveia em grão",
+      "definition": "Cereal do café da manhã.",
+      "pronunciation": "ôut",
+      "ipa": "/oʊt/",
+      "pos": "substantivo",
+      "category": "Much, Many e A Lot Of",
+      "example": "r-89f04facb38f49f8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "oat"
+      ],
+      "collocation": "rolled oats",
+      "usage": "Cereal do café da manhã.",
+      "error": "Para flocos use oats.",
+      "tts": "oat"
+    },
+    {
+      "id": "r-45273aa1ea2946b2",
+      "version": 1,
+      "en": "cornmeal",
+      "pt": "fubá",
+      "ipa": "/ˈkɔrnmiːl/",
+      "pronunciation": "córn-míl",
+      "pos": "substantivo",
+      "collocation": "yellow cornmeal",
+      "usage": "Farinha de milho para massas.",
+      "definition": "Farinha de milho para massas.",
+      "error": "Não confunda com amido de milho.",
+      "level": "A2",
+      "category": "Much, Many e A Lot Of",
+      "tts": "cornmeal",
+      "example": "r-d2eaaa4a20a4406b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cornmeal"
+      ]
+    },
+    {
+      "id": "r-c164611479194143",
+      "version": 1,
+      "en": "pitcher",
+      "pt": "jarra",
+      "ipa": "/ˈpɪtʃɚ/",
+      "pronunciation": "pí-tcher",
+      "pos": "substantivo",
+      "collocation": "water pitcher",
+      "usage": "Recipiente para servir bebidas.",
+      "definition": "Recipiente para servir bebidas.",
+      "error": "Jar é um pote.",
+      "level": "A2",
+      "category": "Much, Many e A Lot Of",
+      "tts": "pitcher",
+      "example": "r-ba7b236e8859439d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pitcher"
+      ]
+    },
+    {
+      "id": "r-a0a4d9ce7c304ab1",
+      "version": 1,
+      "en": "saucer",
+      "pt": "pires",
+      "ipa": "/ˈsɔsɚ/",
+      "pronunciation": "só-ser",
+      "pos": "substantivo",
+      "collocation": "tea saucer",
+      "usage": "Pratinho sob a xícara.",
+      "definition": "Pratinho sob a xícara.",
+      "error": "Use saucers no plural.",
+      "level": "A2",
+      "category": "Much, Many e A Lot Of",
+      "tts": "saucer",
+      "example": "r-04d2467081604553",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "saucer"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-18afaa8130f54eb4",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-718c2d75e007499e",
+      "example": "r-ef61e8e1e27a40f7",
+      "front": "flour",
+      "back": "farinha",
+      "category": "Much, Many e A Lot Of",
+      "why": "Ingrediente em pó para massas."
+    },
+    {
+      "version": 1,
+      "id": "r-d8895a030da54a33",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-640da3b5925f413c",
+      "example": "r-0c673437562a4cbf",
+      "front": "jar",
+      "back": "pote",
+      "category": "Much, Many e A Lot Of",
+      "why": "Recipiente de boca larga."
+    },
+    {
+      "version": 1,
+      "id": "r-79eaffa54216475b",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-d76240405a644490",
+      "example": "r-a7aed47bfdf14bd8",
+      "front": "vinegar",
+      "back": "vinagre",
+      "category": "Much, Many e A Lot Of",
+      "why": "Líquido ácido para temperar."
+    },
+    {
+      "version": 1,
+      "id": "r-375825395e014995",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-d8660593fc514394",
+      "example": "r-1e248541a7864df4",
+      "front": "lentil",
+      "back": "lentilha",
+      "category": "Much, Many e A Lot Of",
+      "why": "Grão usado em sopas."
+    },
+    {
+      "version": 1,
+      "id": "r-3cf63aacbc284412",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-d22232e61c584d33",
+      "example": "r-55d325a6f0c04495",
+      "front": "tray",
+      "back": "bandeja",
+      "category": "Much, Many e A Lot Of",
+      "why": "Base para levar comida."
+    },
+    {
+      "version": 1,
+      "id": "r-99a216875eda4a6d",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-24d9e51905a14921",
+      "example": "r-ab2ea63f5a624027",
+      "front": "yeast",
+      "back": "fermento biológico",
+      "category": "Much, Many e A Lot Of",
+      "why": "Faz o pão crescer."
+    },
+    {
+      "version": 1,
+      "id": "r-896debf2d7ef4cd9",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-d7291db1721e4cd7",
+      "example": "r-97ab5319b2964baf",
+      "front": "olive",
+      "back": "azeitona",
+      "category": "Much, Many e A Lot Of",
+      "why": "Fruto usado em saladas."
+    },
+    {
+      "version": 1,
+      "id": "r-10ff01c86a73467a",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-fe135a6611e44945",
+      "example": "r-05c02c75cfb14fc6",
+      "front": "syrup",
+      "back": "calda",
+      "category": "Much, Many e A Lot Of",
+      "why": "Cobertura líquida doce."
+    },
+    {
+      "version": 1,
+      "id": "r-76e78cee81d54c9c",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-b1de8df4c7b745a3",
+      "example": "r-d840841ec14a4cc7",
+      "front": "tin",
+      "back": "lata",
+      "category": "Much, Many e A Lot Of",
+      "why": "Embalagem metálica no inglês britânico."
+    },
+    {
+      "version": 1,
+      "id": "r-c823c875fbf645cd",
+      "level": "A2",
+      "lesson": "a2-u06-quantity",
+      "word": "r-7906b62b5d254eec",
+      "example": "r-89f04facb38f49f8",
+      "front": "oat",
+      "back": "aveia em grão",
+      "category": "Much, Many e A Lot Of",
+      "why": "Cereal do café da manhã."
+    },
+    {
+      "id": "r-cbb0d35c68d8408f",
+      "version": 1,
+      "lesson": "a2-u06-quantity",
+      "word": "r-45273aa1ea2946b2",
+      "example": "r-d2eaaa4a20a4406b",
+      "front": "cornmeal",
+      "back": "fubá",
+      "category": "Much, Many e A Lot Of",
+      "level": "A2",
+      "why": "Farinha de milho para massas."
+    },
+    {
+      "id": "r-f397c286b1474712",
+      "version": 1,
+      "lesson": "a2-u06-quantity",
+      "word": "r-c164611479194143",
+      "example": "r-ba7b236e8859439d",
+      "front": "pitcher",
+      "back": "jarra",
+      "category": "Much, Many e A Lot Of",
+      "level": "A2",
+      "why": "Recipiente para servir bebidas."
+    },
+    {
+      "id": "r-9cf219ce5d6047a6",
+      "version": 1,
+      "lesson": "a2-u06-quantity",
+      "word": "r-a0a4d9ce7c304ab1",
+      "example": "r-04d2467081604553",
+      "front": "saucer",
+      "back": "pires",
+      "category": "Much, Many e A Lot Of",
+      "level": "A2",
+      "why": "Pratinho sob a xícara."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-1d335505aa0b4bc4",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escolha",
+      "prompt": "How ___ yeast do you need?",
+      "difficulty": 1,
+      "options": [
+        "much",
+        "many",
+        "lot"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d7a74ad0a9a24205",
+        "value": "much",
+        "variants": [],
+        "why": "Mede-se o fermento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1c6e0298d2f3411a",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escolha",
+      "prompt": "How ___ jars can we fill?",
+      "difficulty": 1,
+      "options": [
+        "much",
+        "many",
+        "a lot"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-62eefb1eba834662",
+        "value": "many",
+        "variants": [],
+        "why": "Jars é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3a22c8b580f145d6",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escolha",
+      "prompt": "We have a lot ___ syrup.",
+      "difficulty": 1,
+      "options": [
+        "at",
+        "in",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e561bf995b674e3b",
+        "value": "of",
+        "variants": [],
+        "why": "Of liga a quantidade ao nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5ac7c6022e8b4203",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escolha",
+      "prompt": "There ___ a lot of trays.",
+      "difficulty": 1,
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4243513e7ebd450e",
+        "value": "are",
+        "variants": [],
+        "why": "Trays exige plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8de8a428d0a24440",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escolha",
+      "prompt": "Qual termo pode seguir many na despensa?",
+      "difficulty": 1,
+      "options": [
+        "vinegar",
+        "flour",
+        "olives"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6db7c3453a174ef6",
+        "value": "olives",
+        "variants": [],
+        "why": "Conte as azeitonas."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "quantity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c20c0bfc09a4545",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Lacuna",
+      "prompt": "How ___ oil is in the pan?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d5ccb5890de64139",
+        "value": "much",
+        "variants": [],
+        "why": "Oil indica líquido."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7bc0dffa991e4ee3",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Lacuna",
+      "prompt": "How ___ tins did Ana buy?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0b495b5e49cf49e4",
+        "value": "many",
+        "variants": [],
+        "why": "As latas são contáveis."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d01e9ba3c3d048ce",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Lacuna",
+      "prompt": "There ___ a lot of flour here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bf5ad25b2a5244e6",
+        "value": "is",
+        "variants": [],
+        "why": "Flour pede singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-36b4b553eb794300",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Lacuna",
+      "prompt": "I don't have ___ vinegar. Use much ou many.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9e6f7e5daaf040ce",
+        "value": "much",
+        "variants": [],
+        "why": "Vinegar é incontável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "quantity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0f3997b9473541ed",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escrita",
+      "prompt": "Ordene — jars / how many / are / there.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91d63c6de49d4cd3",
+        "value": "How many jars are there?",
+        "variants": [],
+        "why": "Coloque are antes de there na pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc37879a353047c8",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escrita",
+      "prompt": "Troque many por a lot of em We bought many olives.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-87e17f97b28e4caf",
+        "value": "We bought a lot of olives.",
+        "variants": [],
+        "why": "A expressão também aceita plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3566caf240f94f11",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Escrita",
+      "prompt": "Pergunte quanto fermento biológico temos com yeast e do.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e6c09e36cec4233",
+        "value": "How much yeast do we have?",
+        "variants": [],
+        "why": "Use how much antes do ingrediente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "quantity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-28362256eb414580",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Tradução",
+      "prompt": "Traduza — There are a lot of tins.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-480e2710274d463c",
+        "value": "Há muitas latas.",
+        "variants": [
+          "Tem muitas latas."
+        ],
+        "why": "A lot of indica abundância."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantity",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-961f7bc17f664d85",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Tradução",
+      "prompt": "Traduza com many — Quantas bandejas você tem?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b151eb56fb1247bb",
+        "value": "How many trays do you have?",
+        "variants": [],
+        "why": "Use trays no plural."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantity",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3dc10b1271784089",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-quantity",
+      "kind": "Tradução",
+      "prompt": "Traduza — We don't have much syrup.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e9f1cdf004034947",
+        "value": "Não temos muita calda.",
+        "variants": [
+          "Nós não temos muita calda."
+        ],
+        "why": "Much indica quantidade de líquido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "quantity",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7dc8e19955e54e67",
+    "en": "We have a lot of flour but not much yeast. Can you buy some?",
+    "pt": "Temos muita farinha, mas pouco fermento biológico. Pode comprar um pouco?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c0fa37a72ed9400c",
+    "level": "A2",
+    "title": "Soup night",
+    "en": "We have a lot of lentils for the soup. There are only two clean trays. Jo is washing three more before our guests arrive.",
+    "pt": "Temos muitas lentilhas para a sopa. Só há duas bandejas limpas. Jo está lavando mais três antes de os convidados chegarem.",
+    "question": "Quantas bandejas já estão limpas?",
+    "answer": {
+      "version": 1,
+      "id": "r-a451056861d34975",
+      "value": "Duas.",
+      "variants": [
+        "2"
+      ],
+      "why": "Three more são as que Jo está lavando."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Three more são as que Jo está lavando.",
+    "minutes": 1,
+    "vocabulary": [
+      "flour",
+      "jar",
+      "vinegar",
+      "lentil",
+      "tray",
+      "yeast",
+      "olive",
+      "syrup",
+      "tin",
+      "oat"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-05c5d15592464d8f",
+    "level": "A2",
+    "en": "We have six jars but only four lids. Please bring two more lids.",
+    "pt": "Temos seis potes, mas só quatro tampas. Traga mais duas tampas, por favor.",
+    "question": "Quantas tampas faltam?",
+    "answer": {
+      "version": 1,
+      "id": "r-0734ed3aebcc442e",
+      "value": "Duas.",
+      "variants": [
+        "2"
+      ],
+      "why": "A diferença entre seis e quatro é dois."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-c2b014568f3047a2",
+    "level": "A2",
+    "prompt": "Pergunte pelo óleo e pelas latas.",
+    "en": "How much oil is left? How many tins are left?",
+    "pt": "Quanto óleo sobrou? Quantas latas sobraram?",
+    "criteria": [
+      "Diferencie much e many",
+      "Ajuste is e are"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "flour",
+      "jar",
+      "vinegar",
+      "lentil",
+      "tray",
+      "yeast",
+      "olive",
+      "syrup",
+      "tin",
+      "oat"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4e103a0b64db457d",
+    "level": "A2",
+    "context": "Na cozinha",
+    "objective": "Perguntar por quantidades;Distinguir unidades de materiais",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7da9baaaf06c400f",
+        "en": "How many jars do we need?",
+        "pt": "De quantos potes precisamos?",
+        "speaker": "A",
+        "next": [
+          "r-ef0af0b7a0404eb4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ef0af0b7a0404eb4",
+        "en": "Six small ones.",
+        "pt": "Seis pequenos.",
+        "speaker": "B",
+        "next": [
+          "r-658e056b98ee4344"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-658e056b98ee4344",
+        "en": "Is there much syrup left?",
+        "pt": "Sobrou muita calda?",
+        "speaker": "A",
+        "next": [
+          "r-6b9aa88bcf834dcf"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6b9aa88bcf834dcf",
+        "en": "Yes, a whole bottle.",
+        "pt": "Sim, uma garrafa inteira.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u06-quantity-exam",
+    "level": "A2",
+    "target": "a2-u06-quantity",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3d236083c0344e42",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "How ___ flour is in this bag?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-016ecc031466465c",
+          "value": "much",
+          "variants": [],
+          "why": "A pergunta mede a farinha."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-826d2c03836943cc",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz vinagre em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-70a00b5cafeb4d85",
+          "value": "vinegar",
+          "variants": [],
+          "why": "É o tempero líquido ácido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-07e5a597982540bb",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "There are a lot of olives but no oil. O que falta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-22e28a4dddec47aa",
+          "value": "Óleo.",
+          "variants": [
+            "Azeite."
+          ],
+          "why": "No indica ausência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a3c162afa0d34120",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma frase sobre lentilhas com a lot of.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c633f9d1247b420d",
+          "value": "We have a lot of lentils.",
+          "variants": [],
+          "why": "Use lentils no plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-066f1ac0381846dc",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — How many tins are there?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-715450b9ee444009",
+          "value": "Quantas latas há?",
+          "variants": [
+            "Quantas latas tem?"
+          ],
+          "why": "How many pede uma contagem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ee2dbf433a4c4eb9",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas bandejas estão no forno?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-58ddc7c79613428f",
+          "value": "Três.",
+          "variants": [
+            "3"
+          ],
+          "why": "Three indica o total no forno."
+        },
+        "source": "There are three trays in the oven and one on the table."
+      },
+      {
+        "version": 1,
+        "id": "r-a1a6c4f1f4d94841",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte sobre a quantidade de vinagre.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-cecb4e94369f4aee",
+          "value": "How much vinegar do we need?",
+          "variants": [],
+          "why": "Use much antes do líquido."
+        }
+      }
+    ]
+  }
+}

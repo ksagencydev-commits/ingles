@@ -1,0 +1,104 @@
+gate|Mudança de portão|O painel do aeroporto mudou durante o embarque.|Confirme o destino ou peça orientação.|Agente|gate=portão|flight=voo
+Your flight now leaves from gate twelve.|Seu voo agora sai do portão doze.
+Is that the flight to Lima?|É o voo para Lima?|That retoma o voo anunciado e to indica o destino.
+Yes, the one at six fifteen.|Sim, o das seis e quinze.
+How do I get there from here?|Como chego lá daqui?|There substitui o nome do portão sem precisar de to.
+Go past the café and turn right.|Passe pelo café e vire à direita.
+
+bag|Bagagem parecida|Duas malas azuis ficaram na esteira.|Identifique a sua por uma característica.|Funcionária|handle=alça|tag=etiqueta
+Which of these bags is yours?|Qual destas malas é sua?
+Mine has a red tag on it.|A minha tem uma etiqueta vermelha.|Mine substitui my bag quando já se sabe de que objeto se trata.
+Here's the red tag. Can I check your name?|Aqui está a etiqueta vermelha. Posso conferir seu nome?
+The smaller one with the broken handle.|A menor, com a alça quebrada.|Smaller compara as duas malas e one evita repetir bag.
+This one? Let me help you lift it.|Esta aqui? Deixe eu ajudar você a levantá-la.
+
+subtitles|Uma sessão de cinema|Há duas versões do mesmo filme.|Escolha como assistir e explique sua preferência.|Davi|subtitles=legendas|voice=voz
+Do you want to watch it in English or in Portuguese?|Você quer assistir em inglês ou em português?
+In English, if there are subtitles.|Em inglês, se tiver legendas.|If introduz a condição para aceitar a sessão.
+Good news! The seven o'clock show has them.|Boa notícia! A sessão das sete tem legendas.
+I'd prefer Portuguese. My little sister can't read yet.|Prefiro português. Minha irmãzinha ainda não sabe ler.|Yet no fim da negativa indica uma habilidade que pode vir mais tarde.
+Then let's book the earlier show.|Então vamos reservar a sessão mais cedo.
+
+fair|Feira do bairro|O bairro terá uma feira cultural no domingo.|Ofereça uma contribuição ou peça material.|Lia|stall=barraca|cloth=tecido
+What can you bring for our stall on Sunday?|O que você pode trazer para a nossa barraca no domingo?
+I can bring some photos of the old market.|Posso levar algumas fotos do mercado antigo.|Some acompanha uma quantidade indefinida de fotos.
+Great! We can put them on the wall.|Ótimo! Podemos colocá-las na parede.
+I've got a table. Have you got a cloth for it?|Tenho uma mesa. Você tem um pano para cobri-la?|Have you got pergunta se a outra pessoa tem o que falta.
+Yes, there's a large blue one at home.|Sim, tem um azul grande lá em casa.
+
+novel|O fim do livro|Seu grupo está discutindo o último capítulo.|Dê sua opinião sobre o final.|Rui|ending=final|chapter=capítulo
+Did you like the ending of the book?|Você gostou do final do livro?
+Yes, I didn't expect the dog to come back!|Sim, eu não esperava que o cachorro voltasse!|Depois de didn't use expect na forma básica.
+Neither did I. That was my favorite part.|Eu também não. Essa foi a minha parte favorita.
+Not really. I wanted to know more about the twins.|Na verdade, não. Eu queria saber mais sobre os gêmeos.|Not really suaviza uma opinião negativa.
+There's another book about them. I'll lend it to you.|Tem outro livro sobre eles. Vou emprestar para você.
+
+screen|Tela congelada|Uma amiga tenta ajudar por telefone.|Explique o que aconteceu antes da falha.|Bia|freeze=travar|file=arquivo
+What were you doing when the screen froze?|O que você estava fazendo quando a tela travou?
+I was opening a large file.|Eu estava abrindo um arquivo grande.|Was opening descreve a ação em andamento quando houve a falha.
+Let's try a smaller file first.|Vamos tentar um arquivo menor primeiro.
+I was in a call, but I could still hear everyone.|Eu estava em uma chamada, mas ainda conseguia ouvir todo mundo.|Could indica uma capacidade naquele momento do passado.
+So the sound was working. That's useful to know.|Então o som estava funcionando. É bom saber disso.
+
+code|O botão do jogo|Você testa o jogo de um colega da oficina de programação.|Descreva um resultado observável.|Leo|button=botão|score=pontuação
+What happens when you press the green button?|O que acontece quando você aperta o botão verde?
+The bird jumps twice instead of once.|O pássaro pula duas vezes em vez de uma.|Twice e once dão a frequência exata para comparar o resultado.
+I see it now. I'll check the code for the jump.|Agora estou vendo. Vou verificar o código do pulo.
+The score changes, but the bird doesn't move.|A pontuação muda, mas o pássaro não se mexe.|Depois de doesn't o verbo move fica sem s.
+Can you show me that again, please?|Pode me mostrar isso de novo, por favor?
+
+caption|Legenda automática|Uma ferramenta de inteligência artificial escreveu a legenda de uma foto.|Aponte um erro ou sugira uma descrição melhor.|Nina|caption=legenda|bridge=ponte
+The caption says there's a boat. Is that right?|A legenda diz que tem um barco. Está certo?
+No, that's a bench next to the river.|Não, aquilo é um banco ao lado do rio.|Next to localiza o objeto em relação ao rio.
+You're right. I can see the legs now.|Você tem razão. Agora consigo ver os pés do banco.
+There is a boat, but it's under the bridge.|Tem um barco, mas ele está embaixo da ponte.|Under acrescenta a posição que faltava na descrição.
+Let's add that detail to the caption.|Vamos acrescentar esse detalhe à legenda.
+
+plants|Experimento com feijão|Dois vasos ficaram em lugares diferentes.|Compare os resultados ou proponha uma medição.|Ivo|leaf=folha|height=altura
+How are the two plants different?|Qual é a diferença entre as duas plantas?
+The one by the window has more leaves.|A que fica junto à janela tem mais folhas.|More compara quantidades e leaves é o plural de leaf.
+Let's count them and write the numbers down.|Vamos contar e anotar os números.
+They look the same. Shall we check their height?|Elas parecem iguais. Vamos conferir a altura delas?|Shall we convida a outra pessoa a fazer algo junto.
+Good idea. There's a ruler in my bag.|Boa ideia. Tem uma régua na minha bolsa.
+
+waste|Menos lixo no evento|O clube quer reduzir o lixo na próxima festa.|Sugira uma mudança simples.|Eva|waste=lixo|cup=copo
+How can we make less waste at the next party?|Como podemos produzir menos lixo na próxima festa?
+Why don't we ask people to bring their own cups?|Que tal pedir que as pessoas tragam seus próprios copos?|Their own destaca que cada pessoa traz o seu.
+I'll put that on the invitations.|Vou colocar isso nos convites.
+We could buy juice in bigger bottles.|Poderíamos comprar suco em garrafas maiores.|Could apresenta uma possibilidade para o grupo avaliar.
+Yes, then we'll need fewer bottles.|Sim, assim vamos precisar de menos garrafas.
+
+shift|Troca de turno|Um colega quer trocar o turno de sábado.|Negocie o horário ou recuse com educação.|Tom|shift=turno|instead=em vez disso
+Could you work my shift on Saturday morning?|Você poderia fazer meu turno no sábado de manhã?
+Only if you can work for me on Monday.|Só se você puder trabalhar no meu lugar na segunda.|Only if deixa claro que existe uma condição para a troca.
+Monday works for me. I'll tell our manager.|Segunda dá para mim. Vou avisar a gerência.
+Sorry, I have a class then. Can I help in the afternoon instead?|Desculpe, tenho aula nesse horário. Posso ajudar à tarde em vez disso?|Then retoma o horário e instead introduz uma alternativa.
+Thanks. I'll ask Jo about the morning.|Obrigado. Vou falar com a Jo sobre a manhã.
+
+quote|Orçamento de impressão|A gráfica oferece cartazes para uma festa.|Confira o preço ou o prazo antes de fechar o pedido.|Vendedor|poster=cartaz|ready=pronto
+We can print fifty posters for forty pounds.|Podemos imprimir cinquenta cartazes por quarenta libras.
+Does that include delivery?|Isso inclui a entrega?|That retoma o valor total que o vendedor informou.
+No, delivery costs five pounds extra.|Não, a entrega custa mais cinco libras.
+Will they be ready by Thursday?|Vão ficar prontos até quinta-feira?|By indica o prazo máximo aceitável.
+Yes, you can collect them on Wednesday afternoon.|Sim, você pode retirar na quarta à tarde.
+
+drums|Ensaio no apartamento|O vizinho trabalha em casa e ouve sua bateria.|Combine outro horário ou lugar.|Vizinho|drums=bateria|practice=praticar
+Could you stop playing the drums for an hour? I'm in a meeting.|Você pode parar de tocar bateria por uma hora? Estou em uma reunião.
+Of course. Is it OK to start again at four?|Claro. Tudo bem se eu recomeçar às quatro?|At acompanha a hora proposta para recomeçar.
+Yes, the meeting ends at half past three.|Sim, a reunião termina às três e meia.
+Sorry about the noise. I'll practice at the studio today.|Desculpe pelo barulho. Hoje vou praticar no estúdio.|I'll sinaliza uma decisão tomada durante a conversa.
+Thanks for understanding. Good luck with the show!|Obrigado pela compreensão. Boa sorte no show!
+
+trail|Na trilha do parque|Você está escolhendo um caminho com um amigo.|Considere o tempo ou o esforço da caminhada.|Gui|path=caminho|hill=morro
+The path over the hill is shorter. Shall we take it?|O caminho pelo morro é mais curto. Vamos por ele?
+Yes, we need to get back before dark.|Sim, precisamos voltar antes de escurecer.|Need to indica por que a rota curta é importante.
+All right. Let's follow the yellow signs.|Certo. Vamos seguir as placas amarelas.
+I'd rather walk along the lake. My legs are tired.|Prefiro caminhar pela margem do lago. Minhas pernas estão cansadas.|Depois de would rather use walk sem to.
+Sure. We can rest by the water too.|Claro. Também podemos descansar perto da água.
+
+keys|Chaves esquecidas|Uma amiga encontrou suas chaves depois do jantar.|Combine como recuperar as chaves.|Sara|keys=chaves|pick up=buscar
+You left your keys on my kitchen table.|Você deixou suas chaves na minha mesa da cozinha.
+Can I come and pick them up now?|Posso ir buscar agora?|Com o pronome them, separe pick e up.
+Yes, I'll wait for you downstairs.|Sim, vou esperar você lá embaixo.
+Could you bring them to class tomorrow? I have a spare set.|Pode levar para a aula amanhã? Tenho um jogo de reserva.|A segunda frase explica por que é possível esperar.
+Sure, I'll put them in my school bag now.|Claro, vou colocar na mochila agora.

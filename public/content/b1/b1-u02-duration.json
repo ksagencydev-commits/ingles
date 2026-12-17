@@ -1,0 +1,1103 @@
+{
+  "version": 1,
+  "id": "b1-u02-duration",
+  "level": "B1",
+  "unit": "b1-u02",
+  "title": "Since e For",
+  "pt": "Trajetórias no bairro",
+  "objectives": [
+    "Localizar o início de uma situação",
+    "Medir a duração até hoje"
+  ],
+  "requires": [
+    "b1-u02-perfect"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7a302858d4d44699",
+      "title": "Para que serve",
+      "body": "Se uma loja abriu em 2020 e continua aberta, diga It's been open since 2020. Since responde à pergunta Desde quando? O marco inicial pode ser um ano, um horário ou um acontecimento como since I moved here."
+    },
+    {
+      "version": 1,
+      "id": "r-0da4e42093a94abf",
+      "title": "Como usar",
+      "body": "For indica o intervalo inteiro, como for six months ou for a long time. Em I've lived here for a year, o ano liga a mudança ao presente. Para perguntar a duração, diga How long have you lived here?"
+    },
+    {
+      "version": 1,
+      "id": "r-60100ca7b04b4ebb",
+      "title": "Compare e pratique",
+      "body": "For também acompanha períodos encerrados. I lived there for a year sugere que a pessoa já saiu, enquanto I've lived here for a year indica que ainda mora aqui. Se o marco vier em uma oração com since, o evento inicial costuma estar no passado simples."
+    }
+  ],
+  "table": [
+    [
+      "início",
+      "since April"
+    ],
+    [
+      "evento",
+      "since we met"
+    ],
+    [
+      "duração",
+      "for two weeks"
+    ],
+    [
+      "pergunta",
+      "How long have you known her?"
+    ]
+  ],
+  "summary": "Relacione since a um marco e for a uma extensão de tempo.",
+  "mistakes": [
+    "Evite since three years.",
+    "Para tempo até agora, evite I live here for a year."
+  ],
+  "expressions": [
+    "ever since",
+    "for ages",
+    "since childhood"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b62912b605c04a13",
+      "en": "I've been a resident since May.",
+      "pt": "Sou morador desde maio."
+    },
+    {
+      "version": 1,
+      "id": "r-cd7fb96b7e0e4bac",
+      "en": "She's been a tenant for years.",
+      "pt": "Ela é inquilina há anos."
+    },
+    {
+      "version": 1,
+      "id": "r-af800467fd9d4fff",
+      "en": "I've known the landlord for a decade.",
+      "pt": "Conheço o proprietário há uma década."
+    },
+    {
+      "version": 1,
+      "id": "r-b2a0da711a604e03",
+      "en": "We've renewed the lease twice.",
+      "pt": "Renovamos o contrato duas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-5d65058d0a0f404e",
+      "en": "The family has settled in well.",
+      "pt": "A família se adaptou bem."
+    },
+    {
+      "version": 1,
+      "id": "r-a9f2418fece64c3f",
+      "en": "We've been friends since childhood.",
+      "pt": "Somos amigos desde a infância."
+    },
+    {
+      "version": 1,
+      "id": "r-59c1bd636f0e42cc",
+      "en": "I've worked here for a decade.",
+      "pt": "Trabalho aqui há uma década."
+    },
+    {
+      "version": 1,
+      "id": "r-bf855bad62304290",
+      "en": "It's been nearly a year.",
+      "pt": "Já faz quase um ano."
+    },
+    {
+      "version": 1,
+      "id": "r-1970f059851e43cf",
+      "en": "I've known Kim for ages.",
+      "pt": "Conheço Kim há muito tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-9d7fe351dcfa4335",
+      "en": "We arrived in June and have stayed ever since.",
+      "pt": "Chegamos em junho e ficamos desde então."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-60cd0086cf8046d8",
+      "level": "B1",
+      "en": "resident",
+      "pt": "morador",
+      "definition": "Pessoa que mora na região.",
+      "pronunciation": "ré-zi-dant",
+      "ipa": "/ˈrɛzɪdənt/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-b62912b605c04a13",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resident"
+      ],
+      "collocation": "local resident",
+      "usage": "Pessoa que mora na região.",
+      "error": "Residence indica moradia.",
+      "tts": "resident"
+    },
+    {
+      "version": 1,
+      "id": "r-e82ca79b9e624d89",
+      "level": "B1",
+      "en": "tenant",
+      "pt": "inquilino",
+      "definition": "Quem aluga imóvel para uso próprio.",
+      "pronunciation": "té-nant",
+      "ipa": "/ˈtɛnənt/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-cd7fb96b7e0e4bac",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tenant"
+      ],
+      "collocation": "long-term tenant",
+      "usage": "Quem aluga imóvel para uso próprio.",
+      "error": "Diferencie de landlord.",
+      "tts": "tenant"
+    },
+    {
+      "version": 1,
+      "id": "r-7009978631c64133",
+      "level": "B1",
+      "en": "landlord",
+      "pt": "proprietário que aluga",
+      "definition": "Pessoa que cede imóvel mediante aluguel.",
+      "pronunciation": "lénd-lord",
+      "ipa": "/ˈlændlɔrd/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-af800467fd9d4fff",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landlord"
+      ],
+      "collocation": "contact the landlord",
+      "usage": "Pessoa que cede imóvel mediante aluguel.",
+      "error": "Não confunda com tenant.",
+      "tts": "landlord"
+    },
+    {
+      "version": 1,
+      "id": "r-71d1709962eb40bf",
+      "level": "B1",
+      "en": "lease",
+      "pt": "contrato de locação",
+      "definition": "Acordo de aluguel por período definido.",
+      "pronunciation": "lís",
+      "ipa": "/liːs/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-b2a0da711a604e03",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lease"
+      ],
+      "collocation": "renew a lease",
+      "usage": "Acordo de aluguel por período definido.",
+      "error": "Não confunda com least.",
+      "tts": "lease"
+    },
+    {
+      "version": 1,
+      "id": "r-b1b8871a556f4e86",
+      "level": "B1",
+      "en": "settle in",
+      "pt": "adaptar-se ao novo lugar",
+      "definition": "Passar a se sentir à vontade no novo ambiente.",
+      "pronunciation": "sé-tol ín",
+      "ipa": "/ˈsɛtəl ɪn/",
+      "pos": "expressão",
+      "category": "Since e For",
+      "example": "r-5d65058d0a0f404e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "settle in"
+      ],
+      "collocation": "settle in quickly",
+      "usage": "Passar a se sentir à vontade no novo ambiente.",
+      "error": "Conserve in.",
+      "tts": "settle in"
+    },
+    {
+      "version": 1,
+      "id": "r-0d65286d23c84af5",
+      "level": "B1",
+      "en": "childhood",
+      "pt": "infância",
+      "definition": "Período da vida como criança.",
+      "pronunciation": "tcháild-hud",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-a9f2418fece64c3f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "childhood"
+      ],
+      "collocation": "since childhood",
+      "usage": "Período da vida como criança.",
+      "error": "Não use since child sozinho.",
+      "tts": "childhood"
+    },
+    {
+      "version": 1,
+      "id": "r-ca13897068904c3f",
+      "level": "B1",
+      "en": "decade",
+      "pt": "década",
+      "definition": "Intervalo de dez anos.",
+      "pronunciation": "dé-keid",
+      "ipa": "/ˈdɛkeɪd/",
+      "pos": "substantivo",
+      "category": "Since e For",
+      "example": "r-59c1bd636f0e42cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "decade"
+      ],
+      "collocation": "for a decade",
+      "usage": "Intervalo de dez anos.",
+      "error": "Inclua a no singular.",
+      "tts": "decade"
+    },
+    {
+      "version": 1,
+      "id": "r-39b08b5b844a4afd",
+      "level": "B1",
+      "en": "nearly",
+      "pt": "quase",
+      "definition": "Um pouco menos que o valor indicado.",
+      "pronunciation": "nír-li",
+      "ipa": "/ˈnɪrli/",
+      "pos": "advérbio",
+      "category": "Since e For",
+      "example": "r-bf855bad62304290",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nearly"
+      ],
+      "collocation": "nearly a year",
+      "usage": "Um pouco menos que o valor indicado.",
+      "error": "Near sozinho costuma indicar proximidade.",
+      "tts": "nearly"
+    },
+    {
+      "version": 1,
+      "id": "r-c8963419bee343c1",
+      "level": "B1",
+      "en": "for ages",
+      "pt": "há muito tempo",
+      "definition": "Duração longa e imprecisa em conversa.",
+      "pronunciation": "fer êi-djiz",
+      "ipa": "/fər ˈeɪdʒɪz/",
+      "pos": "expressão",
+      "category": "Since e For",
+      "example": "r-1970f059851e43cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "for ages"
+      ],
+      "collocation": "know someone for ages",
+      "usage": "Duração longa e imprecisa em conversa.",
+      "error": "Ages não indica idades aqui.",
+      "tts": "for ages"
+    },
+    {
+      "version": 1,
+      "id": "r-2635a9475a8c449f",
+      "level": "B1",
+      "en": "ever since",
+      "pt": "desde então",
+      "definition": "Continuidade desde um evento mencionado.",
+      "pronunciation": "é-ver síns",
+      "ipa": "/ˈɛvər sɪns/",
+      "pos": "expressão",
+      "category": "Since e For",
+      "example": "r-9d7fe351dcfa4335",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ever since"
+      ],
+      "collocation": "stay ever since",
+      "usage": "Continuidade desde um evento mencionado.",
+      "error": "Não confunda since com sense.",
+      "tts": "ever since"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c5482e3c00d24080",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-60cd0086cf8046d8",
+      "example": "r-b62912b605c04a13",
+      "front": "resident",
+      "back": "morador",
+      "category": "Since e For",
+      "why": "Pessoa que mora na região."
+    },
+    {
+      "version": 1,
+      "id": "r-38c62c24094d4248",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-e82ca79b9e624d89",
+      "example": "r-cd7fb96b7e0e4bac",
+      "front": "tenant",
+      "back": "inquilino",
+      "category": "Since e For",
+      "why": "Quem aluga imóvel para uso próprio."
+    },
+    {
+      "version": 1,
+      "id": "r-8a4f7769b2e941d3",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-7009978631c64133",
+      "example": "r-af800467fd9d4fff",
+      "front": "landlord",
+      "back": "proprietário que aluga",
+      "category": "Since e For",
+      "why": "Pessoa que cede imóvel mediante aluguel."
+    },
+    {
+      "version": 1,
+      "id": "r-54c9aeabebfb4cb9",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-71d1709962eb40bf",
+      "example": "r-b2a0da711a604e03",
+      "front": "lease",
+      "back": "contrato de locação",
+      "category": "Since e For",
+      "why": "Acordo de aluguel por período definido."
+    },
+    {
+      "version": 1,
+      "id": "r-4ec7880dd7ed498e",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-b1b8871a556f4e86",
+      "example": "r-5d65058d0a0f404e",
+      "front": "settle in",
+      "back": "adaptar-se ao novo lugar",
+      "category": "Since e For",
+      "why": "Passar a se sentir à vontade no novo ambiente."
+    },
+    {
+      "version": 1,
+      "id": "r-4849ea6a75b94f64",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-0d65286d23c84af5",
+      "example": "r-a9f2418fece64c3f",
+      "front": "childhood",
+      "back": "infância",
+      "category": "Since e For",
+      "why": "Período da vida como criança."
+    },
+    {
+      "version": 1,
+      "id": "r-fe1856bccc4b4dd3",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-ca13897068904c3f",
+      "example": "r-59c1bd636f0e42cc",
+      "front": "decade",
+      "back": "década",
+      "category": "Since e For",
+      "why": "Intervalo de dez anos."
+    },
+    {
+      "version": 1,
+      "id": "r-1b0c10162315469f",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-39b08b5b844a4afd",
+      "example": "r-bf855bad62304290",
+      "front": "nearly",
+      "back": "quase",
+      "category": "Since e For",
+      "why": "Um pouco menos que o valor indicado."
+    },
+    {
+      "version": 1,
+      "id": "r-74dda674365c4d22",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-c8963419bee343c1",
+      "example": "r-1970f059851e43cf",
+      "front": "for ages",
+      "back": "há muito tempo",
+      "category": "Since e For",
+      "why": "Duração longa e imprecisa em conversa."
+    },
+    {
+      "version": 1,
+      "id": "r-4894f7a38e6f4a34",
+      "level": "B1",
+      "lesson": "b1-u02-duration",
+      "word": "r-2635a9475a8c449f",
+      "example": "r-9d7fe351dcfa4335",
+      "front": "ever since",
+      "back": "desde então",
+      "category": "Since e For",
+      "why": "Continuidade desde um evento mencionado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-02f2aa1933cb4aa0",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escolha",
+      "prompt": "We've rented this flat ___ 2021.",
+      "difficulty": 2,
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8c8013705fb646b3",
+        "value": "since",
+        "variants": [],
+        "why": "O ano é um marco."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-032ad83e360a48c1",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escolha",
+      "prompt": "I've known her ___ a decade.",
+      "difficulty": 2,
+      "options": [
+        "for",
+        "since",
+        "from"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8682442e72df4b6d",
+        "value": "for",
+        "variants": [],
+        "why": "Uma década mede duração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-67b4ae09082040a5",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escolha",
+      "prompt": "How ___ have you worked here? Pergunte pelo tempo.",
+      "difficulty": 2,
+      "options": [
+        "often",
+        "many",
+        "long"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5a32375d12094982",
+        "value": "long",
+        "variants": [],
+        "why": "How long pergunta a duração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-15b989fe535342f3",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escolha",
+      "prompt": "They've been friends since they ___.",
+      "difficulty": 2,
+      "options": [
+        "meet",
+        "met",
+        "meeting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-036451af5b2d49d4",
+        "value": "met",
+        "variants": [],
+        "why": "O evento inicial usa passado simples."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2dff6f47194f4588",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escolha",
+      "prompt": "Qual frase sugere uma residência já encerrada?",
+      "difficulty": 2,
+      "options": [
+        "I've lived here for a year.",
+        "I lived there for a year.",
+        "I live here."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fdbe82766baa434c",
+        "value": "I lived there for a year.",
+        "variants": [],
+        "why": "O passado simples fecha o período."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "duration",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-310a8461b9604a4c",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Lacuna",
+      "prompt": "The bakery has been open ___ six this morning.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e4ede930e4f41aa",
+        "value": "since",
+        "variants": [],
+        "why": "Seis horas é o início."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7684e6535b9a477a",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Lacuna",
+      "prompt": "We've had this lease ___ nearly a year.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-45a264e98f744da0",
+        "value": "for",
+        "variants": [],
+        "why": "Nearly a year descreve intervalo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e63eecacee2d458e",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Lacuna",
+      "prompt": "He's lived here ___ he was a child.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-395930c2e5284be0",
+        "value": "since",
+        "variants": [],
+        "why": "A oração marca o começo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8ca358a5c77434d",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Lacuna",
+      "prompt": "How long have you ___ (know) the owner?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f630bb3d888d4b65",
+        "value": "known",
+        "variants": [],
+        "why": "Use o particípio de know."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "duration",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e22178ed41ed4aa7",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escrita",
+      "prompt": "Corrija We've been tenants since three months.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-92c9c36910a34814",
+        "value": "We've been tenants for three months.",
+        "variants": [
+          "We have been tenants for three months."
+        ],
+        "why": "Three months mede duração."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65e27c67c4f34b88",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escrita",
+      "prompt": "Pergunte pela duração de She has lived here for ages começando com How long.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f3e201295c284307",
+        "value": "How long has she lived here?",
+        "variants": [],
+        "why": "Omita a duração conhecida."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96b3facbfde941d3",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Escrita",
+      "prompt": "Una com since — I met Sam in June. I have known Sam since then. Use June como marco e Sam uma vez.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9dcc4bdb753e44e0",
+        "value": "I have known Sam since June.",
+        "variants": [
+          "I've known Sam since June."
+        ],
+        "why": "Since introduz o mês."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "duration",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-75034a36543d466c",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza — I've worked here for a decade.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-177c19c11b6e4867",
+        "value": "Trabalho aqui há uma década.",
+        "variants": [
+          "Eu trabalho aqui há dez anos.",
+          "Trabalho aqui há dez anos.",
+          "Eu trabalho aqui há uma década."
+        ],
+        "why": "A atividade ainda continua."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f345d05404e744f8",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza com since — Moramos aqui desde abril. Use live.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ed4af22bdf7645c0",
+        "value": "We've lived here since April.",
+        "variants": [
+          "We have lived here since April."
+        ],
+        "why": "April indica o início."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-44656256fca94160",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-duration",
+      "kind": "Tradução",
+      "prompt": "Traduza — How long have you known Leo?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e244263df5442a1",
+        "value": "Há quanto tempo você conhece Leo?",
+        "variants": [
+          "Há quanto tempo você conhece o Leo?",
+          "Faz quanto tempo que você conhece Leo?"
+        ],
+        "why": "Know expressa uma relação duradoura."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "duration",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f11e9e137cde4197",
+    "en": "We've lived above the bakery since our daughter was born. For the last two years, we've also rented the garage next door.",
+    "pt": "Moramos em cima da padaria desde que nossa filha nasceu. Nos últimos dois anos, também alugamos a garagem ao lado."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-55344df7d1b4431e",
+    "level": "B1",
+    "title": "The corner shop",
+    "en": "Rosa moved to Oak Street in 2017. She opened a shop there in 2019 and has run it ever since. Her son has helped in the shop for six months, mainly on Saturdays.",
+    "pt": "Rosa se mudou para a rua Oak em 2017. Abriu uma loja lá em 2019 e a administra desde então. O filho ajuda na loja há seis meses, principalmente aos sábados.",
+    "question": "Em que ano Rosa começou a administrar a loja?",
+    "answer": {
+      "version": 1,
+      "id": "r-3209c48235bf4efa",
+      "value": "2019",
+      "variants": [
+        "Em 2019."
+      ],
+      "why": "A mudança antecedeu a abertura em dois anos."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A mudança antecedeu a abertura em dois anos.",
+    "minutes": 1,
+    "vocabulary": [
+      "resident",
+      "tenant",
+      "landlord",
+      "lease",
+      "settle in",
+      "childhood",
+      "decade",
+      "nearly",
+      "for ages",
+      "ever since"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-3be9ebc2ea5940d2",
+    "level": "B1",
+    "en": "I've lived in this city for twelve years, but I've only been in this building since March.",
+    "pt": "Moro nesta cidade há doze anos, mas só estou neste prédio desde março.",
+    "question": "Em que mês ocorreu a mudança de prédio?",
+    "answer": {
+      "version": 1,
+      "id": "r-c055167714e1431d",
+      "value": "Março.",
+      "variants": [
+        "Em março."
+      ],
+      "why": "Since March indica o início no prédio."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a9afa1f2baca424f",
+    "level": "B1",
+    "prompt": "Descreva duas relações que continuam até hoje.",
+    "en": "I've known Sara since school. We've been neighbors for two years.",
+    "pt": "Conheço Sara desde a escola. Somos vizinhos há dois anos.",
+    "criteria": [
+      "Use since com um marco",
+      "Use for com um intervalo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "resident",
+      "tenant",
+      "landlord",
+      "lease",
+      "settle in",
+      "childhood",
+      "decade",
+      "nearly",
+      "for ages",
+      "ever since"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-132ba5f69ad048c4",
+    "level": "B1",
+    "context": "Entre vizinhos",
+    "objective": "Localizar o início de uma situação;Medir a duração até hoje",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-e3a880e2de784b8f",
+        "en": "How long have you lived upstairs?",
+        "pt": "Há quanto tempo mora no andar de cima?",
+        "speaker": "A",
+        "next": [
+          "r-505b5566f2b145a2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-505b5566f2b145a2",
+        "en": "Since the start of the year.",
+        "pt": "Desde o começo do ano.",
+        "speaker": "B",
+        "next": [
+          "r-d5a6c3a9e1b64a6b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d5a6c3a9e1b64a6b",
+        "en": "Have you settled in?",
+        "pt": "Já se adaptou?",
+        "speaker": "A",
+        "next": [
+          "r-b47f25a568a24a93"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b47f25a568a24a93",
+        "en": "Yes, I've felt at home since day one.",
+        "pt": "Sim, sinto-me em casa desde o primeiro dia.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u02-duration-exam",
+    "level": "B1",
+    "target": "b1-u02-duration",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d891ff34481547d9",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — I've owned this bike ___ last winter.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-41ee840face845a6",
+          "value": "since",
+          "variants": [],
+          "why": "Last winter indica o começo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3eb19b69ec3543f0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Quantos anos há em a decade? Responda em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8c84088c5bc04455",
+          "value": "ten",
+          "variants": [
+            "ten years"
+          ],
+          "why": "Decade equivale a dez anos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4697044ade0a456d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We've rented the house for a year and the garage for a month. O que alugamos há mais tempo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6747d72a7ada4905",
+          "value": "A casa.",
+          "variants": [
+            "Casa."
+          ],
+          "why": "Um ano supera um mês."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-78b8ece323144f71",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva sobre uma amizade com since e uma oração.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e0cb1580357e48b4",
+          "value": "We've been friends since we met at school.",
+          "variants": [],
+          "why": "Use o passado simples para o encontro inicial."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-219a8241f45546e1",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She's been here for ages.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ba32a8d377b84657",
+          "value": "Ela está aqui há muito tempo.",
+          "variants": [
+            "Ela está aqui há uma eternidade."
+          ],
+          "why": "For ages é informal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bdd72725f4b948bc",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Há quantas semanas a pessoa trabalha no novo local?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-598b9c3936044e28",
+          "value": "Quatro.",
+          "variants": [
+            "4"
+          ],
+          "why": "Four weeks é a duração do trabalho."
+        },
+        "source": "I moved in May and I've worked here for four weeks."
+      },
+      {
+        "version": 1,
+        "id": "r-3ed63568bc064a37",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte e responda há quanto tempo alguém estuda aqui.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-390da33f55ad4ba5",
+          "value": "How long have you studied here? I've studied here for a year.",
+          "variants": [],
+          "why": "Use how long e uma duração."
+        }
+      }
+    ]
+  }
+}

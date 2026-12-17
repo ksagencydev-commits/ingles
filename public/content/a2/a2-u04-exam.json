@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "a2-u04-exam",
+  "level": "A2",
+  "target": "a2-u04",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-e7e98f046edc4fb1",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija — She has wrote a book.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7e69ce37e3454cf7",
+        "value": "She has written a book.",
+        "variants": [
+          "She's written a book."
+        ],
+        "why": "Written segue has."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-91fc93219f4a449c",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual é o particípio de choose?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-36c9cdc688824d5d",
+        "value": "chosen",
+        "variants": [],
+        "why": "Chose é o passado simples."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c2e0ccfb2e134640",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Ed has already packed his bag but hasn't bought his ticket yet. O que falta comprar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fc8fc2f1131a4855",
+        "value": "A passagem.",
+        "variants": [
+          "Passagem.",
+          "O bilhete.",
+          "Bilhete."
+        ],
+        "why": "Yet marca a tarefa pendente."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d93928751ee04712",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva uma experiência e indique quando aconteceu.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b42771bacc0a4ccd",
+        "value": "I've visited Peru. I went there last year.",
+        "variants": [],
+        "why": "Separe a experiência do detalhe datado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7ab4b7de03b540c3",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza usando never — Nunca vi uma geleira.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-74dd3a44c1c64154",
+        "value": "I've never seen a glacier.",
+        "variants": [
+          "I have never seen a glacier."
+        ],
+        "why": "Never antecede o particípio."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-fd2898751b7d4ec8",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quantas medalhas ela ganhou até agora?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-04a9eb9c07dc4a20",
+        "value": "Três.",
+        "variants": [
+          "3"
+        ],
+        "why": "Three é o total acumulado."
+      },
+      "source": "She's won three medals so far. She won two last year."
+    },
+    {
+      "version": 1,
+      "id": "r-143dbb7716cb433d",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte sobre escalada e responda usando just.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-7954f3da6ebf47ba",
+        "value": "Have you ever tried climbing? Yes, I've just tried it.",
+        "variants": [],
+        "why": "Use ever na pergunta e just na resposta."
+      }
+    }
+  ]
+}

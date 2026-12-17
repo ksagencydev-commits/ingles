@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "a2-u10-would-like",
+  "level": "A2",
+  "unit": "a2-u10",
+  "title": "Would Like To",
+  "pt": "Convites e pedidos",
+  "objectives": [
+    "Pedir com cortesia",
+    "Convidar alguém"
+  ],
+  "requires": [
+    "a2-u10-plans"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-2ad081ed1b834e13",
+      "title": "Para que serve",
+      "body": "Em uma feira, I would like to try this tea faz um pedido educado. Na conversa é comum ouvir I'd like to try this tea. A forma com would mostra o desejo naquela situação, enquanto I like tea fala de gosto habitual."
+    },
+    {
+      "version": 1,
+      "id": "r-b4e060008b9c4080",
+      "title": "Como usar",
+      "body": "Use would like seguido de um nome para pedir algo. Para uma ação, acrescente to e o verbo. Compare I'd like a ticket e I'd like to buy a ticket. A forma would é igual com qualquer sujeito."
+    },
+    {
+      "version": 1,
+      "id": "r-1372b3d9342948c9",
+      "title": "Compare e pratique",
+      "body": "Inverta a ordem para oferecer ou convidar. Would you like to join us? pode receber Yes, I'd love to ou No, thanks. O to da resposta curta recupera a ação do convite. Pratique oferecendo uma bebida e convidando para uma atividade."
+    }
+  ],
+  "table": [
+    [
+      "I'd like tea.",
+      "Gostaria de chá."
+    ],
+    [
+      "I'd like to sit.",
+      "Gostaria de me sentar."
+    ],
+    [
+      "Would you like to come?",
+      "Gostaria de vir?"
+    ]
+  ],
+  "summary": "Would like to introduz uma ação desejada.",
+  "mistakes": [
+    "Evite I'd like go.",
+    "Não acrescente s a would."
+  ],
+  "expressions": [
+    "I'd love to",
+    "no thanks",
+    "would you like"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2b4d995ab5054238",
+      "en": "I'd like a sample.",
+      "pt": "Gostaria de uma amostra."
+    },
+    {
+      "version": 1,
+      "id": "r-302d789a4d2942c7",
+      "en": "I'd like to taste it.",
+      "pt": "Gostaria de provar."
+    },
+    {
+      "version": 1,
+      "id": "r-8561b39d0a18432f",
+      "en": "Would you like herbal tea?",
+      "pt": "Gostaria de chá de ervas?"
+    },
+    {
+      "version": 1,
+      "id": "r-63b65f3a70ed4c66",
+      "en": "I'd like a pastry.",
+      "pt": "Gostaria de um doce."
+    },
+    {
+      "version": 1,
+      "id": "r-330c0b9deeb64b47",
+      "en": "Would you like a refill?",
+      "pt": "Quer mais uma dose?"
+    },
+    {
+      "version": 1,
+      "id": "r-26f06638671e4bfd",
+      "en": "We'd like to sit outdoors.",
+      "pt": "Gostaríamos de sentar ao ar livre."
+    },
+    {
+      "version": 1,
+      "id": "r-a2c98fe9169f4d78",
+      "en": "I'd like to take a guided tour.",
+      "pt": "Gostaria de fazer uma visita guiada."
+    },
+    {
+      "version": 1,
+      "id": "r-0476fa4df7784ccc",
+      "en": "She'd like a souvenir.",
+      "pt": "Ela gostaria de uma lembrança."
+    },
+    {
+      "version": 1,
+      "id": "r-4f59b40846ec4a81",
+      "en": "Would you like to wrap it?",
+      "pt": "Gostaria de embrulhar?"
+    },
+    {
+      "version": 1,
+      "id": "r-2978ae54575c4620",
+      "en": "I'd gladly help.",
+      "pt": "Ajudaria com prazer."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-255792a2ef1f4d69",
+      "level": "A2",
+      "en": "sample",
+      "pt": "amostra",
+      "definition": "Porção para testar.",
+      "pronunciation": "sém-pol",
+      "ipa": "/ˈsæmpəl/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-2b4d995ab5054238",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sample"
+      ],
+      "collocation": "free sample",
+      "usage": "Porção para testar.",
+      "error": "Use a antes de sample.",
+      "tts": "sample"
+    },
+    {
+      "version": 1,
+      "id": "r-f0771ebbc9894925",
+      "level": "A2",
+      "en": "taste",
+      "pt": "provar",
+      "definition": "Experimentar o sabor.",
+      "pronunciation": "têist",
+      "ipa": "/teɪst/",
+      "pos": "verbo",
+      "category": "Would Like To",
+      "example": "r-302d789a4d2942c7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "taste"
+      ],
+      "collocation": "taste the soup",
+      "usage": "Experimentar o sabor.",
+      "error": "Taste não é test.",
+      "tts": "taste"
+    },
+    {
+      "version": 1,
+      "id": "r-c3c3450b126d4ad5",
+      "level": "A2",
+      "en": "herbal tea",
+      "pt": "chá de ervas",
+      "definition": "Bebida feita de ervas.",
+      "pronunciation": "âr-bal tí",
+      "ipa": "/ˈɜrbəl tiː/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-8561b39d0a18432f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "herbal tea"
+      ],
+      "collocation": "drink herbal tea",
+      "usage": "Bebida feita de ervas.",
+      "error": "Nos EUA o h costuma ser mudo.",
+      "tts": "herbal tea"
+    },
+    {
+      "version": 1,
+      "id": "r-fa2f58dfb5ef416e",
+      "level": "A2",
+      "en": "pastry",
+      "pt": "doce de massa",
+      "definition": "Produto de confeitaria.",
+      "pronunciation": "pêis-tri",
+      "ipa": "/ˈpeɪstri/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-63b65f3a70ed4c66",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pastry"
+      ],
+      "collocation": "fresh pastry",
+      "usage": "Produto de confeitaria.",
+      "error": "Plural pastries.",
+      "tts": "pastry"
+    },
+    {
+      "version": 1,
+      "id": "r-dcd96706b32a42ec",
+      "level": "A2",
+      "en": "refill",
+      "pt": "segunda dose",
+      "definition": "Nova porção de bebida.",
+      "pronunciation": "rí-fil",
+      "ipa": "/ˈriːfɪl/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-330c0b9deeb64b47",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refill"
+      ],
+      "collocation": "get a refill",
+      "usage": "Nova porção de bebida.",
+      "error": "Como nome destaque re.",
+      "tts": "refill"
+    },
+    {
+      "version": 1,
+      "id": "r-8c53f81d487d486f",
+      "level": "A2",
+      "en": "outdoors",
+      "pt": "ao ar livre",
+      "definition": "Fora do prédio.",
+      "pronunciation": "áut-dórz",
+      "ipa": "/ˌaʊtˈdɔrz/",
+      "pos": "advérbio",
+      "category": "Would Like To",
+      "example": "r-26f06638671e4bfd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outdoors"
+      ],
+      "collocation": "sit outdoors",
+      "usage": "Fora do prédio.",
+      "error": "Dispensa in.",
+      "tts": "outdoors"
+    },
+    {
+      "version": 1,
+      "id": "r-f6a659851e5f4fba",
+      "level": "A2",
+      "en": "guided tour",
+      "pt": "visita guiada",
+      "definition": "Visita com guia.",
+      "pronunciation": "gái-did tur",
+      "ipa": "/ˈɡaɪdɪd tʊr/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-a2c98fe9169f4d78",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guided tour"
+      ],
+      "collocation": "take a guided tour",
+      "usage": "Visita com guia.",
+      "error": "Use guided com ed.",
+      "tts": "guided tour"
+    },
+    {
+      "version": 1,
+      "id": "r-d1967239e4aa49d5",
+      "level": "A2",
+      "en": "souvenir",
+      "pt": "lembrança",
+      "definition": "Objeto de recordação.",
+      "pronunciation": "su-va-nír",
+      "ipa": "/ˌsuːvəˈnɪr/",
+      "pos": "substantivo",
+      "category": "Would Like To",
+      "example": "r-0476fa4df7784ccc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "souvenir"
+      ],
+      "collocation": "buy a souvenir",
+      "usage": "Objeto de recordação.",
+      "error": "Acentue a última sílaba.",
+      "tts": "souvenir"
+    },
+    {
+      "version": 1,
+      "id": "r-06c972b45bfc4518",
+      "level": "A2",
+      "en": "wrap",
+      "pt": "embrulhar",
+      "definition": "Cobrir com papel.",
+      "pronunciation": "rép",
+      "ipa": "/ræp/",
+      "pos": "verbo",
+      "category": "Would Like To",
+      "example": "r-4f59b40846ec4a81",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wrap"
+      ],
+      "collocation": "wrap a gift",
+      "usage": "Cobrir com papel.",
+      "error": "W inicial mudo.",
+      "tts": "wrap"
+    },
+    {
+      "version": 1,
+      "id": "r-ad42aeb845854233",
+      "level": "A2",
+      "en": "gladly",
+      "pt": "com prazer",
+      "definition": "Aceitar de boa vontade.",
+      "pronunciation": "gléd-li",
+      "ipa": "/ˈɡlædli/",
+      "pos": "advérbio",
+      "category": "Would Like To",
+      "example": "r-2978ae54575c4620",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gladly"
+      ],
+      "collocation": "gladly accept",
+      "usage": "Aceitar de boa vontade.",
+      "error": "Formado de glad.",
+      "tts": "gladly"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9f9d1bc68d0c42b3",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-255792a2ef1f4d69",
+      "example": "r-2b4d995ab5054238",
+      "front": "sample",
+      "back": "amostra",
+      "category": "Would Like To",
+      "why": "Porção para testar."
+    },
+    {
+      "version": 1,
+      "id": "r-65139c79f0cb4d32",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-f0771ebbc9894925",
+      "example": "r-302d789a4d2942c7",
+      "front": "taste",
+      "back": "provar",
+      "category": "Would Like To",
+      "why": "Experimentar o sabor."
+    },
+    {
+      "version": 1,
+      "id": "r-f527ba3b00e145d7",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-c3c3450b126d4ad5",
+      "example": "r-8561b39d0a18432f",
+      "front": "herbal tea",
+      "back": "chá de ervas",
+      "category": "Would Like To",
+      "why": "Bebida feita de ervas."
+    },
+    {
+      "version": 1,
+      "id": "r-35de152a5d664a85",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-fa2f58dfb5ef416e",
+      "example": "r-63b65f3a70ed4c66",
+      "front": "pastry",
+      "back": "doce de massa",
+      "category": "Would Like To",
+      "why": "Produto de confeitaria."
+    },
+    {
+      "version": 1,
+      "id": "r-bb477d3bf8be4513",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-dcd96706b32a42ec",
+      "example": "r-330c0b9deeb64b47",
+      "front": "refill",
+      "back": "segunda dose",
+      "category": "Would Like To",
+      "why": "Nova porção de bebida."
+    },
+    {
+      "version": 1,
+      "id": "r-b121580a6d3c4e12",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-8c53f81d487d486f",
+      "example": "r-26f06638671e4bfd",
+      "front": "outdoors",
+      "back": "ao ar livre",
+      "category": "Would Like To",
+      "why": "Fora do prédio."
+    },
+    {
+      "version": 1,
+      "id": "r-848238e2f9c24418",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-f6a659851e5f4fba",
+      "example": "r-a2c98fe9169f4d78",
+      "front": "guided tour",
+      "back": "visita guiada",
+      "category": "Would Like To",
+      "why": "Visita com guia."
+    },
+    {
+      "version": 1,
+      "id": "r-62192ad062014e81",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-d1967239e4aa49d5",
+      "example": "r-0476fa4df7784ccc",
+      "front": "souvenir",
+      "back": "lembrança",
+      "category": "Would Like To",
+      "why": "Objeto de recordação."
+    },
+    {
+      "version": 1,
+      "id": "r-f50b57c3c8e44136",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-06c972b45bfc4518",
+      "example": "r-4f59b40846ec4a81",
+      "front": "wrap",
+      "back": "embrulhar",
+      "category": "Would Like To",
+      "why": "Cobrir com papel."
+    },
+    {
+      "version": 1,
+      "id": "r-8d0e03cf09174649",
+      "level": "A2",
+      "lesson": "a2-u10-would-like",
+      "word": "r-ad42aeb845854233",
+      "example": "r-2978ae54575c4620",
+      "front": "gladly",
+      "back": "com prazer",
+      "category": "Would Like To",
+      "why": "Aceitar de boa vontade."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a0c0fbff092c47c5",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escolha",
+      "prompt": "I'd like ___ see it.",
+      "difficulty": 1,
+      "options": [
+        "for",
+        "to",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5fb67785d7bd4032",
+        "value": "to",
+        "variants": [],
+        "why": "See é verbo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would-like",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-72ba44b36ef44f46",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escolha",
+      "prompt": "___ you like a sample?",
+      "difficulty": 1,
+      "options": [
+        "Would",
+        "Are",
+        "Have"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f8aefe4fc7434959",
+        "value": "Would",
+        "variants": [],
+        "why": "Oferta cortês."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would-like",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94b386390d044167",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escolha",
+      "prompt": "O que significa I'd em I'd like tea?",
+      "difficulty": 1,
+      "options": [
+        "I had",
+        "I would",
+        "I did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f185697f77954169",
+        "value": "I would",
+        "variants": [],
+        "why": "Like segue would."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would-like",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a4a052a9f17949af",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escolha",
+      "prompt": "Seu amigo pergunta Would you like to go skating? Qual resposta aceita a proposta com entusiasmo?",
+      "difficulty": 1,
+      "options": [
+        "I'd love to.",
+        "No, thanks.",
+        "Not today."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d70ec2500f1945f2",
+        "value": "I'd love to.",
+        "variants": [],
+        "why": "Love mostra entusiasmo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would-like",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1adab8d67d054bba",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escolha",
+      "prompt": "She would ___ to join.",
+      "difficulty": 1,
+      "options": [
+        "likes",
+        "like",
+        "liking"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e2dfea9801e04a6b",
+        "value": "like",
+        "variants": [],
+        "why": "Would pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would-like",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4dad3eb8fbda40b0",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Lacuna",
+      "prompt": "We'd like ___ sit here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-493353da9c7c448b",
+        "value": "to",
+        "variants": [],
+        "why": "Introduz a ação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would-like",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-03f2e297439d47f4",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Lacuna",
+      "prompt": "Would he ___ (like) a refill?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-db00aeb4d6e942f0",
+        "value": "like",
+        "variants": [],
+        "why": "Base após would."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would-like",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ee86ead3401e4356",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Lacuna",
+      "prompt": "I ___ (would, por extenso) like some tea.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7b6740f122cc4614",
+        "value": "would",
+        "variants": [],
+        "why": "Use a forma completa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would-like",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-53346b99248d44c6",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Lacuna",
+      "prompt": "They'd like to ___ (buy) a gift.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-321a31c744c74688",
+        "value": "buy",
+        "variants": [],
+        "why": "Base depois de to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would-like",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2eb142e8cb0b4947",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escrita",
+      "prompt": "Contraia We would like to stay.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6879639e737545a7",
+        "value": "We'd like to stay.",
+        "variants": [],
+        "why": "Una we e would."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would-like",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-372395c3b6b8469a",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escrita",
+      "prompt": "Transforme You would like coffee em pergunta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5de8b7b0eeb427a",
+        "value": "Would you like coffee?",
+        "variants": [],
+        "why": "Inverta would e you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would-like",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f30e4775d504460e",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Escrita",
+      "prompt": "Corrija — I'd like visit Rome.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c91bc15cfd9848ab",
+        "value": "I'd like to visit Rome.",
+        "variants": [],
+        "why": "Insira to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would-like",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c03767adc6e545ff",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Tradução",
+      "prompt": "Traduza com would — Gostaria de entrar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dbbf0981aa244971",
+        "value": "I'd like to come in.",
+        "variants": [
+          "I would like to come in.",
+          "I'd like to enter.",
+          "I would like to enter."
+        ],
+        "why": "Come in indica entrada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would-like",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d7e2ffeb7e34c20",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Tradução",
+      "prompt": "Traduza — Would you like some tea?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0d2883126c9e479b",
+        "value": "Gostaria de chá?",
+        "variants": [
+          "Você gostaria de um pouco de chá?",
+          "Você gostaria de chá?"
+        ],
+        "why": "Oferta de bebida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would-like",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-987b043c7dc946b1",
+      "level": "A2",
+      "unit": "a2-u10",
+      "lesson": "a2-u10-would-like",
+      "kind": "Tradução",
+      "prompt": "Traduza com would — Ela gostaria de dançar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ad61857816f4f81",
+        "value": "She'd like to dance.",
+        "variants": [
+          "She would like to dance."
+        ],
+        "why": "Use to dance."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would-like",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-734223d423d149a0",
+    "en": "I'd like a seat by the window. Would you like to sit with me?",
+    "pt": "Gostaria de um lugar junto à janela. Quer se sentar comigo?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-1f9e11a488a34ead",
+    "level": "A2",
+    "title": "Two choices",
+    "en": "Mai would like to take the morning tour. Her friend would rather visit the market first, so they book the afternoon tour.",
+    "pt": "Mai gostaria de fazer o passeio da manhã. A amiga prefere visitar o mercado primeiro, então reservam o passeio da tarde.",
+    "question": "Quando será o passeio reservado?",
+    "answer": {
+      "version": 1,
+      "id": "r-c073556c0eab4d52",
+      "value": "À tarde.",
+      "variants": [
+        "De tarde.",
+        "Tarde."
+      ],
+      "why": "Book indica a decisão final."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Book indica a decisão final.",
+    "minutes": 1,
+    "vocabulary": [
+      "sample",
+      "taste",
+      "herbal tea",
+      "pastry",
+      "refill",
+      "outdoors",
+      "guided tour",
+      "souvenir",
+      "wrap",
+      "gladly"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-71a4ab3961474419",
+    "level": "A2",
+    "en": "I'd like two pastries and one cup of tea, please.",
+    "pt": "Gostaria de dois doces e uma xícara de chá, por favor.",
+    "question": "Quantos doces foram pedidos?",
+    "answer": {
+      "version": 1,
+      "id": "r-bfd9fca214974790",
+      "value": "Dois.",
+      "variants": [
+        "2"
+      ],
+      "why": "Two acompanha pastries."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b390e14b1af14086",
+    "level": "A2",
+    "prompt": "Ofereça uma bebida e faça um convite.",
+    "en": "Would you like tea? Would you like to sit down?",
+    "pt": "Gostaria de chá? Quer se sentar?",
+    "criteria": [
+      "Ofereça um objeto",
+      "Use to para a ação"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "sample",
+      "taste",
+      "herbal tea",
+      "pastry",
+      "refill",
+      "outdoors",
+      "guided tour",
+      "souvenir",
+      "wrap",
+      "gladly"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-33eb2cfd25dc4209",
+    "level": "A2",
+    "context": "Na banca",
+    "objective": "Pedir com cortesia;Convidar alguém",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4ac45025c7ff4876",
+        "en": "Would you like a sample?",
+        "pt": "Quer uma amostra?",
+        "speaker": "A",
+        "next": [
+          "r-eb2d3d8d1d4e44d8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-eb2d3d8d1d4e44d8",
+        "en": "Yes, please.",
+        "pt": "Sim, por favor.",
+        "speaker": "B",
+        "next": [
+          "r-44fff7c23eb145c8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-44fff7c23eb145c8",
+        "en": "Which one?",
+        "pt": "Qual?",
+        "speaker": "A",
+        "next": [
+          "r-e8a0691bd2e74d33"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e8a0691bd2e74d33",
+        "en": "I'd like to try the apple one.",
+        "pt": "Gostaria de provar a de maçã.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u10-would-like-exam",
+    "level": "A2",
+    "target": "a2-u10-would-like",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-4974d1a0793b4b2d",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Would you like ___ come along?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ffee6983e9fc41ad",
+          "value": "to",
+          "variants": [],
+          "why": "Come é ação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eee6125c155644c7",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga amostra em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a94d59a706c04abf",
+          "value": "sample",
+          "variants": [],
+          "why": "Porção para teste."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4901face557745e7",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I'd like to buy a souvenir. O que quero comprar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c6440f8372724574",
+          "value": "Uma lembrança.",
+          "variants": [
+            "Lembrança."
+          ],
+          "why": "Souvenir é recordação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4db1f9ecc2ca47ab",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Faça um pedido com I'd like a.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e9f04b87fa3c4f67",
+          "value": "I'd like a sandwich, please.",
+          "variants": [],
+          "why": "Use um substantivo contável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-024c25970fa94ee6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We'd like to help.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1aa38864c13e4557",
+          "value": "Gostaríamos de ajudar.",
+          "variants": [
+            "Nós gostaríamos de ajudar."
+          ],
+          "why": "We'd indica we would."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3ad6503c7094490b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde querem sentar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dc23e6392eed4853",
+          "value": "Ao ar livre.",
+          "variants": [
+            "Lá fora."
+          ],
+          "why": "Outdoors indica lugar."
+        },
+        "source": "We'd like to sit outdoors today."
+      },
+      {
+        "version": 1,
+        "id": "r-10637d52bc254c7f",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Aceite um convite com entusiasmo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e8807cbc1d2a4686",
+          "value": "Yes, I'd love to!",
+          "variants": [],
+          "why": "Use love to."
+        }
+      }
+    ]
+  }
+}

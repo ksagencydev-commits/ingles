@@ -1,0 +1,1107 @@
+{
+  "version": 1,
+  "id": "b1-u02-markers",
+  "level": "B1",
+  "unit": "b1-u02",
+  "title": "Ever, Never, Already, Yet e Just",
+  "pt": "Nos bastidores de uma competição",
+  "objectives": [
+    "Perguntar por experiências",
+    "Relatar novidades e pendências"
+  ],
+  "requires": [
+    "b1-u02-duration"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-dd7eb20b4d27439e",
+      "title": "Para que serve",
+      "body": "Have you ever entered a contest? pergunta se a pessoa já participou alguma vez. I've never entered one responde que isso não aconteceu até hoje. Never já tem sentido negativo e dispensa not."
+    },
+    {
+      "version": 1,
+      "id": "r-5004d194683b4ead",
+      "title": "Como usar",
+      "body": "We've already registered comunica que a inscrição está feita, talvez antes do esperado. We've just registered destaca que aconteceu há pouco. Esses advérbios normalmente ficam entre o auxiliar e o particípio."
+    },
+    {
+      "version": 1,
+      "id": "r-0e4bf3df1b364239",
+      "title": "Compare e pratique",
+      "body": "Have they announced the winner yet? pergunta se uma novidade esperada já chegou. They haven't announced it yet informa que ainda falta. Compare Have you finished yet? com Have you already finished? A segunda pode demonstrar surpresa com a rapidez."
+    }
+  ],
+  "table": [
+    [
+      "alguma vez",
+      "ever"
+    ],
+    [
+      "nunca",
+      "never"
+    ],
+    [
+      "já concluído",
+      "already"
+    ],
+    [
+      "ainda pendente",
+      "not yet"
+    ],
+    [
+      "agora mesmo",
+      "just"
+    ]
+  ],
+  "summary": "O advérbio mostra como o falante vê a experiência ou o prazo.",
+  "mistakes": [
+    "Não use haven't never.",
+    "Em perguntas neutras sobre conclusão, yet costuma vir no fim."
+  ],
+  "expressions": [
+    "not yet",
+    "just arrived",
+    "already done"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a56aee464b8641e2",
+      "en": "Have you ever entered a contest?",
+      "pt": "Já participou de um concurso?"
+    },
+    {
+      "version": 1,
+      "id": "r-81ede44caba94e8c",
+      "en": "I've just submitted my entry.",
+      "pt": "Acabei de enviar meu trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-d2abe97d659449ac",
+      "en": "We've never missed a deadline.",
+      "pt": "Nunca perdemos um prazo."
+    },
+    {
+      "version": 1,
+      "id": "r-228267f22d5c42cc",
+      "en": "The judges have just arrived.",
+      "pt": "Os jurados acabaram de chegar."
+    },
+    {
+      "version": 1,
+      "id": "r-4ad372fe82164c32",
+      "en": "They've already selected a finalist.",
+      "pt": "Já escolheram um finalista."
+    },
+    {
+      "version": 1,
+      "id": "r-4e4919cc37e64bba",
+      "en": "I've been runner-up twice.",
+      "pt": "Fiquei em segundo lugar duas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-cfcf4618eaa24f45",
+      "en": "Have you ever won a prize?",
+      "pt": "Você já ganhou um prêmio?"
+    },
+    {
+      "version": 1,
+      "id": "r-746438cae7b24d3a",
+      "en": "They haven't announced the winner yet.",
+      "pt": "Ainda não anunciaram o vencedor."
+    },
+    {
+      "version": 1,
+      "id": "r-9d6c390caf594107",
+      "en": "I've already submitted the form.",
+      "pt": "Já enviei o formulário."
+    },
+    {
+      "version": 1,
+      "id": "r-498173d6f0dc41e0",
+      "en": "We've shortlisted six writers.",
+      "pt": "Pré-selecionamos seis escritores."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5aef84e5af3a4689",
+      "level": "B1",
+      "en": "contest",
+      "pt": "concurso",
+      "definition": "Competição entre participantes.",
+      "pronunciation": "cón-test",
+      "ipa": "/ˈkɑntɛst/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-a56aee464b8641e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "contest"
+      ],
+      "collocation": "enter a contest",
+      "usage": "Competição entre participantes.",
+      "error": "Use enter sem in neste sentido.",
+      "tts": "contest"
+    },
+    {
+      "version": 1,
+      "id": "r-0b6804da51f040d6",
+      "level": "B1",
+      "en": "entry",
+      "pt": "inscrição",
+      "definition": "Trabalho enviado a um concurso.",
+      "pronunciation": "én-tri",
+      "ipa": "/ˈɛntri/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-81ede44caba94e8c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "entry"
+      ],
+      "collocation": "submit an entry",
+      "usage": "Trabalho enviado a um concurso.",
+      "error": "O plural é entries.",
+      "tts": "entry"
+    },
+    {
+      "version": 1,
+      "id": "r-4b3430cc94784c91",
+      "level": "B1",
+      "en": "deadline",
+      "pt": "prazo final",
+      "definition": "Limite para entregar algo.",
+      "pronunciation": "déd-láin",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-d2abe97d659449ac",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deadline"
+      ],
+      "collocation": "meet a deadline",
+      "usage": "Limite para entregar algo.",
+      "error": "Meet aqui significa cumprir.",
+      "tts": "deadline"
+    },
+    {
+      "version": 1,
+      "id": "r-35fa1b5b0cce44d1",
+      "level": "B1",
+      "en": "judge",
+      "pt": "jurado",
+      "definition": "Pessoa que avalia participantes.",
+      "pronunciation": "djâdj",
+      "ipa": "/dʒʌdʒ/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-228267f22d5c42cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "judge"
+      ],
+      "collocation": "panel of judges",
+      "usage": "Pessoa que avalia participantes.",
+      "error": "Não confunda com o painel inteiro.",
+      "tts": "judge"
+    },
+    {
+      "version": 1,
+      "id": "r-8e510cc885414867",
+      "level": "B1",
+      "en": "finalist",
+      "pt": "finalista",
+      "definition": "Pessoa que chega à etapa decisiva.",
+      "pronunciation": "fái-na-list",
+      "ipa": "/ˈfaɪnəlɪst/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-4ad372fe82164c32",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "finalist"
+      ],
+      "collocation": "select a finalist",
+      "usage": "Pessoa que chega à etapa decisiva.",
+      "error": "A força recai na primeira sílaba.",
+      "tts": "finalist"
+    },
+    {
+      "version": 1,
+      "id": "r-9087901092a140ac",
+      "level": "B1",
+      "en": "runner-up",
+      "pt": "segundo colocado",
+      "definition": "Pessoa que fica atrás do vencedor.",
+      "pronunciation": "râ-ner âp",
+      "ipa": "/ˌrʌnər ˈʌp/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-4e4919cc37e64bba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "runner-up"
+      ],
+      "collocation": "finish as runner-up",
+      "usage": "Pessoa que fica atrás do vencedor.",
+      "error": "O plural é runners-up.",
+      "tts": "runner-up"
+    },
+    {
+      "version": 1,
+      "id": "r-6b74d9401dfc4e54",
+      "level": "B1",
+      "en": "prize",
+      "pt": "prêmio",
+      "definition": "Recompensa por desempenho.",
+      "pronunciation": "práiz",
+      "ipa": "/praɪz/",
+      "pos": "substantivo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-cfcf4618eaa24f45",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "prize"
+      ],
+      "collocation": "win a prize",
+      "usage": "Recompensa por desempenho.",
+      "error": "Price é preço.",
+      "tts": "prize"
+    },
+    {
+      "version": 1,
+      "id": "r-919333893fdd4b7e",
+      "level": "B1",
+      "en": "announce",
+      "pt": "anunciar",
+      "definition": "Dar uma notícia publicamente.",
+      "pronunciation": "a-náuns",
+      "ipa": "/əˈnaʊns/",
+      "pos": "verbo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-746438cae7b24d3a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "announce"
+      ],
+      "collocation": "announce the winner",
+      "usage": "Dar uma notícia publicamente.",
+      "error": "Conserve dois n no início de announce.",
+      "tts": "announce"
+    },
+    {
+      "version": 1,
+      "id": "r-f08d0452de6a4161",
+      "level": "B1",
+      "en": "submit",
+      "pt": "enviar para avaliação",
+      "definition": "Entregar formalmente um documento.",
+      "pronunciation": "sab-mít",
+      "ipa": "/səbˈmɪt/",
+      "pos": "verbo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-9d6c390caf594107",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "submit"
+      ],
+      "collocation": "submit a form",
+      "usage": "Entregar formalmente um documento.",
+      "error": "Dobre t em submitted.",
+      "tts": "submit"
+    },
+    {
+      "version": 1,
+      "id": "r-f6e283b23c464af1",
+      "level": "B1",
+      "en": "shortlist",
+      "pt": "pré-selecionar",
+      "definition": "Escolher um grupo para a próxima etapa.",
+      "pronunciation": "chórt-list",
+      "ipa": "/ˈʃɔrtlɪst/",
+      "pos": "verbo",
+      "category": "Ever, Never, Already, Yet e Just",
+      "example": "r-498173d6f0dc41e0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortlist"
+      ],
+      "collocation": "shortlist candidates",
+      "usage": "Escolher um grupo para a próxima etapa.",
+      "error": "Não implica vitória final.",
+      "tts": "shortlist"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-bf8cc17b2ff0458a",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-5aef84e5af3a4689",
+      "example": "r-a56aee464b8641e2",
+      "front": "contest",
+      "back": "concurso",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Competição entre participantes."
+    },
+    {
+      "version": 1,
+      "id": "r-6165ad8ee7c64f10",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-0b6804da51f040d6",
+      "example": "r-81ede44caba94e8c",
+      "front": "entry",
+      "back": "inscrição",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Trabalho enviado a um concurso."
+    },
+    {
+      "version": 1,
+      "id": "r-92f1ac35f34b40cc",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-4b3430cc94784c91",
+      "example": "r-d2abe97d659449ac",
+      "front": "deadline",
+      "back": "prazo final",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Limite para entregar algo."
+    },
+    {
+      "version": 1,
+      "id": "r-a95a3bf19f434638",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-35fa1b5b0cce44d1",
+      "example": "r-228267f22d5c42cc",
+      "front": "judge",
+      "back": "jurado",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Pessoa que avalia participantes."
+    },
+    {
+      "version": 1,
+      "id": "r-3f7e6fd0b0504f0f",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-8e510cc885414867",
+      "example": "r-4ad372fe82164c32",
+      "front": "finalist",
+      "back": "finalista",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Pessoa que chega à etapa decisiva."
+    },
+    {
+      "version": 1,
+      "id": "r-6fe42206f1ab4b51",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-9087901092a140ac",
+      "example": "r-4e4919cc37e64bba",
+      "front": "runner-up",
+      "back": "segundo colocado",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Pessoa que fica atrás do vencedor."
+    },
+    {
+      "version": 1,
+      "id": "r-6e763c42f0c5454d",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-6b74d9401dfc4e54",
+      "example": "r-cfcf4618eaa24f45",
+      "front": "prize",
+      "back": "prêmio",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Recompensa por desempenho."
+    },
+    {
+      "version": 1,
+      "id": "r-b096e347e67a453b",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-919333893fdd4b7e",
+      "example": "r-746438cae7b24d3a",
+      "front": "announce",
+      "back": "anunciar",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Dar uma notícia publicamente."
+    },
+    {
+      "version": 1,
+      "id": "r-61af7aa1719d49e4",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-f08d0452de6a4161",
+      "example": "r-9d6c390caf594107",
+      "front": "submit",
+      "back": "enviar para avaliação",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Entregar formalmente um documento."
+    },
+    {
+      "version": 1,
+      "id": "r-42865e7c67534f57",
+      "level": "B1",
+      "lesson": "b1-u02-markers",
+      "word": "r-f6e283b23c464af1",
+      "example": "r-498173d6f0dc41e0",
+      "front": "shortlist",
+      "back": "pré-selecionar",
+      "category": "Ever, Never, Already, Yet e Just",
+      "why": "Escolher um grupo para a próxima etapa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-248611c91a05442d",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escolha",
+      "prompt": "Have you ___ won a prize? Pergunte se isso ocorreu alguma vez.",
+      "difficulty": 2,
+      "options": [
+        "yet",
+        "ever",
+        "just"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-663bd4cb4b664f01",
+        "value": "ever",
+        "variants": [],
+        "why": "Ever percorre a experiência até hoje."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "markers",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9abac67e93b34bee",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escolha",
+      "prompt": "They haven't replied ___. Indique uma espera.",
+      "difficulty": 2,
+      "options": [
+        "yet",
+        "ever",
+        "never"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b64bec85f7fd42db",
+        "value": "yet",
+        "variants": [],
+        "why": "Yet vem no fim."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "markers",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6cb4e2ac442d46bd",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escolha",
+      "prompt": "I've ___ sent it. Acabei de enviar.",
+      "difficulty": 2,
+      "options": [
+        "never",
+        "yet",
+        "just"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3eba048ee64742da",
+        "value": "just",
+        "variants": [],
+        "why": "Just indica passado imediato."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "markers",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6cd5e41945564979",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escolha",
+      "prompt": "She's ___ won before. Indique ausência total de vitórias.",
+      "difficulty": 2,
+      "options": [
+        "never",
+        "yet",
+        "ever"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cc6e31a95b024604",
+        "value": "never",
+        "variants": [],
+        "why": "Never já contém negação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "markers",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4e34d05592ab4461",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escolha",
+      "prompt": "You've ___ finished? That was quick! Indique surpresa pela antecipação.",
+      "difficulty": 2,
+      "options": [
+        "yet",
+        "already",
+        "never"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d05f7ee94f724488",
+        "value": "already",
+        "variants": [],
+        "why": "Already destaca a rapidez inesperada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "markers",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-46ea348d8a8c4300",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Lacuna",
+      "prompt": "Has the contest started ___ (já, no fim)?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e47cd776aa644a5",
+        "value": "yet",
+        "variants": [],
+        "why": "Pergunta por início esperado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "markers",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08481e97a87c4cd2",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Lacuna",
+      "prompt": "I've ___ (nunca) been a finalist.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7ba6acec43b143d7",
+        "value": "never",
+        "variants": [],
+        "why": "Não acrescente not."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "markers",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4775c9c5561842b0",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Lacuna",
+      "prompt": "We've ___ (acabamos de) met the judges.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-00c33c9fcda049bc",
+        "value": "just",
+        "variants": [],
+        "why": "Just indica encontro recente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "markers",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-209a66acffa047d5",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Lacuna",
+      "prompt": "Have they ___ (alguma vez) missed a deadline?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-445267d077964d06",
+        "value": "ever",
+        "variants": [],
+        "why": "Ever aparece antes do particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "markers",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efcda0e7c7964b6c",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escrita",
+      "prompt": "Corrija I haven't never won sem mudar never.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d127e9452b94aee",
+        "value": "I've never won.",
+        "variants": [
+          "I have never won."
+        ],
+        "why": "Remova not da forma auxiliar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "markers",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f465e9b164c4a9d",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escrita",
+      "prompt": "Coloque already entre have e sent em They have sent the results.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ba3b286a336e430f",
+        "value": "They have already sent the results.",
+        "variants": [
+          "They've already sent the results."
+        ],
+        "why": "A posição destaca a conclusão."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "markers",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-096c794642fd4e52",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Escrita",
+      "prompt": "Negue She has arrived e inclua yet no final.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6b47abf36d5c4d64",
+        "value": "She hasn't arrived yet.",
+        "variants": [
+          "She has not arrived yet."
+        ],
+        "why": "Yet sugere chegada esperada."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "markers",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-749ea9ce08334f05",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Tradução",
+      "prompt": "Traduza com just — Acabamos de ganhar um prêmio.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7bedb9f0f3904dfa",
+        "value": "We've just won a prize.",
+        "variants": [
+          "We have just won a prize."
+        ],
+        "why": "Just segue have."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "markers",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-223132827eb543f3",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Tradução",
+      "prompt": "Traduza — Have you ever been a judge?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f12b0e9520894ae6",
+        "value": "Você já foi jurado?",
+        "variants": [
+          "Você já foi jurada?",
+          "Já foi jurado?",
+          "Já foi jurada?"
+        ],
+        "why": "Ever pergunta por experiência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "markers",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96ef9f76cc114d15",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-markers",
+      "kind": "Tradução",
+      "prompt": "Traduza com yet — Ele ainda não respondeu. Use reply.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5f4927eacd5a4dc3",
+        "value": "He hasn't replied yet.",
+        "variants": [
+          "He has not replied yet."
+        ],
+        "why": "Yet fecha a negativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "markers",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-db0b0e96a8814397",
+    "en": "I've never entered a writing contest before, but I've just submitted my first story. Have you sent yours yet?",
+    "pt": "Nunca participei de um concurso de escrita antes, mas acabei de enviar meu primeiro conto. Você já enviou o seu?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-cb6553fa2ed24d33",
+    "level": "B1",
+    "title": "One step left",
+    "en": "Jules has already chosen a photograph and written a title for it. He hasn't uploaded the file yet because the website is busy. The deadline is in two hours.",
+    "pt": "Jules já escolheu uma fotografia e escreveu um título. Ainda não enviou o arquivo porque o site está sobrecarregado. O prazo termina em duas horas.",
+    "question": "Qual tarefa ainda falta?",
+    "answer": {
+      "version": 1,
+      "id": "r-27a99b21398d4a32",
+      "value": "Enviar o arquivo.",
+      "variants": [
+        "Enviar a foto.",
+        "Fazer o upload do arquivo."
+      ],
+      "why": "Hasn't uploaded yet mostra a pendência."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Hasn't uploaded yet mostra a pendência.",
+    "minutes": 1,
+    "vocabulary": [
+      "contest",
+      "entry",
+      "deadline",
+      "judge",
+      "finalist",
+      "runner-up",
+      "prize",
+      "announce",
+      "submit",
+      "shortlist"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e7f2f64d6b174934",
+    "level": "B1",
+    "en": "The judges have just announced the finalists. They haven't chosen a winner yet.",
+    "pt": "Os jurados acabaram de anunciar os finalistas. Ainda não escolheram um vencedor.",
+    "question": "Quem acabou de ser anunciado?",
+    "answer": {
+      "version": 1,
+      "id": "r-655aef1cfb244842",
+      "value": "Os finalistas.",
+      "variants": [
+        "Finalistas."
+      ],
+      "why": "Just marca o anúncio recente."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4c6b462a58cd4716",
+    "level": "B1",
+    "prompt": "Pergunte por uma experiência e responda com never.",
+    "en": "Have you ever won a prize? No, I've never won one.",
+    "pt": "Você já ganhou um prêmio? Não, nunca ganhei um.",
+    "criteria": [
+      "Use ever na pergunta",
+      "Evite dupla negativa"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "contest",
+      "entry",
+      "deadline",
+      "judge",
+      "finalist",
+      "runner-up",
+      "prize",
+      "announce",
+      "submit",
+      "shortlist"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f5fe7c98039a4b06",
+    "level": "B1",
+    "context": "Antes do prazo",
+    "objective": "Perguntar por experiências;Relatar novidades e pendências",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-a7e5aa7a00734747",
+        "en": "Have you finished yet?",
+        "pt": "Você já terminou?",
+        "speaker": "A",
+        "next": [
+          "r-2c31d0fc46af45b8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2c31d0fc46af45b8",
+        "en": "I've just added the title.",
+        "pt": "Acabei de acrescentar o título.",
+        "speaker": "B",
+        "next": [
+          "r-8f8cc13bf7784c57"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8f8cc13bf7784c57",
+        "en": "Have you checked the rules?",
+        "pt": "Já conferiu as regras?",
+        "speaker": "A",
+        "next": [
+          "r-122d684f8d684008"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-122d684f8d684008",
+        "en": "Yes, I've already read them twice.",
+        "pt": "Sim, já li duas vezes.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u02-markers-exam",
+    "level": "B1",
+    "target": "b1-u02-markers",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2ef91a80a46e43b0",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — Has anyone called ___? Use o marcador final de expectativa.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-088c2e50729b4467",
+          "value": "yet",
+          "variants": [],
+          "why": "Yet consulta uma pendência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ccf54cfdbc254a44",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz segundo colocado em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-10eb4770a44d44bf",
+          "value": "runner-up",
+          "variants": [],
+          "why": "É quem termina logo atrás do vencedor."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5a24ec86613742bd",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I've already registered but haven't paid yet. O que falta fazer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bd007c4ca5394405",
+          "value": "Pagar.",
+          "variants": [
+            "O pagamento."
+          ],
+          "why": "A inscrição já ocorreu."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fc504586d1214e2e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma ação recente e outra pendente.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1740862c11d74b33",
+          "value": "I've just sent the form, but I haven't paid yet.",
+          "variants": [],
+          "why": "Distinga just de yet."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d41596fd16f542f9",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We've never lost.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-06d3d2e93d884dbc",
+          "value": "Nunca perdemos.",
+          "variants": [
+            "Nós nunca perdemos."
+          ],
+          "why": "Never já é negativo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-46868af9d25145d2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantos escritores passaram pela pré-seleção?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5f8f8f8c4726424c",
+          "value": "Seis.",
+          "variants": [
+            "6"
+          ],
+          "why": "Six indica quantos foram escolhidos."
+        },
+        "source": "We've shortlisted six writers, but only two will receive prizes."
+      },
+      {
+        "version": 1,
+        "id": "r-0e6c086b5d5842e1",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Demonstre surpresa porque a pessoa terminou cedo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-aaa0a16ea9bf4341",
+          "value": "Have you already finished? That was quick!",
+          "variants": [],
+          "why": "Posicione already antes de finished."
+        }
+      }
+    ]
+  }
+}

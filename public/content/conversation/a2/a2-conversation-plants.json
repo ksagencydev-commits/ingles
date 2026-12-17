@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-plants",
+  "title": "Experimento com feijão",
+  "level": "A2",
+  "context": "Dois vasos ficaram em lugares diferentes.",
+  "objective": "Compare os resultados ou proponha uma medição.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-plants-start",
+      "speaker": "Ivo",
+      "en": "How are the two plants different?",
+      "pt": "Qual é a diferença entre as duas plantas?",
+      "next": [
+        "a2-conversation-plants-a",
+        "a2-conversation-plants-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-plants-a",
+      "speaker": "Você",
+      "en": "The one by the window has more leaves.",
+      "pt": "A que fica junto à janela tem mais folhas.",
+      "next": [
+        "a2-conversation-plants-aend"
+      ],
+      "why": "More compara quantidades e leaves é o plural de leaf."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-plants-aend",
+      "speaker": "Ivo",
+      "en": "Let's count them and write the numbers down.",
+      "pt": "Vamos contar e anotar os números.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-plants-b",
+      "speaker": "Você",
+      "en": "They look the same. Shall we check their height?",
+      "pt": "Elas parecem iguais. Vamos conferir a altura delas?",
+      "next": [
+        "a2-conversation-plants-bend"
+      ],
+      "why": "Shall we convida a outra pessoa a fazer algo junto."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-plants-bend",
+      "speaker": "Ivo",
+      "en": "Good idea. There's a ruler in my bag.",
+      "pt": "Boa ideia. Tem uma régua na minha bolsa.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Ivo",
+    "Você"
+  ],
+  "vocabulary": [
+    "leaf=folha",
+    "height=altura"
+  ],
+  "expressions": [
+    "The one by the window has more leaves.=A que fica junto à janela tem mais folhas.",
+    "They look the same. Shall we check their height?=Elas parecem iguais. Vamos conferir a altura delas?"
+  ]
+}

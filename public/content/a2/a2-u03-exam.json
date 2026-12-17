@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "a2-u03-exam",
+  "level": "A2",
+  "target": "a2-u03",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-8c202fe68eab468e",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete She ___ going to cycle. Use be.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-02780b3615b64d65",
+        "value": "is",
+        "variants": [],
+        "why": "She combina com is."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f06c336290004228",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual verbo com l significa emprestar algo a alguém?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9c26042036734d3f",
+        "value": "lend",
+        "variants": [],
+        "why": "Lend descreve a ação de quem cede o objeto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4df889c165304ad5",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Leia I'm meeting Tom on Friday. He won't come on Thursday. Em que dia há encontro?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4e10513951c5407c",
+        "value": "sexta-feira",
+        "variants": [
+          "sexta",
+          "na sexta-feira"
+        ],
+        "why": "Won't exclui a quinta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-515756ae16514415",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva uma intenção de viagem e uma oferta de ajuda.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a323e7d0953d4d00",
+        "value": "I'm going to visit Lima. I'll bring you a map.",
+        "variants": [],
+        "why": "Use going to para intenção e will para oferta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0a4ea6ebeba34816",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza Will you join us tomorrow?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-25514d4912dd4838",
+        "value": "Você vai se juntar a nós amanhã?",
+        "variants": [
+          "Você se juntará a nós amanhã?",
+          "Você vai nos acompanhar amanhã?"
+        ],
+        "why": "Will antes de you abre a pergunta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8f2d18397bca4075",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual objeto a pessoa promete trazer?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-03d78ea03f1345b2",
+        "value": "um capacete",
+        "variants": [
+          "capacete",
+          "o capacete"
+        ],
+        "why": "Helmet é o item prometido."
+      },
+      "source": "We're cycling on Sunday. I promise I'll bring a helmet."
+    },
+    {
+      "version": 1,
+      "id": "r-e4197ddd675c458b",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Descreva um compromisso com dia e hora.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-031c4f304a694b14",
+        "value": "I'm meeting Ana on Tuesday at ten.",
+        "variants": [],
+        "why": "Combine presente contínuo com on para dia e at para hora."
+      }
+    }
+  ]
+}

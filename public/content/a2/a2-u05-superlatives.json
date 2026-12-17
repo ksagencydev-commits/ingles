@@ -1,0 +1,1104 @@
+{
+  "version": 1,
+  "id": "a2-u05-superlatives",
+  "level": "A2",
+  "unit": "a2-u05",
+  "title": "Superlativos",
+  "pt": "Passeio pela cidade",
+  "objectives": [
+    "Destacar um lugar no grupo",
+    "Delimitar a comparação"
+  ],
+  "requires": [
+    "a2-u05-longer"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1c55484c786744f4",
+      "title": "Para que serve",
+      "body": "Você tem uma tarde livre e quer ver o prédio mais alto da cidade. Pergunte Which is the tallest building in town? O superlativo destaca um elemento em relação a um grupo inteiro. O grupo aqui reúne os prédios da cidade."
+    },
+    {
+      "version": 1,
+      "id": "r-97ce5b4e38af4b1a",
+      "title": "Como usar",
+      "body": "Em geral, use the e acrescente est aos adjetivos curtos. Preserve as alterações de grafia do comparativo. Big vira biggest e busy vira busiest. Se o adjetivo já termina em e, basta st. Com adjetivos longos, use the most ou the least antes da qualidade."
+    },
+    {
+      "version": 1,
+      "id": "r-d4b5d5e1cbdf4c98",
+      "title": "Compare e pratique",
+      "body": "Compare The tower is taller than the hall com The tower is the tallest building in town. A primeira frase só compara dois prédios. A segunda inclui a cidade toda. Use in com o lugar e of com um conjunto como of the three."
+    }
+  ],
+  "table": [
+    [
+      "tall",
+      "the tallest"
+    ],
+    [
+      "large",
+      "the largest"
+    ],
+    [
+      "busy",
+      "the busiest"
+    ],
+    [
+      "popular",
+      "the most popular"
+    ],
+    [
+      "expensive",
+      "the least expensive"
+    ]
+  ],
+  "summary": "O superlativo destaca um extremo dentro do grupo.",
+  "mistakes": [
+    "Evite the most tallest.",
+    "Escreva biggest com dois g."
+  ],
+  "expressions": [
+    "in town",
+    "of the three",
+    "the most popular"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-d524e137ebdb4a2a",
+      "en": "The clock is a landmark.",
+      "pt": "O relógio é um ponto de referência."
+    },
+    {
+      "version": 1,
+      "id": "r-752f9b585b224ead",
+      "en": "Look at that skyscraper.",
+      "pt": "Olhe aquele arranha-céu."
+    },
+    {
+      "version": 1,
+      "id": "r-bfea87121fff4ddb",
+      "en": "This is the oldest fountain.",
+      "pt": "Esta é a fonte mais antiga."
+    },
+    {
+      "version": 1,
+      "id": "r-78ee1f4f0283467b",
+      "en": "The statue is huge.",
+      "pt": "A estátua é enorme."
+    },
+    {
+      "version": 1,
+      "id": "r-91e012203c3f4b9d",
+      "en": "Meet me on the rooftop.",
+      "pt": "Encontre-me no terraço."
+    },
+    {
+      "version": 1,
+      "id": "r-40bbac513b6046c8",
+      "en": "This viewpoint is popular.",
+      "pt": "Este mirante é popular."
+    },
+    {
+      "version": 1,
+      "id": "r-2700f7afa5634619",
+      "en": "It's the liveliest district.",
+      "pt": "É o bairro mais animado."
+    },
+    {
+      "version": 1,
+      "id": "r-3c88977436584da7",
+      "en": "We visited an ancient city.",
+      "pt": "Visitamos uma cidade antiga."
+    },
+    {
+      "version": 1,
+      "id": "r-cb3671feada44ef4",
+      "en": "That was the most impressive sight.",
+      "pt": "Aquela foi a vista mais impressionante."
+    },
+    {
+      "version": 1,
+      "id": "r-b983299087fb4420",
+      "en": "This is the least crowded square.",
+      "pt": "Esta é a praça menos lotada."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-73bda127e0f94a55",
+      "level": "A2",
+      "en": "landmark",
+      "pt": "ponto de referência",
+      "definition": "Lugar fácil de reconhecer.",
+      "pronunciation": "lénd-márk",
+      "ipa": "/ˈlændmɑrk/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-d524e137ebdb4a2a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landmark"
+      ],
+      "collocation": "famous landmark",
+      "usage": "Lugar fácil de reconhecer.",
+      "error": "Não confunda com landscape.",
+      "tts": "landmark"
+    },
+    {
+      "version": 1,
+      "id": "r-35d4f4ba85134599",
+      "level": "A2",
+      "en": "skyscraper",
+      "pt": "arranha-céu",
+      "definition": "Prédio muito alto.",
+      "pronunciation": "skái-scrêi-per",
+      "ipa": "/ˈskaɪskreɪpər/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-752f9b585b224ead",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "skyscraper"
+      ],
+      "collocation": "tall skyscraper",
+      "usage": "Prédio muito alto.",
+      "error": "Em inglês escreva junto.",
+      "tts": "skyscraper"
+    },
+    {
+      "version": 1,
+      "id": "r-5a49d3b2f5744516",
+      "level": "A2",
+      "en": "fountain",
+      "pt": "fonte",
+      "definition": "Estrutura de onde jorra água.",
+      "pronunciation": "fáun-tan",
+      "ipa": "/ˈfaʊntən/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-bfea87121fff4ddb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fountain"
+      ],
+      "collocation": "stone fountain",
+      "usage": "Estrutura de onde jorra água.",
+      "error": "Não confunda com mountain.",
+      "tts": "fountain"
+    },
+    {
+      "version": 1,
+      "id": "r-7050bc67ef004689",
+      "level": "A2",
+      "en": "statue",
+      "pt": "estátua",
+      "definition": "Figura esculpida.",
+      "pronunciation": "sté-tchu",
+      "ipa": "/ˈstætʃuː/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-78ee1f4f0283467b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "statue"
+      ],
+      "collocation": "bronze statue",
+      "usage": "Figura esculpida.",
+      "error": "Não troque por status.",
+      "tts": "statue"
+    },
+    {
+      "version": 1,
+      "id": "r-8ff7c60f705b4ab8",
+      "level": "A2",
+      "en": "rooftop",
+      "pt": "terraço na cobertura",
+      "definition": "Parte superior externa do prédio.",
+      "pronunciation": "rúf-tóp",
+      "ipa": "/ˈruːftɑp/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-91e012203c3f4b9d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rooftop"
+      ],
+      "collocation": "on the rooftop",
+      "usage": "Parte superior externa do prédio.",
+      "error": "Use on para a superfície.",
+      "tts": "rooftop"
+    },
+    {
+      "version": 1,
+      "id": "r-b9018508a5ba474b",
+      "level": "A2",
+      "en": "viewpoint",
+      "pt": "mirante",
+      "definition": "Local para observar a paisagem.",
+      "pronunciation": "viú-póint",
+      "ipa": "/ˈvjuːpɔɪnt/",
+      "pos": "substantivo",
+      "category": "Superlativos",
+      "example": "r-40bbac513b6046c8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "viewpoint"
+      ],
+      "collocation": "scenic viewpoint",
+      "usage": "Local para observar a paisagem.",
+      "error": "View é a vista.",
+      "tts": "viewpoint"
+    },
+    {
+      "version": 1,
+      "id": "r-44a3e528c49b4231",
+      "level": "A2",
+      "en": "lively",
+      "pt": "animado",
+      "definition": "Cheio de atividade.",
+      "pronunciation": "lái-vli",
+      "ipa": "/ˈlaɪvli/",
+      "pos": "adjetivo",
+      "category": "Superlativos",
+      "example": "r-2700f7afa5634619",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lively"
+      ],
+      "collocation": "lively district",
+      "usage": "Cheio de atividade.",
+      "error": "É adjetivo apesar do final ly.",
+      "tts": "lively"
+    },
+    {
+      "version": 1,
+      "id": "r-a199d221629547bc",
+      "level": "A2",
+      "en": "ancient",
+      "pt": "antigo",
+      "definition": "De tempos muito remotos.",
+      "pronunciation": "êin-chant",
+      "ipa": "/ˈeɪnʃənt/",
+      "pos": "adjetivo",
+      "category": "Superlativos",
+      "example": "r-3c88977436584da7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ancient"
+      ],
+      "collocation": "ancient city",
+      "usage": "De tempos muito remotos.",
+      "error": "Para algo apenas velho use old.",
+      "tts": "ancient"
+    },
+    {
+      "version": 1,
+      "id": "r-9c6e1ab2ca5a482c",
+      "level": "A2",
+      "en": "impressive",
+      "pt": "impressionante",
+      "definition": "Que causa admiração.",
+      "pronunciation": "im-pré-siv",
+      "ipa": "/ɪmˈprɛsɪv/",
+      "pos": "adjetivo",
+      "category": "Superlativos",
+      "example": "r-cb3671feada44ef4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "impressive"
+      ],
+      "collocation": "impressive sight",
+      "usage": "Que causa admiração.",
+      "error": "Use most no superlativo.",
+      "tts": "impressive"
+    },
+    {
+      "version": 1,
+      "id": "r-8d9147d06d934448",
+      "level": "A2",
+      "en": "crowded",
+      "pt": "lotado",
+      "definition": "Com muitas pessoas juntas.",
+      "pronunciation": "cráu-did",
+      "ipa": "/ˈkraʊdɪd/",
+      "pos": "adjetivo",
+      "category": "Superlativos",
+      "example": "r-b983299087fb4420",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "crowded"
+      ],
+      "collocation": "crowded square",
+      "usage": "Com muitas pessoas juntas.",
+      "error": "Crowd é o substantivo.",
+      "tts": "crowded"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-630c48920ca04692",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-73bda127e0f94a55",
+      "example": "r-d524e137ebdb4a2a",
+      "front": "landmark",
+      "back": "ponto de referência",
+      "category": "Superlativos",
+      "why": "Lugar fácil de reconhecer."
+    },
+    {
+      "version": 1,
+      "id": "r-5b1f3288fcfa4337",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-35d4f4ba85134599",
+      "example": "r-752f9b585b224ead",
+      "front": "skyscraper",
+      "back": "arranha-céu",
+      "category": "Superlativos",
+      "why": "Prédio muito alto."
+    },
+    {
+      "version": 1,
+      "id": "r-439ce368d65d4e71",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-5a49d3b2f5744516",
+      "example": "r-bfea87121fff4ddb",
+      "front": "fountain",
+      "back": "fonte",
+      "category": "Superlativos",
+      "why": "Estrutura de onde jorra água."
+    },
+    {
+      "version": 1,
+      "id": "r-80f56f35095c4549",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-7050bc67ef004689",
+      "example": "r-78ee1f4f0283467b",
+      "front": "statue",
+      "back": "estátua",
+      "category": "Superlativos",
+      "why": "Figura esculpida."
+    },
+    {
+      "version": 1,
+      "id": "r-b786519a6086481d",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-8ff7c60f705b4ab8",
+      "example": "r-91e012203c3f4b9d",
+      "front": "rooftop",
+      "back": "terraço na cobertura",
+      "category": "Superlativos",
+      "why": "Parte superior externa do prédio."
+    },
+    {
+      "version": 1,
+      "id": "r-a1c7218079334bbc",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-b9018508a5ba474b",
+      "example": "r-40bbac513b6046c8",
+      "front": "viewpoint",
+      "back": "mirante",
+      "category": "Superlativos",
+      "why": "Local para observar a paisagem."
+    },
+    {
+      "version": 1,
+      "id": "r-dba6ef28e61248e1",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-44a3e528c49b4231",
+      "example": "r-2700f7afa5634619",
+      "front": "lively",
+      "back": "animado",
+      "category": "Superlativos",
+      "why": "Cheio de atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-159f41c49f5544a5",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-a199d221629547bc",
+      "example": "r-3c88977436584da7",
+      "front": "ancient",
+      "back": "antigo",
+      "category": "Superlativos",
+      "why": "De tempos muito remotos."
+    },
+    {
+      "version": 1,
+      "id": "r-5f276926ce7549c9",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-9c6e1ab2ca5a482c",
+      "example": "r-cb3671feada44ef4",
+      "front": "impressive",
+      "back": "impressionante",
+      "category": "Superlativos",
+      "why": "Que causa admiração."
+    },
+    {
+      "version": 1,
+      "id": "r-e4cf41919ed04f00",
+      "level": "A2",
+      "lesson": "a2-u05-superlatives",
+      "word": "r-8d9147d06d934448",
+      "example": "r-b983299087fb4420",
+      "front": "crowded",
+      "back": "lotado",
+      "category": "Superlativos",
+      "why": "Com muitas pessoas juntas."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7b0ef02cc8a64f60",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escolha",
+      "prompt": "Which is the ___ tower in town?",
+      "difficulty": 1,
+      "options": [
+        "taller",
+        "tallest",
+        "most tall"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-75bf1c9a09394b56",
+        "value": "tallest",
+        "variants": [],
+        "why": "A cidade delimita o grupo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "superlatives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e616ffbc282e4e79",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escolha",
+      "prompt": "Qual forma destaca a maior praça?",
+      "difficulty": 1,
+      "options": [
+        "the bigest square",
+        "the bigger square",
+        "the biggest square"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c0fb46a918254441",
+        "value": "the biggest square",
+        "variants": [],
+        "why": "Dobre o g."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "superlatives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ae8ab0c52eb455a",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escolha",
+      "prompt": "This is the oldest statue ___ the city.",
+      "difficulty": 1,
+      "options": [
+        "of",
+        "in",
+        "than"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e5c240f26e724ef9",
+        "value": "in",
+        "variants": [],
+        "why": "In introduz o local."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "superlatives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d0dd289731bc4b38",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escolha",
+      "prompt": "Qual forma significa o menos popular?",
+      "difficulty": 1,
+      "options": [
+        "the least popular",
+        "less popular",
+        "the most popular"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a560b684c3894279",
+        "value": "the least popular",
+        "variants": [],
+        "why": "Least indica o extremo inferior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "superlatives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7c34139e32614c0b",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escolha",
+      "prompt": "It's the busiest ___ the three.",
+      "difficulty": 1,
+      "options": [
+        "than",
+        "in",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-423a4d22f3554a0e",
+        "value": "of",
+        "variants": [],
+        "why": "Of introduz o conjunto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "superlatives",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f15137f2b09347ca",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Lacuna",
+      "prompt": "The station is the ___ (busy) place here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f9fd14315f5436c",
+        "value": "busiest",
+        "variants": [],
+        "why": "Troque y por i."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "superlatives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6a524c7ca2894eb8",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Lacuna",
+      "prompt": "This is the ___ (large) garden in town.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2142c381680d4e3c",
+        "value": "largest",
+        "variants": [],
+        "why": "Large já tem e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "superlatives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e6a0c9f364654ac4",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Lacuna",
+      "prompt": "It's the ___ (mais impressionante, impressive) building.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-109eba821e094f3f",
+        "value": "most impressive",
+        "variants": [],
+        "why": "Most antecede o adjetivo longo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "superlatives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c59c723929cd45fe",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Lacuna",
+      "prompt": "Which is the ___ (old) fountain here?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bd4e56e4a32a4240",
+        "value": "oldest",
+        "variants": [],
+        "why": "Acrescente est."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "superlatives",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a9dd072451e46fd",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escrita",
+      "prompt": "Corrija It's the most tallest tower.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4a3a2a2b20a04eda",
+        "value": "It's the tallest tower.",
+        "variants": [
+          "It is the tallest tower."
+        ],
+        "why": "Tallest dispensa most."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "superlatives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-31dc833afc3c4966",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escrita",
+      "prompt": "Ordene — in town / the smallest / it's / park.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b8551cb2420f4c6f",
+        "value": "It's the smallest park in town.",
+        "variants": [],
+        "why": "O local vem no fim."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "superlatives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ddd7ea8faea64788",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Escrita",
+      "prompt": "Troque old pelo superlativo em It is an old bridge.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-691d9580d375453b",
+        "value": "It is the oldest bridge.",
+        "variants": [
+          "It's the oldest bridge."
+        ],
+        "why": "Troque an por the."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "superlatives",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc0a26b4e140451e",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Tradução",
+      "prompt": "Traduza com lively — É o bairro mais animado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9630e035de15455d",
+        "value": "It's the liveliest district.",
+        "variants": [
+          "It is the liveliest district."
+        ],
+        "why": "Troque y por i."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "superlatives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6e1d69415ef47f3",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Tradução",
+      "prompt": "Traduza — This is the most popular viewpoint.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94e8345bd730425a",
+        "value": "Este é o mirante mais popular.",
+        "variants": [
+          "Esse é o mirante mais popular."
+        ],
+        "why": "Most destaca o líder."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "superlatives",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb4de8f2874e4aaa",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-superlatives",
+      "kind": "Tradução",
+      "prompt": "Traduza usando least — É a praça menos lotada.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-16d29fc5ab19429f",
+        "value": "It's the least crowded square.",
+        "variants": [
+          "It is the least crowded square."
+        ],
+        "why": "Least precede crowded."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "superlatives",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-81390bad56c64328",
+    "en": "The tallest building has a café on the rooftop. It is the most popular stop on our tour.",
+    "pt": "O prédio mais alto tem um café na cobertura. É a parada mais popular do nosso passeio."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e7b95ffefdd249f8",
+    "level": "A2",
+    "title": "Three towers",
+    "en": "West Tower is fifty meters tall. East Tower is ten meters taller. North Tower is only forty meters tall. We climb the tallest tower.",
+    "pt": "A Torre Oeste tem cinquenta metros. A Torre Leste é dez metros mais alta. A Torre Norte tem só quarenta metros. Subimos na torre mais alta.",
+    "question": "Em qual torre subimos?",
+    "answer": {
+      "version": 1,
+      "id": "r-74e121b303b746d5",
+      "value": "Leste.",
+      "variants": [
+        "Torre Leste.",
+        "East Tower."
+      ],
+      "why": "A Leste tem sessenta metros."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A Leste tem sessenta metros.",
+    "minutes": 1,
+    "vocabulary": [
+      "landmark",
+      "skyscraper",
+      "fountain",
+      "statue",
+      "rooftop",
+      "viewpoint",
+      "lively",
+      "ancient",
+      "impressive",
+      "crowded"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-65bb9ed2829b4398",
+    "level": "A2",
+    "en": "The square is busiest at noon. Come at eight for photos without crowds.",
+    "pt": "A praça fica mais movimentada ao meio-dia. Venha às oito para fotos sem multidões.",
+    "question": "Qual horário foi sugerido para fotos?",
+    "answer": {
+      "version": 1,
+      "id": "r-750bf4d2f3aa49f0",
+      "value": "Oito.",
+      "variants": [
+        "Às oito.",
+        "8"
+      ],
+      "why": "Come at eight é o convite."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d822e280cb7a4123",
+    "level": "A2",
+    "prompt": "Recomende uma atração com the most.",
+    "en": "Visit the most popular museum in town.",
+    "pt": "Visite o museu mais popular da cidade.",
+    "criteria": [
+      "Use the most",
+      "Delimite o lugar"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "landmark",
+      "skyscraper",
+      "fountain",
+      "statue",
+      "rooftop",
+      "viewpoint",
+      "lively",
+      "ancient",
+      "impressive",
+      "crowded"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-79743800e4244ef5",
+    "level": "A2",
+    "context": "No passeio",
+    "objective": "Destacar um lugar no grupo;Delimitar a comparação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-b4d1f4a136754aba",
+        "en": "Is this the oldest bridge?",
+        "pt": "Esta é a ponte mais antiga?",
+        "speaker": "A",
+        "next": [
+          "r-274bb167d4444fe1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-274bb167d4444fe1",
+        "en": "No, it's the longest.",
+        "pt": "Não, é a mais longa.",
+        "speaker": "B",
+        "next": [
+          "r-103454ee739841c2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-103454ee739841c2",
+        "en": "Where's the oldest one?",
+        "pt": "Onde fica a mais antiga?",
+        "speaker": "A",
+        "next": [
+          "r-145b32bf542049b8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-145b32bf542049b8",
+        "en": "Near the fountain.",
+        "pt": "Perto da fonte.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u05-superlatives-exam",
+    "level": "A2",
+    "target": "a2-u05-superlatives",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-be1f8726e9c24aea",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Forme o superlativo de hot com artigo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1d46ea9570644e8f",
+          "value": "the hottest",
+          "variants": [],
+          "why": "Dobre o t final."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0b93c6bccd0147b7",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz arranha-céu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a27c819afdac45a0",
+          "value": "skyscraper",
+          "variants": [],
+          "why": "Escreva em uma palavra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dec61a4640d547c0",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Of the three parks, Oak Park is the smallest. Qual é o menor parque?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b223df0e7a4b49d8",
+          "value": "Oak Park.",
+          "variants": [
+            "Oak."
+          ],
+          "why": "Smallest indica tamanho mínimo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d7db93d3d9a94988",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva a rua mais movimentada do bairro.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9e891e5de4714a31",
+          "value": "Main Street is the busiest street in my neighborhood.",
+          "variants": [],
+          "why": "Use busiest e indique o grupo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dc7ab15d80f14d0a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It is the largest statue.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-aad1954e2ec149ed",
+          "value": "É a maior estátua.",
+          "variants": [
+            "Ela é a maior estátua."
+          ],
+          "why": "Largest indica tamanho."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a5973fa00a544649",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é o dia menos movimentado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e71814031073486a",
+          "value": "Terça-feira.",
+          "variants": [
+            "Terça."
+          ],
+          "why": "Least busy indica menor movimento."
+        },
+        "source": "Tuesday is the least busy day here."
+      },
+      {
+        "version": 1,
+        "id": "r-7249a7fe7afe4cf1",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Destaque seu lugar favorito com um superlativo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-00ccfb7091c94198",
+          "value": "This is the most beautiful garden in town.",
+          "variants": [],
+          "why": "Use the antes de most."
+        }
+      }
+    ]
+  }
+}

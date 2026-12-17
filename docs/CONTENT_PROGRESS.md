@@ -65,18 +65,84 @@ Unidade 3 validada com 5 aulas. Total de 15 aulas, 225 exercícios, 150 fichas e
 
 - a1-u15 · A1 validado. 100 traduções, 15 práticas de pronúncia, 18 oficinas e uma prova de nível com 14 questões. npm run audit -- a1, tipos, lint, build e npm test passaram. A automação abriu as 75 aulas offline em 320 px e conferiu as abas em cinco larguras. Próximo A2, unidade 1.
 
+
+- a1-u15 · A2 com 30 diálogos de dois caminhos e 30 traduções muito curtas.
+
+
+- a2-u01 · Unidade 1 do A2 incorporada com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- a2-u02 · Unidade 2 do A2 incorporada com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- a2-u03 · Unidade 3 do A2 incorporada com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- a2-u03 · A2 até a unidade 3. Banco de conversação com 30 de 30 cenários, tradução com 30 de 150 textos. Passaram npm run audit -- a1, typecheck, lint, build e npm test no Chrome. Conferidas as 90 telas iniciais de aula a 320 px, a tabela do alfabeto com 26 letras e a alternância entre A2 e A1 em Conversação. Faltam 12 unidades e os demais bancos do A2, depois B1 a C2.
+
+
+- a2-u03 · Banco A2 com 30 textos muito curtos e 19 curtos. Foram incluídas 57 unidades bilíngues de significado nos 19 textos curtos.
+
+
+- a2-u04 · A2 unidade 4 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u05 · A2 unidade 5 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u06 · A2 unidade 6 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u06 · A2 até a unidade 6. Dez termos adicionais preservando fichas anteriores. A2 com 30 diálogos e 49 traduções. Passaram conteúdo, auditoria A1, typecheck, lint, build e teste Chrome offline incluindo 105 aulas, alternativas de The Blue Bowl e revisão por trecho. Próxima tarefa — unidade 7 Health and Advice, começando por Should. Pendentes unidades 7 a 15, bancos e prova do A2, depois B1 a C2.
+
+
+- a2-u07 · A2 unidade 7 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u08 · A2 unidade 8 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u09 · A2 unidade 9 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u10 · A2 unidade 10 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u11 · A2 unidade 11 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u12 · A2 unidade 12 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u13 · A2 unidade 13 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u14 · A2 unidade 14 integrada com 5 aulas, 75 exercícios e 6 avaliações.
+
+
+- a2-u15 · A2 unidade 15 integrada. Curso A2 com 75 aulas, 1.125 exercícios, 760 cartões e 91 avaliações, incluindo prova de 14 questões. Validados check-course A1 e A2, npm run content, typecheck, lint, build, auditoria A1 e npm test no Chrome offline. Antes de B1, completar A2. Auditoria integral A2 acusa 663 de 1.200 grafias distintas. Faltam ainda 26 traduções curtas, 45 médias, 30 longas, escrita, leitura, escuta, fala, oficinas e pronúncia.
+
+
+- b1-u01 · B1 unidade 1 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u02 · B1 unidade 2 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u03 · B1 unidade 3 com cinco aulas, 75 exercícios e seis avaliações.
+
 ## Quadro atualizado
 
-Última unidade validada — A1 · Beginner Challenge
+Última unidade validada — B1 · Actions Over Time
 
-Próxima unidade curricular — A2 · Stories from the Past · Simple Past com verbos regulares. Completar e revisar os bancos do nível atual primeiro.
+Próxima unidade curricular — B1 · Before It Happened · Past Perfect afirmativo. Completar e revisar os bancos do nível atual primeiro.
 
-Unidades 15/120. Aulas 75/600. Exercícios 1125/9000. Fichas 893/12300. Cartões 893. Avaliações de aula e unidade 90.
+Unidades 33/120. Aulas 165/600. Exercícios 2475/9000. Fichas 1803/12300. Cartões 1803. Avaliações de aula e unidade 198.
 
-Grafias distintas no curso — 815. As fichas incluem aplicações de uma mesma palavra em contextos diferentes.
+Grafias distintas no curso — 1490. As fichas incluem aplicações de uma mesma palavra em contextos diferentes.
 
-Traduções, leituras, diálogos, escutas e produções orais internos — 75 de cada, separados dos bancos.
+Traduções, leituras, diálogos, escutas e produções orais internos — 165 de cada, separados dos bancos.
 
-Bancos independentes — translations 100/1350, writing 60/1050, conversation 20/355, reading 50/950, listening 120/1890, speaking 80/1250.
+Bancos independentes — translations 149/1350, writing 60/1050, conversation 50/355, reading 50/950, listening 120/1890, speaking 80/1250.
 
 Auditoria npm run content aprovada. Seguem pendentes as metas restantes, revisão pedagógica e validação integral do nível antes da passagem ao próximo.

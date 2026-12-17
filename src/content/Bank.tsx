@@ -16,6 +16,7 @@ export default function Bank<T>({
     [data, set] = useState<T>(),
     [error, fail] = useState(false),
     [query, search] = useState(""),
+    [level, selectLevel] = useState(""),
     [fav, filter] = useState(false);
   useEffect(() => {
     const ctrl = new AbortController();
@@ -37,8 +38,10 @@ export default function Bank<T>({
       });
     return () => ctrl.abort();
   }, [kind, id]);
+  const levels = [...new Set(index.map((item) => item.level))];
   const filtered = index.filter(
     (t) =>
+      (!level || t.level === level) &&
       t.title.toLowerCase().includes(query.toLowerCase()) &&
       (!fav || s["star:" + t.id]),
   );
@@ -67,6 +70,22 @@ export default function Bank<T>({
               onChange={(e) => search(e.target.value)}
             />
           </label>
+          {levels.length > 1 && (
+            <label>
+              Nível
+              <select
+                value={level}
+                onChange={(e) => selectLevel(e.target.value)}
+              >
+                <option value="">Todos os níveis</option>
+                {levels.map((value) => (
+                  <option key={value} value={value}>
+                    {value}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           {kind === "reading" && (
             <button aria-pressed={fav} onClick={() => filter(!fav)}>
               Somente favoritos

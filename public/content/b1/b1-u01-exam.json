@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "b1-u01-exam",
+  "level": "B1",
+  "target": "b1-u01",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-d3af147622654d22",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — Who does choose the headlines? Use pergunta neutra pelo sujeito.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-88b814c561344aa7",
+        "value": "Who chooses the headlines?",
+        "variants": [],
+        "why": "Who é sujeito, sem auxiliar enfático."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-451029643d764dda",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Diga substituir um colega temporariamente com fill.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-27e40ed16a5c4cf6",
+        "value": "fill in for a colleague",
+        "variants": [
+          "fill in for a coworker"
+        ],
+        "why": "Use for antes da pessoa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e0944ab17de64e8d",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The library usually closes at six but is staying open until nine this week. Quando fecha nesta semana?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-da728c1856a2461a",
+        "value": "Às nove.",
+        "variants": [
+          "Nove.",
+          "9"
+        ],
+        "why": "This week marca a mudança."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6fdbe0e091694519",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Descreva uma função regular e outra temporária com contraste.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-6de8dbb44b1c4e87",
+        "value": "I usually review articles, but this month I'm training new writers.",
+        "variants": [],
+        "why": "Use simples e contínuo conforme o contexto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3f65a8fb41e74dc4",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com hardly ever — Ela quase nunca compra revistas.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-b4527a5ad5654677",
+        "value": "She hardly ever buys magazines.",
+        "variants": [],
+        "why": "Frequência antes de buys."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bfc7f60771d349ff",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "O que o jornalista está conferindo agora?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-acb0b16f5d9a48fd",
+        "value": "As datas.",
+        "variants": [
+          "Datas."
+        ],
+        "why": "Dates acompanha checking."
+      },
+      "source": "I normally check names, but right now I'm checking dates."
+    },
+    {
+      "version": 1,
+      "id": "r-77d7dd570d8a4863",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Use think para expressar uma opinião e um plano em consideração.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-868241e00823480c",
+        "value": "I think we need a break. I'm thinking about taking Friday off.",
+        "variants": [],
+        "why": "Alterne estado e processo."
+      }
+    }
+  ]
+}

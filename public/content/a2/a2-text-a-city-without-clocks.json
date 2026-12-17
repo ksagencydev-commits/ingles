@@ -1,0 +1,108 @@
+{
+  "id": "a2-text-a-city-without-clocks",
+  "version": 1,
+  "level": "A2",
+  "name": "A City Without Clocks",
+  "theme": "Distopia",
+  "size": "Curto",
+  "counts": [
+    46,
+    43
+  ],
+  "title": "A City Without Clocks",
+  "genre": "Conto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 46,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-city-without-clocks-3f3eac46",
+        "version": 1,
+        "en": "In our city, only the mayor knows the time. A bell tells us when to wake up and when to sleep.",
+        "pt": "Na nossa cidade, só a prefeita sabe que horas são. Um sino nos diz quando acordar e quando dormir.",
+        "alternatives": [
+          "Na nossa cidade, apenas a prefeita sabe que horas são. Um sino nos diz quando acordar e quando dormir."
+        ],
+        "english": [
+          "In our city, only the mayor knows the time. A bell tells us when to awaken and when to sleep."
+        ],
+        "synonyms": [
+          [
+            "bell",
+            "sino"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "When to seguido de verbo indica o momento de fazer algo."
+      },
+      {
+        "id": "a2-text-a-city-without-clocks-978ad3df",
+        "version": 1,
+        "en": "My little brother has found another way. Every day he draws a line where the shadow of a tree ends.",
+        "pt": "Meu irmãozinho encontrou outra maneira. Todos os dias ele traça uma linha onde termina a sombra de uma árvore.",
+        "alternatives": [
+          "Meu irmãozinho encontrou outra maneira. Todo dia ele traça uma linha onde termina a sombra de uma árvore."
+        ],
+        "english": [
+          "My little brother has found a different way. Every day he draws a line where the shadow of a tree ends."
+        ],
+        "synonyms": [
+          [
+            "shadow",
+            "sombra"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Where localiza o ponto em que ele traça a linha."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-city-without-clocks-d9f25b6c",
+        "version": 1,
+        "en": "Today the bell rang late.",
+        "pt": "Hoje o sino tocou tarde.",
+        "alternatives": [
+          "Hoje o sino tocou com atraso."
+        ],
+        "english": [
+          "Today the bell sounded late."
+        ],
+        "synonyms": [
+          [
+            "rang",
+            "tocou"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Rang é o passado irregular de ring."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bell · sino",
+    "shadow · sombra",
+    "rang · tocou"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-city-without-clocks-question",
+      "version": 1,
+      "prompt": "Como a criança marca a passagem do tempo?",
+      "value": "Pela sombra de uma árvore.",
+      "variants": [],
+      "why": "A criança observa a posição da sombra diariamente."
+    }
+  ]
+}

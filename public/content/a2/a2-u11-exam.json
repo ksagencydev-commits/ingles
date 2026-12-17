@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a2-u11-exam",
+  "level": "A2",
+  "target": "a2-u11",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-c4a04f41b9e44501",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Complete — We left early ___ the rain. Use a expressão de causa.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1b28c794a9724760",
+        "value": "because of",
+        "variants": [],
+        "why": "The rain é grupo nominal."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-306df4b4724f4b70",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Que palavra indica a última etapa de uma receita e começa com f?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e618f6eec79a4304",
+        "value": "finally",
+        "variants": [],
+        "why": "Finally encerra a sequência."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3dcce38e67984031",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Although it was cold, we walked. Then we took a bus. Como seguimos depois da caminhada?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-cf4d967ee2594ae9",
+        "value": "De ônibus.",
+        "variants": [
+          "Ônibus."
+        ],
+        "why": "Then indica o transporte seguinte."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b37cd0ab275144d3",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Narre uma dificuldade e uma consequência em duas frases.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-08e846490d7a4ad7",
+        "value": "Although I was tired, I cooked. I had no rice, so I made soup.",
+        "variants": [],
+        "why": "Use although e so em relações distintas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4a2951d7baba47d0",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — First, read the message carefully.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e5b733161f694319",
+        "value": "Primeiro, leia a mensagem com atenção.",
+        "variants": [
+          "Primeiro, leia a mensagem cuidadosamente."
+        ],
+        "why": "O modo vem após o objeto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f1b823a238424e99",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Por que a reunião acabou cedo?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-63f7aa73653644f6",
+        "value": "Por causa da neve.",
+        "variants": [
+          "Neve.",
+          "A neve."
+        ],
+        "why": "Because of indica a causa."
+      },
+      "source": "We ended the meeting early because of the snow."
+    },
+    {
+      "version": 1,
+      "id": "r-4102e87a940d4e14",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Ofereça duas opções e justifique sua preferência.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a1f3778e3b1a418b",
+        "value": "Tea or coffee? I prefer tea because it's lighter.",
+        "variants": [],
+        "why": "Use or e because."
+      }
+    }
+  ]
+}

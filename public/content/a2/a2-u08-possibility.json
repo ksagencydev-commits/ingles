@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "a2-u08-possibility",
+  "level": "A2",
+  "unit": "a2-u08",
+  "title": "May e Might",
+  "pt": "Planos incertos",
+  "objectives": [
+    "Expressar possibilidades",
+    "Interpretar previsões"
+  ],
+  "requires": [
+    "a2-u08-requests"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c4046a88fcb046d6",
+      "title": "Para que serve",
+      "body": "Quando o passeio depende do tempo, diga It may rain ou It might rain. As duas formas indicam possibilidade. Quem fala ainda não sabe se vai chover."
+    },
+    {
+      "version": 1,
+      "id": "r-c0c31631e5024636",
+      "title": "Como usar",
+      "body": "Use may ou might e mantenha o verbo na forma básica. Em She might stay home, stay fica sem s. Para negar a possibilidade de uma ação no sentido de talvez não acontecer, coloque not após o modal. We may not go significa talvez não vamos."
+    },
+    {
+      "version": 1,
+      "id": "r-aa81a947caf04689",
+      "title": "Compare e pratique",
+      "body": "Might às vezes soa mais hesitante, mas os dois modais não representam porcentagens fixas. Maybe é uma palavra que pode abrir a frase. Compare Maybe it's cold com It may be cold. Agora faça uma previsão para amanhã."
+    }
+  ],
+  "table": [
+    [
+      "possível",
+      "It may rain."
+    ],
+    [
+      "incerto",
+      "It might rain."
+    ],
+    [
+      "negativa",
+      "It might not rain."
+    ],
+    [
+      "alternativa",
+      "Maybe it will rain."
+    ]
+  ],
+  "summary": "May e might expressam incerteza sem fixar uma probabilidade.",
+  "mistakes": [
+    "Evite might to go.",
+    "Separe may be quando be é verbo."
+  ],
+  "expressions": [
+    "later today",
+    "perhaps",
+    "I'm not sure"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f42eeb0797594ae8",
+      "en": "It might drizzle.",
+      "pt": "Talvez garoe."
+    },
+    {
+      "version": 1,
+      "id": "r-7c456427305341a4",
+      "en": "It may be foggy.",
+      "pt": "Talvez haja neblina."
+    },
+    {
+      "version": 1,
+      "id": "r-c3f6df71710c4906",
+      "en": "A breeze may help.",
+      "pt": "Uma brisa pode ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-f5fd894d8d3f4577",
+      "en": "We might hear thunder.",
+      "pt": "Talvez ouçamos trovões."
+    },
+    {
+      "version": 1,
+      "id": "r-3ebb030fb1c44c25",
+      "en": "We may see lightning.",
+      "pt": "Talvez vejamos relâmpagos."
+    },
+    {
+      "version": 1,
+      "id": "r-477729caaa6c40e5",
+      "en": "It might get chilly.",
+      "pt": "Talvez esfrie um pouco."
+    },
+    {
+      "version": 1,
+      "id": "r-5cd71308bdde4870",
+      "en": "It may clear up soon.",
+      "pt": "Talvez o tempo abra logo."
+    },
+    {
+      "version": 1,
+      "id": "r-aac732e8a2c84b8f",
+      "en": "A downpour might delay us.",
+      "pt": "Uma chuva forte pode nos atrasar."
+    },
+    {
+      "version": 1,
+      "id": "r-dcf38154a3fe47cf",
+      "en": "We may need shelter.",
+      "pt": "Talvez precisemos de abrigo."
+    },
+    {
+      "version": 1,
+      "id": "r-8b5d63bd9ab1484b",
+      "en": "Perhaps we'll go tomorrow.",
+      "pt": "Talvez a gente vá amanhã."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-dcd081181f1d41d7",
+      "level": "A2",
+      "en": "drizzle",
+      "pt": "garoar",
+      "definition": "Chover de leve.",
+      "pronunciation": "drí-zol",
+      "ipa": "/ˈdrɪzəl/",
+      "pos": "verbo",
+      "category": "May e Might",
+      "example": "r-f42eeb0797594ae8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "drizzle"
+      ],
+      "collocation": "drizzle all day",
+      "usage": "Chover de leve.",
+      "error": "Escreva dois z.",
+      "tts": "drizzle"
+    },
+    {
+      "version": 1,
+      "id": "r-76314679ddfc43a1",
+      "level": "A2",
+      "en": "foggy",
+      "pt": "com neblina",
+      "definition": "Com pouca visibilidade por névoa.",
+      "pronunciation": "fó-gui",
+      "ipa": "/ˈfɑɡi/",
+      "pos": "adjetivo",
+      "category": "May e Might",
+      "example": "r-7c456427305341a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "foggy"
+      ],
+      "collocation": "foggy morning",
+      "usage": "Com pouca visibilidade por névoa.",
+      "error": "Use be antes do adjetivo.",
+      "tts": "foggy"
+    },
+    {
+      "version": 1,
+      "id": "r-622def9e273d4303",
+      "level": "A2",
+      "en": "breeze",
+      "pt": "brisa",
+      "definition": "Vento suave.",
+      "pronunciation": "bríz",
+      "ipa": "/briːz/",
+      "pos": "substantivo",
+      "category": "May e Might",
+      "example": "r-c3f6df71710c4906",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "breeze"
+      ],
+      "collocation": "cool breeze",
+      "usage": "Vento suave.",
+      "error": "Não confunda com freeze.",
+      "tts": "breeze"
+    },
+    {
+      "version": 1,
+      "id": "r-9625ba74a0244058",
+      "level": "A2",
+      "en": "thunder",
+      "pt": "trovão",
+      "definition": "Som de uma tempestade.",
+      "pronunciation": "thân-der",
+      "ipa": "/ˈθʌndər/",
+      "pos": "substantivo",
+      "category": "May e Might",
+      "example": "r-f5fd894d8d3f4577",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "thunder"
+      ],
+      "collocation": "hear thunder",
+      "usage": "Som de uma tempestade.",
+      "error": "Não confunda com lightning.",
+      "tts": "thunder"
+    },
+    {
+      "version": 1,
+      "id": "r-3b2b2d70ad0542e4",
+      "level": "A2",
+      "en": "lightning",
+      "pt": "relâmpago",
+      "definition": "Clarão durante tempestade.",
+      "pronunciation": "láit-ning",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "pos": "substantivo",
+      "category": "May e Might",
+      "example": "r-3ebb030fb1c44c25",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lightning"
+      ],
+      "collocation": "see lightning",
+      "usage": "Clarão durante tempestade.",
+      "error": "Não escreva lightening.",
+      "tts": "lightning"
+    },
+    {
+      "version": 1,
+      "id": "r-a8aabb76aab44a52",
+      "level": "A2",
+      "en": "chilly",
+      "pt": "friozinho",
+      "definition": "Um pouco frio.",
+      "pronunciation": "tchí-li",
+      "ipa": "/ˈtʃɪli/",
+      "pos": "adjetivo",
+      "category": "May e Might",
+      "example": "r-477729caaa6c40e5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chilly"
+      ],
+      "collocation": "chilly evening",
+      "usage": "Um pouco frio.",
+      "error": "Não confunda com chili.",
+      "tts": "chilly"
+    },
+    {
+      "version": 1,
+      "id": "r-29070fe2c2704e06",
+      "level": "A2",
+      "en": "clear up",
+      "pt": "abrir o tempo",
+      "definition": "O céu voltar a ficar limpo.",
+      "pronunciation": "clír âp",
+      "ipa": "/klɪr ʌp/",
+      "pos": "expressão",
+      "category": "May e Might",
+      "example": "r-5cd71308bdde4870",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clear up"
+      ],
+      "collocation": "clear up soon",
+      "usage": "O céu voltar a ficar limpo.",
+      "error": "Conserve up.",
+      "tts": "clear up"
+    },
+    {
+      "version": 1,
+      "id": "r-7dffa28f86ac4322",
+      "level": "A2",
+      "en": "downpour",
+      "pt": "chuva forte",
+      "definition": "Chuva intensa repentina.",
+      "pronunciation": "dáun-pór",
+      "ipa": "/ˈdaʊnpɔr/",
+      "pos": "substantivo",
+      "category": "May e Might",
+      "example": "r-aac732e8a2c84b8f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "downpour"
+      ],
+      "collocation": "sudden downpour",
+      "usage": "Chuva intensa repentina.",
+      "error": "Escreva junto.",
+      "tts": "downpour"
+    },
+    {
+      "version": 1,
+      "id": "r-4c13b0ce7a3c4b60",
+      "level": "A2",
+      "en": "shelter",
+      "pt": "abrigo",
+      "definition": "Lugar que oferece proteção.",
+      "pronunciation": "chél-ter",
+      "ipa": "/ˈʃɛltər/",
+      "pos": "substantivo",
+      "category": "May e Might",
+      "example": "r-dcf38154a3fe47cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shelter"
+      ],
+      "collocation": "find shelter",
+      "usage": "Lugar que oferece proteção.",
+      "error": "Não confunda com shelf.",
+      "tts": "shelter"
+    },
+    {
+      "version": 1,
+      "id": "r-724931ab8ac44ec5",
+      "level": "A2",
+      "en": "perhaps",
+      "pt": "talvez",
+      "definition": "Indica dúvida sobre algo.",
+      "pronunciation": "per-héps",
+      "ipa": "/pərˈhæps/",
+      "pos": "advérbio",
+      "category": "May e Might",
+      "example": "r-8b5d63bd9ab1484b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "perhaps"
+      ],
+      "collocation": "perhaps tomorrow",
+      "usage": "Indica dúvida sobre algo.",
+      "error": "Conserve o s final.",
+      "tts": "perhaps"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-dd8ab4dfa3f74198",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-dcd081181f1d41d7",
+      "example": "r-f42eeb0797594ae8",
+      "front": "drizzle",
+      "back": "garoar",
+      "category": "May e Might",
+      "why": "Chover de leve."
+    },
+    {
+      "version": 1,
+      "id": "r-2c062775df384627",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-76314679ddfc43a1",
+      "example": "r-7c456427305341a4",
+      "front": "foggy",
+      "back": "com neblina",
+      "category": "May e Might",
+      "why": "Com pouca visibilidade por névoa."
+    },
+    {
+      "version": 1,
+      "id": "r-14856b6f29ff4fdc",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-622def9e273d4303",
+      "example": "r-c3f6df71710c4906",
+      "front": "breeze",
+      "back": "brisa",
+      "category": "May e Might",
+      "why": "Vento suave."
+    },
+    {
+      "version": 1,
+      "id": "r-ba33d65e090e4f7e",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-9625ba74a0244058",
+      "example": "r-f5fd894d8d3f4577",
+      "front": "thunder",
+      "back": "trovão",
+      "category": "May e Might",
+      "why": "Som de uma tempestade."
+    },
+    {
+      "version": 1,
+      "id": "r-89811d556bca462b",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-3b2b2d70ad0542e4",
+      "example": "r-3ebb030fb1c44c25",
+      "front": "lightning",
+      "back": "relâmpago",
+      "category": "May e Might",
+      "why": "Clarão durante tempestade."
+    },
+    {
+      "version": 1,
+      "id": "r-141e8f0ed57b4db1",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-a8aabb76aab44a52",
+      "example": "r-477729caaa6c40e5",
+      "front": "chilly",
+      "back": "friozinho",
+      "category": "May e Might",
+      "why": "Um pouco frio."
+    },
+    {
+      "version": 1,
+      "id": "r-a7a95fd88704488f",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-29070fe2c2704e06",
+      "example": "r-5cd71308bdde4870",
+      "front": "clear up",
+      "back": "abrir o tempo",
+      "category": "May e Might",
+      "why": "O céu voltar a ficar limpo."
+    },
+    {
+      "version": 1,
+      "id": "r-02b3a312d628429a",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-7dffa28f86ac4322",
+      "example": "r-aac732e8a2c84b8f",
+      "front": "downpour",
+      "back": "chuva forte",
+      "category": "May e Might",
+      "why": "Chuva intensa repentina."
+    },
+    {
+      "version": 1,
+      "id": "r-4663671d541c4ae0",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-4c13b0ce7a3c4b60",
+      "example": "r-dcf38154a3fe47cf",
+      "front": "shelter",
+      "back": "abrigo",
+      "category": "May e Might",
+      "why": "Lugar que oferece proteção."
+    },
+    {
+      "version": 1,
+      "id": "r-8f07842184cd4f3a",
+      "level": "A2",
+      "lesson": "a2-u08-possibility",
+      "word": "r-724931ab8ac44ec5",
+      "example": "r-8b5d63bd9ab1484b",
+      "front": "perhaps",
+      "back": "talvez",
+      "category": "May e Might",
+      "why": "Indica dúvida sobre algo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-85b2601c76d24ace",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "It might ___ later.",
+      "difficulty": 1,
+      "options": [
+        "rains",
+        "rain",
+        "raining"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8926ff532958450c",
+        "value": "rain",
+        "variants": [],
+        "why": "Use a forma básica."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5ec4d8edb4754545",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Qual opção mostra incerteza?",
+      "difficulty": 1,
+      "options": [
+        "We stayed.",
+        "We may stay.",
+        "We always stay."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c428707f2a674f89",
+        "value": "We may stay.",
+        "variants": [],
+        "why": "May admite outras possibilidades."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-775348e6cdb84636",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "She may ___ home early.",
+      "difficulty": 1,
+      "options": [
+        "comes",
+        "coming",
+        "come"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-12898c321662489d",
+        "value": "come",
+        "variants": [],
+        "why": "Após may não há s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e246f753c6b4175",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Qual versão usa duas palavras para talvez esteja?",
+      "difficulty": 1,
+      "options": [
+        "It may be cold.",
+        "Maybe it's cold.",
+        "It's cold."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0fa774d2eb2f4426",
+        "value": "It may be cold.",
+        "variants": [],
+        "why": "May acompanha be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-72d27a70cbfa4c2c",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica que talvez não saiam?",
+      "difficulty": 1,
+      "options": [
+        "They might leave.",
+        "They might not leave.",
+        "They left."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f6d489dd8f6c45fe",
+        "value": "They might not leave.",
+        "variants": [],
+        "why": "Not nega a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b3b5a45094a4612",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "It may ___ (be) cloudy tomorrow.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-460255a6b3b746e9",
+        "value": "be",
+        "variants": [],
+        "why": "Cloudy precisa de be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07573c471dc246b9",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "Jo might ___ (stay) indoors.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-76474c30fa2f4834",
+        "value": "stay",
+        "variants": [],
+        "why": "Não acrescente s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-db532526b0804d36",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "We may ___ (não) see the stars.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-34b5454e2d7f42e7",
+        "value": "not",
+        "variants": [],
+        "why": "Negue após may."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-813b80405df94154",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "It might clear ___ (partícula) soon.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1ea3aab2a0ec41d1",
+        "value": "up",
+        "variants": [],
+        "why": "Clear up indica melhora do tempo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0aec274ee3ce40e7",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Reescreva Maybe it will rain usando may.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9f3b76aebe52454c",
+        "value": "It may rain.",
+        "variants": [],
+        "why": "May substitui a expressão de dúvida."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c5190f96ff0a423f",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Negue They might come.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff1d8eef2a994f35",
+        "value": "They might not come.",
+        "variants": [],
+        "why": "Not segue o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1145c706fbe74798",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Corrija She may goes out.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30747a8dd0ba4dcc",
+        "value": "She may go out.",
+        "variants": [],
+        "why": "Go perde o s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25fd174c8d624fc1",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — Talvez esfrie um pouco.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0eaefd6226404205",
+        "value": "It might get chilly.",
+        "variants": [],
+        "why": "Get indica mudança."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-93b7be4e0f91404a",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza — We may need shelter.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47847708686e41ed",
+        "value": "Talvez precisemos de abrigo.",
+        "variants": [
+          "Podemos precisar de abrigo."
+        ],
+        "why": "May indica possibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91b59fe5929a4df1",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza com may — Talvez ele não venha.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2516f2a1cd914ba9",
+        "value": "He may not come.",
+        "variants": [],
+        "why": "Not vem antes de come."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-4afe87353723435e",
+    "en": "It may drizzle this morning. The sky might clear up after lunch.",
+    "pt": "Talvez garoe hoje de manhã. O céu pode abrir depois do almoço."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-94e8d22aebba4a12",
+    "level": "A2",
+    "title": "Plan B",
+    "en": "We might have lunch by the lake. If it rains, we can eat inside the museum café. Both places are near the station.",
+    "pt": "Talvez almocemos junto ao lago. Se chover, podemos comer dentro do café do museu. Os dois lugares ficam perto da estação.",
+    "question": "Onde comer se chover?",
+    "answer": {
+      "version": 1,
+      "id": "r-82baa37b86904a6a",
+      "value": "No café do museu.",
+      "variants": [
+        "Café do museu."
+      ],
+      "why": "A condição indica a segunda opção."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A condição indica a segunda opção.",
+    "minutes": 1,
+    "vocabulary": [
+      "drizzle",
+      "foggy",
+      "breeze",
+      "thunder",
+      "lightning",
+      "chilly",
+      "clear up",
+      "downpour",
+      "shelter",
+      "perhaps"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-078ded5122874026",
+    "level": "A2",
+    "en": "It may be foggy in the morning, but the afternoon looks sunny.",
+    "pt": "Talvez haja neblina pela manhã, mas a tarde parece ensolarada.",
+    "question": "Em qual período pode haver neblina?",
+    "answer": {
+      "version": 1,
+      "id": "r-65c02bd47267419c",
+      "value": "Manhã.",
+      "variants": [
+        "De manhã.",
+        "Pela manhã."
+      ],
+      "why": "A primeira parte menciona foggy."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8c07ca4c9a8f418f",
+    "level": "A2",
+    "prompt": "Dê duas previsões incertas.",
+    "en": "It may rain. It might get chilly.",
+    "pt": "Talvez chova. Pode esfriar um pouco.",
+    "criteria": [
+      "Use may e might",
+      "Inclua it nas duas frases"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "drizzle",
+      "foggy",
+      "breeze",
+      "thunder",
+      "lightning",
+      "chilly",
+      "clear up",
+      "downpour",
+      "shelter",
+      "perhaps"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3a449aaa4bab4c68",
+    "level": "A2",
+    "context": "O piquenique",
+    "objective": "Expressar possibilidades;Interpretar previsões",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-076641040d944102",
+        "en": "Will Sara join us?",
+        "pt": "Sara vai conosco?",
+        "speaker": "A",
+        "next": [
+          "r-f81fd8372f0d49a6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f81fd8372f0d49a6",
+        "en": "She might come later.",
+        "pt": "Talvez venha mais tarde.",
+        "speaker": "B",
+        "next": [
+          "r-545b092bd8d54d94"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-545b092bd8d54d94",
+        "en": "Is she still at work?",
+        "pt": "Ela ainda está no trabalho?",
+        "speaker": "A",
+        "next": [
+          "r-cd4a26d8e8d04739"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-cd4a26d8e8d04739",
+        "en": "Yes, until two.",
+        "pt": "Sim, até as duas.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u08-possibility-exam",
+    "level": "A2",
+    "target": "a2-u08-possibility",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-bb08d5d6003c4cb4",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — He might ___ (bring) a coat.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-11c68e0f1544410a",
+          "value": "bring",
+          "variants": [],
+          "why": "Use a base verbal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2f59b26a9e524a93",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer brisa em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a7cd8912f70b47db",
+          "value": "breeze",
+          "variants": [],
+          "why": "Indica vento suave."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1fee5ebf589547bd",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The game may start late because of rain. O que pode atrasar o jogo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb8882a4058a40ef",
+          "value": "Chuva.",
+          "variants": [
+            "A chuva."
+          ],
+          "why": "Because of indica a causa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c7e7e858a2c74ba8",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um plano incerto com may not.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8af5141ba9474fc2",
+          "value": "We may not travel tomorrow.",
+          "variants": [],
+          "why": "Coloque not depois de may."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7ccb2ce2701b49a2",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It might drizzle.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c780239583d74a0f",
+          "value": "Talvez garoe.",
+          "variants": [
+            "Pode garoar."
+          ],
+          "why": "Drizzle indica chuva fraca."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f96a4da3e73c499f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem talvez chegue tarde?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4eb77e7e29d49a4",
+          "value": "Meg.",
+          "variants": [],
+          "why": "Might acompanha arrive."
+        },
+        "source": "Meg might arrive late. Jon is already here."
+      },
+      {
+        "version": 1,
+        "id": "r-d4420ea27c054537",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga o que talvez faça no domingo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-720be445eed34723",
+          "value": "I might visit my aunt on Sunday.",
+          "variants": [],
+          "why": "Use might com uma atividade."
+        }
+      }
+    ]
+  }
+}

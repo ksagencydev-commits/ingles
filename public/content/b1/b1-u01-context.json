@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u01-context",
+  "level": "B1",
+  "unit": "b1-u01",
+  "title": "Escolha do tempo verbal conforme o contexto",
+  "pt": "Dois turnos na rádio",
+  "objectives": [
+    "Combinar rotina e exceção",
+    "Justificar a escolha pelo contexto"
+  ],
+  "requires": [
+    "b1-u01-adverbs"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-defd3563266644bb",
+      "title": "Para que serve",
+      "body": "I present the morning show é uma função habitual. I'm presenting the evening show this week é uma substituição temporária. O mesmo verbo muda de forma conforme a perspectiva de quem fala."
+    },
+    {
+      "version": 1,
+      "id": "r-b221c0e6d9104f2b",
+      "title": "Como usar",
+      "body": "Procure primeiro a ideia. Is this a regular duty? aponta para o presente simples. Is this a temporary change? favorece o contínuo. Palavras como now ajudam, mas não decidem sozinhas. Em Now I understand, understand indica um estado."
+    },
+    {
+      "version": 1,
+      "id": "r-0b0dfcb9f8594a70",
+      "title": "Compare e pratique",
+      "body": "Compare We broadcast every day com We're broadcasting every day this month. A repetição existe nas duas frases. Na segunda, ela faz parte de um projeto temporário. Descreva uma tarefa habitual e uma alteração com but this week."
+    }
+  ],
+  "table": [
+    [
+      "I host",
+      "apresento habitualmente"
+    ],
+    [
+      "I'm hosting",
+      "estou apresentando"
+    ],
+    [
+      "I understand",
+      "entendo"
+    ]
+  ],
+  "summary": "Escolha conforme o sentido, mesmo quando aparece uma expressão de tempo.",
+  "mistakes": [
+    "Evite I'm understanding neste uso.",
+    "Every day também cabe em períodos temporários."
+  ],
+  "expressions": [
+    "normally",
+    "at the moment",
+    "this season"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-01f0852499554b11",
+      "en": "I host the evening show.",
+      "pt": "Apresento o programa da noite."
+    },
+    {
+      "version": 1,
+      "id": "r-0446d0a6024e4105",
+      "en": "We're broadcasting live today.",
+      "pt": "Hoje estamos transmitindo ao vivo."
+    },
+    {
+      "version": 1,
+      "id": "r-a6e2c3b467fc4489",
+      "en": "Our listeners send questions.",
+      "pt": "Nossos ouvintes enviam perguntas."
+    },
+    {
+      "version": 1,
+      "id": "r-0539c917afbe4316",
+      "en": "I'm filling in for Ada.",
+      "pt": "Estou substituindo Ada."
+    },
+    {
+      "version": 1,
+      "id": "r-8be26100ecf44744",
+      "en": "He's working the night shift this week.",
+      "pt": "Ele está fazendo o turno da noite nesta semana."
+    },
+    {
+      "version": 1,
+      "id": "r-bce2bdc051934243",
+      "en": "The producer plans each episode.",
+      "pt": "O produtor planeja cada episódio."
+    },
+    {
+      "version": 1,
+      "id": "r-ba3c299b439d4675",
+      "en": "We go on air at six.",
+      "pt": "Entramos no ar às seis."
+    },
+    {
+      "version": 1,
+      "id": "r-16a8526280f84512",
+      "en": "A sound engineer is checking the volume.",
+      "pt": "Um técnico de som está conferindo o volume."
+    },
+    {
+      "version": 1,
+      "id": "r-6b0668637e8b4abf",
+      "en": "Listeners call regularly.",
+      "pt": "Ouvintes ligam regularmente."
+    },
+    {
+      "version": 1,
+      "id": "r-08a8d9db528a49bc",
+      "en": "Now I understand your question.",
+      "pt": "Agora entendo sua pergunta."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f2f613fcd2784814",
+      "level": "B1",
+      "en": "host",
+      "pt": "apresentar",
+      "definition": "Conduzir um programa.",
+      "pronunciation": "hôust",
+      "ipa": "/hoʊst/",
+      "pos": "verbo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-01f0852499554b11",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "host"
+      ],
+      "collocation": "host a show",
+      "usage": "Conduzir um programa.",
+      "error": "Como nome indica anfitrião.",
+      "tts": "host"
+    },
+    {
+      "version": 1,
+      "id": "r-a715b2ca004c4698",
+      "level": "B1",
+      "en": "broadcast",
+      "pt": "transmitir",
+      "definition": "Enviar programa ao público.",
+      "pronunciation": "bród-cést",
+      "ipa": "/ˈbrɔdkæst/",
+      "pos": "verbo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-0446d0a6024e4105",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "broadcast"
+      ],
+      "collocation": "broadcast live",
+      "usage": "Enviar programa ao público.",
+      "error": "Não confunda com gravar.",
+      "tts": "broadcast"
+    },
+    {
+      "version": 1,
+      "id": "r-33a1fd24579d48a1",
+      "level": "B1",
+      "en": "listener",
+      "pt": "ouvinte",
+      "definition": "Quem acompanha programa de áudio.",
+      "pronunciation": "lí-sa-ner",
+      "ipa": "/ˈlɪsənər/",
+      "pos": "substantivo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-a6e2c3b467fc4489",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "listener"
+      ],
+      "collocation": "regular listener",
+      "usage": "Quem acompanha programa de áudio.",
+      "error": "O t é mudo.",
+      "tts": "listener"
+    },
+    {
+      "version": 1,
+      "id": "r-59f0de6d319149b6",
+      "level": "B1",
+      "en": "fill in for",
+      "pt": "substituir temporariamente",
+      "definition": "Assumir a função de alguém.",
+      "pronunciation": "fil in fór",
+      "ipa": "/fɪl ɪn fɔr/",
+      "pos": "expressão",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-0539c917afbe4316",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fill in for"
+      ],
+      "collocation": "fill in for a colleague",
+      "usage": "Assumir a função de alguém.",
+      "error": "Use for antes da pessoa.",
+      "tts": "fill in for"
+    },
+    {
+      "version": 1,
+      "id": "r-1217004e135e4d87",
+      "level": "B1",
+      "en": "night shift",
+      "pt": "turno da noite",
+      "definition": "Período noturno de trabalho.",
+      "pronunciation": "náit shift",
+      "ipa": "/naɪt ʃɪft/",
+      "pos": "substantivo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-8be26100ecf44744",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "night shift"
+      ],
+      "collocation": "work the night shift",
+      "usage": "Período noturno de trabalho.",
+      "error": "Night vem primeiro.",
+      "tts": "night shift"
+    },
+    {
+      "version": 1,
+      "id": "r-2004d45795534615",
+      "level": "B1",
+      "en": "producer",
+      "pt": "produtor",
+      "definition": "Quem organiza a produção.",
+      "pronunciation": "pra-dú-ser",
+      "ipa": "/prəˈduːsər/",
+      "pos": "substantivo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-bce2bdc051934243",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "producer"
+      ],
+      "collocation": "radio producer",
+      "usage": "Quem organiza a produção.",
+      "error": "Destaque du.",
+      "tts": "producer"
+    },
+    {
+      "version": 1,
+      "id": "r-8410eae9591f4036",
+      "level": "B1",
+      "en": "on air",
+      "pt": "no ar",
+      "definition": "Em transmissão.",
+      "pronunciation": "ón ér",
+      "ipa": "/ɑn ɛr/",
+      "pos": "expressão",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-ba3c299b439d4675",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "on air"
+      ],
+      "collocation": "go on air",
+      "usage": "Em transmissão.",
+      "error": "Não use in air aqui.",
+      "tts": "on air"
+    },
+    {
+      "version": 1,
+      "id": "r-425534d774544098",
+      "level": "B1",
+      "en": "sound engineer",
+      "pt": "técnico de som",
+      "definition": "Profissional de áudio.",
+      "pronunciation": "sáund en-dja-nír",
+      "ipa": "/saʊnd ˌɛndʒəˈnɪr/",
+      "pos": "substantivo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-16a8526280f84512",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sound engineer"
+      ],
+      "collocation": "hire a sound engineer",
+      "usage": "Profissional de áudio.",
+      "error": "Use a antes de sound.",
+      "tts": "sound engineer"
+    },
+    {
+      "version": 1,
+      "id": "r-041ee80d0ef145b0",
+      "level": "B1",
+      "en": "regularly",
+      "pt": "regularmente",
+      "definition": "Com regularidade.",
+      "pronunciation": "ré-gui-lar-li",
+      "ipa": "/ˈrɛɡjələrli/",
+      "pos": "advérbio",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-6b0668637e8b4abf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "regularly"
+      ],
+      "collocation": "call regularly",
+      "usage": "Com regularidade.",
+      "error": "Regular é adjetivo.",
+      "tts": "regularly"
+    },
+    {
+      "version": 1,
+      "id": "r-a711b5db076c456d",
+      "level": "B1",
+      "en": "understand",
+      "pt": "entender",
+      "definition": "Compreender algo.",
+      "pronunciation": "ân-der-sténd",
+      "ipa": "/ˌʌndərˈstænd/",
+      "pos": "verbo",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "example": "r-08a8d9db528a49bc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "understand"
+      ],
+      "collocation": "understand a question",
+      "usage": "Compreender algo.",
+      "error": "Use simples para compreensão atual.",
+      "tts": "understand"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-24a5e860df53499c",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-f2f613fcd2784814",
+      "example": "r-01f0852499554b11",
+      "front": "host",
+      "back": "apresentar",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Conduzir um programa."
+    },
+    {
+      "version": 1,
+      "id": "r-ce0bb804d62e421b",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-a715b2ca004c4698",
+      "example": "r-0446d0a6024e4105",
+      "front": "broadcast",
+      "back": "transmitir",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Enviar programa ao público."
+    },
+    {
+      "version": 1,
+      "id": "r-86f8fa55d83c490c",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-33a1fd24579d48a1",
+      "example": "r-a6e2c3b467fc4489",
+      "front": "listener",
+      "back": "ouvinte",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Quem acompanha programa de áudio."
+    },
+    {
+      "version": 1,
+      "id": "r-a90527430c394f49",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-59f0de6d319149b6",
+      "example": "r-0539c917afbe4316",
+      "front": "fill in for",
+      "back": "substituir temporariamente",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Assumir a função de alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-0cff065edb7d4681",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-1217004e135e4d87",
+      "example": "r-8be26100ecf44744",
+      "front": "night shift",
+      "back": "turno da noite",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Período noturno de trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-dcc03c9df8ba4817",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-2004d45795534615",
+      "example": "r-bce2bdc051934243",
+      "front": "producer",
+      "back": "produtor",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Quem organiza a produção."
+    },
+    {
+      "version": 1,
+      "id": "r-29ed1d43b17649a1",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-8410eae9591f4036",
+      "example": "r-ba3c299b439d4675",
+      "front": "on air",
+      "back": "no ar",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Em transmissão."
+    },
+    {
+      "version": 1,
+      "id": "r-787d2b20925b44a2",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-425534d774544098",
+      "example": "r-16a8526280f84512",
+      "front": "sound engineer",
+      "back": "técnico de som",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Profissional de áudio."
+    },
+    {
+      "version": 1,
+      "id": "r-72f6c615f3a241af",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-041ee80d0ef145b0",
+      "example": "r-6b0668637e8b4abf",
+      "front": "regularly",
+      "back": "regularmente",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Com regularidade."
+    },
+    {
+      "version": 1,
+      "id": "r-fbd9ca591f9c49fd",
+      "level": "B1",
+      "lesson": "b1-u01-context",
+      "word": "r-a711b5db076c456d",
+      "example": "r-08a8d9db528a49bc",
+      "front": "understand",
+      "back": "entender",
+      "category": "Escolha do tempo verbal conforme o contexto",
+      "why": "Compreender algo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7b3bb8ac8547485e",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escolha",
+      "prompt": "Now I ___ the problem.",
+      "difficulty": 2,
+      "options": [
+        "understand",
+        "am understanding",
+        "understands"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-279b946fd98840a9",
+        "value": "understand",
+        "variants": [],
+        "why": "Estado mental."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "context",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4955b88039f74184",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escolha",
+      "prompt": "Mia usually ___ the news.",
+      "difficulty": 2,
+      "options": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5edf31f23b6b4209",
+        "value": "reads",
+        "variants": [],
+        "why": "Rotina de Mia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "context",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f37eb7708bc94552",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escolha",
+      "prompt": "Listen! They ___ live.",
+      "difficulty": 2,
+      "options": [
+        "is broadcasting",
+        "are broadcasting",
+        "broadcasts"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4b9e68830a53487d",
+        "value": "are broadcasting",
+        "variants": [],
+        "why": "Atividade agora."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "context",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-981a027a85aa4509",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escolha",
+      "prompt": "Qual indica substituição temporária?",
+      "difficulty": 2,
+      "options": [
+        "I own the station.",
+        "I'm filling in for Jo this week.",
+        "I know Jo."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-47049563ba43427e",
+        "value": "I'm filling in for Jo this week.",
+        "variants": [],
+        "why": "Semana delimitada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "context",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f0c0c3f06f141e8",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escolha",
+      "prompt": "Every editor ___ a key.",
+      "difficulty": 2,
+      "options": [
+        "have",
+        "has",
+        "is having"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa19da0e7cd4468f",
+        "value": "has",
+        "variants": [],
+        "why": "Posse singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "context",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9621cfe236014a2e",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Lacuna",
+      "prompt": "I normally ___ (start) at eight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-52b84b96d175475a",
+        "value": "start",
+        "variants": [],
+        "why": "Rotina."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "context",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d913dfcf41a4136",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Lacuna",
+      "prompt": "Right now I'm ___ (test) the sound.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-251379a8e7034047",
+        "value": "testing",
+        "variants": [],
+        "why": "Atividade em curso."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "context",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dfaea3c684e4496a",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Lacuna",
+      "prompt": "Jo ___ (know) the listeners well.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fd78663137fa48af",
+        "value": "knows",
+        "variants": [],
+        "why": "Know indica estado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "context",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-299c6dbba1344304",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Lacuna",
+      "prompt": "They ___ (be) working late this week.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e0c1d3b61fa84319",
+        "value": "are",
+        "variants": [],
+        "why": "They pede are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "context",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-66c4e5845a884690",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escrita",
+      "prompt": "Corrija — Now she is understanding me.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-33118807c5d84e2b",
+        "value": "Now she understands me.",
+        "variants": [],
+        "why": "Estado com understands."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "context",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4892638c4d674598",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escrita",
+      "prompt": "Dê caráter temporário a I host the show usando this month.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fd60d0ac24d544de",
+        "value": "I'm hosting the show this month.",
+        "variants": [
+          "I am hosting the show this month."
+        ],
+        "why": "Use contínuo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "context",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d0a7cafd2d2149bb",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Escrita",
+      "prompt": "Passe She's reading the news para hábito com daily.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-edec0ab70f764e1a",
+        "value": "She reads the news daily.",
+        "variants": [],
+        "why": "Use reads."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "context",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbefae23eb8c41b0",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Tradução",
+      "prompt": "Traduza com own — Ele é dono da rádio.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e97627975ac744bb",
+        "value": "He owns the radio station.",
+        "variants": [
+          "He owns the station."
+        ],
+        "why": "Posse pede simples."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "context",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d96e3dfd7ab4078",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Tradução",
+      "prompt": "Traduza — I'm filling in for Ben today.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68769d84f9354134",
+        "value": "Estou substituindo Ben hoje.",
+        "variants": [
+          "Hoje estou substituindo o Ben."
+        ],
+        "why": "Fill in for indica substituição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "context",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73d32721c37942ef",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-context",
+      "kind": "Tradução",
+      "prompt": "Traduza como rotina — Eles trabalham à noite.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3346810fdf6945d9",
+        "value": "They work at night.",
+        "variants": [
+          "They work nights."
+        ],
+        "why": "Use simples."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "context",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a0387e102caf4f73",
+    "en": "I normally interview guests in the studio, but this week I'm calling them from home.",
+    "pt": "Normalmente entrevisto convidados no estúdio, mas nesta semana estou ligando de casa para eles."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e07e68a82cda425b",
+    "level": "B1",
+    "title": "A different voice",
+    "en": "Ana usually produces our Saturday show. This month she's hosting it because the regular presenter is traveling. She already knows most of the guests.",
+    "pt": "Ana normalmente produz nosso programa de sábado. Neste mês está apresentando porque o apresentador habitual está viajando. Ela já conhece a maioria dos convidados.",
+    "question": "O que Ana faz normalmente no programa?",
+    "answer": {
+      "version": 1,
+      "id": "r-eeaee26a96994948",
+      "value": "Produz.",
+      "variants": [
+        "Produz o programa.",
+        "Ela produz o programa."
+      ],
+      "why": "Usually identifica a função habitual."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Usually identifica a função habitual.",
+    "minutes": 1,
+    "vocabulary": [
+      "host",
+      "broadcast",
+      "listener",
+      "fill in for",
+      "night shift",
+      "producer",
+      "on air",
+      "sound engineer",
+      "regularly",
+      "understand"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-cbf951b98f4a4fae",
+    "level": "B1",
+    "en": "We normally start at seven. Today we're starting at eight because of a special report.",
+    "pt": "Normalmente começamos às sete. Hoje começaremos às oito por causa de uma reportagem especial.",
+    "question": "A que horas começa hoje?",
+    "answer": {
+      "version": 1,
+      "id": "r-41295fdbeebb4cb0",
+      "value": "Às oito.",
+      "variants": [
+        "Oito.",
+        "8"
+      ],
+      "why": "Today marca a exceção."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-eac70847038b4ba0",
+    "level": "B1",
+    "prompt": "Diferencie sua rotina da atividade desta semana.",
+    "en": "I normally edit reports, but this week I'm hosting a show.",
+    "pt": "Normalmente edito reportagens, mas nesta semana estou apresentando um programa.",
+    "criteria": [
+      "Use presente simples",
+      "Destaque a exceção com contínuo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "host",
+      "broadcast",
+      "listener",
+      "fill in for",
+      "night shift",
+      "producer",
+      "on air",
+      "sound engineer",
+      "regularly",
+      "understand"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1306c9a50aea4669",
+    "level": "B1",
+    "context": "No estúdio",
+    "objective": "Combinar rotina e exceção;Justificar a escolha pelo contexto",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-d27cf3e28ad14985",
+        "en": "Do you always work here?",
+        "pt": "Você sempre trabalha aqui?",
+        "speaker": "A",
+        "next": [
+          "r-3ea8a912413944c5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3ea8a912413944c5",
+        "en": "No, I'm helping out this week.",
+        "pt": "Não, estou ajudando nesta semana.",
+        "speaker": "B",
+        "next": [
+          "r-eddec0616abc4b67"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-eddec0616abc4b67",
+        "en": "Do you know the team?",
+        "pt": "Conhece a equipe?",
+        "speaker": "A",
+        "next": [
+          "r-3903e071cf84478b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3903e071cf84478b",
+        "en": "Yes, we often meet.",
+        "pt": "Sim, nos encontramos com frequência.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u01-context-exam",
+    "level": "B1",
+    "target": "b1-u01-context",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b0f0141422c64834",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — This studio ___ (belong) to Ana.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cb5dc5117b8f453e",
+          "value": "belongs",
+          "variants": [],
+          "why": "Posse no simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4906556881764554",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer ouvinte?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-51601cb4056d4b5a",
+          "value": "listener",
+          "variants": [],
+          "why": "Pessoa que escuta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-99900f4e710948e0",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I usually drive but today I'm walking. Como vou hoje?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-46e5f00fa71b4c28",
+          "value": "A pé.",
+          "variants": [
+            "Andando.",
+            "Caminhando."
+          ],
+          "why": "Today indica exceção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7c82e11da7fe466e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma atividade em curso e um estado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c75de6b2af5046e0",
+          "value": "I'm listening now and I understand you.",
+          "variants": [],
+          "why": "Escolha conforme o sentido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31b9938607d54c5e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We go on air at six.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8c5e110d2f514a23",
+          "value": "Entramos no ar às seis.",
+          "variants": [
+            "Nós entramos no ar às seis."
+          ],
+          "why": "Go on air inicia a transmissão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0d0930ed90074628",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem apresenta hoje?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bd212221887a40ef",
+          "value": "Eva.",
+          "variants": [],
+          "why": "Today traz exceção."
+        },
+        "source": "Tom normally hosts, but Eva is hosting today."
+      },
+      {
+        "version": 1,
+        "id": "r-820b1e53b3be4151",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Relate uma tendência em contraste com um hábito.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5f2fa8e6b0284055",
+          "value": "I usually listen to music, but I'm listening to more podcasts these days.",
+          "variants": [],
+          "why": "Diferencie rotina e tendência."
+        }
+      }
+    ]
+  }
+}

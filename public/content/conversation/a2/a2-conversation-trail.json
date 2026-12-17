@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-trail",
+  "title": "Na trilha do parque",
+  "level": "A2",
+  "context": "Você está escolhendo um caminho com um amigo.",
+  "objective": "Considere o tempo ou o esforço da caminhada.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-trail-start",
+      "speaker": "Gui",
+      "en": "The path over the hill is shorter. Shall we take it?",
+      "pt": "O caminho pelo morro é mais curto. Vamos por ele?",
+      "next": [
+        "a2-conversation-trail-a",
+        "a2-conversation-trail-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-trail-a",
+      "speaker": "Você",
+      "en": "Yes, we need to get back before dark.",
+      "pt": "Sim, precisamos voltar antes de escurecer.",
+      "next": [
+        "a2-conversation-trail-aend"
+      ],
+      "why": "Need to indica por que a rota curta é importante."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-trail-aend",
+      "speaker": "Gui",
+      "en": "All right. Let's follow the yellow signs.",
+      "pt": "Certo. Vamos seguir as placas amarelas.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-trail-b",
+      "speaker": "Você",
+      "en": "I'd rather walk along the lake. My legs are tired.",
+      "pt": "Prefiro caminhar pela margem do lago. Minhas pernas estão cansadas.",
+      "next": [
+        "a2-conversation-trail-bend"
+      ],
+      "why": "Depois de would rather use walk sem to."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-trail-bend",
+      "speaker": "Gui",
+      "en": "Sure. We can rest by the water too.",
+      "pt": "Claro. Também podemos descansar perto da água.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Gui",
+    "Você"
+  ],
+  "vocabulary": [
+    "path=caminho",
+    "hill=morro"
+  ],
+  "expressions": [
+    "Yes, we need to get back before dark.=Sim, precisamos voltar antes de escurecer.",
+    "I'd rather walk along the lake. My legs are tired.=Prefiro caminhar pela margem do lago. Minhas pernas estão cansadas."
+  ]
+}

@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u01-questions",
+  "level": "A2",
+  "unit": "a2-u01",
+  "title": "Simple Past interrogativo",
+  "pt": "Perguntas sobre o fim de semana",
+  "objectives": [
+    "Pedir detalhes de ações passadas",
+    "Construir respostas curtas"
+  ],
+  "requires": [
+    "a2-u01-negative"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d7cdd77fe6de44a1",
+      "title": "Para que serve",
+      "body": "Se alguém comenta uma viagem, pergunte Did you enjoy it? para saber se a pessoa gostou. Uma resposta curta pode ser Yes, I did ou No, I didn't. O sujeito muda de you na pergunta para I quando você responde sobre si."
+    },
+    {
+      "version": 1,
+      "id": "r-7813366142904d96",
+      "title": "Como usar",
+      "body": "Comece com did, acrescente o sujeito e use a forma básica. Para obter um detalhe, coloque a palavra interrogativa antes de did. Em Where did you stay?, where pede um lugar. Em How long did you stay?, how long pede uma duração."
+    },
+    {
+      "version": 1,
+      "id": "r-1cf760cb971a432e",
+      "title": "Compare e pratique",
+      "body": "Com be, inverta a ordem de sujeito e verbo. They were tired vira Were they tired? Quando who é o sujeito, a pergunta simples dispensa did. Compare Who called you? com Who did you call? Na primeira, procuramos quem fez a ligação. Na segunda, já sabemos que foi você."
+    }
+  ],
+  "table": [
+    [
+      "Did you swim?",
+      "Você nadou?"
+    ],
+    [
+      "Where did you swim?",
+      "Onde você nadou?"
+    ],
+    [
+      "Was it cold?",
+      "Estava frio?"
+    ],
+    [
+      "Who won?",
+      "Quem ganhou?"
+    ]
+  ],
+  "summary": "Did vem antes do sujeito em perguntas sobre ações passadas.",
+  "mistakes": [
+    "Use Did she see em vez de Did she saw.",
+    "Pergunte Was it fun sem did."
+  ],
+  "expressions": [
+    "how long",
+    "what time",
+    "who else"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-20de362b8dad4768",
+      "en": "Where did you stay?",
+      "pt": "Onde você se hospedou?"
+    },
+    {
+      "version": 1,
+      "id": "r-940e969db6e74626",
+      "en": "Did you rent a car?",
+      "pt": "Você alugou um carro?"
+    },
+    {
+      "version": 1,
+      "id": "r-945490621acf4ea2",
+      "en": "Who recommended this place?",
+      "pt": "Quem recomendou este lugar?"
+    },
+    {
+      "version": 1,
+      "id": "r-66f649b506854717",
+      "en": "Did you explore the coast?",
+      "pt": "Vocês exploraram o litoral?"
+    },
+    {
+      "version": 1,
+      "id": "r-c5d572da989e4456",
+      "en": "Was the guide friendly?",
+      "pt": "O guia era simpático?"
+    },
+    {
+      "version": 1,
+      "id": "r-33cd3069789b48a8",
+      "en": "Did they go on a hike?",
+      "pt": "Eles fizeram uma trilha?"
+    },
+    {
+      "version": 1,
+      "id": "r-9da162282f254a16",
+      "en": "How much was the fare?",
+      "pt": "Quanto custou a passagem?"
+    },
+    {
+      "version": 1,
+      "id": "r-7473ab30662d4908",
+      "en": "Where did you watch the sunset?",
+      "pt": "Onde vocês viram o pôr do sol?"
+    },
+    {
+      "version": 1,
+      "id": "r-7a295a24b0684bd2",
+      "en": "Did anyone live nearby?",
+      "pt": "Alguém morava por perto?"
+    },
+    {
+      "version": 1,
+      "id": "r-a6c8b3d526b64ad1",
+      "en": "How far did you walk?",
+      "pt": "Que distância você percorreu a pé?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-a0870a981ae34501",
+      "level": "A2",
+      "en": "stay",
+      "pt": "ficar hospedado",
+      "definition": "Passar a noite em uma acomodação.",
+      "pronunciation": "stêi",
+      "ipa": "/steɪ/",
+      "pos": "verbo",
+      "category": "Simple Past interrogativo",
+      "example": "r-20de362b8dad4768",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stay"
+      ],
+      "collocation": "stay at a hotel",
+      "usage": "Passar a noite em uma acomodação.",
+      "error": "Não use live para estadia breve.",
+      "tts": "stay"
+    },
+    {
+      "version": 1,
+      "id": "r-0fe955e8b5084bfa",
+      "level": "A2",
+      "en": "rent",
+      "pt": "alugar",
+      "definition": "Pagar pelo uso temporário de algo.",
+      "pronunciation": "rént",
+      "ipa": "/rɛnt/",
+      "pos": "verbo",
+      "category": "Simple Past interrogativo",
+      "example": "r-940e969db6e74626",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rent"
+      ],
+      "collocation": "rent a car",
+      "usage": "Pagar pelo uso temporário de algo.",
+      "error": "Não confunda com lend, emprestar.",
+      "tts": "rent"
+    },
+    {
+      "version": 1,
+      "id": "r-9963a894a218406d",
+      "level": "A2",
+      "en": "recommend",
+      "pt": "recomendar",
+      "definition": "Sugerir algo por sua qualidade.",
+      "pronunciation": "ré-ca-ménd",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "pos": "verbo",
+      "category": "Simple Past interrogativo",
+      "example": "r-945490621acf4ea2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recommend"
+      ],
+      "collocation": "recommend a place",
+      "usage": "Sugerir algo por sua qualidade.",
+      "error": "Escreva um c e dois m.",
+      "tts": "recommend"
+    },
+    {
+      "version": 1,
+      "id": "r-88cb6ad8f403451a",
+      "level": "A2",
+      "en": "explore",
+      "pt": "explorar",
+      "definition": "Percorrer um lugar para conhecê-lo.",
+      "pronunciation": "ik-splór",
+      "ipa": "/ɪkˈsplɔr/",
+      "pos": "verbo",
+      "category": "Simple Past interrogativo",
+      "example": "r-66f649b506854717",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "explore"
+      ],
+      "collocation": "explore the coast",
+      "usage": "Percorrer um lugar para conhecê-lo.",
+      "error": "Dispense about antes do lugar.",
+      "tts": "explore"
+    },
+    {
+      "version": 1,
+      "id": "r-bfda682adfd94fb1",
+      "level": "A2",
+      "en": "guide",
+      "pt": "guia",
+      "definition": "Pessoa que orienta visitantes.",
+      "pronunciation": "gáid",
+      "ipa": "/ɡaɪd/",
+      "pos": "substantivo",
+      "category": "Simple Past interrogativo",
+      "example": "r-c5d572da989e4456",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guide"
+      ],
+      "collocation": "tour guide",
+      "usage": "Pessoa que orienta visitantes.",
+      "error": "O u não tem som separado.",
+      "tts": "guide"
+    },
+    {
+      "version": 1,
+      "id": "r-7897030811654979",
+      "level": "A2",
+      "en": "hike",
+      "pt": "caminhada em trilha",
+      "definition": "Passeio a pé em ambiente natural.",
+      "pronunciation": "háik",
+      "ipa": "/haɪk/",
+      "pos": "substantivo",
+      "category": "Simple Past interrogativo",
+      "example": "r-33cd3069789b48a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hike"
+      ],
+      "collocation": "go on a hike",
+      "usage": "Passeio a pé em ambiente natural.",
+      "error": "Use on em go on a hike.",
+      "tts": "hike"
+    },
+    {
+      "version": 1,
+      "id": "r-8b2c43c7a969426f",
+      "level": "A2",
+      "en": "fare",
+      "pt": "tarifa",
+      "definition": "Preço de uma viagem de transporte público.",
+      "pronunciation": "fér",
+      "ipa": "/fɛr/",
+      "pos": "substantivo",
+      "category": "Simple Past interrogativo",
+      "example": "r-9da162282f254a16",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fare"
+      ],
+      "collocation": "bus fare",
+      "usage": "Preço de uma viagem de transporte público.",
+      "error": "Fair tem o mesmo som e outra grafia.",
+      "tts": "fare"
+    },
+    {
+      "version": 1,
+      "id": "r-412905d8c1cf4fe4",
+      "level": "A2",
+      "en": "sunset",
+      "pt": "pôr do sol",
+      "definition": "Momento em que o sol desaparece no horizonte.",
+      "pronunciation": "sân-set",
+      "ipa": "/ˈsʌnsɛt/",
+      "pos": "substantivo",
+      "category": "Simple Past interrogativo",
+      "example": "r-7473ab30662d4908",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sunset"
+      ],
+      "collocation": "watch the sunset",
+      "usage": "Momento em que o sol desaparece no horizonte.",
+      "error": "Sunrise é o nascer do sol.",
+      "tts": "sunset"
+    },
+    {
+      "version": 1,
+      "id": "r-14d6a5a9ad504af9",
+      "level": "A2",
+      "en": "nearby",
+      "pt": "por perto",
+      "definition": "Em uma área próxima.",
+      "pronunciation": "nir-bái",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pos": "advérbio",
+      "category": "Simple Past interrogativo",
+      "example": "r-7a295a24b0684bd2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nearby"
+      ],
+      "collocation": "live nearby",
+      "usage": "Em uma área próxima.",
+      "error": "Antes do nome de um local use near.",
+      "tts": "nearby"
+    },
+    {
+      "version": 1,
+      "id": "r-99102de26aff4f78",
+      "level": "A2",
+      "en": "how far",
+      "pt": "a que distância",
+      "definition": "Pergunta pela distância até um ponto.",
+      "pronunciation": "háu fár",
+      "ipa": "/haʊ fɑr/",
+      "pos": "expressão",
+      "category": "Simple Past interrogativo",
+      "example": "r-a6c8b3d526b64ad1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "how far"
+      ],
+      "collocation": "how far away",
+      "usage": "Pergunta pela distância até um ponto.",
+      "error": "How long pergunta pela duração.",
+      "tts": "how far"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-bc5c7fe2e2dd40b4",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-a0870a981ae34501",
+      "example": "r-20de362b8dad4768",
+      "front": "stay",
+      "back": "ficar hospedado",
+      "category": "Simple Past interrogativo",
+      "why": "Passar a noite em uma acomodação."
+    },
+    {
+      "version": 1,
+      "id": "r-0e9a18812c5e4081",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-0fe955e8b5084bfa",
+      "example": "r-940e969db6e74626",
+      "front": "rent",
+      "back": "alugar",
+      "category": "Simple Past interrogativo",
+      "why": "Pagar pelo uso temporário de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-c80380368ff542fd",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-9963a894a218406d",
+      "example": "r-945490621acf4ea2",
+      "front": "recommend",
+      "back": "recomendar",
+      "category": "Simple Past interrogativo",
+      "why": "Sugerir algo por sua qualidade."
+    },
+    {
+      "version": 1,
+      "id": "r-feaa40bc5275440b",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-88cb6ad8f403451a",
+      "example": "r-66f649b506854717",
+      "front": "explore",
+      "back": "explorar",
+      "category": "Simple Past interrogativo",
+      "why": "Percorrer um lugar para conhecê-lo."
+    },
+    {
+      "version": 1,
+      "id": "r-6f9952443bf64e24",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-bfda682adfd94fb1",
+      "example": "r-c5d572da989e4456",
+      "front": "guide",
+      "back": "guia",
+      "category": "Simple Past interrogativo",
+      "why": "Pessoa que orienta visitantes."
+    },
+    {
+      "version": 1,
+      "id": "r-49b20541543b488a",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-7897030811654979",
+      "example": "r-33cd3069789b48a8",
+      "front": "hike",
+      "back": "caminhada em trilha",
+      "category": "Simple Past interrogativo",
+      "why": "Passeio a pé em ambiente natural."
+    },
+    {
+      "version": 1,
+      "id": "r-1e5b40bb8b514903",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-8b2c43c7a969426f",
+      "example": "r-9da162282f254a16",
+      "front": "fare",
+      "back": "tarifa",
+      "category": "Simple Past interrogativo",
+      "why": "Preço de uma viagem de transporte público."
+    },
+    {
+      "version": 1,
+      "id": "r-d9b7bbe037204483",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-412905d8c1cf4fe4",
+      "example": "r-7473ab30662d4908",
+      "front": "sunset",
+      "back": "pôr do sol",
+      "category": "Simple Past interrogativo",
+      "why": "Momento em que o sol desaparece no horizonte."
+    },
+    {
+      "version": 1,
+      "id": "r-db3c1edc168d417c",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-14d6a5a9ad504af9",
+      "example": "r-7a295a24b0684bd2",
+      "front": "nearby",
+      "back": "por perto",
+      "category": "Simple Past interrogativo",
+      "why": "Em uma área próxima."
+    },
+    {
+      "version": 1,
+      "id": "r-733aa41b9ce74d4e",
+      "level": "A2",
+      "lesson": "a2-u01-questions",
+      "word": "r-99102de26aff4f78",
+      "example": "r-a6c8b3d526b64ad1",
+      "front": "how far",
+      "back": "a que distância",
+      "category": "Simple Past interrogativo",
+      "why": "Pergunta pela distância até um ponto."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-05a353d795a3466c",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escolha",
+      "prompt": "___ you rent a bike yesterday?",
+      "difficulty": 1,
+      "options": [
+        "Were",
+        "Did",
+        "Was"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8a15f2a315a14dfa",
+        "value": "Did",
+        "variants": [],
+        "why": "Rent é verbo de ação na base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2df23184f8f7452e",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escolha",
+      "prompt": "Where did she ___ last weekend?",
+      "difficulty": 1,
+      "options": [
+        "stayed",
+        "stays",
+        "stay"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-10f55f4086b74433",
+        "value": "stay",
+        "variants": [],
+        "why": "Depois de did use stay."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-62022482347a4138",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escolha",
+      "prompt": "___ the guides helpful yesterday?",
+      "difficulty": 1,
+      "options": [
+        "Did",
+        "Was",
+        "Were"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-03c8737ce4284fc3",
+        "value": "Were",
+        "variants": [],
+        "why": "Guides está no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-939e8337bb81422b",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escolha",
+      "prompt": "Who ___ the race yesterday? Pergunte pelo vencedor.",
+      "difficulty": 1,
+      "options": [
+        "win",
+        "won",
+        "winning"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3e3ad5019ec2480d",
+        "value": "won",
+        "variants": [],
+        "why": "Who ocupa a posição de sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d59e791c1f64b8a",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escolha",
+      "prompt": "A resposta foi Three hours. Pergunte pela duração.",
+      "difficulty": 1,
+      "options": [
+        "How far",
+        "How long",
+        "Who"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a249f6e33e504c27",
+        "value": "How long",
+        "variants": [],
+        "why": "Horas medem duração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f5925be33da34d13",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Lacuna",
+      "prompt": "What time ___ he leave yesterday?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0af777c12cdf45a1",
+        "value": "did",
+        "variants": [],
+        "why": "O passado vem antes de he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-948900095dca4f58",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Lacuna",
+      "prompt": "___ the trip fun last week?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0116a15d8a984d97",
+        "value": "Was",
+        "variants": [],
+        "why": "Trip é singular e fun descreve a viagem."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38324feac6cd48d1",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Lacuna",
+      "prompt": "Did you ___ (see) the sea?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4df31b4eb090408e",
+        "value": "see",
+        "variants": [],
+        "why": "A base de saw é see."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b260bcd120e64fe0",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Lacuna",
+      "prompt": "How ___ did you walk? Five miles.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-beaeb38bef024d19",
+        "value": "far",
+        "variants": [],
+        "why": "Miles mede distância."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2b4714579b94184",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escrita",
+      "prompt": "Pergunte em inglês se ela voltou, usando return.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0ca3414821d64df3",
+        "value": "Did she return?",
+        "variants": [],
+        "why": "Did inicia a pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e49e68cfbb844f5",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escrita",
+      "prompt": "Ordene — the beach / was / where.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-567d60c73d2d4b95",
+        "value": "Where was the beach?",
+        "variants": [],
+        "why": "Where precede was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82909864ac984c27",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Escrita",
+      "prompt": "Responda afirmativamente por você com três palavras — Did you swim?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7291ceb31b924c1a",
+        "value": "Yes, I did.",
+        "variants": [],
+        "why": "Repita o auxiliar na resposta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-194956d570ad44a7",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza — Quem ligou para você?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8cd62b65a86d4c64",
+        "value": "Who called you?",
+        "variants": [
+          "Who phoned you?"
+        ],
+        "why": "Who pratica a ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-739f11be78304dc8",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza — Where did they go?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fb4dd6c52d8640ad",
+        "value": "Aonde eles foram?",
+        "variants": [
+          "Onde eles foram?",
+          "Aonde elas foram?",
+          "Para onde eles foram?",
+          "Para onde elas foram?"
+        ],
+        "why": "Where indica o destino."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33ca4aee360b432b",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza com cost — Quanto custou?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5773d9f0e9e54444",
+        "value": "How much did it cost?",
+        "variants": [],
+        "why": "How much introduz a pergunta pelo preço."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8ed19a0a8203407e",
+    "en": "Did you take any photos on the hike? I would love to see the view.",
+    "pt": "Você tirou fotos na trilha? Eu adoraria ver a paisagem."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-394ee5f9ebdb47aa",
+    "level": "A2",
+    "title": "A quick interview",
+    "en": "Where did you spend Sunday? At the beach. Did you swim? No, I didn't. The water was cold, so I played volleyball instead.",
+    "pt": "Onde passou o domingo? Na praia. Você nadou? Não. A água estava fria, então joguei vôlei no lugar de nadar.",
+    "question": "Qual esporte a pessoa praticou?",
+    "answer": {
+      "version": 1,
+      "id": "r-8ce5edcb90c64da1",
+      "value": "Vôlei.",
+      "variants": [
+        "Voleibol."
+      ],
+      "why": "Instead apresenta a alternativa à natação."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Instead apresenta a alternativa à natação.",
+    "minutes": 1,
+    "vocabulary": [
+      "stay",
+      "rent",
+      "recommend",
+      "explore",
+      "guide",
+      "hike",
+      "fare",
+      "sunset",
+      "nearby",
+      "how far"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e8644be83c334f58",
+    "level": "A2",
+    "en": "Did you stay for a week? No, we only stayed for three nights.",
+    "pt": "Vocês ficaram uma semana? Não, ficamos só três noites.",
+    "question": "Quantas noites durou a estadia?",
+    "answer": {
+      "version": 1,
+      "id": "r-e55b1dfd4cf7443a",
+      "value": "Três.",
+      "variants": [
+        "3",
+        "Três noites."
+      ],
+      "why": "A resposta corrige a duração sugerida."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4bffed3deb8e4190",
+    "level": "A2",
+    "prompt": "Pergunte a um colega pelo destino e pela companhia.",
+    "en": "Where did you go? Who did you go with?",
+    "pt": "Aonde você foi? Com quem você foi?",
+    "criteria": [
+      "Comece com where e who",
+      "Use go após o sujeito"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "stay",
+      "rent",
+      "recommend",
+      "explore",
+      "guide",
+      "hike",
+      "fare",
+      "sunset",
+      "nearby",
+      "how far"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-46c01197d6884540",
+    "level": "A2",
+    "context": "Na volta de um passeio",
+    "objective": "Pedir detalhes de ações passadas;Construir respostas curtas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7a0894b1beff42d6",
+        "en": "Was the hike difficult?",
+        "pt": "A trilha foi difícil?",
+        "speaker": "A",
+        "next": [
+          "r-cfed5add80fa410b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-cfed5add80fa410b",
+        "en": "No, it was easy.",
+        "pt": "Não, foi fácil.",
+        "speaker": "B",
+        "next": [
+          "r-50e068bbe3834f35"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-50e068bbe3834f35",
+        "en": "How long did it take?",
+        "pt": "Quanto tempo levou?",
+        "speaker": "A",
+        "next": [
+          "r-d63a4b4326334974"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d63a4b4326334974",
+        "en": "Just an hour.",
+        "pt": "Só uma hora.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u01-questions-exam",
+    "level": "A2",
+    "target": "a2-u01-questions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5bfa44684a63431f",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Did Ana ___ (ride) a bike?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-512cac9fd25a438e",
+          "value": "ride",
+          "variants": [],
+          "why": "Use a forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dc7b2dfe3556434d",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como perguntar a distância em duas palavras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-544b86b323ca4df4",
+          "value": "how far",
+          "variants": [],
+          "why": "Far se refere à distância."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6953f2cc45374abf",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "When did Jo leave? At dawn. Quando Jo partiu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ba00739cde47427c",
+          "value": "Ao amanhecer.",
+          "variants": [
+            "De madrugada.",
+            "De manhã cedo."
+          ],
+          "why": "Dawn indica o começo do dia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8733cf462b6f434c",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Pergunte a hora de chegada com arrive.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8d106f24346c4934",
+          "value": "What time did you arrive?",
+          "variants": [],
+          "why": "Inclua did antes de you."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ffb15cfa40544043",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Você gostou da viagem? Use enjoy.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b488c751c03d47b2",
+          "value": "Did you enjoy the trip?",
+          "variants": [
+            "Did you enjoy the journey?"
+          ],
+          "why": "Use enjoy com objeto direto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5cb429667f7b470b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que a pessoa alugou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a190b563a2d1438e",
+          "value": "Um barco.",
+          "variants": [
+            "Barco."
+          ],
+          "why": "Boat nomeia o transporte."
+        },
+        "source": "Did you rent a car? No, I rented a boat."
+      },
+      {
+        "version": 1,
+        "id": "r-776e53e237ee42c0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se o museu estava aberto.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bb3dc70a81864ff5",
+          "value": "Was the museum open?",
+          "variants": [],
+          "why": "Inverta a ordem com was."
+        }
+      }
+    ]
+  }
+}

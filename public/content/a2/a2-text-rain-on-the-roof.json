@@ -1,0 +1,112 @@
+{
+  "id": "a2-text-rain-on-the-roof",
+  "version": 1,
+  "level": "A2",
+  "name": "Rain on the Roof",
+  "theme": "Natureza",
+  "size": "Curto",
+  "counts": [
+    47,
+    52
+  ],
+  "title": "Rain on the Roof",
+  "genre": "Notícia local",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 47,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-rain-on-the-roof-2e81038a",
+        "version": 1,
+        "en": "On Friday two classes put buckets outside to collect rainwater. Both buckets were the same size.",
+        "pt": "Na sexta-feira duas turmas colocaram baldes do lado de fora para coletar água da chuva. Os dois baldes eram do mesmo tamanho.",
+        "alternatives": [
+          "Na sexta-feira duas turmas colocaram baldes do lado de fora para coletar água da chuva. Ambos os baldes eram do mesmo tamanho."
+        ],
+        "english": [
+          "On Friday two classes put buckets outdoors to collect rainwater. Both buckets were the same size."
+        ],
+        "synonyms": [
+          [
+            "both",
+            "os dois"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 33,
+        "why": "Both inclui os dois elementos do par."
+      },
+      {
+        "id": "a2-text-rain-on-the-roof-5ceeab28",
+        "version": 1,
+        "en": "One was under the edge of the roof and the other was in the garden.",
+        "pt": "Um estava embaixo da beirada do telhado e o outro estava no jardim.",
+        "alternatives": [
+          "Um estava sob a beirada do telhado e o outro estava no jardim."
+        ],
+        "english": [
+          "One was beneath the edge of the roof and the other was in the garden."
+        ],
+        "synonyms": [
+          [
+            "roof",
+            "telhado"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "One e the other distinguem os dois recipientes."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-rain-on-the-roof-afc5f6a4",
+        "version": 1,
+        "en": "The students used a ruler to check the water level. The first bucket was almost full!",
+        "pt": "Os alunos usaram uma régua para verificar o nível da água. O primeiro balde estava quase cheio!",
+        "alternatives": [
+          "Os estudantes usaram uma régua para verificar o nível da água. O primeiro balde estava quase cheio!"
+        ],
+        "english": [
+          "The students used a ruler to measure the water level. The first bucket was almost full!"
+        ],
+        "synonyms": [
+          [
+            "ruler",
+            "régua"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "To check explica para que a régua foi usada."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "both · os dois",
+    "roof · telhado",
+    "ruler · régua"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-rain-on-the-roof-question",
+      "version": 1,
+      "prompt": "O que os alunos usaram para medir a água?",
+      "value": "Uma régua.",
+      "variants": [],
+      "why": "A régua permitiu comparar os níveis nos baldes."
+    }
+  ]
+}

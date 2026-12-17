@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u14-suggestions",
+  "level": "A2",
+  "unit": "a2-u14",
+  "title": "Sugestões",
+  "pt": "Roteiro de um dia",
+  "objectives": [
+    "Propor um passeio",
+    "Negociar alternativas"
+  ],
+  "requires": [
+    "a2-u14-would"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e416884d722c42df",
+      "title": "Para que serve",
+      "body": "Let's visit the market inclui quem fala no plano. A forma let's vem de let us e pede o verbo na forma básica. Para sugerir que o grupo evite algo, diga Let's not drive today."
+    },
+    {
+      "version": 1,
+      "id": "r-ba527c17b1364f4c",
+      "title": "Como usar",
+      "body": "Why don't we take a bus? convida o grupo a avaliar uma ideia. Apesar da forma negativa, a intenção é propor o ônibus. Outra opção é How about taking a bus? Após about use um nome ou um verbo com ing."
+    },
+    {
+      "version": 1,
+      "id": "r-47d4bc70ce0b4acc",
+      "title": "Compare e pratique",
+      "body": "Shall we start now? pede acordo para começar. Para aceitar, diga That sounds good. Para oferecer outra ideia, tente I'd rather walk. Pratique sugerindo duas maneiras de chegar ao mesmo lugar."
+    }
+  ],
+  "table": [
+    [
+      "proposta",
+      "Let's walk."
+    ],
+    [
+      "pergunta",
+      "Shall we walk?"
+    ],
+    [
+      "alternativa",
+      "How about walking?"
+    ],
+    [
+      "grupo",
+      "Why don't we walk?"
+    ]
+  ],
+  "summary": "A forma do verbo depende da expressão que apresenta a ideia.",
+  "mistakes": [
+    "Não use let's to walk.",
+    "Use walking após how about."
+  ],
+  "expressions": [
+    "that sounds good",
+    "why not",
+    "maybe later"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-207eddd937e54a6b",
+      "en": "Let's plan our itinerary.",
+      "pt": "Vamos planejar nosso roteiro."
+    },
+    {
+      "version": 1,
+      "id": "r-5937a3c850fd49df",
+      "en": "How about a day trip?",
+      "pt": "Que tal um passeio de um dia?"
+    },
+    {
+      "version": 1,
+      "id": "r-560481bc70454500",
+      "en": "Shall we join a guided tour?",
+      "pt": "Vamos fazer uma visita guiada?"
+    },
+    {
+      "version": 1,
+      "id": "r-2c29776d9f5842fa",
+      "en": "Let's walk along the waterfront.",
+      "pt": "Vamos caminhar pela orla."
+    },
+    {
+      "version": 1,
+      "id": "r-fc8a908be8454e81",
+      "en": "Let's explore the old town.",
+      "pt": "Vamos explorar o centro histórico."
+    },
+    {
+      "version": 1,
+      "id": "r-91e8fd54d4714777",
+      "en": "How about a street market?",
+      "pt": "Que tal uma feira de rua?"
+    },
+    {
+      "version": 1,
+      "id": "r-cb3f52a5a34b4afb",
+      "en": "Shall we buy souvenirs?",
+      "pt": "Vamos comprar lembranças?"
+    },
+    {
+      "version": 1,
+      "id": "r-1420bd5df46045af",
+      "en": "Let's watch the sunset.",
+      "pt": "Vamos ver o pôr do sol."
+    },
+    {
+      "version": 1,
+      "id": "r-af5cde25d5644260",
+      "en": "Let's take the scenic route.",
+      "pt": "Vamos pela rota panorâmica."
+    },
+    {
+      "version": 1,
+      "id": "r-be3383819cda4965",
+      "en": "Shall we stop by the café?",
+      "pt": "Vamos passar no café?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-bceae93268614824",
+      "level": "A2",
+      "en": "itinerary",
+      "pt": "roteiro",
+      "definition": "Lista organizada de passeios.",
+      "pronunciation": "ai-tí-na-ré-ri",
+      "ipa": "/aɪˈtɪnərɛri/",
+      "pos": "substantivo",
+      "category": "Sugestões",
+      "example": "r-207eddd937e54a6b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "itinerary"
+      ],
+      "collocation": "plan an itinerary",
+      "usage": "Lista organizada de passeios.",
+      "error": "Use an antes de itinerary.",
+      "tts": "itinerary"
+    },
+    {
+      "version": 1,
+      "id": "r-8b7090777b304dbb",
+      "level": "A2",
+      "en": "day trip",
+      "pt": "passeio de um dia",
+      "definition": "Viagem com retorno no mesmo dia.",
+      "pronunciation": "dêi tríp",
+      "ipa": "/deɪ trɪp/",
+      "pos": "expressão",
+      "category": "Sugestões",
+      "example": "r-5937a3c850fd49df",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "day trip"
+      ],
+      "collocation": "take a day trip",
+      "usage": "Viagem com retorno no mesmo dia.",
+      "error": "Trip é contável.",
+      "tts": "day trip"
+    },
+    {
+      "version": 1,
+      "id": "r-20cd17f16a6e414c",
+      "level": "A2",
+      "en": "guided tour",
+      "pt": "visita guiada",
+      "definition": "Passeio com explicação de um guia.",
+      "pronunciation": "gái-did tur",
+      "ipa": "/ˈɡaɪdɪd tʊr/",
+      "pos": "expressão",
+      "category": "Sugestões",
+      "example": "r-560481bc70454500",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guided tour"
+      ],
+      "collocation": "join a guided tour",
+      "usage": "Passeio com explicação de um guia.",
+      "error": "Guided tem duas sílabas.",
+      "tts": "guided tour"
+    },
+    {
+      "version": 1,
+      "id": "r-00bb6c988aa843a5",
+      "level": "A2",
+      "en": "waterfront",
+      "pt": "orla",
+      "definition": "Área urbana junto à água.",
+      "pronunciation": "uó-ter-frânt",
+      "ipa": "/ˈwɔtərfrʌnt/",
+      "pos": "substantivo",
+      "category": "Sugestões",
+      "example": "r-2c29776d9f5842fa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "waterfront"
+      ],
+      "collocation": "along the waterfront",
+      "usage": "Área urbana junto à água.",
+      "error": "Escreva junto.",
+      "tts": "waterfront"
+    },
+    {
+      "version": 1,
+      "id": "r-e250df2263c04a2a",
+      "level": "A2",
+      "en": "old town",
+      "pt": "centro histórico",
+      "definition": "Parte antiga da cidade.",
+      "pronunciation": "ôuld táun",
+      "ipa": "/oʊld taʊn/",
+      "pos": "expressão",
+      "category": "Sugestões",
+      "example": "r-fc8a908be8454e81",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "old town"
+      ],
+      "collocation": "explore the old town",
+      "usage": "Parte antiga da cidade.",
+      "error": "Use the para a área local.",
+      "tts": "old town"
+    },
+    {
+      "version": 1,
+      "id": "r-255f7021c7b34d0b",
+      "level": "A2",
+      "en": "street market",
+      "pt": "feira de rua",
+      "definition": "Conjunto de barracas ao ar livre.",
+      "pronunciation": "strít már-kit",
+      "ipa": "/striːt ˈmɑrkɪt/",
+      "pos": "expressão",
+      "category": "Sugestões",
+      "example": "r-91e8fd54d4714777",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "street market"
+      ],
+      "collocation": "visit a street market",
+      "usage": "Conjunto de barracas ao ar livre.",
+      "error": "Street vem antes de market.",
+      "tts": "street market"
+    },
+    {
+      "version": 1,
+      "id": "r-69b3809839ec43ea",
+      "level": "A2",
+      "en": "souvenir",
+      "pt": "lembrança de viagem",
+      "definition": "Objeto para recordar o passeio.",
+      "pronunciation": "su-va-nír",
+      "ipa": "/ˌsuːvəˈnɪr/",
+      "pos": "substantivo",
+      "category": "Sugestões",
+      "example": "r-cb3f52a5a34b4afb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "souvenir"
+      ],
+      "collocation": "buy souvenirs",
+      "usage": "Objeto para recordar o passeio.",
+      "error": "A força cai no fim.",
+      "tts": "souvenir"
+    },
+    {
+      "version": 1,
+      "id": "r-a9605461f9ba472a",
+      "level": "A2",
+      "en": "sunset",
+      "pt": "pôr do sol",
+      "definition": "Momento em que o sol se põe.",
+      "pronunciation": "sân-sét",
+      "ipa": "/ˈsʌnsɛt/",
+      "pos": "substantivo",
+      "category": "Sugestões",
+      "example": "r-1420bd5df46045af",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sunset"
+      ],
+      "collocation": "watch the sunset",
+      "usage": "Momento em que o sol se põe.",
+      "error": "Sunrise é o nascer do sol.",
+      "tts": "sunset"
+    },
+    {
+      "version": 1,
+      "id": "r-de510d7be1544332",
+      "level": "A2",
+      "en": "scenic",
+      "pt": "panorâmico",
+      "definition": "Com paisagens bonitas.",
+      "pronunciation": "sí-nik",
+      "ipa": "/ˈsiːnɪk/",
+      "pos": "adjetivo",
+      "category": "Sugestões",
+      "example": "r-af5cde25d5644260",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scenic"
+      ],
+      "collocation": "scenic route",
+      "usage": "Com paisagens bonitas.",
+      "error": "O c inicial não tem som separado.",
+      "tts": "scenic"
+    },
+    {
+      "version": 1,
+      "id": "r-0a0a9f8db9204bf9",
+      "level": "A2",
+      "en": "stop by",
+      "pt": "passar rapidamente",
+      "definition": "Fazer uma visita breve.",
+      "pronunciation": "stóp bái",
+      "ipa": "/stɑp baɪ/",
+      "pos": "expressão",
+      "category": "Sugestões",
+      "example": "r-be3383819cda4965",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stop by"
+      ],
+      "collocation": "stop by a café",
+      "usage": "Fazer uma visita breve.",
+      "error": "Preserve by.",
+      "tts": "stop by"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-e5bdca95a60d46a4",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-bceae93268614824",
+      "example": "r-207eddd937e54a6b",
+      "front": "itinerary",
+      "back": "roteiro",
+      "category": "Sugestões",
+      "why": "Lista organizada de passeios."
+    },
+    {
+      "version": 1,
+      "id": "r-9ee17d1441d64e7d",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-8b7090777b304dbb",
+      "example": "r-5937a3c850fd49df",
+      "front": "day trip",
+      "back": "passeio de um dia",
+      "category": "Sugestões",
+      "why": "Viagem com retorno no mesmo dia."
+    },
+    {
+      "version": 1,
+      "id": "r-d70aad9337304620",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-20cd17f16a6e414c",
+      "example": "r-560481bc70454500",
+      "front": "guided tour",
+      "back": "visita guiada",
+      "category": "Sugestões",
+      "why": "Passeio com explicação de um guia."
+    },
+    {
+      "version": 1,
+      "id": "r-0a780c1ff4784a05",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-00bb6c988aa843a5",
+      "example": "r-2c29776d9f5842fa",
+      "front": "waterfront",
+      "back": "orla",
+      "category": "Sugestões",
+      "why": "Área urbana junto à água."
+    },
+    {
+      "version": 1,
+      "id": "r-7fae7caae2834d61",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-e250df2263c04a2a",
+      "example": "r-fc8a908be8454e81",
+      "front": "old town",
+      "back": "centro histórico",
+      "category": "Sugestões",
+      "why": "Parte antiga da cidade."
+    },
+    {
+      "version": 1,
+      "id": "r-d2d9ad7a13ee4292",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-255f7021c7b34d0b",
+      "example": "r-91e8fd54d4714777",
+      "front": "street market",
+      "back": "feira de rua",
+      "category": "Sugestões",
+      "why": "Conjunto de barracas ao ar livre."
+    },
+    {
+      "version": 1,
+      "id": "r-36257f1666434a52",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-69b3809839ec43ea",
+      "example": "r-cb3f52a5a34b4afb",
+      "front": "souvenir",
+      "back": "lembrança de viagem",
+      "category": "Sugestões",
+      "why": "Objeto para recordar o passeio."
+    },
+    {
+      "version": 1,
+      "id": "r-f8f993f7fa6d4fa2",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-a9605461f9ba472a",
+      "example": "r-1420bd5df46045af",
+      "front": "sunset",
+      "back": "pôr do sol",
+      "category": "Sugestões",
+      "why": "Momento em que o sol se põe."
+    },
+    {
+      "version": 1,
+      "id": "r-ce93f99a6b024948",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-de510d7be1544332",
+      "example": "r-af5cde25d5644260",
+      "front": "scenic",
+      "back": "panorâmico",
+      "category": "Sugestões",
+      "why": "Com paisagens bonitas."
+    },
+    {
+      "version": 1,
+      "id": "r-633d82da019f40ae",
+      "level": "A2",
+      "lesson": "a2-u14-suggestions",
+      "word": "r-0a0a9f8db9204bf9",
+      "example": "r-be3383819cda4965",
+      "front": "stop by",
+      "back": "passar rapidamente",
+      "category": "Sugestões",
+      "why": "Fazer uma visita breve."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a3a9ba414b4f40d4",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escolha",
+      "prompt": "Let's ___ the old town.",
+      "difficulty": 1,
+      "options": [
+        "explore",
+        "exploring",
+        "to explore"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0768383befb14c86",
+        "value": "explore",
+        "variants": [],
+        "why": "Use a base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "suggestions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c31ca008df54e96",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escolha",
+      "prompt": "How about ___ a boat?",
+      "difficulty": 1,
+      "options": [
+        "take",
+        "taking",
+        "to take"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-177d7427fd6b45c5",
+        "value": "taking",
+        "variants": [],
+        "why": "About pede ing aqui."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "suggestions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5808d99d411b4c1d",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escolha",
+      "prompt": "Why ___ we visit the market? Sugira uma visita.",
+      "difficulty": 1,
+      "options": [
+        "isn't",
+        "doesn't",
+        "don't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-26984f3b84a34302",
+        "value": "don't",
+        "variants": [],
+        "why": "Why don't we propõe uma ideia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "suggestions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e74ee20f0fc431d",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escolha",
+      "prompt": "Qual proposta evita dirigir?",
+      "difficulty": 1,
+      "options": [
+        "Let's drive.",
+        "Let's not drive.",
+        "Shall we drive?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-adeb5a2b9b414264",
+        "value": "Let's not drive.",
+        "variants": [],
+        "why": "Not vem antes de drive."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "suggestions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d458715494764070",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escolha",
+      "prompt": "Qual frase aceita uma sugestão?",
+      "difficulty": 1,
+      "options": [
+        "That sounds good.",
+        "I'd rather not.",
+        "Maybe another day."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8efdb54280f9413b",
+        "value": "That sounds good.",
+        "variants": [],
+        "why": "Mostra aprovação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "suggestions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5ebf5a9ea1354ffc",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Lacuna",
+      "prompt": "Shall ___ (nós) start now?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6e75015ceabd4b2f",
+        "value": "we",
+        "variants": [],
+        "why": "We inclui o grupo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "suggestions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-867a5c7bd5f64a00",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Lacuna",
+      "prompt": "How about ___ (visit) the castle?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8164b06efd594e1e",
+        "value": "visiting",
+        "variants": [],
+        "why": "Visit recebe ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "suggestions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ee067de772264a16",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Lacuna",
+      "prompt": "Let's ___ (buy) souvenirs here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be97200051ec4bd5",
+        "value": "buy",
+        "variants": [],
+        "why": "Depois de let's use a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "suggestions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f356bf93f6444432",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Lacuna",
+      "prompt": "Why don't we ___ (stop) by the café?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d5e8c83896b4a0f",
+        "value": "stop",
+        "variants": [],
+        "why": "Don't já funciona como auxiliar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "suggestions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f7d3a9ea94645cb",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escrita",
+      "prompt": "Corrija Let's to walk along the river.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0df54b4560664794",
+        "value": "Let's walk along the river.",
+        "variants": [],
+        "why": "Retire to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "suggestions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3181037d7fa240d7",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escrita",
+      "prompt": "Reescreva Let's walk com How about.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0ad155bc42304303",
+        "value": "How about walking?",
+        "variants": [],
+        "why": "Walk vira walking."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "suggestions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13cfb3fa0684456e",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Escrita",
+      "prompt": "Negue Let's take a taxi usando not.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-223d346319934f2a",
+        "value": "Let's not take a taxi.",
+        "variants": [],
+        "why": "Not vem depois de let's."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "suggestions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d93c54936f7454a",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Tradução",
+      "prompt": "Traduza com shall — Vamos começar agora?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-480cb1ad89b145c5",
+        "value": "Shall we start now?",
+        "variants": [
+          "Shall we begin now?"
+        ],
+        "why": "Shall we busca acordo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "suggestions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-120217786a6b41a8",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Tradução",
+      "prompt": "Traduza — How about a guided tour?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8529e5384df04945",
+        "value": "Que tal uma visita guiada?",
+        "variants": [
+          "Que tal um passeio guiado?"
+        ],
+        "why": "About aceita um nome."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "suggestions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e93d99aebfe8401c",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-suggestions",
+      "kind": "Tradução",
+      "prompt": "Traduza com let's — Vamos ver o pôr do sol.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f49bd6145acb489f",
+        "value": "Let's watch the sunset.",
+        "variants": [
+          "Let's see the sunset."
+        ],
+        "why": "Use verbo básico."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "suggestions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a7dd5df2bff84559",
+    "en": "Why don't we explore the old town first? Then let's walk along the waterfront before sunset.",
+    "pt": "Que tal explorarmos o centro histórico primeiro? Depois vamos caminhar pela orla antes do pôr do sol."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d6defb3928404429",
+    "level": "A2",
+    "title": "An afternoon plan",
+    "en": "The castle closes at four. The market stays open until six. Kim suggests visiting the castle first and buying souvenirs later.",
+    "pt": "O castelo fecha às quatro. A feira fica aberta até as seis. Kim sugere visitar o castelo primeiro e comprar lembranças depois.",
+    "question": "Qual lugar Kim sugere visitar primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-cb011de0f24c4609",
+      "value": "O castelo.",
+      "variants": [
+        "Castelo."
+      ],
+      "why": "O castelo fecha antes."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O castelo fecha antes.",
+    "minutes": 1,
+    "vocabulary": [
+      "itinerary",
+      "day trip",
+      "guided tour",
+      "waterfront",
+      "old town",
+      "street market",
+      "souvenir",
+      "sunset",
+      "scenic",
+      "stop by"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-133c592c78054896",
+    "level": "A2",
+    "en": "How about taking a taxi? I'd rather walk. The museum is only five minutes away.",
+    "pt": "Que tal pegar um táxi? Prefiro caminhar. O museu fica a apenas cinco minutos.",
+    "question": "Como a segunda pessoa prefere ir?",
+    "answer": {
+      "version": 1,
+      "id": "r-25507f4034924b6a",
+      "value": "A pé.",
+      "variants": [
+        "Caminhando.",
+        "Caminhar."
+      ],
+      "why": "I'd rather expressa preferência."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a901c4000e4d4969",
+    "level": "A2",
+    "prompt": "Faça duas sugestões para um dia na cidade.",
+    "en": "Let's see the castle. How about visiting the market later?",
+    "pt": "Vamos ver o castelo. Que tal visitar a feira depois?",
+    "criteria": [
+      "Use let's",
+      "Depois use about e ing"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "itinerary",
+      "day trip",
+      "guided tour",
+      "waterfront",
+      "old town",
+      "street market",
+      "souvenir",
+      "sunset",
+      "scenic",
+      "stop by"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-90ebbeb274d34a10",
+    "level": "A2",
+    "context": "No centro",
+    "objective": "Propor um passeio;Negociar alternativas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-5c2392943fea443d",
+        "en": "Shall we take a tour?",
+        "pt": "Vamos fazer um passeio?",
+        "speaker": "A",
+        "next": [
+          "r-e4baec34fe684348"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e4baec34fe684348",
+        "en": "I'd rather visit the market.",
+        "pt": "Prefiro visitar a feira.",
+        "speaker": "B",
+        "next": [
+          "r-bb4e076f8c024a83"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bb4e076f8c024a83",
+        "en": "How about doing both?",
+        "pt": "Que tal fazer os dois?",
+        "speaker": "A",
+        "next": [
+          "r-dd15470260c24ee2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dd15470260c24ee2",
+        "en": "Great idea!",
+        "pt": "Ótima ideia!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u14-suggestions-exam",
+    "level": "A2",
+    "target": "a2-u14-suggestions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-69e0e68364d1403d",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — How about ___ (walk) to the beach?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-acc559fe3bd64058",
+          "value": "walking",
+          "variants": [],
+          "why": "About admite a forma ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-42aed1d2172e4d02",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz pôr do sol em uma palavra?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a71d0b0ff261463f",
+          "value": "sunset",
+          "variants": [],
+          "why": "É o fim do dia de luz."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-61c94b589a2349aa",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Let's visit the museum after lunch. Quando será a visita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-91266491c9d34c79",
+          "value": "Depois do almoço.",
+          "variants": [
+            "Após o almoço."
+          ],
+          "why": "After indica a ordem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-68cd714db7b74983",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Proponha um passeio usando Why don't we.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-11a49fa2e11c4b12",
+          "value": "Why don't we take a day trip?",
+          "variants": [],
+          "why": "Use a base após we."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6496fce522254791",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Let's not rush.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb3bf8bd296148f7",
+          "value": "Vamos sem pressa.",
+          "variants": [
+            "Não vamos nos apressar.",
+            "Vamos com calma."
+          ],
+          "why": "Not sugere evitar a pressa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-05f65442b4cf4229",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual local foi proposto para uma parada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8602f3041fc442dc",
+          "value": "Café.",
+          "variants": [
+            "O café.",
+            "No café."
+          ],
+          "why": "Stop by indica a parada breve."
+        },
+        "source": "Shall we stop by the café before the tour?"
+      },
+      {
+        "version": 1,
+        "id": "r-3edbb9c45b0b4646",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Recuse uma ideia e ofereça outra.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-752e7bead3b44a3e",
+          "value": "I'd rather not. How about a boat trip?",
+          "variants": [],
+          "why": "Mostre preferência e sugira alternativa."
+        }
+      }
+    ]
+  }
+}

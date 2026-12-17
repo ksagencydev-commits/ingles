@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-drums",
+  "title": "Ensaio no apartamento",
+  "level": "A2",
+  "context": "O vizinho trabalha em casa e ouve sua bateria.",
+  "objective": "Combine outro horário ou lugar.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-drums-start",
+      "speaker": "Vizinho",
+      "en": "Could you stop playing the drums for an hour? I'm in a meeting.",
+      "pt": "Você pode parar de tocar bateria por uma hora? Estou em uma reunião.",
+      "next": [
+        "a2-conversation-drums-a",
+        "a2-conversation-drums-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-drums-a",
+      "speaker": "Você",
+      "en": "Of course. Is it OK to start again at four?",
+      "pt": "Claro. Tudo bem se eu recomeçar às quatro?",
+      "next": [
+        "a2-conversation-drums-aend"
+      ],
+      "why": "At acompanha a hora proposta para recomeçar."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-drums-aend",
+      "speaker": "Vizinho",
+      "en": "Yes, the meeting ends at half past three.",
+      "pt": "Sim, a reunião termina às três e meia.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-drums-b",
+      "speaker": "Você",
+      "en": "Sorry about the noise. I'll practice at the studio today.",
+      "pt": "Desculpe pelo barulho. Hoje vou praticar no estúdio.",
+      "next": [
+        "a2-conversation-drums-bend"
+      ],
+      "why": "I'll sinaliza uma decisão tomada durante a conversa."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-drums-bend",
+      "speaker": "Vizinho",
+      "en": "Thanks for understanding. Good luck with the show!",
+      "pt": "Obrigado pela compreensão. Boa sorte no show!",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Vizinho",
+    "Você"
+  ],
+  "vocabulary": [
+    "drums=bateria",
+    "practice=praticar"
+  ],
+  "expressions": [
+    "Of course. Is it OK to start again at four?=Claro. Tudo bem se eu recomeçar às quatro?",
+    "Sorry about the noise. I'll practice at the studio today.=Desculpe pelo barulho. Hoje vou praticar no estúdio."
+  ]
+}

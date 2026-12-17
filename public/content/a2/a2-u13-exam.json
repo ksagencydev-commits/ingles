@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "a2-u13-exam",
+  "level": "A2",
+  "target": "a2-u13",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-def9f83d69a2419f",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija — If she will win, we'll clap.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-be1158f0753340b1",
+        "value": "If she wins, we'll clap.",
+        "variants": [],
+        "why": "Use presente após if."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-dbbc54c3aedb408b",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como dizer ponto extra?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3d1d94043f7b42c6",
+        "value": "bonus point",
+        "variants": [],
+        "why": "Ponto adicional no jogo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-74cfb717cee44999",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Unless the bridge opens, we'll take a bus. Como iremos se a ponte continuar fechada?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f514fe6a0eb14122",
+        "value": "De ônibus.",
+        "variants": [
+          "Ônibus."
+        ],
+        "why": "Unless indica a exceção."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-662ac6ba58174bd3",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Escreva uma regra de jogo e uma previsão para amanhã.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-17f44a12dc864213",
+        "value": "If you score, you play again. If I win tomorrow, I'll celebrate.",
+        "variants": [],
+        "why": "Diferencie o hábito da previsão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8d4672c4e59a4d3d",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com when — Quando eu chegar, ligarei para você.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f5aae9abfd904bfe",
+        "value": "When I arrive, I'll call you.",
+        "variants": [
+          "When I arrive, I will call you."
+        ],
+        "why": "Use presente com when."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c4fc271cc2e8475c",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "O que deve abrir se ouvir música?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-be3e7403126d46ab",
+        "value": "A cortina.",
+        "variants": [
+          "Cortina."
+        ],
+        "why": "Curtain é o objeto."
+      },
+      "source": "If you hear music, open the curtain."
+    },
+    {
+      "version": 1,
+      "id": "r-4436c160e3b94f8a",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Proponha uma atividade se fizer sol e uma alternativa se chover.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d8555e047b8444e1",
+        "value": "If it's sunny, we'll walk. If it rains, we'll read.",
+        "variants": [],
+        "why": "Use duas condições e dois resultados."
+      }
+    }
+  ]
+}

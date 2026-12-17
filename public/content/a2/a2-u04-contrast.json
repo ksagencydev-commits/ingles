@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "a2-u04-contrast",
+  "level": "A2",
+  "unit": "a2-u04",
+  "title": "Present Perfect versus Simple Past",
+  "pt": "Uma entrevista esportiva",
+  "objectives": [
+    "Distinguir períodos abertos e encerrados",
+    "Pedir detalhes no passado"
+  ],
+  "requires": [
+    "a2-u04-updates"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-6d2fa7c8abd54f40",
+      "title": "Para que serve",
+      "body": "Um jornalista pergunta Have you ever won a race? Ele investiga sua experiência até hoje. Ao ouvir Yes, I have, pede uma data com When did you win? Agora o foco está em uma ocasião específica. É natural mudar o tempo verbal no meio da entrevista."
+    },
+    {
+      "version": 1,
+      "id": "r-7604f45eda464446",
+      "title": "Como usar",
+      "body": "Para contar resultados acumulados até agora, diga I've won three races so far. Para situar uma vitória em um período encerrado, use I won a race last May. Evite juntar o Present Perfect a yesterday, last May ou in 2020 quando essas expressões localizam o evento."
+    },
+    {
+      "version": 1,
+      "id": "r-5ca8f02f7de24c6e",
+      "title": "Compare e pratique",
+      "body": "Compare I've trained twice this week, com a semana ainda em andamento, e I trained twice last week, com a semana encerrada. Observe o contexto antes de escolher. Faça uma pergunta sobre uma competição e outra sobre o lugar ou a data em que ocorreu."
+    }
+  ],
+  "table": [
+    [
+      "Have you ever won?",
+      "Você já ganhou alguma vez?"
+    ],
+    [
+      "When did you win?",
+      "Quando você ganhou?"
+    ],
+    [
+      "I won last year.",
+      "Ganhei no ano passado."
+    ]
+  ],
+  "summary": "Escolha o tempo conforme o período e o foco da conversa.",
+  "mistakes": [
+    "Evite I've won yesterday.",
+    "Depois de did use win."
+  ],
+  "expressions": [
+    "so far this year",
+    "last season",
+    "in 2020"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-dd2c359deee34ab1",
+      "en": "I crossed the finish line at noon.",
+      "pt": "Cruzei a linha de chegada ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-adf99657f4b3422e",
+      "en": "She's won a medal.",
+      "pt": "Ela ganhou uma medalha."
+    },
+    {
+      "version": 1,
+      "id": "r-5f56d411a7c84a33",
+      "en": "We won the relay last year.",
+      "pt": "Ganhamos o revezamento no ano passado."
+    },
+    {
+      "version": 1,
+      "id": "r-21586852af24403c",
+      "en": "I've run four laps so far.",
+      "pt": "Corri quatro voltas até agora."
+    },
+    {
+      "version": 1,
+      "id": "r-70068a24a9754acd",
+      "en": "We trained on this track yesterday.",
+      "pt": "Treinamos nesta pista ontem."
+    },
+    {
+      "version": 1,
+      "id": "r-757d0c85014a42f1",
+      "en": "I met my teammate in June.",
+      "pt": "Conheci meu colega de equipe em junho."
+    },
+    {
+      "version": 1,
+      "id": "r-9736a5ea3afd4148",
+      "en": "He's lifted three trophies.",
+      "pt": "Ele ergueu três troféus."
+    },
+    {
+      "version": 1,
+      "id": "r-bb224a99343b4a2d",
+      "en": "I set a personal best last week.",
+      "pt": "Fiz minha melhor marca na semana passada."
+    },
+    {
+      "version": 1,
+      "id": "r-f5b7c4d9bb9f4d5e",
+      "en": "Have you ever competed abroad?",
+      "pt": "Já competiu no exterior?"
+    },
+    {
+      "version": 1,
+      "id": "r-f47d9c00e9a34019",
+      "en": "We've qualified for the final.",
+      "pt": "Nós nos classificamos para a final."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-531735a893f24803",
+      "level": "A2",
+      "en": "finish line",
+      "pt": "linha de chegada",
+      "definition": "Marca o fim da prova.",
+      "pronunciation": "fí-nish láin",
+      "ipa": "/ˈfɪnɪʃ laɪn/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-dd2c359deee34ab1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "finish line"
+      ],
+      "collocation": "cross the finish line",
+      "usage": "Marca o fim da prova.",
+      "error": "Finish vem primeiro.",
+      "tts": "finish line"
+    },
+    {
+      "version": 1,
+      "id": "r-7bde73804e884b25",
+      "level": "A2",
+      "en": "medal",
+      "pt": "medalha",
+      "definition": "Prêmio esportivo.",
+      "pronunciation": "mé-dol",
+      "ipa": "/ˈmɛdəl/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-adf99657f4b3422e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "medal"
+      ],
+      "collocation": "win a medal",
+      "usage": "Prêmio esportivo.",
+      "error": "Não confunda com metal.",
+      "tts": "medal"
+    },
+    {
+      "version": 1,
+      "id": "r-d5c5270f26a64117",
+      "level": "A2",
+      "en": "relay",
+      "pt": "revezamento",
+      "definition": "Prova por etapas em equipe.",
+      "pronunciation": "rí-lei",
+      "ipa": "/ˈriːleɪ/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-5f56d411a7c84a33",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "relay"
+      ],
+      "collocation": "relay race",
+      "usage": "Prova por etapas em equipe.",
+      "error": "O destaque inicial vale para o nome da prova.",
+      "tts": "relay"
+    },
+    {
+      "version": 1,
+      "id": "r-425fa010ea1046c4",
+      "level": "A2",
+      "en": "lap",
+      "pt": "volta",
+      "definition": "Percurso completo da pista.",
+      "pronunciation": "lép",
+      "ipa": "/læp/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-21586852af24403c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lap"
+      ],
+      "collocation": "run a lap",
+      "usage": "Percurso completo da pista.",
+      "error": "Dobre o p em lapped.",
+      "tts": "lap"
+    },
+    {
+      "version": 1,
+      "id": "r-fc9dbced790c41e6",
+      "level": "A2",
+      "en": "track",
+      "pt": "pista",
+      "definition": "Área para corridas.",
+      "pronunciation": "trék",
+      "ipa": "/træk/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-70068a24a9754acd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "track"
+      ],
+      "collocation": "running track",
+      "usage": "Área para corridas.",
+      "error": "Use on the track.",
+      "tts": "track"
+    },
+    {
+      "version": 1,
+      "id": "r-b4a90790b96b4e61",
+      "level": "A2",
+      "en": "teammate",
+      "pt": "colega de equipe",
+      "definition": "Pessoa do mesmo time.",
+      "pronunciation": "tím-mêit",
+      "ipa": "/ˈtiːmmeɪt/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-757d0c85014a42f1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "teammate"
+      ],
+      "collocation": "a new teammate",
+      "usage": "Pessoa do mesmo time.",
+      "error": "Escreva junto.",
+      "tts": "teammate"
+    },
+    {
+      "version": 1,
+      "id": "r-883c271079994d75",
+      "level": "A2",
+      "en": "trophy",
+      "pt": "troféu",
+      "definition": "Prêmio de competição.",
+      "pronunciation": "trôu-fi",
+      "ipa": "/ˈtroʊfi/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-9736a5ea3afd4148",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trophy"
+      ],
+      "collocation": "lift a trophy",
+      "usage": "Prêmio de competição.",
+      "error": "Plural trophies.",
+      "tts": "trophy"
+    },
+    {
+      "version": 1,
+      "id": "r-6d791bee6caa47ed",
+      "level": "A2",
+      "en": "personal best",
+      "pt": "melhor marca pessoal",
+      "definition": "Melhor resultado individual.",
+      "pronunciation": "pêr-so-nol bést",
+      "ipa": "/ˈpɜrsənəl bɛst/",
+      "pos": "substantivo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-bb224a99343b4a2d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "personal best"
+      ],
+      "collocation": "set a personal best",
+      "usage": "Melhor resultado individual.",
+      "error": "Não indica recorde mundial.",
+      "tts": "personal best"
+    },
+    {
+      "version": 1,
+      "id": "r-4275240ba3c24a8e",
+      "level": "A2",
+      "en": "compete",
+      "pt": "competir",
+      "definition": "Participar de competição.",
+      "pronunciation": "cam-pít",
+      "ipa": "/kəmˈpiːt/",
+      "pos": "verbo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-f5b7c4d9bb9f4d5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compete"
+      ],
+      "collocation": "compete in a race",
+      "usage": "Participar de competição.",
+      "error": "Use in antes da prova.",
+      "tts": "compete"
+    },
+    {
+      "version": 1,
+      "id": "r-3df7e11cef1a410d",
+      "level": "A2",
+      "en": "qualify",
+      "pt": "classificar-se",
+      "definition": "Conseguir vaga.",
+      "pronunciation": "cuó-la-fai",
+      "ipa": "/ˈkwɑləfaɪ/",
+      "pos": "verbo",
+      "category": "Present Perfect versus Simple Past",
+      "example": "r-f47d9c00e9a34019",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "qualify"
+      ],
+      "collocation": "qualify for the final",
+      "usage": "Conseguir vaga.",
+      "error": "Use for antes da final.",
+      "tts": "qualify"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-45fa53b0788f456a",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-531735a893f24803",
+      "example": "r-dd2c359deee34ab1",
+      "front": "finish line",
+      "back": "linha de chegada",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Marca o fim da prova."
+    },
+    {
+      "version": 1,
+      "id": "r-ee060e2d3ad74e1d",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-7bde73804e884b25",
+      "example": "r-adf99657f4b3422e",
+      "front": "medal",
+      "back": "medalha",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Prêmio esportivo."
+    },
+    {
+      "version": 1,
+      "id": "r-351274a877a54093",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-d5c5270f26a64117",
+      "example": "r-5f56d411a7c84a33",
+      "front": "relay",
+      "back": "revezamento",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Prova por etapas em equipe."
+    },
+    {
+      "version": 1,
+      "id": "r-719475fd467747f5",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-425fa010ea1046c4",
+      "example": "r-21586852af24403c",
+      "front": "lap",
+      "back": "volta",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Percurso completo da pista."
+    },
+    {
+      "version": 1,
+      "id": "r-103f77aea0954d33",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-fc9dbced790c41e6",
+      "example": "r-70068a24a9754acd",
+      "front": "track",
+      "back": "pista",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Área para corridas."
+    },
+    {
+      "version": 1,
+      "id": "r-8e522d4448174586",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-b4a90790b96b4e61",
+      "example": "r-757d0c85014a42f1",
+      "front": "teammate",
+      "back": "colega de equipe",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Pessoa do mesmo time."
+    },
+    {
+      "version": 1,
+      "id": "r-44541bfa808943fd",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-883c271079994d75",
+      "example": "r-9736a5ea3afd4148",
+      "front": "trophy",
+      "back": "troféu",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Prêmio de competição."
+    },
+    {
+      "version": 1,
+      "id": "r-e14d6b18aff449c6",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-6d791bee6caa47ed",
+      "example": "r-bb224a99343b4a2d",
+      "front": "personal best",
+      "back": "melhor marca pessoal",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Melhor resultado individual."
+    },
+    {
+      "version": 1,
+      "id": "r-e1c57692bf4e42e5",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-4275240ba3c24a8e",
+      "example": "r-f5b7c4d9bb9f4d5e",
+      "front": "compete",
+      "back": "competir",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Participar de competição."
+    },
+    {
+      "version": 1,
+      "id": "r-684814c39b0e4e20",
+      "level": "A2",
+      "lesson": "a2-u04-contrast",
+      "word": "r-3df7e11cef1a410d",
+      "example": "r-f47d9c00e9a34019",
+      "front": "qualify",
+      "back": "classificar-se",
+      "category": "Present Perfect versus Simple Past",
+      "why": "Conseguir vaga."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c36dc0a3a59643c8",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escolha",
+      "prompt": "I ___ the race yesterday.",
+      "difficulty": 1,
+      "options": [
+        "won",
+        "have won",
+        "win"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-11c520bc5d99402c",
+        "value": "won",
+        "variants": [],
+        "why": "Yesterday encerrou."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f2db46b6de604bfb",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escolha",
+      "prompt": "Have you ever ___ abroad?",
+      "difficulty": 1,
+      "options": [
+        "compete",
+        "competed",
+        "competing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6dd0dec4123444aa",
+        "value": "competed",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-091a6762820549c0",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escolha",
+      "prompt": "When did she ___ the medal?",
+      "difficulty": 1,
+      "options": [
+        "won",
+        "wins",
+        "win"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4b22e479e9c2416d",
+        "value": "win",
+        "variants": [],
+        "why": "Did exige a base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ba7b0494d2224e8e",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escolha",
+      "prompt": "Qual expressão marca um período encerrado?",
+      "difficulty": 1,
+      "options": [
+        "so far",
+        "last season",
+        "up to now"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7d8d1836cd3741c5",
+        "value": "last season",
+        "variants": [],
+        "why": "A temporada anterior terminou."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e24806e970574063",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escolha",
+      "prompt": "He ___ three races so far this year.",
+      "difficulty": 1,
+      "options": [
+        "has won",
+        "win",
+        "have won"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a2200d858a4e4614",
+        "value": "has won",
+        "variants": [],
+        "why": "O total cobre até agora."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25c80bb2ed644dd6",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Lacuna",
+      "prompt": "We ___ (run) yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e54c97c5dbdc441c",
+        "value": "ran",
+        "variants": [],
+        "why": "Use o passado simples."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c55d923859b4005",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Lacuna",
+      "prompt": "I've ___ (run) five laps so far.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-19616d94f3574d11",
+        "value": "run",
+        "variants": [],
+        "why": "O particípio coincide com a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-23bb1a201c1c4a76",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Lacuna",
+      "prompt": "She ___ (meet) her coach in 2019.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a8f164dccee481a",
+        "value": "met",
+        "variants": [],
+        "why": "Ano encerrado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf09929de0a44688",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Lacuna",
+      "prompt": "Has Leo ever ___ (win) a trophy?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7eacc83e9c24b34",
+        "value": "won",
+        "variants": [],
+        "why": "Use o particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf848110cb734485",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escrita",
+      "prompt": "Corrija mantendo yesterday — I've trained yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-58dd11bcd4a04c3d",
+        "value": "I trained yesterday.",
+        "variants": [],
+        "why": "Retire have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0c2e124ea6fc4af1",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escrita",
+      "prompt": "Pergunte quando usando did — You competed.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1514e0f364e14767",
+        "value": "When did you compete?",
+        "variants": [],
+        "why": "Use a base compete."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a89b379de1824cca",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Escrita",
+      "prompt": "Troque last year por so far e ajuste — He won twice last year.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-004b54b4c3b246f9",
+        "value": "He has won twice so far.",
+        "variants": [
+          "He's won twice so far."
+        ],
+        "why": "O total vai até agora."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a9bf08cbfe9d4d4a",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza — We won last week.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-02e380ab2ffc4c95",
+        "value": "Ganhamos na semana passada.",
+        "variants": [
+          "Vencemos na semana passada."
+        ],
+        "why": "A semana terminou."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26ee29c67b434cdd",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza com ever — Você já competiu em Londres?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f6ed3b16dae4a44",
+        "value": "Have you ever competed in London?",
+        "variants": [],
+        "why": "O período fica aberto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c48b3d7eb5d46bb",
+      "level": "A2",
+      "unit": "a2-u04",
+      "lesson": "a2-u04-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza com did — Quando eles correram?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-08f4c8cbdb2d44c7",
+        "value": "When did they run?",
+        "variants": [],
+        "why": "Run segue o sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a5677b33ea494d88",
+    "en": "I've won two medals so far. I won the first one in May.",
+    "pt": "Ganhei duas medalhas até agora. Ganhei a primeira em maio."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-3b7be9ab017d4cd5",
+    "level": "A2",
+    "title": "First victory",
+    "en": "Zoe has competed in six races. She won her first race last Sunday. Her teammates waited at the finish line with flowers.",
+    "pt": "Zoe participou de seis corridas. Conseguiu sua primeira vitória no domingo passado. Seus colegas esperaram na linha de chegada com flores.",
+    "question": "Quando Zoe venceu pela primeira vez?",
+    "answer": {
+      "version": 1,
+      "id": "r-b596c43041f040c2",
+      "value": "No domingo passado.",
+      "variants": [
+        "Domingo passado."
+      ],
+      "why": "Last Sunday localiza a vitória."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Last Sunday localiza a vitória.",
+    "minutes": 1,
+    "vocabulary": [
+      "finish line",
+      "medal",
+      "relay",
+      "lap",
+      "track",
+      "teammate",
+      "trophy",
+      "personal best",
+      "compete",
+      "qualify"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-48b115e7c3cd4d1d",
+    "level": "A2",
+    "en": "I've run ten laps this week. I ran four of them yesterday.",
+    "pt": "Corri dez voltas nesta semana. Corri quatro delas ontem.",
+    "question": "Quantas voltas foram ontem?",
+    "answer": {
+      "version": 1,
+      "id": "r-a379955e21024d66",
+      "value": "Quatro.",
+      "variants": [
+        "4"
+      ],
+      "why": "Yesterday limita a segunda parte."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4539a87c24544974",
+    "level": "A2",
+    "prompt": "Relate uma experiência e dê uma data.",
+    "en": "I've competed abroad. I ran in Paris in 2022.",
+    "pt": "Já competi no exterior. Corri em Paris em 2022.",
+    "criteria": [
+      "Use have",
+      "Mude para o passado com a data"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "finish line",
+      "medal",
+      "relay",
+      "lap",
+      "track",
+      "teammate",
+      "trophy",
+      "personal best",
+      "compete",
+      "qualify"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-2ad0c79f1aa84d24",
+    "level": "A2",
+    "context": "Entrevista",
+    "objective": "Distinguir períodos abertos e encerrados;Pedir detalhes no passado",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c3d857f09e0b4e03",
+        "en": "Have you ever won a relay?",
+        "pt": "Já ganhou um revezamento?",
+        "speaker": "A",
+        "next": [
+          "r-bc7c088a98cf420a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bc7c088a98cf420a",
+        "en": "Yes, twice.",
+        "pt": "Sim, duas vezes.",
+        "speaker": "B",
+        "next": [
+          "r-a9fffd7e2ae14e12"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a9fffd7e2ae14e12",
+        "en": "Where did you win the first one?",
+        "pt": "Onde ganhou o primeiro?",
+        "speaker": "A",
+        "next": [
+          "r-99595e71fea848d3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-99595e71fea848d3",
+        "en": "We won in Lima.",
+        "pt": "Ganhamos em Lima.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u04-contrast-exam",
+    "level": "A2",
+    "target": "a2-u04-contrast",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-7f5552c70d924f9e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — She ___ (win) last night.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a5d39aa0d95f4f4f",
+          "value": "won",
+          "variants": [],
+          "why": "Período encerrado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8a6d1ca4a9a949d8",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer linha de chegada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7715ce62a96b43af",
+          "value": "finish line",
+          "variants": [],
+          "why": "Fim da prova."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5218c2c608d14ff2",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Tom has won twice. He won in May and July. Em que mês veio a segunda vitória?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-309395d6794c4e9c",
+          "value": "Julho.",
+          "variants": [
+            "Em julho."
+          ],
+          "why": "July vem depois de May."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a4df57ca921048de",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma frase com last season.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f1b01c7995be4880",
+          "value": "We competed last season.",
+          "variants": [],
+          "why": "Use o passado simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1ab63be4898845e5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Have you ever won a medal?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6ec5a013b9bf4993",
+          "value": "Você já ganhou uma medalha?",
+          "variants": [
+            "Já ganhou uma medalha?"
+          ],
+          "why": "Ever abrange a experiência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fd210bd45c9a4942",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde ocorreu a corrida de ontem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-674d3b9968154eba",
+          "value": "Em Roma.",
+          "variants": [
+            "Roma."
+          ],
+          "why": "Rome é o lugar."
+        },
+        "source": "I ran in Rome yesterday."
+      },
+      {
+        "version": 1,
+        "id": "r-d1ff6790ff774c35",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte pela experiência e depois pela data.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6f4012cdf5714a01",
+          "value": "Have you ever competed? When did you compete?",
+          "variants": [],
+          "why": "Alterne have e did."
+        }
+      }
+    ]
+  }
+}

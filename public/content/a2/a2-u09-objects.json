@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "id": "a2-u09-objects",
+  "level": "A2",
+  "unit": "a2-u09",
+  "title": "Object Pronouns",
+  "pt": "Rede de apoio",
+  "objectives": [
+    "Substituir nomes",
+    "Identificar quem recebe uma ação"
+  ],
+  "requires": [
+    "a2-u08-modal-choice"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-606c476a48bb4b5a",
+      "title": "Para que serve",
+      "body": "Em Nina called Max, Nina age e Max recebe a ligação. Para evitar repetir Max, diga Nina called him. O sujeito continua sendo Nina."
+    },
+    {
+      "version": 1,
+      "id": "r-91446823a82e4f17",
+      "title": "Como usar",
+      "body": "Depois de verbos e preposições, use me, you, him, her, it, us ou them. Troque I por me e we por us. You e it mantêm a forma. Compare They know us com We know them."
+    },
+    {
+      "version": 1,
+      "id": "r-062e69d58d4d485c",
+      "title": "Compare e pratique",
+      "body": "Ao apresentar amigos, diga This is Rui. I work with him. Para dois nomes juntos use them, como em I invited Jo and Lia. I invited them. Com um objeto singular, use it."
+    }
+  ],
+  "table": [
+    [
+      "I",
+      "me"
+    ],
+    [
+      "he",
+      "him"
+    ],
+    [
+      "she",
+      "her"
+    ],
+    [
+      "we",
+      "us"
+    ],
+    [
+      "they",
+      "them"
+    ]
+  ],
+  "summary": "O pronome objeto recebe a ação ou segue uma preposição.",
+  "mistakes": [
+    "Evite with I.",
+    "Não troque her por she após call."
+  ],
+  "expressions": [
+    "for me",
+    "with us",
+    "about them"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9d6fcc6a88504678",
+      "en": "My mentor helped me.",
+      "pt": "Meu orientador me ajudou."
+    },
+    {
+      "version": 1,
+      "id": "r-ea72c7d1dad447c9",
+      "en": "My classmates invited us.",
+      "pt": "Meus colegas nos convidaram."
+    },
+    {
+      "version": 1,
+      "id": "r-7f6d888eabd84e46",
+      "en": "My teammate trusts me.",
+      "pt": "Meu colega de equipe confia em mim."
+    },
+    {
+      "version": 1,
+      "id": "r-2e35c67b962148cb",
+      "en": "My roommate called her.",
+      "pt": "Meu colega de quarto ligou para ela."
+    },
+    {
+      "version": 1,
+      "id": "r-2457e97aec274382",
+      "en": "My pen pal wrote to me.",
+      "pt": "Meu amigo por correspondência me escreveu."
+    },
+    {
+      "version": 1,
+      "id": "r-87e7605428524d7b",
+      "en": "An admirer sent her flowers.",
+      "pt": "Um admirador enviou flores para ela."
+    },
+    {
+      "version": 1,
+      "id": "r-bd87246fe8e2485e",
+      "en": "We showed him the newcomers.",
+      "pt": "Mostramos a ele os recém-chegados."
+    },
+    {
+      "version": 1,
+      "id": "r-5baca3d686954da4",
+      "en": "The hostess welcomed them.",
+      "pt": "A anfitriã os recebeu."
+    },
+    {
+      "version": 1,
+      "id": "r-a67a0cb659e448a4",
+      "en": "He greeted us.",
+      "pt": "Ele nos cumprimentou."
+    },
+    {
+      "version": 1,
+      "id": "r-fcaa7516cac54ab9",
+      "en": "Can you accompany me?",
+      "pt": "Pode me acompanhar?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-15da9b4b19254dce",
+      "level": "A2",
+      "en": "mentor",
+      "pt": "orientador",
+      "definition": "Pessoa que aconselha.",
+      "pronunciation": "mén-tor",
+      "ipa": "/ˈmɛntɔr/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-9d6fcc6a88504678",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mentor"
+      ],
+      "collocation": "school mentor",
+      "usage": "Pessoa que aconselha.",
+      "error": "Não confunda com aluno.",
+      "tts": "mentor"
+    },
+    {
+      "version": 1,
+      "id": "r-6348a0aab53841f7",
+      "level": "A2",
+      "en": "classmate",
+      "pt": "colega de turma",
+      "definition": "Pessoa da mesma turma.",
+      "pronunciation": "klés-meit",
+      "ipa": "/ˈklæsmeɪt/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-ea72c7d1dad447c9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "classmate"
+      ],
+      "collocation": "former classmate",
+      "usage": "Pessoa da mesma turma.",
+      "error": "Não exige amizade.",
+      "tts": "classmate"
+    },
+    {
+      "version": 1,
+      "id": "r-364c0a23998f4b50",
+      "level": "A2",
+      "en": "teammate",
+      "pt": "colega de equipe",
+      "definition": "Pessoa do mesmo time.",
+      "pronunciation": "tím-meit",
+      "ipa": "/ˈtimmeɪt/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-7f6d888eabd84e46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "teammate"
+      ],
+      "collocation": "new teammate",
+      "usage": "Pessoa do mesmo time.",
+      "error": "Não é adversário.",
+      "tts": "teammate"
+    },
+    {
+      "version": 1,
+      "id": "r-6097b40748ec45c8",
+      "level": "A2",
+      "en": "roommate",
+      "pt": "colega de quarto",
+      "definition": "Pessoa que divide o quarto.",
+      "pronunciation": "rúm-meit",
+      "ipa": "/ˈrummeɪt/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-2e35c67b962148cb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roommate"
+      ],
+      "collocation": "college roommate",
+      "usage": "Pessoa que divide o quarto.",
+      "error": "Escreva dois m.",
+      "tts": "roommate"
+    },
+    {
+      "version": 1,
+      "id": "r-f3a2834498704386",
+      "level": "A2",
+      "en": "pen pal",
+      "pt": "amigo por correspondência",
+      "definition": "Amizade mantida por cartas.",
+      "pronunciation": "pén pél",
+      "ipa": "/ˈpɛn pæl/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-2457e97aec274382",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pen pal"
+      ],
+      "collocation": "write to a pen pal",
+      "usage": "Amizade mantida por cartas.",
+      "error": "Use to depois de write aqui.",
+      "tts": "pen pal"
+    },
+    {
+      "version": 1,
+      "id": "r-9ff58a8ca2b54313",
+      "level": "A2",
+      "en": "admirer",
+      "pt": "admirador",
+      "definition": "Quem admira alguém.",
+      "pronunciation": "ad-mái-rer",
+      "ipa": "/ədˈmaɪrɚ/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-87e7605428524d7b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "admirer"
+      ],
+      "collocation": "secret admirer",
+      "usage": "Quem admira alguém.",
+      "error": "Admirar é admire.",
+      "tts": "admirer"
+    },
+    {
+      "version": 1,
+      "id": "r-c171249d62d8490f",
+      "level": "A2",
+      "en": "newcomer",
+      "pt": "recém-chegado",
+      "definition": "Pessoa nova no grupo.",
+      "pronunciation": "nú-câ-mer",
+      "ipa": "/ˈnukʌmɚ/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-bd87246fe8e2485e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "newcomer"
+      ],
+      "collocation": "welcome a newcomer",
+      "usage": "Pessoa nova no grupo.",
+      "error": "Escreva junto.",
+      "tts": "newcomer"
+    },
+    {
+      "version": 1,
+      "id": "r-eb982a42b46d4283",
+      "level": "A2",
+      "en": "hostess",
+      "pt": "anfitriã",
+      "definition": "Quem recebe convidados.",
+      "pronunciation": "hôus-tas",
+      "ipa": "/ˈhoʊstəs/",
+      "pos": "substantivo",
+      "category": "Object Pronouns",
+      "example": "r-5baca3d686954da4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hostess"
+      ],
+      "collocation": "kind hostess",
+      "usage": "Quem recebe convidados.",
+      "error": "Host também pode ser usado.",
+      "tts": "hostess"
+    },
+    {
+      "version": 1,
+      "id": "r-53f429a893dd443d",
+      "level": "A2",
+      "en": "greet",
+      "pt": "cumprimentar",
+      "definition": "Saudar alguém.",
+      "pronunciation": "grít",
+      "ipa": "/ɡrit/",
+      "pos": "verbo",
+      "category": "Object Pronouns",
+      "example": "r-a67a0cb659e448a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "greet"
+      ],
+      "collocation": "greet guests",
+      "usage": "Saudar alguém.",
+      "error": "Use objeto direto.",
+      "tts": "greet"
+    },
+    {
+      "version": 1,
+      "id": "r-085524f9be604264",
+      "level": "A2",
+      "en": "accompany",
+      "pt": "acompanhar",
+      "definition": "Ir junto com alguém.",
+      "pronunciation": "a-câm-pa-ni",
+      "ipa": "/əˈkʌmpəni/",
+      "pos": "verbo",
+      "category": "Object Pronouns",
+      "example": "r-fcaa7516cac54ab9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accompany"
+      ],
+      "collocation": "accompany a visitor",
+      "usage": "Ir junto com alguém.",
+      "error": "Não acrescente with.",
+      "tts": "accompany"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6221ae663ada4a59",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-15da9b4b19254dce",
+      "example": "r-9d6fcc6a88504678",
+      "front": "mentor",
+      "back": "orientador",
+      "category": "Object Pronouns",
+      "why": "Pessoa que aconselha."
+    },
+    {
+      "version": 1,
+      "id": "r-4505077d928e4bd7",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-6348a0aab53841f7",
+      "example": "r-ea72c7d1dad447c9",
+      "front": "classmate",
+      "back": "colega de turma",
+      "category": "Object Pronouns",
+      "why": "Pessoa da mesma turma."
+    },
+    {
+      "version": 1,
+      "id": "r-904f8850f0294b68",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-364c0a23998f4b50",
+      "example": "r-7f6d888eabd84e46",
+      "front": "teammate",
+      "back": "colega de equipe",
+      "category": "Object Pronouns",
+      "why": "Pessoa do mesmo time."
+    },
+    {
+      "version": 1,
+      "id": "r-4239455009e047b3",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-6097b40748ec45c8",
+      "example": "r-2e35c67b962148cb",
+      "front": "roommate",
+      "back": "colega de quarto",
+      "category": "Object Pronouns",
+      "why": "Pessoa que divide o quarto."
+    },
+    {
+      "version": 1,
+      "id": "r-74939810938c4fa8",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-f3a2834498704386",
+      "example": "r-2457e97aec274382",
+      "front": "pen pal",
+      "back": "amigo por correspondência",
+      "category": "Object Pronouns",
+      "why": "Amizade mantida por cartas."
+    },
+    {
+      "version": 1,
+      "id": "r-ede39525edc74154",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-9ff58a8ca2b54313",
+      "example": "r-87e7605428524d7b",
+      "front": "admirer",
+      "back": "admirador",
+      "category": "Object Pronouns",
+      "why": "Quem admira alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-81f0f7702c8d4c16",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-c171249d62d8490f",
+      "example": "r-bd87246fe8e2485e",
+      "front": "newcomer",
+      "back": "recém-chegado",
+      "category": "Object Pronouns",
+      "why": "Pessoa nova no grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-6436c40a8eac47dd",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-eb982a42b46d4283",
+      "example": "r-5baca3d686954da4",
+      "front": "hostess",
+      "back": "anfitriã",
+      "category": "Object Pronouns",
+      "why": "Quem recebe convidados."
+    },
+    {
+      "version": 1,
+      "id": "r-848dacce9dd24aed",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-53f429a893dd443d",
+      "example": "r-a67a0cb659e448a4",
+      "front": "greet",
+      "back": "cumprimentar",
+      "category": "Object Pronouns",
+      "why": "Saudar alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-eb3feef4ddea414c",
+      "level": "A2",
+      "lesson": "a2-u09-objects",
+      "word": "r-085524f9be604264",
+      "example": "r-fcaa7516cac54ab9",
+      "front": "accompany",
+      "back": "acompanhar",
+      "category": "Object Pronouns",
+      "why": "Ir junto com alguém."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-e947a03194d5415f",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escolha",
+      "prompt": "Mia knows Ben. Mia knows ___.",
+      "difficulty": 1,
+      "options": [
+        "he",
+        "him",
+        "his"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4512f892f50f46e4",
+        "value": "him",
+        "variants": [],
+        "why": "Ben é objeto masculino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d8563d7b152a4c75",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escolha",
+      "prompt": "They invited Lia and me. They invited ___.",
+      "difficulty": 1,
+      "options": [
+        "we",
+        "us",
+        "they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-19dc83048c5a45a2",
+        "value": "us",
+        "variants": [],
+        "why": "Inclui quem fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1599bd464c234def",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escolha",
+      "prompt": "Come with ___! Use a forma de I.",
+      "difficulty": 1,
+      "options": [
+        "I",
+        "me",
+        "my"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17660b418eaf4053",
+        "value": "me",
+        "variants": [],
+        "why": "With pede objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6b25c75991e043ac",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escolha",
+      "prompt": "I found the key. I found ___.",
+      "difficulty": 1,
+      "options": [
+        "it",
+        "they",
+        "she"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d5319606b30f402f",
+        "value": "it",
+        "variants": [],
+        "why": "Key é coisa singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5f7b62766a94b22",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escolha",
+      "prompt": "We saw the twins. We saw ___.",
+      "difficulty": 1,
+      "options": [
+        "them",
+        "they",
+        "he"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-444905e4b6c341ff",
+        "value": "them",
+        "variants": [],
+        "why": "Twins é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "objects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1b5b7f6f8bf24e77",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Lacuna",
+      "prompt": "Call ___ after class. Use she como objeto.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94d1edc424de45a8",
+        "value": "her",
+        "variants": [],
+        "why": "Her recebe a ligação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-84b806d66e384c9a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Lacuna",
+      "prompt": "He works with ___ (we).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90d4370218774aab",
+        "value": "us",
+        "variants": [],
+        "why": "Us segue with."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79ba787fed7a403a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Lacuna",
+      "prompt": "Can I join ___ (they)?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1758a35140ad420a",
+        "value": "them",
+        "variants": [],
+        "why": "Them segue join."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4193105942824b5b",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Lacuna",
+      "prompt": "I can hear ___ (you).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47702be9897943ef",
+        "value": "you",
+        "variants": [],
+        "why": "You não muda."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "objects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2d62e8e4af344e92",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escrita",
+      "prompt": "Troque Ben por pronome em We greeted Ben.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cef9a92342054e54",
+        "value": "We greeted him.",
+        "variants": [],
+        "why": "Him retoma Ben."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-094fe4f0df624901",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escrita",
+      "prompt": "Substitua my books em Lia found my books.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-09cdb51756b644db",
+        "value": "Lia found them.",
+        "variants": [],
+        "why": "Books está no plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3db9e92ad396414a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Escrita",
+      "prompt": "Corrija o pronome em Send it to I.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-40c6d7e5ba2c4a9a",
+        "value": "Send it to me.",
+        "variants": [],
+        "why": "Após to use me."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "objects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2a79b18e84a44a76",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza — She invited us.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e65af189d2be49bd",
+        "value": "Ela nos convidou.",
+        "variants": [
+          "Ela convidou a gente."
+        ],
+        "why": "Us inclui o falante."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ae38598d31554c52",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza com saw — Eu vi você.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-342ae742aa10455d",
+        "value": "I saw you.",
+        "variants": [],
+        "why": "You permanece igual."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c0a3b0c6cac4e06",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-objects",
+      "kind": "Tradução",
+      "prompt": "Traduza — Talk to them.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-12a9a2f1dc1e4a5c",
+        "value": "Fale com eles.",
+        "variants": [
+          "Fale com elas.",
+          "Converse com eles.",
+          "Converse com elas."
+        ],
+        "why": "Them não marca gênero."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "objects",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-d6c847391f414e0c",
+    "en": "My mentor sent me a map. I showed it to my classmates.",
+    "pt": "Meu orientador me enviou um mapa. Mostrei o mapa aos meus colegas."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-43760a04730c4ce8",
+    "level": "A2",
+    "title": "A new face",
+    "en": "Leo is new at school. We invited him to our table. He sat with us and showed us photos of his dog.",
+    "pt": "Leo é novo na escola. Nós o convidamos para nossa mesa. Ele se sentou conosco e nos mostrou fotos do cachorro dele.",
+    "question": "Quem foi convidado?",
+    "answer": {
+      "version": 1,
+      "id": "r-df21b3a0bc6643a1",
+      "value": "Leo.",
+      "variants": [
+        "O Leo."
+      ],
+      "why": "Him retoma Leo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Him retoma Leo.",
+    "minutes": 1,
+    "vocabulary": [
+      "mentor",
+      "classmate",
+      "teammate",
+      "roommate",
+      "pen pal",
+      "admirer",
+      "newcomer",
+      "hostess",
+      "greet",
+      "accompany"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-dec8c4201a144c55",
+    "level": "A2",
+    "en": "I saw Ana at the station. Her brother was waiting for her.",
+    "pt": "Vi Ana na estação. O irmão dela estava esperando por ela.",
+    "question": "Quem esperava Ana?",
+    "answer": {
+      "version": 1,
+      "id": "r-0ab100e1b7a24981",
+      "value": "O irmão dela.",
+      "variants": [
+        "O irmão.",
+        "Irmão."
+      ],
+      "why": "Her brother é o sujeito."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-34826c95d5af4dff",
+    "level": "A2",
+    "prompt": "Convide alguém para vir com seu grupo.",
+    "en": "Come with us!",
+    "pt": "Venha conosco!",
+    "criteria": [
+      "Use come",
+      "Use us após with"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "mentor",
+      "classmate",
+      "teammate",
+      "roommate",
+      "pen pal",
+      "admirer",
+      "newcomer",
+      "hostess",
+      "greet",
+      "accompany"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-322fcc6ecc3d44db",
+    "level": "A2",
+    "context": "Encontro",
+    "objective": "Substituir nomes;Identificar quem recebe uma ação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9c8e048a79a24388",
+        "en": "Do you know Eva?",
+        "pt": "Conhece Eva?",
+        "speaker": "A",
+        "next": [
+          "r-481c369c41a04e5f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-481c369c41a04e5f",
+        "en": "I work with her.",
+        "pt": "Trabalho com ela.",
+        "speaker": "B",
+        "next": [
+          "r-da24ddb3692d44c3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-da24ddb3692d44c3",
+        "en": "Can you introduce me?",
+        "pt": "Pode me apresentar?",
+        "speaker": "A",
+        "next": [
+          "r-c9aac06d8f2f4978"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c9aac06d8f2f4978",
+        "en": "Sure, come with me.",
+        "pt": "Claro, venha comigo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u09-objects-exam",
+    "level": "A2",
+    "target": "a2-u09-objects",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-4537690c0d914cd8",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com objeto de they — I trust ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b4cf2bd070ca4027",
+          "value": "them",
+          "variants": [],
+          "why": "Trust recebe objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-44a31a0bd64042d3",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra da aula designa uma pessoa experiente que orienta um iniciante?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5e0aeb7a5edf41a7",
+          "value": "mentor",
+          "variants": [],
+          "why": "É quem orienta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5fc017cf851f4d49",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Sam greeted Eva. She thanked him. Quem é him?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5e32f6e1bcdb40c9",
+          "value": "Sam.",
+          "variants": [
+            "O Sam."
+          ],
+          "why": "Sam recebeu o agradecimento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8b2b4ea44230466c",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Convide seu grupo usando us e join.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-75227fc292c84a7f",
+          "value": "Please join us.",
+          "variants": [],
+          "why": "Us vem após join."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9990a142b2d0452d",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — He called me.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3833e28412a8421e",
+          "value": "Ele me ligou.",
+          "variants": [
+            "Ele ligou para mim.",
+            "Ele me chamou."
+          ],
+          "why": "Me recebe a ação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e7330faecfe24d81",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem recebeu o mapa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1780f57ac28f4ed6",
+          "value": "Lia.",
+          "variants": [
+            "A Lia."
+          ],
+          "why": "Her retoma Lia."
+        },
+        "source": "Lia was lost. I gave her a map."
+      },
+      {
+        "version": 1,
+        "id": "r-891e6c74537d4cc8",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se alguém pode ajudar você.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-17065f5b55a74bcd",
+          "value": "Can you help me?",
+          "variants": [],
+          "why": "Use me após help."
+        }
+      }
+    ]
+  }
+}

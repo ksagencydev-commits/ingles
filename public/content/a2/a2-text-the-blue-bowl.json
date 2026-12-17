@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-blue-bowl",
+  "version": 1,
+  "level": "A2",
+  "name": "The Blue Bowl",
+  "theme": "Artesanato",
+  "size": "Curto",
+  "counts": [
+    42,
+    41
+  ],
+  "title": "The Blue Bowl",
+  "genre": "Mensagem",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 42,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-blue-bowl-9a44f3e4",
+        "version": 1,
+        "en": "Hi, Jo! I've just finished your blue bowl. The little fish inside looks like the one in your drawing.",
+        "pt": "Oi, Jo! Acabei de terminar sua tigela azul. O peixinho dentro dela parece o do seu desenho.",
+        "alternatives": [
+          "Oi, Jo! Acabei de terminar a sua tigela azul. O peixinho dentro dela parece o do seu desenho."
+        ],
+        "english": [
+          "Hi, Jo! I have just finished your blue bowl. The little fish inside looks like the one in your drawing."
+        ],
+        "synonyms": [
+          [
+            "bowl",
+            "tigela"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "Just com o particípio finished indica que a ação é recente."
+      },
+      {
+        "id": "a2-text-the-blue-bowl-65ff2702",
+        "version": 1,
+        "en": "I haven't packed it yet because the paint is still wet.",
+        "pt": "Ainda não a embalei porque a tinta ainda está molhada.",
+        "alternatives": [
+          "Ainda não embalei a tigela porque a tinta ainda está molhada."
+        ],
+        "english": [
+          "I have not packed it yet because the paint is still wet."
+        ],
+        "synonyms": [
+          [
+            "wet",
+            "molhada"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Yet se liga ao que falta fazer e still descreve o estado que continua."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-blue-bowl-11b940d6",
+        "version": 1,
+        "en": "Can you come to the workshop tomorrow morning instead of this afternoon?",
+        "pt": "Você pode vir à oficina amanhã de manhã em vez de hoje à tarde?",
+        "alternatives": [
+          "Você consegue vir à oficina amanhã de manhã em vez de hoje à tarde?"
+        ],
+        "english": [
+          "Could you come to the workshop tomorrow morning instead of this afternoon?"
+        ],
+        "synonyms": [
+          [
+            "instead of",
+            "em vez de"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "A primeira opção é o novo horário sugerido."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "bowl · tigela",
+    "wet · molhada",
+    "instead of · em vez de"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-blue-bowl-question",
+      "version": 1,
+      "prompt": "Por que a tigela ainda está na oficina?",
+      "value": "A tinta ainda está molhada.",
+      "variants": [],
+      "why": "A pintura precisa secar antes do transporte."
+    }
+  ]
+}

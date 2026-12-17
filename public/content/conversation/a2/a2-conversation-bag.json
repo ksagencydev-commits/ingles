@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-bag",
+  "title": "Bagagem parecida",
+  "level": "A2",
+  "context": "Duas malas azuis ficaram na esteira.",
+  "objective": "Identifique a sua por uma característica.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-bag-start",
+      "speaker": "Funcionária",
+      "en": "Which of these bags is yours?",
+      "pt": "Qual destas malas é sua?",
+      "next": [
+        "a2-conversation-bag-a",
+        "a2-conversation-bag-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-bag-a",
+      "speaker": "Você",
+      "en": "Mine has a red tag on it.",
+      "pt": "A minha tem uma etiqueta vermelha.",
+      "next": [
+        "a2-conversation-bag-aend"
+      ],
+      "why": "Mine substitui my bag quando já se sabe de que objeto se trata."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-bag-aend",
+      "speaker": "Funcionária",
+      "en": "Here's the red tag. Can I check your name?",
+      "pt": "Aqui está a etiqueta vermelha. Posso conferir seu nome?",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-bag-b",
+      "speaker": "Você",
+      "en": "The smaller one with the broken handle.",
+      "pt": "A menor, com a alça quebrada.",
+      "next": [
+        "a2-conversation-bag-bend"
+      ],
+      "why": "Smaller compara as duas malas e one evita repetir bag."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-bag-bend",
+      "speaker": "Funcionária",
+      "en": "This one? Let me help you lift it.",
+      "pt": "Esta aqui? Deixe eu ajudar você a levantá-la.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Funcionária",
+    "Você"
+  ],
+  "vocabulary": [
+    "handle=alça",
+    "tag=etiqueta"
+  ],
+  "expressions": [
+    "Mine has a red tag on it.=A minha tem uma etiqueta vermelha.",
+    "The smaller one with the broken handle.=A menor, com a alça quebrada."
+  ]
+}

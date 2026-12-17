@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-shift",
+  "title": "Troca de turno",
+  "level": "A2",
+  "context": "Um colega quer trocar o turno de sábado.",
+  "objective": "Negocie o horário ou recuse com educação.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-shift-start",
+      "speaker": "Tom",
+      "en": "Could you work my shift on Saturday morning?",
+      "pt": "Você poderia fazer meu turno no sábado de manhã?",
+      "next": [
+        "a2-conversation-shift-a",
+        "a2-conversation-shift-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-shift-a",
+      "speaker": "Você",
+      "en": "Only if you can work for me on Monday.",
+      "pt": "Só se você puder trabalhar no meu lugar na segunda.",
+      "next": [
+        "a2-conversation-shift-aend"
+      ],
+      "why": "Only if deixa claro que existe uma condição para a troca."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-shift-aend",
+      "speaker": "Tom",
+      "en": "Monday works for me. I'll tell our manager.",
+      "pt": "Segunda dá para mim. Vou avisar a gerência.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-shift-b",
+      "speaker": "Você",
+      "en": "Sorry, I have a class then. Can I help in the afternoon instead?",
+      "pt": "Desculpe, tenho aula nesse horário. Posso ajudar à tarde em vez disso?",
+      "next": [
+        "a2-conversation-shift-bend"
+      ],
+      "why": "Then retoma o horário e instead introduz uma alternativa."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-shift-bend",
+      "speaker": "Tom",
+      "en": "Thanks. I'll ask Jo about the morning.",
+      "pt": "Obrigado. Vou falar com a Jo sobre a manhã.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Tom",
+    "Você"
+  ],
+  "vocabulary": [
+    "shift=turno",
+    "instead=em vez disso"
+  ],
+  "expressions": [
+    "Only if you can work for me on Monday.=Só se você puder trabalhar no meu lugar na segunda.",
+    "Sorry, I have a class then. Can I help in the afternoon instead?=Desculpe, tenho aula nesse horário. Posso ajudar à tarde em vez disso?"
+  ]
+}

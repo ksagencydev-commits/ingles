@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "a2-u08-ability",
+  "level": "A2",
+  "unit": "a2-u08",
+  "title": "Could e Couldn't para habilidades passadas",
+  "pt": "Talentos de infância",
+  "objectives": [
+    "Descrever habilidades antigas",
+    "Contrastar passado e presente"
+  ],
+  "requires": [
+    "a2-u07-suggestions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-81ee5c028ef842a5",
+      "title": "Para que serve",
+      "body": "Ao ver uma foto antiga, conte algo que sabia fazer naquela época. At six, I could skate indica uma habilidade aos seis anos. Could serve para todas as pessoas e corresponde aqui a sabia ou conseguia."
+    },
+    {
+      "version": 1,
+      "id": "r-9f8d1a4f778c4350",
+      "title": "Como usar",
+      "body": "Use sujeito, could e verbo na forma básica. Para negar, use could not ou couldn't. Para perguntar, mova could para antes do sujeito. Could your brother read at five? pode receber a resposta curta Yes, he could."
+    },
+    {
+      "version": 1,
+      "id": "r-aa5886a209d24fb1",
+      "title": "Compare e pratique",
+      "body": "I can swim fala de agora. I could swim at ten leva a habilidade para o passado. Para contar que conseguiu algo numa ocasião específica, é comum usar managed to. Pense em uma habilidade que você não tinha antes e já tem hoje."
+    }
+  ],
+  "table": [
+    [
+      "presente",
+      "I can skate."
+    ],
+    [
+      "passado",
+      "I could skate."
+    ],
+    [
+      "negativa",
+      "I couldn't skate."
+    ],
+    [
+      "pergunta",
+      "Could you skate?"
+    ]
+  ],
+  "summary": "Could expressa capacidade passada quando há contexto de tempo.",
+  "mistakes": [
+    "Não use to depois de could.",
+    "Evite didn't could."
+  ],
+  "expressions": [
+    "at age six",
+    "when I was little",
+    "back then"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8667f9c1a9a74118",
+      "en": "We could skate on ice.",
+      "pt": "Sabíamos patinar no gelo."
+    },
+    {
+      "version": 1,
+      "id": "r-2e766e8bcb8843a0",
+      "en": "I could juggle three balls.",
+      "pt": "Eu fazia malabarismo com três bolas."
+    },
+    {
+      "version": 1,
+      "id": "r-4f201b24100a4752",
+      "en": "Leo couldn't whistle.",
+      "pt": "Leo não sabia assobiar."
+    },
+    {
+      "version": 1,
+      "id": "r-487c5614894444bf",
+      "en": "Could you skip rope?",
+      "pt": "Você sabia pular corda?"
+    },
+    {
+      "version": 1,
+      "id": "r-ccd3d24943a8472c",
+      "en": "I could balance on one foot.",
+      "pt": "Conseguia me equilibrar num pé."
+    },
+    {
+      "version": 1,
+      "id": "r-7c2b6eb3ddc64310",
+      "en": "She could dive at nine.",
+      "pt": "Ela sabia mergulhar aos nove anos."
+    },
+    {
+      "version": 1,
+      "id": "r-5a2f9cedf6344771",
+      "en": "I couldn't tie a knot.",
+      "pt": "Não sabia dar um nó."
+    },
+    {
+      "version": 1,
+      "id": "r-5acf5af368804ba7",
+      "en": "I could tie my shoelaces.",
+      "pt": "Sabia amarrar meus cadarços."
+    },
+    {
+      "version": 1,
+      "id": "r-e635dca0d0e44104",
+      "en": "I could do a handstand.",
+      "pt": "Sabia plantar bananeira."
+    },
+    {
+      "version": 1,
+      "id": "r-b84b00ebbc5144fc",
+      "en": "We lived there back then.",
+      "pt": "Morávamos lá naquela época."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-966c56bf21b94051",
+      "level": "A2",
+      "en": "skate",
+      "pt": "patinar",
+      "definition": "Deslizar de patins.",
+      "pronunciation": "skêit",
+      "ipa": "/skeɪt/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-8667f9c1a9a74118",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "skate"
+      ],
+      "collocation": "skate on ice",
+      "usage": "Deslizar de patins.",
+      "error": "Após could use skate.",
+      "tts": "skate"
+    },
+    {
+      "version": 1,
+      "id": "r-f2ad6aa2a529469a",
+      "level": "A2",
+      "en": "juggle",
+      "pt": "fazer malabarismo",
+      "definition": "Manter objetos no ar em sequência.",
+      "pronunciation": "djâ-gol",
+      "ipa": "/ˈdʒʌɡəl/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-2e766e8bcb8843a0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "juggle"
+      ],
+      "collocation": "juggle balls",
+      "usage": "Manter objetos no ar em sequência.",
+      "error": "Escreva dois g.",
+      "tts": "juggle"
+    },
+    {
+      "version": 1,
+      "id": "r-0754b05ec6d8485c",
+      "level": "A2",
+      "en": "whistle",
+      "pt": "assobiar",
+      "definition": "Produzir melodia com os lábios.",
+      "pronunciation": "uí-sol",
+      "ipa": "/ˈwɪsəl/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-4f201b24100a4752",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "whistle"
+      ],
+      "collocation": "whistle a tune",
+      "usage": "Produzir melodia com os lábios.",
+      "error": "O t é mudo.",
+      "tts": "whistle"
+    },
+    {
+      "version": 1,
+      "id": "r-b037364074ea4af8",
+      "level": "A2",
+      "en": "skip rope",
+      "pt": "pular corda",
+      "definition": "Saltar sobre uma corda giratória.",
+      "pronunciation": "skíp rôup",
+      "ipa": "/skɪp roʊp/",
+      "pos": "expressão",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-487c5614894444bf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "skip rope"
+      ],
+      "collocation": "skip rope outside",
+      "usage": "Saltar sobre uma corda giratória.",
+      "error": "Não traduza por skip line.",
+      "tts": "skip rope"
+    },
+    {
+      "version": 1,
+      "id": "r-2b3c90d5b8444589",
+      "level": "A2",
+      "en": "balance",
+      "pt": "equilibrar-se",
+      "definition": "Manter posição sem cair.",
+      "pronunciation": "bé-lans",
+      "ipa": "/ˈbæləns/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-ccd3d24943a8472c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "balance"
+      ],
+      "collocation": "balance on one foot",
+      "usage": "Manter posição sem cair.",
+      "error": "Use on para apoio.",
+      "tts": "balance"
+    },
+    {
+      "version": 1,
+      "id": "r-077ca9c8e29d4a9d",
+      "level": "A2",
+      "en": "dive",
+      "pt": "mergulhar",
+      "definition": "Entrar de cabeça na água.",
+      "pronunciation": "dáiv",
+      "ipa": "/daɪv/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-7c2b6eb3ddc64310",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dive"
+      ],
+      "collocation": "dive into water",
+      "usage": "Entrar de cabeça na água.",
+      "error": "Não confunda com drive.",
+      "tts": "dive"
+    },
+    {
+      "version": 1,
+      "id": "r-9e9ea43a2a974d34",
+      "level": "A2",
+      "en": "tie",
+      "pt": "amarrar",
+      "definition": "Prender com um nó.",
+      "pronunciation": "tái",
+      "ipa": "/taɪ/",
+      "pos": "verbo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-5a2f9cedf6344771",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tie"
+      ],
+      "collocation": "tie a knot",
+      "usage": "Prender com um nó.",
+      "error": "Retire o e em tying.",
+      "tts": "tie"
+    },
+    {
+      "version": 1,
+      "id": "r-b54101bc5d224022",
+      "level": "A2",
+      "en": "shoelace",
+      "pt": "cadarço",
+      "definition": "Cordão que fecha o calçado.",
+      "pronunciation": "chú-lêis",
+      "ipa": "/ˈʃuːleɪs/",
+      "pos": "substantivo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-5acf5af368804ba7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shoelace"
+      ],
+      "collocation": "tie shoelaces",
+      "usage": "Cordão que fecha o calçado.",
+      "error": "Use shoelaces no plural.",
+      "tts": "shoelace"
+    },
+    {
+      "version": 1,
+      "id": "r-250f1879e24d470a",
+      "level": "A2",
+      "en": "handstand",
+      "pt": "parada de mãos",
+      "definition": "Posição invertida sobre as mãos.",
+      "pronunciation": "hénd-sténd",
+      "ipa": "/ˈhændstænd/",
+      "pos": "substantivo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-e635dca0d0e44104",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "handstand"
+      ],
+      "collocation": "do a handstand",
+      "usage": "Posição invertida sobre as mãos.",
+      "error": "Use do para a ação.",
+      "tts": "handstand"
+    },
+    {
+      "version": 1,
+      "id": "r-032d6bafb69541d4",
+      "level": "A2",
+      "en": "back then",
+      "pt": "naquela época",
+      "definition": "Retoma uma época anterior.",
+      "pronunciation": "bék dhén",
+      "ipa": "/bæk ðɛn/",
+      "pos": "expressão",
+      "category": "Could e Couldn't para habilidades passadas",
+      "example": "r-b84b00ebbc5144fc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "back then"
+      ],
+      "collocation": "live there back then",
+      "usage": "Retoma uma época anterior.",
+      "error": "Then indica tempo, não comparação.",
+      "tts": "back then"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-242c7d9f43a94275",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-966c56bf21b94051",
+      "example": "r-8667f9c1a9a74118",
+      "front": "skate",
+      "back": "patinar",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Deslizar de patins."
+    },
+    {
+      "version": 1,
+      "id": "r-a48d4232deca4b79",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-f2ad6aa2a529469a",
+      "example": "r-2e766e8bcb8843a0",
+      "front": "juggle",
+      "back": "fazer malabarismo",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Manter objetos no ar em sequência."
+    },
+    {
+      "version": 1,
+      "id": "r-d062a9c7a5f14919",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-0754b05ec6d8485c",
+      "example": "r-4f201b24100a4752",
+      "front": "whistle",
+      "back": "assobiar",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Produzir melodia com os lábios."
+    },
+    {
+      "version": 1,
+      "id": "r-b84f13a71ef141a6",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-b037364074ea4af8",
+      "example": "r-487c5614894444bf",
+      "front": "skip rope",
+      "back": "pular corda",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Saltar sobre uma corda giratória."
+    },
+    {
+      "version": 1,
+      "id": "r-0fb4aa8020664c03",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-2b3c90d5b8444589",
+      "example": "r-ccd3d24943a8472c",
+      "front": "balance",
+      "back": "equilibrar-se",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Manter posição sem cair."
+    },
+    {
+      "version": 1,
+      "id": "r-6ef947bf2a704f9b",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-077ca9c8e29d4a9d",
+      "example": "r-7c2b6eb3ddc64310",
+      "front": "dive",
+      "back": "mergulhar",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Entrar de cabeça na água."
+    },
+    {
+      "version": 1,
+      "id": "r-4a666b9618bd4bed",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-9e9ea43a2a974d34",
+      "example": "r-5a2f9cedf6344771",
+      "front": "tie",
+      "back": "amarrar",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Prender com um nó."
+    },
+    {
+      "version": 1,
+      "id": "r-073989c82973414c",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-b54101bc5d224022",
+      "example": "r-5acf5af368804ba7",
+      "front": "shoelace",
+      "back": "cadarço",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Cordão que fecha o calçado."
+    },
+    {
+      "version": 1,
+      "id": "r-9d1e52dca8534fe8",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-250f1879e24d470a",
+      "example": "r-e635dca0d0e44104",
+      "front": "handstand",
+      "back": "parada de mãos",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Posição invertida sobre as mãos."
+    },
+    {
+      "version": 1,
+      "id": "r-33d7a6556a304349",
+      "level": "A2",
+      "lesson": "a2-u08-ability",
+      "word": "r-032d6bafb69541d4",
+      "example": "r-b84b00ebbc5144fc",
+      "front": "back then",
+      "back": "naquela época",
+      "category": "Could e Couldn't para habilidades passadas",
+      "why": "Retoma uma época anterior."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-96c4974a062a4822",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escolha",
+      "prompt": "At seven, Mia ___ skate. Escolha a habilidade passada.",
+      "difficulty": 1,
+      "options": [
+        "can",
+        "could",
+        "will"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-73774a433ead44c9",
+        "value": "could",
+        "variants": [],
+        "why": "A idade situa o passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ability",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c4a7691412ab4789",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escolha",
+      "prompt": "He couldn't ___ a knot.",
+      "difficulty": 1,
+      "options": [
+        "ties",
+        "tied",
+        "tie"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8d8b9f3ecf4341fe",
+        "value": "tie",
+        "variants": [],
+        "why": "Use a base verbal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ability",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33eec8bd3e654133",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta trata de habilidade na infância?",
+      "difficulty": 1,
+      "options": [
+        "Could you dive at ten?",
+        "Do you dive now?",
+        "Will you dive tomorrow?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0f3c70a5d6fa42a6",
+        "value": "Could you dive at ten?",
+        "variants": [],
+        "why": "A idade indica capacidade passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ability",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12b5e777b61d4da7",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escolha",
+      "prompt": "Qual negativa equivale a could not?",
+      "difficulty": 1,
+      "options": [
+        "can't",
+        "didn't",
+        "couldn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-450dc2685b874569",
+        "value": "couldn't",
+        "variants": [],
+        "why": "Not se contrai após could."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ability",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d679692efad249f4",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escolha",
+      "prompt": "Could they juggle? Escolha a resposta curta positiva.",
+      "difficulty": 1,
+      "options": [
+        "Yes, they did.",
+        "Yes, they could.",
+        "Yes, they do."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-61b218286c9344fc",
+        "value": "Yes, they could.",
+        "variants": [],
+        "why": "Retome o modal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ability",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce3a87fc0e744e9b",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Lacuna",
+      "prompt": "I ___ (sabia) whistle at six.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7c6476af95cf4d3f",
+        "value": "could",
+        "variants": [],
+        "why": "A habilidade pertence à infância."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ability",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-307b89ce8a05432c",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Lacuna",
+      "prompt": "My cousins ___ (não sabiam, contraia) swim back then.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b35d15dea484cb8",
+        "value": "couldn't",
+        "variants": [],
+        "why": "O sujeito plural não muda o modal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ability",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-baebef6dd39c466e",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Lacuna",
+      "prompt": "___ (Could ou Did) your sister skate at eight? Pergunte sobre capacidade.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b5830ad874a4708",
+        "value": "Could",
+        "variants": [],
+        "why": "Did perguntaria pela ação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ability",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4eea7deaf534c91",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Lacuna",
+      "prompt": "Tom could ___ (balance) on one foot.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22a12c2e15744055",
+        "value": "balance",
+        "variants": [],
+        "why": "O verbo fica sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ability",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ca174b7d44204047",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escrita",
+      "prompt": "Passe I can dive para o passado com back then no fim.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e6786e59cf8143a0",
+        "value": "I could dive back then.",
+        "variants": [],
+        "why": "Can muda para could."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ability",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8d04c62bff448eb",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escrita",
+      "prompt": "Negue We could juggle.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5312ef925d464ddd",
+        "value": "We couldn't juggle.",
+        "variants": [
+          "We could not juggle."
+        ],
+        "why": "Acrescente not ao modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ability",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ef6370bbeae4fc5",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Escrita",
+      "prompt": "Transforme She could skip rope em pergunta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cae4e17c69f84a2b",
+        "value": "Could she skip rope?",
+        "variants": [],
+        "why": "Inverta o sujeito e o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ability",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0a17688e1a542ad",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Tradução",
+      "prompt": "Traduza — I couldn't whistle.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b9e03393d1694631",
+        "value": "Eu não sabia assobiar.",
+        "variants": [
+          "Não sabia assobiar.",
+          "Eu não conseguia assobiar."
+        ],
+        "why": "A negativa indica incapacidade passada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ability",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d71fbf2f40e463c",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Sabíamos patinar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-96b8fcf912234bfc",
+        "value": "We could skate.",
+        "variants": [],
+        "why": "We inclui quem fala."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ability",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1311328dd58d44f3",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-ability",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Você sabia mergulhar aos dez anos?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-55a9f499ce484d0f",
+        "value": "Could you dive at ten?",
+        "variants": [
+          "Could you dive at age ten?",
+          "Could you dive when you were ten?"
+        ],
+        "why": "A idade dá contexto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ability",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1b914c0ba54e49f7",
+    "en": "At five I could tie my shoelaces, but I couldn't skip rope. My sister taught me later.",
+    "pt": "Aos cinco anos eu sabia amarrar os cadarços, mas não sabia pular corda. Minha irmã me ensinou depois."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f2055b72ff6f4d0f",
+    "level": "A2",
+    "title": "A family photo",
+    "en": "In this photo I'm six. I could swim across the pool, but I couldn't dive. I learned to dive two years later.",
+    "pt": "Nesta foto tenho seis anos. Sabia atravessar a piscina nadando, mas não sabia mergulhar. Aprendi a mergulhar dois anos depois.",
+    "question": "Com quantos anos aprendi a mergulhar?",
+    "answer": {
+      "version": 1,
+      "id": "r-f46c3d8bfef4450e",
+      "value": "Oito.",
+      "variants": [
+        "8",
+        "Aos oito anos."
+      ],
+      "why": "Some dois anos aos seis da foto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Some dois anos aos seis da foto.",
+    "minutes": 1,
+    "vocabulary": [
+      "skate",
+      "juggle",
+      "whistle",
+      "skip rope",
+      "balance",
+      "dive",
+      "tie",
+      "shoelace",
+      "handstand",
+      "back then"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-ff3cdd6ed0dd4e5d",
+    "level": "A2",
+    "en": "At eight, Sam could juggle two balls. Now he can juggle four.",
+    "pt": "Aos oito anos, Sam conseguia fazer malabarismo com duas bolas. Agora consegue com quatro.",
+    "question": "Quantas bolas Sam usava aos oito anos?",
+    "answer": {
+      "version": 1,
+      "id": "r-098a47f5e5d54ff3",
+      "value": "Duas.",
+      "variants": [
+        "2"
+      ],
+      "why": "Two vem antes de now."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5f6f820bab094e1c",
+    "level": "A2",
+    "prompt": "Compare suas habilidades de antes e de agora.",
+    "en": "I couldn't skate then, but I can now.",
+    "pt": "Eu não sabia patinar naquela época, mas agora sei.",
+    "criteria": [
+      "Use couldn't",
+      "Termine com can now"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "skate",
+      "juggle",
+      "whistle",
+      "skip rope",
+      "balance",
+      "dive",
+      "tie",
+      "shoelace",
+      "handstand",
+      "back then"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-e2e330029618452b",
+    "level": "A2",
+    "context": "Na escola",
+    "objective": "Descrever habilidades antigas;Contrastar passado e presente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-cf796861ad9f403b",
+        "en": "Could you whistle at school?",
+        "pt": "Você sabia assobiar na época da escola?",
+        "speaker": "A",
+        "next": [
+          "r-4434c34cb8f44a24"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4434c34cb8f44a24",
+        "en": "No, I couldn't.",
+        "pt": "Não, não sabia.",
+        "speaker": "B",
+        "next": [
+          "r-abc0d2ad6efd4222"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-abc0d2ad6efd4222",
+        "en": "Who taught you later?",
+        "pt": "Quem ensinou você depois?",
+        "speaker": "A",
+        "next": [
+          "r-5b1bb7a41ba441ae"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5b1bb7a41ba441ae",
+        "en": "My uncle did.",
+        "pt": "Meu tio.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u08-ability-exam",
+    "level": "A2",
+    "target": "a2-u08-ability",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-74f2f7a8a5b44edf",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — As a child, he could ___ (swim).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0608960edc1c4301",
+          "value": "swim",
+          "variants": [],
+          "why": "Não flexione o verbo após could."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-47b6c7273e904b1b",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz cadarço no singular?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-67fb89e2c05d4304",
+          "value": "shoelace",
+          "variants": [],
+          "why": "Shoe indica o calçado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5ea81e3066e14dac",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I could skate but couldn't dive. O que eu não sabia fazer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-26d5fa2163984bcf",
+          "value": "Mergulhar.",
+          "variants": [
+            "Dive."
+          ],
+          "why": "Couldn't marca a limitação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e3a25552465b443b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Conte algo que sabia fazer aos nove anos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c58496b612014ba9",
+          "value": "At nine I could skip rope.",
+          "variants": [],
+          "why": "Combine idade e could."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a8e8d1a4c23f48b8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She could whistle.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e6c140a5375d46a7",
+          "value": "Ela sabia assobiar.",
+          "variants": [
+            "Ela conseguia assobiar."
+          ],
+          "why": "Could indica capacidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e73a98ec040c4f3f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem sabia plantar bananeira?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e0aa828e83084aec",
+          "value": "Jo.",
+          "variants": [],
+          "why": "Jo é o sujeito de could."
+        },
+        "source": "Jo could do a handstand, but Tim couldn't."
+      },
+      {
+        "version": 1,
+        "id": "r-7ac9c65dcc4f4225",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte sobre uma habilidade aos seis anos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d4379a0b595f41b9",
+          "value": "Could you read at six?",
+          "variants": [],
+          "why": "Comece com could e indique a idade."
+        }
+      }
+    ]
+  }
+}

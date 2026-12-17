@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-empty-frame",
+  "version": 1,
+  "level": "A2",
+  "name": "The Empty Frame",
+  "theme": "Mistério",
+  "size": "Curto",
+  "counts": [
+    50,
+    47
+  ],
+  "title": "The Empty Frame",
+  "genre": "Microconto",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 50,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-empty-frame-a81fe0e9",
+        "version": 1,
+        "en": "For years, an empty picture frame hung above the fireplace. Nobody in the family knew why.",
+        "pt": "Durante anos, uma moldura vazia ficou pendurada acima da lareira. Ninguém na família sabia o motivo.",
+        "alternatives": [
+          "Durante anos, uma moldura vazia ficou pendurada acima da lareira. Ninguém na família sabia a razão."
+        ],
+        "english": [
+          "For years, an empty picture frame hung above the fireplace. No one in the family knew why."
+        ],
+        "synonyms": [
+          [
+            "frame",
+            "moldura"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "For years indica quanto tempo a moldura ficou ali."
+      },
+      {
+        "id": "a2-text-the-empty-frame-67c8e904",
+        "version": 1,
+        "en": "One evening, Ben took it down to clean the glass. He found a date on the back.",
+        "pt": "Uma noite, Ben a tirou da parede para limpar o vidro. Encontrou uma data atrás.",
+        "alternatives": [
+          "Uma noite, Ben a tirou da parede para limpar o vidro. Encontrou uma data na parte de trás."
+        ],
+        "english": [
+          "One evening, Ben took it down to clean the glass. He discovered a date on the back."
+        ],
+        "synonyms": [
+          [
+            "glass",
+            "vidro"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "Took it down descreve a retirada de um objeto pendurado."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-empty-frame-fbdb2605",
+        "version": 1,
+        "en": "It was his birthday. When he turned off the light, a small handprint appeared on the glass.",
+        "pt": "Era o aniversário dele. Quando apagou a luz, uma pequena marca de mão apareceu no vidro.",
+        "alternatives": [
+          "Era o aniversário do Ben. Quando apagou a luz, uma pequena marca de mão apareceu no vidro."
+        ],
+        "english": [
+          "It was his birthday. When he switched off the light, a small handprint appeared on the glass."
+        ],
+        "synonyms": [
+          [
+            "handprint",
+            "marca de mão"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "When introduz o momento em que a marca apareceu."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "frame · moldura",
+    "glass · vidro",
+    "handprint · marca de mão"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-empty-frame-question",
+      "version": 1,
+      "prompt": "O que apareceu no vidro?",
+      "value": "Uma marca de mão.",
+      "variants": [],
+      "why": "A marca surgiu depois que o rapaz apagou a luz."
+    }
+  ]
+}

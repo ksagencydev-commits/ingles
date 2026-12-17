@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-old-cinema",
+  "version": 1,
+  "level": "A2",
+  "name": "The Old Cinema",
+  "theme": "História",
+  "size": "Curto",
+  "counts": [
+    49,
+    53
+  ],
+  "title": "The Old Cinema",
+  "genre": "Memória de família",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 49,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-old-cinema-b46d468a",
+        "version": 1,
+        "en": "My grandmother grew up in a village with a tiny cinema. The owner sometimes accepted food instead of money.",
+        "pt": "Minha avó cresceu em uma vila com um cinema bem pequeno. O dono às vezes aceitava comida em vez de dinheiro.",
+        "alternatives": [
+          "Minha avó cresceu em uma vila com um cinema bem pequeno. O proprietário às vezes aceitava comida em vez de dinheiro."
+        ],
+        "english": [
+          "My grandmother grew up in a village with a very small cinema. The owner sometimes accepted food instead of money."
+        ],
+        "synonyms": [
+          [
+            "owner",
+            "dono"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Grew up é o passado de grow up."
+      },
+      {
+        "id": "a2-text-the-old-cinema-fbf4ab27",
+        "version": 1,
+        "en": "On Saturday afternoons she carried three eggs in a basket and got a ticket in return.",
+        "pt": "Nas tardes de sábado ela levava três ovos em uma cesta e recebia um ingresso em troca.",
+        "alternatives": [
+          "Nas tardes de sábado ela levava três ovos numa cesta e recebia um ingresso em troca."
+        ],
+        "english": [
+          "On Saturday afternoons she carried three eggs in a basket and received a ticket in return."
+        ],
+        "synonyms": [
+          [
+            "in return",
+            "em troca"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "three"
+        ],
+        "weight": 33,
+        "why": "On com o plural afternoons expressa um hábito."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-old-cinema-a6c2f4f7",
+        "version": 1,
+        "en": "She remembers the films, but she remembers the smell of fresh bread even better.",
+        "pt": "Ela se lembra dos filmes, mas se lembra ainda melhor do cheiro de pão fresco.",
+        "alternatives": [
+          "Ela se lembra dos filmes, mas se lembra ainda melhor do cheiro de pão recém-feito."
+        ],
+        "english": [
+          "She remembers the films, but she remembers the scent of fresh bread even better."
+        ],
+        "synonyms": [
+          [
+            "even better",
+            "ainda melhor"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Even reforça a diferença entre as lembranças."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "owner · dono",
+    "in return · em troca",
+    "even better · ainda melhor"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-old-cinema-question",
+      "version": 1,
+      "prompt": "Como a avó pagava a entrada?",
+      "value": "Ela levava ovos.",
+      "variants": [],
+      "why": "O dono aceitava alimentos em troca de ingressos."
+    }
+  ]
+}

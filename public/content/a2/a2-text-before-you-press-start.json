@@ -1,0 +1,108 @@
+{
+  "id": "a2-text-before-you-press-start",
+  "version": 1,
+  "level": "A2",
+  "name": "Before You Press Start",
+  "theme": "Tecnologia",
+  "size": "Curto",
+  "counts": [
+    50,
+    52
+  ],
+  "title": "Before You Press Start",
+  "genre": "Instruções",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 50,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-before-you-press-start-4014f810",
+        "version": 1,
+        "en": "Put the empty cup under the silver pipe. Make sure the water tank is at least half full.",
+        "pt": "Coloque a xícara vazia embaixo do tubo prateado. Verifique se o reservatório de água está pelo menos meio cheio.",
+        "alternatives": [
+          "Coloque a xícara vazia sob o tubo prateado. Verifique se o reservatório de água está pelo menos meio cheio."
+        ],
+        "english": [
+          "Put the empty cup under the silver pipe. Check that the water tank is at least half full."
+        ],
+        "synonyms": [
+          [
+            "tank",
+            "reservatório"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "At least estabelece o nível mínimo de água."
+      },
+      {
+        "id": "a2-text-before-you-press-start-e6fd478f",
+        "version": 1,
+        "en": "If the light is orange, wait a few seconds. It turns green when the machine is ready.",
+        "pt": "Se a luz estiver laranja, espere alguns segundos. Ela fica verde quando a máquina está pronta.",
+        "alternatives": [
+          "Se a luz estiver laranja, aguarde alguns segundos. Ela fica verde quando a máquina está pronta."
+        ],
+        "english": [
+          "If the light is orange, wait a few seconds. It goes green when the machine is ready."
+        ],
+        "synonyms": [
+          [
+            "ready",
+            "pronta"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Turn antes de uma cor indica mudança."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-before-you-press-start-3737d4bd",
+        "version": 1,
+        "en": "Press the start button once. Leave the cup in place until the last drop falls.",
+        "pt": "Aperte o botão de início uma vez. Deixe a xícara no lugar até cair a última gota.",
+        "alternatives": [
+          "Pressione o botão de início uma vez. Deixe a xícara no lugar até cair a última gota."
+        ],
+        "english": [
+          "Push the start button once. Leave the cup in place until the last drop falls."
+        ],
+        "synonyms": [
+          [
+            "drop",
+            "gota"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Until marca o fim da espera."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "tank · reservatório",
+    "ready · pronta",
+    "drop · gota"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-before-you-press-start-question",
+      "version": 1,
+      "prompt": "Quando a luz fica verde?",
+      "value": "Quando a máquina está pronta.",
+      "variants": [],
+      "why": "A luz laranja indica que é preciso esperar."
+    }
+  ]
+}

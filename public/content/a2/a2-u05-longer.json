@@ -1,0 +1,1087 @@
+{
+  "version": 1,
+  "id": "a2-u05-longer",
+  "level": "A2",
+  "unit": "a2-u05",
+  "title": "Comparativos longos",
+  "pt": "Escolha de hospedagem",
+  "objectives": [
+    "Comparar comodidades",
+    "Expressar menor intensidade"
+  ],
+  "requires": [
+    "a2-u05-shorter"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-96cd57df51454fd7",
+      "title": "Para que serve",
+      "body": "Ao planejar uma viagem, o preço é apenas uma parte da decisão. The cabin is more comfortable than the tent compara o conforto da cabana e da barraca. More fica antes da qualidade que você quer destacar."
+    },
+    {
+      "version": 1,
+      "id": "r-9e78b7c13a65440f",
+      "title": "Como usar",
+      "body": "Com a maioria dos adjetivos de três ou mais sílabas, mantenha a forma original e acrescente more antes dela. Vários adjetivos de duas sílabas, como useful, também seguem esse padrão. Para indicar grau inferior, troque more por less."
+    },
+    {
+      "version": 1,
+      "id": "r-94697ee68f9f4e98",
+      "title": "Compare e pratique",
+      "body": "The hostel is less expensive than the hotel significa que o albergue custa menos. Inverta os lugares e diga The hotel is more expensive than the hostel. O preço relativo continua o mesmo. Faça essa inversão com dois lugares onde já dormiu."
+    }
+  ],
+  "table": [
+    [
+      "comfortable",
+      "more comfortable"
+    ],
+    [
+      "expensive",
+      "less expensive"
+    ],
+    [
+      "useful",
+      "more useful"
+    ],
+    [
+      "private",
+      "more private"
+    ]
+  ],
+  "summary": "More e less mudam a intensidade sem alterar o adjetivo.",
+  "mistakes": [
+    "Evite comfortabler.",
+    "Use than antes do segundo lugar."
+  ],
+  "expressions": [
+    "more convenient",
+    "less expensive",
+    "much more useful"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a6ef123d0f4e487e",
+      "en": "Our room is more spacious.",
+      "pt": "Nosso quarto é mais espaçoso."
+    },
+    {
+      "version": 1,
+      "id": "r-ad27df35066149ab",
+      "en": "The farm is more peaceful.",
+      "pt": "A fazenda é mais tranquila."
+    },
+    {
+      "version": 1,
+      "id": "r-9b2079d02a3040cd",
+      "en": "This location is convenient.",
+      "pt": "Esta localização é prática."
+    },
+    {
+      "version": 1,
+      "id": "r-9d8578868d2249e2",
+      "en": "The cabin is more affordable.",
+      "pt": "A cabana tem preço mais acessível."
+    },
+    {
+      "version": 1,
+      "id": "r-90ec7e333b124ee1",
+      "en": "The service is reliable.",
+      "pt": "O serviço é confiável."
+    },
+    {
+      "version": 1,
+      "id": "r-4d9bd54424584303",
+      "en": "We need a private bathroom.",
+      "pt": "Precisamos de um banheiro privativo."
+    },
+    {
+      "version": 1,
+      "id": "r-a8863790d8224bfb",
+      "en": "The kitchen is shared.",
+      "pt": "A cozinha é compartilhada."
+    },
+    {
+      "version": 1,
+      "id": "r-c3b74fe396e84085",
+      "en": "We stayed in a cabin.",
+      "pt": "Ficamos numa cabana."
+    },
+    {
+      "version": 1,
+      "id": "r-8feaac0cf5e24de6",
+      "en": "The room has bunk beds.",
+      "pt": "O quarto tem beliches."
+    },
+    {
+      "version": 1,
+      "id": "r-366f83bbdd004b21",
+      "en": "Check the nightly rate.",
+      "pt": "Confira a diária."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-78f10ed8ce414179",
+      "level": "A2",
+      "en": "spacious",
+      "pt": "espaçoso",
+      "definition": "Com espaço para circular.",
+      "pronunciation": "spêi-chas",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-a6ef123d0f4e487e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spacious"
+      ],
+      "collocation": "spacious room",
+      "usage": "Com espaço para circular.",
+      "error": "Diga more spacious.",
+      "tts": "spacious"
+    },
+    {
+      "version": 1,
+      "id": "r-30236b44d05c4166",
+      "level": "A2",
+      "en": "peaceful",
+      "pt": "tranquilo",
+      "definition": "Com pouco barulho ou agitação.",
+      "pronunciation": "pís-fol",
+      "ipa": "/ˈpiːsfəl/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-ad27df35066149ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "peaceful"
+      ],
+      "collocation": "peaceful setting",
+      "usage": "Com pouco barulho ou agitação.",
+      "error": "Use apenas um l no fim.",
+      "tts": "peaceful"
+    },
+    {
+      "version": 1,
+      "id": "r-f4912378822e4c25",
+      "level": "A2",
+      "en": "convenient",
+      "pt": "prático",
+      "definition": "Que facilita uma tarefa ou deslocamento.",
+      "pronunciation": "can-ví-ni-ant",
+      "ipa": "/kənˈviːniənt/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-9b2079d02a3040cd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "convenient"
+      ],
+      "collocation": "convenient location",
+      "usage": "Que facilita uma tarefa ou deslocamento.",
+      "error": "Não confunda com comfortable.",
+      "tts": "convenient"
+    },
+    {
+      "version": 1,
+      "id": "r-cd222bfd390940ec",
+      "level": "A2",
+      "en": "affordable",
+      "pt": "acessível",
+      "definition": "De preço que cabe no orçamento.",
+      "pronunciation": "a-fór-da-bol",
+      "ipa": "/əˈfɔrdəbəl/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-9d8578868d2249e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "affordable"
+      ],
+      "collocation": "affordable rate",
+      "usage": "De preço que cabe no orçamento.",
+      "error": "Para acesso físico use accessible.",
+      "tts": "affordable"
+    },
+    {
+      "version": 1,
+      "id": "r-a237c0e8e8d94899",
+      "level": "A2",
+      "en": "reliable",
+      "pt": "confiável",
+      "definition": "Que funciona com regularidade.",
+      "pronunciation": "ri-lái-a-bol",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-90ec7e333b124ee1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reliable"
+      ],
+      "collocation": "reliable service",
+      "usage": "Que funciona com regularidade.",
+      "error": "Não escreva relyable.",
+      "tts": "reliable"
+    },
+    {
+      "version": 1,
+      "id": "r-2c1ad9c02c844480",
+      "level": "A2",
+      "en": "private",
+      "pt": "privativo",
+      "definition": "De uso exclusivo.",
+      "pronunciation": "prái-vat",
+      "ipa": "/ˈpraɪvət/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-4d9bd54424584303",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "private"
+      ],
+      "collocation": "private bathroom",
+      "usage": "De uso exclusivo.",
+      "error": "O final tem vogal fraca.",
+      "tts": "private"
+    },
+    {
+      "version": 1,
+      "id": "r-5a2a04aaf916460b",
+      "level": "A2",
+      "en": "shared",
+      "pt": "compartilhado",
+      "definition": "Usado por várias pessoas.",
+      "pronunciation": "chérd",
+      "ipa": "/ʃɛrd/",
+      "pos": "adjetivo",
+      "category": "Comparativos longos",
+      "example": "r-a8863790d8224bfb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shared"
+      ],
+      "collocation": "shared kitchen",
+      "usage": "Usado por várias pessoas.",
+      "error": "Mantenha o d final.",
+      "tts": "shared"
+    },
+    {
+      "version": 1,
+      "id": "r-870847d90c98461f",
+      "level": "A2",
+      "en": "cabin",
+      "pt": "cabana",
+      "definition": "Pequena casa rústica.",
+      "pronunciation": "ké-bin",
+      "ipa": "/ˈkæbɪn/",
+      "pos": "substantivo",
+      "category": "Comparativos longos",
+      "example": "r-c3b74fe396e84085",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cabin"
+      ],
+      "collocation": "wooden cabin",
+      "usage": "Pequena casa rústica.",
+      "error": "Use in para o interior.",
+      "tts": "cabin"
+    },
+    {
+      "version": 1,
+      "id": "r-8b7f69ceba04479f",
+      "level": "A2",
+      "en": "bunk bed",
+      "pt": "beliche",
+      "definition": "Cama em estrutura de dois andares.",
+      "pronunciation": "bânk béd",
+      "ipa": "/bʌŋk bɛd/",
+      "pos": "substantivo",
+      "category": "Comparativos longos",
+      "example": "r-8feaac0cf5e24de6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bunk bed"
+      ],
+      "collocation": "a bunk bed",
+      "usage": "Cama em estrutura de dois andares.",
+      "error": "Não confunda bunk com bank.",
+      "tts": "bunk bed"
+    },
+    {
+      "version": 1,
+      "id": "r-15985c4aa9384efc",
+      "level": "A2",
+      "en": "nightly rate",
+      "pt": "diária",
+      "definition": "Preço por noite de hospedagem.",
+      "pronunciation": "náit-li rêit",
+      "ipa": "/ˈnaɪtli reɪt/",
+      "pos": "expressão",
+      "category": "Comparativos longos",
+      "example": "r-366f83bbdd004b21",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nightly rate"
+      ],
+      "collocation": "check the nightly rate",
+      "usage": "Preço por noite de hospedagem.",
+      "error": "Nightly indica cada noite.",
+      "tts": "nightly rate"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-640e20c818a44dca",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-78f10ed8ce414179",
+      "example": "r-a6ef123d0f4e487e",
+      "front": "spacious",
+      "back": "espaçoso",
+      "category": "Comparativos longos",
+      "why": "Com espaço para circular."
+    },
+    {
+      "version": 1,
+      "id": "r-af5783f98a1b4177",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-30236b44d05c4166",
+      "example": "r-ad27df35066149ab",
+      "front": "peaceful",
+      "back": "tranquilo",
+      "category": "Comparativos longos",
+      "why": "Com pouco barulho ou agitação."
+    },
+    {
+      "version": 1,
+      "id": "r-c24f059b9639496f",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-f4912378822e4c25",
+      "example": "r-9b2079d02a3040cd",
+      "front": "convenient",
+      "back": "prático",
+      "category": "Comparativos longos",
+      "why": "Que facilita uma tarefa ou deslocamento."
+    },
+    {
+      "version": 1,
+      "id": "r-4ffb3e63dda14857",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-cd222bfd390940ec",
+      "example": "r-9d8578868d2249e2",
+      "front": "affordable",
+      "back": "acessível",
+      "category": "Comparativos longos",
+      "why": "De preço que cabe no orçamento."
+    },
+    {
+      "version": 1,
+      "id": "r-31855dabed6d4e30",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-a237c0e8e8d94899",
+      "example": "r-90ec7e333b124ee1",
+      "front": "reliable",
+      "back": "confiável",
+      "category": "Comparativos longos",
+      "why": "Que funciona com regularidade."
+    },
+    {
+      "version": 1,
+      "id": "r-98e6da9d2ee2476e",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-2c1ad9c02c844480",
+      "example": "r-4d9bd54424584303",
+      "front": "private",
+      "back": "privativo",
+      "category": "Comparativos longos",
+      "why": "De uso exclusivo."
+    },
+    {
+      "version": 1,
+      "id": "r-a2455bdb266e4784",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-5a2a04aaf916460b",
+      "example": "r-a8863790d8224bfb",
+      "front": "shared",
+      "back": "compartilhado",
+      "category": "Comparativos longos",
+      "why": "Usado por várias pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-abad1b678d734e0c",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-870847d90c98461f",
+      "example": "r-c3b74fe396e84085",
+      "front": "cabin",
+      "back": "cabana",
+      "category": "Comparativos longos",
+      "why": "Pequena casa rústica."
+    },
+    {
+      "version": 1,
+      "id": "r-f6820e08b35c4dd8",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-8b7f69ceba04479f",
+      "example": "r-8feaac0cf5e24de6",
+      "front": "bunk bed",
+      "back": "beliche",
+      "category": "Comparativos longos",
+      "why": "Cama em estrutura de dois andares."
+    },
+    {
+      "version": 1,
+      "id": "r-f74e96b4932848cb",
+      "level": "A2",
+      "lesson": "a2-u05-longer",
+      "word": "r-15985c4aa9384efc",
+      "example": "r-366f83bbdd004b21",
+      "front": "nightly rate",
+      "back": "diária",
+      "category": "Comparativos longos",
+      "why": "Preço por noite de hospedagem."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-ff397c9de84e4b42",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escolha",
+      "prompt": "The cabin is ___ comfortable than the tent. Escolha a opção de superioridade.",
+      "difficulty": 1,
+      "options": [
+        "more",
+        "most",
+        "less"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8ef59f2c55424200",
+        "value": "more",
+        "variants": [],
+        "why": "Comfortable pede more."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "longer",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c77f025fa98c4e53",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica preço menor?",
+      "difficulty": 1,
+      "options": [
+        "more expensive",
+        "less expensive",
+        "as expensive"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-87f6ff0aff09404f",
+        "value": "less expensive",
+        "variants": [],
+        "why": "Less reduz o grau."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "longer",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-22465e231a76405b",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escolha",
+      "prompt": "This map is ___ than that one.",
+      "difficulty": 1,
+      "options": [
+        "usefuller",
+        "more useful",
+        "most useful"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b34c55171c1c4127",
+        "value": "more useful",
+        "variants": [],
+        "why": "Useful combina com more."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "longer",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-78bd4312f7884300",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escolha",
+      "prompt": "Qual descrição promete uso exclusivo?",
+      "difficulty": 1,
+      "options": [
+        "shared kitchen",
+        "private bathroom",
+        "public pool"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ebde044c814d41f2",
+        "value": "private bathroom",
+        "variants": [],
+        "why": "Private limita o acesso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "longer",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7b2ef3b36a254058",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escolha",
+      "prompt": "The farm is more peaceful ___ the hostel.",
+      "difficulty": 1,
+      "options": [
+        "that",
+        "then",
+        "than"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1c98a2eaa39043b5",
+        "value": "than",
+        "variants": [],
+        "why": "A comparação nomeia o outro local."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "longer",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-68d5579121d0447f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Lacuna",
+      "prompt": "The hotel is ___ (mais prático, convenient) for us.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d9cbfb3fc7c040ac",
+        "value": "more convenient",
+        "variants": [],
+        "why": "Mantenha convenient inteiro."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "longer",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-78c74849b1ae469b",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Lacuna",
+      "prompt": "The signal is ___ (menos confiável, reliable) upstairs.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b9370e3b12684393",
+        "value": "less reliable",
+        "variants": [],
+        "why": "Less reduz a confiança."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "longer",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe5f63e485604eb6",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Lacuna",
+      "prompt": "Our tent is ___ (mais espaçosa, spacious) than theirs.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6d98ad55b4c74a1c",
+        "value": "more spacious",
+        "variants": [],
+        "why": "Não adicione er."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "longer",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-14ff0b01dac446c9",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Lacuna",
+      "prompt": "A shared room is ___ (mais acessível, affordable) for me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b22440ed2d1b4bdd",
+        "value": "more affordable",
+        "variants": [],
+        "why": "O critério é o preço."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "longer",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a5448616e8fd48b6",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escrita",
+      "prompt": "Corrija The bed is more comfortabler.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b0c1017d8374875",
+        "value": "The bed is more comfortable.",
+        "variants": [],
+        "why": "Remova o r extra."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "longer",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e1178cfdf784d83",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escrita",
+      "prompt": "Inverta com more — A is less expensive than B.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fd8c713d41b54ccb",
+        "value": "B is more expensive than A.",
+        "variants": [],
+        "why": "Inverta as letras e o grau."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "longer",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf28c8c959b344b5",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Escrita",
+      "prompt": "Ordene começando por This — peaceful / is / more / this cabin.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-59b583b53537432b",
+        "value": "This cabin is more peaceful.",
+        "variants": [],
+        "why": "More vem junto do adjetivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "longer",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10aca6187d234655",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Tradução",
+      "prompt": "Traduza com less — O hotel é menos confortável.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7134f0ea638d4e17",
+        "value": "The hotel is less comfortable.",
+        "variants": [],
+        "why": "Less indica grau menor."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "longer",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2afcd140baa348f4",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Tradução",
+      "prompt": "Traduza — The kitchen is more spacious.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f818dc2b38364072",
+        "value": "A cozinha é mais espaçosa.",
+        "variants": [],
+        "why": "Spacious descreve o espaço."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "longer",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-370fe0c5edc74a9f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-longer",
+      "kind": "Tradução",
+      "prompt": "Traduza usando useful — Este mapa é mais útil.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b56282f16fe4fb3",
+        "value": "This map is more useful.",
+        "variants": [],
+        "why": "Useful não recebe er."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "longer",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-6b81aef5898340ed",
+    "en": "The hostel is less expensive than the cabin. However, the cabin has a private kitchen.",
+    "pt": "O albergue é mais barato que a cabana. Porém, a cabana tem cozinha privativa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-977e9c40551548f9",
+    "level": "A2",
+    "title": "Working away",
+    "en": "The lake house is more peaceful, but its internet is less reliable. Pia has two video calls tomorrow. She books the city hotel.",
+    "pt": "A casa do lago é mais tranquila, mas a internet é menos confiável. Pia tem duas videochamadas amanhã. Ela reserva o hotel da cidade.",
+    "question": "Quantas chamadas Pia tem amanhã?",
+    "answer": {
+      "version": 1,
+      "id": "r-dc4745d9dfcd424f",
+      "value": "Duas.",
+      "variants": [
+        "2"
+      ],
+      "why": "Two indica a quantidade."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Two indica a quantidade.",
+    "minutes": 1,
+    "vocabulary": [
+      "spacious",
+      "peaceful",
+      "convenient",
+      "affordable",
+      "reliable",
+      "private",
+      "shared",
+      "cabin",
+      "bunk bed",
+      "nightly rate"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0f6b3c87d8074f45",
+    "level": "A2",
+    "en": "A bunk bed costs twenty pounds. A private room costs fifty pounds per night.",
+    "pt": "Uma cama em beliche custa vinte libras. Um quarto privativo custa cinquenta libras por noite.",
+    "question": "Quanto custa o quarto privativo por noite em libras?",
+    "answer": {
+      "version": 1,
+      "id": "r-50d00eed17c44d47",
+      "value": "50",
+      "variants": [
+        "Fifty.",
+        "Cinquenta."
+      ],
+      "why": "Fifty se refere ao quarto."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-720fd5d733104482",
+    "level": "A2",
+    "prompt": "Compare duas hospedagens pelo conforto.",
+    "en": "The hotel is more comfortable than the hostel.",
+    "pt": "O hotel é mais confortável que o albergue.",
+    "criteria": [
+      "Use more comfortable",
+      "Inclua os dois locais"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "spacious",
+      "peaceful",
+      "convenient",
+      "affordable",
+      "reliable",
+      "private",
+      "shared",
+      "cabin",
+      "bunk bed",
+      "nightly rate"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-cf808bc85b374261",
+    "level": "A2",
+    "context": "Na reserva",
+    "objective": "Comparar comodidades;Expressar menor intensidade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-788c1dcb54a347ef",
+        "en": "Which room is more spacious?",
+        "pt": "Qual quarto é mais espaçoso?",
+        "speaker": "A",
+        "next": [
+          "r-ae45d03ed7694d04"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ae45d03ed7694d04",
+        "en": "Room ten.",
+        "pt": "O quarto dez.",
+        "speaker": "B",
+        "next": [
+          "r-6c204b4eac444de4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6c204b4eac444de4",
+        "en": "Is it more expensive?",
+        "pt": "É mais caro?",
+        "speaker": "A",
+        "next": [
+          "r-8347ac5ebfa24493"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8347ac5ebfa24493",
+        "en": "No, the rate is the same.",
+        "pt": "Não, a diária é igual.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u05-longer-exam",
+    "level": "A2",
+    "target": "a2-u05-longer",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-545d9eba03fe440a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete com menos — The tent is ___ convenient.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3f9f7987786440b2",
+          "value": "less",
+          "variants": [],
+          "why": "Less expressa menor praticidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ae30ead1f23f42cd",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga beliche em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-73ebc6c113fb4ed1",
+          "value": "bunk bed",
+          "variants": [],
+          "why": "Bed identifica a cama."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c73cfb735459480b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The cabin is less private than the flat. Qual oferece mais privacidade?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-61f85798d2c14574",
+          "value": "O apartamento.",
+          "variants": [
+            "Apartamento."
+          ],
+          "why": "Less private reduz a privacidade da cabana."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5b991e96e9e14a6b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Compare dois quartos usando peaceful.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-48c7e1100fec44d2",
+          "value": "Room six is more peaceful than room two.",
+          "variants": [],
+          "why": "Use more antes da qualidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-96f8bba9c836441e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The service is more reliable.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4b3a73bfc330421b",
+          "value": "O serviço é mais confiável.",
+          "variants": [],
+          "why": "Reliable indica confiança."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d7b2e61cc2de44bd",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual cômodo é compartilhado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-80b7a418c4664ec5",
+          "value": "Cozinha.",
+          "variants": [
+            "A cozinha."
+          ],
+          "why": "Shared acompanha kitchen."
+        },
+        "source": "The bathroom is private, but the kitchen is shared."
+      },
+      {
+        "version": 1,
+        "id": "r-795adf0cf6e241f0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Apresente uma vantagem do hotel com less.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-94a5a441038e478a",
+          "value": "The hotel is less expensive than the cabin.",
+          "variants": [],
+          "why": "Escolha um aspecto em que menos seja positivo."
+        }
+      }
+    ]
+  }
+}

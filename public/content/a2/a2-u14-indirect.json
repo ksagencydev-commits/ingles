@@ -1,0 +1,1103 @@
+{
+  "version": 1,
+  "id": "a2-u14-indirect",
+  "level": "A2",
+  "unit": "a2-u14",
+  "title": "Introdução às perguntas indiretas",
+  "pt": "Informações turísticas",
+  "objectives": [
+    "Pedir orientação com gentileza",
+    "Usar ordem afirmativa na pergunta interna"
+  ],
+  "requires": [
+    "a2-u14-suggestions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b4016a7ccc9b4b26",
+      "title": "Para que serve",
+      "body": "Para procurar um endereço, você pode perguntar Where is the bank? Uma abordagem mais suave é Could you tell me where the bank is? A abertura já indica que você está fazendo uma pergunta. Dentro dela, o sujeito the bank vem antes de is."
+    },
+    {
+      "version": 1,
+      "id": "r-0e8dc64c8f704fb9",
+      "title": "Como usar",
+      "body": "Em What time does the museum open?, does ajuda a formar a pergunta direta. Após Do you know, retire esse auxiliar e volte à forma opens. Diga Do you know what time the museum opens? O s acompanha o sujeito singular."
+    },
+    {
+      "version": 1,
+      "id": "r-fecccb6aa9574725",
+      "title": "Compare e pratique",
+      "body": "Quando a resposta possível é sim ou não, use if. Is the bank open? vira Do you know if the bank is open? Aqui if significa se e introduz uma dúvida. Pratique com Is the café open? e Where is the café?"
+    }
+  ],
+  "table": [
+    [
+      "lugar",
+      "where the bank is"
+    ],
+    [
+      "horário",
+      "when the bus leaves"
+    ],
+    [
+      "sim ou não",
+      "if it is open"
+    ],
+    [
+      "abertura",
+      "Could you tell me...?"
+    ]
+  ],
+  "summary": "Mantenha a ordem sujeito e verbo dentro da pergunta indireta.",
+  "mistakes": [
+    "Evite where is the bank depois de tell me.",
+    "Em where she lives, retire does e use lives."
+  ],
+  "expressions": [
+    "do you know",
+    "could you tell me",
+    "excuse me"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a0f3033adbf542ba",
+      "en": "Do you know where the tourist office is?",
+      "pt": "Sabe onde fica o posto de turismo?"
+    },
+    {
+      "version": 1,
+      "id": "r-cc9c32033f61460e",
+      "en": "Can you tell me what the exchange rate is?",
+      "pt": "Pode dizer qual é a taxa de câmbio?"
+    },
+    {
+      "version": 1,
+      "id": "r-8b697503ab2b414f",
+      "en": "We need local currency.",
+      "pt": "Precisamos de moeda local."
+    },
+    {
+      "version": 1,
+      "id": "r-a2bfd3f989ce4073",
+      "en": "Where is the nearest cash machine?",
+      "pt": "Onde fica o caixa eletrônico mais próximo?"
+    },
+    {
+      "version": 1,
+      "id": "r-147414857732429a",
+      "en": "Do you know the opening hours?",
+      "pt": "Sabe o horário de funcionamento?"
+    },
+    {
+      "version": 1,
+      "id": "r-4679f7a248ac4c03",
+      "en": "Do you know if there's an entrance fee?",
+      "pt": "Sabe se há taxa de entrada?"
+    },
+    {
+      "version": 1,
+      "id": "r-7832bb44a3254f1a",
+      "en": "Is there a bank nearby?",
+      "pt": "Há um banco por perto?"
+    },
+    {
+      "version": 1,
+      "id": "r-cc72cb50fff64c79",
+      "en": "Do you know if tickets are available?",
+      "pt": "Sabe se há ingressos disponíveis?"
+    },
+    {
+      "version": 1,
+      "id": "r-c1bcbb01f93946da",
+      "en": "Is the entrance accessible?",
+      "pt": "A entrada é acessível?"
+    },
+    {
+      "version": 1,
+      "id": "r-33c6909385f94ecc",
+      "en": "Do you know if there's wheelchair access?",
+      "pt": "Sabe se há acesso para cadeira de rodas?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-089eaecad56b4ed2",
+      "level": "A2",
+      "en": "tourist office",
+      "pt": "posto de turismo",
+      "definition": "Local de informação ao visitante.",
+      "pronunciation": "tú-rist ó-fis",
+      "ipa": "/ˈtʊrɪst ˈɔfɪs/",
+      "pos": "expressão",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-a0f3033adbf542ba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tourist office"
+      ],
+      "collocation": "find the tourist office",
+      "usage": "Local de informação ao visitante.",
+      "error": "Tourist fica no singular.",
+      "tts": "tourist office"
+    },
+    {
+      "version": 1,
+      "id": "r-5d795502e2f94e7a",
+      "level": "A2",
+      "en": "exchange rate",
+      "pt": "taxa de câmbio",
+      "definition": "Relação de valor entre moedas.",
+      "pronunciation": "ics-tchêindj rêit",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+      "pos": "expressão",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-cc9c32033f61460e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exchange rate"
+      ],
+      "collocation": "check the exchange rate",
+      "usage": "Relação de valor entre moedas.",
+      "error": "Rate aqui é taxa.",
+      "tts": "exchange rate"
+    },
+    {
+      "version": 1,
+      "id": "r-0b8db2ecb5dc41d4",
+      "level": "A2",
+      "en": "currency",
+      "pt": "moeda",
+      "definition": "Dinheiro usado numa região.",
+      "pronunciation": "câ-ran-si",
+      "ipa": "/ˈkɜrənsi/",
+      "pos": "substantivo",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-8b697503ab2b414f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "currency"
+      ],
+      "collocation": "local currency",
+      "usage": "Dinheiro usado numa região.",
+      "error": "Coin é a peça metálica.",
+      "tts": "currency"
+    },
+    {
+      "version": 1,
+      "id": "r-0d5035c936c94d00",
+      "level": "A2",
+      "en": "cash machine",
+      "pt": "caixa eletrônico",
+      "definition": "Máquina para sacar dinheiro.",
+      "pronunciation": "kéch ma-chín",
+      "ipa": "/kæʃ məˈʃiːn/",
+      "pos": "expressão",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-a2bfd3f989ce4073",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cash machine"
+      ],
+      "collocation": "nearest cash machine",
+      "usage": "Máquina para sacar dinheiro.",
+      "error": "ATM também é comum.",
+      "tts": "cash machine"
+    },
+    {
+      "version": 1,
+      "id": "r-312bea3d40ae4a9e",
+      "level": "A2",
+      "en": "opening hours",
+      "pt": "horário de funcionamento",
+      "definition": "Período de atendimento.",
+      "pronunciation": "ôu-pa-ning áu-erz",
+      "ipa": "/ˈoʊpənɪŋ aʊərz/",
+      "pos": "expressão",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-147414857732429a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "opening hours"
+      ],
+      "collocation": "check opening hours",
+      "usage": "Período de atendimento.",
+      "error": "Hours fica no plural.",
+      "tts": "opening hours"
+    },
+    {
+      "version": 1,
+      "id": "r-cd7de634b07f4d76",
+      "level": "A2",
+      "en": "entrance fee",
+      "pt": "taxa de entrada",
+      "definition": "Preço para entrar.",
+      "pronunciation": "én-trans fí",
+      "ipa": "/ˈɛntrəns fiː/",
+      "pos": "expressão",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-4679f7a248ac4c03",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "entrance fee"
+      ],
+      "collocation": "pay an entrance fee",
+      "usage": "Preço para entrar.",
+      "error": "Use an antes da expressão.",
+      "tts": "entrance fee"
+    },
+    {
+      "version": 1,
+      "id": "r-cf9b16590df24652",
+      "level": "A2",
+      "en": "nearby",
+      "pt": "por perto",
+      "definition": "A pouca distância.",
+      "pronunciation": "nir-bái",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pos": "advérbio",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-7832bb44a3254f1a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nearby"
+      ],
+      "collocation": "stay nearby",
+      "usage": "A pouca distância.",
+      "error": "Não acrescente to no fim.",
+      "tts": "nearby"
+    },
+    {
+      "version": 1,
+      "id": "r-ab2926f1e6114c2d",
+      "level": "A2",
+      "en": "available",
+      "pt": "disponível",
+      "definition": "Que ainda pode ser obtido.",
+      "pronunciation": "a-vêi-la-bol",
+      "ipa": "/əˈveɪləbəl/",
+      "pos": "adjetivo",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-cc72cb50fff64c79",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ],
+      "collocation": "tickets available",
+      "usage": "Que ainda pode ser obtido.",
+      "error": "Use be antes do adjetivo no predicado.",
+      "tts": "available"
+    },
+    {
+      "version": 1,
+      "id": "r-f46ab0d8ed2a48ec",
+      "level": "A2",
+      "en": "accessible",
+      "pt": "acessível",
+      "definition": "Que permite acesso sem barreiras no contexto.",
+      "pronunciation": "ac-sé-sa-bol",
+      "ipa": "/əkˈsɛsəbəl/",
+      "pos": "adjetivo",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-c1bcbb01f93946da",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accessible"
+      ],
+      "collocation": "accessible entrance",
+      "usage": "Que permite acesso sem barreiras no contexto.",
+      "error": "Use dois c e dois s.",
+      "tts": "accessible"
+    },
+    {
+      "version": 1,
+      "id": "r-3d15dd1c1cb94c7e",
+      "level": "A2",
+      "en": "wheelchair",
+      "pt": "cadeira de rodas",
+      "definition": "Cadeira com rodas para mobilidade.",
+      "pronunciation": "uíl-tchér",
+      "ipa": "/ˈwiːltʃɛr/",
+      "pos": "substantivo",
+      "category": "Introdução às perguntas indiretas",
+      "example": "r-33c6909385f94ecc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wheelchair"
+      ],
+      "collocation": "wheelchair access",
+      "usage": "Cadeira com rodas para mobilidade.",
+      "error": "Escreva junto.",
+      "tts": "wheelchair"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-e090c0b5b3c1497a",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-089eaecad56b4ed2",
+      "example": "r-a0f3033adbf542ba",
+      "front": "tourist office",
+      "back": "posto de turismo",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Local de informação ao visitante."
+    },
+    {
+      "version": 1,
+      "id": "r-66fa447a82264023",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-5d795502e2f94e7a",
+      "example": "r-cc9c32033f61460e",
+      "front": "exchange rate",
+      "back": "taxa de câmbio",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Relação de valor entre moedas."
+    },
+    {
+      "version": 1,
+      "id": "r-c56bb6b13c68497d",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-0b8db2ecb5dc41d4",
+      "example": "r-8b697503ab2b414f",
+      "front": "currency",
+      "back": "moeda",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Dinheiro usado numa região."
+    },
+    {
+      "version": 1,
+      "id": "r-eb8baae447334a28",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-0d5035c936c94d00",
+      "example": "r-a2bfd3f989ce4073",
+      "front": "cash machine",
+      "back": "caixa eletrônico",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Máquina para sacar dinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-299050b0759e43a5",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-312bea3d40ae4a9e",
+      "example": "r-147414857732429a",
+      "front": "opening hours",
+      "back": "horário de funcionamento",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Período de atendimento."
+    },
+    {
+      "version": 1,
+      "id": "r-d6fed10397f043cb",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-cd7de634b07f4d76",
+      "example": "r-4679f7a248ac4c03",
+      "front": "entrance fee",
+      "back": "taxa de entrada",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Preço para entrar."
+    },
+    {
+      "version": 1,
+      "id": "r-a87ce8f51b434cc2",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-cf9b16590df24652",
+      "example": "r-7832bb44a3254f1a",
+      "front": "nearby",
+      "back": "por perto",
+      "category": "Introdução às perguntas indiretas",
+      "why": "A pouca distância."
+    },
+    {
+      "version": 1,
+      "id": "r-8ba4d44c157b4bd8",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-ab2926f1e6114c2d",
+      "example": "r-cc72cb50fff64c79",
+      "front": "available",
+      "back": "disponível",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Que ainda pode ser obtido."
+    },
+    {
+      "version": 1,
+      "id": "r-cddc8605f9e34540",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-f46ab0d8ed2a48ec",
+      "example": "r-c1bcbb01f93946da",
+      "front": "accessible",
+      "back": "acessível",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Que permite acesso sem barreiras no contexto."
+    },
+    {
+      "version": 1,
+      "id": "r-3aba687f5bc74c54",
+      "level": "A2",
+      "lesson": "a2-u14-indirect",
+      "word": "r-3d15dd1c1cb94c7e",
+      "example": "r-33c6909385f94ecc",
+      "front": "wheelchair",
+      "back": "cadeira de rodas",
+      "category": "Introdução às perguntas indiretas",
+      "why": "Cadeira com rodas para mobilidade."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f8ea0380c3724596",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escolha",
+      "prompt": "Could you tell me where ___?",
+      "difficulty": 1,
+      "options": [
+        "is the bank",
+        "the bank is",
+        "does the bank"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1c673f95d9304441",
+        "value": "the bank is",
+        "variants": [],
+        "why": "Sujeito antes de is."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "indirect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cb659a8d1594827",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escolha",
+      "prompt": "Do you know when the bus ___?",
+      "difficulty": 1,
+      "options": [
+        "leave",
+        "does leave",
+        "leaves"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-85c9935d8ba74573",
+        "value": "leaves",
+        "variants": [],
+        "why": "Bus singular pede s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "indirect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d04af726986d4ae0",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escolha",
+      "prompt": "Qual palavra introduz uma dúvida de sim ou não?",
+      "difficulty": 1,
+      "options": [
+        "if",
+        "what",
+        "where"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-36e219eedaf34b8a",
+        "value": "if",
+        "variants": [],
+        "why": "If equivale a se."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "indirect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-09139abe34504e35",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escolha",
+      "prompt": "Do you know where the lockers ___?",
+      "difficulty": 1,
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a344683fdee9458a",
+        "value": "are",
+        "variants": [],
+        "why": "Lockers está no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "indirect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a215189a6d8c4a00",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escolha",
+      "prompt": "Qual é uma pergunta indireta bem formada?",
+      "difficulty": 1,
+      "options": [
+        "Do you know where does he live?",
+        "Do you know where lives he?",
+        "Do you know where he lives?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-76a14c95fd7e4966",
+        "value": "Do you know where he lives?",
+        "variants": [],
+        "why": "A parte interna segue a ordem afirmativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "indirect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95f03e3039df48c5",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Lacuna",
+      "prompt": "Do you know ___ (se) the shop is open?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-120d73ab94bf4f31",
+        "value": "if",
+        "variants": [
+          "whether"
+        ],
+        "why": "If ou whether introduz a dúvida."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "indirect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37c3ad46df1d4c65",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Lacuna",
+      "prompt": "Could you tell me where the museum ___ (be, presente)?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e627482cbea94e23",
+        "value": "is",
+        "variants": [],
+        "why": "The museum vem antes de is."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "indirect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc9d9b7e26164e5d",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Lacuna",
+      "prompt": "Do you know what time the tour ___ (start, presente)?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7b01f1681cb64c10",
+        "value": "starts",
+        "variants": [],
+        "why": "Tour é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "indirect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aaad28b2e0de45d5",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Lacuna",
+      "prompt": "Could you tell ___ (me, em inglês) when it closes?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec2f000ccc2b4981",
+        "value": "me",
+        "variants": [],
+        "why": "Me indica quem recebe a informação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "indirect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-207162f068e54386",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escrita",
+      "prompt": "Corrija Do you know where is the café?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-508eb1508a6e4793",
+        "value": "Do you know where the café is?",
+        "variants": [
+          "Do you know where the cafe is?"
+        ],
+        "why": "Coloque is no fim."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "indirect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a90448f271ce4648",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escrita",
+      "prompt": "Comece Is the lift working? com Do you know if.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7f47dbc70a6d4e02",
+        "value": "Do you know if the lift is working?",
+        "variants": [],
+        "why": "O sujeito precede is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "indirect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-56507d50980d469f",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Escrita",
+      "prompt": "Reescreva When does the ferry leave? começando com Could you tell me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6de3d89032a94f4d",
+        "value": "Could you tell me when the ferry leaves?",
+        "variants": [],
+        "why": "Remova does e acrescente s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "indirect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-30a915f7cf8c4e5a",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Tradução",
+      "prompt": "Traduza — Do you know where the bank is?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4d324ac264d415b",
+        "value": "Você sabe onde fica o banco?",
+        "variants": [
+          "Sabe onde fica o banco?",
+          "Você sabe onde é o banco?"
+        ],
+        "why": "Where pede o local."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "indirect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fa0d75873740403e",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Tradução",
+      "prompt": "Traduza com Do you know if — Sabe se está aberto?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d0f93a0a4d34ceb",
+        "value": "Do you know if it's open?",
+        "variants": [
+          "Do you know if it is open?"
+        ],
+        "why": "If introduz a dúvida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "indirect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95002d99f7ab489c",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-indirect",
+      "kind": "Tradução",
+      "prompt": "Traduza com Could you tell me — Poderia me dizer quando começa o passeio? Use tour.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-811e2c1bf838443d",
+        "value": "Could you tell me when the tour starts?",
+        "variants": [
+          "Could you tell me when the tour begins?"
+        ],
+        "why": "The tour vem antes do verbo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "indirect",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-24c83fdd13d54523",
+    "en": "Excuse me, could you tell me where the tourist office is? Do you know if it's open today?",
+    "pt": "Com licença, poderia me dizer onde fica o posto de turismo? Sabe se está aberto hoje?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-ae44ebfb6e624fd6",
+    "level": "A2",
+    "title": "Two entrances",
+    "en": "I asked the guide where the accessible entrance was. She showed me a ramp next to the garden. The main entrance has steps.",
+    "pt": "Perguntei à guia onde ficava a entrada acessível. Ela me mostrou uma rampa ao lado do jardim. A entrada principal tem degraus.",
+    "question": "Ao lado de que lugar fica a rampa?",
+    "answer": {
+      "version": 1,
+      "id": "r-8380bb68955d4de0",
+      "value": "Jardim.",
+      "variants": [
+        "Do jardim.",
+        "O jardim."
+      ],
+      "why": "Next to the garden localiza a rampa."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Next to the garden localiza a rampa.",
+    "minutes": 1,
+    "vocabulary": [
+      "tourist office",
+      "exchange rate",
+      "currency",
+      "cash machine",
+      "opening hours",
+      "entrance fee",
+      "nearby",
+      "available",
+      "accessible",
+      "wheelchair"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-eee125cf05574d8a",
+    "level": "A2",
+    "en": "Do you know what time the bank closes? Yes, it closes at four today, not five.",
+    "pt": "Sabe a que horas o banco fecha? Sim, hoje fecha às quatro, não às cinco.",
+    "question": "A que horas o banco fecha hoje?",
+    "answer": {
+      "version": 1,
+      "id": "r-22dc107a0ef1425a",
+      "value": "Às quatro.",
+      "variants": [
+        "Quatro.",
+        "4"
+      ],
+      "why": "Four é a hora confirmada."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-0d3c079c71d54856",
+    "level": "A2",
+    "prompt": "Pergunte onde fica uma loja e se está aberta.",
+    "en": "Could you tell me where the shop is? Do you know if it's open?",
+    "pt": "Pode me dizer onde fica a loja? Sabe se está aberta?",
+    "criteria": [
+      "Use where para o local",
+      "Use if para a segunda dúvida"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "tourist office",
+      "exchange rate",
+      "currency",
+      "cash machine",
+      "opening hours",
+      "entrance fee",
+      "nearby",
+      "available",
+      "accessible",
+      "wheelchair"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b9a049d2fd194028",
+    "level": "A2",
+    "context": "No posto turístico",
+    "objective": "Pedir orientação com gentileza;Usar ordem afirmativa na pergunta interna",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-037f7def053c4e55",
+        "en": "Do you know if tickets are available?",
+        "pt": "Sabe se há ingressos disponíveis?",
+        "speaker": "A",
+        "next": [
+          "r-08b5ca9217304997"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-08b5ca9217304997",
+        "en": "Yes, for the afternoon tour.",
+        "pt": "Sim, para o passeio da tarde.",
+        "speaker": "B",
+        "next": [
+          "r-b97196a8b90546a4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b97196a8b90546a4",
+        "en": "Could you tell me when it starts?",
+        "pt": "Poderia me dizer quando começa?",
+        "speaker": "A",
+        "next": [
+          "r-e5da8869e7cc4f32"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e5da8869e7cc4f32",
+        "en": "At two thirty.",
+        "pt": "Às duas e meia.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u14-indirect-exam",
+    "level": "A2",
+    "target": "a2-u14-indirect",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ed0b67691d204472",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Do you know where the buses ___ (stop, presente)?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c0a0fec205114aa7",
+          "value": "stop",
+          "variants": [],
+          "why": "Buses pede a forma plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-84be306fa0b14d50",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz taxa de entrada em duas palavras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a98c5eaf41854777",
+          "value": "entrance fee",
+          "variants": [],
+          "why": "Fee indica cobrança."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-efbd3c39571d4981",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Do you know if the gallery is free? Yes, on Sundays. Em quais dias a entrada é gratuita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7ed3a5c608064232",
+          "value": "Aos domingos.",
+          "variants": [
+            "Domingos.",
+            "Domingo."
+          ],
+          "why": "On Sundays indica recorrência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-60e02e29049a4492",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Pergunte indiretamente onde fica o caixa eletrônico.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2477dc2ac6a545ec",
+          "value": "Could you tell me where the cash machine is?",
+          "variants": [],
+          "why": "Use ordem afirmativa após where."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9f0dce20a4e7492c",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Do you know when it opens?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-97c93ff2ec8e4582",
+          "value": "Sabe quando abre?",
+          "variants": [
+            "Você sabe quando abre?",
+            "Você sabe quando ele abre?"
+          ],
+          "why": "When pede informação de tempo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3d53590e80614987",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é o preço da entrada em libras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f027f69504964698",
+          "value": "Cinco.",
+          "variants": [
+            "5"
+          ],
+          "why": "Five pounds é o valor informado."
+        },
+        "source": "Could you tell me what the entrance fee is? It's five pounds."
+      },
+      {
+        "version": 1,
+        "id": "r-d206d1aa53f9401e",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se há acesso para cadeira de rodas com Do you know.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-55262d7b9ee9456f",
+          "value": "Do you know if there's wheelchair access?",
+          "variants": [],
+          "why": "Inclua if e mantenha a ordem afirmativa."
+        }
+      }
+    ]
+  }
+}

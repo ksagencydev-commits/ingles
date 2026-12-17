@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-screen",
+  "title": "Tela congelada",
+  "level": "A2",
+  "context": "Uma amiga tenta ajudar por telefone.",
+  "objective": "Explique o que aconteceu antes da falha.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-screen-start",
+      "speaker": "Bia",
+      "en": "What were you doing when the screen froze?",
+      "pt": "O que você estava fazendo quando a tela travou?",
+      "next": [
+        "a2-conversation-screen-a",
+        "a2-conversation-screen-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-screen-a",
+      "speaker": "Você",
+      "en": "I was opening a large file.",
+      "pt": "Eu estava abrindo um arquivo grande.",
+      "next": [
+        "a2-conversation-screen-aend"
+      ],
+      "why": "Was opening descreve a ação em andamento quando houve a falha."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-screen-aend",
+      "speaker": "Bia",
+      "en": "Let's try a smaller file first.",
+      "pt": "Vamos tentar um arquivo menor primeiro.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-screen-b",
+      "speaker": "Você",
+      "en": "I was in a call, but I could still hear everyone.",
+      "pt": "Eu estava em uma chamada, mas ainda conseguia ouvir todo mundo.",
+      "next": [
+        "a2-conversation-screen-bend"
+      ],
+      "why": "Could indica uma capacidade naquele momento do passado."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-screen-bend",
+      "speaker": "Bia",
+      "en": "So the sound was working. That's useful to know.",
+      "pt": "Então o som estava funcionando. É bom saber disso.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Bia",
+    "Você"
+  ],
+  "vocabulary": [
+    "freeze=travar",
+    "file=arquivo"
+  ],
+  "expressions": [
+    "I was opening a large file.=Eu estava abrindo um arquivo grande.",
+    "I was in a call, but I could still hear everyone.=Eu estava em uma chamada, mas ainda conseguia ouvir todo mundo."
+  ]
+}

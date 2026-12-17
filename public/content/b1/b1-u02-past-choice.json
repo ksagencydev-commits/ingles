@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u02-past-choice",
+  "level": "B1",
+  "unit": "b1-u02",
+  "title": "Comparação com Simple Past",
+  "pt": "Histórias de viagem",
+  "objectives": [
+    "Alternar experiência geral e detalhe datado",
+    "Distinguir períodos abertos e encerrados"
+  ],
+  "requires": [
+    "b1-u02-markers"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e0024a8a62654cad",
+      "title": "Para que serve",
+      "body": "Have you been to Peru? abre uma conversa sobre a vida até agora. A pessoa responde Yes, I have. Para saber quando, mude para When did you go? O falante passa da existência da experiência para um episódio específico."
+    },
+    {
+      "version": 1,
+      "id": "r-ecc87f8f9bea4538",
+      "title": "Como usar",
+      "body": "Use o Simple Past com last summer, yesterday ou um ano encerrado. Com so far this year, o balanço alcança o presente. This morning pode acompanhar os dois tempos. Às dez da manhã, o período ainda está aberto. Às quatro da tarde, já terminou."
+    },
+    {
+      "version": 1,
+      "id": "r-b0e71adde559445d",
+      "title": "Compare e pratique",
+      "body": "Compare Jo has gone to Lima e Jo has been to Lima. Na primeira leitura usual, Jo foi e ainda está fora. Na segunda, fala-se de uma visita já realizada. Faça uma pergunta geral com have e outra de detalhe com did."
+    }
+  ],
+  "table": [
+    [
+      "experiência",
+      "Have you traveled abroad?"
+    ],
+    [
+      "detalhe",
+      "When did you go?"
+    ],
+    [
+      "período aberto",
+      "so far this month"
+    ],
+    [
+      "período fechado",
+      "last month"
+    ]
+  ],
+  "summary": "Use o contexto para decidir se o tempo ainda vai até agora.",
+  "mistakes": [
+    "Evite I've visited Peru last year.",
+    "Após did use a base, como did you go."
+  ],
+  "expressions": [
+    "on my first trip",
+    "twice so far",
+    "last spring"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-76dbdb678efc48a9",
+      "en": "Have you traveled abroad?",
+      "pt": "Já viajou para o exterior?"
+    },
+    {
+      "version": 1,
+      "id": "r-5ea7216a98a64cdc",
+      "en": "We backpacked across Europe in May.",
+      "pt": "Viajamos de mochila pela Europa em maio."
+    },
+    {
+      "version": 1,
+      "id": "r-69af0c8b0fa84c6d",
+      "en": "We crossed the border at noon.",
+      "pt": "Cruzamos a fronteira ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-2d79b1d45264417f",
+      "en": "I've driven along this coast twice.",
+      "pt": "Dirigi por este litoral duas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-c204716dcf184eba",
+      "en": "We traveled inland last week.",
+      "pt": "Viajamos para o interior na semana passada."
+    },
+    {
+      "version": 1,
+      "id": "r-acc7bd89c7384060",
+      "en": "I stayed with a host family in July.",
+      "pt": "Fiquei com uma família anfitriã em julho."
+    },
+    {
+      "version": 1,
+      "id": "r-d7d8c775739b4d79",
+      "en": "We've booked a homestay.",
+      "pt": "Reservamos hospedagem em casa de família."
+    },
+    {
+      "version": 1,
+      "id": "r-f512314a04f54c7d",
+      "en": "It was a memorable journey.",
+      "pt": "Foi uma viagem marcante."
+    },
+    {
+      "version": 1,
+      "id": "r-8acb28a754a542c4",
+      "en": "I got lost downtown yesterday.",
+      "pt": "Perdi-me no centro ontem."
+    },
+    {
+      "version": 1,
+      "id": "r-f52276796e7643d0",
+      "en": "We returned home on Sunday.",
+      "pt": "Voltamos para casa no domingo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-868d0075f21b485e",
+      "level": "B1",
+      "en": "abroad",
+      "pt": "no exterior",
+      "definition": "Fora do próprio país.",
+      "pronunciation": "a-bród",
+      "ipa": "/əˈbrɔd/",
+      "pos": "advérbio",
+      "category": "Comparação com Simple Past",
+      "example": "r-76dbdb678efc48a9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "abroad"
+      ],
+      "collocation": "travel abroad",
+      "usage": "Fora do próprio país.",
+      "error": "Não acrescente to após travel.",
+      "tts": "abroad"
+    },
+    {
+      "version": 1,
+      "id": "r-6ea2bbd477e942b4",
+      "level": "B1",
+      "en": "backpack",
+      "pt": "viajar de mochila",
+      "definition": "Viajar levando uma mochila.",
+      "pronunciation": "bék-pék",
+      "ipa": "/ˈbækpæk/",
+      "pos": "verbo",
+      "category": "Comparação com Simple Past",
+      "example": "r-5ea7216a98a64cdc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backpack"
+      ],
+      "collocation": "backpack across Europe",
+      "usage": "Viajar levando uma mochila.",
+      "error": "Aqui é verbo, não objeto.",
+      "tts": "backpack"
+    },
+    {
+      "version": 1,
+      "id": "r-7c36b4e09fb042cc",
+      "level": "B1",
+      "en": "border",
+      "pt": "fronteira",
+      "definition": "Limite entre territórios.",
+      "pronunciation": "bór-der",
+      "ipa": "/ˈbɔrdər/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-69af0c8b0fa84c6d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "border"
+      ],
+      "collocation": "cross a border",
+      "usage": "Limite entre territórios.",
+      "error": "Não confunda com board.",
+      "tts": "border"
+    },
+    {
+      "version": 1,
+      "id": "r-060e79586da54bfa",
+      "level": "B1",
+      "en": "coast",
+      "pt": "litoral",
+      "definition": "Faixa de terra junto ao mar.",
+      "pronunciation": "côust",
+      "ipa": "/koʊst/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-2d79b1d45264417f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "coast"
+      ],
+      "collocation": "along the coast",
+      "usage": "Faixa de terra junto ao mar.",
+      "error": "Cost significa custo.",
+      "tts": "coast"
+    },
+    {
+      "version": 1,
+      "id": "r-6d6b10e6846b4663",
+      "level": "B1",
+      "en": "inland",
+      "pt": "para o interior",
+      "definition": "Em direção oposta ao litoral.",
+      "pronunciation": "in-lénd",
+      "ipa": "/ˌɪnˈlænd/",
+      "pos": "advérbio",
+      "category": "Comparação com Simple Past",
+      "example": "r-c204716dcf184eba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inland"
+      ],
+      "collocation": "travel inland",
+      "usage": "Em direção oposta ao litoral.",
+      "error": "Dispensa to quando é advérbio.",
+      "tts": "inland"
+    },
+    {
+      "version": 1,
+      "id": "r-b83d0cd779dc43de",
+      "level": "B1",
+      "en": "host family",
+      "pt": "família anfitriã",
+      "definition": "Família que acolhe um visitante.",
+      "pronunciation": "hôust fé-ma-li",
+      "ipa": "/hoʊst ˈfæməli/",
+      "pos": "expressão",
+      "category": "Comparação com Simple Past",
+      "example": "r-acc7bd89c7384060",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "host family"
+      ],
+      "collocation": "stay with a host family",
+      "usage": "Família que acolhe um visitante.",
+      "error": "Use with antes da família.",
+      "tts": "host family"
+    },
+    {
+      "version": 1,
+      "id": "r-3b0e8d143d82493b",
+      "level": "B1",
+      "en": "homestay",
+      "pt": "hospedagem em casa de família",
+      "definition": "Estadia na casa de moradores locais.",
+      "pronunciation": "hôum-stêi",
+      "ipa": "/ˈhoʊmsteɪ/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-d7d8c775739b4d79",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "homestay"
+      ],
+      "collocation": "book a homestay",
+      "usage": "Estadia na casa de moradores locais.",
+      "error": "Escreva junto.",
+      "tts": "homestay"
+    },
+    {
+      "version": 1,
+      "id": "r-8d5652044113489c",
+      "level": "B1",
+      "en": "memorable",
+      "pt": "marcante",
+      "definition": "Que permanece na lembrança.",
+      "pronunciation": "mé-ma-ra-bol",
+      "ipa": "/ˈmɛmərəbəl/",
+      "pos": "adjetivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-f512314a04f54c7d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "memorable"
+      ],
+      "collocation": "memorable journey",
+      "usage": "Que permanece na lembrança.",
+      "error": "Não confunda com memorial.",
+      "tts": "memorable"
+    },
+    {
+      "version": 1,
+      "id": "r-2e637bc811814b75",
+      "level": "B1",
+      "en": "get lost",
+      "pt": "perder-se",
+      "definition": "Deixar de saber o caminho.",
+      "pronunciation": "guét lóst",
+      "ipa": "/ɡɛt lɔst/",
+      "pos": "expressão",
+      "category": "Comparação com Simple Past",
+      "example": "r-8acb28a754a542c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get lost"
+      ],
+      "collocation": "get lost downtown",
+      "usage": "Deixar de saber o caminho.",
+      "error": "No passado use got lost.",
+      "tts": "get lost"
+    },
+    {
+      "version": 1,
+      "id": "r-bb309fd2b3464768",
+      "level": "B1",
+      "en": "return home",
+      "pt": "voltar para casa",
+      "definition": "Regressar à residência.",
+      "pronunciation": "ri-târn hôum",
+      "ipa": "/rɪˈtɜrn hoʊm/",
+      "pos": "expressão",
+      "category": "Comparação com Simple Past",
+      "example": "r-f52276796e7643d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "return home"
+      ],
+      "collocation": "return home safely",
+      "usage": "Regressar à residência.",
+      "error": "Não use to antes de home.",
+      "tts": "return home"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9f71ca10b24c4639",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-868d0075f21b485e",
+      "example": "r-76dbdb678efc48a9",
+      "front": "abroad",
+      "back": "no exterior",
+      "category": "Comparação com Simple Past",
+      "why": "Fora do próprio país."
+    },
+    {
+      "version": 1,
+      "id": "r-f82b86d2f34c408e",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-6ea2bbd477e942b4",
+      "example": "r-5ea7216a98a64cdc",
+      "front": "backpack",
+      "back": "viajar de mochila",
+      "category": "Comparação com Simple Past",
+      "why": "Viajar levando uma mochila."
+    },
+    {
+      "version": 1,
+      "id": "r-38c79360828e4687",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-7c36b4e09fb042cc",
+      "example": "r-69af0c8b0fa84c6d",
+      "front": "border",
+      "back": "fronteira",
+      "category": "Comparação com Simple Past",
+      "why": "Limite entre territórios."
+    },
+    {
+      "version": 1,
+      "id": "r-f872a62f4d2942f4",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-060e79586da54bfa",
+      "example": "r-2d79b1d45264417f",
+      "front": "coast",
+      "back": "litoral",
+      "category": "Comparação com Simple Past",
+      "why": "Faixa de terra junto ao mar."
+    },
+    {
+      "version": 1,
+      "id": "r-d7ccb2d44b624a0a",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-6d6b10e6846b4663",
+      "example": "r-c204716dcf184eba",
+      "front": "inland",
+      "back": "para o interior",
+      "category": "Comparação com Simple Past",
+      "why": "Em direção oposta ao litoral."
+    },
+    {
+      "version": 1,
+      "id": "r-5226ab4a713443e4",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-b83d0cd779dc43de",
+      "example": "r-acc7bd89c7384060",
+      "front": "host family",
+      "back": "família anfitriã",
+      "category": "Comparação com Simple Past",
+      "why": "Família que acolhe um visitante."
+    },
+    {
+      "version": 1,
+      "id": "r-00d4f8b5ce064a5e",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-3b0e8d143d82493b",
+      "example": "r-d7d8c775739b4d79",
+      "front": "homestay",
+      "back": "hospedagem em casa de família",
+      "category": "Comparação com Simple Past",
+      "why": "Estadia na casa de moradores locais."
+    },
+    {
+      "version": 1,
+      "id": "r-e744b0efb4db4c33",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-8d5652044113489c",
+      "example": "r-f512314a04f54c7d",
+      "front": "memorable",
+      "back": "marcante",
+      "category": "Comparação com Simple Past",
+      "why": "Que permanece na lembrança."
+    },
+    {
+      "version": 1,
+      "id": "r-b0561328aa0c4bea",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-2e637bc811814b75",
+      "example": "r-8acb28a754a542c4",
+      "front": "get lost",
+      "back": "perder-se",
+      "category": "Comparação com Simple Past",
+      "why": "Deixar de saber o caminho."
+    },
+    {
+      "version": 1,
+      "id": "r-eca0cce023734fdd",
+      "level": "B1",
+      "lesson": "b1-u02-past-choice",
+      "word": "r-bb309fd2b3464768",
+      "example": "r-f52276796e7643d0",
+      "front": "return home",
+      "back": "voltar para casa",
+      "category": "Comparação com Simple Past",
+      "why": "Regressar à residência."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-aa635f2ae9644b75",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escolha",
+      "prompt": "We ___ the border yesterday.",
+      "difficulty": 2,
+      "options": [
+        "have crossed",
+        "crossed",
+        "cross"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e00edc26378c4dc0",
+        "value": "crossed",
+        "variants": [],
+        "why": "Yesterday encerra o período."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7eb436faac9e45d5",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escolha",
+      "prompt": "Have you ever ___ abroad?",
+      "difficulty": 2,
+      "options": [
+        "been",
+        "went",
+        "was"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b4b9a033c40645e4",
+        "value": "been",
+        "variants": [],
+        "why": "Been indica experiência de visita."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5e6335e037941cf",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escolha",
+      "prompt": "When did you ___ home?",
+      "difficulty": 2,
+      "options": [
+        "returned",
+        "returning",
+        "return"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-59927a7d770b494f",
+        "value": "return",
+        "variants": [],
+        "why": "Após did use a base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf6578233f9b40a9",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escolha",
+      "prompt": "It's still June. We ___ twice so far this month.",
+      "difficulty": 2,
+      "options": [
+        "will travel",
+        "have traveled",
+        "travel"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-34e559a13b2c4cf2",
+        "value": "have traveled",
+        "variants": [],
+        "why": "So far inclui o presente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-526a47c0e13a43d6",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escolha",
+      "prompt": "Jo has gone to Lima. Qual leitura é mais natural?",
+      "difficulty": 2,
+      "options": [
+        "Ela ainda está fora.",
+        "Ela nunca viajou.",
+        "Ela voltou ontem."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-71a2d3ba83cd499f",
+        "value": "Ela ainda está fora.",
+        "variants": [],
+        "why": "Gone indica saída sem retorno informado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "past-choice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bd37274974954e0f",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Lacuna",
+      "prompt": "I ___ (visit) Peru in 2019.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c0ef699a5b154595",
+        "value": "visited",
+        "variants": [],
+        "why": "O ano terminou."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce35966910ee4e52",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Lacuna",
+      "prompt": "We have ___ (see) three cities so far.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cfa21ef255794778",
+        "value": "seen",
+        "variants": [],
+        "why": "See tem particípio seen."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f4319735188427f",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Lacuna",
+      "prompt": "When ___ (did ou have) they arrive last night?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-49e572e0798546fc",
+        "value": "did",
+        "variants": [],
+        "why": "Last night pede passado simples."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b3a9be92e7d04c5c",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Lacuna",
+      "prompt": "He has ___ (go) to the coast and isn't back.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-263ed33cd19144d2",
+        "value": "gone",
+        "variants": [],
+        "why": "A viagem ainda não terminou."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "past-choice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91c430fc31e64d56",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escrita",
+      "prompt": "Corrija I've traveled abroad last year mantendo last year.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86ad1549ebcf4ee7",
+        "value": "I traveled abroad last year.",
+        "variants": [
+          "I travelled abroad last year."
+        ],
+        "why": "Use passado simples."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d1b3ccf796014511",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escrita",
+      "prompt": "Pergunte pela data de They left on Friday usando When.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-65082d653d614215",
+        "value": "When did they leave?",
+        "variants": [],
+        "why": "Did exige leave."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b32c80f91514408f",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Escrita",
+      "prompt": "Transforme I visited Rome in May em pergunta de experiência com Have you ever e visit sem mês.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-53604a71b0584abf",
+        "value": "Have you ever visited Rome?",
+        "variants": [],
+        "why": "O período se amplia até agora."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "past-choice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bffbb6bbb89e44be",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza — I've been to Lisbon twice.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7ab3568ca52f45f3",
+        "value": "Já estive em Lisboa duas vezes.",
+        "variants": [
+          "Estive em Lisboa duas vezes.",
+          "Já fui a Lisboa duas vezes."
+        ],
+        "why": "Been to indica visita."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7a9a030eb264f54",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza com did — Quando você voltou para casa? Use return.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-917beb4c39874099",
+        "value": "When did you return home?",
+        "variants": [],
+        "why": "Home dispensa to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-choice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a24bf5775584102",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-past-choice",
+      "kind": "Tradução",
+      "prompt": "Traduza — We got lost last night.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dbdffe225e1040ea",
+        "value": "Nós nos perdemos ontem à noite.",
+        "variants": [
+          "Nos perdemos ontem à noite.",
+          "A gente se perdeu ontem à noite."
+        ],
+        "why": "Last night situa o episódio."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "past-choice",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-26fc985acb764fb6",
+    "en": "I've visited Chile three times. On my first trip, I stayed with a host family and learned to cook a local dish.",
+    "pt": "Visitei o Chile três vezes. Na primeira viagem, fiquei com uma família anfitriã e aprendi a preparar um prato local."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e6589c9e59894af0",
+    "level": "B1",
+    "title": "A new route",
+    "en": "I've taken the coastal train several times. Last April, the line was closed, so I took a bus inland. That trip introduced me to a village I've visited twice since then.",
+    "pt": "Já peguei o trem do litoral várias vezes. Em abril passado, a linha estava fechada, então peguei um ônibus para o interior. Nessa viagem conheci uma vila que visitei duas vezes desde então.",
+    "question": "Qual transporte usei em abril passado?",
+    "answer": {
+      "version": 1,
+      "id": "r-1e90eca27cbb4e0e",
+      "value": "Ônibus.",
+      "variants": [
+        "Um ônibus.",
+        "O ônibus."
+      ],
+      "why": "A linha fechada motivou a mudança."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A linha fechada motivou a mudança.",
+    "minutes": 1,
+    "vocabulary": [
+      "abroad",
+      "backpack",
+      "border",
+      "coast",
+      "inland",
+      "host family",
+      "homestay",
+      "memorable",
+      "get lost",
+      "return home"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6444a0b1e7b54f10",
+    "level": "B1",
+    "en": "We've visited four islands so far this year. Last year we only visited one.",
+    "pt": "Visitamos quatro ilhas até agora neste ano. No ano passado visitamos só uma.",
+    "question": "Quantas ilhas foram visitadas no ano passado?",
+    "answer": {
+      "version": 1,
+      "id": "r-c041b1ef92994952",
+      "value": "Uma.",
+      "variants": [
+        "1"
+      ],
+      "why": "Last year delimita a segunda contagem."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-505cb88a833c454c",
+    "level": "B1",
+    "prompt": "Relate uma experiência geral e um detalhe da última viagem.",
+    "en": "I've traveled abroad twice. Last year I took a train across Italy.",
+    "pt": "Viajei para o exterior duas vezes. No ano passado, atravessei a Itália de trem.",
+    "criteria": [
+      "Use dois tempos",
+      "Inclua um marcador fechado"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "abroad",
+      "backpack",
+      "border",
+      "coast",
+      "inland",
+      "host family",
+      "homestay",
+      "memorable",
+      "get lost",
+      "return home"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-7a148d484afc4ab5",
+    "level": "B1",
+    "context": "Na volta",
+    "objective": "Alternar experiência geral e detalhe datado;Distinguir períodos abertos e encerrados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-5a1b717f4f8a4b4a",
+        "en": "Have you ever been to Porto?",
+        "pt": "Já esteve no Porto?",
+        "speaker": "A",
+        "next": [
+          "r-dcd24bf98350454b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dcd24bf98350454b",
+        "en": "Yes, I have.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": [
+          "r-0280176886c54937"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0280176886c54937",
+        "en": "When did you go?",
+        "pt": "Quando foi?",
+        "speaker": "A",
+        "next": [
+          "r-fc34a3f4777b4f4d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fc34a3f4777b4f4d",
+        "en": "I went there last spring.",
+        "pt": "Fui na primavera passada.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u02-past-choice-exam",
+    "level": "B1",
+    "target": "b1-u02-past-choice",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-26339a56d0424e14",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — Where did you ___ (stay) in July?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8160c86ee6804818",
+          "value": "stay",
+          "variants": [],
+          "why": "Did já marca o passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e72b19761ed446a0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz viajar para o exterior com travel?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-09242b7744704482",
+          "value": "travel abroad",
+          "variants": [],
+          "why": "Abroad não pede to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9280949db04e4d68",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leo has gone to Rome. Ana returned yesterday. Quem já voltou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b879290755814cd3",
+          "value": "Ana.",
+          "variants": [],
+          "why": "Returned confirma a volta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba156ce000314c1d",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Faça uma pergunta geral e outra sobre uma viagem datada.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-258903f7cf7849cf",
+          "value": "Have you been to Spain? What did you see there last year?",
+          "variants": [],
+          "why": "Passe de have para did."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88c44c271a6b4b0d",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They crossed the border yesterday.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-69e034c6189d414c",
+          "value": "Eles cruzaram a fronteira ontem.",
+          "variants": [
+            "Elas cruzaram a fronteira ontem.",
+            "Atravessaram a fronteira ontem."
+          ],
+          "why": "Yesterday indica tempo encerrado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8b64757b5c4a4857",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em que mês a pessoa foi a Paris?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d950cb6ab3ba4cce",
+          "value": "Maio.",
+          "variants": [
+            "Em maio."
+          ],
+          "why": "May informa o mês da viagem."
+        },
+        "source": "I've been to France twice. I went to Paris in May and to Nice in June."
+      },
+      {
+        "version": 1,
+        "id": "r-58eb33ba5bbe4180",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Responda se já se perdeu e quando.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b37bfea232714935",
+          "value": "Yes, I have. I got lost last month.",
+          "variants": [],
+          "why": "Responda com have e detalhe com passado simples."
+        }
+      }
+    ]
+  }
+}

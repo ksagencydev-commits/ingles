@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-novel",
+  "title": "O fim do livro",
+  "level": "A2",
+  "context": "Seu grupo está discutindo o último capítulo.",
+  "objective": "Dê sua opinião sobre o final.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-novel-start",
+      "speaker": "Rui",
+      "en": "Did you like the ending of the book?",
+      "pt": "Você gostou do final do livro?",
+      "next": [
+        "a2-conversation-novel-a",
+        "a2-conversation-novel-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-novel-a",
+      "speaker": "Você",
+      "en": "Yes, I didn't expect the dog to come back!",
+      "pt": "Sim, eu não esperava que o cachorro voltasse!",
+      "next": [
+        "a2-conversation-novel-aend"
+      ],
+      "why": "Depois de didn't use expect na forma básica."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-novel-aend",
+      "speaker": "Rui",
+      "en": "Neither did I. That was my favorite part.",
+      "pt": "Eu também não. Essa foi a minha parte favorita.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-novel-b",
+      "speaker": "Você",
+      "en": "Not really. I wanted to know more about the twins.",
+      "pt": "Na verdade, não. Eu queria saber mais sobre os gêmeos.",
+      "next": [
+        "a2-conversation-novel-bend"
+      ],
+      "why": "Not really suaviza uma opinião negativa."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-novel-bend",
+      "speaker": "Rui",
+      "en": "There's another book about them. I'll lend it to you.",
+      "pt": "Tem outro livro sobre eles. Vou emprestar para você.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Rui",
+    "Você"
+  ],
+  "vocabulary": [
+    "ending=final",
+    "chapter=capítulo"
+  ],
+  "expressions": [
+    "Yes, I didn't expect the dog to come back!=Sim, eu não esperava que o cachorro voltasse!",
+    "Not really. I wanted to know more about the twins.=Na verdade, não. Eu queria saber mais sobre os gêmeos."
+  ]
+}

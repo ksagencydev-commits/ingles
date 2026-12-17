@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-price-of-lemons",
+  "version": 1,
+  "level": "A2",
+  "name": "The Price of Lemons",
+  "theme": "Economia",
+  "size": "Curto",
+  "counts": [
+    49,
+    42
+  ],
+  "title": "The Price of Lemons",
+  "genre": "Diário de uma feira",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 49,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-price-of-lemons-c76b46ba",
+        "version": 1,
+        "en": "Last week there were very few lemons at the market. I sold each one for a dollar before noon.",
+        "pt": "Semana passada havia pouquíssimos limões na feira. Vendi cada um por um dólar antes do meio-dia.",
+        "alternatives": [
+          "Na semana passada havia pouquíssimos limões na feira. Vendi cada um por um dólar antes do meio-dia."
+        ],
+        "english": [
+          "Last week there were very few lemons at the market. I sold each one for a dollar before midday."
+        ],
+        "synonyms": [
+          [
+            "very few",
+            "pouquíssimos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "one"
+        ],
+        "weight": 33,
+        "why": "Few enfatiza a escassez de itens contáveis."
+      },
+      {
+        "id": "a2-text-the-price-of-lemons-3826b3d4",
+        "version": 1,
+        "en": "Today every stall had lemons, but there weren't many customers. Even at half the price, I had too many left.",
+        "pt": "Hoje todas as barracas tinham limões, mas não havia muitos clientes. Mesmo pela metade do preço, sobraram limões demais.",
+        "alternatives": [
+          "Hoje todas as barracas tinham limões, mas não havia muitos compradores. Mesmo pela metade do preço, sobraram limões demais."
+        ],
+        "english": [
+          "Today every stall had lemons, but there were not many customers. Even at half the price, I had too many left."
+        ],
+        "synonyms": [
+          [
+            "half the price",
+            "metade do preço"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Too many indica que a quantidade excedeu o necessário."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-price-of-lemons-3d9cdb59",
+        "version": 1,
+        "en": "So I made lemonade and sold it by the glass.",
+        "pt": "Então fiz limonada e vendi por copo.",
+        "alternatives": [
+          "Por isso fiz limonada e vendi por copo."
+        ],
+        "english": [
+          "That is why I made lemonade and sold it by the glass."
+        ],
+        "synonyms": [
+          [
+            "by the glass",
+            "por copo"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "By the glass indica a unidade de venda."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "very few · pouquíssimos",
+    "half the price · metade do preço",
+    "by the glass · por copo"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-price-of-lemons-question",
+      "version": 1,
+      "prompt": "Por que o vendedor fez limonada?",
+      "value": "Havia muitos limões e poucos compradores.",
+      "variants": [],
+      "why": "A bebida usou as frutas que sobraram."
+    }
+  ]
+}

@@ -1,0 +1,1170 @@
+{
+  "version": 1,
+  "id": "a2-u06-few",
+  "level": "A2",
+  "unit": "a2-u06",
+  "title": "Few e A Few",
+  "pt": "Mutirão no jardim",
+  "objectives": [
+    "Indicar escassez",
+    "Reconhecer uma pequena quantidade disponível"
+  ],
+  "requires": [
+    "a2-u06-quantity"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-72cad342f63141d9",
+      "title": "Para que serve",
+      "body": "Imagine que só três pessoas vieram plantar árvores. Se você esperava vinte, diga Few people came. Se temia trabalhar sozinho, diga A few people came. O número pode ser igual e a atitude mudar."
+    },
+    {
+      "version": 1,
+      "id": "r-85c9f9ef9e4243f8",
+      "title": "Como usar",
+      "body": "Use few ou a few diretamente antes de substantivos contáveis no plural. Few tools sugere falta de ferramentas. A few tools destaca que há algumas disponíveis. Para falar de parte de um grupo definido, diga a few of the tools."
+    },
+    {
+      "version": 1,
+      "id": "r-951c14cfbaa04d22",
+      "title": "Compare e pratique",
+      "body": "Only a few reforça o limite, como em Only a few seats are free. Já quite a few indica um número considerável. Compare o efeito de cada expressão ao convidar um amigo para ajudar no jardim."
+    }
+  ],
+  "table": [
+    [
+      "few seeds",
+      "poucas sementes"
+    ],
+    [
+      "a few seeds",
+      "algumas sementes"
+    ],
+    [
+      "only a few seeds",
+      "só algumas sementes"
+    ],
+    [
+      "quite a few seeds",
+      "bastantes sementes"
+    ]
+  ],
+  "summary": "Few destaca escassez e a few destaca disponibilidade.",
+  "mistakes": [
+    "Evite a few seed no singular.",
+    "Use of antes de the seeds ao selecionar parte do grupo."
+  ],
+  "expressions": [
+    "a few of",
+    "only a few",
+    "quite a few"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-18062bf991864e8d",
+      "en": "A few seeds fell.",
+      "pt": "Algumas sementes caíram."
+    },
+    {
+      "version": 1,
+      "id": "r-a5317e82e2824031",
+      "en": "Few shovels are available.",
+      "pt": "Poucas pás estão disponíveis."
+    },
+    {
+      "version": 1,
+      "id": "r-cf15224190e84205",
+      "en": "I found a few gloves.",
+      "pt": "Achei algumas luvas."
+    },
+    {
+      "version": 1,
+      "id": "r-df9f0e0e187a4f92",
+      "en": "A few weeds grew.",
+      "pt": "Cresceram algumas ervas daninhas."
+    },
+    {
+      "version": 1,
+      "id": "r-58acb80e865c4fd2",
+      "en": "Few seedlings survived.",
+      "pt": "Poucas mudas sobreviveram."
+    },
+    {
+      "version": 1,
+      "id": "r-10edf46d18cd4b0e",
+      "en": "We filled a few buckets.",
+      "pt": "Enchemos alguns baldes."
+    },
+    {
+      "version": 1,
+      "id": "r-19cc277b86b044b1",
+      "en": "I saw a few worms.",
+      "pt": "Vi algumas minhocas."
+    },
+    {
+      "version": 1,
+      "id": "r-798b9e93a1f04afe",
+      "en": "Few plots are free.",
+      "pt": "Poucos canteiros estão livres."
+    },
+    {
+      "version": 1,
+      "id": "r-bfde470bf20e40f4",
+      "en": "We fixed a few fences.",
+      "pt": "Consertamos algumas cercas."
+    },
+    {
+      "version": 1,
+      "id": "r-4dc7673b59d14dde",
+      "en": "A few seeds sprouted.",
+      "pt": "Algumas sementes brotaram."
+    },
+    {
+      "id": "r-eafbbaf9cc2f4bf0",
+      "version": 1,
+      "en": "We planted a few bulbs.",
+      "pt": "Plantamos alguns bulbos."
+    },
+    {
+      "id": "r-a00de3bbc26142da",
+      "version": 1,
+      "en": "We trimmed a few hedges.",
+      "pt": "Aparamos algumas cercas vivas."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f6799c04f0d44a8f",
+      "level": "A2",
+      "en": "seed",
+      "pt": "semente",
+      "definition": "Origem de uma nova planta.",
+      "pronunciation": "síd",
+      "ipa": "/sid/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-18062bf991864e8d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seed"
+      ],
+      "collocation": "plant seeds",
+      "usage": "Origem de uma nova planta.",
+      "error": "Não confunda com seat.",
+      "tts": "seed"
+    },
+    {
+      "version": 1,
+      "id": "r-452704d4aaf946f6",
+      "level": "A2",
+      "en": "shovel",
+      "pt": "pá",
+      "definition": "Ferramenta para cavar.",
+      "pronunciation": "châ-vol",
+      "ipa": "/ˈʃʌvəl/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-a5317e82e2824031",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shovel"
+      ],
+      "collocation": "use a shovel",
+      "usage": "Ferramenta para cavar.",
+      "error": "Use plural após few.",
+      "tts": "shovel"
+    },
+    {
+      "version": 1,
+      "id": "r-2fc76e44ce984457",
+      "level": "A2",
+      "en": "glove",
+      "pt": "luva",
+      "definition": "Proteção para a mão.",
+      "pronunciation": "glâv",
+      "ipa": "/ɡlʌv/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-cf15224190e84205",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "glove"
+      ],
+      "collocation": "gardening gloves",
+      "usage": "Proteção para a mão.",
+      "error": "Um par inclui duas gloves.",
+      "tts": "glove"
+    },
+    {
+      "version": 1,
+      "id": "r-0d34860c87004ee9",
+      "level": "A2",
+      "en": "weed",
+      "pt": "erva daninha",
+      "definition": "Planta indesejada no local.",
+      "pronunciation": "uíd",
+      "ipa": "/wid/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-df9f0e0e187a4f92",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "weed"
+      ],
+      "collocation": "pull weeds",
+      "usage": "Planta indesejada no local.",
+      "error": "Diferencie de wheat, trigo.",
+      "tts": "weed"
+    },
+    {
+      "version": 1,
+      "id": "r-9dda26c21c404694",
+      "level": "A2",
+      "en": "seedling",
+      "pt": "muda",
+      "definition": "Planta pequena recém-nascida.",
+      "pronunciation": "síd-ling",
+      "ipa": "/ˈsidlɪŋ/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-58acb80e865c4fd2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seedling"
+      ],
+      "collocation": "young seedlings",
+      "usage": "Planta pequena recém-nascida.",
+      "error": "Seed ainda é semente.",
+      "tts": "seedling"
+    },
+    {
+      "version": 1,
+      "id": "r-e93505583c534fcb",
+      "level": "A2",
+      "en": "bucket",
+      "pt": "balde",
+      "definition": "Recipiente com alça.",
+      "pronunciation": "bâ-kit",
+      "ipa": "/ˈbʌkɪt/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-10edf46d18cd4b0e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bucket"
+      ],
+      "collocation": "fill a bucket",
+      "usage": "Recipiente com alça.",
+      "error": "Não troque por basket, cesta.",
+      "tts": "bucket"
+    },
+    {
+      "version": 1,
+      "id": "r-dea19ed163564fe4",
+      "level": "A2",
+      "en": "worm",
+      "pt": "minhoca",
+      "definition": "Animal comum na terra.",
+      "pronunciation": "uârm",
+      "ipa": "/wɝm/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-19cc277b86b044b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "worm"
+      ],
+      "collocation": "earthworm",
+      "usage": "Animal comum na terra.",
+      "error": "Não confunda com warm.",
+      "tts": "worm"
+    },
+    {
+      "version": 1,
+      "id": "r-2216a609ab214226",
+      "level": "A2",
+      "en": "plot",
+      "pt": "canteiro",
+      "definition": "Pequena área de cultivo.",
+      "pronunciation": "plót",
+      "ipa": "/plɑt/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-798b9e93a1f04afe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "plot"
+      ],
+      "collocation": "garden plot",
+      "usage": "Pequena área de cultivo.",
+      "error": "Aqui não significa enredo.",
+      "tts": "plot"
+    },
+    {
+      "version": 1,
+      "id": "r-c7a7dd05ee2a4259",
+      "level": "A2",
+      "en": "fence",
+      "pt": "cerca",
+      "definition": "Barreira que separa terrenos.",
+      "pronunciation": "féns",
+      "ipa": "/fɛns/",
+      "pos": "substantivo",
+      "category": "Few e A Few",
+      "example": "r-bfde470bf20e40f4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fence"
+      ],
+      "collocation": "wooden fence",
+      "usage": "Barreira que separa terrenos.",
+      "error": "Não confunda com wall, muro.",
+      "tts": "fence"
+    },
+    {
+      "version": 1,
+      "id": "r-e98e15d878ce4134",
+      "level": "A2",
+      "en": "sprout",
+      "pt": "brotar",
+      "definition": "Começar a crescer.",
+      "pronunciation": "spráut",
+      "ipa": "/spraʊt/",
+      "pos": "verbo",
+      "category": "Few e A Few",
+      "example": "r-4dc7673b59d14dde",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sprout"
+      ],
+      "collocation": "seeds sprout",
+      "usage": "Começar a crescer.",
+      "error": "No passado use sprouted.",
+      "tts": "sprout"
+    },
+    {
+      "id": "r-2b3a40b08fe24aae",
+      "version": 1,
+      "en": "bulb",
+      "pt": "bulbo",
+      "ipa": "/bʌlb/",
+      "pronunciation": "bâlb",
+      "pos": "substantivo",
+      "collocation": "tulip bulb",
+      "usage": "Parte subterrânea de certas plantas.",
+      "definition": "Parte subterrânea de certas plantas.",
+      "error": "Aqui não significa lâmpada.",
+      "level": "A2",
+      "category": "Few e A Few",
+      "tts": "bulb",
+      "example": "r-eafbbaf9cc2f4bf0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bulb"
+      ]
+    },
+    {
+      "id": "r-5111cd6ddede450d",
+      "version": 1,
+      "en": "hedge",
+      "pt": "cerca viva",
+      "ipa": "/hɛdʒ/",
+      "pronunciation": "hédj",
+      "pos": "substantivo",
+      "collocation": "trim a hedge",
+      "usage": "Barreira de arbustos.",
+      "definition": "Barreira de arbustos.",
+      "error": "Não confunda com edge.",
+      "level": "A2",
+      "category": "Few e A Few",
+      "tts": "hedge",
+      "example": "r-a00de3bbc26142da",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hedge"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-94756bbb3668421a",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-f6799c04f0d44a8f",
+      "example": "r-18062bf991864e8d",
+      "front": "seed",
+      "back": "semente",
+      "category": "Few e A Few",
+      "why": "Origem de uma nova planta."
+    },
+    {
+      "version": 1,
+      "id": "r-3eb7d674c8a5457d",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-452704d4aaf946f6",
+      "example": "r-a5317e82e2824031",
+      "front": "shovel",
+      "back": "pá",
+      "category": "Few e A Few",
+      "why": "Ferramenta para cavar."
+    },
+    {
+      "version": 1,
+      "id": "r-90854d1c09c64638",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-2fc76e44ce984457",
+      "example": "r-cf15224190e84205",
+      "front": "glove",
+      "back": "luva",
+      "category": "Few e A Few",
+      "why": "Proteção para a mão."
+    },
+    {
+      "version": 1,
+      "id": "r-68e1c903e3474a02",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-0d34860c87004ee9",
+      "example": "r-df9f0e0e187a4f92",
+      "front": "weed",
+      "back": "erva daninha",
+      "category": "Few e A Few",
+      "why": "Planta indesejada no local."
+    },
+    {
+      "version": 1,
+      "id": "r-36a684a680e64b69",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-9dda26c21c404694",
+      "example": "r-58acb80e865c4fd2",
+      "front": "seedling",
+      "back": "muda",
+      "category": "Few e A Few",
+      "why": "Planta pequena recém-nascida."
+    },
+    {
+      "version": 1,
+      "id": "r-9abdc85275ad4f6b",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-e93505583c534fcb",
+      "example": "r-10edf46d18cd4b0e",
+      "front": "bucket",
+      "back": "balde",
+      "category": "Few e A Few",
+      "why": "Recipiente com alça."
+    },
+    {
+      "version": 1,
+      "id": "r-bb2a0d89687b45b5",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-dea19ed163564fe4",
+      "example": "r-19cc277b86b044b1",
+      "front": "worm",
+      "back": "minhoca",
+      "category": "Few e A Few",
+      "why": "Animal comum na terra."
+    },
+    {
+      "version": 1,
+      "id": "r-ae43b6a2fc5b4cca",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-2216a609ab214226",
+      "example": "r-798b9e93a1f04afe",
+      "front": "plot",
+      "back": "canteiro",
+      "category": "Few e A Few",
+      "why": "Pequena área de cultivo."
+    },
+    {
+      "version": 1,
+      "id": "r-50a4e631b4654b29",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-c7a7dd05ee2a4259",
+      "example": "r-bfde470bf20e40f4",
+      "front": "fence",
+      "back": "cerca",
+      "category": "Few e A Few",
+      "why": "Barreira que separa terrenos."
+    },
+    {
+      "version": 1,
+      "id": "r-ba8c75c945b84c8e",
+      "level": "A2",
+      "lesson": "a2-u06-few",
+      "word": "r-e98e15d878ce4134",
+      "example": "r-4dc7673b59d14dde",
+      "front": "sprout",
+      "back": "brotar",
+      "category": "Few e A Few",
+      "why": "Começar a crescer."
+    },
+    {
+      "id": "r-b8e8461d8c4d4f9a",
+      "version": 1,
+      "lesson": "a2-u06-few",
+      "word": "r-2b3a40b08fe24aae",
+      "example": "r-eafbbaf9cc2f4bf0",
+      "front": "bulb",
+      "back": "bulbo",
+      "category": "Few e A Few",
+      "level": "A2",
+      "why": "Parte subterrânea de certas plantas."
+    },
+    {
+      "id": "r-6d8ba814171a412d",
+      "version": 1,
+      "lesson": "a2-u06-few",
+      "word": "r-5111cd6ddede450d",
+      "example": "r-a00de3bbc26142da",
+      "front": "hedge",
+      "back": "cerca viva",
+      "category": "Few e A Few",
+      "level": "A2",
+      "why": "Barreira de arbustos."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8fd9f38073924ba5",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escolha",
+      "prompt": "Qual expressão destaca que há algumas pás disponíveis?",
+      "difficulty": 1,
+      "options": [
+        "few shovels",
+        "a few shovels",
+        "a few shovel"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-00d7ccce4c3e4fc1",
+        "value": "a few shovels",
+        "variants": [],
+        "why": "A few valoriza a existência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "few",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f0203523a39848da",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escolha",
+      "prompt": "___ seedlings survived. Destaque a escassez.",
+      "difficulty": 1,
+      "options": [
+        "Few",
+        "A few",
+        "Much"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c748208e9a25491d",
+        "value": "Few",
+        "variants": [],
+        "why": "Few dá tom negativo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "few",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8f6d173f50c144c8",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escolha",
+      "prompt": "A few of ___ gloves are wet.",
+      "difficulty": 1,
+      "options": [
+        "a",
+        "the",
+        "an"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-131aac4b3edd49a9",
+        "value": "the",
+        "variants": [],
+        "why": "O grupo está definido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "few",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e783594bb5784f03",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica bastantes baldes?",
+      "difficulty": 1,
+      "options": [
+        "few buckets",
+        "quite a few buckets",
+        "only a few buckets"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1468a864f5204719",
+        "value": "quite a few buckets",
+        "variants": [],
+        "why": "Quite amplia a quantidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "few",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f696453742a6439c",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escolha",
+      "prompt": "We planted a few ___.",
+      "difficulty": 1,
+      "options": [
+        "seed",
+        "seeds",
+        "water"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2ba9aee971d5426a",
+        "value": "seeds",
+        "variants": [],
+        "why": "Use plural contável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "few",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-42880d13477144b9",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Lacuna",
+      "prompt": "Only a ___ worms appeared.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-da4bc5da55774ae2",
+        "value": "few",
+        "variants": [],
+        "why": "Worms é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "few",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0eab38e3e1645bf",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Lacuna",
+      "prompt": "A few ___ the plots are empty.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c647970165e44cd9",
+        "value": "of",
+        "variants": [],
+        "why": "Of seleciona parte do grupo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "few",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b1f35a24c18e4abf",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Lacuna",
+      "prompt": "___ few seeds sprouted. Use o artigo para valorizar o resultado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-932ea2d8309b4f75",
+        "value": "A",
+        "variants": [],
+        "why": "A few indica algum sucesso."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "few",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dcbf244ae5854ab7",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Lacuna",
+      "prompt": "A few fences ___ broken. Use be no presente.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0029f985614a4da3",
+        "value": "are",
+        "variants": [],
+        "why": "Fences pede plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "few",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f4321e013c04441",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escrita",
+      "prompt": "Corrija o número em We have a few shovel.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-da1b9b0eb20c425d",
+        "value": "We have a few shovels.",
+        "variants": [],
+        "why": "A few exige plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "few",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bdc86a21875a457f",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escrita",
+      "prompt": "Acrescente only no início de A few gloves are dry.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de79dd14ba04443f",
+        "value": "Only a few gloves are dry.",
+        "variants": [],
+        "why": "Only limita o número."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "few",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-16c14bc24dc048c3",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Escrita",
+      "prompt": "Troque some por a few em Some weeds grew.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-95324ac6ad154e7b",
+        "value": "A few weeds grew.",
+        "variants": [],
+        "why": "Use a few com weeds."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "few",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0c2a2ff7559f4b04",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Tradução",
+      "prompt": "Traduza — Few seeds sprouted.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f06b7626ca2344b6",
+        "value": "Poucas sementes brotaram.",
+        "variants": [],
+        "why": "Few enfatiza o resultado baixo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "few",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a878e52e87f84527",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Tradução",
+      "prompt": "Traduza com a few — Eu vi algumas minhocas.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-52c93c2697c143ea",
+        "value": "I saw a few worms.",
+        "variants": [],
+        "why": "Saw é o passado de see."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "few",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8045b34191604f95",
+      "level": "A2",
+      "unit": "a2-u06",
+      "lesson": "a2-u06-few",
+      "kind": "Tradução",
+      "prompt": "Traduza — Only a few plots are free.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-62b9b21505644f28",
+        "value": "Só alguns canteiros estão livres.",
+        "variants": [
+          "Apenas alguns canteiros estão livres."
+        ],
+        "why": "Only restringe a oferta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "few",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b8fff5e022ca4fa6",
+    "en": "Few volunteers came, but we planted a few trees together.",
+    "pt": "Poucos voluntários vieram, mas plantamos algumas árvores juntos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5e7bb827c5b84b3e",
+    "level": "A2",
+    "title": "After the storm",
+    "en": "Few plants survived the storm in our garden. We saved a few seedlings in the kitchen. Tomorrow we can take them outside again.",
+    "pt": "Poucas plantas sobreviveram à tempestade no nosso jardim. Salvamos algumas mudas na cozinha. Amanhã podemos levá-las para fora de novo.",
+    "question": "Onde as mudas ficaram protegidas?",
+    "answer": {
+      "version": 1,
+      "id": "r-883b9363ddd04d25",
+      "value": "Na cozinha.",
+      "variants": [
+        "Cozinha."
+      ],
+      "why": "Kitchen é o local onde salvaram as mudas."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Kitchen é o local onde salvaram as mudas.",
+    "minutes": 1,
+    "vocabulary": [
+      "seed",
+      "shovel",
+      "glove",
+      "weed",
+      "seedling",
+      "bucket",
+      "worm",
+      "plot",
+      "fence",
+      "sprout"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-384ec19143384225",
+    "level": "A2",
+    "en": "I found a few gloves under the bench. There were no tools there.",
+    "pt": "Encontrei algumas luvas debaixo do banco. Não havia ferramentas lá.",
+    "question": "O que havia debaixo do banco?",
+    "answer": {
+      "version": 1,
+      "id": "r-c35c3964bdff49b2",
+      "value": "Luvas.",
+      "variants": [
+        "Algumas luvas."
+      ],
+      "why": "Gloves são as luvas encontradas."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4b4cd1ff07194ad1",
+    "level": "A2",
+    "prompt": "Destaque que restaram algumas sementes.",
+    "en": "We still have a few seeds.",
+    "pt": "Ainda temos algumas sementes.",
+    "criteria": [
+      "Inclua o artigo a",
+      "Use seeds no plural"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "seed",
+      "shovel",
+      "glove",
+      "weed",
+      "seedling",
+      "bucket",
+      "worm",
+      "plot",
+      "fence",
+      "sprout"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4c472e8dee2b4ab2",
+    "level": "A2",
+    "context": "Plantio",
+    "objective": "Indicar escassez;Reconhecer uma pequena quantidade disponível",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fb0570620b56476a",
+        "en": "Do we have any buckets?",
+        "pt": "Temos baldes?",
+        "speaker": "A",
+        "next": [
+          "r-9827eeddbf104902"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9827eeddbf104902",
+        "en": "Yes, a few.",
+        "pt": "Sim, alguns.",
+        "speaker": "B",
+        "next": [
+          "r-9fc7f90a0bbc400c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9fc7f90a0bbc400c",
+        "en": "Where are they?",
+        "pt": "Onde estão?",
+        "speaker": "A",
+        "next": [
+          "r-5ba688db234b4a45"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5ba688db234b4a45",
+        "en": "By the fence.",
+        "pt": "Junto à cerca.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u06-few-exam",
+    "level": "A2",
+    "target": "a2-u06-few",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-6639c0ec29b84e51",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "A few ___ the seeds fell. Complete a seleção.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1fd01e70a1da4f81",
+          "value": "of",
+          "variants": [],
+          "why": "The seeds define o grupo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-084fc7305a2a4164",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz muda de planta em inglês com uma palavra derivada de seed?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-43bce71f741b4a70",
+          "value": "seedling",
+          "variants": [],
+          "why": "O sufixo indica a planta jovem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7c9ab390316b47ab",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Few helpers came, so we worked until dark. Vieram muitos ou poucos ajudantes?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bd1f9fb58b2d4962",
+          "value": "Poucos.",
+          "variants": [
+            "Poucos ajudantes."
+          ],
+          "why": "Few sinaliza escassez."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-63d808bef68f4d1b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Use a few para mencionar baldes.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-585952ac9ed84908",
+          "value": "I brought a few buckets.",
+          "variants": [],
+          "why": "Buckets deve estar no plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba27fc7f96e64a70",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — A few weeds appeared.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9ad8aa273e904b90",
+          "value": "Algumas ervas daninhas apareceram.",
+          "variants": [
+            "Apareceram algumas ervas daninhas."
+          ],
+          "why": "A few indica algumas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ad0de84ad9a248e4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde estão as pás?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2a734bc786b94690",
+          "value": "Na garagem.",
+          "variants": [
+            "Garagem."
+          ],
+          "why": "Garage é o local das pás."
+        },
+        "source": "There are a few shovels in the garage."
+      },
+      {
+        "version": 1,
+        "id": "r-d6781c27ee2d4173",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Relate uma colheita pequena com few.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a63cef0644a244ce",
+          "value": "We picked few tomatoes.",
+          "variants": [],
+          "why": "Use few com plural para destacar escassez."
+        }
+      }
+    ]
+  }
+}

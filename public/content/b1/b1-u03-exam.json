@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "b1-u03-exam",
+  "level": "B1",
+  "target": "b1-u03",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-334e665710be4213",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Mia ___ been rehearsing since April. Complete a afirmativa.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-bcda10f526844367",
+        "value": "has",
+        "variants": [],
+        "why": "Mia pede has."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-880ae42e56c74d3d",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Que verbo com h significa colher uma safra?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f6bb29bf3b254f22",
+        "value": "harvest",
+        "variants": [],
+        "why": "Recolher a produção."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f7eb801de49c48d7",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I've been sketching since eight and have finished three portraits. Quantos retratos ficaram prontos?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ca3c46cd4fce4a88",
+        "value": "Três.",
+        "variants": [
+          "3"
+        ],
+        "why": "Finished marca conclusão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e6c5c07fb34c4a54",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Relate um processo recente e um resultado mensurável.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b4aa27d18f7f453b",
+        "value": "I've been editing all morning. I've finished four pages.",
+        "variants": [],
+        "why": "Destaque duração e depois quantidade."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-99c8bca770ac4029",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — She hasn't been sleeping well lately.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9b99da733b0b4ba1",
+        "value": "Ela não tem dormido bem ultimamente.",
+        "variants": [
+          "Não tem dormido bem ultimamente."
+        ],
+        "why": "Well indica qualidade do sono."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f729b56c076d4bab",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Desde qual mês o artista trabalha no projeto?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-390f87c169344bd8",
+        "value": "Maio.",
+        "variants": [
+          "Desde maio."
+        ],
+        "why": "May marca o início do trabalho."
+      },
+      "source": "I met the team in April, but I've been working on the project since May."
+    },
+    {
+      "version": 1,
+      "id": "r-9fc88abb92f549e6",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Pergunte pela duração de uma atividade e responda com for.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-6b5de11092564f41",
+        "value": "How long have you been studying? I've been studying for two hours.",
+        "variants": [],
+        "why": "Inverta have e you e indique um intervalo."
+      }
+    }
+  ]
+}

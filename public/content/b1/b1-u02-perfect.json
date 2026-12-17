@@ -1,0 +1,1101 @@
+{
+  "version": 1,
+  "id": "b1-u02-perfect",
+  "level": "B1",
+  "unit": "b1-u02",
+  "title": "Present Perfect",
+  "pt": "Portfólio profissional",
+  "objectives": [
+    "Relatar conquistas atuais",
+    "Reconhecer os auxiliares e particípios"
+  ],
+  "requires": [
+    "b1-u01-context"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b4afad80d0d542aa",
+      "title": "Para que serve",
+      "body": "Em uma entrevista, I've designed three websites destaca experiência acumulada até hoje. O recrutador quer saber o que você tem a oferecer agora. Em português, muitas vezes dizemos simplesmente Já criei três sites. Traduzir have por tenho em toda frase pode mudar o sentido."
+    },
+    {
+      "version": 1,
+      "id": "r-363fc58fb650473f",
+      "title": "Como usar",
+      "body": "Use have com I, you, we e they. Com he, she e it, use has. A seguir vem o particípio, como designed, written ou built. Em She's written a guide, a forma curta 's representa has. Em She's a writer, representa is."
+    },
+    {
+      "version": 1,
+      "id": "r-79911f53b9984246",
+      "title": "Compare e pratique",
+      "body": "Para negar, coloque not após o auxiliar. Para perguntar, mova o auxiliar para antes do sujeito. Compare Has Eva written a report? e Did Eva write the report yesterday? A segunda pergunta delimita o dia encerrado e pede o passado simples."
+    }
+  ],
+  "table": [
+    [
+      "I have built",
+      "I've built"
+    ],
+    [
+      "She has written",
+      "She's written"
+    ],
+    [
+      "We have not sent",
+      "We haven't sent"
+    ],
+    [
+      "Has he applied?",
+      "Yes, he has."
+    ]
+  ],
+  "summary": "Use o Present Perfect para ligar uma realização ao momento atual.",
+  "mistakes": [
+    "Evite has wrote em vez de has written.",
+    "Não misture did e have como auxiliares da mesma ação."
+  ],
+  "expressions": [
+    "so far",
+    "up to now",
+    "in my career"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a705d1e8614a4802",
+      "en": "I've built a portfolio of illustrations.",
+      "pt": "Montei um portfólio de ilustrações."
+    },
+    {
+      "version": 1,
+      "id": "r-02cd058d5bfb468d",
+      "en": "This has been my biggest achievement.",
+      "pt": "Esta foi minha maior conquista."
+    },
+    {
+      "version": 1,
+      "id": "r-36553360da934a8c",
+      "en": "She's applied for two roles.",
+      "pt": "Ela se candidatou a duas vagas."
+    },
+    {
+      "version": 1,
+      "id": "r-fdf6096a03a44e77",
+      "en": "We've interviewed six candidates.",
+      "pt": "Entrevistamos seis candidatos."
+    },
+    {
+      "version": 1,
+      "id": "r-37b3b7e116d14949",
+      "en": "He's qualified for a grant.",
+      "pt": "Ele se qualificou para receber um auxílio."
+    },
+    {
+      "version": 1,
+      "id": "r-882e8eb5c6e24d6a",
+      "en": "I've earned a design certificate.",
+      "pt": "Obtive um certificado em design."
+    },
+    {
+      "version": 1,
+      "id": "r-83c22f0405a44a8f",
+      "en": "They've published two articles.",
+      "pt": "Publicaram dois artigos."
+    },
+    {
+      "version": 1,
+      "id": "r-a1e7ad46639f451b",
+      "en": "I've contributed to a local project.",
+      "pt": "Contribuí para um projeto local."
+    },
+    {
+      "version": 1,
+      "id": "r-02ac0db4c22d41cc",
+      "en": "She's led several teams.",
+      "pt": "Ela liderou várias equipes."
+    },
+    {
+      "version": 1,
+      "id": "r-d7c72b141c5d45d0",
+      "en": "The exhibition has showcased our work.",
+      "pt": "A exposição deu destaque ao nosso trabalho."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c5251e23836d4826",
+      "level": "B1",
+      "en": "portfolio",
+      "pt": "portfólio",
+      "definition": "Seleção de trabalhos que demonstra habilidade.",
+      "pronunciation": "port-fôu-li-ou",
+      "ipa": "/pɔrtˈfoʊlioʊ/",
+      "pos": "substantivo",
+      "category": "Present Perfect",
+      "example": "r-a705d1e8614a4802",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "portfolio"
+      ],
+      "collocation": "build a portfolio",
+      "usage": "Seleção de trabalhos que demonstra habilidade.",
+      "error": "Use a para uma coleção.",
+      "tts": "portfolio"
+    },
+    {
+      "version": 1,
+      "id": "r-3b18f8c77d734e48",
+      "level": "B1",
+      "en": "achievement",
+      "pt": "conquista",
+      "definition": "Resultado importante obtido com esforço.",
+      "pronunciation": "a-tchív-mant",
+      "ipa": "/əˈtʃiːvmənt/",
+      "pos": "substantivo",
+      "category": "Present Perfect",
+      "example": "r-02cd058d5bfb468d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "achievement"
+      ],
+      "collocation": "major achievement",
+      "usage": "Resultado importante obtido com esforço.",
+      "error": "Mantenha o e de achieve.",
+      "tts": "achievement"
+    },
+    {
+      "version": 1,
+      "id": "r-3ef3dcb507a84c87",
+      "level": "B1",
+      "en": "apply",
+      "pt": "candidatar-se",
+      "definition": "Apresentar candidatura a uma vaga.",
+      "pronunciation": "a-plái",
+      "ipa": "/əˈplaɪ/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-36553360da934a8c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "apply"
+      ],
+      "collocation": "apply for a role",
+      "usage": "Apresentar candidatura a uma vaga.",
+      "error": "Use for antes da vaga.",
+      "tts": "apply"
+    },
+    {
+      "version": 1,
+      "id": "r-a05066f82ecc47bf",
+      "level": "B1",
+      "en": "candidate",
+      "pt": "candidato",
+      "definition": "Pessoa considerada para uma posição.",
+      "pronunciation": "cén-di-dat",
+      "ipa": "/ˈkændɪdət/",
+      "pos": "substantivo",
+      "category": "Present Perfect",
+      "example": "r-fdf6096a03a44e77",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "candidate"
+      ],
+      "collocation": "suitable candidate",
+      "usage": "Pessoa considerada para uma posição.",
+      "error": "Não confunda com candidatura.",
+      "tts": "candidate"
+    },
+    {
+      "version": 1,
+      "id": "r-353eca56664044a4",
+      "level": "B1",
+      "en": "qualify",
+      "pt": "qualificar-se",
+      "definition": "Cumprir os critérios de elegibilidade.",
+      "pronunciation": "cuó-la-fái",
+      "ipa": "/ˈkwɑləfaɪ/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-37b3b7e116d14949",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "qualify"
+      ],
+      "collocation": "qualify for a grant",
+      "usage": "Cumprir os critérios de elegibilidade.",
+      "error": "Y vira i em qualified.",
+      "tts": "qualify"
+    },
+    {
+      "version": 1,
+      "id": "r-1b066f08c71c4ec6",
+      "level": "B1",
+      "en": "certificate",
+      "pt": "certificado",
+      "definition": "Documento que reconhece uma qualificação.",
+      "pronunciation": "ser-tí-fi-cat",
+      "ipa": "/sərˈtɪfɪkət/",
+      "pos": "substantivo",
+      "category": "Present Perfect",
+      "example": "r-882e8eb5c6e24d6a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "certificate"
+      ],
+      "collocation": "earn a certificate",
+      "usage": "Documento que reconhece uma qualificação.",
+      "error": "A última vogal do nome é fraca.",
+      "tts": "certificate"
+    },
+    {
+      "version": 1,
+      "id": "r-7ad1e0e35b42429f",
+      "level": "B1",
+      "en": "publish",
+      "pt": "publicar",
+      "definition": "Disponibilizar uma obra para o público.",
+      "pronunciation": "pâ-blich",
+      "ipa": "/ˈpʌblɪʃ/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-83c22f0405a44a8f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "publish"
+      ],
+      "collocation": "publish an article",
+      "usage": "Disponibilizar uma obra para o público.",
+      "error": "Não confunda com advertise.",
+      "tts": "publish"
+    },
+    {
+      "version": 1,
+      "id": "r-73e5dad92eea4cbc",
+      "level": "B1",
+      "en": "contribute",
+      "pt": "contribuir",
+      "definition": "Participar do trabalho coletivo.",
+      "pronunciation": "can-trí-biut",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-a1e7ad46639f451b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "contribute"
+      ],
+      "collocation": "contribute to a project",
+      "usage": "Participar do trabalho coletivo.",
+      "error": "Use to antes do projeto.",
+      "tts": "contribute"
+    },
+    {
+      "version": 1,
+      "id": "r-e2367587c7294388",
+      "level": "B1",
+      "en": "lead",
+      "pt": "liderar",
+      "definition": "Coordenar as atividades de um grupo.",
+      "pronunciation": "líd",
+      "ipa": "/liːd/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-02ac0db4c22d41cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lead"
+      ],
+      "collocation": "lead a team",
+      "usage": "Coordenar as atividades de um grupo.",
+      "error": "O particípio é led.",
+      "tts": "lead"
+    },
+    {
+      "version": 1,
+      "id": "r-696a62242b59480a",
+      "level": "B1",
+      "en": "showcase",
+      "pt": "destacar",
+      "definition": "Apresentar o melhor do que se produz.",
+      "pronunciation": "chôu-kêis",
+      "ipa": "/ˈʃoʊkeɪs/",
+      "pos": "verbo",
+      "category": "Present Perfect",
+      "example": "r-d7c72b141c5d45d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "showcase"
+      ],
+      "collocation": "showcase your work",
+      "usage": "Apresentar o melhor do que se produz.",
+      "error": "Escreva junto.",
+      "tts": "showcase"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-8e9e419db5eb495d",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-c5251e23836d4826",
+      "example": "r-a705d1e8614a4802",
+      "front": "portfolio",
+      "back": "portfólio",
+      "category": "Present Perfect",
+      "why": "Seleção de trabalhos que demonstra habilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-78aeaa9cf5bf46fd",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-3b18f8c77d734e48",
+      "example": "r-02cd058d5bfb468d",
+      "front": "achievement",
+      "back": "conquista",
+      "category": "Present Perfect",
+      "why": "Resultado importante obtido com esforço."
+    },
+    {
+      "version": 1,
+      "id": "r-856e1dc9b453498e",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-3ef3dcb507a84c87",
+      "example": "r-36553360da934a8c",
+      "front": "apply",
+      "back": "candidatar-se",
+      "category": "Present Perfect",
+      "why": "Apresentar candidatura a uma vaga."
+    },
+    {
+      "version": 1,
+      "id": "r-4587692740264841",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-a05066f82ecc47bf",
+      "example": "r-fdf6096a03a44e77",
+      "front": "candidate",
+      "back": "candidato",
+      "category": "Present Perfect",
+      "why": "Pessoa considerada para uma posição."
+    },
+    {
+      "version": 1,
+      "id": "r-66ec1be38aed44fa",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-353eca56664044a4",
+      "example": "r-37b3b7e116d14949",
+      "front": "qualify",
+      "back": "qualificar-se",
+      "category": "Present Perfect",
+      "why": "Cumprir os critérios de elegibilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-5b2310fc5e5c43ff",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-1b066f08c71c4ec6",
+      "example": "r-882e8eb5c6e24d6a",
+      "front": "certificate",
+      "back": "certificado",
+      "category": "Present Perfect",
+      "why": "Documento que reconhece uma qualificação."
+    },
+    {
+      "version": 1,
+      "id": "r-2a3ef696219d4cab",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-7ad1e0e35b42429f",
+      "example": "r-83c22f0405a44a8f",
+      "front": "publish",
+      "back": "publicar",
+      "category": "Present Perfect",
+      "why": "Disponibilizar uma obra para o público."
+    },
+    {
+      "version": 1,
+      "id": "r-cf4a7a0404044383",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-73e5dad92eea4cbc",
+      "example": "r-a1e7ad46639f451b",
+      "front": "contribute",
+      "back": "contribuir",
+      "category": "Present Perfect",
+      "why": "Participar do trabalho coletivo."
+    },
+    {
+      "version": 1,
+      "id": "r-b95d720d592d40f1",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-e2367587c7294388",
+      "example": "r-02ac0db4c22d41cc",
+      "front": "lead",
+      "back": "liderar",
+      "category": "Present Perfect",
+      "why": "Coordenar as atividades de um grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-cbef6686d3564dc9",
+      "level": "B1",
+      "lesson": "b1-u02-perfect",
+      "word": "r-696a62242b59480a",
+      "example": "r-d7c72b141c5d45d0",
+      "front": "showcase",
+      "back": "destacar",
+      "category": "Present Perfect",
+      "why": "Apresentar o melhor do que se produz."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-008ba1e917de419d",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escolha",
+      "prompt": "Rui ___ designed three logos so far.",
+      "difficulty": 2,
+      "options": [
+        "have",
+        "is",
+        "has"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ff83f3dfc3cb4b87",
+        "value": "has",
+        "variants": [],
+        "why": "Rui corresponde a he."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f9c61264b8f40be",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escolha",
+      "prompt": "We've ___ a guide for new staff.",
+      "difficulty": 2,
+      "options": [
+        "wrote",
+        "written",
+        "write"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5bf11b6e9b6548f5",
+        "value": "written",
+        "variants": [],
+        "why": "O particípio de write é written."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d90cc3018a540f1",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escolha",
+      "prompt": "Em She's led teams, o que significa 's?",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "was",
+        "has"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ca93126729074c60",
+        "value": "has",
+        "variants": [],
+        "why": "Led é particípio após o auxiliar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-160ab36c42ae4b9a",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escolha",
+      "prompt": "___ they applied for the role?",
+      "difficulty": 2,
+      "options": [
+        "Have",
+        "Has",
+        "Did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-da67ae1983974fe6",
+        "value": "Have",
+        "variants": [],
+        "why": "Inverta have e they."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d06a749cb924abf",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escolha",
+      "prompt": "Qual expressão mantém o balanço aberto até agora?",
+      "difficulty": 2,
+      "options": [
+        "last month",
+        "so far",
+        "in 2010"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-be4232c3e80d443d",
+        "value": "so far",
+        "variants": [],
+        "why": "O período chega ao presente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c7f99997bf4e44c8",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Lacuna",
+      "prompt": "Our interns ___ (have ou has) built a website.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d838b55cd7fc4944",
+        "value": "have",
+        "variants": [],
+        "why": "O núcleo interns é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37a30d58e05b447f",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Lacuna",
+      "prompt": "Sara has ___ (lead) two projects.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aed72ae9560d4d40",
+        "value": "led",
+        "variants": [],
+        "why": "Lead muda para led."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-196ffa166a2d4e56",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Lacuna",
+      "prompt": "I ___ (have not, contraia) interviewed anyone.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a559ba4a44ba4134",
+        "value": "haven't",
+        "variants": [],
+        "why": "A negação fica no auxiliar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-812b55f4acf94890",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Lacuna",
+      "prompt": "___ (have ou has) your manager seen the portfolio?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be8d80fb745e47e9",
+        "value": "Has",
+        "variants": [],
+        "why": "Manager é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7017f02571954885",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escrita",
+      "prompt": "Passe He has earned a certificate para pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-acab45d474f645af",
+        "value": "Has he earned a certificate?",
+        "variants": [],
+        "why": "Mova has antes de he."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4272733f52e04050",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escrita",
+      "prompt": "Negue We've sent the report.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d5c2e27f41a4d96",
+        "value": "We haven't sent the report.",
+        "variants": [
+          "We have not sent the report."
+        ],
+        "why": "Mantenha sent."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-42a22d6115924ce9",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Escrita",
+      "prompt": "Corrija She's wrote two articles mantendo o Present Perfect.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-da579981760f4074",
+        "value": "She's written two articles.",
+        "variants": [
+          "She has written two articles."
+        ],
+        "why": "Troque o passado pelo particípio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8c8b6447f7d4208",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza com Present Perfect — Já liderei três equipes. Use lead e omita already.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4d919c0c2744f55",
+        "value": "I've led three teams.",
+        "variants": [
+          "I have led three teams."
+        ],
+        "why": "Uma experiência acumulada dispensa already."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c6943bab5ee34347",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza — Has Nina applied for the role?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-112533fa234141c6",
+        "value": "Nina se candidatou à vaga?",
+        "variants": [
+          "A Nina se candidatou à vaga?",
+          "Nina já se candidatou à vaga?"
+        ],
+        "why": "Apply for indica candidatura."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b8b41ff59e646fb",
+      "level": "B1",
+      "unit": "b1-u02",
+      "lesson": "b1-u02-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza com publish no Present Perfect — Ainda não publicamos o guia. Termine com yet.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-98b571c65b424180",
+        "value": "We haven't published the guide yet.",
+        "variants": [
+          "We have not published the guide yet."
+        ],
+        "why": "Yet reforça a pendência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f9c04b7a8eac4f90",
+    "en": "I've designed posters for local shops and written a short guide for beginners. These projects have helped me build a portfolio.",
+    "pt": "Criei cartazes para lojas locais e escrevi um guia curto para iniciantes. Esses projetos me ajudaram a montar um portfólio."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-163827638fc74064",
+    "level": "B1",
+    "title": "A first interview",
+    "en": "Mila has never worked for a large company, but she has led a team of volunteers. The interviewer asks her to explain how she organized a neighborhood event instead of asking about a paid job.",
+    "pt": "Mila nunca trabalhou para uma empresa grande, mas já liderou uma equipe de voluntários. O entrevistador pede que explique como organizou um evento no bairro em vez de perguntar sobre um trabalho remunerado.",
+    "question": "Que tipo de equipe Mila liderou?",
+    "answer": {
+      "version": 1,
+      "id": "r-17032bbc440f46a3",
+      "value": "Voluntários.",
+      "variants": [
+        "Equipe de voluntários.",
+        "Uma equipe de voluntários."
+      ],
+      "why": "A experiência de liderança veio do voluntariado."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A experiência de liderança veio do voluntariado.",
+    "minutes": 1,
+    "vocabulary": [
+      "portfolio",
+      "achievement",
+      "apply",
+      "candidate",
+      "qualify",
+      "certificate",
+      "publish",
+      "contribute",
+      "lead",
+      "showcase"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-dbb04bcc874c4a6c",
+    "level": "B1",
+    "en": "I've sent my portfolio to five studios. Two have invited me for an interview, and I'm waiting to hear from the others.",
+    "pt": "Enviei meu portfólio para cinco estúdios. Dois me convidaram para uma entrevista e aguardo resposta dos demais.",
+    "question": "De quantos estúdios a pessoa ainda espera resposta?",
+    "answer": {
+      "version": 1,
+      "id": "r-76841b3429d94f59",
+      "value": "Três.",
+      "variants": [
+        "3"
+      ],
+      "why": "Cinco menos dois resulta em três."
+    },
+    "seconds": 14,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a0294e0dc66e4774",
+    "level": "B1",
+    "prompt": "Apresente duas conquistas profissionais sem datas.",
+    "en": "I've led a small team and published an article about our project.",
+    "pt": "Liderei uma equipe pequena e publiquei um artigo sobre nosso projeto.",
+    "criteria": [
+      "Use dois particípios",
+      "Compartilhe o auxiliar have"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "portfolio",
+      "achievement",
+      "apply",
+      "candidate",
+      "qualify",
+      "certificate",
+      "publish",
+      "contribute",
+      "lead",
+      "showcase"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f63d2bc2090147ee",
+    "level": "B1",
+    "context": "Na entrevista",
+    "objective": "Relatar conquistas atuais;Reconhecer os auxiliares e particípios",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-590fb58f876b4fe6",
+        "en": "Have you worked with children?",
+        "pt": "Já trabalhou com crianças?",
+        "speaker": "A",
+        "next": [
+          "r-212c678c3a88424c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-212c678c3a88424c",
+        "en": "Yes, I've taught art at a youth club.",
+        "pt": "Sim, dei aulas de arte em um clube juvenil.",
+        "speaker": "B",
+        "next": [
+          "r-76fab453ffc443c7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-76fab453ffc443c7",
+        "en": "Have you designed lessons too?",
+        "pt": "Também elaborou aulas?",
+        "speaker": "A",
+        "next": [
+          "r-4c941d8857cb47bb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4c941d8857cb47bb",
+        "en": "Yes, I've created a six-week course.",
+        "pt": "Sim, criei um curso de seis semanas.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u02-perfect-exam",
+    "level": "B1",
+    "target": "b1-u02-perfect",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9f60ebebe51b4dd1",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — The team has ___ (write) a proposal.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-991dadde6cae4c89",
+          "value": "written",
+          "variants": [],
+          "why": "Has pede o particípio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e397594856a442bc",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Escreva o particípio de lead.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7346e29cfd574eeb",
+          "value": "led",
+          "variants": [],
+          "why": "É a mesma forma do passado simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7216ccae58b94cf5",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I've built two apps but published only one. Quantos aplicativos ainda não publiquei?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b6faf3d9ab3543b1",
+          "value": "Um.",
+          "variants": [
+            "1"
+          ],
+          "why": "Dos dois criados, apenas um foi publicado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-82f1c4f34e9e4a8f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma experiência e uma habilidade que ainda falta praticar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-550c5131f974457d",
+          "value": "I've designed websites, but I haven't managed a team.",
+          "variants": [],
+          "why": "Use uma afirmativa e uma negativa com particípios."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6e39fd428e4744b3",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They've interviewed six candidates.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-065e8ccb8b1140f4",
+          "value": "Eles entrevistaram seis candidatos.",
+          "variants": [
+            "Elas entrevistaram seis candidatos.",
+            "Entrevistaram seis candidatos."
+          ],
+          "why": "O presente perfeito informa o total até agora."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c8becea01bb04023",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que documento a pessoa recebeu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d877469f6fdd4b68",
+          "value": "Certificado.",
+          "variants": [
+            "Um certificado."
+          ],
+          "why": "Certificate é o documento recebido."
+        },
+        "source": "I've completed the course and received a certificate."
+      },
+      {
+        "version": 1,
+        "id": "r-69127dccf1fb473c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte por uma experiência e responda de forma curta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fae12cdadd7f4221",
+          "value": "Have you led a team? Yes, I have.",
+          "variants": [],
+          "why": "Retome have na resposta."
+        }
+      }
+    ]
+  }
+}

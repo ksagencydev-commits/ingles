@@ -1,0 +1,1085 @@
+{
+  "version": 1,
+  "id": "a2-u01-ed",
+  "level": "A2",
+  "unit": "a2-u01",
+  "title": "Pronúncia da terminação ED",
+  "pt": "Três sons para a mesma escrita",
+  "objectives": [
+    "Identificar o som final da base",
+    "Controlar o número de sílabas"
+  ],
+  "requires": [
+    "a2-u01-questions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-f4b801d6cbd24b42",
+      "title": "Para que serve",
+      "body": "Em inglês, a escrita ed pode esconder três finais diferentes. Para decidir qual usar, escute o último som da base antes de acrescentar a terminação. Em like, por exemplo, a última letra é e, mas o último som é de k. Por isso, liked termina com um t breve."
+    },
+    {
+      "version": 1,
+      "id": "r-d11aff03af9e4a72",
+      "title": "Como usar",
+      "body": "Se a base acaba em som de t ou d, acrescente uma sílaba parecida com id, como em wanted e needed. Nos demais casos, toque a garganta. Depois de um som sem vibração, como o f de laugh, termine com t. Depois de som com vibração, incluindo vogais, termine com d, como em played."
+    },
+    {
+      "version": 1,
+      "id": "r-52518129de0846d1",
+      "title": "Compare e pratique",
+      "body": "Alterne play e played sem aumentar o número de batidas. Agora compare wait e waited, marcando uma batida extra na segunda palavra. Grave a sequência asked, called, started. As duas primeiras têm uma sílaba cada e a última tem duas. Evite acrescentar uma vogal depois da consoante final."
+    }
+  ],
+  "table": [
+    [
+      "work → worked",
+      "t breve"
+    ],
+    [
+      "play → played",
+      "d breve"
+    ],
+    [
+      "want → wanted",
+      "id em sílaba extra"
+    ],
+    [
+      "need → needed",
+      "id em sílaba extra"
+    ]
+  ],
+  "summary": "Ouça a base antes de escolher o som de ed.",
+  "mistakes": [
+    "Não leia o e de liked.",
+    "Evite uma sílaba extra em played."
+  ],
+  "expressions": [
+    "worked late",
+    "called home",
+    "waited outside"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ebb5828150c5486e",
+      "en": "Jo laughed at the joke.",
+      "pt": "Jo riu da piada."
+    },
+    {
+      "version": 1,
+      "id": "r-8932744b7b694d3d",
+      "en": "He washed the dishes.",
+      "pt": "Ele lavou a louça."
+    },
+    {
+      "version": 1,
+      "id": "r-3e6e0d243dff4b7e",
+      "en": "Ana fixed my bike.",
+      "pt": "Ana consertou minha bicicleta."
+    },
+    {
+      "version": 1,
+      "id": "r-fd2ad34cc36d43bc",
+      "en": "Sam missed the bus.",
+      "pt": "Sam perdeu o ônibus."
+    },
+    {
+      "version": 1,
+      "id": "r-01e7585273a8444d",
+      "en": "She saved the file.",
+      "pt": "Ela salvou o arquivo."
+    },
+    {
+      "version": 1,
+      "id": "r-71692c6ca4394301",
+      "en": "He cleaned the floor.",
+      "pt": "Ele limpou o chão."
+    },
+    {
+      "version": 1,
+      "id": "r-928c4239e1e146a8",
+      "en": "She smiled at me.",
+      "pt": "Ela sorriu para mim."
+    },
+    {
+      "version": 1,
+      "id": "r-a4dab30316d844c4",
+      "en": "He invited a friend.",
+      "pt": "Ele convidou um amigo."
+    },
+    {
+      "version": 1,
+      "id": "r-6615e1b648d541a2",
+      "en": "Liz painted the wall.",
+      "pt": "Liz pintou a parede."
+    },
+    {
+      "version": 1,
+      "id": "r-be5f65d37cb848ed",
+      "en": "The game ended early.",
+      "pt": "O jogo terminou cedo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-0dbbb856d0824264",
+      "level": "A2",
+      "en": "laughed",
+      "pt": "riu",
+      "definition": "Reagiu com riso a algo engraçado.",
+      "pronunciation": "léft",
+      "ipa": "/læft/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-ebb5828150c5486e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "laughed"
+      ],
+      "collocation": "laughed at a joke",
+      "usage": "Reagiu com riso a algo engraçado.",
+      "error": "O som de f pede t no final.",
+      "tts": "laughed"
+    },
+    {
+      "version": 1,
+      "id": "r-2002e95a22c14b13",
+      "level": "A2",
+      "en": "washed",
+      "pt": "lavou",
+      "definition": "Limpou com água.",
+      "pronunciation": "uósht",
+      "ipa": "/wɑʃt/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-8932744b7b694d3d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "washed"
+      ],
+      "collocation": "washed the dishes",
+      "usage": "Limpou com água.",
+      "error": "Una o som de x ao t final.",
+      "tts": "washed"
+    },
+    {
+      "version": 1,
+      "id": "r-052817ffdf7b4b90",
+      "level": "A2",
+      "en": "fixed",
+      "pt": "consertou",
+      "definition": "Pôs algo para funcionar de novo.",
+      "pronunciation": "fikst",
+      "ipa": "/fɪkst/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-3e6e0d243dff4b7e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fixed"
+      ],
+      "collocation": "fixed a bike",
+      "usage": "Pôs algo para funcionar de novo.",
+      "error": "O x termina em som de s e pede t.",
+      "tts": "fixed"
+    },
+    {
+      "version": 1,
+      "id": "r-a0b32b8770c44ac9",
+      "level": "A2",
+      "en": "missed",
+      "pt": "perdeu",
+      "definition": "Não conseguiu embarcar a tempo.",
+      "pronunciation": "mist",
+      "ipa": "/mɪst/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-fd2ad34cc36d43bc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "missed"
+      ],
+      "collocation": "missed a bus",
+      "usage": "Não conseguiu embarcar a tempo.",
+      "error": "Não acrescente uma vogal entre s e t.",
+      "tts": "missed"
+    },
+    {
+      "version": 1,
+      "id": "r-3040b7563b8747ba",
+      "level": "A2",
+      "en": "saved",
+      "pt": "salvou",
+      "definition": "Gravou uma cópia em meio digital.",
+      "pronunciation": "sêivd",
+      "ipa": "/seɪvd/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-01e7585273a8444d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "saved"
+      ],
+      "collocation": "saved a file",
+      "usage": "Gravou uma cópia em meio digital.",
+      "error": "O v vibra e pede d.",
+      "tts": "saved"
+    },
+    {
+      "version": 1,
+      "id": "r-efd2e259c15c4b34",
+      "level": "A2",
+      "en": "cleaned",
+      "pt": "limpou",
+      "definition": "Retirou sujeira de uma superfície.",
+      "pronunciation": "klínd",
+      "ipa": "/kliːnd/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-71692c6ca4394301",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cleaned"
+      ],
+      "collocation": "cleaned the floor",
+      "usage": "Retirou sujeira de uma superfície.",
+      "error": "Mantenha n e d na mesma sílaba.",
+      "tts": "cleaned"
+    },
+    {
+      "version": 1,
+      "id": "r-23937150eea5494c",
+      "level": "A2",
+      "en": "smiled",
+      "pt": "sorriu",
+      "definition": "Demonstrou alegria com um sorriso.",
+      "pronunciation": "smáild",
+      "ipa": "/smaɪld/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-928c4239e1e146a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "smiled"
+      ],
+      "collocation": "smiled at me",
+      "usage": "Demonstrou alegria com um sorriso.",
+      "error": "Após o l use d breve.",
+      "tts": "smiled"
+    },
+    {
+      "version": 1,
+      "id": "r-7fb950b3df084a9b",
+      "level": "A2",
+      "en": "invited",
+      "pt": "convidou",
+      "definition": "Chamou alguém para participar.",
+      "pronunciation": "in-vái-tid",
+      "ipa": "/ɪnˈvaɪtɪd/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-a4dab30316d844c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "invited"
+      ],
+      "collocation": "invited a friend",
+      "usage": "Chamou alguém para participar.",
+      "error": "O t de invite exige sílaba extra.",
+      "tts": "invited"
+    },
+    {
+      "version": 1,
+      "id": "r-fb85d46741534064",
+      "level": "A2",
+      "en": "painted",
+      "pt": "pintou",
+      "definition": "Aplicou tinta em uma superfície.",
+      "pronunciation": "pêin-tid",
+      "ipa": "/ˈpeɪntɪd/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-6615e1b648d541a2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "painted"
+      ],
+      "collocation": "painted a wall",
+      "usage": "Aplicou tinta em uma superfície.",
+      "error": "Pronuncie duas sílabas ao todo.",
+      "tts": "painted"
+    },
+    {
+      "version": 1,
+      "id": "r-2097e39233a54b70",
+      "level": "A2",
+      "en": "ended",
+      "pt": "terminou",
+      "definition": "Chegou ao fim antes do previsto.",
+      "pronunciation": "én-did",
+      "ipa": "/ˈɛndɪd/",
+      "pos": "verbo",
+      "category": "Pronúncia da terminação ED",
+      "example": "r-be5f65d37cb848ed",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ended"
+      ],
+      "collocation": "ended early",
+      "usage": "Chegou ao fim antes do previsto.",
+      "error": "O d de end pede uma nova sílaba.",
+      "tts": "ended"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-e40ddbc0b9b94f15",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-0dbbb856d0824264",
+      "example": "r-ebb5828150c5486e",
+      "front": "laughed",
+      "back": "riu",
+      "category": "Pronúncia da terminação ED",
+      "why": "Reagiu com riso a algo engraçado."
+    },
+    {
+      "version": 1,
+      "id": "r-48481ea5d2fb4ec0",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-2002e95a22c14b13",
+      "example": "r-8932744b7b694d3d",
+      "front": "washed",
+      "back": "lavou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Limpou com água."
+    },
+    {
+      "version": 1,
+      "id": "r-30fd899705754329",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-052817ffdf7b4b90",
+      "example": "r-3e6e0d243dff4b7e",
+      "front": "fixed",
+      "back": "consertou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Pôs algo para funcionar de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-e9942932abbc41aa",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-a0b32b8770c44ac9",
+      "example": "r-fd2ad34cc36d43bc",
+      "front": "missed",
+      "back": "perdeu",
+      "category": "Pronúncia da terminação ED",
+      "why": "Não conseguiu embarcar a tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-a689948bd4674833",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-3040b7563b8747ba",
+      "example": "r-01e7585273a8444d",
+      "front": "saved",
+      "back": "salvou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Gravou uma cópia em meio digital."
+    },
+    {
+      "version": 1,
+      "id": "r-f89887a7bdeb449a",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-efd2e259c15c4b34",
+      "example": "r-71692c6ca4394301",
+      "front": "cleaned",
+      "back": "limpou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Retirou sujeira de uma superfície."
+    },
+    {
+      "version": 1,
+      "id": "r-daa8348341d9478c",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-23937150eea5494c",
+      "example": "r-928c4239e1e146a8",
+      "front": "smiled",
+      "back": "sorriu",
+      "category": "Pronúncia da terminação ED",
+      "why": "Demonstrou alegria com um sorriso."
+    },
+    {
+      "version": 1,
+      "id": "r-e1d2695e32334a89",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-7fb950b3df084a9b",
+      "example": "r-a4dab30316d844c4",
+      "front": "invited",
+      "back": "convidou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Chamou alguém para participar."
+    },
+    {
+      "version": 1,
+      "id": "r-a44da8a791e14f36",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-fb85d46741534064",
+      "example": "r-6615e1b648d541a2",
+      "front": "painted",
+      "back": "pintou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Aplicou tinta em uma superfície."
+    },
+    {
+      "version": 1,
+      "id": "r-5bf57ce9e207439a",
+      "level": "A2",
+      "lesson": "a2-u01-ed",
+      "word": "r-2097e39233a54b70",
+      "example": "r-be5f65d37cb848ed",
+      "front": "ended",
+      "back": "terminou",
+      "category": "Pronúncia da terminação ED",
+      "why": "Chegou ao fim antes do previsto."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-989ccf2b671543db",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escolha",
+      "prompt": "Qual palavra ganha uma sílaba com ed?",
+      "difficulty": 1,
+      "options": [
+        "wanted",
+        "played",
+        "looked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4f65fdfed6d9449a",
+        "value": "wanted",
+        "variants": [],
+        "why": "Want acaba em t."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ed",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-653944f796894878",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escolha",
+      "prompt": "Qual som encerra washed?",
+      "difficulty": 1,
+      "options": [
+        "d",
+        "id",
+        "t"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-93b94af7b2c94fc4",
+        "value": "t",
+        "variants": [],
+        "why": "O último som de wash não vibra."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ed",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79040e8db61345c3",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escolha",
+      "prompt": "Qual palavra termina em d breve após uma vogal?",
+      "difficulty": 1,
+      "options": [
+        "played",
+        "liked",
+        "visited"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-59ee664628de4ce4",
+        "value": "played",
+        "variants": [],
+        "why": "Play termina em ditongo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ed",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8213f41ae1544b55",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escolha",
+      "prompt": "Qual é o último som da base de liked?",
+      "difficulty": 1,
+      "options": [
+        "e",
+        "d",
+        "k"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d8c3f0f04ef743c1",
+        "value": "k",
+        "variants": [],
+        "why": "O e de like é mudo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ed",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-34424f7b1718454b",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escolha",
+      "prompt": "O que aproxima needed de waited?",
+      "difficulty": 1,
+      "options": [
+        "mesma vogal inicial",
+        "sílaba extra",
+        "uma sílaba ao todo"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-50dfcfe8ea9a4cdf",
+        "value": "sílaba extra",
+        "variants": [],
+        "why": "Need termina em d e wait em t."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "ed",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4a047053a0c04c8a",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Lacuna",
+      "prompt": "Complete com t, d ou id — o final de helped soa como ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4145a124d7954a48",
+        "value": "t",
+        "variants": [],
+        "why": "O p não vibra."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ed",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-125d95604462497f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Lacuna",
+      "prompt": "Em called, o som de ed é ___ (t, d ou id).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-524bbdc8cb704c06",
+        "value": "d",
+        "variants": [],
+        "why": "O l é sonoro."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ed",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f758f62bff84955",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Lacuna",
+      "prompt": "Em started, o som de ed é ___ (t, d ou id).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a5a7575ecefc4c3b",
+        "value": "id",
+        "variants": [],
+        "why": "Start acaba em t."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ed",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c9343b98b124016",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Lacuna",
+      "prompt": "Em laughed, gh soa como ___ (uma letra).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-75d3cfee36a64af5",
+        "value": "f",
+        "variants": [],
+        "why": "O f explica a terminação em t."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "ed",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5bbe49e3c5c94dc3",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escrita",
+      "prompt": "Escreva o passado de wash, pronunciado em uma sílaba.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2cb1e9ca41af4556",
+        "value": "washed",
+        "variants": [],
+        "why": "Conserve ed na escrita."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ed",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07f39bbce50f4ff7",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escrita",
+      "prompt": "Passe I need help para o passado e leia em voz alta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-117c19e7bb4a4271",
+        "value": "I needed help.",
+        "variants": [],
+        "why": "Needed ganha uma sílaba."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ed",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf33413b4bdc4c19",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Escrita",
+      "prompt": "Escreva o passado de save, que termina em d breve.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d2bc0aa4ef5f46ea",
+        "value": "saved",
+        "variants": [],
+        "why": "Acrescente só d."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "ed",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cee294e152a140df",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Tradução",
+      "prompt": "Traduza — Ela sorriu para mim.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5687340775d94927",
+        "value": "She smiled at me.",
+        "variants": [],
+        "why": "Smile combina com at."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ed",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc99c6d272124875",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Tradução",
+      "prompt": "Traduza — The concert ended early.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b7f1972e9fa4f56",
+        "value": "O show terminou cedo.",
+        "variants": [
+          "O concerto terminou cedo.",
+          "O show acabou cedo.",
+          "O concerto acabou cedo."
+        ],
+        "why": "Ended marca o fim."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ed",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26152ec5ef2f465f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-ed",
+      "kind": "Tradução",
+      "prompt": "Traduza com paint — Nós pintamos a porta ontem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b0543448efc34e3e",
+        "value": "We painted the door yesterday.",
+        "variants": [
+          "Yesterday we painted the door."
+        ],
+        "why": "Ouça o final de painted em duas batidas."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "ed",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-a3eee73a4288413a",
+    "en": "We washed the cups, cleaned the tables and waited for the next group.",
+    "pt": "Lavamos as xícaras, limpamos as mesas e esperamos pelo próximo grupo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-24b9a40b95414165",
+    "level": "A2",
+    "title": "The last scene",
+    "en": "The actor smiled and walked to the door. A child shouted his name. He stopped and waved. Then the lights went out.",
+    "pt": "O ator sorriu e caminhou até a porta. Uma criança gritou o nome dele. Ele parou e acenou. Depois as luzes se apagaram.",
+    "question": "Qual verbo regular do texto ganhou uma sílaba com ed?",
+    "answer": {
+      "version": 1,
+      "id": "r-4cf4ddc823854e9e",
+      "value": "shouted",
+      "variants": [],
+      "why": "Shout termina em t."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Shout termina em t.",
+    "minutes": 1,
+    "vocabulary": [
+      "laughed",
+      "washed",
+      "fixed",
+      "missed",
+      "saved",
+      "cleaned",
+      "smiled",
+      "invited",
+      "painted",
+      "ended"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-4e68f6ad1dac481b",
+    "level": "A2",
+    "en": "We watched the show and waited outside. The actors waved at us.",
+    "pt": "Vimos o espetáculo e esperamos lá fora. Os atores acenaram para nós.",
+    "question": "Qual verbo ouvido corresponde a esperamos?",
+    "answer": {
+      "version": 1,
+      "id": "r-3be6b871ea5d4e27",
+      "value": "waited",
+      "variants": [],
+      "why": "Waited tem uma sílaba a mais que wait."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5cb8ef174a4f4fd3",
+    "level": "A2",
+    "prompt": "Conte três ações e varie os finais de ed.",
+    "en": "I cooked, cleaned and rested.",
+    "pt": "Cozinhei, limpei e descansei.",
+    "criteria": [
+      "Termine cooked em t",
+      "Use d em cleaned",
+      "Acrescente uma sílaba em rested"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "laughed",
+      "washed",
+      "fixed",
+      "missed",
+      "saved",
+      "cleaned",
+      "smiled",
+      "invited",
+      "painted",
+      "ended"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-81eaa9b2d505426b",
+    "level": "A2",
+    "context": "No ensaio",
+    "objective": "Identificar o som final da base;Controlar o número de sílabas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f8bc995bd21348c6",
+        "en": "Did you record the song?",
+        "pt": "Você gravou a música?",
+        "speaker": "A",
+        "next": [
+          "r-a9757b7045f343cd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a9757b7045f343cd",
+        "en": "Yes, I saved it here.",
+        "pt": "Sim, salvei aqui.",
+        "speaker": "B",
+        "next": [
+          "r-c45ee590b8a1469b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c45ee590b8a1469b",
+        "en": "How did it sound?",
+        "pt": "Como ficou o som?",
+        "speaker": "A",
+        "next": [
+          "r-82b48a831a0e46bb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-82b48a831a0e46bb",
+        "en": "It sounded great!",
+        "pt": "Ficou ótimo!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u01-ed-exam",
+    "level": "A2",
+    "target": "a2-u01-ed",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-66d7d1e744b5427b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Qual som de ed aparece em visited, t, d ou id?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0ee86eaaddc74ac6",
+          "value": "id",
+          "variants": [],
+          "why": "Visit termina em t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e19859a7b90f4989",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Que verbo da aula significa consertou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cb7d156916a1432b",
+          "value": "fixed",
+          "variants": [],
+          "why": "Fix no passado termina em t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-74c90c09fa9d4384",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "He danced and rested. Qual verbo ganha uma sílaba?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-245746f89b6b4f7d",
+          "value": "rested",
+          "variants": [],
+          "why": "Rest termina em t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ee7afefc2e3f4042",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma frase com um passado terminado em t breve.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d39318cf08e94cab",
+          "value": "I watched TV.",
+          "variants": [],
+          "why": "O som final de watch pede t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1f54b5d4496b43d0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Ele limpou o chão.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-aec98071e96145a6",
+          "value": "He cleaned the floor.",
+          "variants": [],
+          "why": "Cleaned termina em d."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f3d0d140283c4560",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual foi a última ação em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8937d268acd04a52",
+          "value": "painted",
+          "variants": [],
+          "why": "Ouça a sílaba extra no fim."
+        },
+        "source": "First I washed the wall. Then I painted it."
+      },
+      {
+        "version": 1,
+        "id": "r-7eb4670f8a6c452c",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Leia três passados com finais diferentes.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-64d5ab3834f841f3",
+          "value": "I laughed, smiled and waited.",
+          "variants": [],
+          "why": "Confira t, d e id nessa ordem."
+        }
+      }
+    ]
+  }
+}

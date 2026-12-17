@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "a2-u11-joining",
+  "level": "A2",
+  "unit": "a2-u11",
+  "title": "And, But, Or e So",
+  "pt": "Uma feira de livros",
+  "objectives": [
+    "Somar informações",
+    "Apresentar contraste, escolha e resultado"
+  ],
+  "requires": [
+    "a2-u10-forms"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-10be11dffa7847ee",
+      "title": "Para que serve",
+      "body": "We sell books and maps reúne dois produtos. Para apresentar uma escolha, pergunte Do you want a book or a map? And soma elementos e or apresenta alternativas."
+    },
+    {
+      "version": 1,
+      "id": "r-1b95f37cc2a54d72",
+      "title": "Como usar",
+      "body": "But cria contraste entre ideias. The book is old, but it's useful mostra que a idade não impede o uso. Com so, a segunda parte apresenta um resultado. The book was cheap, so I bought it explica a compra pelo preço."
+    },
+    {
+      "version": 1,
+      "id": "r-66ba84c4fc194960",
+      "title": "Compare e pratique",
+      "body": "Compare I like it, but I can't buy it e I like it, so I'll buy it. O começo é igual. O conector prepara o leitor para uma dificuldade ou uma decisão esperada. Complete I was tired de duas maneiras."
+    }
+  ],
+  "table": [
+    [
+      "soma",
+      "and"
+    ],
+    [
+      "contraste",
+      "but"
+    ],
+    [
+      "alternativa",
+      "or"
+    ],
+    [
+      "resultado",
+      "so"
+    ]
+  ],
+  "summary": "Escolha o conector pela relação entre as ideias.",
+  "mistakes": [
+    "Evite usar so para apresentar a causa.",
+    "Não confunda or com our."
+  ],
+  "expressions": [
+    "tea and coffee",
+    "cash or card",
+    "small but useful"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ebef5ca7351b4ed6",
+      "en": "We sell maps and booklets.",
+      "pt": "Vendemos mapas e livretos."
+    },
+    {
+      "version": 1,
+      "id": "r-06d88a9c28c34970",
+      "en": "I bought a bookmark.",
+      "pt": "Comprei um marcador de página."
+    },
+    {
+      "version": 1,
+      "id": "r-9fdf050580f64ba2",
+      "en": "Is this a paperback?",
+      "pt": "Este livro é de capa mole?"
+    },
+    {
+      "version": 1,
+      "id": "r-26acaf86a4ea4de4",
+      "en": "I prefer hardcovers.",
+      "pt": "Prefiro livros de capa dura."
+    },
+    {
+      "version": 1,
+      "id": "r-226208f2a5f94b6f",
+      "en": "The shelf is full.",
+      "pt": "A prateleira está cheia."
+    },
+    {
+      "version": 1,
+      "id": "r-52d2d6900583426c",
+      "en": "Our stall is small but busy.",
+      "pt": "Nossa barraca é pequena, mas movimentada."
+    },
+    {
+      "version": 1,
+      "id": "r-e72e7bd7a7ff43fc",
+      "en": "These books are secondhand.",
+      "pt": "Estes livros são usados."
+    },
+    {
+      "version": 1,
+      "id": "r-3dcd6414128d4d2a",
+      "en": "It's a real bargain.",
+      "pt": "É uma verdadeira pechincha."
+    },
+    {
+      "version": 1,
+      "id": "r-c9b04e08cd9148f0",
+      "en": "We swap books and games.",
+      "pt": "Trocamos livros e jogos."
+    },
+    {
+      "version": 1,
+      "id": "r-3d9bbab4fe10493b",
+      "en": "The maps are sold out.",
+      "pt": "Os mapas estão esgotados."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c5dcfdfc13274e8b",
+      "level": "A2",
+      "en": "booklet",
+      "pt": "livreto",
+      "definition": "Publicação curta.",
+      "pronunciation": "bú-klat",
+      "ipa": "/ˈbʊklət/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-ebef5ca7351b4ed6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "booklet"
+      ],
+      "collocation": "travel booklet",
+      "usage": "Publicação curta.",
+      "error": "Não confunda com bookmark.",
+      "tts": "booklet"
+    },
+    {
+      "version": 1,
+      "id": "r-1fd5cfb48fd64f8c",
+      "level": "A2",
+      "en": "bookmark",
+      "pt": "marcador de página",
+      "definition": "Objeto que marca onde a leitura parou.",
+      "pronunciation": "búk-márk",
+      "ipa": "/ˈbʊkmɑrk/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-06d88a9c28c34970",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bookmark"
+      ],
+      "collocation": "paper bookmark",
+      "usage": "Objeto que marca onde a leitura parou.",
+      "error": "Escreva junto.",
+      "tts": "bookmark"
+    },
+    {
+      "version": 1,
+      "id": "r-d5573ed0e2634a89",
+      "level": "A2",
+      "en": "paperback",
+      "pt": "livro de capa mole",
+      "definition": "Livro com capa flexível.",
+      "pronunciation": "pêi-per-bék",
+      "ipa": "/ˈpeɪpərbæk/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-9fdf050580f64ba2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "paperback"
+      ],
+      "collocation": "cheap paperback",
+      "usage": "Livro com capa flexível.",
+      "error": "Use a para uma unidade.",
+      "tts": "paperback"
+    },
+    {
+      "version": 1,
+      "id": "r-2ce713e56c734601",
+      "level": "A2",
+      "en": "hardcover",
+      "pt": "livro de capa dura",
+      "definition": "Livro com capa rígida.",
+      "pronunciation": "hárd-câ-ver",
+      "ipa": "/ˈhɑrdkʌvər/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-26acaf86a4ea4de4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hardcover"
+      ],
+      "collocation": "new hardcover",
+      "usage": "Livro com capa rígida.",
+      "error": "Use em uma palavra.",
+      "tts": "hardcover"
+    },
+    {
+      "version": 1,
+      "id": "r-a5eb22e5337d4832",
+      "level": "A2",
+      "en": "shelf",
+      "pt": "prateleira",
+      "definition": "Superfície para apoiar objetos.",
+      "pronunciation": "chélf",
+      "ipa": "/ʃɛlf/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-226208f2a5f94b6f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shelf"
+      ],
+      "collocation": "top shelf",
+      "usage": "Superfície para apoiar objetos.",
+      "error": "O plural é shelves.",
+      "tts": "shelf"
+    },
+    {
+      "version": 1,
+      "id": "r-45f7372e49cc44ca",
+      "level": "A2",
+      "en": "stall",
+      "pt": "barraca",
+      "definition": "Ponto de venda numa feira.",
+      "pronunciation": "stól",
+      "ipa": "/stɔl/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-52d2d6900583426c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stall"
+      ],
+      "collocation": "book stall",
+      "usage": "Ponto de venda numa feira.",
+      "error": "Não confunda com store.",
+      "tts": "stall"
+    },
+    {
+      "version": 1,
+      "id": "r-f93d34d046004dd4",
+      "level": "A2",
+      "en": "secondhand",
+      "pt": "usado",
+      "definition": "Que já teve outro dono.",
+      "pronunciation": "sé-can-d-hénd",
+      "ipa": "/ˌsɛkəndˈhænd/",
+      "pos": "adjetivo",
+      "category": "And, But, Or e So",
+      "example": "r-e72e7bd7a7ff43fc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "secondhand"
+      ],
+      "collocation": "secondhand books",
+      "usage": "Que já teve outro dono.",
+      "error": "Não acrescente s ao adjetivo.",
+      "tts": "secondhand"
+    },
+    {
+      "version": 1,
+      "id": "r-a68ca424f6244e12",
+      "level": "A2",
+      "en": "bargain",
+      "pt": "pechincha",
+      "definition": "Compra por preço vantajoso.",
+      "pronunciation": "bár-gan",
+      "ipa": "/ˈbɑrɡən/",
+      "pos": "substantivo",
+      "category": "And, But, Or e So",
+      "example": "r-3dcd6414128d4d2a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bargain"
+      ],
+      "collocation": "a real bargain",
+      "usage": "Compra por preço vantajoso.",
+      "error": "A última vogal é fraca.",
+      "tts": "bargain"
+    },
+    {
+      "version": 1,
+      "id": "r-5a380c618ec946af",
+      "level": "A2",
+      "en": "swap",
+      "pt": "trocar",
+      "definition": "Dar uma coisa em troca de outra.",
+      "pronunciation": "suóp",
+      "ipa": "/swɑp/",
+      "pos": "verbo",
+      "category": "And, But, Or e So",
+      "example": "r-c9b04e08cd9148f0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "swap"
+      ],
+      "collocation": "swap books",
+      "usage": "Dar uma coisa em troca de outra.",
+      "error": "Dobre p em swapped.",
+      "tts": "swap"
+    },
+    {
+      "version": 1,
+      "id": "r-fab963437f3747ef",
+      "level": "A2",
+      "en": "sold out",
+      "pt": "esgotado",
+      "definition": "Sem estoque disponível.",
+      "pronunciation": "sôuld áut",
+      "ipa": "/soʊld aʊt/",
+      "pos": "expressão",
+      "category": "And, But, Or e So",
+      "example": "r-3d9bbab4fe10493b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sold out"
+      ],
+      "collocation": "be sold out",
+      "usage": "Sem estoque disponível.",
+      "error": "Mantenha out.",
+      "tts": "sold out"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2ca94a3cff00470f",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-c5dcfdfc13274e8b",
+      "example": "r-ebef5ca7351b4ed6",
+      "front": "booklet",
+      "back": "livreto",
+      "category": "And, But, Or e So",
+      "why": "Publicação curta."
+    },
+    {
+      "version": 1,
+      "id": "r-c8810d09281f4978",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-1fd5cfb48fd64f8c",
+      "example": "r-06d88a9c28c34970",
+      "front": "bookmark",
+      "back": "marcador de página",
+      "category": "And, But, Or e So",
+      "why": "Objeto que marca onde a leitura parou."
+    },
+    {
+      "version": 1,
+      "id": "r-f05b0760401341bb",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-d5573ed0e2634a89",
+      "example": "r-9fdf050580f64ba2",
+      "front": "paperback",
+      "back": "livro de capa mole",
+      "category": "And, But, Or e So",
+      "why": "Livro com capa flexível."
+    },
+    {
+      "version": 1,
+      "id": "r-27656fe94d7d44c3",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-2ce713e56c734601",
+      "example": "r-26acaf86a4ea4de4",
+      "front": "hardcover",
+      "back": "livro de capa dura",
+      "category": "And, But, Or e So",
+      "why": "Livro com capa rígida."
+    },
+    {
+      "version": 1,
+      "id": "r-951055a0313d4742",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-a5eb22e5337d4832",
+      "example": "r-226208f2a5f94b6f",
+      "front": "shelf",
+      "back": "prateleira",
+      "category": "And, But, Or e So",
+      "why": "Superfície para apoiar objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-e5855ddfa9fc4f77",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-45f7372e49cc44ca",
+      "example": "r-52d2d6900583426c",
+      "front": "stall",
+      "back": "barraca",
+      "category": "And, But, Or e So",
+      "why": "Ponto de venda numa feira."
+    },
+    {
+      "version": 1,
+      "id": "r-6f30aefbc2cf40a2",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-f93d34d046004dd4",
+      "example": "r-e72e7bd7a7ff43fc",
+      "front": "secondhand",
+      "back": "usado",
+      "category": "And, But, Or e So",
+      "why": "Que já teve outro dono."
+    },
+    {
+      "version": 1,
+      "id": "r-84b3a979a6b14f88",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-a68ca424f6244e12",
+      "example": "r-3dcd6414128d4d2a",
+      "front": "bargain",
+      "back": "pechincha",
+      "category": "And, But, Or e So",
+      "why": "Compra por preço vantajoso."
+    },
+    {
+      "version": 1,
+      "id": "r-d3dc2ea817194b0c",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-5a380c618ec946af",
+      "example": "r-c9b04e08cd9148f0",
+      "front": "swap",
+      "back": "trocar",
+      "category": "And, But, Or e So",
+      "why": "Dar uma coisa em troca de outra."
+    },
+    {
+      "version": 1,
+      "id": "r-7c9799107efa4c5e",
+      "level": "A2",
+      "lesson": "a2-u11-joining",
+      "word": "r-fab963437f3747ef",
+      "example": "r-3d9bbab4fe10493b",
+      "front": "sold out",
+      "back": "esgotado",
+      "category": "And, But, Or e So",
+      "why": "Sem estoque disponível."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-75551291fc094590",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escolha",
+      "prompt": "I bought a map ___ a pen. Some as compras.",
+      "difficulty": 1,
+      "options": [
+        "and",
+        "but",
+        "so"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9aa6ad1f56b74773",
+        "value": "and",
+        "variants": [],
+        "why": "And reúne os dois itens."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "joining",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e65fe6d79e8c4db6",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escolha",
+      "prompt": "Cash ___ card? Ofereça alternativas.",
+      "difficulty": 1,
+      "options": [
+        "so",
+        "or",
+        "and"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5d930d9a9ccb411c",
+        "value": "or",
+        "variants": [],
+        "why": "Or separa opções."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "joining",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8758137248304e1c",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escolha",
+      "prompt": "It's short, ___ it's difficult. Marque contraste.",
+      "difficulty": 1,
+      "options": [
+        "and",
+        "so",
+        "but"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-94a691709e00409f",
+        "value": "but",
+        "variants": [],
+        "why": "A dificuldade surpreende."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "joining",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b7663cb3aa94a28",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escolha",
+      "prompt": "It was cheap, ___ I bought it. Indique consequência.",
+      "difficulty": 1,
+      "options": [
+        "so",
+        "or",
+        "but"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2af5316b467a48a1",
+        "value": "so",
+        "variants": [],
+        "why": "O preço motivou a compra."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "joining",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e371a00b6273453a",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escolha",
+      "prompt": "Qual par inclui ambos os itens?",
+      "difficulty": 1,
+      "options": [
+        "books or games",
+        "books and games",
+        "only games"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa6d24cd3a204b6f",
+        "value": "books and games",
+        "variants": [],
+        "why": "And soma."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "joining",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4893a33d4e494f9f",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Lacuna",
+      "prompt": "Do you want red ___ blue? Ofereça escolha.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8126ebdf67a74f0e",
+        "value": "or",
+        "variants": [],
+        "why": "Or introduz a segunda cor."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "joining",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ceec3230669487a",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Lacuna",
+      "prompt": "It was late, ___ we closed the stall. Marque resultado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-54c388990ab24e52",
+        "value": "so",
+        "variants": [],
+        "why": "Fechar foi consequência."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "joining",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd9e6ece96f741b7",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Lacuna",
+      "prompt": "This book is old ___ useful. Indique contraste.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-64ab4b9c190a4dc6",
+        "value": "but",
+        "variants": [],
+        "why": "But contrapõe qualidades."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "joining",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea3f280528ba4d20",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Lacuna",
+      "prompt": "We sell pens ___ pencils. Inclua ambos.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7bdbe0bee8f14f19",
+        "value": "and",
+        "variants": [],
+        "why": "And adiciona pencils."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "joining",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e5da06721e24750",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escrita",
+      "prompt": "Una com but — It's heavy. It's cheap.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ed0cb0d9756e440b",
+        "value": "It's heavy, but it's cheap.",
+        "variants": [
+          "It is heavy, but it is cheap."
+        ],
+        "why": "Preserve o contraste."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "joining",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d20e4eb41ca4d24",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escrita",
+      "prompt": "Una com so — I was cold. I went inside.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9202ba895e924937",
+        "value": "I was cold, so I went inside.",
+        "variants": [],
+        "why": "O resultado vem depois."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "joining",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a57f04a1667c439c",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Escrita",
+      "prompt": "Faça uma pergunta com Do you prefer e as opções tea e coffee nessa ordem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-20c0acaa91a44e14",
+        "value": "Do you prefer tea or coffee?",
+        "variants": [],
+        "why": "Or liga alternativas."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "joining",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9cd8f1d1c8674207",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Tradução",
+      "prompt": "Traduza — Books and maps are on sale.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bee509368e07491a",
+        "value": "Livros e mapas estão em promoção.",
+        "variants": [
+          "Livros e mapas estão à venda."
+        ],
+        "why": "And inclui os dois."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "joining",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7139fada6774ef8",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Tradução",
+      "prompt": "Traduza com but — É pequeno, mas bonito. Use pretty.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-33a8ddcca37146aa",
+        "value": "It's small but pretty.",
+        "variants": [
+          "It is small but pretty."
+        ],
+        "why": "But destaca o contraste."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "joining",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-51f5a969ede944bb",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-joining",
+      "kind": "Tradução",
+      "prompt": "Traduza — Cash or card?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-803ee38bb3d54b99",
+        "value": "Dinheiro ou cartão?",
+        "variants": [
+          "Em dinheiro ou cartão?"
+        ],
+        "why": "Or indica escolha."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "joining",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f2a0dcddc3454527",
+    "en": "The paperbacks were cheap, so I bought two. I wanted a map too, but the maps were sold out.",
+    "pt": "Os livros de capa mole estavam baratos, então comprei dois. Eu também queria um mapa, mas os mapas estavam esgotados."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-6897e2ba53254376",
+    "level": "A2",
+    "title": "A heavy bag",
+    "en": "I bought a dictionary and a guidebook. My bag was heavy, so I left it at the desk. I kept my wallet with me.",
+    "pt": "Comprei um dicionário e um guia. Minha bolsa estava pesada, então a deixei no balcão. Mantive minha carteira comigo.",
+    "question": "O que ficou comigo?",
+    "answer": {
+      "version": 1,
+      "id": "r-a803e4f136f2447a",
+      "value": "A carteira.",
+      "variants": [
+        "Minha carteira.",
+        "Carteira."
+      ],
+      "why": "Kept indica o que mantive."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Kept indica o que mantive.",
+    "minutes": 1,
+    "vocabulary": [
+      "booklet",
+      "bookmark",
+      "paperback",
+      "hardcover",
+      "shelf",
+      "stall",
+      "secondhand",
+      "bargain",
+      "swap",
+      "sold out"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d1ec2729afc14f99",
+    "level": "A2",
+    "en": "You can swap a book or pay two pounds. I have an old book, so I'll swap it.",
+    "pt": "Você pode trocar um livro ou pagar duas libras. Tenho um livro velho, então vou trocá-lo.",
+    "question": "Qual opção a pessoa escolheu?",
+    "answer": {
+      "version": 1,
+      "id": "r-1ebc20d4865f441d",
+      "value": "Trocar o livro.",
+      "variants": [
+        "Troca.",
+        "Trocar."
+      ],
+      "why": "A decisão vem após so."
+    },
+    "seconds": 12,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-42bf0e3d7689497e",
+    "level": "A2",
+    "prompt": "Ofereça duas opções e diga a sua escolha.",
+    "en": "Do you want a map or a guide? I'll take a map.",
+    "pt": "Quer um mapa ou um guia? Vou levar um mapa.",
+    "criteria": [
+      "Use or",
+      "Nomeie a escolha"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "booklet",
+      "bookmark",
+      "paperback",
+      "hardcover",
+      "shelf",
+      "stall",
+      "secondhand",
+      "bargain",
+      "swap",
+      "sold out"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d6090f4b10cf441c",
+    "level": "A2",
+    "context": "Na banca",
+    "objective": "Somar informações;Apresentar contraste, escolha e resultado",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-aa77044f15e74446",
+        "en": "Is this new or secondhand?",
+        "pt": "É novo ou usado?",
+        "speaker": "A",
+        "next": [
+          "r-32a8e1062b73482c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-32a8e1062b73482c",
+        "en": "It's secondhand but clean.",
+        "pt": "É usado, mas está limpo.",
+        "speaker": "B",
+        "next": [
+          "r-21815bf68c074da3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-21815bf68c074da3",
+        "en": "Can I pay by card?",
+        "pt": "Posso pagar com cartão?",
+        "speaker": "A",
+        "next": [
+          "r-0ade46c5b1c14ba7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0ade46c5b1c14ba7",
+        "en": "Yes, of course.",
+        "pt": "Sim, claro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u11-joining-exam",
+    "level": "A2",
+    "target": "a2-u11-joining",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5bcd2afb2e2746b6",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Qual conector introduz consequência entre and, so e or?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-deadce7f45b44f35",
+          "value": "so",
+          "variants": [],
+          "why": "So apresenta resultado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ac5081fc3f7a4f06",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz marcador de página?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-945848d5fb7246ad",
+          "value": "bookmark",
+          "variants": [],
+          "why": "Marca a página da leitura."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-aafb5e85e90c4c44",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We sold pens and maps but no books. O que não vendemos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb2901360e194128",
+          "value": "Livros.",
+          "variants": [
+            "Books."
+          ],
+          "why": "No exclui livros."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-68102109a28941e9",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Ofereça duas cores com or.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5b9828c13e684ebc",
+          "value": "Would you like red or green?",
+          "variants": [],
+          "why": "Use duas alternativas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fef62bd200a74a64",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It was late, so we left.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-31f9c36c49f1494f",
+          "value": "Era tarde, então fomos embora.",
+          "variants": [
+            "Estava tarde, então saímos."
+          ],
+          "why": "A saída é o resultado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-deafe03c7682476b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual item acabou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a7ba7f3394914722",
+          "value": "Mapas.",
+          "variants": [
+            "Os mapas."
+          ],
+          "why": "Sold out indica falta de estoque."
+        },
+        "source": "We have guides, but the maps are sold out."
+      },
+      {
+        "version": 1,
+        "id": "r-6caa71efe93442fd",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Descreva duas qualidades em contraste.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b0dd50c083c5434f",
+          "value": "The book is long but interesting.",
+          "variants": [],
+          "why": "But conecta características."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "id": "a2-u02-in-progress",
+  "level": "A2",
+  "unit": "a2-u02",
+  "title": "Past Continuous affirmative",
+  "pt": "Past Continuous afirmativo",
+  "objectives": [
+    "Descrever uma cena passada",
+    "Combinar was ou were com um verbo em andamento"
+  ],
+  "requires": [
+    "a2-u01-ed"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-757a972665514379",
+      "title": "Para que serve",
+      "body": "Congele uma foto da cozinha às seis. Ana estava cortando pão e os irmãos estavam preparando a mesa. O Past Continuous mostra o que acontecia naquele instante. A foto não revela quando cada pessoa começou nem se terminou."
+    },
+    {
+      "version": 1,
+      "id": "r-55697e057b9e4baa",
+      "title": "Como usar",
+      "body": "Use was depois de I, he, she, it ou um nome singular. Use were com you, we, they ou vários nomes. Acrescente o verbo com ing. Em make, retire o e antes de formar making. Em cut, dobre o t e escreva cutting."
+    },
+    {
+      "version": 1,
+      "id": "r-bf89cc213b1248b2",
+      "title": "Compare e pratique",
+      "body": "I made soup apresenta o preparo como fato completo. I was making soup mostra a atividade em curso. Para praticar, escolha dois detalhes da foto mental e descreva um com she e outro com they. Mantenha o mesmo horário nas duas frases."
+    }
+  ],
+  "table": [
+    [
+      "I was cooking",
+      "Eu estava cozinhando"
+    ],
+    [
+      "You were cooking",
+      "Você estava cozinhando"
+    ],
+    [
+      "They were eating",
+      "Eles estavam comendo"
+    ]
+  ],
+  "summary": "Escolha was ou were pelo sujeito e mantenha o verbo principal com ing.",
+  "mistakes": [
+    "Evite I were cooking em relatos reais.",
+    "Não omita was em She was eating."
+  ],
+  "expressions": [
+    "at six",
+    "at that moment",
+    "this time yesterday"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8612b7772a704228",
+      "en": "I was slicing bread.",
+      "pt": "Eu estava fatiando pão."
+    },
+    {
+      "version": 1,
+      "id": "r-fb9e0ba073784b94",
+      "en": "Dad was peeling potatoes.",
+      "pt": "Papai estava descascando batatas."
+    },
+    {
+      "version": 1,
+      "id": "r-559198b8a44741c3",
+      "en": "We were stirring the soup.",
+      "pt": "Estávamos mexendo a sopa."
+    },
+    {
+      "version": 1,
+      "id": "r-2842511eeaba4bec",
+      "en": "She was pouring milk into a cup.",
+      "pt": "Ela estava colocando leite numa xícara."
+    },
+    {
+      "version": 1,
+      "id": "r-2a17e5496ec548c5",
+      "en": "Leo was carrying a tray.",
+      "pt": "Leo estava carregando uma bandeja."
+    },
+    {
+      "version": 1,
+      "id": "r-fe1818721d984a4b",
+      "en": "Steam was rising from the pot.",
+      "pt": "Saía vapor da panela."
+    },
+    {
+      "version": 1,
+      "id": "r-7a44fbaa5cde4588",
+      "en": "They were cleaning the sink.",
+      "pt": "Eles estavam limpando a pia."
+    },
+    {
+      "version": 1,
+      "id": "r-8922499096694585",
+      "en": "I was wearing a blue apron.",
+      "pt": "Eu usava um avental azul."
+    },
+    {
+      "version": 1,
+      "id": "r-86b731ca6a1446ef",
+      "en": "You were baking a cake.",
+      "pt": "Você estava assando um bolo."
+    },
+    {
+      "version": 1,
+      "id": "r-1a17c61422a24014",
+      "en": "My sons were setting the table.",
+      "pt": "Meus filhos estavam pondo a mesa."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-fa8b852abb1846c7",
+      "level": "A2",
+      "en": "slice",
+      "pt": "fatiar",
+      "definition": "Cortar em fatias.",
+      "pronunciation": "sláis",
+      "ipa": "/slaɪs/",
+      "pos": "verbo",
+      "category": "Past Continuous affirmative",
+      "example": "r-8612b7772a704228",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slice"
+      ],
+      "collocation": "slice bread",
+      "usage": "Cortar em fatias.",
+      "error": "Retire o e em slicing.",
+      "tts": "slice"
+    },
+    {
+      "version": 1,
+      "id": "r-9981094313644996",
+      "level": "A2",
+      "en": "peel",
+      "pt": "descascar",
+      "definition": "Tirar a casca.",
+      "pronunciation": "píl",
+      "ipa": "/piːl/",
+      "pos": "verbo",
+      "category": "Past Continuous affirmative",
+      "example": "r-fb9e0ba073784b94",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "peel"
+      ],
+      "collocation": "peel potatoes",
+      "usage": "Tirar a casca.",
+      "error": "Conserve os dois es.",
+      "tts": "peel"
+    },
+    {
+      "version": 1,
+      "id": "r-33e241126ace4c3b",
+      "level": "A2",
+      "en": "stir",
+      "pt": "mexer",
+      "definition": "Misturar com uma colher.",
+      "pronunciation": "stâr",
+      "ipa": "/stɝ/",
+      "pos": "verbo",
+      "category": "Past Continuous affirmative",
+      "example": "r-559198b8a44741c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stir"
+      ],
+      "collocation": "stir the soup",
+      "usage": "Misturar com uma colher.",
+      "error": "Dobre o r em stirring.",
+      "tts": "stir"
+    },
+    {
+      "version": 1,
+      "id": "r-ccfd3be40b93436c",
+      "level": "A2",
+      "en": "pour",
+      "pt": "despejar",
+      "definition": "Transferir um líquido.",
+      "pronunciation": "pór",
+      "ipa": "/pɔr/",
+      "pos": "verbo",
+      "category": "Past Continuous affirmative",
+      "example": "r-2842511eeaba4bec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pour"
+      ],
+      "collocation": "pour milk",
+      "usage": "Transferir um líquido.",
+      "error": "Não confunda com poor, pobre.",
+      "tts": "pour"
+    },
+    {
+      "version": 1,
+      "id": "r-94bfec2efa674632",
+      "level": "A2",
+      "en": "tray",
+      "pt": "bandeja",
+      "definition": "Suporte para servir.",
+      "pronunciation": "trêi",
+      "ipa": "/treɪ/",
+      "pos": "substantivo",
+      "category": "Past Continuous affirmative",
+      "example": "r-2a17e5496ec548c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tray"
+      ],
+      "collocation": "carry a tray",
+      "usage": "Suporte para servir.",
+      "error": "Plural trays.",
+      "tts": "tray"
+    },
+    {
+      "version": 1,
+      "id": "r-3590fd74c54b4f3e",
+      "level": "A2",
+      "en": "steam",
+      "pt": "vapor",
+      "definition": "Vapor da água quente.",
+      "pronunciation": "stím",
+      "ipa": "/stiːm/",
+      "pos": "substantivo",
+      "category": "Past Continuous affirmative",
+      "example": "r-fe1818721d984a4b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "steam"
+      ],
+      "collocation": "hot steam",
+      "usage": "Vapor da água quente.",
+      "error": "Evite a steam neste sentido.",
+      "tts": "steam"
+    },
+    {
+      "version": 1,
+      "id": "r-637344f9087c44ec",
+      "level": "A2",
+      "en": "sink",
+      "pt": "pia",
+      "definition": "Local para lavar louça.",
+      "pronunciation": "sínk",
+      "ipa": "/sɪŋk/",
+      "pos": "substantivo",
+      "category": "Past Continuous affirmative",
+      "example": "r-7a44fbaa5cde4588",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sink"
+      ],
+      "collocation": "kitchen sink",
+      "usage": "Local para lavar louça.",
+      "error": "Não confunda com think.",
+      "tts": "sink"
+    },
+    {
+      "version": 1,
+      "id": "r-1af9007370b64221",
+      "level": "A2",
+      "en": "apron",
+      "pt": "avental",
+      "definition": "Protege a roupa.",
+      "pronunciation": "êi-pran",
+      "ipa": "/ˈeɪprən/",
+      "pos": "substantivo",
+      "category": "Past Continuous affirmative",
+      "example": "r-8922499096694585",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "apron"
+      ],
+      "collocation": "wear an apron",
+      "usage": "Protege a roupa.",
+      "error": "Use an antes de apron.",
+      "tts": "apron"
+    },
+    {
+      "version": 1,
+      "id": "r-906c462dcf8b42ab",
+      "level": "A2",
+      "en": "bake",
+      "pt": "assar",
+      "definition": "Cozinhar no forno.",
+      "pronunciation": "bêik",
+      "ipa": "/beɪk/",
+      "pos": "verbo",
+      "category": "Past Continuous affirmative",
+      "example": "r-86b731ca6a1446ef",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bake"
+      ],
+      "collocation": "bake a cake",
+      "usage": "Cozinhar no forno.",
+      "error": "Escreva baking sem e.",
+      "tts": "bake"
+    },
+    {
+      "version": 1,
+      "id": "r-caa02d95472b457b",
+      "level": "A2",
+      "en": "set the table",
+      "pt": "pôr a mesa",
+      "definition": "Dispor pratos e talheres.",
+      "pronunciation": "sét dha têi-bol",
+      "ipa": "/sɛt ðə ˈteɪbəl/",
+      "pos": "expressão",
+      "category": "Past Continuous affirmative",
+      "example": "r-1a17c61422a24014",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "set the table"
+      ],
+      "collocation": "help set the table",
+      "usage": "Dispor pratos e talheres.",
+      "error": "Dobre o t em setting.",
+      "tts": "set the table"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-90feec9d0a514f24",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-fa8b852abb1846c7",
+      "example": "r-8612b7772a704228",
+      "front": "slice",
+      "back": "fatiar",
+      "category": "Past Continuous affirmative",
+      "why": "Cortar em fatias."
+    },
+    {
+      "version": 1,
+      "id": "r-73bc3c374c054554",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-9981094313644996",
+      "example": "r-fb9e0ba073784b94",
+      "front": "peel",
+      "back": "descascar",
+      "category": "Past Continuous affirmative",
+      "why": "Tirar a casca."
+    },
+    {
+      "version": 1,
+      "id": "r-6bc16fbfc476415c",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-33e241126ace4c3b",
+      "example": "r-559198b8a44741c3",
+      "front": "stir",
+      "back": "mexer",
+      "category": "Past Continuous affirmative",
+      "why": "Misturar com uma colher."
+    },
+    {
+      "version": 1,
+      "id": "r-829055ccaf784bdd",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-ccfd3be40b93436c",
+      "example": "r-2842511eeaba4bec",
+      "front": "pour",
+      "back": "despejar",
+      "category": "Past Continuous affirmative",
+      "why": "Transferir um líquido."
+    },
+    {
+      "version": 1,
+      "id": "r-c4d502eca9f84672",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-94bfec2efa674632",
+      "example": "r-2a17e5496ec548c5",
+      "front": "tray",
+      "back": "bandeja",
+      "category": "Past Continuous affirmative",
+      "why": "Suporte para servir."
+    },
+    {
+      "version": 1,
+      "id": "r-51f6741be35c4070",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-3590fd74c54b4f3e",
+      "example": "r-fe1818721d984a4b",
+      "front": "steam",
+      "back": "vapor",
+      "category": "Past Continuous affirmative",
+      "why": "Vapor da água quente."
+    },
+    {
+      "version": 1,
+      "id": "r-2717529ad7664894",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-637344f9087c44ec",
+      "example": "r-7a44fbaa5cde4588",
+      "front": "sink",
+      "back": "pia",
+      "category": "Past Continuous affirmative",
+      "why": "Local para lavar louça."
+    },
+    {
+      "version": 1,
+      "id": "r-a2e1f1a449c34af0",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-1af9007370b64221",
+      "example": "r-8922499096694585",
+      "front": "apron",
+      "back": "avental",
+      "category": "Past Continuous affirmative",
+      "why": "Protege a roupa."
+    },
+    {
+      "version": 1,
+      "id": "r-34ef77c626d14636",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-906c462dcf8b42ab",
+      "example": "r-86b731ca6a1446ef",
+      "front": "bake",
+      "back": "assar",
+      "category": "Past Continuous affirmative",
+      "why": "Cozinhar no forno."
+    },
+    {
+      "version": 1,
+      "id": "r-1b0b7298b1e241ac",
+      "level": "A2",
+      "lesson": "a2-u02-in-progress",
+      "word": "r-caa02d95472b457b",
+      "example": "r-1a17c61422a24014",
+      "front": "set the table",
+      "back": "pôr a mesa",
+      "category": "Past Continuous affirmative",
+      "why": "Dispor pratos e talheres."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d968fc48ed194504",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escolha",
+      "prompt": "She ___ peeling onions.",
+      "difficulty": 1,
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-df8faa8792b942dd",
+        "value": "was",
+        "variants": [],
+        "why": "She exige was."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "in-progress",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54a217b3ed9747ba",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escolha",
+      "prompt": "Max and I ___ baking.",
+      "difficulty": 1,
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-edab9346d6444518",
+        "value": "were",
+        "variants": [],
+        "why": "O grupo equivale a we."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "in-progress",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-075e93d640bf4a07",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escolha",
+      "prompt": "Como fica make com ing?",
+      "difficulty": 1,
+      "options": [
+        "making",
+        "makeing",
+        "makking"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-92270f1bb2e44588",
+        "value": "making",
+        "variants": [],
+        "why": "Retire o e final."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "in-progress",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-00e10481e5124fe6",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escolha",
+      "prompt": "Qual frase mostra uma ação em curso no passado?",
+      "difficulty": 1,
+      "options": [
+        "I eat.",
+        "I ate.",
+        "I was eating."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9f5936ef152d4424",
+        "value": "I was eating.",
+        "variants": [],
+        "why": "Was eating mostra a cena em andamento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "in-progress",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f45698f68784a26",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escolha",
+      "prompt": "You ___ slicing cheese yesterday at noon.",
+      "difficulty": 1,
+      "options": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bc5fa1822e5c45b2",
+        "value": "were",
+        "variants": [],
+        "why": "You combina com were mesmo no singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "in-progress",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f333d9443674d2a",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Lacuna",
+      "prompt": "I ___ stirring tea at five yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0d13c8b4012943b0",
+        "value": "was",
+        "variants": [],
+        "why": "I pede was no relato."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "in-progress",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fccf963d7e2148c9",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Lacuna",
+      "prompt": "They were ___ (cut) bread.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b385d0737d244106",
+        "value": "cutting",
+        "variants": [],
+        "why": "Dobre o t antes de ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "in-progress",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-096073ea96f44fc2",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Lacuna",
+      "prompt": "Sue was ___ (bake) pies.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-85e56bc8768a4923",
+        "value": "baking",
+        "variants": [],
+        "why": "O e final desaparece."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "in-progress",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2c6a118dd44468c",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Lacuna",
+      "prompt": "The twins ___ setting the table at six yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff919996ba4e447b",
+        "value": "were",
+        "variants": [],
+        "why": "Twins é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "in-progress",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aab01048e8ff476c",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escrita",
+      "prompt": "Ordene was / I / cooking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-317ff9ac62a44192",
+        "value": "I was cooking.",
+        "variants": [],
+        "why": "O auxiliar segue o sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "in-progress",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-47136ba0f3b34e4f",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escrita",
+      "prompt": "Passe He is eating para o passado contínuo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0d07b92b76ce4d9e",
+        "value": "He was eating.",
+        "variants": [],
+        "why": "Troque is por was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "in-progress",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74d3d5099873430e",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Escrita",
+      "prompt": "Reescreva We were reading com she.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-785d7d898b1a4a29",
+        "value": "She was reading.",
+        "variants": [],
+        "why": "She muda o auxiliar para was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "in-progress",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-601ac5b3e6984e71",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Eu estava dormindo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ccf92864eab04d7c",
+        "value": "I was sleeping.",
+        "variants": [],
+        "why": "Use was com I."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "in-progress",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-314bc7b034144a61",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Eles estavam comendo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3db6b64c3e49457e",
+        "value": "They were eating.",
+        "variants": [],
+        "why": "Eating descreve a atividade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "in-progress",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5e739f1a7db41f5",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-in-progress",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês com bake. Ela estava assando um bolo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8366e2b198374a0e",
+        "value": "She was baking a cake.",
+        "variants": [],
+        "why": "Baking perde o e de bake."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "in-progress",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-ba939bbb31134c80",
+    "en": "At seven, we were washing dishes and Dad was making coffee.",
+    "pt": "Às sete, estávamos lavando louça e papai estava fazendo café."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-1fba1a7dc40742b8",
+    "level": "A2",
+    "title": "The family photo",
+    "en": "In the photo, my aunt was wearing a red apron. My cousins were carrying plates. I was standing by the sink with a towel.",
+    "pt": "Na foto, minha tia usava um avental vermelho. Meus primos carregavam pratos. Eu estava junto à pia com uma toalha.",
+    "question": "Onde eu estava? Responda com três palavras em inglês.",
+    "answer": {
+      "version": 1,
+      "id": "r-4b919e6f612d4f90",
+      "value": "by the sink",
+      "variants": [],
+      "why": "By indica proximidade da pia."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "By indica proximidade da pia.",
+    "minutes": 1,
+    "vocabulary": [
+      "slice",
+      "peel",
+      "stir",
+      "pour",
+      "tray",
+      "steam",
+      "sink",
+      "apron",
+      "bake",
+      "set the table"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-44162e1f64264001",
+    "level": "A2",
+    "en": "At noon, Ben was slicing apples. Nina was baking bread.",
+    "pt": "Ao meio-dia, Ben estava fatiando maçãs. Nina estava assando pão.",
+    "question": "Quem assava pão?",
+    "answer": {
+      "version": 1,
+      "id": "r-ec7342731cc745dc",
+      "value": "Nina",
+      "variants": [],
+      "why": "Ben cuidava das maçãs."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b457c5ed7c294a6e",
+    "level": "A2",
+    "prompt": "Descreva o que você e seus amigos faziam ontem às oito.",
+    "en": "I was cooking. My friends were dancing.",
+    "pt": "Eu estava cozinhando. Meus amigos estavam dançando.",
+    "criteria": [
+      "Use was com I",
+      "Use were no plural"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "slice",
+      "peel",
+      "stir",
+      "pour",
+      "tray",
+      "steam",
+      "sink",
+      "apron",
+      "bake",
+      "set the table"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-a27ec92c70034f99",
+    "level": "A2",
+    "context": "Memórias do jantar",
+    "objective": "Descrever uma cena passada;Combinar was ou were com um verbo em andamento",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6caa670989304205",
+        "en": "What were you doing at six?",
+        "pt": "O que você fazia às seis?",
+        "speaker": "A",
+        "next": [
+          "r-11322d1135ae4089"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-11322d1135ae4089",
+        "en": "I was making soup.",
+        "pt": "Eu estava fazendo sopa.",
+        "speaker": "B",
+        "next": [
+          "r-3d357cc53b7d4b6b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3d357cc53b7d4b6b",
+        "en": "And your parents?",
+        "pt": "E seus pais?",
+        "speaker": "A",
+        "next": [
+          "r-973a5f7e57474b40"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-973a5f7e57474b40",
+        "en": "They were washing vegetables.",
+        "pt": "Estavam lavando legumes.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u02-in-progress-exam",
+    "level": "A2",
+    "target": "a2-u02-in-progress",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-46f57341a7bb4845",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Tom ___ carrying plates yesterday at nine.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7381edb1e58f4906",
+          "value": "was",
+          "variants": [],
+          "why": "Tom equivale a he."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c139ee1519164e27",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz avental em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-41ce9c0b527d4e84",
+          "value": "apron",
+          "variants": [],
+          "why": "Apron protege a roupa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e953af1256a84d09",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Kim was pouring tea. Ray was eating. Who was pouring tea?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2288e3d13d614896",
+          "value": "Kim",
+          "variants": [],
+          "why": "Ray estava comendo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1b1aec096f4e4e44",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva sobre duas pessoas na cozinha com they.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-36377150417d4180",
+          "value": "They were peeling carrots.",
+          "variants": [],
+          "why": "Confira were e o verbo com ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-93a2fcf4ada94e62",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza Eu estava lendo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1e94fd8b5a40493b",
+          "value": "I was reading.",
+          "variants": [],
+          "why": "Reading descreve a ação em curso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-34f607a2e0f54a3f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que alimento estava no forno? Responda em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-10b136f077f948f2",
+          "value": "bread",
+          "variants": [],
+          "why": "Baking bread indica pão."
+        },
+        "source": "My brother was baking bread at home."
+      },
+      {
+        "version": 1,
+        "id": "r-e7012c0cebfa43db",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga o que fazia ao meio-dia com I.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-eb5ffb4bc63040f7",
+          "value": "I was washing dishes.",
+          "variants": [],
+          "why": "Inclua was e uma atividade."
+        }
+      }
+    ]
+  }
+}

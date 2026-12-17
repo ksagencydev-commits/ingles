@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "a2-u01-regular",
+  "level": "A2",
+  "unit": "a2-u01",
+  "title": "Simple Past com verbos regulares",
+  "pt": "Um festival no bairro",
+  "objectives": [
+    "Narrar ações concluídas",
+    "Aplicar regras de grafia"
+  ],
+  "requires": [
+    "a1-u15-final"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1287e4cf84f44d21",
+      "title": "Para que serve",
+      "body": "Imagine que o festival do bairro terminou ontem. Para contar a um amigo o que aconteceu, diga We danced in the street. O passado simples apresenta a dança como um evento encerrado. Você pode localizar a cena com yesterday, last night ou two days ago. Depois de situar a história, não precisa repetir o dia a cada frase."
+    },
+    {
+      "version": 1,
+      "id": "r-c27b419664a044e0",
+      "title": "Como usar",
+      "body": "Na afirmativa, mantenha o sujeito e acrescente ed ao verbo regular. Se já termina em e, basta d. Depois de consoante, troque o y final por i antes de ed, como em carried. Depois de vogal, conserve o y de played. Em verbos curtos como stop, com uma só vogal antes da consoante final, dobre o p. Não dobre w, x ou y."
+    },
+    {
+      "version": 1,
+      "id": "r-d9334274540b4a3b",
+      "title": "Compare e pratique",
+      "body": "Compare She helps every year com She helped last year. No passado, a mesma forma serve para todas as pessoas. Evite acrescentar o s de she a helped. Pense em duas coisas que fez ontem e conte na ordem dos acontecimentos. Use then para ligar a segunda ação à primeira."
+    }
+  ],
+  "table": [
+    [
+      "help",
+      "helped"
+    ],
+    [
+      "dance",
+      "danced"
+    ],
+    [
+      "carry",
+      "carried"
+    ],
+    [
+      "play",
+      "played"
+    ],
+    [
+      "stop",
+      "stopped"
+    ]
+  ],
+  "summary": "A forma regular no passado independe da pessoa.",
+  "mistakes": [
+    "Escreva stopped com dois p.",
+    "Use last night sem in."
+  ],
+  "expressions": [
+    "last night",
+    "two days ago",
+    "then"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0f6bcf44f9b34461",
+      "en": "We decorated the hall.",
+      "pt": "Enfeitamos o salão."
+    },
+    {
+      "version": 1,
+      "id": "r-215f9e3ba990450c",
+      "en": "I carried two boxes.",
+      "pt": "Carreguei duas caixas."
+    },
+    {
+      "version": 1,
+      "id": "r-1d3a334db52741a1",
+      "en": "They danced on stage.",
+      "pt": "Eles dançaram no palco."
+    },
+    {
+      "version": 1,
+      "id": "r-fd5df3d9482e40d5",
+      "en": "We cheered for Mia.",
+      "pt": "Torcemos pela Mia."
+    },
+    {
+      "version": 1,
+      "id": "r-86f13ef434604d41",
+      "en": "Everyone clapped loudly.",
+      "pt": "Todos aplaudiram alto."
+    },
+    {
+      "version": 1,
+      "id": "r-8348b08958fc449a",
+      "en": "Lia performed a new song.",
+      "pt": "Lia apresentou uma música nova."
+    },
+    {
+      "version": 1,
+      "id": "r-b348b1721bd342f9",
+      "en": "A crowd gathered outside.",
+      "pt": "Uma multidão se reuniu lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-78c2c940a5e6412c",
+      "en": "Tom collected tickets.",
+      "pt": "Tom recolheu os ingressos."
+    },
+    {
+      "version": 1,
+      "id": "r-709cf1353c6b4d0b",
+      "en": "We opened a food booth.",
+      "pt": "Abrimos uma barraca de comida."
+    },
+    {
+      "version": 1,
+      "id": "r-4f11171c3a104d38",
+      "en": "We packed up at ten.",
+      "pt": "Guardamos as coisas às dez."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f86093ef53c94244",
+      "level": "A2",
+      "en": "decorate",
+      "pt": "decorar",
+      "definition": "Enfeitar um ambiente para uma ocasião.",
+      "pronunciation": "dé-ca-reit",
+      "ipa": "/ˈdɛkəreɪt/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-0f6bcf44f9b34461",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "decorate"
+      ],
+      "collocation": "decorate a hall",
+      "usage": "Enfeitar um ambiente para uma ocasião.",
+      "error": "Para decorar de memória, use memorize.",
+      "tts": "decorate"
+    },
+    {
+      "version": 1,
+      "id": "r-1a7d9f8cc6b04b8f",
+      "level": "A2",
+      "en": "carry",
+      "pt": "carregar",
+      "definition": "Transportar algo nas mãos ou no corpo.",
+      "pronunciation": "ké-ri",
+      "ipa": "/ˈkæri/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-215f9e3ba990450c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carry"
+      ],
+      "collocation": "carry boxes",
+      "usage": "Transportar algo nas mãos ou no corpo.",
+      "error": "No passado escreva carried.",
+      "tts": "carry"
+    },
+    {
+      "version": 1,
+      "id": "r-c74faea583604809",
+      "level": "A2",
+      "en": "stage",
+      "pt": "palco",
+      "definition": "Local onde os artistas se apresentam.",
+      "pronunciation": "stêidj",
+      "ipa": "/steɪdʒ/",
+      "pos": "substantivo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-1d3a334db52741a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stage"
+      ],
+      "collocation": "on stage",
+      "usage": "Local onde os artistas se apresentam.",
+      "error": "Use on para estar no palco.",
+      "tts": "stage"
+    },
+    {
+      "version": 1,
+      "id": "r-d26ee122e84c48e8",
+      "level": "A2",
+      "en": "cheer",
+      "pt": "torcer",
+      "definition": "Mostrar apoio com gritos de incentivo.",
+      "pronunciation": "tchír",
+      "ipa": "/tʃɪr/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-fd5df3d9482e40d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cheer"
+      ],
+      "collocation": "cheer for",
+      "usage": "Mostrar apoio com gritos de incentivo.",
+      "error": "Inclua for antes do nome do time.",
+      "tts": "cheer"
+    },
+    {
+      "version": 1,
+      "id": "r-6f052ab9b67d427d",
+      "level": "A2",
+      "en": "clap",
+      "pt": "aplaudir",
+      "definition": "Bater palmas para demonstrar aprovação.",
+      "pronunciation": "klép",
+      "ipa": "/klæp/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-86f13ef434604d41",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clap"
+      ],
+      "collocation": "clap loudly",
+      "usage": "Bater palmas para demonstrar aprovação.",
+      "error": "Dobre o p em clapped.",
+      "tts": "clap"
+    },
+    {
+      "version": 1,
+      "id": "r-66697724b4c6460b",
+      "level": "A2",
+      "en": "perform",
+      "pt": "apresentar",
+      "definition": "Executar uma obra diante de uma plateia.",
+      "pronunciation": "per-fórm",
+      "ipa": "/pərˈfɔrm/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-8348b08958fc449a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "perform"
+      ],
+      "collocation": "perform a song",
+      "usage": "Executar uma obra diante de uma plateia.",
+      "error": "Não confunda com practice, ensaiar.",
+      "tts": "perform"
+    },
+    {
+      "version": 1,
+      "id": "r-c9cbe4a1c880480a",
+      "level": "A2",
+      "en": "crowd",
+      "pt": "multidão",
+      "definition": "Grupo grande reunido em um espaço.",
+      "pronunciation": "kráud",
+      "ipa": "/kraʊd/",
+      "pos": "substantivo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-b348b1721bd342f9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "crowd"
+      ],
+      "collocation": "a large crowd",
+      "usage": "Grupo grande reunido em um espaço.",
+      "error": "Crowded é o adjetivo para lotado.",
+      "tts": "crowd"
+    },
+    {
+      "version": 1,
+      "id": "r-3f9cc8ae26534774",
+      "level": "A2",
+      "en": "collect",
+      "pt": "recolher",
+      "definition": "Receber itens de várias pessoas.",
+      "pronunciation": "ca-lékt",
+      "ipa": "/kəˈlɛkt/",
+      "pos": "verbo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-78c2c940a5e6412c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "collect"
+      ],
+      "collocation": "collect tickets",
+      "usage": "Receber itens de várias pessoas.",
+      "error": "No passado mantenha o t em collected.",
+      "tts": "collect"
+    },
+    {
+      "version": 1,
+      "id": "r-e1cf8d66f06244b4",
+      "level": "A2",
+      "en": "booth",
+      "pt": "barraca",
+      "definition": "Pequeno espaço de venda em evento.",
+      "pronunciation": "búth",
+      "ipa": "/buːθ/",
+      "pos": "substantivo",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-709cf1353c6b4d0b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "booth"
+      ],
+      "collocation": "food booth",
+      "usage": "Pequeno espaço de venda em evento.",
+      "error": "Não confunda com boot, bota.",
+      "tts": "booth"
+    },
+    {
+      "version": 1,
+      "id": "r-1197b93ef0a8428a",
+      "level": "A2",
+      "en": "pack up",
+      "pt": "guardar as coisas",
+      "definition": "Juntar objetos ao terminar uma atividade.",
+      "pronunciation": "pék âp",
+      "ipa": "/pæk ʌp/",
+      "pos": "expressão",
+      "category": "Simple Past com verbos regulares",
+      "example": "r-4f11171c3a104d38",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pack up"
+      ],
+      "collocation": "pack up equipment",
+      "usage": "Juntar objetos ao terminar uma atividade.",
+      "error": "Flexione pack, deixando up intacto.",
+      "tts": "pack up"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-cd0ecdfee7c24597",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-f86093ef53c94244",
+      "example": "r-0f6bcf44f9b34461",
+      "front": "decorate",
+      "back": "decorar",
+      "category": "Simple Past com verbos regulares",
+      "why": "Enfeitar um ambiente para uma ocasião."
+    },
+    {
+      "version": 1,
+      "id": "r-5d5cf52ca7f843c9",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-1a7d9f8cc6b04b8f",
+      "example": "r-215f9e3ba990450c",
+      "front": "carry",
+      "back": "carregar",
+      "category": "Simple Past com verbos regulares",
+      "why": "Transportar algo nas mãos ou no corpo."
+    },
+    {
+      "version": 1,
+      "id": "r-63e2ee9702b348df",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-c74faea583604809",
+      "example": "r-1d3a334db52741a1",
+      "front": "stage",
+      "back": "palco",
+      "category": "Simple Past com verbos regulares",
+      "why": "Local onde os artistas se apresentam."
+    },
+    {
+      "version": 1,
+      "id": "r-69e12bf472184447",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-d26ee122e84c48e8",
+      "example": "r-fd5df3d9482e40d5",
+      "front": "cheer",
+      "back": "torcer",
+      "category": "Simple Past com verbos regulares",
+      "why": "Mostrar apoio com gritos de incentivo."
+    },
+    {
+      "version": 1,
+      "id": "r-34cf4b044d30406f",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-6f052ab9b67d427d",
+      "example": "r-86f13ef434604d41",
+      "front": "clap",
+      "back": "aplaudir",
+      "category": "Simple Past com verbos regulares",
+      "why": "Bater palmas para demonstrar aprovação."
+    },
+    {
+      "version": 1,
+      "id": "r-5df8991757094d59",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-66697724b4c6460b",
+      "example": "r-8348b08958fc449a",
+      "front": "perform",
+      "back": "apresentar",
+      "category": "Simple Past com verbos regulares",
+      "why": "Executar uma obra diante de uma plateia."
+    },
+    {
+      "version": 1,
+      "id": "r-b6ffb1a8d15c4c6d",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-c9cbe4a1c880480a",
+      "example": "r-b348b1721bd342f9",
+      "front": "crowd",
+      "back": "multidão",
+      "category": "Simple Past com verbos regulares",
+      "why": "Grupo grande reunido em um espaço."
+    },
+    {
+      "version": 1,
+      "id": "r-9cc12a1292c84555",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-3f9cc8ae26534774",
+      "example": "r-78c2c940a5e6412c",
+      "front": "collect",
+      "back": "recolher",
+      "category": "Simple Past com verbos regulares",
+      "why": "Receber itens de várias pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-62c191d9be4d47ed",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-e1cf8d66f06244b4",
+      "example": "r-709cf1353c6b4d0b",
+      "front": "booth",
+      "back": "barraca",
+      "category": "Simple Past com verbos regulares",
+      "why": "Pequeno espaço de venda em evento."
+    },
+    {
+      "version": 1,
+      "id": "r-7f80a8b3d07b4741",
+      "level": "A2",
+      "lesson": "a2-u01-regular",
+      "word": "r-1197b93ef0a8428a",
+      "example": "r-4f11171c3a104d38",
+      "front": "pack up",
+      "back": "guardar as coisas",
+      "category": "Simple Past com verbos regulares",
+      "why": "Juntar objetos ao terminar uma atividade."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-3418d05816894499",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escolha",
+      "prompt": "Yesterday she ___ the hall.",
+      "difficulty": 1,
+      "options": [
+        "decorates",
+        "decorated",
+        "decorate"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4f0676584dab4d39",
+        "value": "decorated",
+        "variants": [],
+        "why": "O dia já terminou."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "regular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29b543778536424f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escolha",
+      "prompt": "Qual é o passado de carry?",
+      "difficulty": 1,
+      "options": [
+        "carryed",
+        "carried",
+        "carryd"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eecf99e8832e42ef",
+        "value": "carried",
+        "variants": [],
+        "why": "Consoante antes de y pede i."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "regular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-56e969a4d62040cf",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escolha",
+      "prompt": "The bus ___ here last night.",
+      "difficulty": 1,
+      "options": [
+        "stoped",
+        "stops",
+        "stopped"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aaf34ee19ef2497d",
+        "value": "stopped",
+        "variants": [],
+        "why": "Dobre o p antes de ed."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "regular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b503b9ba45e401f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escolha",
+      "prompt": "Que expressão significa há dois dias?",
+      "difficulty": 1,
+      "options": [
+        "two days ago",
+        "in two days",
+        "every two days"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b6339db136a84fe1",
+        "value": "two days ago",
+        "variants": [],
+        "why": "Ago vem depois da duração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "regular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95c70d70925543b5",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escolha",
+      "prompt": "Qual verbo mantém o y no passado?",
+      "difficulty": 1,
+      "options": [
+        "try",
+        "cry",
+        "play"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cdd384ba6c674b4c",
+        "value": "play",
+        "variants": [],
+        "why": "Antes do y há uma vogal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "regular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-caf52657c37344d0",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Lacuna",
+      "prompt": "We ___ (clap) after the show.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5f49a1f98f7f426b",
+        "value": "clapped",
+        "variants": [],
+        "why": "Clap dobra o p."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "regular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ac2be110cff14f13",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Lacuna",
+      "prompt": "Mia ___ (dance) on Friday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0154f9a254df436d",
+        "value": "danced",
+        "variants": [],
+        "why": "A base já termina em e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "regular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0bb83fede5124a8f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Lacuna",
+      "prompt": "The boys ___ (study) music yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90fbb4bf34e647f5",
+        "value": "studied",
+        "variants": [],
+        "why": "Study troca y por i."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "regular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-43249f39e8b24a1f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Lacuna",
+      "prompt": "I ___ (help) at the booth last weekend.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2fe5bab6197c4ec5",
+        "value": "helped",
+        "variants": [],
+        "why": "Acrescente ed à base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "regular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-106d640a9d174e66",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escrita",
+      "prompt": "Passe I open the gate para o passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be8c299aa7d545dd",
+        "value": "I opened the gate.",
+        "variants": [],
+        "why": "Open recebe ed sem dobrar o n."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "regular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1ffe3600a4bc45c1",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escrita",
+      "prompt": "Ordene no passado com then no início — we / then / pack up.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5d17183a2f054bed",
+        "value": "Then we packed up.",
+        "variants": [],
+        "why": "Packed vem antes de up."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "regular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-167642d845b64e6b",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Escrita",
+      "prompt": "Reescreva She plays here trocando here por yesterday e ajustando o tempo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a0c841faea7408c",
+        "value": "She played yesterday.",
+        "variants": [],
+        "why": "Played mantém o y."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "regular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3a43d666d1654500",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Tradução",
+      "prompt": "Traduza com clap — Nós aplaudimos ontem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-79e914341747427f",
+        "value": "We clapped yesterday.",
+        "variants": [
+          "Yesterday we clapped."
+        ],
+        "why": "Yesterday indica um evento passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "regular",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f630bd53fe4f4e27",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Tradução",
+      "prompt": "Traduza — They danced in the street.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-67d54bc7a71d4e5b",
+        "value": "Eles dançaram na rua.",
+        "variants": [
+          "Elas dançaram na rua."
+        ],
+        "why": "In the street indica o local."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "regular",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29b017ad3f73479a",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-regular",
+      "kind": "Tradução",
+      "prompt": "Traduza com carry — Eu carreguei a caixa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bd228f0ae0bd4a6e",
+        "value": "I carried the box.",
+        "variants": [],
+        "why": "O passado de carry termina em ied."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "regular",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-3cddde3119ee494a",
+    "en": "Last Saturday, we painted the stage and tested the lights. Then the band arrived.",
+    "pt": "No sábado passado, pintamos o palco e testamos as luzes. Então a banda chegou."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d1357c19f77d4ad8",
+    "level": "A2",
+    "title": "Rain at the festival",
+    "en": "We planned a concert in the park. It rained all afternoon, so we moved the chairs into the hall. At six, the band played inside.",
+    "pt": "Planejamos um show no parque. Choveu a tarde toda, então levamos as cadeiras para o salão. Às seis, a banda tocou lá dentro.",
+    "question": "Onde a banda tocou?",
+    "answer": {
+      "version": 1,
+      "id": "r-98f6dc6c22294191",
+      "value": "No salão.",
+      "variants": [
+        "Dentro do salão."
+      ],
+      "why": "Inside retoma o salão para onde levaram as cadeiras."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Inside retoma o salão para onde levaram as cadeiras.",
+    "minutes": 1,
+    "vocabulary": [
+      "decorate",
+      "carry",
+      "stage",
+      "cheer",
+      "clap",
+      "perform",
+      "crowd",
+      "collect",
+      "booth",
+      "pack up"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-f94e2b243b9348c1",
+    "level": "A2",
+    "en": "I worked at the food booth until eight. Then I danced with Sam.",
+    "pt": "Trabalhei na barraca de comida até as oito. Depois dancei com Sam.",
+    "question": "Até que horas a pessoa trabalhou?",
+    "answer": {
+      "version": 1,
+      "id": "r-4caed07fe49f4e49",
+      "value": "Oito.",
+      "variants": [
+        "Às oito.",
+        "8"
+      ],
+      "why": "Until marca o limite do trabalho."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b40216c9f80541ae",
+    "level": "A2",
+    "prompt": "Conte duas tarefas que realizou no festival.",
+    "en": "I collected tickets. Then I cleaned the stage.",
+    "pt": "Recolhi ingressos. Depois limpei o palco.",
+    "criteria": [
+      "Use dois passados",
+      "Ligue os fatos com then"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "decorate",
+      "carry",
+      "stage",
+      "cheer",
+      "clap",
+      "perform",
+      "crowd",
+      "collect",
+      "booth",
+      "pack up"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-479ed81410f44f73",
+    "level": "A2",
+    "context": "Depois da festa",
+    "objective": "Narrar ações concluídas;Aplicar regras de grafia",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-da80187717d846c2",
+        "en": "How was the show?",
+        "pt": "Como foi o show?",
+        "speaker": "A",
+        "next": [
+          "r-c95f8057a4cb42b0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c95f8057a4cb42b0",
+        "en": "I loved it!",
+        "pt": "Adorei!",
+        "speaker": "B",
+        "next": [
+          "r-9653c8d1ae374a8c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9653c8d1ae374a8c",
+        "en": "Who performed first?",
+        "pt": "Quem se apresentou primeiro?",
+        "speaker": "A",
+        "next": [
+          "r-c641db3f08e4416f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c641db3f08e4416f",
+        "en": "A local band opened the show.",
+        "pt": "Uma banda local abriu o show.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u01-regular-exam",
+    "level": "A2",
+    "target": "a2-u01-regular",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9b09124b0a5342c4",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Passe plan ao passado.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0a0ce4a5d67e4345",
+          "value": "planned",
+          "variants": [],
+          "why": "Dobre o n final."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d88f37ce4a8842bb",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz palco em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-71ac2d062e504c09",
+          "value": "stage",
+          "variants": [],
+          "why": "É a área dos artistas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ed1cb047fc8c4ce9",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The crowd cheered after the song. Quando a multidão vibrou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c277f783646f421b",
+          "value": "Depois da música.",
+          "variants": [
+            "Após a música."
+          ],
+          "why": "After indica posterioridade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-89836e87fed84e99",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma frase sobre ontem com visit.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-60d61251317c473d",
+          "value": "I visited my aunt yesterday.",
+          "variants": [],
+          "why": "Use visited e um complemento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c9178926279f4de3",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I helped Tom.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d15422f0719d4291",
+          "value": "Eu ajudei Tom.",
+          "variants": [
+            "Ajudei o Tom.",
+            "Ajudei Tom."
+          ],
+          "why": "Helped é passado regular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-763b240a894f412b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual instrumento ela tocou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b06ca02be47e441b",
+          "value": "Violão.",
+          "variants": [
+            "Guitarra."
+          ],
+          "why": "Guitar pode indicar ambos."
+        },
+        "source": "She played the guitar at the festival."
+      },
+      {
+        "version": 1,
+        "id": "r-30a4f910517b438b",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Descreva sua participação com dois verbos regulares.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-78ed01798ac8420f",
+          "value": "I danced and clapped.",
+          "variants": [],
+          "why": "Confira se ambos estão no passado."
+        }
+      }
+    ]
+  }
+}

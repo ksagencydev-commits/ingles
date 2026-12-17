@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "a2-u01-exam",
+  "level": "A2",
+  "target": "a2-u01",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-06834eb750374a8c",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija o verbo após did — Did you went home?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-19bd3841cba64027",
+        "value": "Did you go home?",
+        "variants": [],
+        "why": "O auxiliar exige a forma básica."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-dce844cef1504cf6",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Escreva o passado de bring.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-97556dea22964f8b",
+        "value": "brought",
+        "variants": [],
+        "why": "Mantenha o r para distinguir de bought."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-20c97626012b4eae",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We missed our train, so we rented a car. Como seguimos viagem?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-55766c41e1b54c00",
+        "value": "De carro.",
+        "variants": [
+          "Carro.",
+          "De carro alugado."
+        ],
+        "why": "Rented a car indica o transporte alternativo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-680989a2ffb44963",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Conte algo que fez e um plano que não realizou.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a2760a6df7924274",
+        "value": "I visited the park but didn't ride a bike.",
+        "variants": [],
+        "why": "Combine um passado afirmativo com didn't e a base."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7f15fd77b5fe4a30",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Onde você comprou isso?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e7408b3b9b414aef",
+        "value": "Where did you buy this?",
+        "variants": [
+          "Where did you buy that?",
+          "Where did you buy it?"
+        ],
+        "why": "Buy volta à base após did."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8b65ba7044594335",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual atividade foi cancelada?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3c142590cd8f4b3d",
+        "value": "A caminhada.",
+        "variants": [
+          "A trilha.",
+          "Caminhada.",
+          "Trilha."
+        ],
+        "why": "O passeio de barco aconteceu."
+      },
+      "source": "We canceled the hike but took a boat trip."
+    },
+    {
+      "version": 1,
+      "id": "r-f00cb4e45cfb4bb3",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte pelo fim de semana e relate o seu.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a6d7d1df36f94534",
+        "value": "What did you do last weekend? I worked and rested.",
+        "variants": [],
+        "why": "Use did na pergunta e diferencie os finais de worked e rested."
+      }
+    }
+  ]
+}

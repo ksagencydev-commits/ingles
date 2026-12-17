@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "a2-u14-would",
+  "level": "A2",
+  "unit": "a2-u14",
+  "title": "Would You Like e Would You Mind",
+  "pt": "Conforto durante o voo",
+  "objectives": [
+    "Oferecer serviços",
+    "Responder a pedidos delicados"
+  ],
+  "requires": [
+    "a2-u14-travel-requests"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3316182f33e546f3",
+      "title": "Para que serve",
+      "body": "Would you like some water? oferece água. Para aceitar, responda Yes, please e para recusar, No, thank you. Se a oferta inclui uma ação, use to e o verbo, como em Would you like to sit here?"
+    },
+    {
+      "version": 1,
+      "id": "r-a170713c1767418b",
+      "title": "Como usar",
+      "body": "Would you mind closing the window? pergunta se a pessoa se incomoda de fechar a janela. Depois de mind, use o verbo em ing. Para pedir licença para você agir, diga Would you mind if I opened the window?"
+    },
+    {
+      "version": 1,
+      "id": "r-010f6207ec2a4fe7",
+      "title": "Compare e pratique",
+      "body": "A pergunta com mind é sobre incômodo. Not at all significa que não há problema. Se preferir que a janela fique fechada, diga I'd rather you didn't. Para evitar confusão, complemente a resposta com uma frase que deixe a decisão clara."
+    }
+  ],
+  "table": [
+    [
+      "oferta",
+      "Would you like tea?"
+    ],
+    [
+      "convite",
+      "Would you like to join us?"
+    ],
+    [
+      "pedido",
+      "Would you mind moving?"
+    ],
+    [
+      "aceite",
+      "Not at all."
+    ]
+  ],
+  "summary": "Observe se a pergunta oferece algo ou verifica uma objeção.",
+  "mistakes": [
+    "Use to após like antes do verbo.",
+    "Evite mind to close."
+  ],
+  "expressions": [
+    "yes, please",
+    "no, thank you",
+    "not at all"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-108d9330757b4b68",
+      "en": "Would you like a blanket?",
+      "pt": "Gostaria de um cobertor?"
+    },
+    {
+      "version": 1,
+      "id": "r-16c94ea7be754f8a",
+      "en": "I'd like a pillow.",
+      "pt": "Quero um travesseiro."
+    },
+    {
+      "version": 1,
+      "id": "r-0524addc3ee74141",
+      "en": "Would you like earplugs?",
+      "pt": "Gostaria de protetores de ouvido?"
+    },
+    {
+      "version": 1,
+      "id": "r-7de848d4d4f542ac",
+      "en": "I use an eye mask.",
+      "pt": "Uso uma máscara de dormir."
+    },
+    {
+      "version": 1,
+      "id": "r-6a361219296b44cf",
+      "en": "The tray table is small.",
+      "pt": "A mesa dobrável é pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-577fc5db903449ba",
+      "en": "We shared the armrest.",
+      "pt": "Dividimos o apoio de braço."
+    },
+    {
+      "version": 1,
+      "id": "r-42addba33dd1480e",
+      "en": "May I recline my seat?",
+      "pt": "Posso reclinar meu assento?"
+    },
+    {
+      "version": 1,
+      "id": "r-34aa603f48e24565",
+      "en": "Please lower the window shade.",
+      "pt": "Abaixe a persiana, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-b03804661a0e4116",
+      "en": "I'd like sparkling water.",
+      "pt": "Quero água com gás."
+    },
+    {
+      "version": 1,
+      "id": "r-89aaf24244ef41df",
+      "en": "Would you like still water?",
+      "pt": "Gostaria de água sem gás?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-95dc6eabdbe84791",
+      "level": "A2",
+      "en": "blanket",
+      "pt": "cobertor",
+      "definition": "Coberta para aquecer.",
+      "pronunciation": "blén-kit",
+      "ipa": "/ˈblæŋkɪt/",
+      "pos": "substantivo",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-108d9330757b4b68",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "blanket"
+      ],
+      "collocation": "extra blanket",
+      "usage": "Coberta para aquecer.",
+      "error": "Não confunda com blank.",
+      "tts": "blanket"
+    },
+    {
+      "version": 1,
+      "id": "r-5159a400a30849d8",
+      "level": "A2",
+      "en": "pillow",
+      "pt": "travesseiro",
+      "definition": "Apoio macio para a cabeça.",
+      "pronunciation": "pí-lou",
+      "ipa": "/ˈpɪloʊ/",
+      "pos": "substantivo",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-16c94ea7be754f8a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pillow"
+      ],
+      "collocation": "travel pillow",
+      "usage": "Apoio macio para a cabeça.",
+      "error": "Use dois l.",
+      "tts": "pillow"
+    },
+    {
+      "version": 1,
+      "id": "r-a4d09586ec374b45",
+      "level": "A2",
+      "en": "earplugs",
+      "pt": "protetores de ouvido",
+      "definition": "Peças que reduzem o ruído.",
+      "pronunciation": "ír-plâgz",
+      "ipa": "/ˈɪrplʌɡz/",
+      "pos": "substantivo",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-0524addc3ee74141",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "earplugs"
+      ],
+      "collocation": "wear earplugs",
+      "usage": "Peças que reduzem o ruído.",
+      "error": "Use plural para o par.",
+      "tts": "earplugs"
+    },
+    {
+      "version": 1,
+      "id": "r-daf404e06ad74220",
+      "level": "A2",
+      "en": "eye mask",
+      "pt": "máscara de dormir",
+      "definition": "Cobertura para bloquear a luz.",
+      "pronunciation": "ái mésk",
+      "ipa": "/aɪ mæsk/",
+      "pos": "expressão",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-7de848d4d4f542ac",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "eye mask"
+      ],
+      "collocation": "an eye mask",
+      "usage": "Cobertura para bloquear a luz.",
+      "error": "Use an antes de eye.",
+      "tts": "eye mask"
+    },
+    {
+      "version": 1,
+      "id": "r-0724e977fcd0407f",
+      "level": "A2",
+      "en": "tray table",
+      "pt": "mesa dobrável",
+      "definition": "Mesa pequena do assento.",
+      "pronunciation": "trêi têi-bol",
+      "ipa": "/treɪ ˈteɪbəl/",
+      "pos": "expressão",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-6a361219296b44cf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tray table"
+      ],
+      "collocation": "fold the tray table",
+      "usage": "Mesa pequena do assento.",
+      "error": "Tray vem antes de table.",
+      "tts": "tray table"
+    },
+    {
+      "version": 1,
+      "id": "r-04c35156d3cd45e7",
+      "level": "A2",
+      "en": "armrest",
+      "pt": "apoio de braço",
+      "definition": "Suporte lateral do assento.",
+      "pronunciation": "árm-rést",
+      "ipa": "/ˈɑrmrɛst/",
+      "pos": "substantivo",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-577fc5db903449ba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "armrest"
+      ],
+      "collocation": "share an armrest",
+      "usage": "Suporte lateral do assento.",
+      "error": "Escreva junto.",
+      "tts": "armrest"
+    },
+    {
+      "version": 1,
+      "id": "r-f93387cc7c184544",
+      "level": "A2",
+      "en": "recline",
+      "pt": "reclinar",
+      "definition": "Inclinar o encosto para trás.",
+      "pronunciation": "ri-cláin",
+      "ipa": "/rɪˈklaɪn/",
+      "pos": "verbo",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-42addba33dd1480e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recline"
+      ],
+      "collocation": "recline a seat",
+      "usage": "Inclinar o encosto para trás.",
+      "error": "Retire o e em reclining.",
+      "tts": "recline"
+    },
+    {
+      "version": 1,
+      "id": "r-b0163f747e8a457f",
+      "level": "A2",
+      "en": "window shade",
+      "pt": "persiana da janela",
+      "definition": "Cobertura móvel da janela.",
+      "pronunciation": "uín-dou chêid",
+      "ipa": "/ˈwɪndoʊ ʃeɪd/",
+      "pos": "expressão",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-34aa603f48e24565",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "window shade"
+      ],
+      "collocation": "lower the window shade",
+      "usage": "Cobertura móvel da janela.",
+      "error": "Shade difere de shadow.",
+      "tts": "window shade"
+    },
+    {
+      "version": 1,
+      "id": "r-b2940dcf0d2f453d",
+      "level": "A2",
+      "en": "sparkling water",
+      "pt": "água com gás",
+      "definition": "Água com bolhas de gás.",
+      "pronunciation": "spár-cling uó-ter",
+      "ipa": "/ˈspɑrklɪŋ ˈwɔtər/",
+      "pos": "expressão",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-b03804661a0e4116",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sparkling water"
+      ],
+      "collocation": "some sparkling water",
+      "usage": "Água com bolhas de gás.",
+      "error": "Still water é sem gás.",
+      "tts": "sparkling water"
+    },
+    {
+      "version": 1,
+      "id": "r-86a3c18a221e42e5",
+      "level": "A2",
+      "en": "still water",
+      "pt": "água sem gás",
+      "definition": "Água sem gás adicionado.",
+      "pronunciation": "stíl uó-ter",
+      "ipa": "/stɪl ˈwɔtər/",
+      "pos": "expressão",
+      "category": "Would You Like e Would You Mind",
+      "example": "r-89aaf24244ef41df",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "still water"
+      ],
+      "collocation": "some still water",
+      "usage": "Água sem gás adicionado.",
+      "error": "Still descreve o tipo aqui.",
+      "tts": "still water"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c8205b2e493c499d",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-95dc6eabdbe84791",
+      "example": "r-108d9330757b4b68",
+      "front": "blanket",
+      "back": "cobertor",
+      "category": "Would You Like e Would You Mind",
+      "why": "Coberta para aquecer."
+    },
+    {
+      "version": 1,
+      "id": "r-f8fb688a96614226",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-5159a400a30849d8",
+      "example": "r-16c94ea7be754f8a",
+      "front": "pillow",
+      "back": "travesseiro",
+      "category": "Would You Like e Would You Mind",
+      "why": "Apoio macio para a cabeça."
+    },
+    {
+      "version": 1,
+      "id": "r-ca67a46e43a24c5c",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-a4d09586ec374b45",
+      "example": "r-0524addc3ee74141",
+      "front": "earplugs",
+      "back": "protetores de ouvido",
+      "category": "Would You Like e Would You Mind",
+      "why": "Peças que reduzem o ruído."
+    },
+    {
+      "version": 1,
+      "id": "r-7c5b91af2b094e90",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-daf404e06ad74220",
+      "example": "r-7de848d4d4f542ac",
+      "front": "eye mask",
+      "back": "máscara de dormir",
+      "category": "Would You Like e Would You Mind",
+      "why": "Cobertura para bloquear a luz."
+    },
+    {
+      "version": 1,
+      "id": "r-413c8bc86770405e",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-0724e977fcd0407f",
+      "example": "r-6a361219296b44cf",
+      "front": "tray table",
+      "back": "mesa dobrável",
+      "category": "Would You Like e Would You Mind",
+      "why": "Mesa pequena do assento."
+    },
+    {
+      "version": 1,
+      "id": "r-18137bd8e8dc4cb1",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-04c35156d3cd45e7",
+      "example": "r-577fc5db903449ba",
+      "front": "armrest",
+      "back": "apoio de braço",
+      "category": "Would You Like e Would You Mind",
+      "why": "Suporte lateral do assento."
+    },
+    {
+      "version": 1,
+      "id": "r-60fa8490a5a94c3e",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-f93387cc7c184544",
+      "example": "r-42addba33dd1480e",
+      "front": "recline",
+      "back": "reclinar",
+      "category": "Would You Like e Would You Mind",
+      "why": "Inclinar o encosto para trás."
+    },
+    {
+      "version": 1,
+      "id": "r-8a58b7c2a1f149e6",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-b0163f747e8a457f",
+      "example": "r-34aa603f48e24565",
+      "front": "window shade",
+      "back": "persiana da janela",
+      "category": "Would You Like e Would You Mind",
+      "why": "Cobertura móvel da janela."
+    },
+    {
+      "version": 1,
+      "id": "r-cfdc1dcecf654af5",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-b2940dcf0d2f453d",
+      "example": "r-b03804661a0e4116",
+      "front": "sparkling water",
+      "back": "água com gás",
+      "category": "Would You Like e Would You Mind",
+      "why": "Água com bolhas de gás."
+    },
+    {
+      "version": 1,
+      "id": "r-dde334184d9047cd",
+      "level": "A2",
+      "lesson": "a2-u14-would",
+      "word": "r-86a3c18a221e42e5",
+      "example": "r-89aaf24244ef41df",
+      "front": "still water",
+      "back": "água sem gás",
+      "category": "Would You Like e Would You Mind",
+      "why": "Água sem gás adicionado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9ed248ce07914350",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escolha",
+      "prompt": "Would you like ___ sit here?",
+      "difficulty": 1,
+      "options": [
+        "for",
+        "to",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-825fb1ab19b44040",
+        "value": "to",
+        "variants": [],
+        "why": "Like pede to neste convite."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7db0d65f52bd4835",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escolha",
+      "prompt": "Would you mind ___ seats?",
+      "difficulty": 1,
+      "options": [
+        "change",
+        "to change",
+        "changing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cd3cf382fd144778",
+        "value": "changing",
+        "variants": [],
+        "why": "Mind aceita verbo com ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-caff8fe5d014495e",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escolha",
+      "prompt": "Como aceitar uma oferta de chá?",
+      "difficulty": 1,
+      "options": [
+        "Yes, please.",
+        "No, thanks.",
+        "I'd rather not."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-170d81766a604b5f",
+        "value": "Yes, please.",
+        "variants": [],
+        "why": "Please torna o aceite cortês."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f54b5a4ebd44e78",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escolha",
+      "prompt": "Qual resposta indica ausência de incômodo?",
+      "difficulty": 1,
+      "options": [
+        "I'd rather you didn't.",
+        "Not at all.",
+        "Sorry, please don't."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-45a308e39fff4bc6",
+        "value": "Not at all.",
+        "variants": [],
+        "why": "Nega a objeção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ccb870754584ee6",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta oferece algo?",
+      "difficulty": 1,
+      "options": [
+        "Would you mind waiting?",
+        "Would you mind moving?",
+        "Would you like a pillow?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dd783282a30a4f4a",
+        "value": "Would you like a pillow?",
+        "variants": [],
+        "why": "Like introduz a oferta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "would",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efe041a5f0c14a66",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Lacuna",
+      "prompt": "Would you ___ (gostar, use like) some juice?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f49d5423d534f98",
+        "value": "like",
+        "variants": [],
+        "why": "A bebida é oferecida."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d1b90ad8b504850",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Lacuna",
+      "prompt": "Would you mind ___ (close) the shade?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0c8d4d9bcc1d40b4",
+        "value": "closing",
+        "variants": [],
+        "why": "Retire e e acrescente ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5acc3a90a3964fbe",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Lacuna",
+      "prompt": "Would you like ___ join us?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2196f19b14554d58",
+        "value": "to",
+        "variants": [],
+        "why": "O convite leva infinitivo com to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-21ddc0d038c344a5",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Lacuna",
+      "prompt": "Would you mind if I ___ (open, passado) this?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8c62126c2bae481e",
+        "value": "opened",
+        "variants": [],
+        "why": "O passado torna o pedido indireto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "would",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8dd3c103ce544fb6",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escrita",
+      "prompt": "Corrija Would you mind to wait?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a4f9db172042458e",
+        "value": "Would you mind waiting?",
+        "variants": [],
+        "why": "Use waiting depois de mind."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9099b3a203644038",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escrita",
+      "prompt": "Ofereça tea começando com Would you like e usando some.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0a1b2feeeba64cd7",
+        "value": "Would you like some tea?",
+        "variants": [],
+        "why": "Some é comum em ofertas."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-135a3b50fb5b442d",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Escrita",
+      "prompt": "Transforme Please move em pedido com Would you mind.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be3235a3eb7744b0",
+        "value": "Would you mind moving?",
+        "variants": [],
+        "why": "Move vira moving."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "would",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1fd1808c5e674057",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Tradução",
+      "prompt": "Traduza — Would you like a blanket?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-73d80b816f164e5c",
+        "value": "Gostaria de um cobertor?",
+        "variants": [
+          "Você gostaria de um cobertor?",
+          "Quer um cobertor?"
+        ],
+        "why": "É uma oferta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3185d7da8f2544d9",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Tradução",
+      "prompt": "Traduza com mind — Você se importaria de esperar aqui?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0a26a2ceb5cf4bb7",
+        "value": "Would you mind waiting here?",
+        "variants": [],
+        "why": "Use waiting após mind."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d86834f468014882",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-would",
+      "kind": "Tradução",
+      "prompt": "Traduza — No, thank you.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5668cfe629a4a28",
+        "value": "Não, obrigado.",
+        "variants": [
+          "Não, obrigada."
+        ],
+        "why": "É uma recusa gentil da oferta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "would",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-cead4f2a54b14a1e",
+    "en": "Would you like some water? We have still water and sparkling water. Would you mind moving your bag first?",
+    "pt": "Gostaria de água? Temos água sem gás e com gás. Você se importaria de mover sua bolsa primeiro?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-32aeba5b25454ba7",
+    "level": "A2",
+    "title": "A brighter seat",
+    "en": "The passenger by the window wants to read. She asks if I mind the light. I have an eye mask, so I tell her she can open the shade.",
+    "pt": "A passageira da janela quer ler. Ela pergunta se a luz me incomoda. Tenho uma máscara de dormir, então digo que pode abrir a persiana.",
+    "question": "O que tenho para bloquear a luz?",
+    "answer": {
+      "version": 1,
+      "id": "r-87e1992ddb024d9f",
+      "value": "Máscara de dormir.",
+      "variants": [
+        "Uma máscara de dormir."
+      ],
+      "why": "Eye mask nomeia o objeto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Eye mask nomeia o objeto.",
+    "minutes": 1,
+    "vocabulary": [
+      "blanket",
+      "pillow",
+      "earplugs",
+      "eye mask",
+      "tray table",
+      "armrest",
+      "recline",
+      "window shade",
+      "sparkling water",
+      "still water"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-ab32a7166a7e4bc7",
+    "level": "A2",
+    "en": "Would you like tea or coffee? Tea, please, with a little milk.",
+    "pt": "Gostaria de chá ou café? Chá, por favor, com um pouco de leite.",
+    "question": "O que vai no chá?",
+    "answer": {
+      "version": 1,
+      "id": "r-3d5b98d1702147aa",
+      "value": "Leite.",
+      "variants": [
+        "Um pouco de leite."
+      ],
+      "why": "With indica o complemento."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-96a495d93a404d37",
+    "level": "A2",
+    "prompt": "Ofereça água e peça para mover uma bolsa.",
+    "en": "Would you like water? Would you mind moving your bag?",
+    "pt": "Quer água? Se importaria de mover sua bolsa?",
+    "criteria": [
+      "Ofereça com like",
+      "Peça com mind"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "blanket",
+      "pillow",
+      "earplugs",
+      "eye mask",
+      "tray table",
+      "armrest",
+      "recline",
+      "window shade",
+      "sparkling water",
+      "still water"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b97ae23d7bf54c7c",
+    "level": "A2",
+    "context": "Na janela",
+    "objective": "Oferecer serviços;Responder a pedidos delicados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7f5a17cb33dc4120",
+        "en": "Would you mind if I closed the shade?",
+        "pt": "Você se importaria se eu fechasse a persiana?",
+        "speaker": "A",
+        "next": [
+          "r-bf34f1981bc4475e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bf34f1981bc4475e",
+        "en": "Not at all. Go ahead.",
+        "pt": "De jeito nenhum. Pode fechar.",
+        "speaker": "B",
+        "next": [
+          "r-c852b5d350854ac7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c852b5d350854ac7",
+        "en": "Would you like a pillow?",
+        "pt": "Gostaria de um travesseiro?",
+        "speaker": "A",
+        "next": [
+          "r-fae7588f1c8649d7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fae7588f1c8649d7",
+        "en": "Yes, please.",
+        "pt": "Sim, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u14-would-exam",
+    "level": "A2",
+    "target": "a2-u14-would",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-22a5e9feb43542fb",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Would you mind ___ (turn) the light off?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ecce72b43ad44d5e",
+          "value": "turning",
+          "variants": [],
+          "why": "Depois de mind use ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2f9879b31925436f",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz água com gás?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-320293f7a67d42b8",
+          "value": "sparkling water",
+          "variants": [],
+          "why": "Sparkling indica as bolhas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-62b4ce104f9e4ffc",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Would you like tea? No, thank you. A pessoa aceitou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6fbf999acb5c4857",
+          "value": "Não.",
+          "variants": [
+            "Não aceitou."
+          ],
+          "why": "No recusa a oferta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-192e77e2ca1b4f6e",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Convide alguém a se sentar com você.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f991acb35c614f72",
+          "value": "Would you like to sit with me?",
+          "variants": [],
+          "why": "Use like to antes do verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fe12c48d065b4b21",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Would you like to read?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1131882fe79445a8",
+          "value": "Gostaria de ler?",
+          "variants": [
+            "Você gostaria de ler?",
+            "Quer ler?"
+          ],
+          "why": "Like to introduz a atividade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-86ce7906317641ba",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que foi solicitado ao passageiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2d21bc99378b49db",
+          "value": "Mover a bolsa.",
+          "variants": [
+            "Tirar a bolsa.",
+            "Mover a mala."
+          ],
+          "why": "Moving identifica a ação."
+        },
+        "source": "Would you mind moving your bag? I need to sit down."
+      },
+      {
+        "version": 1,
+        "id": "r-a6055478a3e847ed",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Permita que alguém abra a persiana após uma pergunta com mind.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d7511234b1c8416f",
+          "value": "Not at all. You can open it.",
+          "variants": [],
+          "why": "Negue o incômodo e confirme a permissão."
+        }
+      }
+    ]
+  }
+}

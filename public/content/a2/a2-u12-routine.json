@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u12-routine",
+  "level": "A2",
+  "unit": "a2-u12",
+  "title": "Phrasal Verbs de rotina",
+  "pt": "Do despertador à noite",
+  "objectives": [
+    "Narrar hábitos",
+    "Ordenar tarefas"
+  ],
+  "requires": [
+    "a2-u12-intro"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3d3eb9345fea4e13",
+      "title": "Para que serve",
+      "body": "Wake up é despertar. Get up é levantar da cama. Se você fica dez minutos deitado, os horários podem ser diferentes."
+    },
+    {
+      "version": 1,
+      "id": "r-97593f080c2d45dd",
+      "title": "Como usar",
+      "body": "Para narrar hábitos use presente simples. I get up at seven e Leo gets up at six. Em perguntas com does volte à forma básica, como em When does Leo get up?"
+    },
+    {
+      "version": 1,
+      "id": "r-bfbc170906cd47b0",
+      "title": "Compare e pratique",
+      "body": "Ao falar de roupa, use put on para vestir e take off para tirar. Com pronome, diga put it on ou take it off. Relate três tarefas ligadas por first, then e finally."
+    }
+  ],
+  "table": [
+    [
+      "wake up",
+      "acordar"
+    ],
+    [
+      "get up",
+      "levantar"
+    ],
+    [
+      "put on",
+      "vestir"
+    ],
+    [
+      "take off",
+      "tirar"
+    ]
+  ],
+  "summary": "Escolha a ação exata da rotina.",
+  "mistakes": [
+    "Não confunda acordar com sair da cama.",
+    "Use gets com he no presente."
+  ],
+  "expressions": [
+    "wake up early",
+    "get up late",
+    "tidy up"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a78736df32324754",
+      "en": "I wake up at six.",
+      "pt": "Acordo às seis."
+    },
+    {
+      "version": 1,
+      "id": "r-11fab083cbd242db",
+      "en": "She got up late.",
+      "pt": "Ela levantou tarde."
+    },
+    {
+      "version": 1,
+      "id": "r-7704c031b1f14623",
+      "en": "I put on my shoes.",
+      "pt": "Calço os sapatos."
+    },
+    {
+      "version": 1,
+      "id": "r-741c24df73f54235",
+      "en": "He took off his boots.",
+      "pt": "Ele tirou as botas."
+    },
+    {
+      "version": 1,
+      "id": "r-3fdf7fb63f584314",
+      "en": "We tidy up after lunch.",
+      "pt": "Arrumamos tudo depois do almoço."
+    },
+    {
+      "version": 1,
+      "id": "r-65c4843b22e048ce",
+      "en": "I wash up after dinner.",
+      "pt": "Lavo a louça após o jantar."
+    },
+    {
+      "version": 1,
+      "id": "r-08fbf35993b24824",
+      "en": "I lie down after lunch.",
+      "pt": "Deito depois do almoço."
+    },
+    {
+      "version": 1,
+      "id": "r-9ed8b34f39af43a2",
+      "en": "We slept in yesterday.",
+      "pt": "Dormimos até mais tarde ontem."
+    },
+    {
+      "version": 1,
+      "id": "r-a9ab2c441e344837",
+      "en": "I warmed up the soup.",
+      "pt": "Aqueci a sopa."
+    },
+    {
+      "version": 1,
+      "id": "r-6621bc5f2d864e99",
+      "en": "I read to wind down.",
+      "pt": "Leio para relaxar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c8c2e79a3bae419c",
+      "level": "A2",
+      "en": "wake up",
+      "pt": "acordar",
+      "definition": "Sair do sono.",
+      "pronunciation": "uêik âp",
+      "ipa": "/weɪk ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-a78736df32324754",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wake up"
+      ],
+      "collocation": "wake up early",
+      "usage": "Sair do sono.",
+      "error": "Passado woke up.",
+      "tts": "wake up"
+    },
+    {
+      "version": 1,
+      "id": "r-829667ec43504aee",
+      "level": "A2",
+      "en": "get up",
+      "pt": "levantar da cama",
+      "definition": "Sair da cama.",
+      "pronunciation": "guét âp",
+      "ipa": "/ɡɛt ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-11fab083cbd242db",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get up"
+      ],
+      "collocation": "get up late",
+      "usage": "Sair da cama.",
+      "error": "Passado got up.",
+      "tts": "get up"
+    },
+    {
+      "version": 1,
+      "id": "r-bb60b49009f64e51",
+      "level": "A2",
+      "en": "put on",
+      "pt": "vestir",
+      "definition": "Colocar roupa ou calçado.",
+      "pronunciation": "put ón",
+      "ipa": "/pʊt ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-7704c031b1f14623",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "put on"
+      ],
+      "collocation": "put on shoes",
+      "usage": "Colocar roupa ou calçado.",
+      "error": "Use put them on.",
+      "tts": "put on"
+    },
+    {
+      "version": 1,
+      "id": "r-69cfb0cc398d4f9b",
+      "level": "A2",
+      "en": "take off",
+      "pt": "tirar",
+      "definition": "Remover roupa ou calçado.",
+      "pronunciation": "têik óf",
+      "ipa": "/teɪk ɔf/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-741c24df73f54235",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take off"
+      ],
+      "collocation": "take off boots",
+      "usage": "Remover roupa ou calçado.",
+      "error": "Passado took off.",
+      "tts": "take off"
+    },
+    {
+      "version": 1,
+      "id": "r-34e2d01a177d4757",
+      "level": "A2",
+      "en": "tidy up",
+      "pt": "arrumar",
+      "definition": "Organizar um espaço.",
+      "pronunciation": "tái-di âp",
+      "ipa": "/ˈtaɪdi ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-3fdf7fb63f584314",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tidy up"
+      ],
+      "collocation": "tidy up a room",
+      "usage": "Organizar um espaço.",
+      "error": "Passado tidied up.",
+      "tts": "tidy up"
+    },
+    {
+      "version": 1,
+      "id": "r-6c153ebf069244e0",
+      "level": "A2",
+      "en": "wash up",
+      "pt": "lavar a louça",
+      "definition": "Lavar pratos no inglês britânico.",
+      "pronunciation": "uóch âp",
+      "ipa": "/wɑʃ ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-65c4843b22e048ce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wash up"
+      ],
+      "collocation": "wash up after dinner",
+      "usage": "Lavar pratos no inglês britânico.",
+      "error": "Nos EUA pode ser lavar as mãos.",
+      "tts": "wash up"
+    },
+    {
+      "version": 1,
+      "id": "r-944f6a8f1e094aaa",
+      "level": "A2",
+      "en": "lie down",
+      "pt": "deitar",
+      "definition": "Pôr o corpo na horizontal.",
+      "pronunciation": "lái dáun",
+      "ipa": "/laɪ daʊn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-08fbf35993b24824",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lie down"
+      ],
+      "collocation": "lie down briefly",
+      "usage": "Pôr o corpo na horizontal.",
+      "error": "Passado lay down.",
+      "tts": "lie down"
+    },
+    {
+      "version": 1,
+      "id": "r-b1daa8f84dec49e6",
+      "level": "A2",
+      "en": "sleep in",
+      "pt": "dormir até mais tarde",
+      "definition": "Dormir além do habitual.",
+      "pronunciation": "slíp in",
+      "ipa": "/slip ɪn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-9ed8b34f39af43a2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sleep in"
+      ],
+      "collocation": "sleep in on Sunday",
+      "usage": "Dormir além do habitual.",
+      "error": "Passado slept in.",
+      "tts": "sleep in"
+    },
+    {
+      "version": 1,
+      "id": "r-d5f8d6564ee24d63",
+      "level": "A2",
+      "en": "warm up",
+      "pt": "aquecer",
+      "definition": "Deixar quente.",
+      "pronunciation": "uórm âp",
+      "ipa": "/wɔrm ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-a9ab2c441e344837",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "warm up"
+      ],
+      "collocation": "warm up soup",
+      "usage": "Deixar quente.",
+      "error": "Use warm it up.",
+      "tts": "warm up"
+    },
+    {
+      "version": 1,
+      "id": "r-4740843cb3694f69",
+      "level": "A2",
+      "en": "wind down",
+      "pt": "relaxar",
+      "definition": "Reduzir o ritmo.",
+      "pronunciation": "uáind dáun",
+      "ipa": "/waɪnd daʊn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de rotina",
+      "example": "r-6621bc5f2d864e99",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wind down"
+      ],
+      "collocation": "wind down at night",
+      "usage": "Reduzir o ritmo.",
+      "error": "Wind aqui rima com find.",
+      "tts": "wind down"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-06ac72e10cd2450a",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-c8c2e79a3bae419c",
+      "example": "r-a78736df32324754",
+      "front": "wake up",
+      "back": "acordar",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Sair do sono."
+    },
+    {
+      "version": 1,
+      "id": "r-c0bdb88d2ce9419d",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-829667ec43504aee",
+      "example": "r-11fab083cbd242db",
+      "front": "get up",
+      "back": "levantar da cama",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Sair da cama."
+    },
+    {
+      "version": 1,
+      "id": "r-f373e415aeac4278",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-bb60b49009f64e51",
+      "example": "r-7704c031b1f14623",
+      "front": "put on",
+      "back": "vestir",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Colocar roupa ou calçado."
+    },
+    {
+      "version": 1,
+      "id": "r-53fae3bb46384aea",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-69cfb0cc398d4f9b",
+      "example": "r-741c24df73f54235",
+      "front": "take off",
+      "back": "tirar",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Remover roupa ou calçado."
+    },
+    {
+      "version": 1,
+      "id": "r-2561851a368c4a61",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-34e2d01a177d4757",
+      "example": "r-3fdf7fb63f584314",
+      "front": "tidy up",
+      "back": "arrumar",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Organizar um espaço."
+    },
+    {
+      "version": 1,
+      "id": "r-a522ec88fa3e45c2",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-6c153ebf069244e0",
+      "example": "r-65c4843b22e048ce",
+      "front": "wash up",
+      "back": "lavar a louça",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Lavar pratos no inglês britânico."
+    },
+    {
+      "version": 1,
+      "id": "r-377e3a46ff4c454a",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-944f6a8f1e094aaa",
+      "example": "r-08fbf35993b24824",
+      "front": "lie down",
+      "back": "deitar",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Pôr o corpo na horizontal."
+    },
+    {
+      "version": 1,
+      "id": "r-f545026c2d84468a",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-b1daa8f84dec49e6",
+      "example": "r-9ed8b34f39af43a2",
+      "front": "sleep in",
+      "back": "dormir até mais tarde",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Dormir além do habitual."
+    },
+    {
+      "version": 1,
+      "id": "r-c24b0f154adc4605",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-d5f8d6564ee24d63",
+      "example": "r-a9ab2c441e344837",
+      "front": "warm up",
+      "back": "aquecer",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Deixar quente."
+    },
+    {
+      "version": 1,
+      "id": "r-92fe5e8fe4b74d8f",
+      "level": "A2",
+      "lesson": "a2-u12-routine",
+      "word": "r-4740843cb3694f69",
+      "example": "r-6621bc5f2d864e99",
+      "front": "wind down",
+      "back": "relaxar",
+      "category": "Phrasal Verbs de rotina",
+      "why": "Reduzir o ritmo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f844e3695a12490c",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escolha",
+      "prompt": "Qual ação encerra o sono?",
+      "difficulty": 1,
+      "options": [
+        "wake up",
+        "lie down",
+        "put on"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0ce07554236748e3",
+        "value": "wake up",
+        "variants": [],
+        "why": "Wake up é despertar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "routine",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9fc2054e6454b73",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escolha",
+      "prompt": "He ___ up at seven every day. Use get.",
+      "difficulty": 1,
+      "options": [
+        "get",
+        "gets",
+        "getting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c31fb50b6494484c",
+        "value": "gets",
+        "variants": [],
+        "why": "He pede s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "routine",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3315f61ff9e4e09",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escolha",
+      "prompt": "I took ___ my wet socks.",
+      "difficulty": 1,
+      "options": [
+        "off",
+        "in",
+        "over"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e15666d6b3c648aa",
+        "value": "off",
+        "variants": [],
+        "why": "Take off é tirar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "routine",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e5e5195d70041e8",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escolha",
+      "prompt": "Qual indica dormir até tarde?",
+      "difficulty": 1,
+      "options": [
+        "sleep in",
+        "tidy up",
+        "get up"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f4cfa5628dcc4cda",
+        "value": "sleep in",
+        "variants": [],
+        "why": "In acompanha sleep."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "routine",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e16b4c2f80b47d5",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escolha",
+      "prompt": "Does she ___ up early?",
+      "difficulty": 1,
+      "options": [
+        "wakes",
+        "woke",
+        "wake"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1ad91408220d4f4a",
+        "value": "wake",
+        "variants": [],
+        "why": "Does pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "routine",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2faa2980e004c86",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Lacuna",
+      "prompt": "I ___ (wake) up late yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e35201d741946eb",
+        "value": "woke",
+        "variants": [],
+        "why": "Wake vira woke."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "routine",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d83b42cf7b9547bd",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Lacuna",
+      "prompt": "Tom ___ (get) up at six yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4bc5629f6c5a4b05",
+        "value": "got",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "routine",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2a16d081bf084885",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Lacuna",
+      "prompt": "Put ___ your coat. Indique vestir.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eb4f07f695c44380",
+        "value": "on",
+        "variants": [],
+        "why": "Put on significa vestir."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "routine",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a06f011135294edd",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Lacuna",
+      "prompt": "I lie ___ after work. Indique deitar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-903e807e5fc348e6",
+        "value": "down",
+        "variants": [],
+        "why": "Lie down é deitar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "routine",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-083db2076a18465c",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escrita",
+      "prompt": "Passe We sleep in ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a4da88d67bb4f28",
+        "value": "We slept in.",
+        "variants": [],
+        "why": "Sleep vira slept."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "routine",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-742cee5cfd7241d5",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escrita",
+      "prompt": "Substitua my boots por them em I take off my boots.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-95507d511af04344",
+        "value": "I take them off.",
+        "variants": [],
+        "why": "Pronome entre verbo e partícula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "routine",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf7cf228813846ac",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Escrita",
+      "prompt": "Ordene — she / up / tidies / daily.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9e24136564e47d7",
+        "value": "She tidies up daily.",
+        "variants": [],
+        "why": "Tidies recebe ies."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "routine",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f565d9ebc6a447ed",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Tradução",
+      "prompt": "Traduza — I warm up the soup.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5c3d987d506e46aa",
+        "value": "Eu aqueço a sopa.",
+        "variants": [
+          "Aqueço a sopa.",
+          "Esquento a sopa."
+        ],
+        "why": "Warm up indica aquecer."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "routine",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d3766f3fcd634058",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Tradução",
+      "prompt": "Traduza com get up — Eu levanto às sete.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-acea2126d31e4dcd",
+        "value": "I get up at seven.",
+        "variants": [
+          "I get up at 7."
+        ],
+        "why": "At marca hora."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "routine",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6a9099c711ed4267",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-routine",
+      "kind": "Tradução",
+      "prompt": "Traduza — I read to wind down.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8cc69dd0e53b466b",
+        "value": "Leio para relaxar.",
+        "variants": [
+          "Eu leio para relaxar."
+        ],
+        "why": "To indica finalidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "routine",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-de8d856348b24bce",
+    "en": "I wake up early, but I get up ten minutes later.",
+    "pt": "Acordo cedo, mas levanto dez minutos depois."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-98f758ea9b714d85",
+    "level": "A2",
+    "title": "Slow Sunday",
+    "en": "We usually get up at six. Today we slept in until nine. Then we put on our coats and walked to the bakery.",
+    "pt": "Normalmente levantamos às seis. Hoje dormimos até as nove. Depois vestimos os casacos e caminhamos até a padaria.",
+    "question": "Até que horas dormiram hoje?",
+    "answer": {
+      "version": 1,
+      "id": "r-9ab0c0bfbaa74a0e",
+      "value": "Nove.",
+      "variants": [
+        "Até as nove.",
+        "9"
+      ],
+      "why": "Until nine indica o limite."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Until nine indica o limite.",
+    "minutes": 1,
+    "vocabulary": [
+      "wake up",
+      "get up",
+      "put on",
+      "take off",
+      "tidy up",
+      "wash up",
+      "lie down",
+      "sleep in",
+      "warm up",
+      "wind down"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-493d4525c0994e61",
+    "level": "A2",
+    "en": "I wake up at seven and get up at half past seven.",
+    "pt": "Acordo às sete e levanto às sete e meia.",
+    "question": "Quantos minutos passam até levantar?",
+    "answer": {
+      "version": 1,
+      "id": "r-f91e546b2b254bab",
+      "value": "Trinta.",
+      "variants": [
+        "30",
+        "Trinta minutos."
+      ],
+      "why": "Meia hora equivale a trinta minutos."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-21f2b9ddcccf4e6f",
+    "level": "A2",
+    "prompt": "Relate quando acorda e levanta.",
+    "en": "I wake up at six and get up at seven.",
+    "pt": "Acordo às seis e levanto às sete.",
+    "criteria": [
+      "Diferencie wake e get",
+      "Use at"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "wake up",
+      "get up",
+      "put on",
+      "take off",
+      "tidy up",
+      "wash up",
+      "lie down",
+      "sleep in",
+      "warm up",
+      "wind down"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8524eef01f734a49",
+    "level": "A2",
+    "context": "Rotina",
+    "objective": "Narrar hábitos;Ordenar tarefas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-46b26de748e7440a",
+        "en": "Do you sleep in on Sundays?",
+        "pt": "Dorme até tarde aos domingos?",
+        "speaker": "A",
+        "next": [
+          "r-be6701c9f9f04237"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-be6701c9f9f04237",
+        "en": "Sometimes.",
+        "pt": "Às vezes.",
+        "speaker": "B",
+        "next": [
+          "r-df0039fc65a44bac"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-df0039fc65a44bac",
+        "en": "Who makes breakfast?",
+        "pt": "Quem prepara o café?",
+        "speaker": "A",
+        "next": [
+          "r-d3ad0b0bb3a04c7a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d3ad0b0bb3a04c7a",
+        "en": "I do.",
+        "pt": "Eu.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u12-routine-exam",
+    "level": "A2",
+    "target": "a2-u12-routine",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-82a73ed44a4340cf",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Passe take off ao passado.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f3cef705538741c5",
+          "value": "took off",
+          "variants": [],
+          "why": "Take vira took."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5e5c4537b70949f0",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual expressão com tidy significa arrumar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9593f59b4c92404e",
+          "value": "tidy up",
+          "variants": [],
+          "why": "Organiza o espaço."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6f0677f012e444fd",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "He woke up at five but stayed in bed. Ele levantou imediatamente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f83763e6f74a4f80",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Stayed indica permanência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c34a6d6f931e4853",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva sua manhã usando put on.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5e861724d4ea497a",
+          "value": "I put on my uniform.",
+          "variants": [],
+          "why": "Nomeie uma roupa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bbc7907ac6714183",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She got up early.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5c1feae70715433b",
+          "value": "Ela levantou cedo.",
+          "variants": [
+            "Ela se levantou cedo."
+          ],
+          "why": "Got indica passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-86d41e0999564764",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que a pessoa aquece?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-60a0f06d7c4946b3",
+          "value": "A sopa.",
+          "variants": [
+            "Sopa."
+          ],
+          "why": "Soup é o alimento."
+        },
+        "source": "I warm up the soup at noon."
+      },
+      {
+        "version": 1,
+        "id": "r-c7a3fe595eb54809",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Fale de um hábito para relaxar à noite.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-41dd1f4d44b842a8",
+          "value": "I listen to music to wind down.",
+          "variants": [],
+          "why": "Inclua to wind down."
+        }
+      }
+    ]
+  }
+}

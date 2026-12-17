@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u03-result",
+  "level": "B1",
+  "unit": "b1-u03",
+  "title": "Present Perfect Continuous versus Present Perfect",
+  "pt": "Na editora",
+  "objectives": [
+    "Distinguir processo de resultado",
+    "Selecionar formas com verbos de estado"
+  ],
+  "requires": [
+    "b1-u03-continuous-questions"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-aee762ee13014f48",
+      "title": "Para que serve",
+      "body": "I have edited five pages informa quantas páginas ficaram prontas. I have been editing pages explica em que passei o tempo, sem informar quantas terminei."
+    },
+    {
+      "version": 1,
+      "id": "r-2673f8f30e844b7f",
+      "title": "Como usar",
+      "body": "Ao perguntar por uma quantidade concluída, prefira How many pages have you edited? Para duração de uma atividade em curso, pergunte How long have you been editing?"
+    },
+    {
+      "version": 1,
+      "id": "r-9330e69f472847e4",
+      "title": "Compare e pratique",
+      "body": "Com estados como know e own, use normalmente a forma simples mesmo para duração. I've known her for years indica que ainda a conheço. Com live, tanto I've lived here quanto I've been living here podem indicar continuidade."
+    }
+  ],
+  "table": [
+    [
+      "I've written two chapters",
+      "escrevi dois capítulos"
+    ],
+    [
+      "I've been writing",
+      "tenho escrito"
+    ],
+    [
+      "I've known her for years",
+      "conheço-a há anos"
+    ]
+  ],
+  "summary": "Observe se importa o resultado, o processo ou um estado.",
+  "mistakes": [
+    "Evite been knowing para conhecimento estável.",
+    "Não deduza total concluído só pelo contínuo."
+  ],
+  "expressions": [
+    "how many pages",
+    "so far",
+    "all afternoon"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9dcc6ce66d2b4707",
+      "en": "I've edited three pages.",
+      "pt": "Editei três páginas."
+    },
+    {
+      "version": 1,
+      "id": "r-76550998fd584e45",
+      "en": "She's finished a chapter.",
+      "pt": "Ela terminou um capítulo."
+    },
+    {
+      "version": 1,
+      "id": "r-f4b3845050e04c99",
+      "en": "We've received the manuscript.",
+      "pt": "Recebemos o manuscrito."
+    },
+    {
+      "version": 1,
+      "id": "r-fc2562cde00f457a",
+      "en": "I've contacted two publishers.",
+      "pt": "Contatei duas editoras."
+    },
+    {
+      "version": 1,
+      "id": "r-d49c0ef6609f497a",
+      "en": "He's written a headline.",
+      "pt": "Ele escreveu uma manchete."
+    },
+    {
+      "version": 1,
+      "id": "r-9a4f7407d7504cf2",
+      "en": "She's been writing a column.",
+      "pt": "Ela tem escrito uma coluna."
+    },
+    {
+      "version": 1,
+      "id": "r-6c6f926c67a449fc",
+      "en": "I've illustrated two books.",
+      "pt": "Ilustrei dois livros."
+    },
+    {
+      "version": 1,
+      "id": "r-b21ec99641b540f1",
+      "en": "I've been revising the draft.",
+      "pt": "Tenho revisado o rascunho."
+    },
+    {
+      "version": 1,
+      "id": "r-6c6ba13934894597",
+      "en": "We've submitted our proposal.",
+      "pt": "Enviamos nossa proposta."
+    },
+    {
+      "version": 1,
+      "id": "r-d0826415772d4097",
+      "en": "I've corrected six typos.",
+      "pt": "Corrigi seis erros de digitação."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-903896d660b044d9",
+      "level": "B1",
+      "en": "edit",
+      "pt": "editar",
+      "definition": "Ajustar conteúdo.",
+      "pronunciation": "é-dit",
+      "ipa": "/ˈɛdɪt/",
+      "pos": "verbo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-9dcc6ce66d2b4707",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "edit"
+      ],
+      "collocation": "edit a document",
+      "usage": "Ajustar conteúdo.",
+      "error": "Não dobre t em editing.",
+      "tts": "edit"
+    },
+    {
+      "version": 1,
+      "id": "r-135b570e887043c6",
+      "level": "B1",
+      "en": "chapter",
+      "pt": "capítulo",
+      "definition": "Divisão de livro.",
+      "pronunciation": "tchép-ter",
+      "ipa": "/ˈtʃæptɚ/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-76550998fd584e45",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chapter"
+      ],
+      "collocation": "finish a chapter",
+      "usage": "Divisão de livro.",
+      "error": "Não significa página.",
+      "tts": "chapter"
+    },
+    {
+      "version": 1,
+      "id": "r-d3460d677cf448ec",
+      "level": "B1",
+      "en": "manuscript",
+      "pt": "manuscrito",
+      "definition": "Original de obra.",
+      "pronunciation": "mén-iu-script",
+      "ipa": "/ˈmænjəskrɪpt/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-f4b3845050e04c99",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "manuscript"
+      ],
+      "collocation": "submit a manuscript",
+      "usage": "Original de obra.",
+      "error": "Pode ser digital.",
+      "tts": "manuscript"
+    },
+    {
+      "version": 1,
+      "id": "r-e43d19d794354c8b",
+      "level": "B1",
+      "en": "publisher",
+      "pt": "editora",
+      "definition": "Empresa que publica.",
+      "pronunciation": "pâ-bli-cher",
+      "ipa": "/ˈpʌblɪʃɚ/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-fc2562cde00f457a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "publisher"
+      ],
+      "collocation": "contact a publisher",
+      "usage": "Empresa que publica.",
+      "error": "Editor é quem edita.",
+      "tts": "publisher"
+    },
+    {
+      "version": 1,
+      "id": "r-ab46311743c346dc",
+      "level": "B1",
+      "en": "headline",
+      "pt": "manchete",
+      "definition": "Título de notícia.",
+      "pronunciation": "héd-lain",
+      "ipa": "/ˈhɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-d49c0ef6609f497a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "headline"
+      ],
+      "collocation": "write a headline",
+      "usage": "Título de notícia.",
+      "error": "Não confunda com prazo.",
+      "tts": "headline"
+    },
+    {
+      "version": 1,
+      "id": "r-5fded23c2a584964",
+      "level": "B1",
+      "en": "column",
+      "pt": "coluna",
+      "definition": "Seção periódica de jornal.",
+      "pronunciation": "có-lam",
+      "ipa": "/ˈkɑləm/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-9a4f7407d7504cf2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "column"
+      ],
+      "collocation": "weekly column",
+      "usage": "Seção periódica de jornal.",
+      "error": "O n final não soa.",
+      "tts": "column"
+    },
+    {
+      "version": 1,
+      "id": "r-cfe8380084ac4d93",
+      "level": "B1",
+      "en": "illustrate",
+      "pt": "ilustrar",
+      "definition": "Adicionar imagens.",
+      "pronunciation": "í-las-treit",
+      "ipa": "/ˈɪləstreɪt/",
+      "pos": "verbo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-6c6f926c67a449fc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "illustrate"
+      ],
+      "collocation": "illustrate a book",
+      "usage": "Adicionar imagens.",
+      "error": "Retire e em illustrating.",
+      "tts": "illustrate"
+    },
+    {
+      "version": 1,
+      "id": "r-5c6c23dfbdd74f7a",
+      "level": "B1",
+      "en": "revise",
+      "pt": "revisar",
+      "definition": "Melhorar versão anterior.",
+      "pronunciation": "ri-váiz",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verbo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-b21ec99641b540f1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "revise"
+      ],
+      "collocation": "revise a draft",
+      "usage": "Melhorar versão anterior.",
+      "error": "O s soa como z.",
+      "tts": "revise"
+    },
+    {
+      "version": 1,
+      "id": "r-a29caf996dc64fbe",
+      "level": "B1",
+      "en": "submit",
+      "pt": "enviar para avaliação",
+      "definition": "Entregar formalmente.",
+      "pronunciation": "sab-mít",
+      "ipa": "/səbˈmɪt/",
+      "pos": "verbo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-6c6ba13934894597",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "submit"
+      ],
+      "collocation": "submit a proposal",
+      "usage": "Entregar formalmente.",
+      "error": "Dobre t em submitted.",
+      "tts": "submit"
+    },
+    {
+      "version": 1,
+      "id": "r-08dae3b99d6b40ec",
+      "level": "B1",
+      "en": "typo",
+      "pt": "erro de digitação",
+      "definition": "Erro ao digitar.",
+      "pronunciation": "tái-pou",
+      "ipa": "/ˈtaɪpoʊ/",
+      "pos": "substantivo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "example": "r-d0826415772d4097",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "typo"
+      ],
+      "collocation": "correct a typo",
+      "usage": "Erro ao digitar.",
+      "error": "Não significa tipo.",
+      "tts": "typo"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-26f53e0e836a477b",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-903896d660b044d9",
+      "example": "r-9dcc6ce66d2b4707",
+      "front": "edit",
+      "back": "editar",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Ajustar conteúdo."
+    },
+    {
+      "version": 1,
+      "id": "r-ac636a148e134391",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-135b570e887043c6",
+      "example": "r-76550998fd584e45",
+      "front": "chapter",
+      "back": "capítulo",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Divisão de livro."
+    },
+    {
+      "version": 1,
+      "id": "r-0f9b881554084552",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-d3460d677cf448ec",
+      "example": "r-f4b3845050e04c99",
+      "front": "manuscript",
+      "back": "manuscrito",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Original de obra."
+    },
+    {
+      "version": 1,
+      "id": "r-a2995a0ebd4d411c",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-e43d19d794354c8b",
+      "example": "r-fc2562cde00f457a",
+      "front": "publisher",
+      "back": "editora",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Empresa que publica."
+    },
+    {
+      "version": 1,
+      "id": "r-d84bc6e182074ac3",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-ab46311743c346dc",
+      "example": "r-d49c0ef6609f497a",
+      "front": "headline",
+      "back": "manchete",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Título de notícia."
+    },
+    {
+      "version": 1,
+      "id": "r-c793781c3bb147c6",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-5fded23c2a584964",
+      "example": "r-9a4f7407d7504cf2",
+      "front": "column",
+      "back": "coluna",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Seção periódica de jornal."
+    },
+    {
+      "version": 1,
+      "id": "r-4ec69d5e0312479e",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-cfe8380084ac4d93",
+      "example": "r-6c6f926c67a449fc",
+      "front": "illustrate",
+      "back": "ilustrar",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Adicionar imagens."
+    },
+    {
+      "version": 1,
+      "id": "r-66a43fd555264638",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-5c6c23dfbdd74f7a",
+      "example": "r-b21ec99641b540f1",
+      "front": "revise",
+      "back": "revisar",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Melhorar versão anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-a20c49f7604c4bcd",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-a29caf996dc64fbe",
+      "example": "r-6c6ba13934894597",
+      "front": "submit",
+      "back": "enviar para avaliação",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Entregar formalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-7516cc2ad06b47cf",
+      "level": "B1",
+      "lesson": "b1-u03-result",
+      "word": "r-08dae3b99d6b40ec",
+      "example": "r-d0826415772d4097",
+      "front": "typo",
+      "back": "erro de digitação",
+      "category": "Present Perfect Continuous versus Present Perfect",
+      "why": "Erro ao digitar."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f3143654d2e447ae",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escolha",
+      "prompt": "Qual destaca três capítulos concluídos?",
+      "difficulty": 2,
+      "options": [
+        "I've been writing.",
+        "I've written three chapters.",
+        "I'm about to write."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3f6c471fb44b4881",
+        "value": "I've written three chapters.",
+        "variants": [],
+        "why": "Quantidade concluída pede forma simples."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "result",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1621b444dd6c499b",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escolha",
+      "prompt": "I have ___ her since school. Use know.",
+      "difficulty": 2,
+      "options": [
+        "known",
+        "been knowing",
+        "knew"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c4ec6aa0d7ff4e55",
+        "value": "known",
+        "variants": [],
+        "why": "Estado pede forma simples."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "result",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7ca4d4a46c74c4a",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escolha",
+      "prompt": "How many articles have you ___? Use write.",
+      "difficulty": 2,
+      "options": [
+        "wrote",
+        "written",
+        "writing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-430a4c4e8e364919",
+        "value": "written",
+        "variants": [],
+        "why": "Write tem particípio written."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "result",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f641ca895ff94dfd",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escolha",
+      "prompt": "Qual enfatiza o processo de edição?",
+      "difficulty": 2,
+      "options": [
+        "I've edited four pages.",
+        "I've been editing all day.",
+        "I'll edit later."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-77497677ff564fb1",
+        "value": "I've been editing all day.",
+        "variants": [],
+        "why": "Contínuo destaca atividade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "result",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a4a2d387872e47c3",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escolha",
+      "prompt": "We've ___ our final draft. Use submit no particípio.",
+      "difficulty": 2,
+      "options": [
+        "submitted",
+        "submit",
+        "submitting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9f6eb29abc2e43ae",
+        "value": "submitted",
+        "variants": [],
+        "why": "Dobre t."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "result",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7cd0ac271f6e47af",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Lacuna",
+      "prompt": "He has been ___ (revise) the text.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d70a2215c674480",
+        "value": "revising",
+        "variants": [],
+        "why": "Retire e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "result",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-89db5d2c96a74ddc",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Lacuna",
+      "prompt": "I have ___ (own) this desk for years.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a921da477d64c0a",
+        "value": "owned",
+        "variants": [],
+        "why": "Own indica estado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "result",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70e73d3226f14b56",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Lacuna",
+      "prompt": "She has ___ (finish) five chapters.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2feb7ee41f39462d",
+        "value": "finished",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "result",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7604421c71e44bcf",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Lacuna",
+      "prompt": "How ___ typos have you corrected? Pergunte o total.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d89f80fd8fce4459",
+        "value": "many",
+        "variants": [],
+        "why": "Typos é contável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "result",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d8d22627e004cf6",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escrita",
+      "prompt": "Corrija I've been knowing Mia for years.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-941c524274fd43b0",
+        "value": "I've known Mia for years.",
+        "variants": [
+          "I have known Mia for years."
+        ],
+        "why": "Know indica estado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "result",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b30dfd050d4d4e3a",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escrita",
+      "prompt": "Ordene — have / you / how many / edited / pages.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47e17b3bc7af4736",
+        "value": "How many pages have you edited?",
+        "variants": [],
+        "why": "Agrupe how many pages."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "result",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96f3e2a5ffcb4dae",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Escrita",
+      "prompt": "Reescreva I am editing com Present Perfect Continuous sem contração.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff5a452fd8974b8f",
+        "value": "I have been editing.",
+        "variants": [],
+        "why": "Acrescente have been."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "result",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b4122a63ef0b4abd",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Tradução",
+      "prompt": "Traduza — I've corrected two typos.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4b8948d37d0479f",
+        "value": "Corrigi dois erros de digitação.",
+        "variants": [
+          "Eu corrigi dois erros de digitação."
+        ],
+        "why": "Dois erros concluídos."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "result",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5d5b69c1c2ed4591",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Tradução",
+      "prompt": "Traduza usando know — Conheço Leo há anos.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc5661c8c73449d1",
+        "value": "I've known Leo for years.",
+        "variants": [
+          "I have known Leo for years."
+        ],
+        "why": "Use forma simples."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "result",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2207c249043e4ce2",
+      "level": "B1",
+      "unit": "b1-u03",
+      "lesson": "b1-u03-result",
+      "kind": "Tradução",
+      "prompt": "Traduza — We've been editing all day.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-922f179208e142bb",
+        "value": "Estamos editando o dia todo.",
+        "variants": [
+          "Temos editado o dia todo.",
+          "Passamos o dia todo editando."
+        ],
+        "why": "All day indica duração."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "result",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-425252034e4d47a2",
+    "en": "I've been revising the book all week, but I've only finished two chapters.",
+    "pt": "Estou revisando o livro a semana toda, mas só terminei dois capítulos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-cc58f813bd6b4eea",
+    "level": "B1",
+    "title": "The deadline",
+    "en": "I've been interviewing local writers for a magazine. So far, I've spoken to eight people and published three interviews. The other five still need editing before I can send them to my publisher.",
+    "pt": "Tenho entrevistado escritores locais para uma revista. Até agora, conversei com oito pessoas e publiquei três entrevistas. As outras cinco ainda precisam de edição antes que eu possa enviá-las à editora.",
+    "question": "Quantas entrevistas foram publicadas?",
+    "answer": {
+      "version": 1,
+      "id": "r-956c842378154ce7",
+      "value": "Três.",
+      "variants": [
+        "3"
+      ],
+      "why": "Published indica publicação concluída."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Published indica publicação concluída.",
+    "minutes": 1,
+    "vocabulary": [
+      "edit",
+      "chapter",
+      "manuscript",
+      "publisher",
+      "headline",
+      "column",
+      "illustrate",
+      "revise",
+      "submit",
+      "typo"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6adaaac14f514a95",
+    "level": "B1",
+    "en": "I've been writing since breakfast. I've finished one article and started another.",
+    "pt": "Estou escrevendo desde o café da manhã. Terminei um artigo e comecei outro.",
+    "question": "Quantos artigos ficaram prontos?",
+    "answer": {
+      "version": 1,
+      "id": "r-2ba777bc464a4582",
+      "value": "Um.",
+      "variants": [
+        "1"
+      ],
+      "why": "Started não indica conclusão."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2be1fde66d2c4214",
+    "level": "B1",
+    "prompt": "Contraste trabalho e resultado com edit.",
+    "en": "I've been editing all day. I've edited ten pages.",
+    "pt": "Estou editando o dia todo. Editei dez páginas.",
+    "criteria": [
+      "Marque duração",
+      "Quantifique resultado"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "edit",
+      "chapter",
+      "manuscript",
+      "publisher",
+      "headline",
+      "column",
+      "illustrate",
+      "revise",
+      "submit",
+      "typo"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-5f30583bab2446be",
+    "level": "B1",
+    "context": "Editora",
+    "objective": "Distinguir processo de resultado;Selecionar formas com verbos de estado",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4c5ef9b5887e493a",
+        "en": "Have you finished the book?",
+        "pt": "Terminou o livro?",
+        "speaker": "A",
+        "next": [
+          "r-9b3df75887f24295"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9b3df75887f24295",
+        "en": "Not yet.",
+        "pt": "Ainda não.",
+        "speaker": "B",
+        "next": [
+          "r-ba468c17953f45e2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ba468c17953f45e2",
+        "en": "What have you been doing?",
+        "pt": "O que tem feito?",
+        "speaker": "A",
+        "next": [
+          "r-8148722ab6cf435f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8148722ab6cf435f",
+        "en": "I've been revising chapter five.",
+        "pt": "Estou revisando o capítulo cinco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u03-result-exam",
+    "level": "B1",
+    "target": "b1-u03-result",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-6e8c7bdd2a924f05",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Escreva o particípio de submit.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3247ecad3ac8421b",
+          "value": "submitted",
+          "variants": [],
+          "why": "Dobre o t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-95ba4ab8eb384656",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Que palavra curta significa erro de digitação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f9fd22d966f04c69",
+          "value": "typo",
+          "variants": [],
+          "why": "Erro ao digitar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1a380965480b452b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I've been reading a novel. É possível afirmar que terminei?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e237b436b5004318",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "A atividade não confirma conclusão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4e50f6089ea94027",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Informe o total de páginas que já leu.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c4fb70155e004868",
+          "value": "I've read twenty pages.",
+          "variants": [],
+          "why": "Use número com Present Perfect simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ffa8b4a7b36a4022",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I've finished the chapter.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ab246e4d44764dc2",
+          "value": "Terminei o capítulo.",
+          "variants": [
+            "Eu terminei o capítulo."
+          ],
+          "why": "Finished informa conclusão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fedb9ccf5b444a1b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas manchetes ela escreveu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-51b791268875433a",
+          "value": "Quatro.",
+          "variants": [
+            "4"
+          ],
+          "why": "Four indica resultado."
+        },
+        "source": "She's been working all morning and has written four headlines."
+      },
+      {
+        "version": 1,
+        "id": "r-abc3dafe73f54327",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte quantos livros o autor ilustrou até agora.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4a115eea43be47e0",
+          "value": "How many books have you illustrated so far?",
+          "variants": [],
+          "why": "Peça total com how many."
+        }
+      }
+    ]
+  }
+}

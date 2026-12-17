@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "a2-u03-decisions",
+  "level": "A2",
+  "unit": "a2-u03",
+  "title": "Will versus Going To",
+  "pt": "Decisão imediata ou plano anterior",
+  "objectives": [
+    "Distinguir intenções de ofertas",
+    "Justificar uma previsão"
+  ],
+  "requires": [
+    "a2-u03-going"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d3b11bdaf49740c4",
+      "title": "Para que serve",
+      "body": "Imagine uma viagem de bicicleta. Você já escolheu o trajeto e diz We're going to take the river route. Um amigo percebe que esqueceu a bomba de ar. Você se oferece na hora com I'll lend you mine."
+    },
+    {
+      "version": 1,
+      "id": "r-4acff8a54c7a4ffa",
+      "title": "Como usar",
+      "body": "A escolha depende do que você quer destacar. Will é comum para decisões tomadas na conversa e previsões de opinião. Going to destaca uma intenção anterior ou sinais que já vemos. As duas formas podem servir para a mesma previsão com enfoques diferentes."
+    },
+    {
+      "version": 1,
+      "id": "r-97aebf0a777a4e45",
+      "title": "Compare e pratique",
+      "body": "Compare I think it'll rain com Look at those clouds! It's going to rain. O primeiro comentário destaca o que você acha. O segundo chama atenção para as nuvens. Pense numa viagem e anuncie primeiro seu plano e depois uma oferta espontânea."
+    }
+  ],
+  "table": [
+    [
+      "I'll help.",
+      "Ofereço ajuda agora."
+    ],
+    [
+      "I'm going to cycle.",
+      "Já pretendo pedalar."
+    ],
+    [
+      "It's going to rain.",
+      "Há sinais de chuva."
+    ]
+  ],
+  "summary": "Escolha a estrutura conforme o contexto da decisão ou previsão.",
+  "mistakes": [
+    "Não combine will com am going to.",
+    "Evite decidir apenas pela palavra tomorrow."
+  ],
+  "expressions": [
+    "I'll lend you mine.",
+    "Look at those clouds!"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-799895b25d8e4494",
+      "en": "We're going to follow this route.",
+      "pt": "Vamos seguir este trajeto."
+    },
+    {
+      "version": 1,
+      "id": "r-ad309959956b4da1",
+      "en": "I'm going to cycle home.",
+      "pt": "Vou pedalar até em casa."
+    },
+    {
+      "version": 1,
+      "id": "r-c39b06d2e9f94081",
+      "en": "I'll lend you my pump.",
+      "pt": "Vou te emprestar minha bomba."
+    },
+    {
+      "version": 1,
+      "id": "r-e70e461b9d844d45",
+      "en": "I'll get the bike pump.",
+      "pt": "Vou pegar a bomba de ar da bicicleta."
+    },
+    {
+      "version": 1,
+      "id": "r-cf43807f3dcc4e6b",
+      "en": "I'm going to change the tire.",
+      "pt": "Vou trocar o pneu."
+    },
+    {
+      "version": 1,
+      "id": "r-02771092eb354c30",
+      "en": "I'll wear my helmet.",
+      "pt": "Vou usar meu capacete."
+    },
+    {
+      "version": 1,
+      "id": "r-a8ddab30e80c41ef",
+      "en": "You're going to slip!",
+      "pt": "Você vai escorregar!"
+    },
+    {
+      "version": 1,
+      "id": "r-1d998c4c8d244f0d",
+      "en": "That slope will be hard.",
+      "pt": "Aquela ladeira vai ser difícil."
+    },
+    {
+      "version": 1,
+      "id": "r-16564be283704d9b",
+      "en": "We're going to take a shortcut.",
+      "pt": "Vamos pegar um atalho."
+    },
+    {
+      "version": 1,
+      "id": "r-ef11f810a61f4b6d",
+      "en": "I think the clouds will pass.",
+      "pt": "Acho que as nuvens vão passar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-2ea5dbca7a744711",
+      "level": "A2",
+      "en": "route",
+      "pt": "trajeto",
+      "definition": "Caminho escolhido entre dois lugares.",
+      "pronunciation": "rút",
+      "ipa": "/ruːt/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-799895b25d8e4494",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "route"
+      ],
+      "collocation": "river route",
+      "usage": "Caminho escolhido entre dois lugares.",
+      "error": "Não confunda com root, raiz.",
+      "tts": "route"
+    },
+    {
+      "version": 1,
+      "id": "r-0e7719851aac4f59",
+      "level": "A2",
+      "en": "cycle",
+      "pt": "pedalar",
+      "definition": "Deslocar-se de bicicleta.",
+      "pronunciation": "sái-cal",
+      "ipa": "/ˈsaɪkəl/",
+      "pos": "verbo",
+      "category": "Will versus Going To",
+      "example": "r-ad309959956b4da1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cycle"
+      ],
+      "collocation": "cycle home",
+      "usage": "Deslocar-se de bicicleta.",
+      "error": "Não acrescente to antes de home.",
+      "tts": "cycle"
+    },
+    {
+      "version": 1,
+      "id": "r-23abd943f36f46df",
+      "level": "A2",
+      "en": "lend",
+      "pt": "emprestar",
+      "definition": "Dar algo para uso temporário.",
+      "pronunciation": "lénd",
+      "ipa": "/lend/",
+      "pos": "verbo",
+      "category": "Will versus Going To",
+      "example": "r-c39b06d2e9f94081",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lend"
+      ],
+      "collocation": "lend a pump",
+      "usage": "Dar algo para uso temporário.",
+      "error": "Borrow é pegar emprestado.",
+      "tts": "lend"
+    },
+    {
+      "version": 1,
+      "id": "r-ede606df4c1b4699",
+      "level": "A2",
+      "en": "pump",
+      "pt": "bomba de ar",
+      "definition": "Aparelho para encher pneus.",
+      "pronunciation": "pâmp",
+      "ipa": "/pʌmp/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-e70e461b9d844d45",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pump"
+      ],
+      "collocation": "bike pump",
+      "usage": "Aparelho para encher pneus.",
+      "error": "Aqui pump é um objeto.",
+      "tts": "pump"
+    },
+    {
+      "version": 1,
+      "id": "r-71f3037d87224068",
+      "level": "A2",
+      "en": "tire",
+      "pt": "pneu",
+      "definition": "Parte de borracha da roda.",
+      "pronunciation": "táir",
+      "ipa": "/taɪr/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-cf43807f3dcc4e6b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tire"
+      ],
+      "collocation": "flat tire",
+      "usage": "Parte de borracha da roda.",
+      "error": "Tyre é a grafia britânica.",
+      "tts": "tire"
+    },
+    {
+      "version": 1,
+      "id": "r-94fc7bb4a5904394",
+      "level": "A2",
+      "en": "helmet",
+      "pt": "capacete",
+      "definition": "Proteção usada na cabeça.",
+      "pronunciation": "rél-mat",
+      "ipa": "/ˈhelmət/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-02771092eb354c30",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "helmet"
+      ],
+      "collocation": "bike helmet",
+      "usage": "Proteção usada na cabeça.",
+      "error": "Use wear para estar de capacete.",
+      "tts": "helmet"
+    },
+    {
+      "version": 1,
+      "id": "r-7c163821139b44ee",
+      "level": "A2",
+      "en": "slip",
+      "pt": "escorregar",
+      "definition": "Perder o equilíbrio em superfície lisa.",
+      "pronunciation": "slíp",
+      "ipa": "/slɪp/",
+      "pos": "verbo",
+      "category": "Will versus Going To",
+      "example": "r-a8ddab30e80c41ef",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slip"
+      ],
+      "collocation": "slip on ice",
+      "usage": "Perder o equilíbrio em superfície lisa.",
+      "error": "Não confunda com sleep, dormir.",
+      "tts": "slip"
+    },
+    {
+      "version": 1,
+      "id": "r-82340090ba844d37",
+      "level": "A2",
+      "en": "slope",
+      "pt": "ladeira",
+      "definition": "Trecho inclinado do caminho.",
+      "pronunciation": "slôup",
+      "ipa": "/sloʊp/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-1d998c4c8d244f0d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slope"
+      ],
+      "collocation": "steep slope",
+      "usage": "Trecho inclinado do caminho.",
+      "error": "Não significa necessariamente subida.",
+      "tts": "slope"
+    },
+    {
+      "version": 1,
+      "id": "r-c1ffd7b0cb674125",
+      "level": "A2",
+      "en": "shortcut",
+      "pt": "atalho",
+      "definition": "Caminho que reduz a distância.",
+      "pronunciation": "shórt-cat",
+      "ipa": "/ˈʃɔrtkʌt/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-16564be283704d9b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortcut"
+      ],
+      "collocation": "take a shortcut",
+      "usage": "Caminho que reduz a distância.",
+      "error": "Use take em vez de do.",
+      "tts": "shortcut"
+    },
+    {
+      "version": 1,
+      "id": "r-76daac430343402b",
+      "level": "A2",
+      "en": "cloud",
+      "pt": "nuvem",
+      "definition": "Massa visível de gotículas no céu.",
+      "pronunciation": "cláud",
+      "ipa": "/klaʊd/",
+      "pos": "substantivo",
+      "category": "Will versus Going To",
+      "example": "r-ef11f810a61f4b6d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cloud"
+      ],
+      "collocation": "dark clouds",
+      "usage": "Massa visível de gotículas no céu.",
+      "error": "Cloudy é o adjetivo.",
+      "tts": "cloud"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-402e118698464e28",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-2ea5dbca7a744711",
+      "example": "r-799895b25d8e4494",
+      "front": "route",
+      "back": "trajeto",
+      "category": "Will versus Going To",
+      "why": "Caminho escolhido entre dois lugares."
+    },
+    {
+      "version": 1,
+      "id": "r-01c17db77fd946ed",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-0e7719851aac4f59",
+      "example": "r-ad309959956b4da1",
+      "front": "cycle",
+      "back": "pedalar",
+      "category": "Will versus Going To",
+      "why": "Deslocar-se de bicicleta."
+    },
+    {
+      "version": 1,
+      "id": "r-e75cd47e4e284ae5",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-23abd943f36f46df",
+      "example": "r-c39b06d2e9f94081",
+      "front": "lend",
+      "back": "emprestar",
+      "category": "Will versus Going To",
+      "why": "Dar algo para uso temporário."
+    },
+    {
+      "version": 1,
+      "id": "r-0bb33a9475fd4275",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-ede606df4c1b4699",
+      "example": "r-e70e461b9d844d45",
+      "front": "pump",
+      "back": "bomba de ar",
+      "category": "Will versus Going To",
+      "why": "Aparelho para encher pneus."
+    },
+    {
+      "version": 1,
+      "id": "r-60f1626c9dd74f7f",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-71f3037d87224068",
+      "example": "r-cf43807f3dcc4e6b",
+      "front": "tire",
+      "back": "pneu",
+      "category": "Will versus Going To",
+      "why": "Parte de borracha da roda."
+    },
+    {
+      "version": 1,
+      "id": "r-55b7f014dd2643fb",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-94fc7bb4a5904394",
+      "example": "r-02771092eb354c30",
+      "front": "helmet",
+      "back": "capacete",
+      "category": "Will versus Going To",
+      "why": "Proteção usada na cabeça."
+    },
+    {
+      "version": 1,
+      "id": "r-13e9604350844e96",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-7c163821139b44ee",
+      "example": "r-a8ddab30e80c41ef",
+      "front": "slip",
+      "back": "escorregar",
+      "category": "Will versus Going To",
+      "why": "Perder o equilíbrio em superfície lisa."
+    },
+    {
+      "version": 1,
+      "id": "r-653e90b97c5240cd",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-82340090ba844d37",
+      "example": "r-1d998c4c8d244f0d",
+      "front": "slope",
+      "back": "ladeira",
+      "category": "Will versus Going To",
+      "why": "Trecho inclinado do caminho."
+    },
+    {
+      "version": 1,
+      "id": "r-742e9ae302f54d3e",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-c1ffd7b0cb674125",
+      "example": "r-16564be283704d9b",
+      "front": "shortcut",
+      "back": "atalho",
+      "category": "Will versus Going To",
+      "why": "Caminho que reduz a distância."
+    },
+    {
+      "version": 1,
+      "id": "r-208bb6c9022f41d8",
+      "level": "A2",
+      "lesson": "a2-u03-decisions",
+      "word": "r-76daac430343402b",
+      "example": "r-ef11f810a61f4b6d",
+      "front": "cloud",
+      "back": "nuvem",
+      "category": "Will versus Going To",
+      "why": "Massa visível de gotículas no céu."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d68cf2c635ef4840",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escolha",
+      "prompt": "Você decide ajudar agora. Qual oferta destaca isso?",
+      "difficulty": 1,
+      "options": [
+        "I'll help.",
+        "I helped.",
+        "I'm helping every day."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6eddb42783404641",
+        "value": "I'll help.",
+        "variants": [],
+        "why": "Will destaca a decisão imediata."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "decisions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82a82ab0272c4251",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escolha",
+      "prompt": "Plano já escolhido com going to",
+      "difficulty": 1,
+      "options": [
+        "We going to cycle.",
+        "We're going to cycle.",
+        "We will going to cycle."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fe471d84cead4a71",
+        "value": "We're going to cycle.",
+        "variants": [],
+        "why": "We exige are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "decisions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0959bfb8ed3c46a1",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escolha",
+      "prompt": "Look at the ice! You're going to ___.",
+      "difficulty": 1,
+      "options": [
+        "sleep",
+        "lend",
+        "slip"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ffef187323ee4d41",
+        "value": "slip",
+        "variants": [],
+        "why": "O gelo sugere escorregar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "decisions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c64ed4d592d14f59",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escolha",
+      "prompt": "Qual objeto enche pneus?",
+      "difficulty": 1,
+      "options": [
+        "route",
+        "pump",
+        "helmet"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0d1798b25b5f44cd",
+        "value": "pump",
+        "variants": [],
+        "why": "Pump é bomba de ar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "decisions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d95cd4de94d4718",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escolha",
+      "prompt": "I think the clouds will ___.",
+      "difficulty": 1,
+      "options": [
+        "passes",
+        "passed",
+        "pass"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1eea169aba4c4bab",
+        "value": "pass",
+        "variants": [],
+        "why": "Will exige verbo básico."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "decisions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-af08ec3440154f8f",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Lacuna",
+      "prompt": "I ___ lend you mine. Use will inteiro.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-54c8795a6edc4238",
+        "value": "will",
+        "variants": [],
+        "why": "A oferta surge agora."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "decisions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-343d54d74de0412e",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Lacuna",
+      "prompt": "We ___ going to cycle. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-775118a5bae1407f",
+        "value": "are",
+        "variants": [],
+        "why": "We combina com are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "decisions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ca751155e034115",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Lacuna",
+      "prompt": "Look! It's going ___ rain.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-21d7927e64494b2c",
+        "value": "to",
+        "variants": [],
+        "why": "Going to antecede rain."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "decisions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d19728982f34aa8",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Lacuna",
+      "prompt": "She'll ___ a shortcut. Use take.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f64f52314d7743b7",
+        "value": "take",
+        "variants": [],
+        "why": "A expressão é take a shortcut."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "decisions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-66f7dcb1b19a422c",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escrita",
+      "prompt": "Contraia I will get the pump.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e5092393ce044c7f",
+        "value": "I'll get the pump.",
+        "variants": [],
+        "why": "I'll reúne sujeito e auxiliar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "decisions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-39a465326d8b4e45",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escrita",
+      "prompt": "Reescreva We will cycle com going to sem contrair.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-003f10f29a1f4a15",
+        "value": "We are going to cycle.",
+        "variants": [],
+        "why": "Use are com we."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "decisions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ad375af4248f4595",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Escrita",
+      "prompt": "Corrija He will wears a helmet.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bf37ab6f45834499",
+        "value": "He will wear a helmet.",
+        "variants": [],
+        "why": "Retire o s de wears."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "decisions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18ef1a1814c04b73",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Tradução",
+      "prompt": "Vou emprestar minha bicicleta a você. Use will e lend.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e33d3c57d10b4dfb",
+        "value": "I'll lend you my bike.",
+        "variants": [
+          "I will lend you my bike.",
+          "I'll lend you my bicycle.",
+          "I will lend you my bicycle."
+        ],
+        "why": "Coloque o destinatário após lend."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "decisions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ec54ed5064d84a61",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Tradução",
+      "prompt": "Traduza We're going to take a shortcut.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4c869eb432694225",
+        "value": "Vamos pegar um atalho.",
+        "variants": [
+          "Nós vamos pegar um atalho."
+        ],
+        "why": "O plano envolve um caminho menor."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "decisions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3eb2524102b64c5c",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-decisions",
+      "kind": "Tradução",
+      "prompt": "Acho que vai chover. Use will.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68539809225d406a",
+        "value": "I think it'll rain.",
+        "variants": [
+          "I think it will rain."
+        ],
+        "why": "I think apresenta a opinião."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "decisions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5a628bc080464e96",
+    "en": "We planned this yesterday. We're going to cycle to the lake. You need a helmet? I'll bring an extra one.",
+    "pt": "Planejamos isso ontem. Vamos pedalar até o lago. Você precisa de capacete? Vou trazer um extra."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d8d5558a754144b1",
+    "level": "A2",
+    "title": "Na trilha",
+    "en": "Kim chose a route last night. She's going to ride along the river. At the gate, Joe notices a flat tire and says he'll fix it for her.",
+    "pt": "Kim escolheu um trajeto ontem à noite. Vai pedalar ao longo do rio. No portão, Joe percebe um pneu furado e diz que vai consertá-lo para ela.",
+    "question": "Quem oferece ajuda no portão?",
+    "answer": {
+      "version": 1,
+      "id": "r-d12d3a52adff44b8",
+      "value": "Joe",
+      "variants": [],
+      "why": "Joe reage ao problema na hora."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Joe reage ao problema na hora.",
+    "minutes": 1,
+    "vocabulary": [
+      "route",
+      "cycle",
+      "lend",
+      "pump",
+      "tire",
+      "helmet",
+      "slip",
+      "slope",
+      "shortcut",
+      "cloud"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-dc14b81bcd99454b",
+    "level": "A2",
+    "en": "We're going to leave at seven. Oh, your bag is heavy! I'll carry it.",
+    "pt": "Vamos sair às sete. Nossa, sua bolsa está pesada! Vou carregá-la.",
+    "question": "A que horas planejam sair?",
+    "answer": {
+      "version": 1,
+      "id": "r-38a733e790c84049",
+      "value": "às sete",
+      "variants": [
+        "sete",
+        "7"
+      ],
+      "why": "At seven informa a hora planejada."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8c1bb00325f64197",
+    "level": "A2",
+    "prompt": "Conte seu plano de pedalar e ofereça um capacete.",
+    "en": "I'm going to cycle. I'll lend you a helmet.",
+    "pt": "Vou pedalar. Vou te emprestar um capacete.",
+    "criteria": [
+      "Diferencie plano e oferta",
+      "Pronuncie lend"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "route",
+      "cycle",
+      "lend",
+      "pump",
+      "tire",
+      "helmet",
+      "slip",
+      "slope",
+      "shortcut",
+      "cloud"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-80c32e80d4b74aa5",
+    "level": "A2",
+    "context": "Antes do passeio",
+    "objective": "Distinguir intenções de ofertas;Justificar uma previsão",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-62ecfee0bc044456",
+        "en": "We're going to visit the lake.",
+        "pt": "Vamos visitar o lago.",
+        "speaker": "A",
+        "next": [
+          "r-f667792489d74707"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f667792489d74707",
+        "en": "My tire is flat.",
+        "pt": "Meu pneu está murcho.",
+        "speaker": "B",
+        "next": [
+          "r-26280ba78c244060"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-26280ba78c244060",
+        "en": "I'll get the pump.",
+        "pt": "Vou pegar a bomba.",
+        "speaker": "A",
+        "next": [
+          "r-affb76694c3346e7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-affb76694c3346e7",
+        "en": "Thanks! I'll hold the bike.",
+        "pt": "Obrigado! Vou segurar a bicicleta.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u03-decisions-exam",
+    "level": "A2",
+    "target": "a2-u03-decisions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-8c1e20d57ec44182",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Corrija I'll to help.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3539f20f23684729",
+          "value": "I'll help.",
+          "variants": [],
+          "why": "Retire to após will."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-da8164a6280245f5",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra inglesa significa atalho?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5ebaaf8e3a9e43cb",
+          "value": "shortcut",
+          "variants": [],
+          "why": "Shortcut reduz o percurso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1583406a9f4f406e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leia Look at the clouds! It's going to rain. Qual é o indício?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c4b666a33d364b6b",
+          "value": "as nuvens",
+          "variants": [
+            "nuvens"
+          ],
+          "why": "Clouds sustenta a previsão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-98859147cca74d71",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva uma oferta de levar água usando will.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-18a972c345ae442a",
+          "value": "I'll bring water.",
+          "variants": [],
+          "why": "A oferta pode surgir na conversa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c927abc0087d41be",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza I'll get my helmet.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2ceb0011df724ec0",
+          "value": "Vou pegar meu capacete.",
+          "variants": [
+            "Eu vou pegar meu capacete."
+          ],
+          "why": "Get indica buscar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3630d4541bfe4b0b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual destino foi planejado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9a452af244dd40ea",
+          "value": "o parque",
+          "variants": [
+            "parque"
+          ],
+          "why": "Park aparece no plano anterior."
+        },
+        "source": "We're going to ride to the park. I'll bring snacks for everyone."
+      },
+      {
+        "version": 1,
+        "id": "r-6c9607328a1b42a7",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Preveja chuva indicando nuvens escuras.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-49db35591dce4123",
+          "value": "Look at those dark clouds! It's going to rain.",
+          "variants": [],
+          "why": "Mostre o indício antes da previsão."
+        }
+      }
+    ]
+  }
+}

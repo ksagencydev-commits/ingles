@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u03-agenda",
+  "level": "A2",
+  "unit": "a2-u03",
+  "title": "Present Continuous para planos futuros",
+  "pt": "Compromissos marcados",
+  "objectives": [
+    "Descrever a agenda",
+    "Confirmar horários"
+  ],
+  "requires": [
+    "a2-u03-decisions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7b9aab679d0342d5",
+      "title": "Para que serve",
+      "body": "Ao consultar a agenda, você vê uma consulta marcada para sexta. Em inglês pode dizer I'm seeing the dentist on Friday. Embora a estrutura seja a mesma usada para ações em andamento, a data futura mostra que você fala de um compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-4bc2a902704e47a0",
+      "title": "Como usar",
+      "body": "Combine am, is ou are com o verbo terminado em ing. Inclua informações como at six para a hora ou on Tuesday para o dia. Para confirmar o combinado, pergunte Are we meeting at six? A resposta curta pode ser Yes, we are."
+    },
+    {
+      "version": 1,
+      "id": "r-a5856836f77248fb",
+      "title": "Compare e pratique",
+      "body": "Compare I'm working now com I'm working tomorrow. Now aponta para este momento e tomorrow para um turno já combinado. I'm going to see a dentist pode destacar a intenção, enquanto I'm seeing my dentist at ten destaca o horário marcado. Diga dois compromissos da próxima semana."
+    }
+  ],
+  "table": [
+    [
+      "I'm leaving tonight.",
+      "Parto hoje à noite."
+    ],
+    [
+      "We're meeting at six.",
+      "Vamos nos encontrar às seis."
+    ],
+    [
+      "Is he coming tomorrow?",
+      "Ele vem amanhã?"
+    ]
+  ],
+  "summary": "Um horário futuro permite usar be + verbo com ing para um compromisso marcado.",
+  "mistakes": [
+    "Não omita are em We are meeting.",
+    "Evite on tomorrow. Use tomorrow sozinho."
+  ],
+  "expressions": [
+    "See you then!",
+    "Are we still meeting?"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4eb70aac4cb54831",
+      "en": "I'm keeping my appointment tomorrow.",
+      "pt": "Vou manter minha consulta de amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-d75ac9f76b104279",
+      "en": "I'm seeing the dentist on Friday.",
+      "pt": "Vou ao dentista na sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-04188e00576e4461",
+      "en": "We're rescheduling the meeting tomorrow.",
+      "pt": "Amanhã vamos remarcar a reunião."
+    },
+    {
+      "version": 1,
+      "id": "r-f5a4fcfad41f449a",
+      "en": "I'm working the night shift tonight.",
+      "pt": "Vou trabalhar no turno da noite hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-d6f053d9bb0b4171",
+      "en": "She's meeting a colleague at noon.",
+      "pt": "Ela vai encontrar um colega ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-b7c6277e08a94704",
+      "en": "We're leaving at noon.",
+      "pt": "Vamos sair ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-fb1b73ec26b3416d",
+      "en": "Dad is picking me up at five.",
+      "pt": "Papai vai me buscar às cinco."
+    },
+    {
+      "version": 1,
+      "id": "r-4fe2e2f20e304d96",
+      "en": "I'm dropping her off at school tomorrow.",
+      "pt": "Vou deixá-la na escola amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-b13446ee5133446d",
+      "en": "They're having a rehearsal tonight.",
+      "pt": "Eles vão ter um ensaio hoje à noite."
+    },
+    {
+      "version": 1,
+      "id": "r-374a5414b96847e3",
+      "en": "We're visiting the venue next week.",
+      "pt": "Vamos visitar o local do evento na próxima semana."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-1a8fbd4104e04cff",
+      "level": "A2",
+      "en": "appointment",
+      "pt": "consulta marcada",
+      "definition": "Horário reservado com um profissional.",
+      "pronunciation": "a-póint-mant",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-4eb70aac4cb54831",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "appointment"
+      ],
+      "collocation": "dental appointment",
+      "usage": "Horário reservado com um profissional.",
+      "error": "Não use date para uma consulta médica.",
+      "tts": "appointment"
+    },
+    {
+      "version": 1,
+      "id": "r-24c2ae6844514a67",
+      "level": "A2",
+      "en": "dentist",
+      "pt": "dentista",
+      "definition": "Profissional que cuida dos dentes.",
+      "pronunciation": "dén-tist",
+      "ipa": "/ˈdentɪst/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-d75ac9f76b104279",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dentist"
+      ],
+      "collocation": "see a dentist",
+      "usage": "Profissional que cuida dos dentes.",
+      "error": "Use the para um profissional conhecido.",
+      "tts": "dentist"
+    },
+    {
+      "version": 1,
+      "id": "r-1b983ee017544fa0",
+      "level": "A2",
+      "en": "reschedule",
+      "pt": "remarcar",
+      "definition": "Trocar o horário de um compromisso.",
+      "pronunciation": "ri-ské-djul",
+      "ipa": "/riːˈskedʒuːl/",
+      "pos": "verbo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-04188e00576e4461",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reschedule"
+      ],
+      "collocation": "reschedule a meeting",
+      "usage": "Trocar o horário de um compromisso.",
+      "error": "Retire o e final antes de ing.",
+      "tts": "reschedule"
+    },
+    {
+      "version": 1,
+      "id": "r-fc9cb5e82b6f409d",
+      "level": "A2",
+      "en": "shift",
+      "pt": "turno",
+      "definition": "Período de trabalho de uma equipe.",
+      "pronunciation": "shíft",
+      "ipa": "/ʃɪft/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-f5a4fcfad41f449a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shift"
+      ],
+      "collocation": "night shift",
+      "usage": "Período de trabalho de uma equipe.",
+      "error": "Não confunda com shirt, camisa.",
+      "tts": "shift"
+    },
+    {
+      "version": 1,
+      "id": "r-436d0b50cb814aeb",
+      "level": "A2",
+      "en": "colleague",
+      "pt": "colega de trabalho",
+      "definition": "Pessoa com quem se trabalha.",
+      "pronunciation": "có-lig",
+      "ipa": "/ˈkɑliːɡ/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-d6f053d9bb0b4171",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "colleague"
+      ],
+      "collocation": "a former colleague",
+      "usage": "Pessoa com quem se trabalha.",
+      "error": "College significa faculdade.",
+      "tts": "colleague"
+    },
+    {
+      "version": 1,
+      "id": "r-72d1de2493644798",
+      "level": "A2",
+      "en": "noon",
+      "pt": "meio-dia",
+      "definition": "Doze horas do dia.",
+      "pronunciation": "nún",
+      "ipa": "/nuːn/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-b7c6277e08a94704",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "noon"
+      ],
+      "collocation": "at noon",
+      "usage": "Doze horas do dia.",
+      "error": "Use at antes de noon.",
+      "tts": "noon"
+    },
+    {
+      "version": 1,
+      "id": "r-8ff93abda95345be",
+      "level": "A2",
+      "en": "pick up",
+      "pt": "buscar",
+      "definition": "Passar para buscar alguém.",
+      "pronunciation": "pík âp",
+      "ipa": "/pɪk ʌp/",
+      "pos": "expressão",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-fb1b73ec26b3416d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pick up"
+      ],
+      "collocation": "pick someone up",
+      "usage": "Passar para buscar alguém.",
+      "error": "Coloque me entre pick e up.",
+      "tts": "pick up"
+    },
+    {
+      "version": 1,
+      "id": "r-2ca3abc350b3468e",
+      "level": "A2",
+      "en": "drop off",
+      "pt": "deixar em um lugar",
+      "definition": "Levar alguém e deixá-lo no destino.",
+      "pronunciation": "dróp óf",
+      "ipa": "/drɑp ɔf/",
+      "pos": "expressão",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-4fe2e2f20e304d96",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "drop off"
+      ],
+      "collocation": "drop someone off",
+      "usage": "Levar alguém e deixá-lo no destino.",
+      "error": "Duplique o p em dropping.",
+      "tts": "drop off"
+    },
+    {
+      "version": 1,
+      "id": "r-1d85576c93e544a3",
+      "level": "A2",
+      "en": "rehearsal",
+      "pt": "ensaio",
+      "definition": "Prática antes de uma apresentação.",
+      "pronunciation": "ri-râr-sal",
+      "ipa": "/rɪˈhɝsəl/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-b13446ee5133446d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rehearsal"
+      ],
+      "collocation": "band rehearsal",
+      "usage": "Prática antes de uma apresentação.",
+      "error": "Rehearse é o verbo ensaiar.",
+      "tts": "rehearsal"
+    },
+    {
+      "version": 1,
+      "id": "r-80f788019c544849",
+      "level": "A2",
+      "en": "venue",
+      "pt": "local do evento",
+      "definition": "Espaço onde ocorre um evento.",
+      "pronunciation": "vén-iu",
+      "ipa": "/ˈvenjuː/",
+      "pos": "substantivo",
+      "category": "Present Continuous para planos futuros",
+      "example": "r-374a5414b96847e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "venue"
+      ],
+      "collocation": "concert venue",
+      "usage": "Espaço onde ocorre um evento.",
+      "error": "Não significa avenida.",
+      "tts": "venue"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-8b64af54cf4e434b",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-1a8fbd4104e04cff",
+      "example": "r-4eb70aac4cb54831",
+      "front": "appointment",
+      "back": "consulta marcada",
+      "category": "Present Continuous para planos futuros",
+      "why": "Horário reservado com um profissional."
+    },
+    {
+      "version": 1,
+      "id": "r-5d38613f8fd0418e",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-24c2ae6844514a67",
+      "example": "r-d75ac9f76b104279",
+      "front": "dentist",
+      "back": "dentista",
+      "category": "Present Continuous para planos futuros",
+      "why": "Profissional que cuida dos dentes."
+    },
+    {
+      "version": 1,
+      "id": "r-18886686fcfa4eb5",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-1b983ee017544fa0",
+      "example": "r-04188e00576e4461",
+      "front": "reschedule",
+      "back": "remarcar",
+      "category": "Present Continuous para planos futuros",
+      "why": "Trocar o horário de um compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-b0f15d7f502740e2",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-fc9cb5e82b6f409d",
+      "example": "r-f5a4fcfad41f449a",
+      "front": "shift",
+      "back": "turno",
+      "category": "Present Continuous para planos futuros",
+      "why": "Período de trabalho de uma equipe."
+    },
+    {
+      "version": 1,
+      "id": "r-9117bf60a9ef4ed4",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-436d0b50cb814aeb",
+      "example": "r-d6f053d9bb0b4171",
+      "front": "colleague",
+      "back": "colega de trabalho",
+      "category": "Present Continuous para planos futuros",
+      "why": "Pessoa com quem se trabalha."
+    },
+    {
+      "version": 1,
+      "id": "r-1dc3db23bb774377",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-72d1de2493644798",
+      "example": "r-b7c6277e08a94704",
+      "front": "noon",
+      "back": "meio-dia",
+      "category": "Present Continuous para planos futuros",
+      "why": "Doze horas do dia."
+    },
+    {
+      "version": 1,
+      "id": "r-0f8b4d965bc44e74",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-8ff93abda95345be",
+      "example": "r-fb1b73ec26b3416d",
+      "front": "pick up",
+      "back": "buscar",
+      "category": "Present Continuous para planos futuros",
+      "why": "Passar para buscar alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-af2094b7a8e243c7",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-2ca3abc350b3468e",
+      "example": "r-4fe2e2f20e304d96",
+      "front": "drop off",
+      "back": "deixar em um lugar",
+      "category": "Present Continuous para planos futuros",
+      "why": "Levar alguém e deixá-lo no destino."
+    },
+    {
+      "version": 1,
+      "id": "r-67875b71210a42cd",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-1d85576c93e544a3",
+      "example": "r-b13446ee5133446d",
+      "front": "rehearsal",
+      "back": "ensaio",
+      "category": "Present Continuous para planos futuros",
+      "why": "Prática antes de uma apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-3809e072c6554148",
+      "level": "A2",
+      "lesson": "a2-u03-agenda",
+      "word": "r-80f788019c544849",
+      "example": "r-374a5414b96847e3",
+      "front": "venue",
+      "back": "local do evento",
+      "category": "Present Continuous para planos futuros",
+      "why": "Espaço onde ocorre um evento."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-574fd09671a24ed9",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escolha",
+      "prompt": "We ___ meeting at noon.",
+      "difficulty": 1,
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-416f6a4b368e40a7",
+        "value": "are",
+        "variants": [],
+        "why": "We pede are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agenda",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1804687cb0164842",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escolha",
+      "prompt": "Qual frase aponta para o futuro?",
+      "difficulty": 1,
+      "options": [
+        "I'm leaving now.",
+        "I'm leaving tomorrow.",
+        "I left yesterday."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e87f8477346e41f0",
+        "value": "I'm leaving tomorrow.",
+        "variants": [],
+        "why": "Tomorrow marca o dia seguinte."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agenda",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5284405e20a944c4",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escolha",
+      "prompt": "___ Friday",
+      "difficulty": 1,
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7728605372504422",
+        "value": "on",
+        "variants": [],
+        "why": "Use on com dias da semana."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agenda",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fb0b8df6f4f4549",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escolha",
+      "prompt": "Como dizer que alguém vai me buscar?",
+      "difficulty": 1,
+      "options": [
+        "She's picking up me.",
+        "She's picking me up.",
+        "She's pick me up."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4450a1edac0145b2",
+        "value": "She's picking me up.",
+        "variants": [],
+        "why": "Me entra entre as partes."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agenda",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f59d810117a3496e",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escolha",
+      "prompt": "Qual palavra significa ensaio musical?",
+      "difficulty": 1,
+      "options": [
+        "rehearsal",
+        "venue",
+        "shift"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-73a546057645475f",
+        "value": "rehearsal",
+        "variants": [],
+        "why": "A prática antecede o show."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agenda",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb099b4522334014",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Lacuna",
+      "prompt": "I ___ seeing Jo tomorrow. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57107dc000b0453c",
+        "value": "am",
+        "variants": [],
+        "why": "Use am com I."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agenda",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95aa2f3b1de74df7",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Lacuna",
+      "prompt": "We're ___ at six. Use meet com ing.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bff476d463164f4e",
+        "value": "meeting",
+        "variants": [],
+        "why": "Acrescente ing à base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agenda",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e32108bfe2704325",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Lacuna",
+      "prompt": "She's leaving ___ noon. Use a preposição de hora.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7f94ce4543f3410c",
+        "value": "at",
+        "variants": [],
+        "why": "Noon é horário específico."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agenda",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbc3d573c05a4bc6",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Lacuna",
+      "prompt": "___ he working tonight? Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-72c3dbc7625248ec",
+        "value": "Is",
+        "variants": [],
+        "why": "Inverta is e he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agenda",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-137841a058c84e2d",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escrita",
+      "prompt": "Transforme em pergunta We are leaving tonight.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-948f8179d2174c43",
+        "value": "Are we leaving tonight?",
+        "variants": [],
+        "why": "Are antecede o sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agenda",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3819723c12194f2a",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escrita",
+      "prompt": "Contraia She is meeting Tom.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0fe53eba192440f6",
+        "value": "She's meeting Tom.",
+        "variants": [],
+        "why": "Una she e is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agenda",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f9c3716133a492b",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Escrita",
+      "prompt": "Corrija I'm working on tomorrow.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47f8d0b50c154f1e",
+        "value": "I'm working tomorrow.",
+        "variants": [],
+        "why": "Tomorrow dispensa preposição."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agenda",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f1bff39982be49ef",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Tradução",
+      "prompt": "Vou sair ao meio-dia. Use leaving.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-21064e0ec5da4c6f",
+        "value": "I'm leaving at noon.",
+        "variants": [
+          "I am leaving at noon."
+        ],
+        "why": "Noon pede at."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agenda",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-070d538371f0498c",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Tradução",
+      "prompt": "Traduza Are you working tonight?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-839f2fd040ff4dd1",
+        "value": "Você vai trabalhar hoje à noite?",
+        "variants": [
+          "Você trabalha hoje à noite?"
+        ],
+        "why": "Tonight situa o turno."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agenda",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b69bbf352e5a4ac8",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-agenda",
+      "kind": "Tradução",
+      "prompt": "Ela vai me buscar às cinco. Use picking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-61058fdd54ac4a47",
+        "value": "She's picking me up at five.",
+        "variants": [
+          "She is picking me up at five.",
+          "She's picking me up at 5.",
+          "She is picking me up at 5."
+        ],
+        "why": "Use me antes de up."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agenda",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5021c23b65fc4b20",
+    "en": "I'm meeting the band at the venue tomorrow. We're having our last rehearsal before the concert.",
+    "pt": "Vou encontrar a banda no local do evento amanhã. Vamos ter nosso último ensaio antes do show."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b1c62e4287844076",
+    "level": "A2",
+    "title": "Mudança de turno",
+    "en": "Lee usually works on Tuesdays. This week he's working on Wednesday instead. He's seeing the dentist on Tuesday at nine and meeting his sister for lunch.",
+    "pt": "Lee costuma trabalhar às terças. Nesta semana vai trabalhar na quarta em vez disso. Vai ao dentista na terça às nove e vai encontrar a irmã para almoçar.",
+    "question": "Em que dia Lee vai trabalhar nesta semana?",
+    "answer": {
+      "version": 1,
+      "id": "r-d2aebea7e0774d5a",
+      "value": "quarta-feira",
+      "variants": [
+        "quarta",
+        "na quarta-feira"
+      ],
+      "why": "Wednesday substitui a terça habitual."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Wednesday substitui a terça habitual.",
+    "minutes": 1,
+    "vocabulary": [
+      "appointment",
+      "dentist",
+      "reschedule",
+      "shift",
+      "colleague",
+      "noon",
+      "pick up",
+      "drop off",
+      "rehearsal",
+      "venue"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fac7a4731f0a4dcd",
+    "level": "A2",
+    "en": "We're meeting outside the station at four. The train leaves at half past four.",
+    "pt": "Vamos nos encontrar do lado de fora da estação às quatro. O trem sai às quatro e meia.",
+    "question": "A que horas é o encontro?",
+    "answer": {
+      "version": 1,
+      "id": "r-1a792ceeeb224840",
+      "value": "às quatro",
+      "variants": [
+        "quatro",
+        "4"
+      ],
+      "why": "At four indica o encontro antes da partida."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a8e64266fb314fb1",
+    "level": "A2",
+    "prompt": "Combine um encontro e confirme o horário.",
+    "en": "We're meeting on Saturday. Are we meeting at ten?",
+    "pt": "Vamos nos encontrar no sábado. É às dez?",
+    "criteria": [
+      "Indique o dia",
+      "Confirme com are"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "appointment",
+      "dentist",
+      "reschedule",
+      "shift",
+      "colleague",
+      "noon",
+      "pick up",
+      "drop off",
+      "rehearsal",
+      "venue"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-97db6e56fe6f4136",
+    "level": "A2",
+    "context": "Na saída do trabalho",
+    "objective": "Descrever a agenda;Confirmar horários",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-674b3258954d4df7",
+        "en": "Are we still meeting tomorrow?",
+        "pt": "Nosso encontro de amanhã está de pé?",
+        "speaker": "A",
+        "next": [
+          "r-db20142a495d4ea6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-db20142a495d4ea6",
+        "en": "Yes, I'm picking you up at six.",
+        "pt": "Sim, vou te buscar às seis.",
+        "speaker": "B",
+        "next": [
+          "r-12d141bb3f0a4963"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-12d141bb3f0a4963",
+        "en": "At the office?",
+        "pt": "No escritório?",
+        "speaker": "A",
+        "next": [
+          "r-ac75fd97c8ba4e86"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ac75fd97c8ba4e86",
+        "en": "Yes, see you then!",
+        "pt": "Sim, até lá!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u03-agenda-exam",
+    "level": "A2",
+    "target": "a2-u03-agenda",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d75aa052fc784104",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete They are ___ tonight com leave na forma ing.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0c8c08312cea4551",
+          "value": "leaving",
+          "variants": [],
+          "why": "Retire e antes de ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1ce3b748b32b4554",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer turno com s?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5557a036dfcd488d",
+          "value": "shift",
+          "variants": [],
+          "why": "Um período de trabalho."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e2eaadf28778429a",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leia I'm seeing Jo at noon. Qual o horário?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6da6a72a72714590",
+          "value": "meio-dia",
+          "variants": [
+            "ao meio-dia",
+            "12h"
+          ],
+          "why": "Noon corresponde a doze horas do dia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-15018aba1ad54797",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Anote uma consulta marcada usando seeing.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5b6f6427ff5d4861",
+          "value": "I'm seeing my dentist on Monday.",
+          "variants": [],
+          "why": "Indique profissional e dia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c7e77886f24a4afa",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza We're leaving tonight.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-df9155e366b24ff0",
+          "value": "Vamos sair hoje à noite.",
+          "variants": [
+            "Nós vamos sair hoje à noite.",
+            "Vamos partir hoje à noite."
+          ],
+          "why": "Tonight fornece a referência futura."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f893196b7a684130",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem vai buscar a pessoa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9d1c921b42ca40c2",
+          "value": "a mãe",
+          "variants": [
+            "minha mãe",
+            "a mãe dela",
+            "mãe"
+          ],
+          "why": "My mother é o sujeito."
+        },
+        "source": "My mother is picking me up after rehearsal."
+      },
+      {
+        "version": 1,
+        "id": "r-d79ebc0f23fd4120",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se um amigo vai trabalhar amanhã.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fd1d297d3e6d4227",
+          "value": "Are you working tomorrow?",
+          "variants": [],
+          "why": "Use are e working com tomorrow."
+        }
+      }
+    ]
+  }
+}

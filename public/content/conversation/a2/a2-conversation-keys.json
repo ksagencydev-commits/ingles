@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-keys",
+  "title": "Chaves esquecidas",
+  "level": "A2",
+  "context": "Uma amiga encontrou suas chaves depois do jantar.",
+  "objective": "Combine como recuperar as chaves.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-keys-start",
+      "speaker": "Sara",
+      "en": "You left your keys on my kitchen table.",
+      "pt": "Você deixou suas chaves na minha mesa da cozinha.",
+      "next": [
+        "a2-conversation-keys-a",
+        "a2-conversation-keys-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-keys-a",
+      "speaker": "Você",
+      "en": "Can I come and pick them up now?",
+      "pt": "Posso ir buscar agora?",
+      "next": [
+        "a2-conversation-keys-aend"
+      ],
+      "why": "Com o pronome them, separe pick e up."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-keys-aend",
+      "speaker": "Sara",
+      "en": "Yes, I'll wait for you downstairs.",
+      "pt": "Sim, vou esperar você lá embaixo.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-keys-b",
+      "speaker": "Você",
+      "en": "Could you bring them to class tomorrow? I have a spare set.",
+      "pt": "Pode levar para a aula amanhã? Tenho um jogo de reserva.",
+      "next": [
+        "a2-conversation-keys-bend"
+      ],
+      "why": "A segunda frase explica por que é possível esperar."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-keys-bend",
+      "speaker": "Sara",
+      "en": "Sure, I'll put them in my school bag now.",
+      "pt": "Claro, vou colocar na mochila agora.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Sara",
+    "Você"
+  ],
+  "vocabulary": [
+    "keys=chaves",
+    "pick up=buscar"
+  ],
+  "expressions": [
+    "Can I come and pick them up now?=Posso ir buscar agora?",
+    "Could you bring them to class tomorrow? I have a spare set.=Pode levar para a aula amanhã? Tenho um jogo de reserva."
+  ]
+}

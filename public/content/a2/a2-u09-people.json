@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "a2-u09-people",
+  "level": "A2",
+  "unit": "a2-u09",
+  "title": "Someone, Anyone e Everyone",
+  "pt": "Na recepção",
+  "objectives": [
+    "Falar de pessoas desconhecidas",
+    "Incluir o grupo"
+  ],
+  "requires": [
+    "a2-u09-self"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-2daedabb934749bd",
+      "title": "Para que serve",
+      "body": "Quando uma pessoa toca a campainha e você não sabe quem é, diga Someone is at the door. Para perguntar se há alguém lá, diga Is anyone there?"
+    },
+    {
+      "version": 1,
+      "id": "r-2375b073d33a4626",
+      "title": "Como usar",
+      "body": "Em negativas use anyone, como em I didn't see anyone. Em afirmações com ideia de escolha livre, anyone significa qualquer pessoa. Anyone can join é um convite aberto."
+    },
+    {
+      "version": 1,
+      "id": "r-92e2298edcd84ae6",
+      "title": "Compare e pratique",
+      "body": "Everyone inclui todas as pessoas, mas pede verbo singular. Diga Everyone has a ticket. Compare com All the guests have tickets. Someone, anyone e everyone também podem aparecer como somebody, anybody e everybody."
+    }
+  ],
+  "table": [
+    [
+      "someone",
+      "alguém"
+    ],
+    [
+      "anyone can",
+      "qualquer pessoa pode"
+    ],
+    [
+      "not anyone",
+      "ninguém"
+    ],
+    [
+      "everyone",
+      "todos"
+    ]
+  ],
+  "summary": "Os três pronomes pedem verbo singular como sujeito.",
+  "mistakes": [
+    "Evite everyone are.",
+    "Não use dupla negação com didn't."
+  ],
+  "expressions": [
+    "someone special",
+    "anyone else",
+    "everyone here"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-59ce23a3ead44935",
+      "en": "Someone called the receptionist.",
+      "pt": "Alguém chamou a recepcionista."
+    },
+    {
+      "version": 1,
+      "id": "r-a712d5e8893f42e6",
+      "en": "Everyone knows the doorman.",
+      "pt": "Todos conhecem o porteiro."
+    },
+    {
+      "version": 1,
+      "id": "r-753573bc7a9a485d",
+      "en": "Everyone was a stranger to me.",
+      "pt": "Todos eram desconhecidos para mim."
+    },
+    {
+      "version": 1,
+      "id": "r-5b3d6ed2c13b4ace",
+      "en": "Is anyone an attendee?",
+      "pt": "Alguém é participante?"
+    },
+    {
+      "version": 1,
+      "id": "r-c5edc1cc1e7f46b6",
+      "en": "Everyone is on the guest list.",
+      "pt": "Todos estão na lista de convidados."
+    },
+    {
+      "version": 1,
+      "id": "r-628d8966979f4485",
+      "en": "Someone left the queue.",
+      "pt": "Alguém saiu da fila."
+    },
+    {
+      "version": 1,
+      "id": "r-ce762492ef5c4223",
+      "en": "Someone rang the doorbell.",
+      "pt": "Alguém tocou a campainha."
+    },
+    {
+      "version": 1,
+      "id": "r-f038060133e647e7",
+      "en": "Everyone must sign in.",
+      "pt": "Todos devem registrar presença."
+    },
+    {
+      "version": 1,
+      "id": "r-db729907eadd4c08",
+      "en": "They didn't admit anyone.",
+      "pt": "Não deixaram ninguém entrar."
+    },
+    {
+      "version": 1,
+      "id": "r-502ecb3af5d547e4",
+      "en": "Is anyone else coming?",
+      "pt": "Mais alguém vem?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-15ab6abd9bd7421e",
+      "level": "A2",
+      "en": "receptionist",
+      "pt": "recepcionista",
+      "definition": "Atende na entrada.",
+      "pronunciation": "ri-sép-cha-nist",
+      "ipa": "/rɪˈsɛpʃənɪst/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-59ce23a3ead44935",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receptionist"
+      ],
+      "collocation": "ask the receptionist",
+      "usage": "Atende na entrada.",
+      "error": "Reception é o local.",
+      "tts": "receptionist"
+    },
+    {
+      "version": 1,
+      "id": "r-f12927f3a6f24fdd",
+      "level": "A2",
+      "en": "doorman",
+      "pt": "porteiro",
+      "definition": "Controla a entrada.",
+      "pronunciation": "dór-man",
+      "ipa": "/ˈdɔrmən/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-a712d5e8893f42e6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "doorman"
+      ],
+      "collocation": "building doorman",
+      "usage": "Controla a entrada.",
+      "error": "Plural doormen.",
+      "tts": "doorman"
+    },
+    {
+      "version": 1,
+      "id": "r-199f4a23c99d4589",
+      "level": "A2",
+      "en": "stranger",
+      "pt": "desconhecido",
+      "definition": "Pessoa sem vínculo prévio.",
+      "pronunciation": "strêin-djer",
+      "ipa": "/ˈstreɪndʒɚ/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-753573bc7a9a485d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stranger"
+      ],
+      "collocation": "a complete stranger",
+      "usage": "Pessoa sem vínculo prévio.",
+      "error": "Não significa estrangeiro.",
+      "tts": "stranger"
+    },
+    {
+      "version": 1,
+      "id": "r-7143aada82c748b8",
+      "level": "A2",
+      "en": "attendee",
+      "pt": "participante",
+      "definition": "Quem comparece ao evento.",
+      "pronunciation": "a-ten-dí",
+      "ipa": "/əˌtɛnˈdi/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-5b3d6ed2c13b4ace",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attendee"
+      ],
+      "collocation": "event attendee",
+      "usage": "Quem comparece ao evento.",
+      "error": "Destaque a última sílaba.",
+      "tts": "attendee"
+    },
+    {
+      "version": 1,
+      "id": "r-b143e4d964694db1",
+      "level": "A2",
+      "en": "guest list",
+      "pt": "lista de convidados",
+      "definition": "Registro de convidados.",
+      "pronunciation": "guést list",
+      "ipa": "/ɡɛst lɪst/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-c5edc1cc1e7f46b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guest list"
+      ],
+      "collocation": "on the guest list",
+      "usage": "Registro de convidados.",
+      "error": "Use on com list.",
+      "tts": "guest list"
+    },
+    {
+      "version": 1,
+      "id": "r-50ce73fc8d294e81",
+      "level": "A2",
+      "en": "queue",
+      "pt": "fila",
+      "definition": "Pessoas aguardando em ordem.",
+      "pronunciation": "kiú",
+      "ipa": "/kju/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-628d8966979f4485",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "queue"
+      ],
+      "collocation": "join the queue",
+      "usage": "Pessoas aguardando em ordem.",
+      "error": "Soa como a letra Q.",
+      "tts": "queue"
+    },
+    {
+      "version": 1,
+      "id": "r-06e2223325af489d",
+      "level": "A2",
+      "en": "doorbell",
+      "pt": "campainha",
+      "definition": "Sinal sonoro de entrada.",
+      "pronunciation": "dór-bel",
+      "ipa": "/ˈdɔrbɛl/",
+      "pos": "substantivo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-ce762492ef5c4223",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "doorbell"
+      ],
+      "collocation": "ring the doorbell",
+      "usage": "Sinal sonoro de entrada.",
+      "error": "Use ring para tocar.",
+      "tts": "doorbell"
+    },
+    {
+      "version": 1,
+      "id": "r-a854b4c9a397499a",
+      "level": "A2",
+      "en": "sign in",
+      "pt": "registrar presença",
+      "definition": "Registrar chegada.",
+      "pronunciation": "sáin in",
+      "ipa": "/saɪn ɪn/",
+      "pos": "verbo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-f038060133e647e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sign in"
+      ],
+      "collocation": "sign in here",
+      "usage": "Registrar chegada.",
+      "error": "Não confunda com sign out.",
+      "tts": "sign in"
+    },
+    {
+      "version": 1,
+      "id": "r-8bc9bffc71ac4572",
+      "level": "A2",
+      "en": "admit",
+      "pt": "permitir entrada",
+      "definition": "Deixar entrar.",
+      "pronunciation": "ad-mít",
+      "ipa": "/ədˈmɪt/",
+      "pos": "verbo",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-db729907eadd4c08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "admit"
+      ],
+      "collocation": "admit visitors",
+      "usage": "Deixar entrar.",
+      "error": "No passado dobre t.",
+      "tts": "admit"
+    },
+    {
+      "version": 1,
+      "id": "r-742d3f9ab9f24abd",
+      "level": "A2",
+      "en": "anyone else",
+      "pt": "mais alguém",
+      "definition": "Outra pessoa além das citadas.",
+      "pronunciation": "é-ni-uân éls",
+      "ipa": "/ˈɛniwʌn ɛls/",
+      "pos": "expressão",
+      "category": "Someone, Anyone e Everyone",
+      "example": "r-502ecb3af5d547e4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "anyone else"
+      ],
+      "collocation": "anyone else here",
+      "usage": "Outra pessoa além das citadas.",
+      "error": "Else vem depois.",
+      "tts": "anyone else"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-26f50848007e474c",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-15ab6abd9bd7421e",
+      "example": "r-59ce23a3ead44935",
+      "front": "receptionist",
+      "back": "recepcionista",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Atende na entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-97b9d38f47f0404c",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-f12927f3a6f24fdd",
+      "example": "r-a712d5e8893f42e6",
+      "front": "doorman",
+      "back": "porteiro",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Controla a entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-790e38dbb6a54f23",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-199f4a23c99d4589",
+      "example": "r-753573bc7a9a485d",
+      "front": "stranger",
+      "back": "desconhecido",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Pessoa sem vínculo prévio."
+    },
+    {
+      "version": 1,
+      "id": "r-a81f0e55aa544b60",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-7143aada82c748b8",
+      "example": "r-5b3d6ed2c13b4ace",
+      "front": "attendee",
+      "back": "participante",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Quem comparece ao evento."
+    },
+    {
+      "version": 1,
+      "id": "r-9d1ed37e4119472b",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-b143e4d964694db1",
+      "example": "r-c5edc1cc1e7f46b6",
+      "front": "guest list",
+      "back": "lista de convidados",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Registro de convidados."
+    },
+    {
+      "version": 1,
+      "id": "r-0317aa9a1b824bdc",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-50ce73fc8d294e81",
+      "example": "r-628d8966979f4485",
+      "front": "queue",
+      "back": "fila",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Pessoas aguardando em ordem."
+    },
+    {
+      "version": 1,
+      "id": "r-0d3b5bf347c84b28",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-06e2223325af489d",
+      "example": "r-ce762492ef5c4223",
+      "front": "doorbell",
+      "back": "campainha",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Sinal sonoro de entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-e401d76e2ec64576",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-a854b4c9a397499a",
+      "example": "r-f038060133e647e7",
+      "front": "sign in",
+      "back": "registrar presença",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Registrar chegada."
+    },
+    {
+      "version": 1,
+      "id": "r-2895711544094917",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-8bc9bffc71ac4572",
+      "example": "r-db729907eadd4c08",
+      "front": "admit",
+      "back": "permitir entrada",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Deixar entrar."
+    },
+    {
+      "version": 1,
+      "id": "r-5d374ddbd48e4757",
+      "level": "A2",
+      "lesson": "a2-u09-people",
+      "word": "r-742d3f9ab9f24abd",
+      "example": "r-502ecb3af5d547e4",
+      "front": "anyone else",
+      "back": "mais alguém",
+      "category": "Someone, Anyone e Everyone",
+      "why": "Outra pessoa além das citadas."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-98fe99ede0264124",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escolha",
+      "prompt": "Everyone ___ ready.",
+      "difficulty": 1,
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c533b28e8d5441ac",
+        "value": "is",
+        "variants": [],
+        "why": "Everyone pede singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "people",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-48b600c6b6e4402a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escolha",
+      "prompt": "I didn't meet ___ at the gate.",
+      "difficulty": 1,
+      "options": [
+        "anyone",
+        "no one",
+        "nobody"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-44f6a1e7d8ae4237",
+        "value": "anyone",
+        "variants": [],
+        "why": "Em negativas use anyone."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "people",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e1bb44691afd4c4f",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escolha",
+      "prompt": "Qual indica convite aberto a qualquer pessoa?",
+      "difficulty": 1,
+      "options": [
+        "Anyone can come.",
+        "Everyone came.",
+        "Someone came."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e78425bfc2524b3c",
+        "value": "Anyone can come.",
+        "variants": [],
+        "why": "Anyone indica livre escolha."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "people",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0eedd3b5360c44f9",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escolha",
+      "prompt": "Someone ___ a ticket.",
+      "difficulty": 1,
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-98e6314a6f0640bf",
+        "value": "has",
+        "variants": [],
+        "why": "Someone pede terceira pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "people",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61127e4585f2426c",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escolha",
+      "prompt": "Quem inclui o grupo todo?",
+      "difficulty": 1,
+      "options": [
+        "someone",
+        "anyone",
+        "everyone"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c3c7ef9f8282451a",
+        "value": "everyone",
+        "variants": [],
+        "why": "Inclui cada pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "people",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-457317bbb34941fe",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Lacuna",
+      "prompt": "Is ___ there? Use anyone na pergunta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-555878f1866f4418",
+        "value": "anyone",
+        "variants": [],
+        "why": "Pergunta aberta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "people",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0a2a33ed06804dbe",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Lacuna",
+      "prompt": "Everyone ___ here now. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc937e07e5944dbb",
+        "value": "is",
+        "variants": [],
+        "why": "Everyone é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "people",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-630657112adf4b4a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Lacuna",
+      "prompt": "Someone ___ (need) help. Use presente simples.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bcdd432ac4a14924",
+        "value": "needs",
+        "variants": [],
+        "why": "Acrescente s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "people",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bca0af3a1df84687",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Lacuna",
+      "prompt": "Can anyone ___ (join) us?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eb44422da01542c7",
+        "value": "join",
+        "variants": [],
+        "why": "Após can use forma básica."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "people",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ae04fb6f7074302",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escrita",
+      "prompt": "Corrija Everyone know Ana.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3007a6bf624441bc",
+        "value": "Everyone knows Ana.",
+        "variants": [],
+        "why": "Acrescente s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "people",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e615eed0e3224ccd",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escrita",
+      "prompt": "Ordene — else / coming / anyone / is.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-326e250b8bf04b91",
+        "value": "Is anyone else coming?",
+        "variants": [],
+        "why": "Else segue anyone."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "people",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de157b3c34e64293",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Escrita",
+      "prompt": "Negue I saw someone com didn't e anyone.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4f9a93e6ef94c5f",
+        "value": "I didn't see anyone.",
+        "variants": [],
+        "why": "Did pede see."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "people",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cab59fb889a34b43",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Tradução",
+      "prompt": "Traduza — Someone rang the doorbell.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-123744b1226c4a39",
+        "value": "Alguém tocou a campainha.",
+        "variants": [
+          "Alguém tocou a campainha da porta."
+        ],
+        "why": "Someone não identifica a pessoa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "people",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ef6974e1427342bb",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Tradução",
+      "prompt": "Traduza usando everyone — Todos estão aqui.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d52bcc4b2e74895",
+        "value": "Everyone is here.",
+        "variants": [],
+        "why": "Use is."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "people",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b633738283534b93",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-people",
+      "kind": "Tradução",
+      "prompt": "Traduza — Anyone can help.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2af73dfb2aea490a",
+        "value": "Qualquer pessoa pode ajudar.",
+        "variants": [
+          "Qualquer um pode ajudar."
+        ],
+        "why": "Anyone permite escolha livre."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "people",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1354848790e443c1",
+    "en": "Someone called, but I didn't hear anyone at the door.",
+    "pt": "Alguém ligou, mas não ouvi ninguém na porta."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-da2cf959b1304d8b",
+    "level": "A2",
+    "title": "Open day",
+    "en": "Anyone can visit our club today. Everyone gets a free map. Someone will meet you at the main gate and show you the garden.",
+    "pt": "Qualquer pessoa pode visitar nosso clube hoje. Todos recebem um mapa grátis. Alguém encontrará você no portão principal e mostrará o jardim.",
+    "question": "O que todos recebem?",
+    "answer": {
+      "version": 1,
+      "id": "r-2dcdd1e87bc3401b",
+      "value": "Um mapa.",
+      "variants": [
+        "Mapa.",
+        "Um mapa grátis."
+      ],
+      "why": "Everyone gets a free map indica o presente."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Everyone gets a free map indica o presente.",
+    "minutes": 1,
+    "vocabulary": [
+      "receptionist",
+      "doorman",
+      "stranger",
+      "attendee",
+      "guest list",
+      "queue",
+      "doorbell",
+      "sign in",
+      "admit",
+      "anyone else"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0ad9c85772d34587",
+    "level": "A2",
+    "en": "Someone left a blue coat at reception. Does anyone know the owner?",
+    "pt": "Alguém deixou um casaco azul na recepção. Alguém conhece o dono?",
+    "question": "De que cor é o casaco?",
+    "answer": {
+      "version": 1,
+      "id": "r-9727fc788ba0470f",
+      "value": "Azul.",
+      "variants": [],
+      "why": "Blue descreve coat."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-9bc36c9d9a564e69",
+    "level": "A2",
+    "prompt": "Pergunte se mais alguém precisa de ajuda.",
+    "en": "Does anyone else need help?",
+    "pt": "Mais alguém precisa de ajuda?",
+    "criteria": [
+      "Use does",
+      "Posicione else após anyone"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "receptionist",
+      "doorman",
+      "stranger",
+      "attendee",
+      "guest list",
+      "queue",
+      "doorbell",
+      "sign in",
+      "admit",
+      "anyone else"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-02c4a91e52964cc4",
+    "level": "A2",
+    "context": "Na fila",
+    "objective": "Falar de pessoas desconhecidas;Incluir o grupo",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c440906265ae4ad5",
+        "en": "Is anyone waiting?",
+        "pt": "Alguém está esperando?",
+        "speaker": "A",
+        "next": [
+          "r-3f069feb8b4146a1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3f069feb8b4146a1",
+        "en": "Yes, someone is outside.",
+        "pt": "Sim, há alguém lá fora.",
+        "speaker": "B",
+        "next": [
+          "r-0f0f3e1ef6924000"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0f0f3e1ef6924000",
+        "en": "Can anyone enter?",
+        "pt": "Qualquer pessoa pode entrar?",
+        "speaker": "A",
+        "next": [
+          "r-3db3bc9f2469469c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3db3bc9f2469469c",
+        "en": "Yes, everyone is welcome.",
+        "pt": "Sim, todos são bem-vindos.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u09-people-exam",
+    "level": "A2",
+    "target": "a2-u09-people",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-28930af88f9d4b62",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete Everyone ___ (want) tea no presente simples.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b09e748e4c3c49bb",
+          "value": "wants",
+          "variants": [],
+          "why": "Use s no singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-594c6c0a81a345c8",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra britânica para fila soa como Q?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e850bcb032e74d40",
+          "value": "queue",
+          "variants": [],
+          "why": "As letras finais não geram sílabas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88111615ee4141a1",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Someone left a red bag. Sabemos quem deixou a bolsa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-837ac49455a142fc",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Someone mantém a identidade indefinida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3313ec8faaf848bc",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um convite aberto com anyone.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-cf63c0ee1dde4e92",
+          "value": "Anyone can join us.",
+          "variants": [],
+          "why": "Use anyone para livre escolha."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-863425d6f1214f12",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Is anyone there?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-58ae53a3a21f40b8",
+          "value": "Tem alguém aí?",
+          "variants": [
+            "Há alguém aí?",
+            "Tem alguém lá?"
+          ],
+          "why": "Anyone aparece na pergunta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-844517b7667c4f62",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde todos estão esperando?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b183517e3f6a42ce",
+          "value": "Lá fora.",
+          "variants": [
+            "Fora.",
+            "Do lado de fora."
+          ],
+          "why": "Outside indica exterior."
+        },
+        "source": "Everyone is waiting outside."
+      },
+      {
+        "version": 1,
+        "id": "r-8ceaf1c591464847",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga que alguém quer entrar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-49822305675a4751",
+          "value": "Someone wants to come in.",
+          "variants": [],
+          "why": "Use wants no singular."
+        }
+      }
+    ]
+  }
+}

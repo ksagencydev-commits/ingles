@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-the-missing-stamp",
+  "version": 1,
+  "level": "A2",
+  "name": "The Missing Stamp",
+  "theme": "Viagens",
+  "size": "Curto",
+  "counts": [
+    45,
+    42
+  ],
+  "title": "The Missing Stamp",
+  "genre": "Relato",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 45,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-the-missing-stamp-cc95c527",
+        "version": 1,
+        "en": "I've visited seven countries, but I've never looked closely at the stamps in my passport.",
+        "pt": "Já visitei sete países, mas nunca olhei com atenção os carimbos do meu passaporte.",
+        "alternatives": [
+          "Já visitei sete países, mas nunca olhei com cuidado os carimbos do meu passaporte."
+        ],
+        "english": [
+          "I have visited seven countries, but I've never looked closely at the stamps in my passport."
+        ],
+        "synonyms": [
+          [
+            "stamps",
+            "carimbos"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [
+          "seven"
+        ],
+        "weight": 33,
+        "why": "O tempo verbal liga as viagens à experiência acumulada até agora."
+      },
+      {
+        "id": "a2-text-the-missing-stamp-5d562296",
+        "version": 1,
+        "en": "Yesterday a woman at the airport asked about my trip to Peru.",
+        "pt": "Ontem uma mulher no aeroporto perguntou sobre minha viagem ao Peru.",
+        "alternatives": [
+          "Ontem uma mulher no aeroporto perguntou sobre a minha viagem ao Peru."
+        ],
+        "english": [
+          "Yesterday a woman at the airport asked about my journey to Peru."
+        ],
+        "synonyms": [
+          [
+            "trip",
+            "viagem"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Yesterday situa a pergunta em um dia que já terminou."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-the-missing-stamp-c8514afc",
+        "version": 1,
+        "en": "I couldn't find the stamp. She smiled and opened my passport to the last page. There it was!",
+        "pt": "Não consegui encontrar o carimbo. Ela sorriu e abriu meu passaporte na última página. Lá estava ele!",
+        "alternatives": [
+          "Não consegui achar o carimbo. Ela sorriu e abriu meu passaporte na última página. Lá estava ele!"
+        ],
+        "english": [
+          "I could not find the stamp. She smiled and opened my passport to the last page. There it was!"
+        ],
+        "synonyms": [
+          [
+            "last page",
+            "última página"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 34,
+        "why": "There it was indica a descoberta do que se procurava."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "stamps · carimbos",
+    "trip · viagem",
+    "last page · última página"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-the-missing-stamp-question",
+      "version": 1,
+      "prompt": "Em que página estava o carimbo?",
+      "value": "Na última página.",
+      "variants": [],
+      "why": "A funcionária abre o passaporte no fim."
+    }
+  ]
+}

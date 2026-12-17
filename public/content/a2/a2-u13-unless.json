@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "a2-u13-unless",
+  "level": "A2",
+  "unit": "a2-u13",
+  "title": "Introdução ao Unless",
+  "pt": "Uma feira ao ar livre",
+  "objectives": [
+    "Expressar exceção",
+    "Reformular if not"
+  ],
+  "requires": [
+    "a2-u13-choice"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-5a2ea0afa21d4132",
+      "title": "Para que serve",
+      "body": "A feira está marcada. We'll open unless it rains significa que a equipe vai abrir a feira a menos que chova. Comece identificando o plano principal. Depois procure o que pode impedir esse plano."
+    },
+    {
+      "version": 1,
+      "id": "r-c0eebed45bbd436c",
+      "title": "Como usar",
+      "body": "Compare We'll open if it doesn't rain e We'll open unless it rains. Ao substituir if not por unless, retire a negação da condição. Com it, o verbo volta a receber s. Na parte do plano mantenha will."
+    },
+    {
+      "version": 1,
+      "id": "r-945f55955e5a4ae1",
+      "title": "Compare e pratique",
+      "body": "Em Unless you hurry, you'll miss the bus, a consequência é perder o ônibus caso você não se apresse. Leia a frase como If you don't hurry. Experimente mover unless para o meio sem alterar a ideia."
+    }
+  ],
+  "table": [
+    [
+      "unless it rains",
+      "a menos que chova"
+    ],
+    [
+      "if it doesn't rain",
+      "se não chover"
+    ],
+    [
+      "unless you hurry",
+      "se não se apressar"
+    ]
+  ],
+  "summary": "Unless introduz uma exceção e muitas vezes equivale a if not.",
+  "mistakes": [
+    "Evite repetir not ao trocar if not por unless.",
+    "Use o presente na condição."
+  ],
+  "expressions": [
+    "unless we hurry",
+    "unless it changes",
+    "unless you call"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8e848dd81a68422c",
+      "en": "Unless the stallholder agrees, we'll wait.",
+      "pt": "Se o feirante não concordar, esperaremos."
+    },
+    {
+      "version": 1,
+      "id": "r-5c726e1c42a24899",
+      "en": "Unless it's sunny, we won't open the awning.",
+      "pt": "Se não fizer sol, não abriremos o toldo."
+    },
+    {
+      "version": 1,
+      "id": "r-3706ecb1f7dc426c",
+      "en": "We'll go unless the forecast changes.",
+      "pt": "Iremos a menos que a previsão mude."
+    },
+    {
+      "version": 1,
+      "id": "r-26931f6896cb4dfb",
+      "en": "We'll open unless there's a strong wind.",
+      "pt": "Abriremos a menos que haja vento forte."
+    },
+    {
+      "version": 1,
+      "id": "r-f9029241a04348e2",
+      "en": "Unless we get a permit, we can't sell here.",
+      "pt": "Sem licença, não podemos vender aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-f6915a0901e348c4",
+      "en": "Unless Jo brings a cash box, I'll bring mine.",
+      "pt": "A menos que Jo traga uma caixa de dinheiro, levarei a minha."
+    },
+    {
+      "version": 1,
+      "id": "r-5355b3f39c504152",
+      "en": "I'll ask unless I see a price tag.",
+      "pt": "Vou perguntar se não vir uma etiqueta de preço."
+    },
+    {
+      "version": 1,
+      "id": "r-ec5164c42ea04f41",
+      "en": "We'll stay unless we sell out.",
+      "pt": "Ficaremos a menos que tudo esgote."
+    },
+    {
+      "version": 1,
+      "id": "r-a3012c2fbcda42a0",
+      "en": "Unless the vendor calls, I'll stay home.",
+      "pt": "Se o vendedor não ligar, ficarei em casa."
+    },
+    {
+      "version": 1,
+      "id": "r-5c9d59ef916147c3",
+      "en": "Unless there's a cancelation, we're full.",
+      "pt": "Sem cancelamento, estamos lotados."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5a837dcfb2e54fa3",
+      "level": "A2",
+      "en": "stallholder",
+      "pt": "feirante",
+      "definition": "Responsável por uma barraca.",
+      "pronunciation": "stól-hôul-der",
+      "ipa": "/ˈstɔlhoʊldər/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-8e848dd81a68422c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stallholder"
+      ],
+      "collocation": "market stallholder",
+      "usage": "Responsável por uma barraca.",
+      "error": "Escreva junto.",
+      "tts": "stallholder"
+    },
+    {
+      "version": 1,
+      "id": "r-23d22ea3245249e1",
+      "level": "A2",
+      "en": "awning",
+      "pt": "toldo",
+      "definition": "Cobertura para proteger um espaço.",
+      "pronunciation": "ó-nin",
+      "ipa": "/ˈɔnɪŋ/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-5c726e1c42a24899",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "awning"
+      ],
+      "collocation": "open an awning",
+      "usage": "Cobertura para proteger um espaço.",
+      "error": "Use an.",
+      "tts": "awning"
+    },
+    {
+      "version": 1,
+      "id": "r-d88c6de697ea484a",
+      "level": "A2",
+      "en": "forecast",
+      "pt": "previsão",
+      "definition": "Estimativa do tempo.",
+      "pronunciation": "fór-cést",
+      "ipa": "/ˈfɔrkæst/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-3706ecb1f7dc426c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forecast"
+      ],
+      "collocation": "weather forecast",
+      "usage": "Estimativa do tempo.",
+      "error": "Não significa certeza.",
+      "tts": "forecast"
+    },
+    {
+      "version": 1,
+      "id": "r-4f4fadffa51943ac",
+      "level": "A2",
+      "en": "strong wind",
+      "pt": "vento forte",
+      "definition": "Vento intenso.",
+      "pronunciation": "strón uínd",
+      "ipa": "/strɔŋ wɪnd/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-26931f6896cb4dfb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strong wind"
+      ],
+      "collocation": "a strong wind",
+      "usage": "Vento intenso.",
+      "error": "Wind aqui soa como uínd.",
+      "tts": "strong wind"
+    },
+    {
+      "version": 1,
+      "id": "r-a316e395858f4f0f",
+      "level": "A2",
+      "en": "permit",
+      "pt": "licença",
+      "definition": "Documento de autorização.",
+      "pronunciation": "pâr-mit",
+      "ipa": "/ˈpɜrmɪt/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-f9029241a04348e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "permit"
+      ],
+      "collocation": "get a permit",
+      "usage": "Documento de autorização.",
+      "error": "Como nome destaque per.",
+      "tts": "permit"
+    },
+    {
+      "version": 1,
+      "id": "r-fb03fbcfb20a4b83",
+      "level": "A2",
+      "en": "cash box",
+      "pt": "caixa de dinheiro",
+      "definition": "Recipiente de dinheiro.",
+      "pronunciation": "késh bóks",
+      "ipa": "/kæʃ bɑks/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-f6915a0901e348c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cash box"
+      ],
+      "collocation": "bring a cash box",
+      "usage": "Recipiente de dinheiro.",
+      "error": "Plural boxes.",
+      "tts": "cash box"
+    },
+    {
+      "version": 1,
+      "id": "r-759b3ee21c3c4330",
+      "level": "A2",
+      "en": "price tag",
+      "pt": "etiqueta de preço",
+      "definition": "Mostra o valor de venda.",
+      "pronunciation": "práis tég",
+      "ipa": "/praɪs tæɡ/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-5355b3f39c504152",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "price tag"
+      ],
+      "collocation": "attach a price tag",
+      "usage": "Mostra o valor de venda.",
+      "error": "Price vem antes.",
+      "tts": "price tag"
+    },
+    {
+      "version": 1,
+      "id": "r-dbe668e548df4eb8",
+      "level": "A2",
+      "en": "sell out",
+      "pt": "esgotar",
+      "definition": "Vender todo o estoque.",
+      "pronunciation": "sél áut",
+      "ipa": "/sɛl aʊt/",
+      "pos": "expressão",
+      "category": "Introdução ao Unless",
+      "example": "r-ec5164c42ea04f41",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sell out"
+      ],
+      "collocation": "sell out early",
+      "usage": "Vender todo o estoque.",
+      "error": "Flexione sell.",
+      "tts": "sell out"
+    },
+    {
+      "version": 1,
+      "id": "r-7b693acef37c40cf",
+      "level": "A2",
+      "en": "vendor",
+      "pt": "vendedor",
+      "definition": "Pessoa que comercializa produtos.",
+      "pronunciation": "vén-der",
+      "ipa": "/ˈvɛndər/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-a3012c2fbcda42a0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vendor"
+      ],
+      "collocation": "food vendor",
+      "usage": "Pessoa que comercializa produtos.",
+      "error": "Não confunda com buyer.",
+      "tts": "vendor"
+    },
+    {
+      "version": 1,
+      "id": "r-2707e5cd3c3f4732",
+      "level": "A2",
+      "en": "cancelation",
+      "pt": "cancelamento",
+      "definition": "Desistência de algo marcado.",
+      "pronunciation": "cén-sa-lêi-shan",
+      "ipa": "/ˌkænsəˈleɪʃən/",
+      "pos": "substantivo",
+      "category": "Introdução ao Unless",
+      "example": "r-5c9d59ef916147c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cancelation"
+      ],
+      "collocation": "a late cancelation",
+      "usage": "Desistência de algo marcado.",
+      "error": "Cancellation também é comum.",
+      "tts": "cancelation"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-4245b86207844146",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-5a837dcfb2e54fa3",
+      "example": "r-8e848dd81a68422c",
+      "front": "stallholder",
+      "back": "feirante",
+      "category": "Introdução ao Unless",
+      "why": "Responsável por uma barraca."
+    },
+    {
+      "version": 1,
+      "id": "r-570e512c00d84825",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-23d22ea3245249e1",
+      "example": "r-5c726e1c42a24899",
+      "front": "awning",
+      "back": "toldo",
+      "category": "Introdução ao Unless",
+      "why": "Cobertura para proteger um espaço."
+    },
+    {
+      "version": 1,
+      "id": "r-600aa6f86dfc425e",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-d88c6de697ea484a",
+      "example": "r-3706ecb1f7dc426c",
+      "front": "forecast",
+      "back": "previsão",
+      "category": "Introdução ao Unless",
+      "why": "Estimativa do tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-569db06d3ea54f7f",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-4f4fadffa51943ac",
+      "example": "r-26931f6896cb4dfb",
+      "front": "strong wind",
+      "back": "vento forte",
+      "category": "Introdução ao Unless",
+      "why": "Vento intenso."
+    },
+    {
+      "version": 1,
+      "id": "r-d28abc66d88d4cfd",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-a316e395858f4f0f",
+      "example": "r-f9029241a04348e2",
+      "front": "permit",
+      "back": "licença",
+      "category": "Introdução ao Unless",
+      "why": "Documento de autorização."
+    },
+    {
+      "version": 1,
+      "id": "r-1851871709a34d63",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-fb03fbcfb20a4b83",
+      "example": "r-f6915a0901e348c4",
+      "front": "cash box",
+      "back": "caixa de dinheiro",
+      "category": "Introdução ao Unless",
+      "why": "Recipiente de dinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-19dc69afe4034096",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-759b3ee21c3c4330",
+      "example": "r-5355b3f39c504152",
+      "front": "price tag",
+      "back": "etiqueta de preço",
+      "category": "Introdução ao Unless",
+      "why": "Mostra o valor de venda."
+    },
+    {
+      "version": 1,
+      "id": "r-8622acd1511d4368",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-dbe668e548df4eb8",
+      "example": "r-ec5164c42ea04f41",
+      "front": "sell out",
+      "back": "esgotar",
+      "category": "Introdução ao Unless",
+      "why": "Vender todo o estoque."
+    },
+    {
+      "version": 1,
+      "id": "r-0daa3f6d8685482b",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-7b693acef37c40cf",
+      "example": "r-a3012c2fbcda42a0",
+      "front": "vendor",
+      "back": "vendedor",
+      "category": "Introdução ao Unless",
+      "why": "Pessoa que comercializa produtos."
+    },
+    {
+      "version": 1,
+      "id": "r-ed9241ed6ff14a37",
+      "level": "A2",
+      "lesson": "a2-u13-unless",
+      "word": "r-2707e5cd3c3f4732",
+      "example": "r-5c9d59ef916147c3",
+      "front": "cancelation",
+      "back": "cancelamento",
+      "category": "Introdução ao Unless",
+      "why": "Desistência de algo marcado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-05cb69f253034023",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escolha",
+      "prompt": "We'll go ___ it rains. (a menos que)",
+      "difficulty": 1,
+      "options": [
+        "unless",
+        "because",
+        "when"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-af2f0ee04df840c7",
+        "value": "unless",
+        "variants": [],
+        "why": "Chuva é exceção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "unless",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-583168dfdc3a4906",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escolha",
+      "prompt": "Unless she ___, we'll leave.",
+      "difficulty": 1,
+      "options": [
+        "call",
+        "calls",
+        "will call"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2bb4c77804214b3f",
+        "value": "calls",
+        "variants": [],
+        "why": "Use presente singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "unless",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3390639e63f482a",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escolha",
+      "prompt": "Unless you try equivale a quê?",
+      "difficulty": 1,
+      "options": [
+        "If you try",
+        "If you don't try",
+        "When you try"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-470bad33544e4756",
+        "value": "If you don't try",
+        "variants": [],
+        "why": "Unless inclui a negação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "unless",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c39c37fa8b846d2",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escolha",
+      "prompt": "Qual trecho é a exceção em I'll go unless I'm sick?",
+      "difficulty": 1,
+      "options": [
+        "I'll go",
+        "unless I'm sick",
+        "I'll"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9c573ecf157745ad",
+        "value": "unless I'm sick",
+        "variants": [],
+        "why": "Unless introduz a exceção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "unless",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69c799e71fa241f4",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escolha",
+      "prompt": "Unless we ___, we'll be late.",
+      "difficulty": 1,
+      "options": [
+        "hurry",
+        "hurries",
+        "will hurry"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3b3742ec5fcd4943",
+        "value": "hurry",
+        "variants": [],
+        "why": "We pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "unless",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-71557933fe6c4152",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Lacuna",
+      "prompt": "We'll wait ___ (a menos que) he calls.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-022f621768374a92",
+        "value": "unless",
+        "variants": [],
+        "why": "Introduz exceção."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "unless",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0a046412fa454f9c",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Lacuna",
+      "prompt": "Unless it ___ (rain), we'll open.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d728eafc88e490c",
+        "value": "rains",
+        "variants": [],
+        "why": "It exige s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "unless",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12200942f09a46fb",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Lacuna",
+      "prompt": "Unless they ___ (pay), we won't ship.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ffd65b289ec64395",
+        "value": "pay",
+        "variants": [],
+        "why": "They usa base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "unless",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0508f29df94e43a7",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Lacuna",
+      "prompt": "If you don't call equivale a ___ you call.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-775be22c1a624f84",
+        "value": "unless",
+        "variants": [],
+        "why": "Retire don't."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "unless",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-077bec7afd0d470d",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escrita",
+      "prompt": "Use unless — If you don't hurry, we'll be late.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc22e44d09a74130",
+        "value": "Unless you hurry, we'll be late.",
+        "variants": [],
+        "why": "Remova don't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "unless",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f8ca5291c6e54e3a",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escrita",
+      "prompt": "Use if — Unless he calls, I'll go.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-36f64d56889e4c18",
+        "value": "If he doesn't call, I'll go.",
+        "variants": [],
+        "why": "Doesn't assume a negação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "unless",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e1ae6807b441402a",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Escrita",
+      "prompt": "Comece por We — Unless it rains, we'll play.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cf9240efb20f4b3d",
+        "value": "We'll play unless it rains.",
+        "variants": [
+          "We will play unless it rains."
+        ],
+        "why": "Mova a condição."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "unless",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c41f08074e064e0a",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Tradução",
+      "prompt": "Traduza — I'll stay unless you need me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2033d3a44c94bd6",
+        "value": "Ficarei a menos que você precise de mim.",
+        "variants": [
+          "Vou ficar a menos que você precise de mim."
+        ],
+        "why": "Unless indica exceção."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "unless",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efae5a64f5de457f",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Tradução",
+      "prompt": "Traduza com unless — Iremos a menos que chova.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-097d81783e5d4e4d",
+        "value": "We'll go unless it rains.",
+        "variants": [
+          "We will go unless it rains.",
+          "Unless it rains, we'll go."
+        ],
+        "why": "Use rains."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "unless",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aaa4db44aafc49a2",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-unless",
+      "kind": "Tradução",
+      "prompt": "Traduza — Unless we hurry, we'll lose.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b445c4b0becf442f",
+        "value": "Se não nos apressarmos, perderemos.",
+        "variants": [
+          "Se não nos apressarmos, vamos perder."
+        ],
+        "why": "Unless equivale a se não."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "unless",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-468bcf5ede924175",
+    "en": "The fair will start at nine unless the organizers change the time.",
+    "pt": "A feira começará às nove a menos que os organizadores mudem o horário."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b84cd6fb876d440b",
+    "level": "A2",
+    "title": "Last basket",
+    "en": "Mae will keep the basket for Tom until noon. Unless he comes by then, she'll sell it to another customer.",
+    "pt": "Mae vai guardar a cesta para Tom até o meio-dia. Se ele não vier até lá, ela venderá a outro cliente.",
+    "question": "Até quando a cesta fica reservada?",
+    "answer": {
+      "version": 1,
+      "id": "r-f0cea4cf308340e9",
+      "value": "Até o meio-dia.",
+      "variants": [
+        "Meio-dia.",
+        "Até meio-dia."
+      ],
+      "why": "Until noon fixa o limite."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Until noon fixa o limite.",
+    "minutes": 1,
+    "vocabulary": [
+      "stallholder",
+      "awning",
+      "forecast",
+      "strong wind",
+      "permit",
+      "cash box",
+      "price tag",
+      "sell out",
+      "vendor",
+      "cancelation"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b39cb144e84c4931",
+    "level": "A2",
+    "en": "We'll sell cakes outside unless it rains. Then we'll use the hall.",
+    "pt": "Vamos vender bolos lá fora a menos que chova. Nesse caso, usaremos o salão.",
+    "question": "Onde venderão se chover?",
+    "answer": {
+      "version": 1,
+      "id": "r-d9a116654297476d",
+      "value": "No salão.",
+      "variants": [
+        "Salão."
+      ],
+      "why": "Then retoma a possibilidade de chuva."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7c44206fb951471d",
+    "level": "A2",
+    "prompt": "Diga seu plano e uma exceção.",
+    "en": "I'll walk unless it rains.",
+    "pt": "Vou caminhar a menos que chova.",
+    "criteria": [
+      "Use unless",
+      "Coloque o plano primeiro"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "stallholder",
+      "awning",
+      "forecast",
+      "strong wind",
+      "permit",
+      "cash box",
+      "price tag",
+      "sell out",
+      "vendor",
+      "cancelation"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-a9e3b41f2de645fa",
+    "level": "A2",
+    "context": "Na feira",
+    "objective": "Expressar exceção;Reformular if not",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-14b6ffeebc414d24",
+        "en": "Will you stay all day?",
+        "pt": "Vai ficar o dia todo?",
+        "speaker": "A",
+        "next": [
+          "r-46db420a660b4836"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-46db420a660b4836",
+        "en": "Yes, unless we sell out.",
+        "pt": "Sim, a menos que tudo esgote.",
+        "speaker": "B",
+        "next": [
+          "r-416c45d1045b474e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-416c45d1045b474e",
+        "en": "What are you selling?",
+        "pt": "O que está vendendo?",
+        "speaker": "A",
+        "next": [
+          "r-6315fe95f35f4dd3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6315fe95f35f4dd3",
+        "en": "Fresh bread.",
+        "pt": "Pão fresco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u13-unless-exam",
+    "level": "A2",
+    "target": "a2-u13-unless",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-dcd8bef6e440483a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Unless Tom ___ (help), we'll stop.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-574fc779119c4fe1",
+          "value": "helps",
+          "variants": [],
+          "why": "Tom exige s."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4012749e06e54368",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer previsão do tempo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b1f9f04293764c04",
+          "value": "weather forecast",
+          "variants": [],
+          "why": "Weather especifica o tipo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-da1c79b8017a4724",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We'll close at six unless we sell out. Que horas fecham se sobrar mercadoria?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6c7784d3b7f74ccd",
+          "value": "Às seis.",
+          "variants": [
+            "Seis.",
+            "6"
+          ],
+          "why": "A exceção não ocorreu."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4d7bce93e1684b95",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Use unless para falar da abertura de uma loja.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ecc0d626ef4e4241",
+          "value": "We'll open unless it snows.",
+          "variants": [],
+          "why": "Apresente a exceção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c8451ef83a674855",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Unless you ask, you won't know.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6df886a985604913",
+          "value": "Se não perguntar, não saberá.",
+          "variants": [
+            "Se você não perguntar, não vai saber."
+          ],
+          "why": "A falta da pergunta é a condição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a2ef23c9b7bd4cf5",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual dia está previsto?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c130a824996c4c69",
+          "value": "Domingo.",
+          "variants": [
+            "No domingo."
+          ],
+          "why": "Sunday é domingo."
+        },
+        "source": "We'll meet on Sunday unless plans change."
+      },
+      {
+        "version": 1,
+        "id": "r-211f86184c9946ae",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Reformule If you don't help, I'll stop com unless.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0b32bb9fbaee4cd6",
+          "value": "Unless you help, I'll stop.",
+          "variants": [],
+          "why": "Retire don't."
+        }
+      }
+    ]
+  }
+}

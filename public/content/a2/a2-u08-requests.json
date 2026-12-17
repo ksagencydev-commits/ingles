@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "id": "a2-u08-requests",
+  "level": "A2",
+  "unit": "a2-u08",
+  "title": "Could para pedidos",
+  "pt": "Ajuda na oficina",
+  "objectives": [
+    "Solicitar uma ação",
+    "Responder a pedidos"
+  ],
+  "requires": [
+    "a2-u08-ability"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-490ae1c000dc4ae9",
+      "title": "Para que serve",
+      "body": "No meio de um conserto, você está com as mãos ocupadas. Could you pass me the tape? pede que alguém passe a fita agora. O contexto mostra que a intenção é obter ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-f92469153b63495d",
+      "title": "Como usar",
+      "body": "Comece com Could you e acrescente o verbo na forma básica. Please pode vir antes do verbo ou no final. Could you please hold this? é um pedido gentil. Para indicar o destinatário de pass, diga pass me the tape."
+    },
+    {
+      "version": 1,
+      "id": "r-a6443c928b044445",
+      "title": "Compare e pratique",
+      "body": "Could you help at five? pode pedir ajuda para mais tarde. Could you read at age five? pergunta por uma capacidade antiga. Ao aceitar um pedido, diga Of course. Para recusar, apresente uma razão curta após Sorry."
+    }
+  ],
+  "table": [
+    [
+      "pedido",
+      "Could you help?"
+    ],
+    [
+      "gentileza",
+      "Could you please wait?"
+    ],
+    [
+      "aceite",
+      "Of course."
+    ],
+    [
+      "recusa",
+      "Sorry, I'm busy."
+    ]
+  ],
+  "summary": "Could you seguido de uma ação permite pedir ajuda.",
+  "mistakes": [
+    "Não use to antes da ação.",
+    "Evite juntar could e do como dois auxiliares."
+  ],
+  "expressions": [
+    "for a moment",
+    "of course",
+    "right away"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b8dc908fad38499c",
+      "en": "Could you pass me the tape?",
+      "pt": "Pode me passar a fita?"
+    },
+    {
+      "version": 1,
+      "id": "r-695220e135e34126",
+      "en": "Hold this end, please.",
+      "pt": "Segure esta ponta, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-5752925a51444e5e",
+      "en": "Could you tighten this screw?",
+      "pt": "Pode apertar este parafuso?"
+    },
+    {
+      "version": 1,
+      "id": "r-7b9719344f964123",
+      "en": "Please loosen this knot.",
+      "pt": "Por favor, afrouxe este nó."
+    },
+    {
+      "version": 1,
+      "id": "r-f1a06ea935a843be",
+      "en": "Where are the pliers?",
+      "pt": "Onde está o alicate?"
+    },
+    {
+      "version": 1,
+      "id": "r-7edd5405d2db4ec0",
+      "en": "I need a screwdriver.",
+      "pt": "Preciso de uma chave de fenda."
+    },
+    {
+      "version": 1,
+      "id": "r-6c1838242fc74a8f",
+      "en": "Open the toolbox, please.",
+      "pt": "Abra a caixa de ferramentas, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-744e8f1b30ff4a54",
+      "en": "Use this ruler.",
+      "pt": "Use esta régua."
+    },
+    {
+      "version": 1,
+      "id": "r-198b8f67663e46cd",
+      "en": "Could you measure the width?",
+      "pt": "Pode medir a largura?"
+    },
+    {
+      "version": 1,
+      "id": "r-5d1ae984694b4884",
+      "en": "I'll do it right away.",
+      "pt": "Vou fazer isso imediatamente."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-a0acfd5ea5b54c97",
+      "level": "A2",
+      "en": "pass",
+      "pt": "passar",
+      "definition": "Entregar algo próximo.",
+      "pronunciation": "pés",
+      "ipa": "/pæs/",
+      "pos": "verbo",
+      "category": "Could para pedidos",
+      "example": "r-b8dc908fad38499c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pass"
+      ],
+      "collocation": "pass me the tape",
+      "usage": "Entregar algo próximo.",
+      "error": "Me vem antes do objeto.",
+      "tts": "pass"
+    },
+    {
+      "version": 1,
+      "id": "r-2ca565572ebc4df1",
+      "level": "A2",
+      "en": "hold",
+      "pt": "segurar",
+      "definition": "Manter firme com as mãos.",
+      "pronunciation": "hôuld",
+      "ipa": "/hoʊld/",
+      "pos": "verbo",
+      "category": "Could para pedidos",
+      "example": "r-695220e135e34126",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hold"
+      ],
+      "collocation": "hold the ladder",
+      "usage": "Manter firme com as mãos.",
+      "error": "Use hold após could.",
+      "tts": "hold"
+    },
+    {
+      "version": 1,
+      "id": "r-7590315d612d4e15",
+      "level": "A2",
+      "en": "tighten",
+      "pt": "apertar",
+      "definition": "Fixar mais firmemente.",
+      "pronunciation": "tái-tan",
+      "ipa": "/ˈtaɪtən/",
+      "pos": "verbo",
+      "category": "Could para pedidos",
+      "example": "r-5752925a51444e5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tighten"
+      ],
+      "collocation": "tighten a screw",
+      "usage": "Fixar mais firmemente.",
+      "error": "Gh é mudo.",
+      "tts": "tighten"
+    },
+    {
+      "version": 1,
+      "id": "r-1f552732a74f455b",
+      "level": "A2",
+      "en": "loosen",
+      "pt": "afrouxar",
+      "definition": "Deixar menos apertado.",
+      "pronunciation": "lú-san",
+      "ipa": "/ˈluːsən/",
+      "pos": "verbo",
+      "category": "Could para pedidos",
+      "example": "r-7b9719344f964123",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "loosen"
+      ],
+      "collocation": "loosen a knot",
+      "usage": "Deixar menos apertado.",
+      "error": "Não confunda com lose.",
+      "tts": "loosen"
+    },
+    {
+      "version": 1,
+      "id": "r-a6affc3108e0453b",
+      "level": "A2",
+      "en": "pliers",
+      "pt": "alicate",
+      "definition": "Ferramenta para segurar peças.",
+      "pronunciation": "plái-erz",
+      "ipa": "/ˈplaɪərz/",
+      "pos": "substantivo",
+      "category": "Could para pedidos",
+      "example": "r-f1a06ea935a843be",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pliers"
+      ],
+      "collocation": "a pair of pliers",
+      "usage": "Ferramenta para segurar peças.",
+      "error": "Use forma plural.",
+      "tts": "pliers"
+    },
+    {
+      "version": 1,
+      "id": "r-4fa248e3c1374f31",
+      "level": "A2",
+      "en": "screwdriver",
+      "pt": "chave de fenda",
+      "definition": "Ferramenta para girar parafusos.",
+      "pronunciation": "scrú-drái-ver",
+      "ipa": "/ˈskruːdraɪvər/",
+      "pos": "substantivo",
+      "category": "Could para pedidos",
+      "example": "r-7edd5405d2db4ec0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "screwdriver"
+      ],
+      "collocation": "use a screwdriver",
+      "usage": "Ferramenta para girar parafusos.",
+      "error": "Escreva junto.",
+      "tts": "screwdriver"
+    },
+    {
+      "version": 1,
+      "id": "r-ab5b6443a4604508",
+      "level": "A2",
+      "en": "toolbox",
+      "pt": "caixa de ferramentas",
+      "definition": "Recipiente para ferramentas.",
+      "pronunciation": "túl-bóks",
+      "ipa": "/ˈtuːlbɑks/",
+      "pos": "substantivo",
+      "category": "Could para pedidos",
+      "example": "r-6c1838242fc74a8f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "toolbox"
+      ],
+      "collocation": "open the toolbox",
+      "usage": "Recipiente para ferramentas.",
+      "error": "Tool fica singular no composto.",
+      "tts": "toolbox"
+    },
+    {
+      "version": 1,
+      "id": "r-2b6cd014152a4efe",
+      "level": "A2",
+      "en": "ruler",
+      "pt": "régua",
+      "definition": "Instrumento para medir ou traçar.",
+      "pronunciation": "rú-ler",
+      "ipa": "/ˈruːlər/",
+      "pos": "substantivo",
+      "category": "Could para pedidos",
+      "example": "r-744e8f1b30ff4a54",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ruler"
+      ],
+      "collocation": "plastic ruler",
+      "usage": "Instrumento para medir ou traçar.",
+      "error": "Não confunda com rule.",
+      "tts": "ruler"
+    },
+    {
+      "version": 1,
+      "id": "r-0a2606f8e7734b47",
+      "level": "A2",
+      "en": "measure",
+      "pt": "medir",
+      "definition": "Descobrir uma dimensão.",
+      "pronunciation": "mé-jer",
+      "ipa": "/ˈmɛʒər/",
+      "pos": "verbo",
+      "category": "Could para pedidos",
+      "example": "r-198b8f67663e46cd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "measure"
+      ],
+      "collocation": "measure the width",
+      "usage": "Descobrir uma dimensão.",
+      "error": "O s soa como j português.",
+      "tts": "measure"
+    },
+    {
+      "version": 1,
+      "id": "r-f6d457f542954b19",
+      "level": "A2",
+      "en": "right away",
+      "pt": "imediatamente",
+      "definition": "Sem demora.",
+      "pronunciation": "ráit a-uêi",
+      "ipa": "/raɪt əˈweɪ/",
+      "pos": "expressão",
+      "category": "Could para pedidos",
+      "example": "r-5d1ae984694b4884",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "right away"
+      ],
+      "collocation": "do it right away",
+      "usage": "Sem demora.",
+      "error": "Aqui right não indica direção.",
+      "tts": "right away"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-157191fde8c04f79",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-a0acfd5ea5b54c97",
+      "example": "r-b8dc908fad38499c",
+      "front": "pass",
+      "back": "passar",
+      "category": "Could para pedidos",
+      "why": "Entregar algo próximo."
+    },
+    {
+      "version": 1,
+      "id": "r-4d64455c57df443f",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-2ca565572ebc4df1",
+      "example": "r-695220e135e34126",
+      "front": "hold",
+      "back": "segurar",
+      "category": "Could para pedidos",
+      "why": "Manter firme com as mãos."
+    },
+    {
+      "version": 1,
+      "id": "r-91809df7dec346a2",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-7590315d612d4e15",
+      "example": "r-5752925a51444e5e",
+      "front": "tighten",
+      "back": "apertar",
+      "category": "Could para pedidos",
+      "why": "Fixar mais firmemente."
+    },
+    {
+      "version": 1,
+      "id": "r-544a04caf84b402f",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-1f552732a74f455b",
+      "example": "r-7b9719344f964123",
+      "front": "loosen",
+      "back": "afrouxar",
+      "category": "Could para pedidos",
+      "why": "Deixar menos apertado."
+    },
+    {
+      "version": 1,
+      "id": "r-2039ca1cca4b4e41",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-a6affc3108e0453b",
+      "example": "r-f1a06ea935a843be",
+      "front": "pliers",
+      "back": "alicate",
+      "category": "Could para pedidos",
+      "why": "Ferramenta para segurar peças."
+    },
+    {
+      "version": 1,
+      "id": "r-d42ff5b089384798",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-4fa248e3c1374f31",
+      "example": "r-7edd5405d2db4ec0",
+      "front": "screwdriver",
+      "back": "chave de fenda",
+      "category": "Could para pedidos",
+      "why": "Ferramenta para girar parafusos."
+    },
+    {
+      "version": 1,
+      "id": "r-181cb5de71ca4229",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-ab5b6443a4604508",
+      "example": "r-6c1838242fc74a8f",
+      "front": "toolbox",
+      "back": "caixa de ferramentas",
+      "category": "Could para pedidos",
+      "why": "Recipiente para ferramentas."
+    },
+    {
+      "version": 1,
+      "id": "r-1c32d916bb3b4a7e",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-2b6cd014152a4efe",
+      "example": "r-744e8f1b30ff4a54",
+      "front": "ruler",
+      "back": "régua",
+      "category": "Could para pedidos",
+      "why": "Instrumento para medir ou traçar."
+    },
+    {
+      "version": 1,
+      "id": "r-2304b01c9bba49b9",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-0a2606f8e7734b47",
+      "example": "r-198b8f67663e46cd",
+      "front": "measure",
+      "back": "medir",
+      "category": "Could para pedidos",
+      "why": "Descobrir uma dimensão."
+    },
+    {
+      "version": 1,
+      "id": "r-dc363b5789554da7",
+      "level": "A2",
+      "lesson": "a2-u08-requests",
+      "word": "r-f6d457f542954b19",
+      "example": "r-5d1ae984694b4884",
+      "front": "right away",
+      "back": "imediatamente",
+      "category": "Could para pedidos",
+      "why": "Sem demora."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c066d39393b34681",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escolha",
+      "prompt": "Could you ___ me the ruler?",
+      "difficulty": 1,
+      "options": [
+        "pass",
+        "passed",
+        "to pass"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9a306fee4ec940a9",
+        "value": "pass",
+        "variants": [],
+        "why": "O pedido usa a base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b3a31932f0448af",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escolha",
+      "prompt": "Qual é um pedido de ajuda agora?",
+      "difficulty": 1,
+      "options": [
+        "Could you skate at six?",
+        "Could you hold this, please?",
+        "I could hold it then."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-55799051fa824e07",
+        "value": "Could you hold this, please?",
+        "variants": [],
+        "why": "This identifica o objeto próximo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2573facd35354ddc",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escolha",
+      "prompt": "Escolha um aceite gentil para um pedido.",
+      "difficulty": 1,
+      "options": [
+        "Sorry, I'm busy.",
+        "Maybe tomorrow.",
+        "Of course."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17ff28b192ed452c",
+        "value": "Of course.",
+        "variants": [],
+        "why": "É uma resposta afirmativa natural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a3f1dfa5b83541fd",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escolha",
+      "prompt": "Could you please ___ this screw?",
+      "difficulty": 1,
+      "options": [
+        "tighten",
+        "tighter",
+        "tight"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-40ad92eb418a49cf",
+        "value": "tighten",
+        "variants": [],
+        "why": "Apertar é uma ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1a456b032d5b4775",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escolha",
+      "prompt": "Qual pedido inclui o destinatário antes do objeto?",
+      "difficulty": 1,
+      "options": [
+        "Could you pass the tape to me?",
+        "Could you pass me the tape?",
+        "Could you find the tape?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-01b051e90a21460e",
+        "value": "Could you pass me the tape?",
+        "variants": [],
+        "why": "Me indica quem recebe."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-073e9ccd3953433b",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Lacuna",
+      "prompt": "Could ___ (você) hold the door?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9208200398634be9",
+        "value": "you",
+        "variants": [],
+        "why": "You faz a ação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2396bf1518904edd",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Lacuna",
+      "prompt": "Could you ___ (medir) this board?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d1ad1e22c65a4f0c",
+        "value": "measure",
+        "variants": [],
+        "why": "Measure pede a dimensão."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-53ebcd6ed6b44684",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Lacuna",
+      "prompt": "Please ___ (afrouxar) the knot.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc588dfe5e6a4a9d",
+        "value": "loosen",
+        "variants": [],
+        "why": "Loosen reduz o aperto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-644a22f9d54a4d09",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Lacuna",
+      "prompt": "Could you pass ___ (me, em inglês) the pliers?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e5816e3c8a2a4410",
+        "value": "me",
+        "variants": [],
+        "why": "Me é pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8128acd696a24f56",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escrita",
+      "prompt": "Torne Hold this um pedido com Could you e please no fim.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-05b40441b7314e68",
+        "value": "Could you hold this, please?",
+        "variants": [],
+        "why": "Please fecha o pedido."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b18d892c87a347b6",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escrita",
+      "prompt": "Corrija Could you to help us?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec496866cf784eb6",
+        "value": "Could you help us?",
+        "variants": [],
+        "why": "Retire to após o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-db9ceba59020483b",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Escrita",
+      "prompt": "Ordene — please / the box / could / open / you. Use please antes de open.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5fa3245bf87b4ae0",
+        "value": "Could you please open the box?",
+        "variants": [],
+        "why": "O sujeito segue could."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-21833fdaed734fe1",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you wait a moment?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d1d4484e6d704a30",
+        "value": "Você poderia esperar um momento?",
+        "variants": [
+          "Poderia esperar um momento?",
+          "Pode esperar um momento?"
+        ],
+        "why": "É um pedido presente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "requests",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6ebdaba62aa44d69",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Poderia me passar a régua?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10b8507d93924e5a",
+        "value": "Could you pass me the ruler?",
+        "variants": [
+          "Could you pass the ruler to me?"
+        ],
+        "why": "Pass aceita dois padrões."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "requests",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-462c9cc5448044f8",
+      "level": "A2",
+      "unit": "a2-u08",
+      "lesson": "a2-u08-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza — I'll do it right away.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7cd0101646a24ddd",
+        "value": "Vou fazer isso imediatamente.",
+        "variants": [
+          "Eu farei isso imediatamente.",
+          "Vou fazer isso agora mesmo."
+        ],
+        "why": "Right away evita demora."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "requests",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-00ddeda1f9cb4b0c",
+    "en": "Could you open the toolbox and pass me the screwdriver? My hands are full.",
+    "pt": "Poderia abrir a caixa de ferramentas e me passar a chave de fenda? Estou com as mãos ocupadas."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-9a190cae44b942a1",
+    "level": "A2",
+    "title": "A new shelf",
+    "en": "Nico holds a shelf against the wall. He asks Ana to mark the corners with a pencil. Then they measure the shelf again.",
+    "pt": "Nico segura uma prateleira contra a parede. Ele pede que Ana marque os cantos com um lápis. Depois medem a prateleira de novo.",
+    "question": "Com que objeto Ana deve marcar os cantos?",
+    "answer": {
+      "version": 1,
+      "id": "r-d612419515be495e",
+      "value": "Lápis.",
+      "variants": [
+        "Um lápis.",
+        "Com um lápis."
+      ],
+      "why": "With a pencil indica o instrumento."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "With a pencil indica o instrumento.",
+    "minutes": 1,
+    "vocabulary": [
+      "pass",
+      "hold",
+      "tighten",
+      "loosen",
+      "pliers",
+      "screwdriver",
+      "toolbox",
+      "ruler",
+      "measure",
+      "right away"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-c94856717dfb4fce",
+    "level": "A2",
+    "en": "Could you bring the small toolbox? The big one is too heavy.",
+    "pt": "Pode trazer a caixa de ferramentas pequena? A grande é pesada demais.",
+    "question": "Qual tamanho foi pedido?",
+    "answer": {
+      "version": 1,
+      "id": "r-3729c9fa5003459b",
+      "value": "Pequena.",
+      "variants": [
+        "Pequeno.",
+        "A pequena."
+      ],
+      "why": "Small identifica a caixa."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-0f49cf506c5b470c",
+    "level": "A2",
+    "prompt": "Peça duas ações na oficina.",
+    "en": "Could you open the box and take out the ruler?",
+    "pt": "Pode abrir a caixa e tirar a régua?",
+    "criteria": [
+      "Comece com Could you",
+      "Una os verbos com and"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "pass",
+      "hold",
+      "tighten",
+      "loosen",
+      "pliers",
+      "screwdriver",
+      "toolbox",
+      "ruler",
+      "measure",
+      "right away"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ef4e61d5d4334662",
+    "level": "A2",
+    "context": "Em dupla",
+    "objective": "Solicitar uma ação;Responder a pedidos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ca3f7fa88c5742e4",
+        "en": "Could you hold this end?",
+        "pt": "Pode segurar esta ponta?",
+        "speaker": "A",
+        "next": [
+          "r-adbf4a64760a4b2e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-adbf4a64760a4b2e",
+        "en": "Of course. Like this?",
+        "pt": "Claro. Assim?",
+        "speaker": "B",
+        "next": [
+          "r-4316fa42f3b74dfc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4316fa42f3b74dfc",
+        "en": "A little higher, please.",
+        "pt": "Um pouco mais alto, por favor.",
+        "speaker": "A",
+        "next": [
+          "r-6f26cdfd2ab346ee"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6f26cdfd2ab346ee",
+        "en": "Is this better?",
+        "pt": "Assim está melhor?",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u08-requests-exam",
+    "level": "A2",
+    "target": "a2-u08-requests",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ce8a232ff959448a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Could you ___ (open) the toolbox?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1c6c5258a4784664",
+          "value": "open",
+          "variants": [],
+          "why": "Use o verbo sem to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4c6627edd5d14c3e",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como pedir um alicate usando a pair of? Escreva apenas o grupo nominal.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e36e6614e1124a0b",
+          "value": "a pair of pliers",
+          "variants": [],
+          "why": "Pliers tem forma plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-673eb3036ba54f04",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Could you bring a ruler, not a pencil? O que levar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4b9cde3bb2b41fb",
+          "value": "Régua.",
+          "variants": [
+            "Uma régua."
+          ],
+          "why": "O lápis foi excluído."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c41d96c7fd1346dd",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça que alguém feche a janela com educação.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-544d9aa991384b2f",
+          "value": "Could you close the window, please?",
+          "variants": [],
+          "why": "Inclua could e please."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31178e1a2c1a4baa",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Could you help Leo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0029d2ac6dac42d5",
+          "value": "Você poderia ajudar Leo?",
+          "variants": [
+            "Poderia ajudar o Leo?",
+            "Pode ajudar Leo?"
+          ],
+          "why": "Leo recebe a ajuda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3bf4b53ec7394576",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual ferramenta pediram?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-06ed13ea156d4785",
+          "value": "Chave de fenda.",
+          "variants": [
+            "Uma chave de fenda."
+          ],
+          "why": "Screwdriver identifica a ferramenta."
+        },
+        "source": "Could you find a screwdriver for me?"
+      },
+      {
+        "version": 1,
+        "id": "r-eabebec2418944e0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Recuse um pedido e dê um motivo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-38c48eac811d46e7",
+          "value": "Sorry, I can't. I'm carrying a box.",
+          "variants": [],
+          "why": "Use uma desculpa breve e uma razão."
+        }
+      }
+    ]
+  }
+}

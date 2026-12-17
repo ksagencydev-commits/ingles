@@ -1,0 +1,108 @@
+{
+  "id": "a2-text-no-room-for-a-desk",
+  "version": 1,
+  "level": "A2",
+  "name": "No Room for a Desk",
+  "theme": "Moradia",
+  "size": "Curto",
+  "counts": [
+    45,
+    46
+  ],
+  "title": "No Room for a Desk",
+  "genre": "Pedido de conselho",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 45,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-no-room-for-a-desk-de21776d",
+        "version": 1,
+        "en": "My bedroom isn't big enough for a desk. At the moment I do my homework on the kitchen table.",
+        "pt": "Meu quarto não é grande o suficiente para uma escrivaninha. No momento faço a lição na mesa da cozinha.",
+        "alternatives": [
+          "Meu quarto não é grande o suficiente para uma escrivaninha. Atualmente faço a lição na mesa da cozinha."
+        ],
+        "english": [
+          "My bedroom is not big enough for a desk. At the moment I do my homework on the kitchen table."
+        ],
+        "synonyms": [
+          [
+            "desk",
+            "escrivaninha"
+          ]
+        ],
+        "required": [],
+        "negative": true,
+        "numbers": [],
+        "weight": 33,
+        "why": "Enough vem depois do adjetivo big."
+      },
+      {
+        "id": "a2-text-no-room-for-a-desk-004cb0e7",
+        "version": 1,
+        "en": "I'd like to sell my old armchair and put a small desk by the window.",
+        "pt": "Gostaria de vender minha poltrona velha e colocar uma escrivaninha pequena perto da janela.",
+        "alternatives": [
+          "Gostaria de vender minha poltrona velha e colocar uma escrivaninha pequena junto à janela."
+        ],
+        "english": [
+          "I would like to sell my old armchair and put a small desk by the window."
+        ],
+        "synonyms": [
+          [
+            "armchair",
+            "poltrona"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "By indica proximidade da janela."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-no-room-for-a-desk-1ab3b83a",
+        "version": 1,
+        "en": "Do you think I'll miss having a comfortable place to read?",
+        "pt": "Você acha que vou sentir falta de ter um lugar confortável para ler?",
+        "alternatives": [
+          "Você acha que eu vou sentir falta de ter um lugar confortável para ler?"
+        ],
+        "english": [
+          "Do you think I will miss having a comfortable place to read?"
+        ],
+        "synonyms": [
+          [
+            "miss",
+            "sentir falta"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Após miss, a atividade de que se sente falta aparece com ing."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "desk · escrivaninha",
+    "armchair · poltrona",
+    "miss · sentir falta"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-no-room-for-a-desk-question",
+      "version": 1,
+      "prompt": "Qual móvel a pessoa pensa em vender?",
+      "value": "A poltrona.",
+      "variants": [],
+      "why": "A venda abriria espaço perto da janela."
+    }
+  ]
+}

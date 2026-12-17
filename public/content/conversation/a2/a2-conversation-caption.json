@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-caption",
+  "title": "Legenda automática",
+  "level": "A2",
+  "context": "Uma ferramenta de inteligência artificial escreveu a legenda de uma foto.",
+  "objective": "Aponte um erro ou sugira uma descrição melhor.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-caption-start",
+      "speaker": "Nina",
+      "en": "The caption says there's a boat. Is that right?",
+      "pt": "A legenda diz que tem um barco. Está certo?",
+      "next": [
+        "a2-conversation-caption-a",
+        "a2-conversation-caption-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-caption-a",
+      "speaker": "Você",
+      "en": "No, that's a bench next to the river.",
+      "pt": "Não, aquilo é um banco ao lado do rio.",
+      "next": [
+        "a2-conversation-caption-aend"
+      ],
+      "why": "Next to localiza o objeto em relação ao rio."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-caption-aend",
+      "speaker": "Nina",
+      "en": "You're right. I can see the legs now.",
+      "pt": "Você tem razão. Agora consigo ver os pés do banco.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-caption-b",
+      "speaker": "Você",
+      "en": "There is a boat, but it's under the bridge.",
+      "pt": "Tem um barco, mas ele está embaixo da ponte.",
+      "next": [
+        "a2-conversation-caption-bend"
+      ],
+      "why": "Under acrescenta a posição que faltava na descrição."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-caption-bend",
+      "speaker": "Nina",
+      "en": "Let's add that detail to the caption.",
+      "pt": "Vamos acrescentar esse detalhe à legenda.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Nina",
+    "Você"
+  ],
+  "vocabulary": [
+    "caption=legenda",
+    "bridge=ponte"
+  ],
+  "expressions": [
+    "No, that's a bench next to the river.=Não, aquilo é um banco ao lado do rio.",
+    "There is a boat, but it's under the bridge.=Tem um barco, mas ele está embaixo da ponte."
+  ]
+}

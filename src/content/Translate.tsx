@@ -51,16 +51,13 @@ export default function Translate({
     );
   const units = text.paragraphs.flat();
   const key = (k: string) => "translate:" + dir + ":" + k;
-  const score = units.reduce(
-    (n, u) =>
-      n +
-      ((dir ? [u.en, ...u.english] : [u.pt, ...u.alternatives]).some(
-        (v) => norm(v) === norm(s[key(u.id)] || ""),
-      )
-        ? u.weight
-        : 0),
-    0,
-  );
+  const matches = units.map((u) => {
+    const answer = norm(s[key(u.id)] || "");
+    return (dir ? [u.en, ...u.english] : [u.pt, ...u.alternatives]).some(
+      (v) => norm(v) === answer,
+    );
+  });
+  const score = units.reduce((n, u, i) => n + (matches[i] ? u.weight : 0), 0);
   return (
     <>
       <h1>{text.title}</h1>
@@ -72,7 +69,7 @@ export default function Translate({
         O percentual soma o peso dos trechos que coincidem com uma versão
         cadastrada. Outras traduções podem ser válidas.
       </p>
-      {units.map((u) => (
+      {units.map((u, i) => (
         <section key={u.id} className="study">
           <label>
             {dir ? u.pt : u.en}
@@ -84,6 +81,16 @@ export default function Translate({
               }}
             />
           </label>
+          {checked && (
+            <p>
+              <strong>
+                Trecho {i + 1} · {u.weight}%
+              </strong>{" "}
+              {matches[i]
+                ? "Coincide com uma versão cadastrada."
+                : "Compare com as traduções abaixo. Sua versão também pode ser válida."}
+            </p>
+          )}
           <details>
             <summary>Revelar tradução</summary>
             <b>{dir ? u.en : u.pt}</b>

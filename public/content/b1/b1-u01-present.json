@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u01-present",
+  "level": "B1",
+  "unit": "b1-u01",
+  "title": "Simple Present avançado",
+  "pt": "Por dentro de uma redação",
+  "objectives": [
+    "Descrever processos regulares",
+    "Distinguir perguntas sobre sujeito e objeto"
+  ],
+  "requires": [
+    "a2-u15-final"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-cc35e1e570eb48f3",
+      "title": "Para que serve",
+      "body": "Em uma redação, a editora explica The desk receives tips and checks each source. A sequência de verbos descreve o funcionamento da equipe, inclusive quando a redação está fechada. Ambos recebem s porque o núcleo desk está no singular."
+    },
+    {
+      "version": 1,
+      "id": "r-cb215c3c7d744bfc",
+      "title": "Como usar",
+      "body": "Observe o núcleo em The editor of these pages checks dates. Pages está perto de checks, mas quem confere é editor. Na negativa, does assume a marca de pessoa em The editor doesn't check prices. A base check fica sem s."
+    },
+    {
+      "version": 1,
+      "id": "r-19b29b2e820f4d08",
+      "title": "Compare e pratique",
+      "body": "Compare Who checks the facts? com Who does Mia call? Na primeira, a resposta substitui who como sujeito. Na segunda, Mia é sujeito e a resposta completa call. Monte perguntas para descobrir quem revisa uma matéria e quem o repórter entrevista."
+    }
+  ],
+  "table": [
+    [
+      "The desk checks.",
+      "A redação verifica."
+    ],
+    [
+      "Who checks?",
+      "Quem verifica?"
+    ],
+    [
+      "Who does Liz call?",
+      "Para quem Liz liga?"
+    ]
+  ],
+  "summary": "Encontre o sujeito antes de escolher a forma verbal.",
+  "mistakes": [
+    "Evite does she checks.",
+    "Não deixe o plural vizinho determinar a concordância."
+  ],
+  "expressions": [
+    "every issue",
+    "as a rule",
+    "before publication"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c1b45e160a4045f7",
+      "en": "Our newsroom covers local events.",
+      "pt": "Nossa redação cobre eventos locais."
+    },
+    {
+      "version": 1,
+      "id": "r-a2cac1b9378d44f9",
+      "en": "Who receives anonymous tips?",
+      "pt": "Quem recebe pistas anônimas?"
+    },
+    {
+      "version": 1,
+      "id": "r-891fc40ad9644b11",
+      "en": "The reporter protects her sources.",
+      "pt": "A repórter protege suas fontes."
+    },
+    {
+      "version": 1,
+      "id": "r-8727c1321a594e69",
+      "en": "Leo fact-checks each article.",
+      "pt": "Leo checa os fatos de cada matéria."
+    },
+    {
+      "version": 1,
+      "id": "r-78991417743043f6",
+      "en": "Who writes the headlines?",
+      "pt": "Quem escreve as manchetes?"
+    },
+    {
+      "version": 1,
+      "id": "r-000443f03f8e4ccb",
+      "en": "We proofread every draft.",
+      "pt": "Revisamos cada rascunho."
+    },
+    {
+      "version": 1,
+      "id": "r-da9cc2f2d28e4d15",
+      "en": "Our columnist discusses housing.",
+      "pt": "Nosso colunista discute moradia."
+    },
+    {
+      "version": 1,
+      "id": "r-21134a4ce8514ed7",
+      "en": "Each issue includes a map.",
+      "pt": "Cada edição inclui um mapa."
+    },
+    {
+      "version": 1,
+      "id": "r-54079db8aa3c4fee",
+      "en": "Where do authors submit drafts?",
+      "pt": "Onde os autores enviam rascunhos?"
+    },
+    {
+      "version": 1,
+      "id": "r-d7268cc710154abc",
+      "en": "Our coverage reaches rural towns.",
+      "pt": "Nossa cobertura alcança cidades do interior."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c61d05d48b4141c8",
+      "level": "B1",
+      "en": "newsroom",
+      "pt": "redação",
+      "definition": "Equipe ou sala de jornalistas.",
+      "pronunciation": "núz-rum",
+      "ipa": "/ˈnuːzruːm/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-c1b45e160a4045f7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "newsroom"
+      ],
+      "collocation": "busy newsroom",
+      "usage": "Equipe ou sala de jornalistas.",
+      "error": "News mantém s.",
+      "tts": "newsroom"
+    },
+    {
+      "version": 1,
+      "id": "r-6fb1c6ec720d44a4",
+      "level": "B1",
+      "en": "tip",
+      "pt": "pista",
+      "definition": "Informação que sugere uma matéria.",
+      "pronunciation": "tip",
+      "ipa": "/tɪp/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-a2cac1b9378d44f9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tip"
+      ],
+      "collocation": "receive a tip",
+      "usage": "Informação que sugere uma matéria.",
+      "error": "Aqui não é gorjeta.",
+      "tts": "tip"
+    },
+    {
+      "version": 1,
+      "id": "r-25f21f9421c542f5",
+      "level": "B1",
+      "en": "source",
+      "pt": "fonte",
+      "definition": "Origem da informação.",
+      "pronunciation": "sórs",
+      "ipa": "/sɔrs/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-891fc40ad9644b11",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "source"
+      ],
+      "collocation": "reliable source",
+      "usage": "Origem da informação.",
+      "error": "Não confunda com sauce.",
+      "tts": "source"
+    },
+    {
+      "version": 1,
+      "id": "r-361e082f8e0542b5",
+      "level": "B1",
+      "en": "fact-check",
+      "pt": "checar fatos",
+      "definition": "Conferir dados antes de publicar.",
+      "pronunciation": "fékt tchék",
+      "ipa": "/ˈfækt tʃɛk/",
+      "pos": "verbo",
+      "category": "Simple Present avançado",
+      "example": "r-8727c1321a594e69",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fact-check"
+      ],
+      "collocation": "fact-check an article",
+      "usage": "Conferir dados antes de publicar.",
+      "error": "Flexione check.",
+      "tts": "fact-check"
+    },
+    {
+      "version": 1,
+      "id": "r-5a901b7c29994c75",
+      "level": "B1",
+      "en": "headline",
+      "pt": "manchete",
+      "definition": "Título em destaque.",
+      "pronunciation": "héd-lain",
+      "ipa": "/ˈhɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-78991417743043f6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "headline"
+      ],
+      "collocation": "write a headline",
+      "usage": "Título em destaque.",
+      "error": "Uma palavra.",
+      "tts": "headline"
+    },
+    {
+      "version": 1,
+      "id": "r-7f9632ee21784343",
+      "level": "B1",
+      "en": "proofread",
+      "pt": "revisar o texto",
+      "definition": "Buscar erros de escrita.",
+      "pronunciation": "prúf-ríd",
+      "ipa": "/ˈpruːfriːd/",
+      "pos": "verbo",
+      "category": "Simple Present avançado",
+      "example": "r-000443f03f8e4ccb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "proofread"
+      ],
+      "collocation": "proofread a draft",
+      "usage": "Buscar erros de escrita.",
+      "error": "No presente read soa como ríd.",
+      "tts": "proofread"
+    },
+    {
+      "version": 1,
+      "id": "r-430fc134b2514512",
+      "level": "B1",
+      "en": "columnist",
+      "pt": "colunista",
+      "definition": "Quem escreve coluna regular.",
+      "pronunciation": "có-lam-nist",
+      "ipa": "/ˈkɑləmnɪst/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-da9cc2f2d28e4d15",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "columnist"
+      ],
+      "collocation": "weekly columnist",
+      "usage": "Quem escreve coluna regular.",
+      "error": "Não use apenas column.",
+      "tts": "columnist"
+    },
+    {
+      "version": 1,
+      "id": "r-b351b46ddae6428e",
+      "level": "B1",
+      "en": "issue",
+      "pt": "edição",
+      "definition": "Número de uma publicação.",
+      "pronunciation": "í-shu",
+      "ipa": "/ˈɪʃuː/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-21134a4ce8514ed7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "issue"
+      ],
+      "collocation": "latest issue",
+      "usage": "Número de uma publicação.",
+      "error": "Aqui não significa problema.",
+      "tts": "issue"
+    },
+    {
+      "version": 1,
+      "id": "r-5a99eb633a574973",
+      "level": "B1",
+      "en": "submit",
+      "pt": "enviar para análise",
+      "definition": "Entregar trabalho para avaliação.",
+      "pronunciation": "sab-mít",
+      "ipa": "/səbˈmɪt/",
+      "pos": "verbo",
+      "category": "Simple Present avançado",
+      "example": "r-54079db8aa3c4fee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "submit"
+      ],
+      "collocation": "submit a draft",
+      "usage": "Entregar trabalho para avaliação.",
+      "error": "Dobre t em submitting.",
+      "tts": "submit"
+    },
+    {
+      "version": 1,
+      "id": "r-09726302a7774c5e",
+      "level": "B1",
+      "en": "coverage",
+      "pt": "cobertura",
+      "definition": "Relatos sobre um acontecimento.",
+      "pronunciation": "câ-ve-ridj",
+      "ipa": "/ˈkʌvərɪdʒ/",
+      "pos": "substantivo",
+      "category": "Simple Present avançado",
+      "example": "r-d7268cc710154abc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "coverage"
+      ],
+      "collocation": "news coverage",
+      "usage": "Relatos sobre um acontecimento.",
+      "error": "Normalmente incontável.",
+      "tts": "coverage"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-74c9193a82aa4066",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-c61d05d48b4141c8",
+      "example": "r-c1b45e160a4045f7",
+      "front": "newsroom",
+      "back": "redação",
+      "category": "Simple Present avançado",
+      "why": "Equipe ou sala de jornalistas."
+    },
+    {
+      "version": 1,
+      "id": "r-1e04cc54c2bb4ead",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-6fb1c6ec720d44a4",
+      "example": "r-a2cac1b9378d44f9",
+      "front": "tip",
+      "back": "pista",
+      "category": "Simple Present avançado",
+      "why": "Informação que sugere uma matéria."
+    },
+    {
+      "version": 1,
+      "id": "r-a9f1d976962d46a0",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-25f21f9421c542f5",
+      "example": "r-891fc40ad9644b11",
+      "front": "source",
+      "back": "fonte",
+      "category": "Simple Present avançado",
+      "why": "Origem da informação."
+    },
+    {
+      "version": 1,
+      "id": "r-c109f5e0aad14e02",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-361e082f8e0542b5",
+      "example": "r-8727c1321a594e69",
+      "front": "fact-check",
+      "back": "checar fatos",
+      "category": "Simple Present avançado",
+      "why": "Conferir dados antes de publicar."
+    },
+    {
+      "version": 1,
+      "id": "r-6a40c3896500461d",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-5a901b7c29994c75",
+      "example": "r-78991417743043f6",
+      "front": "headline",
+      "back": "manchete",
+      "category": "Simple Present avançado",
+      "why": "Título em destaque."
+    },
+    {
+      "version": 1,
+      "id": "r-8d3103822f824f41",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-7f9632ee21784343",
+      "example": "r-000443f03f8e4ccb",
+      "front": "proofread",
+      "back": "revisar o texto",
+      "category": "Simple Present avançado",
+      "why": "Buscar erros de escrita."
+    },
+    {
+      "version": 1,
+      "id": "r-584b7fdd54ad4992",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-430fc134b2514512",
+      "example": "r-da9cc2f2d28e4d15",
+      "front": "columnist",
+      "back": "colunista",
+      "category": "Simple Present avançado",
+      "why": "Quem escreve coluna regular."
+    },
+    {
+      "version": 1,
+      "id": "r-216f1b3b99554f6e",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-b351b46ddae6428e",
+      "example": "r-21134a4ce8514ed7",
+      "front": "issue",
+      "back": "edição",
+      "category": "Simple Present avançado",
+      "why": "Número de uma publicação."
+    },
+    {
+      "version": 1,
+      "id": "r-a84ed277f50349fb",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-5a99eb633a574973",
+      "example": "r-54079db8aa3c4fee",
+      "front": "submit",
+      "back": "enviar para análise",
+      "category": "Simple Present avançado",
+      "why": "Entregar trabalho para avaliação."
+    },
+    {
+      "version": 1,
+      "id": "r-c135542ca8044d85",
+      "level": "B1",
+      "lesson": "b1-u01-present",
+      "word": "r-09726302a7774c5e",
+      "example": "r-d7268cc710154abc",
+      "front": "coverage",
+      "back": "cobertura",
+      "category": "Simple Present avançado",
+      "why": "Relatos sobre um acontecimento."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-41afecf679c94e68",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escolha",
+      "prompt": "The list of sources ___ daily.",
+      "difficulty": 2,
+      "options": [
+        "change",
+        "changes",
+        "changing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4812efe625574252",
+        "value": "changes",
+        "variants": [],
+        "why": "List é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "present",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f496b10c0fc4d93",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escolha",
+      "prompt": "Quem escreve a coluna?",
+      "difficulty": 2,
+      "options": [
+        "Who writes the column?",
+        "Who do writes the column?",
+        "Who writing the column?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-80306bb78fff41c3",
+        "value": "Who writes the column?",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "present",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-063c3a92fa52453f",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escolha",
+      "prompt": "Which tip does Jo ___ first?",
+      "difficulty": 2,
+      "options": [
+        "checks",
+        "check",
+        "checked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-af35bb1fcdbb4209",
+        "value": "check",
+        "variants": [],
+        "why": "Does marca pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "present",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c40a5599974e44e9",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escolha",
+      "prompt": "Neither editor ___ on Sunday.",
+      "difficulty": 2,
+      "options": [
+        "works",
+        "work",
+        "working"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-90292e24df664045",
+        "value": "works",
+        "variants": [],
+        "why": "Neither editor é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "present",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81924c5a71304043",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escolha",
+      "prompt": "Qual descreve um processo habitual?",
+      "difficulty": 2,
+      "options": [
+        "We're checking it now.",
+        "We checked it.",
+        "We check each draft."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ec1d420401b14564",
+        "value": "We check each draft.",
+        "variants": [],
+        "why": "Each indica regularidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "present",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-676194d977344592",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Lacuna",
+      "prompt": "Each of the writers ___ (send) a weekly report.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dd0c81250f5d4ccf",
+        "value": "sends",
+        "variants": [],
+        "why": "Each pede singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "present",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8e67544add7546c2",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Lacuna",
+      "prompt": "Who ___ (choose) the headline every day?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-59d35105d2934844",
+        "value": "chooses",
+        "variants": [],
+        "why": "Who ocupa a posição do sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "present",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fee4da9add474770",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Lacuna",
+      "prompt": "What ___ (do) these editors discuss?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a3c702b39de6455f",
+        "value": "do",
+        "variants": [],
+        "why": "Editors é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "present",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-23127b0cc2984aeb",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Lacuna",
+      "prompt": "The paper doesn't ___ (cover) sports.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-71f1756d81e04a9c",
+        "value": "cover",
+        "variants": [],
+        "why": "Use a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "present",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b617d6978ce3400e",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escrita",
+      "prompt": "Pergunte pelo sujeito de Tom checks dates.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f870cf216d124ac1",
+        "value": "Who checks dates?",
+        "variants": [],
+        "why": "Substitua Tom por who."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "present",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76ece484adfa4ca5",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escrita",
+      "prompt": "Pergunte pelo objeto de Ana reviews maps usando What.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b6872b9cf8c74c67",
+        "value": "What does Ana review?",
+        "variants": [],
+        "why": "Ana permanece sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "present",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8eb6ed372f054266",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Escrita",
+      "prompt": "Negue contraindo — Our website accepts ads.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3a5690ec2ef54b39",
+        "value": "Our website doesn't accept ads.",
+        "variants": [],
+        "why": "Doesn't assume o s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "present",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abeb8d85a1444f67",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Tradução",
+      "prompt": "Traduza usando proofread — Quem revisa cada edição?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e58339e2d0cf478f",
+        "value": "Who proofreads each issue?",
+        "variants": [
+          "Who proofreads every issue?"
+        ],
+        "why": "Who é sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "present",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9725659a4d84093",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Tradução",
+      "prompt": "Traduza — The cost of copies varies.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6b0cd56fb0d84922",
+        "value": "O custo das cópias varia.",
+        "variants": [
+          "O preço das cópias varia."
+        ],
+        "why": "Cost é o núcleo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "present",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3197146b48644136",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-present",
+      "kind": "Tradução",
+      "prompt": "Traduza com call — Para quem ela liga depois do almoço?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-39f92f1a1f084fe3",
+        "value": "Who does she call after lunch?",
+        "variants": [
+          "Whom does she call after lunch?"
+        ],
+        "why": "Who é objeto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "present",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-d590a841f3834e16",
+    "en": "Every Friday, a group of volunteers checks the names that appear in our local paper.",
+    "pt": "Toda sexta-feira, um grupo de voluntários confere os nomes que aparecem no jornal local."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-1d978b7bdcf74a30",
+    "level": "B1",
+    "title": "Two checks",
+    "en": "Our paper receives dozens of messages each week. Lia reads every one, but the editor decides which stories deserve a full investigation. A second reporter checks the names before publication.",
+    "pt": "Nosso jornal recebe dezenas de mensagens por semana. Lia lê todas, mas o editor decide quais histórias merecem uma investigação completa. Um segundo repórter confere os nomes antes da publicação.",
+    "question": "Quem decide o que investigar?",
+    "answer": {
+      "version": 1,
+      "id": "r-3ee56723db3f4504",
+      "value": "O editor.",
+      "variants": [
+        "Editor."
+      ],
+      "why": "Decides indica poder de decisão."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Decides indica poder de decisão.",
+    "minutes": 1,
+    "vocabulary": [
+      "newsroom",
+      "tip",
+      "source",
+      "fact-check",
+      "headline",
+      "proofread",
+      "columnist",
+      "issue",
+      "submit",
+      "coverage"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-43a8e448e19a4ae7",
+    "level": "B1",
+    "en": "The editor chooses the pictures, but the photographer writes a short description for each one.",
+    "pt": "O editor escolhe as fotos, mas o fotógrafo escreve uma descrição curta para cada uma.",
+    "question": "Quem redige as descrições?",
+    "answer": {
+      "version": 1,
+      "id": "r-e504de8125f1424b",
+      "value": "O fotógrafo.",
+      "variants": [
+        "Fotógrafo."
+      ],
+      "why": "But muda o responsável."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e74aa48f188442c1",
+    "level": "B1",
+    "prompt": "Explique duas etapas da edição atribuindo tarefas.",
+    "en": "The reporter checks the facts and the editor chooses a headline.",
+    "pt": "O repórter confere os fatos e o editor escolhe uma manchete.",
+    "criteria": [
+      "Use sujeitos singulares",
+      "Flexione os dois verbos"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "newsroom",
+      "tip",
+      "source",
+      "fact-check",
+      "headline",
+      "proofread",
+      "columnist",
+      "issue",
+      "submit",
+      "coverage"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4fe85e1c8e28429e",
+    "level": "B1",
+    "context": "Antes da impressão",
+    "objective": "Descrever processos regulares;Distinguir perguntas sobre sujeito e objeto",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fd3a8037f5b34e72",
+        "en": "Who approves the cover?",
+        "pt": "Quem aprova a capa?",
+        "speaker": "A",
+        "next": [
+          "r-312e616ddbfb4a2e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-312e616ddbfb4a2e",
+        "en": "Our editor does.",
+        "pt": "Nosso editor.",
+        "speaker": "B",
+        "next": [
+          "r-94461760907e4fcf"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-94461760907e4fcf",
+        "en": "Does he choose the photos too?",
+        "pt": "Ele escolhe as fotos também?",
+        "speaker": "A",
+        "next": [
+          "r-53991c4df3934aa1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-53991c4df3934aa1",
+        "en": "No, our designer handles that.",
+        "pt": "Não, nosso designer cuida disso.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u01-present-exam",
+    "level": "B1",
+    "target": "b1-u01-present",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2c60a16952e14500",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — The price of these magazines ___ (include) delivery.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ab95ac03f36e4881",
+          "value": "includes",
+          "variants": [],
+          "why": "Price é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c9f8b5c98c1041dc",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer manchete em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b36c24f4ec5d4b21",
+          "value": "headline",
+          "variants": [],
+          "why": "Título em destaque."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2c9fde8b1b254ac3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Only Pat knows the source. Quem conhece a fonte?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-850286e5bc8c4a5a",
+          "value": "Pat.",
+          "variants": [],
+          "why": "Only limita a Pat."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ab393318a85640b1",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Pergunte quem envia os rascunhos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7734cddb70a94016",
+          "value": "Who submits the drafts?",
+          "variants": [],
+          "why": "Use who como sujeito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9c12abb1429d4370",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Each writer has a desk.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c18b920ed49a42a2",
+          "value": "Cada escritor tem uma mesa.",
+          "variants": [
+            "Cada redator tem uma mesa."
+          ],
+          "why": "Each pede singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-166d7e7646c24459",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que dia sai a coluna?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4471a2f2e84475d",
+          "value": "Quinta-feira.",
+          "variants": [
+            "Quinta.",
+            "Na quinta-feira."
+          ],
+          "why": "Thursday é a data publicada."
+        },
+        "source": "I submit my column on Monday, but it appears on Thursday."
+      },
+      {
+        "version": 1,
+        "id": "r-1796c5b439c84e56",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva como uma matéria chega ao leitor.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b29b1343c4644648",
+          "value": "A writer sends a draft, an editor checks it and the paper publishes it.",
+          "variants": [],
+          "why": "Organize três verbos no presente."
+        }
+      }
+    ]
+  }
+}

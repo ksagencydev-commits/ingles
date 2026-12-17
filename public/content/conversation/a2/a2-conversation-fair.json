@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-fair",
+  "title": "Feira do bairro",
+  "level": "A2",
+  "context": "O bairro terá uma feira cultural no domingo.",
+  "objective": "Ofereça uma contribuição ou peça material.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-fair-start",
+      "speaker": "Lia",
+      "en": "What can you bring for our stall on Sunday?",
+      "pt": "O que você pode trazer para a nossa barraca no domingo?",
+      "next": [
+        "a2-conversation-fair-a",
+        "a2-conversation-fair-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-fair-a",
+      "speaker": "Você",
+      "en": "I can bring some photos of the old market.",
+      "pt": "Posso levar algumas fotos do mercado antigo.",
+      "next": [
+        "a2-conversation-fair-aend"
+      ],
+      "why": "Some acompanha uma quantidade indefinida de fotos."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-fair-aend",
+      "speaker": "Lia",
+      "en": "Great! We can put them on the wall.",
+      "pt": "Ótimo! Podemos colocá-las na parede.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-fair-b",
+      "speaker": "Você",
+      "en": "I've got a table. Have you got a cloth for it?",
+      "pt": "Tenho uma mesa. Você tem um pano para cobri-la?",
+      "next": [
+        "a2-conversation-fair-bend"
+      ],
+      "why": "Have you got pergunta se a outra pessoa tem o que falta."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-fair-bend",
+      "speaker": "Lia",
+      "en": "Yes, there's a large blue one at home.",
+      "pt": "Sim, tem um azul grande lá em casa.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Lia",
+    "Você"
+  ],
+  "vocabulary": [
+    "stall=barraca",
+    "cloth=tecido"
+  ],
+  "expressions": [
+    "I can bring some photos of the old market.=Posso levar algumas fotos do mercado antigo.",
+    "I've got a table. Have you got a cloth for it?=Tenho uma mesa. Você tem um pano para cobri-la?"
+  ]
+}

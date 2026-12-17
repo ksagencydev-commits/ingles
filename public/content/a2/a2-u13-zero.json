@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "a2-u13-zero",
+  "level": "A2",
+  "unit": "a2-u13",
+  "title": "Zero Conditional",
+  "pt": "Hábitos e regras de jogos",
+  "objectives": [
+    "Relacionar fatos habituais",
+    "Usar presente nas duas partes"
+  ],
+  "requires": [
+    "a2-u12-position"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-68ded85020d741c2",
+      "title": "Para que serve",
+      "body": "Num jogo de tabuleiro, alguém explica If you land on red, you miss a turn. A frase descreve uma regra que se aplica sempre que a jogada acontece. Em português, se cair no vermelho, perde uma vez."
+    },
+    {
+      "version": 1,
+      "id": "r-1449b89bdf3b4a16",
+      "title": "Como usar",
+      "body": "Use if com presente simples para apresentar a condição. Na outra parte, use presente simples para o resultado habitual. Lembre o s em If Mia wins, she gets a star. Cada verbo concorda com seu próprio sujeito."
+    },
+    {
+      "version": 1,
+      "id": "r-d6f5442677774272",
+      "title": "Compare e pratique",
+      "body": "Ao começar pela condição, separe as partes com vírgula. Ao começar pelo resultado, escreva You miss a turn if you land on red. Imagine uma nova regra para uma casa azul e diga a frase nas duas ordens."
+    }
+  ],
+  "table": [
+    [
+      "If I win, I score.",
+      "Se ganho, marco pontos."
+    ],
+    [
+      "If he wins, he scores.",
+      "Se ele ganha, marca pontos."
+    ],
+    [
+      "I score if I win.",
+      "Marco pontos se ganho."
+    ]
+  ],
+  "summary": "Regras habituais podem usar presente nas duas partes.",
+  "mistakes": [
+    "Não esqueça o s com he.",
+    "Use if para introduzir a condição."
+  ],
+  "expressions": [
+    "every time",
+    "as a rule",
+    "on each turn"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-9fc3541e12734fa3",
+      "en": "If I roll six, I play again.",
+      "pt": "Se tiro seis, jogo de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-c8d196294119419e",
+      "en": "If we start, we roll two dice.",
+      "pt": "Se começamos, lançamos dois dados."
+    },
+    {
+      "version": 1,
+      "id": "r-511f81115ff7462d",
+      "en": "If you land on red, you stop.",
+      "pt": "Se cai no vermelho, você para."
+    },
+    {
+      "version": 1,
+      "id": "r-a125ab6775e84d72",
+      "en": "If you lose, you miss a turn.",
+      "pt": "Se perde, fica uma vez sem jogar."
+    },
+    {
+      "version": 1,
+      "id": "r-7ad6ab8304cd4fdf",
+      "en": "If I win, I move one square.",
+      "pt": "Se ganho, avanço uma casa."
+    },
+    {
+      "version": 1,
+      "id": "r-c907572fae764580",
+      "en": "If she scores, she gets a token.",
+      "pt": "Se marca pontos, ganha uma ficha."
+    },
+    {
+      "version": 1,
+      "id": "r-a7b42a3356dd44f0",
+      "en": "If we restart, I shuffle the cards.",
+      "pt": "Se recomeçamos, embaralho as cartas."
+    },
+    {
+      "version": 1,
+      "id": "r-b92a44c646064bca",
+      "en": "If you stop here, you draw a card.",
+      "pt": "Se para aqui, compra uma carta."
+    },
+    {
+      "version": 1,
+      "id": "r-a6e81944e6da478b",
+      "en": "If there's a tie, we play again.",
+      "pt": "Se há empate, jogamos de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-63ed289c6e724a20",
+      "en": "If Jo wins, she gets a bonus point.",
+      "pt": "Se Jo vence, ganha um ponto extra."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5746be2b97cb4dca",
+      "level": "A2",
+      "en": "roll",
+      "pt": "lançar",
+      "definition": "Jogar os dados.",
+      "pronunciation": "rôul",
+      "ipa": "/roʊl/",
+      "pos": "verbo",
+      "category": "Zero Conditional",
+      "example": "r-9fc3541e12734fa3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roll"
+      ],
+      "collocation": "roll the dice",
+      "usage": "Jogar os dados.",
+      "error": "Dobre o l.",
+      "tts": "roll"
+    },
+    {
+      "version": 1,
+      "id": "r-096b0846c19d4f78",
+      "level": "A2",
+      "en": "dice",
+      "pt": "dados",
+      "definition": "Peças numeradas de jogo.",
+      "pronunciation": "dáis",
+      "ipa": "/daɪs/",
+      "pos": "substantivo",
+      "category": "Zero Conditional",
+      "example": "r-c8d196294119419e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dice"
+      ],
+      "collocation": "two dice",
+      "usage": "Peças numeradas de jogo.",
+      "error": "O singular tradicional é die.",
+      "tts": "dice"
+    },
+    {
+      "version": 1,
+      "id": "r-6ec170f22f364f4c",
+      "level": "A2",
+      "en": "land on",
+      "pt": "cair em",
+      "definition": "Parar em certa casa.",
+      "pronunciation": "lénd ón",
+      "ipa": "/lænd ɑn/",
+      "pos": "expressão",
+      "category": "Zero Conditional",
+      "example": "r-511f81115ff7462d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "land on"
+      ],
+      "collocation": "land on red",
+      "usage": "Parar em certa casa.",
+      "error": "Use on.",
+      "tts": "land on"
+    },
+    {
+      "version": 1,
+      "id": "r-17e2ec11abbe49e3",
+      "level": "A2",
+      "en": "miss a turn",
+      "pt": "perder uma vez",
+      "definition": "Ficar sem jogar uma rodada.",
+      "pronunciation": "mis a târn",
+      "ipa": "/mɪs ə tɜrn/",
+      "pos": "expressão",
+      "category": "Zero Conditional",
+      "example": "r-a125ab6775e84d72",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "miss a turn"
+      ],
+      "collocation": "miss a turn",
+      "usage": "Ficar sem jogar uma rodada.",
+      "error": "Use a antes de turn.",
+      "tts": "miss a turn"
+    },
+    {
+      "version": 1,
+      "id": "r-c9a10a37d45f4f78",
+      "level": "A2",
+      "en": "square",
+      "pt": "casa do tabuleiro",
+      "definition": "Espaço delimitado do jogo.",
+      "pronunciation": "scuér",
+      "ipa": "/skwɛr/",
+      "pos": "substantivo",
+      "category": "Zero Conditional",
+      "example": "r-7ad6ab8304cd4fdf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "square"
+      ],
+      "collocation": "blue square",
+      "usage": "Espaço delimitado do jogo.",
+      "error": "Square também significa praça.",
+      "tts": "square"
+    },
+    {
+      "version": 1,
+      "id": "r-9eb026470ffa4709",
+      "level": "A2",
+      "en": "token",
+      "pt": "ficha",
+      "definition": "Peça usada no jogo.",
+      "pronunciation": "tôu-ken",
+      "ipa": "/ˈtoʊkən/",
+      "pos": "substantivo",
+      "category": "Zero Conditional",
+      "example": "r-c907572fae764580",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "token"
+      ],
+      "collocation": "collect a token",
+      "usage": "Peça usada no jogo.",
+      "error": "Plural tokens.",
+      "tts": "token"
+    },
+    {
+      "version": 1,
+      "id": "r-09a70926e1444873",
+      "level": "A2",
+      "en": "shuffle",
+      "pt": "embaralhar",
+      "definition": "Misturar cartas.",
+      "pronunciation": "shâ-fol",
+      "ipa": "/ˈʃʌfəl/",
+      "pos": "verbo",
+      "category": "Zero Conditional",
+      "example": "r-a7b42a3356dd44f0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shuffle"
+      ],
+      "collocation": "shuffle the cards",
+      "usage": "Misturar cartas.",
+      "error": "Dobre o f.",
+      "tts": "shuffle"
+    },
+    {
+      "version": 1,
+      "id": "r-8f7ca7f01ab44182",
+      "level": "A2",
+      "en": "draw a card",
+      "pt": "comprar uma carta",
+      "definition": "Retirar carta do monte.",
+      "pronunciation": "dró a cárd",
+      "ipa": "/drɔ ə kɑrd/",
+      "pos": "expressão",
+      "category": "Zero Conditional",
+      "example": "r-b92a44c646064bca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draw a card"
+      ],
+      "collocation": "draw a card",
+      "usage": "Retirar carta do monte.",
+      "error": "Draw aqui não é desenhar.",
+      "tts": "draw a card"
+    },
+    {
+      "version": 1,
+      "id": "r-755a9ac57c174a38",
+      "level": "A2",
+      "en": "tie",
+      "pt": "empate",
+      "definition": "Resultado igual.",
+      "pronunciation": "tái",
+      "ipa": "/taɪ/",
+      "pos": "substantivo",
+      "category": "Zero Conditional",
+      "example": "r-a6e81944e6da478b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tie"
+      ],
+      "collocation": "a tie",
+      "usage": "Resultado igual.",
+      "error": "Não confunda com time.",
+      "tts": "tie"
+    },
+    {
+      "version": 1,
+      "id": "r-e991f4544e1b4ba4",
+      "level": "A2",
+      "en": "bonus point",
+      "pt": "ponto extra",
+      "definition": "Ponto adicional.",
+      "pronunciation": "bôu-nas póint",
+      "ipa": "/ˈboʊnəs pɔɪnt/",
+      "pos": "substantivo",
+      "category": "Zero Conditional",
+      "example": "r-63ed289c6e724a20",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bonus point"
+      ],
+      "collocation": "earn a bonus point",
+      "usage": "Ponto adicional.",
+      "error": "Pluralize point.",
+      "tts": "bonus point"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-81b3810b482a4bd3",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-5746be2b97cb4dca",
+      "example": "r-9fc3541e12734fa3",
+      "front": "roll",
+      "back": "lançar",
+      "category": "Zero Conditional",
+      "why": "Jogar os dados."
+    },
+    {
+      "version": 1,
+      "id": "r-f62f9dabc75145ba",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-096b0846c19d4f78",
+      "example": "r-c8d196294119419e",
+      "front": "dice",
+      "back": "dados",
+      "category": "Zero Conditional",
+      "why": "Peças numeradas de jogo."
+    },
+    {
+      "version": 1,
+      "id": "r-a89f191748fe4976",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-6ec170f22f364f4c",
+      "example": "r-511f81115ff7462d",
+      "front": "land on",
+      "back": "cair em",
+      "category": "Zero Conditional",
+      "why": "Parar em certa casa."
+    },
+    {
+      "version": 1,
+      "id": "r-89d1e698776f4b2c",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-17e2ec11abbe49e3",
+      "example": "r-a125ab6775e84d72",
+      "front": "miss a turn",
+      "back": "perder uma vez",
+      "category": "Zero Conditional",
+      "why": "Ficar sem jogar uma rodada."
+    },
+    {
+      "version": 1,
+      "id": "r-e02067bf83434e92",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-c9a10a37d45f4f78",
+      "example": "r-7ad6ab8304cd4fdf",
+      "front": "square",
+      "back": "casa do tabuleiro",
+      "category": "Zero Conditional",
+      "why": "Espaço delimitado do jogo."
+    },
+    {
+      "version": 1,
+      "id": "r-ac7c6b8d24f9491d",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-9eb026470ffa4709",
+      "example": "r-c907572fae764580",
+      "front": "token",
+      "back": "ficha",
+      "category": "Zero Conditional",
+      "why": "Peça usada no jogo."
+    },
+    {
+      "version": 1,
+      "id": "r-406316686a6148a9",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-09a70926e1444873",
+      "example": "r-a7b42a3356dd44f0",
+      "front": "shuffle",
+      "back": "embaralhar",
+      "category": "Zero Conditional",
+      "why": "Misturar cartas."
+    },
+    {
+      "version": 1,
+      "id": "r-1613f53f108e4b2e",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-8f7ca7f01ab44182",
+      "example": "r-b92a44c646064bca",
+      "front": "draw a card",
+      "back": "comprar uma carta",
+      "category": "Zero Conditional",
+      "why": "Retirar carta do monte."
+    },
+    {
+      "version": 1,
+      "id": "r-92e3927d382f4cc4",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-755a9ac57c174a38",
+      "example": "r-a6e81944e6da478b",
+      "front": "tie",
+      "back": "empate",
+      "category": "Zero Conditional",
+      "why": "Resultado igual."
+    },
+    {
+      "version": 1,
+      "id": "r-2a3e23e43eed4cfc",
+      "level": "A2",
+      "lesson": "a2-u13-zero",
+      "word": "r-e991f4544e1b4ba4",
+      "example": "r-63ed289c6e724a20",
+      "front": "bonus point",
+      "back": "ponto extra",
+      "category": "Zero Conditional",
+      "why": "Ponto adicional."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-435d532fc1ae42a8",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escolha",
+      "prompt": "If Ben wins, he ___ first.",
+      "difficulty": 1,
+      "options": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5642ba7b1e6241f9",
+        "value": "plays",
+        "variants": [],
+        "why": "He pede s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "zero",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f141190627ee4b36",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escolha",
+      "prompt": "If we ___ six, we move again.",
+      "difficulty": 1,
+      "options": [
+        "rolls",
+        "roll",
+        "rolling"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d854c28b4a9f4e77",
+        "value": "roll",
+        "variants": [],
+        "why": "We usa a base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "zero",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea4076703c1f4f12",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escolha",
+      "prompt": "O que a condicional zero descreve aqui?",
+      "difficulty": 1,
+      "options": [
+        "uma regra habitual",
+        "um pedido passado",
+        "uma data"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-82beecaa034348e1",
+        "value": "uma regra habitual",
+        "variants": [],
+        "why": "Vale sempre que ocorre."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "zero",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8889f7ee155d4bf2",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escolha",
+      "prompt": "Qual começa pela condição?",
+      "difficulty": 1,
+      "options": [
+        "I smile if I win.",
+        "If I win, I smile.",
+        "I won."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d684f1d0bfa54395",
+        "value": "If I win, I smile.",
+        "variants": [],
+        "why": "If introduz a condição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "zero",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de8b9d44f41343fb",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escolha",
+      "prompt": "She scores if she ___ first.",
+      "difficulty": 1,
+      "options": [
+        "finish",
+        "finishing",
+        "finishes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-99ab4d6959094f9d",
+        "value": "finishes",
+        "variants": [],
+        "why": "She pede es em finish."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "zero",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e12f67c9dacf45d4",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Lacuna",
+      "prompt": "If Leo ___ (lose), he waits.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eab6b7fc114c4ca3",
+        "value": "loses",
+        "variants": [],
+        "why": "Acrescente s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "zero",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c12ef2bda1c6400a",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Lacuna",
+      "prompt": "If I win, I ___ (get) a star.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c3b058fa841b4f48",
+        "value": "get",
+        "variants": [],
+        "why": "I usa base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "zero",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92583b24276b48bf",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Lacuna",
+      "prompt": "We stop ___ (se) time runs out.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-efd60d0756df4ea9",
+        "value": "if",
+        "variants": [],
+        "why": "If liga à condição."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "zero",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65528781ce6d4276",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Lacuna",
+      "prompt": "If they tie, the game ___ (continue).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4198f70b40904490",
+        "value": "continues",
+        "variants": [],
+        "why": "Game é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "zero",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb2865f511174f2e",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escrita",
+      "prompt": "Corrija — If she win, she smiles.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-102b9a3cfe7f411f",
+        "value": "If she wins, she smiles.",
+        "variants": [],
+        "why": "Wins concorda com she."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "zero",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d6e2b49d9c4e4d53",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escrita",
+      "prompt": "Comece por If — I stop if I lose.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8b09852e83e848e7",
+        "value": "If I lose, I stop.",
+        "variants": [],
+        "why": "Separe com vírgula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "zero",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-613d0d4e1ed64e6b",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Escrita",
+      "prompt": "Comece por We — If he wins, we clap.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-13447f39341248bc",
+        "value": "We clap if he wins.",
+        "variants": [],
+        "why": "Resultado primeiro."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "zero",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a658f992598a4a8f",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Tradução",
+      "prompt": "Traduza como regra — Se ganho, jogo de novo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e18ecff5dc364c3e",
+        "value": "If I win, I play again.",
+        "variants": [
+          "I play again if I win."
+        ],
+        "why": "Dois presentes."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "zero",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7de95dc40e9845c1",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Tradução",
+      "prompt": "Traduza — If we tie, we stop.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b4bba28dc9d1491c",
+        "value": "Se empatamos, paramos.",
+        "variants": [
+          "Se houver empate, paramos."
+        ],
+        "why": "Tie indica empate."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "zero",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b52fc858cd314b7d",
+      "level": "A2",
+      "unit": "a2-u13",
+      "lesson": "a2-u13-zero",
+      "kind": "Tradução",
+      "prompt": "Traduza como regra com get — Se ela ganha, recebe uma ficha.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e4298a03bab54b37",
+        "value": "If she wins, she gets a token.",
+        "variants": [
+          "She gets a token if she wins."
+        ],
+        "why": "Duas formas com s."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "zero",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-9d313626cfc34c83",
+    "en": "If you draw a blue card, you move two squares. A red card ends your turn.",
+    "pt": "Se compra uma carta azul, avança duas casas. Uma carta vermelha encerra sua vez."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-0d88af04b68f4365",
+    "level": "A2",
+    "title": "Star game",
+    "en": "Each player starts with one star. If a player answers correctly, they get two more stars. If they pass, they keep their stars.",
+    "pt": "Cada jogador começa com uma estrela. Se acerta a resposta, ganha mais duas. Se passa, mantém as estrelas.",
+    "question": "Quantas estrelas extras vale um acerto?",
+    "answer": {
+      "version": 1,
+      "id": "r-17f32febffbd4c2f",
+      "value": "Duas.",
+      "variants": [
+        "2"
+      ],
+      "why": "Two more mostra o acréscimo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Two more mostra o acréscimo.",
+    "minutes": 1,
+    "vocabulary": [
+      "roll",
+      "dice",
+      "land on",
+      "miss a turn",
+      "square",
+      "token",
+      "shuffle",
+      "draw a card",
+      "tie",
+      "bonus point"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b3d5f20843334c94",
+    "level": "A2",
+    "en": "If you land on yellow, you miss a turn. Green gives you a point.",
+    "pt": "Se cair no amarelo, perde uma vez. Verde dá um ponto.",
+    "question": "Qual cor faz perder uma vez?",
+    "answer": {
+      "version": 1,
+      "id": "r-366f77594a41460a",
+      "value": "Amarelo.",
+      "variants": [
+        "Amarela.",
+        "Yellow."
+      ],
+      "why": "Yellow aparece na condição."
+    },
+    "seconds": 9,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5d56b32358f54c00",
+    "level": "A2",
+    "prompt": "Explique uma regra para um empate.",
+    "en": "If we tie, we play again.",
+    "pt": "Se empatamos, jogamos novamente.",
+    "criteria": [
+      "Comece com if",
+      "Use dois presentes"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "roll",
+      "dice",
+      "land on",
+      "miss a turn",
+      "square",
+      "token",
+      "shuffle",
+      "draw a card",
+      "tie",
+      "bonus point"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3856e96bfa4643e5",
+    "level": "A2",
+    "context": "No tabuleiro",
+    "objective": "Relacionar fatos habituais;Usar presente nas duas partes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8d3e294af2d940cb",
+        "en": "What happens if I roll six?",
+        "pt": "O que acontece se eu tirar seis?",
+        "speaker": "A",
+        "next": [
+          "r-c22ee18d9afc4438"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c22ee18d9afc4438",
+        "en": "You play again.",
+        "pt": "Você joga de novo.",
+        "speaker": "B",
+        "next": [
+          "r-8d43f6b1ab394037"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8d43f6b1ab394037",
+        "en": "And if I roll one?",
+        "pt": "E se tirar um?",
+        "speaker": "A",
+        "next": [
+          "r-baa19c7db74247ef"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-baa19c7db74247ef",
+        "en": "You stay there.",
+        "pt": "Você fica aí.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u13-zero-exam",
+    "level": "A2",
+    "target": "a2-u13-zero",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ef3354794c3f4b13",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — If Sam scores, he ___ (smile).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-29b5243586804b6e",
+          "value": "smiles",
+          "variants": [],
+          "why": "He pede s."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f3b2d85ec9914011",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer ficha de jogo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3e961211ffed405b",
+          "value": "token",
+          "variants": [],
+          "why": "Peça de jogo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-07b7a42619f041c3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "If a player wins, they get a key. Qual é o prêmio?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0c2e025818b48e2",
+          "value": "Uma chave.",
+          "variants": [
+            "Chave."
+          ],
+          "why": "Key indica chave."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-53db4a75b8574919",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Crie uma regra para uma casa verde.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f9686fccb4df48ad",
+          "value": "If you land on green, you win.",
+          "variants": [],
+          "why": "Use presente nas duas partes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-190ef66f51e84092",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I laugh if I lose.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-59289cf5d4b6411e",
+          "value": "Eu rio se perco.",
+          "variants": [
+            "Rio se perco.",
+            "Eu rio se perder."
+          ],
+          "why": "Laugh significa rir."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e55b4250403f4ad5",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas casas avança?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f86497efbf524ea2",
+          "value": "Três.",
+          "variants": [
+            "3"
+          ],
+          "why": "Three indica quantidade."
+        },
+        "source": "If you draw a star, you move three squares."
+      },
+      {
+        "version": 1,
+        "id": "r-b5440c4998f44044",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga uma consequência habitual de vencer.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b8d249906fae4d00",
+          "value": "If I win, I clap.",
+          "variants": [],
+          "why": "Use if e o presente."
+        }
+      }
+    ]
+  }
+}

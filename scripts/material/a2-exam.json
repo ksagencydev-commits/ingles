@@ -1,0 +1,280 @@
+{
+  "id": "a2-exam",
+  "version": 1,
+  "level": "A2",
+  "target": "a2",
+  "scope": "level",
+  "questions": [
+    {
+      "version": 1,
+      "id": "a2-exam-suitcase",
+      "skill": "Grammar",
+      "mode": "auto",
+      "weight": 10,
+      "prompt": "Complete o relato. I ___ my suitcase when the taxi arrived.",
+      "answer": {
+        "value": "was packing",
+        "why": "A chegada interrompe uma ação em andamento. Com I, use was e o verbo com ing.",
+        "variants": [],
+        "id": "a2-exam-suitcase-answer",
+        "version": 1
+      },
+      "options": [
+        "have packed",
+        "was packing",
+        "am packing",
+        "will pack"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-weather",
+      "skill": "Grammar",
+      "mode": "auto",
+      "weight": 10,
+      "prompt": "Escolha a condição que completa a promessa. If the weather ___ tomorrow, we will take the boat.",
+      "answer": {
+        "value": "improves",
+        "why": "Para essa possibilidade futura, use o presente após if. Weather pede a forma singular.",
+        "variants": [],
+        "id": "a2-exam-weather-answer",
+        "version": 1
+      },
+      "options": [
+        "improved",
+        "will improve",
+        "improves",
+        "improving"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-postpone",
+      "skill": "Vocabulary",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "O grupo adiou a reunião. Complete com um verbo de duas palavras. We ___ the meeting until Friday.",
+      "answer": {
+        "value": "put off",
+        "why": "Put off indica adiamento. A forma de put não muda no passado.",
+        "variants": [],
+        "id": "a2-exam-postpone-answer",
+        "version": 1
+      },
+      "options": [
+        "picked up",
+        "turned on",
+        "took off",
+        "put off"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-tickets",
+      "skill": "Vocabulary",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Qual expressão comunica que ainda há alguns ingressos disponíveis? We still have ___ tickets left.",
+      "answer": {
+        "value": "a few",
+        "why": "Tickets é contável. A few indica uma pequena quantidade disponível.",
+        "variants": [],
+        "id": "a2-exam-tickets-answer",
+        "version": 1
+      },
+      "options": [
+        "a few",
+        "a little",
+        "much",
+        "any"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-pool",
+      "skill": "Reading",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "The hotel pool is closed for repairs until Monday. Guests can use the sports center across the street for free. Please show your room key at its front desk. O que permite a entrada gratuita no centro esportivo?",
+      "answer": {
+        "value": "A chave do quarto",
+        "why": "Show your room key indica o que apresentar na recepção do centro.",
+        "variants": [],
+        "id": "a2-exam-pool-answer",
+        "version": 1
+      },
+      "options": [
+        "O recibo do conserto",
+        "A chave do quarto",
+        "Uma reserva para segunda",
+        "Uma foto da piscina"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-parcel",
+      "skill": "Reading",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Read the note. Sam, I left your parcel with Kim because the shop was closed. She works next door until six. After that, call her before you go to her flat. O que Sam deve fazer se quiser buscar a encomenda às sete da noite?",
+      "answer": {
+        "value": "Ligar para Kim antes de ir ao apartamento",
+        "why": "Às sete o expediente já terminou. After that introduz a instrução para esse horário.",
+        "variants": [],
+        "id": "a2-exam-parcel-answer",
+        "version": 1
+      },
+      "options": [
+        "Voltar à loja antes das seis",
+        "Esperar no trabalho de Kim",
+        "Ligar para Kim antes de ir ao apartamento"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-invite",
+      "skill": "Writing",
+      "mode": "self",
+      "weight": 5,
+      "prompt": "Escreva um convite em inglês para uma atividade de domingo. Informe um horário, proponha um ponto de encontro e peça uma resposta.",
+      "answer": {
+        "value": "Would you like to visit the market on Sunday? We can meet at the main gate at nine. Can you let me know by Friday?",
+        "why": "Confira se a atividade e o domingo estão claros, se há hora e local e se a última frase pede confirmação.",
+        "variants": [],
+        "id": "a2-exam-invite-answer",
+        "version": 1
+      }
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-review",
+      "skill": "Writing",
+      "mode": "self",
+      "weight": 5,
+      "prompt": "Escreva três frases em inglês sobre duas opções de transporte. Compare preço ou tempo e justifique sua escolha.",
+      "answer": {
+        "value": "The bus is cheaper than the train. The train takes twenty minutes. I prefer the train because I start work early.",
+        "why": "Compare os dois meios com um comparativo correto, inclua outro detalhe e ligue a preferência ao motivo.",
+        "variants": [],
+        "id": "a2-exam-review-answer",
+        "version": 1
+      }
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-experience",
+      "skill": "Translation",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Traduza para inglês usando o Present Perfect. Você já andou de bicicleta na neve?",
+      "answer": {
+        "value": "Have you ever ridden a bike in the snow?",
+        "why": "Use have antes do sujeito e o particípio ridden. Ever pergunta sobre toda a experiência até hoje.",
+        "variants": [
+          "Have you ever ridden a bicycle in the snow?",
+          "Have you ridden a bike in the snow before?",
+          "Have you ridden a bicycle in the snow before?",
+          "Have you ever cycled in the snow?",
+          "Have you ever biked in the snow?",
+          "Have you ridden a bike in the snow?",
+          "Have you ridden a bicycle in the snow?"
+        ],
+        "id": "a2-exam-experience-answer",
+        "version": 1
+      }
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-optional",
+      "skill": "Translation",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Qual tradução preserva o sentido de You don’t have to print the map, but you must save it on your phone?",
+      "answer": {
+        "value": "Você não precisa imprimir o mapa, mas deve salvá-lo no celular.",
+        "why": "Don’t have to deixa a impressão a critério da pessoa. Must indica que salvar é obrigatório.",
+        "variants": [],
+        "id": "a2-exam-optional-answer",
+        "version": 1
+      },
+      "options": [
+        "Você não pode imprimir o mapa, mas pode salvá-lo no celular.",
+        "Você precisa imprimir o mapa e salvá-lo no celular.",
+        "Você não precisa imprimir o mapa, mas deve salvá-lo no celular."
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-station",
+      "skill": "Listening",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Ouça o aviso. Em qual plataforma os passageiros devem esperar agora?",
+      "answer": {
+        "value": "Plataforma 8",
+        "why": "Instead of introduz a plataforma que deixou de valer. Oito é o novo número.",
+        "variants": [],
+        "id": "a2-exam-station-answer",
+        "version": 1
+      },
+      "options": [
+        "Plataforma 5",
+        "Plataforma 8",
+        "Plataforma 10"
+      ],
+      "source": "Attention, please. The ten o’clock train to Brighton will leave from platform eight instead of platform five. The departure time is the same."
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-payment",
+      "skill": "Listening",
+      "mode": "auto",
+      "weight": 7.5,
+      "prompt": "Ouça a mensagem de voz. O que a pessoa pede que o colega leve?",
+      "answer": {
+        "value": "Copos",
+        "why": "A pessoa já comprou bebidas e outra colega vai levar os pratos. O pedido começa com Could you bring.",
+        "variants": [],
+        "id": "a2-exam-payment-answer",
+        "version": 1
+      },
+      "options": [
+        "Pratos",
+        "Bebidas",
+        "Copos",
+        "Bolos"
+      ],
+      "source": "Hi, Ben. I’ve already bought the drinks for our picnic, and Rosa is bringing plates. Could you bring some cups? We have enough food."
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-directions",
+      "skill": "Speaking",
+      "mode": "self",
+      "weight": 5,
+      "prompt": "Em inglês, peça a um desconhecido uma informação sobre o caminho até o museu. Confirme uma direção e agradeça.",
+      "answer": {
+        "value": "Excuse me, could you tell me how to get to the museum? So I turn left at the bank, right? Thank you for your help.",
+        "why": "Confira se o pedido foi educado, se você confirmou uma direção e agradeceu de forma compreensível.",
+        "variants": [],
+        "id": "a2-exam-directions-answer",
+        "version": 1
+      }
+    },
+    {
+      "version": 1,
+      "id": "a2-exam-childhood",
+      "skill": "Speaking",
+      "mode": "self",
+      "weight": 5,
+      "prompt": "Fale em inglês por cerca de 20 segundos. Conte o que conseguia fazer na infância, o que ainda não conseguia e o que mudou.",
+      "answer": {
+        "value": "When I was seven, I could swim a little, but I couldn’t swim across the pool. My aunt taught me last summer. Now I can swim across it without a break.",
+        "why": "Verifique a diferença entre could e couldn’t, o uso de verbos na forma básica após eles e a comparação com o presente.",
+        "variants": [],
+        "id": "a2-exam-childhood-answer",
+        "version": 1
+      }
+    }
+  ]
+}

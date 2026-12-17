@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "id": "a2-u01-irregular",
+  "level": "A2",
+  "unit": "a2-u01",
+  "title": "Verbos irregulares",
+  "pt": "Uma viagem de trem",
+  "objectives": [
+    "Reconhecer formas irregulares",
+    "Relatar uma viagem"
+  ],
+  "requires": [
+    "a2-u01-regular"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-86967f690ec4438a",
+      "title": "Para que serve",
+      "body": "Ao contar uma viagem, você pode dizer I went by train. Embora went pareça uma palavra distante de go, ela representa o mesmo verbo no passado. A ideia de tempo concluído permanece igual à de traveled. A diferença aparece na maneira de formar o verbo."
+    },
+    {
+      "version": 1,
+      "id": "r-72ca12afe2f94767",
+      "title": "Como usar",
+      "body": "Aprenda cada forma dentro de uma combinação que usaria. Diga take a train e depois took a train. Alguns verbos mudam a vogal, como get e got. Outros mudam bastante, como buy e bought. Há ainda os que conservam a grafia, como put. Nesse caso, o contexto ajuda a localizar a ação no tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-f15b74f5ddfb4cf4",
+      "title": "Compare e pratique",
+      "body": "Em I saw a bridge, saw descreve algo que entrou no seu campo de visão. Em I watched a film, watched sugere atenção por algum tempo. Combine os dois tipos de passado em um relato. Diga onde foi, o que viu e como voltou. Troque I por we e perceba que went permanece igual."
+    }
+  ],
+  "table": [
+    [
+      "go",
+      "went"
+    ],
+    [
+      "take",
+      "took"
+    ],
+    [
+      "buy",
+      "bought"
+    ],
+    [
+      "see",
+      "saw"
+    ],
+    [
+      "put",
+      "put"
+    ]
+  ],
+  "summary": "Memorize o passado junto com um complemento útil.",
+  "mistakes": [
+    "Evite goed, use went.",
+    "Não acrescente ed a bought."
+  ],
+  "expressions": [
+    "on the way",
+    "by train",
+    "at sunrise"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0d2447b979194eb4",
+      "en": "I caught the early train.",
+      "pt": "Peguei o primeiro trem da manhã."
+    },
+    {
+      "version": 1,
+      "id": "r-e7775459ced147ea",
+      "en": "We left home at dawn.",
+      "pt": "Saímos de casa ao amanhecer."
+    },
+    {
+      "version": 1,
+      "id": "r-7845172c542249cb",
+      "en": "Dad brought fruit.",
+      "pt": "Papai trouxe frutas."
+    },
+    {
+      "version": 1,
+      "id": "r-84068f9150f043d7",
+      "en": "I chose a window seat.",
+      "pt": "Escolhi um assento na janela."
+    },
+    {
+      "version": 1,
+      "id": "r-df142ae899d94cbf",
+      "en": "We spent ten dollars on lunch.",
+      "pt": "Gastamos dez dólares no almoço."
+    },
+    {
+      "version": 1,
+      "id": "r-e5344daf031d4fff",
+      "en": "I met Leo on the train.",
+      "pt": "Conheci Leo no trem."
+    },
+    {
+      "version": 1,
+      "id": "r-57020e1a853e4b99",
+      "en": "Leo lost his bag.",
+      "pt": "Leo perdeu a bolsa."
+    },
+    {
+      "version": 1,
+      "id": "r-e23882319a564161",
+      "en": "We found a wallet.",
+      "pt": "Encontramos uma carteira."
+    },
+    {
+      "version": 1,
+      "id": "r-ecfe0d062fca4b04",
+      "en": "We rode bikes by the lake.",
+      "pt": "Andamos de bicicleta perto do lago."
+    },
+    {
+      "version": 1,
+      "id": "r-ce72afb85bc240d4",
+      "en": "I wrote a postcard.",
+      "pt": "Escrevi um cartão-postal."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-755ae8bd65ad4b7a",
+      "level": "A2",
+      "en": "catch",
+      "pt": "pegar",
+      "definition": "Conseguir embarcar a tempo.",
+      "pronunciation": "kétch",
+      "ipa": "/kætʃ/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-0d2447b979194eb4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "catch"
+      ],
+      "collocation": "catch a train",
+      "usage": "Conseguir embarcar a tempo.",
+      "error": "O passado é caught.",
+      "tts": "catch"
+    },
+    {
+      "version": 1,
+      "id": "r-2ca6c84d5bd04075",
+      "level": "A2",
+      "en": "leave",
+      "pt": "partir",
+      "definition": "Sair de um local.",
+      "pronunciation": "lív",
+      "ipa": "/liːv/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-e7775459ced147ea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "leave"
+      ],
+      "collocation": "leave home",
+      "usage": "Sair de um local.",
+      "error": "Não use from em leave home.",
+      "tts": "leave"
+    },
+    {
+      "version": 1,
+      "id": "r-b0cab92067df41c2",
+      "level": "A2",
+      "en": "bring",
+      "pt": "trazer",
+      "definition": "Levar algo até o ponto de referência.",
+      "pronunciation": "bríng",
+      "ipa": "/brɪŋ/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-7845172c542249cb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bring"
+      ],
+      "collocation": "bring food",
+      "usage": "Levar algo até o ponto de referência.",
+      "error": "Diferencie brought de bought, comprou.",
+      "tts": "bring"
+    },
+    {
+      "version": 1,
+      "id": "r-994b87cbc7e243b4",
+      "level": "A2",
+      "en": "choose",
+      "pt": "escolher",
+      "definition": "Decidir entre alternativas.",
+      "pronunciation": "tchúz",
+      "ipa": "/tʃuːz/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-84068f9150f043d7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "choose"
+      ],
+      "collocation": "choose a seat",
+      "usage": "Decidir entre alternativas.",
+      "error": "No passado escreva chose com um o.",
+      "tts": "choose"
+    },
+    {
+      "version": 1,
+      "id": "r-52700bd5504f4535",
+      "level": "A2",
+      "en": "spend",
+      "pt": "gastar",
+      "definition": "Usar dinheiro para uma finalidade.",
+      "pronunciation": "spénd",
+      "ipa": "/spɛnd/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-df142ae899d94cbf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spend"
+      ],
+      "collocation": "spend money on",
+      "usage": "Usar dinheiro para uma finalidade.",
+      "error": "Use on antes da compra.",
+      "tts": "spend"
+    },
+    {
+      "version": 1,
+      "id": "r-f06c932efd38494c",
+      "level": "A2",
+      "en": "meet",
+      "pt": "conhecer",
+      "definition": "Encontrar alguém pela primeira vez.",
+      "pronunciation": "mít",
+      "ipa": "/miːt/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-e5344daf031d4fff",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "meet"
+      ],
+      "collocation": "meet someone",
+      "usage": "Encontrar alguém pela primeira vez.",
+      "error": "Para já conhecer, prefira know.",
+      "tts": "meet"
+    },
+    {
+      "version": 1,
+      "id": "r-6ecc99afcf204f4b",
+      "level": "A2",
+      "en": "lose",
+      "pt": "perder",
+      "definition": "Ficar sem um objeto.",
+      "pronunciation": "lúz",
+      "ipa": "/luːz/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-57020e1a853e4b99",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lose"
+      ],
+      "collocation": "lose a bag",
+      "usage": "Ficar sem um objeto.",
+      "error": "Loose significa solto.",
+      "tts": "lose"
+    },
+    {
+      "version": 1,
+      "id": "r-6fae5e1a82bc47f0",
+      "level": "A2",
+      "en": "find",
+      "pt": "encontrar",
+      "definition": "Localizar o que estava perdido.",
+      "pronunciation": "fáind",
+      "ipa": "/faɪnd/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-e23882319a564161",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "find"
+      ],
+      "collocation": "find a wallet",
+      "usage": "Localizar o que estava perdido.",
+      "error": "Use look for para a procura.",
+      "tts": "find"
+    },
+    {
+      "version": 1,
+      "id": "r-b9e5b68a2fee4907",
+      "level": "A2",
+      "en": "ride",
+      "pt": "andar de",
+      "definition": "Deslocar-se de bicicleta.",
+      "pronunciation": "ráid",
+      "ipa": "/raɪd/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-ecfe0d062fca4b04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ride"
+      ],
+      "collocation": "ride a bike",
+      "usage": "Deslocar-se de bicicleta.",
+      "error": "Use rode para o passado.",
+      "tts": "ride"
+    },
+    {
+      "version": 1,
+      "id": "r-ba6ecb2b6ccf4ed0",
+      "level": "A2",
+      "en": "write",
+      "pt": "escrever",
+      "definition": "Registrar uma mensagem por escrito.",
+      "pronunciation": "ráit",
+      "ipa": "/raɪt/",
+      "pos": "verbo",
+      "category": "Verbos irregulares",
+      "example": "r-ce72afb85bc240d4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "write"
+      ],
+      "collocation": "write a postcard",
+      "usage": "Registrar uma mensagem por escrito.",
+      "error": "O w inicial é mudo.",
+      "tts": "write"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-512ede1e20754bed",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-755ae8bd65ad4b7a",
+      "example": "r-0d2447b979194eb4",
+      "front": "catch",
+      "back": "pegar",
+      "category": "Verbos irregulares",
+      "why": "Conseguir embarcar a tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-8752b7c942ed4740",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-2ca6c84d5bd04075",
+      "example": "r-e7775459ced147ea",
+      "front": "leave",
+      "back": "partir",
+      "category": "Verbos irregulares",
+      "why": "Sair de um local."
+    },
+    {
+      "version": 1,
+      "id": "r-c03a950f8dff4d89",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-b0cab92067df41c2",
+      "example": "r-7845172c542249cb",
+      "front": "bring",
+      "back": "trazer",
+      "category": "Verbos irregulares",
+      "why": "Levar algo até o ponto de referência."
+    },
+    {
+      "version": 1,
+      "id": "r-2b6538bf98004cc4",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-994b87cbc7e243b4",
+      "example": "r-84068f9150f043d7",
+      "front": "choose",
+      "back": "escolher",
+      "category": "Verbos irregulares",
+      "why": "Decidir entre alternativas."
+    },
+    {
+      "version": 1,
+      "id": "r-554688207ebb4e15",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-52700bd5504f4535",
+      "example": "r-df142ae899d94cbf",
+      "front": "spend",
+      "back": "gastar",
+      "category": "Verbos irregulares",
+      "why": "Usar dinheiro para uma finalidade."
+    },
+    {
+      "version": 1,
+      "id": "r-e6f0d2272ad5402d",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-f06c932efd38494c",
+      "example": "r-e5344daf031d4fff",
+      "front": "meet",
+      "back": "conhecer",
+      "category": "Verbos irregulares",
+      "why": "Encontrar alguém pela primeira vez."
+    },
+    {
+      "version": 1,
+      "id": "r-697336bef86946b1",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-6ecc99afcf204f4b",
+      "example": "r-57020e1a853e4b99",
+      "front": "lose",
+      "back": "perder",
+      "category": "Verbos irregulares",
+      "why": "Ficar sem um objeto."
+    },
+    {
+      "version": 1,
+      "id": "r-5ad9050fd7e64d7f",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-6fae5e1a82bc47f0",
+      "example": "r-e23882319a564161",
+      "front": "find",
+      "back": "encontrar",
+      "category": "Verbos irregulares",
+      "why": "Localizar o que estava perdido."
+    },
+    {
+      "version": 1,
+      "id": "r-2188c7a0333a4ce9",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-b9e5b68a2fee4907",
+      "example": "r-ecfe0d062fca4b04",
+      "front": "ride",
+      "back": "andar de",
+      "category": "Verbos irregulares",
+      "why": "Deslocar-se de bicicleta."
+    },
+    {
+      "version": 1,
+      "id": "r-e1bca4ca903b42f9",
+      "level": "A2",
+      "lesson": "a2-u01-irregular",
+      "word": "r-ba6ecb2b6ccf4ed0",
+      "example": "r-ce72afb85bc240d4",
+      "front": "write",
+      "back": "escrever",
+      "category": "Verbos irregulares",
+      "why": "Registrar uma mensagem por escrito."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f785f90ae8b94716",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escolha",
+      "prompt": "Como fica go no passado simples?",
+      "difficulty": 1,
+      "options": [
+        "gone",
+        "went",
+        "goed"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ff61b76372f84200",
+        "value": "went",
+        "variants": [],
+        "why": "A forma muda por completo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "irregular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e310b5ef92a94abf",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escolha",
+      "prompt": "We ___ from a list of seats yesterday.",
+      "difficulty": 1,
+      "options": [
+        "choose",
+        "chosen",
+        "chose"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f9ef33b97faf437b",
+        "value": "chose",
+        "variants": [],
+        "why": "Choose perde um o e muda o som."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "irregular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7389e0b214d4a30",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escolha",
+      "prompt": "Qual palavra indica comprou?",
+      "difficulty": 1,
+      "options": [
+        "bought",
+        "brought",
+        "bring"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-55dca4094a584e26",
+        "value": "bought",
+        "variants": [],
+        "why": "Brought com r significa trouxe."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "irregular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18b00c15e2f0419f",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escolha",
+      "prompt": "Qual forma serve para presente e passado?",
+      "difficulty": 1,
+      "options": [
+        "ride",
+        "put",
+        "take"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-039abbe50c2448e5",
+        "value": "put",
+        "variants": [],
+        "why": "A grafia permanece igual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "irregular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d243f41ed66e4b2d",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escolha",
+      "prompt": "I ___ a friend on the train last May.",
+      "difficulty": 1,
+      "options": [
+        "meet",
+        "meeted",
+        "met"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6ee3d9b0acce453f",
+        "value": "met",
+        "variants": [],
+        "why": "Meet perde um e."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "irregular",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c63298db1fa4b0a",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Lacuna",
+      "prompt": "They ___ (take) a bus home last night.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ee00dcb778114794",
+        "value": "took",
+        "variants": [],
+        "why": "Take muda para took."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "irregular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-996e82196c7e43f5",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Lacuna",
+      "prompt": "I ___ (see) a fox yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-312b10391f7f43c5",
+        "value": "saw",
+        "variants": [],
+        "why": "Saw é o passado de see."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "irregular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a2307f7fe49d4ce6",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Lacuna",
+      "prompt": "Leo ___ (find) his keys on Monday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-823eec7e2b4a4809",
+        "value": "found",
+        "variants": [],
+        "why": "A vogal de find muda."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "irregular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c2c511a402ef4c45",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Lacuna",
+      "prompt": "She ___ (write) to us last year.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-548b6979bb6b4d9a",
+        "value": "wrote",
+        "variants": [],
+        "why": "O w continua na escrita."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "irregular",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e600e708ef7f4e25",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escrita",
+      "prompt": "Passe We leave early ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a4fe10c78eee44aa",
+        "value": "We left early.",
+        "variants": [],
+        "why": "Leave vira left."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "irregular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-761031b200f048b6",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escrita",
+      "prompt": "Troque today por yesterday em I buy fruit today e ajuste o verbo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b165b57c3934d63",
+        "value": "I bought fruit yesterday.",
+        "variants": [
+          "Yesterday I bought fruit."
+        ],
+        "why": "Bought indica a compra concluída."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "irregular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b06cb8ab78d440f9",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Escrita",
+      "prompt": "Ordene no passado — she / her ticket / lose.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-18e45d3f4e79462e",
+        "value": "She lost her ticket.",
+        "variants": [],
+        "why": "Lost vem após o sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "irregular",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-542ff380af394050",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Tradução",
+      "prompt": "Traduza — Nós fomos de trem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e9765c7fa4a4e05",
+        "value": "We went by train.",
+        "variants": [],
+        "why": "By train dispensa artigo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "irregular",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-58a52e09caff4394",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Tradução",
+      "prompt": "Traduza — I brought a map.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a9368a6b69ef4ca1",
+        "value": "Trouxe um mapa.",
+        "variants": [
+          "Eu trouxe um mapa."
+        ],
+        "why": "Brought inclui a letra r."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "irregular",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-547834b123c142d9",
+      "level": "A2",
+      "unit": "a2-u01",
+      "lesson": "a2-u01-irregular",
+      "kind": "Tradução",
+      "prompt": "Traduza com spend — Gastei cinco dólares.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1ff08bc2056648d2",
+        "value": "I spent five dollars.",
+        "variants": [
+          "I spent $5.",
+          "I spent 5 dollars."
+        ],
+        "why": "Spent expressa gasto concluído."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "irregular",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0252a14fbab14705",
+    "en": "I got off at the wrong station and took a bus back to town.",
+    "pt": "Desci na estação errada e peguei um ônibus de volta à cidade."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-cd2412d0d4954306",
+    "level": "A2",
+    "title": "A lucky seat",
+    "en": "I chose a seat near the door. A woman sat next to me and opened a book. I knew the cover. My brother wrote that book!",
+    "pt": "Escolhi um lugar perto da porta. Uma mulher se sentou ao meu lado e abriu um livro. Reconheci a capa. Meu irmão escreveu aquele livro!",
+    "question": "Quem escreveu o livro?",
+    "answer": {
+      "version": 1,
+      "id": "r-e07b4cc77aef40a9",
+      "value": "O irmão do narrador.",
+      "variants": [
+        "O irmão.",
+        "O irmão da pessoa que conta a história."
+      ],
+      "why": "My brother identifica o autor."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "My brother identifica o autor.",
+    "minutes": 1,
+    "vocabulary": [
+      "catch",
+      "leave",
+      "bring",
+      "choose",
+      "spend",
+      "meet",
+      "lose",
+      "find",
+      "ride",
+      "write"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d5cd04529c334456",
+    "level": "A2",
+    "en": "We left at nine and got to the lake at eleven. We rode bikes until noon.",
+    "pt": "Saímos às nove e chegamos ao lago às onze. Andamos de bicicleta até o meio-dia.",
+    "question": "A que horas chegaram ao lago?",
+    "answer": {
+      "version": 1,
+      "id": "r-e60e9d18a38748ee",
+      "value": "Às onze.",
+      "variants": [
+        "Onze.",
+        "11"
+      ],
+      "why": "Got to marca a chegada."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fdebfa8312cb4b07",
+    "level": "A2",
+    "prompt": "Conte como viajou e o que viu.",
+    "en": "I took a train and saw a castle.",
+    "pt": "Peguei um trem e vi um castelo.",
+    "criteria": [
+      "Empregue took",
+      "Inclua uma descoberta com saw"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "catch",
+      "leave",
+      "bring",
+      "choose",
+      "spend",
+      "meet",
+      "lose",
+      "find",
+      "ride",
+      "write"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ad867ee661704416",
+    "level": "A2",
+    "context": "Na estação de destino",
+    "objective": "Reconhecer formas irregulares;Relatar uma viagem",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-00e38951b0024c6b",
+        "en": "How was the trip?",
+        "pt": "Como foi a viagem?",
+        "speaker": "A",
+        "next": [
+          "r-520eff42a7614bf5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-520eff42a7614bf5",
+        "en": "I met a writer!",
+        "pt": "Conheci um escritor!",
+        "speaker": "B",
+        "next": [
+          "r-a82aec3ce68f4517"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a82aec3ce68f4517",
+        "en": "What did you talk about?",
+        "pt": "Sobre o que vocês conversaram?",
+        "speaker": "A",
+        "next": [
+          "r-3463a99085214b25"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3463a99085214b25",
+        "en": "He told me about his new book.",
+        "pt": "Ele me contou sobre o novo livro dele.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u01-irregular-exam",
+    "level": "A2",
+    "target": "a2-u01-irregular",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-cd6fb9b66bfe412b",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Dê o passado de catch.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-be4435683c494ba1",
+          "value": "caught",
+          "variants": [],
+          "why": "Essa forma não recebe ed."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1e528cc2f6b94bf7",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo em inglês significa perder um objeto?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d6787e62812042a4",
+          "value": "lose",
+          "variants": [],
+          "why": "Lose se opõe a find."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-63cfa808760c4660",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben took a bus because he missed the train. Qual transporte Ben usou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2622002c835d4777",
+          "value": "Ônibus.",
+          "variants": [
+            "Um ônibus."
+          ],
+          "why": "O trem já havia partido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-129da8ed29a344b1",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Narre uma compra com bought.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fc1e844a2a2f4422",
+          "value": "I bought a return ticket.",
+          "variants": [],
+          "why": "Nomeie o produto após bought."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a3063877553e43b5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Ela escreveu um livro.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5f60fb57717b438f",
+          "value": "She wrote a book.",
+          "variants": [],
+          "why": "Wrote indica a escrita concluída."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-aec281c373234f6c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que o viajante perdeu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-50f55cce4e6e49ac",
+          "value": "O mapa.",
+          "variants": [
+            "Mapa.",
+            "Um mapa."
+          ],
+          "why": "Map é o objeto de lost."
+        },
+        "source": "I lost my map but found my ticket."
+      },
+      {
+        "version": 1,
+        "id": "r-cc3f7a9729064986",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Conte onde foi e quem conheceu.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1756173a9792482a",
+          "value": "I went to Porto and met Ana.",
+          "variants": [],
+          "why": "Use went e met em sequência."
+        }
+      }
+    ]
+  }
+}

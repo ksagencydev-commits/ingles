@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-waste",
+  "title": "Menos lixo no evento",
+  "level": "A2",
+  "context": "O clube quer reduzir o lixo na próxima festa.",
+  "objective": "Sugira uma mudança simples.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-waste-start",
+      "speaker": "Eva",
+      "en": "How can we make less waste at the next party?",
+      "pt": "Como podemos produzir menos lixo na próxima festa?",
+      "next": [
+        "a2-conversation-waste-a",
+        "a2-conversation-waste-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-waste-a",
+      "speaker": "Você",
+      "en": "Why don't we ask people to bring their own cups?",
+      "pt": "Que tal pedir que as pessoas tragam seus próprios copos?",
+      "next": [
+        "a2-conversation-waste-aend"
+      ],
+      "why": "Their own destaca que cada pessoa traz o seu."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-waste-aend",
+      "speaker": "Eva",
+      "en": "I'll put that on the invitations.",
+      "pt": "Vou colocar isso nos convites.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-waste-b",
+      "speaker": "Você",
+      "en": "We could buy juice in bigger bottles.",
+      "pt": "Poderíamos comprar suco em garrafas maiores.",
+      "next": [
+        "a2-conversation-waste-bend"
+      ],
+      "why": "Could apresenta uma possibilidade para o grupo avaliar."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-waste-bend",
+      "speaker": "Eva",
+      "en": "Yes, then we'll need fewer bottles.",
+      "pt": "Sim, assim vamos precisar de menos garrafas.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Eva",
+    "Você"
+  ],
+  "vocabulary": [
+    "waste=lixo",
+    "cup=copo"
+  ],
+  "expressions": [
+    "Why don't we ask people to bring their own cups?=Que tal pedir que as pessoas tragam seus próprios copos?",
+    "We could buy juice in bigger bottles.=Poderíamos comprar suco em garrafas maiores."
+  ]
+}

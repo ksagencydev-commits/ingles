@@ -1,0 +1,1084 @@
+{
+  "version": 1,
+  "id": "a2-u02-negative-scene",
+  "level": "A2",
+  "unit": "a2-u02",
+  "title": "Past Continuous negative",
+  "pt": "Past Continuous negativo",
+  "objectives": [
+    "Corrigir uma descrição",
+    "Usar formas negativas completas e contraídas"
+  ],
+  "requires": [
+    "a2-u02-in-progress"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-ad66b1bd2024469b",
+      "title": "Para que serve",
+      "body": "Uma testemunha diz que você estava dirigindo. Você estava no carro, mas no banco de trás. I wasn't driving corrige um detalhe específico daquela cena. A frase deixa aberta a possibilidade de você ter dirigido em outro momento."
+    },
+    {
+      "version": 1,
+      "id": "r-a0b0894b2ce847f9",
+      "title": "Como usar",
+      "body": "Coloque not logo depois de was ou were. I was not driving vira I wasn't driving. We were not speeding vira We weren't speeding. O verbo que descreve a atividade continua com ing nas duas versões."
+    },
+    {
+      "version": 1,
+      "id": "r-94850f66faea4964",
+      "title": "Compare e pratique",
+      "body": "I didn't drive yesterday nega o fato de dirigir ontem. I wasn't driving at five nega a atividade naquele horário. Pratique com uma foto de rua. Diga o que um pedestre não fazia e depois diga o que ele fazia."
+    }
+  ],
+  "table": [
+    [
+      "He was not driving",
+      "He wasn't driving"
+    ],
+    [
+      "We were not running",
+      "We weren't running"
+    ],
+    [
+      "You weren't waiting",
+      "Você não estava esperando"
+    ]
+  ],
+  "summary": "Negue o auxiliar e mantenha a atividade com ing.",
+  "mistakes": [
+    "Evite didn't was.",
+    "Não use weren't com he em um relato."
+  ],
+  "expressions": [
+    "not at all",
+    "at the time",
+    "in the back"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2d91b2a55b3b4c33",
+      "en": "I wasn't driving home.",
+      "pt": "Eu não estava dirigindo para casa."
+    },
+    {
+      "version": 1,
+      "id": "r-3357502b48df4710",
+      "en": "We weren't speeding.",
+      "pt": "Não estávamos acima do limite."
+    },
+    {
+      "version": 1,
+      "id": "r-c5137a0455444928",
+      "en": "She wasn't parking the car.",
+      "pt": "Ela não estava estacionando o carro."
+    },
+    {
+      "version": 1,
+      "id": "r-ca38348372f44df7",
+      "en": "They weren't crossing the street.",
+      "pt": "Não estavam atravessando a rua."
+    },
+    {
+      "version": 1,
+      "id": "r-ba73172bcce0421d",
+      "en": "He wasn't wearing a helmet.",
+      "pt": "Ele não estava usando capacete."
+    },
+    {
+      "version": 1,
+      "id": "r-05ab136228234531",
+      "en": "You weren't wearing a seat belt.",
+      "pt": "Você não estava usando cinto."
+    },
+    {
+      "version": 1,
+      "id": "r-e67c0fd3464c465d",
+      "en": "The passenger wasn't sleeping.",
+      "pt": "O passageiro não estava dormindo."
+    },
+    {
+      "version": 1,
+      "id": "r-be9effa5f74946a3",
+      "en": "The pedestrians weren't running.",
+      "pt": "Os pedestres não estavam correndo."
+    },
+    {
+      "version": 1,
+      "id": "r-252eb264c8804eb7",
+      "en": "The driver wasn't signaling.",
+      "pt": "O motorista não estava sinalizando."
+    },
+    {
+      "version": 1,
+      "id": "r-d11d5fd1117b4ee4",
+      "en": "I wasn't waving at you.",
+      "pt": "Eu não estava acenando para você."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-1ff34eda2d684cdb",
+      "level": "A2",
+      "en": "drive",
+      "pt": "dirigir",
+      "definition": "Conduzir um veículo.",
+      "pronunciation": "dráiv",
+      "ipa": "/draɪv/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-2d91b2a55b3b4c33",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "drive"
+      ],
+      "collocation": "drive home",
+      "usage": "Conduzir um veículo.",
+      "error": "Escreva driving sem e.",
+      "tts": "drive"
+    },
+    {
+      "version": 1,
+      "id": "r-376340bc877d4f6f",
+      "level": "A2",
+      "en": "speed",
+      "pt": "correr em excesso",
+      "definition": "Ultrapassar o limite de velocidade.",
+      "pronunciation": "spíd",
+      "ipa": "/spiːd/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-3357502b48df4710",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "speed"
+      ],
+      "collocation": "get caught speeding",
+      "usage": "Ultrapassar o limite de velocidade.",
+      "error": "Use speeding com dois es.",
+      "tts": "speed"
+    },
+    {
+      "version": 1,
+      "id": "r-e185565391f9418a",
+      "level": "A2",
+      "en": "park",
+      "pt": "estacionar",
+      "definition": "Colocar o carro numa vaga.",
+      "pronunciation": "párk",
+      "ipa": "/pɑrk/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-c5137a0455444928",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "park"
+      ],
+      "collocation": "park a car",
+      "usage": "Colocar o carro numa vaga.",
+      "error": "Aqui é verbo, não parque.",
+      "tts": "park"
+    },
+    {
+      "version": 1,
+      "id": "r-f19264cad57c4007",
+      "level": "A2",
+      "en": "cross",
+      "pt": "atravessar",
+      "definition": "Ir para o outro lado.",
+      "pronunciation": "crós",
+      "ipa": "/krɔs/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-ca38348372f44df7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cross"
+      ],
+      "collocation": "cross the street",
+      "usage": "Ir para o outro lado.",
+      "error": "Dispense through antes de the street.",
+      "tts": "cross"
+    },
+    {
+      "version": 1,
+      "id": "r-70e729ae612642d6",
+      "level": "A2",
+      "en": "helmet",
+      "pt": "capacete",
+      "definition": "Proteção para a cabeça.",
+      "pronunciation": "hél-mat",
+      "ipa": "/ˈhɛlmət/",
+      "pos": "substantivo",
+      "category": "Past Continuous negative",
+      "example": "r-ba73172bcce0421d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "helmet"
+      ],
+      "collocation": "wear a helmet",
+      "usage": "Proteção para a cabeça.",
+      "error": "Use wear para estar usando.",
+      "tts": "helmet"
+    },
+    {
+      "version": 1,
+      "id": "r-9042e96b1537447c",
+      "level": "A2",
+      "en": "seat belt",
+      "pt": "cinto de segurança",
+      "definition": "Faixa de proteção no veículo.",
+      "pronunciation": "sít bélt",
+      "ipa": "/siːt bɛlt/",
+      "pos": "substantivo",
+      "category": "Past Continuous negative",
+      "example": "r-05ab136228234531",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seat belt"
+      ],
+      "collocation": "wear a seat belt",
+      "usage": "Faixa de proteção no veículo.",
+      "error": "Use a com um cinto.",
+      "tts": "seat belt"
+    },
+    {
+      "version": 1,
+      "id": "r-82cf4cefe152431c",
+      "level": "A2",
+      "en": "passenger",
+      "pt": "passageiro",
+      "definition": "Pessoa transportada.",
+      "pronunciation": "pé-san-djer",
+      "ipa": "/ˈpæsəndʒər/",
+      "pos": "substantivo",
+      "category": "Past Continuous negative",
+      "example": "r-e67c0fd3464c465d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "passenger"
+      ],
+      "collocation": "front passenger",
+      "usage": "Pessoa transportada.",
+      "error": "O g soa como em jeans.",
+      "tts": "passenger"
+    },
+    {
+      "version": 1,
+      "id": "r-5c98f2c7bc6644a8",
+      "level": "A2",
+      "en": "pedestrian",
+      "pt": "pedestre",
+      "definition": "Pessoa a pé.",
+      "pronunciation": "pa-dés-tri-an",
+      "ipa": "/pəˈdɛstriən/",
+      "pos": "substantivo",
+      "category": "Past Continuous negative",
+      "example": "r-be9effa5f74946a3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pedestrian"
+      ],
+      "collocation": "a pedestrian crossing",
+      "usage": "Pessoa a pé.",
+      "error": "A sílaba forte é des.",
+      "tts": "pedestrian"
+    },
+    {
+      "version": 1,
+      "id": "r-12e0224a9cb84f9f",
+      "level": "A2",
+      "en": "signal",
+      "pt": "sinalizar",
+      "definition": "Avisar uma mudança de direção.",
+      "pronunciation": "síg-nal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-252eb264c8804eb7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signal"
+      ],
+      "collocation": "signal a turn",
+      "usage": "Avisar uma mudança de direção.",
+      "error": "No inglês americano, use signaling.",
+      "tts": "signal"
+    },
+    {
+      "version": 1,
+      "id": "r-0581972498df475e",
+      "level": "A2",
+      "en": "wave",
+      "pt": "acenar",
+      "definition": "Cumprimentar com a mão.",
+      "pronunciation": "uêiv",
+      "ipa": "/weɪv/",
+      "pos": "verbo",
+      "category": "Past Continuous negative",
+      "example": "r-d11d5fd1117b4ee4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wave"
+      ],
+      "collocation": "wave at someone",
+      "usage": "Cumprimentar com a mão.",
+      "error": "Use at para indicar a pessoa.",
+      "tts": "wave"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3e78b2452c4243dc",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-1ff34eda2d684cdb",
+      "example": "r-2d91b2a55b3b4c33",
+      "front": "drive",
+      "back": "dirigir",
+      "category": "Past Continuous negative",
+      "why": "Conduzir um veículo."
+    },
+    {
+      "version": 1,
+      "id": "r-82147444fd524b79",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-376340bc877d4f6f",
+      "example": "r-3357502b48df4710",
+      "front": "speed",
+      "back": "correr em excesso",
+      "category": "Past Continuous negative",
+      "why": "Ultrapassar o limite de velocidade."
+    },
+    {
+      "version": 1,
+      "id": "r-93ed8ba4876a43ad",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-e185565391f9418a",
+      "example": "r-c5137a0455444928",
+      "front": "park",
+      "back": "estacionar",
+      "category": "Past Continuous negative",
+      "why": "Colocar o carro numa vaga."
+    },
+    {
+      "version": 1,
+      "id": "r-3566114d099740d2",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-f19264cad57c4007",
+      "example": "r-ca38348372f44df7",
+      "front": "cross",
+      "back": "atravessar",
+      "category": "Past Continuous negative",
+      "why": "Ir para o outro lado."
+    },
+    {
+      "version": 1,
+      "id": "r-7e3cfce618544056",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-70e729ae612642d6",
+      "example": "r-ba73172bcce0421d",
+      "front": "helmet",
+      "back": "capacete",
+      "category": "Past Continuous negative",
+      "why": "Proteção para a cabeça."
+    },
+    {
+      "version": 1,
+      "id": "r-7c63bf269a584e50",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-9042e96b1537447c",
+      "example": "r-05ab136228234531",
+      "front": "seat belt",
+      "back": "cinto de segurança",
+      "category": "Past Continuous negative",
+      "why": "Faixa de proteção no veículo."
+    },
+    {
+      "version": 1,
+      "id": "r-adac6c1556394ea2",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-82cf4cefe152431c",
+      "example": "r-e67c0fd3464c465d",
+      "front": "passenger",
+      "back": "passageiro",
+      "category": "Past Continuous negative",
+      "why": "Pessoa transportada."
+    },
+    {
+      "version": 1,
+      "id": "r-1c4084764b2e469f",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-5c98f2c7bc6644a8",
+      "example": "r-be9effa5f74946a3",
+      "front": "pedestrian",
+      "back": "pedestre",
+      "category": "Past Continuous negative",
+      "why": "Pessoa a pé."
+    },
+    {
+      "version": 1,
+      "id": "r-bb0f5cd440384327",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-12e0224a9cb84f9f",
+      "example": "r-252eb264c8804eb7",
+      "front": "signal",
+      "back": "sinalizar",
+      "category": "Past Continuous negative",
+      "why": "Avisar uma mudança de direção."
+    },
+    {
+      "version": 1,
+      "id": "r-d7824ca78974471d",
+      "level": "A2",
+      "lesson": "a2-u02-negative-scene",
+      "word": "r-0581972498df475e",
+      "example": "r-d11d5fd1117b4ee4",
+      "front": "wave",
+      "back": "acenar",
+      "category": "Past Continuous negative",
+      "why": "Cumprimentar com a mão."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-2524c778beee44a0",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escolha",
+      "prompt": "He ___ driving. Use a negativa contraída.",
+      "difficulty": 1,
+      "options": [
+        "weren't",
+        "wasn't",
+        "didn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c30682606b674e1b",
+        "value": "wasn't",
+        "variants": [],
+        "why": "He combina com was not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative-scene",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-379631250b914a2d",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escolha",
+      "prompt": "They ___ speeding. Negue no passado contínuo.",
+      "difficulty": 1,
+      "options": [
+        "wasn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bd7c4597ed244156",
+        "value": "weren't",
+        "variants": [],
+        "why": "They pede were not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative-scene",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6fd3f33ef00f42ca",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escolha",
+      "prompt": "Qual equivale a was not?",
+      "difficulty": 1,
+      "options": [
+        "wasnt",
+        "weren't",
+        "wasn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-72b9187d7cb14e31",
+        "value": "wasn't",
+        "variants": [],
+        "why": "O apóstrofo marca a omissão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative-scene",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8628b428b12547cd",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escolha",
+      "prompt": "I wasn't ___ the car.",
+      "difficulty": 1,
+      "options": [
+        "park",
+        "parking",
+        "parked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ecc16926a60b4bdf",
+        "value": "parking",
+        "variants": [],
+        "why": "O verbo conserva ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative-scene",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b1c1932ffada4151",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escolha",
+      "prompt": "Qual nega uma atividade em curso?",
+      "difficulty": 1,
+      "options": [
+        "We waved.",
+        "We didn't wave.",
+        "We weren't waving."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c7fac502cec44e41",
+        "value": "We weren't waving.",
+        "variants": [],
+        "why": "Were recebe a negação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "negative-scene",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-203e2fa71953474c",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Lacuna",
+      "prompt": "You ___ crossing. Contraia were not.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b2bf910c8beb4904",
+        "value": "weren't",
+        "variants": [],
+        "why": "You usa were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative-scene",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df743f96a19a4d47",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Lacuna",
+      "prompt": "The bus ___ moving. Contraia was not.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b66206d716b0432e",
+        "value": "wasn't",
+        "variants": [],
+        "why": "Bus é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative-scene",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01ffdad8a92c47b7",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Lacuna",
+      "prompt": "I was ___ sleeping. Insira a negação.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c6b2b09f63d3482c",
+        "value": "not",
+        "variants": [],
+        "why": "Not vem após was."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative-scene",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1aab73348263405f",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Lacuna",
+      "prompt": "We weren't ___ (drive).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8ef18c9091c84742",
+        "value": "driving",
+        "variants": [],
+        "why": "Retire o e antes de ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "negative-scene",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1269c2abde6c46b7",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escrita",
+      "prompt": "Negue She was working.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-911b947240a44d01",
+        "value": "She wasn't working.",
+        "variants": [
+          "She was not working."
+        ],
+        "why": "Negue was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative-scene",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ccc0158dbe724248",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escrita",
+      "prompt": "Expanda They weren't waiting.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-17159cfcbfca43a7",
+        "value": "They were not waiting.",
+        "variants": [],
+        "why": "Separe were e not."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative-scene",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ec2a1520867648d3",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Escrita",
+      "prompt": "Contraia I was not looking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3f91ef8aee414f3a",
+        "value": "I wasn't looking.",
+        "variants": [],
+        "why": "Use o apóstrofo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "negative-scene",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2c25edb9723b490d",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Nós não estávamos correndo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4363d27fa1c4494b",
+        "value": "We weren't running.",
+        "variants": [
+          "We were not running."
+        ],
+        "why": "We leva were."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative-scene",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-163b59bda5e24daa",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Ela não estava dirigindo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-581cdd5dca894cd3",
+        "value": "She wasn't driving.",
+        "variants": [
+          "She was not driving."
+        ],
+        "why": "Negue was e use driving."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative-scene",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a675a1c36c2b4ba0",
+      "level": "A2",
+      "unit": "a2-u02",
+      "lesson": "a2-u02-negative-scene",
+      "kind": "Tradução",
+      "prompt": "Traduza para inglês. Ele não estava dormindo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ee84e243ab0b47e2",
+        "value": "He wasn't sleeping.",
+        "variants": [
+          "He was not sleeping."
+        ],
+        "why": "Sleeping permanece na negativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "negative-scene",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-ba66c4bf22c64159",
+    "en": "The children weren't crossing the road. They were waiting for the light.",
+    "pt": "As crianças não estavam atravessando a rua. Estavam esperando o sinal."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c83bde45cfcd406d",
+    "level": "A2",
+    "title": "Wrong car",
+    "en": "A man was waving at a green car. He wasn't waving at us. Our car was blue and we were still in the parking lot.",
+    "pt": "Um homem acenava para um carro verde. Ele não acenava para nós. Nosso carro era azul e ainda estávamos no estacionamento.",
+    "question": "Qual era a cor do nosso carro em inglês?",
+    "answer": {
+      "version": 1,
+      "id": "r-c5354e4f36f94008",
+      "value": "blue",
+      "variants": [],
+      "why": "Our car identifica o carro azul."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Our car identifica o carro azul.",
+    "minutes": 1,
+    "vocabulary": [
+      "drive",
+      "speed",
+      "park",
+      "cross",
+      "helmet",
+      "seat belt",
+      "passenger",
+      "pedestrian",
+      "signal",
+      "wave"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-4ed8487f52824454",
+    "level": "A2",
+    "en": "My uncle wasn't driving. My sister was driving and I was sitting in the back.",
+    "pt": "Meu tio não estava dirigindo. Minha irmã estava dirigindo e eu estava sentado atrás.",
+    "question": "Quem dirigia? Use duas palavras em inglês.",
+    "answer": {
+      "version": 1,
+      "id": "r-80170b77bea4403b",
+      "value": "my sister",
+      "variants": [],
+      "why": "O tio é descartado pela negativa."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-00bf4696b2f649aa",
+    "level": "A2",
+    "prompt": "Corrija alguém que achou que você dormia no ônibus.",
+    "en": "I wasn't sleeping. I was reading.",
+    "pt": "Eu não estava dormindo. Estava lendo.",
+    "criteria": [
+      "Negue a primeira ação",
+      "Informe a atividade real"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "drive",
+      "speed",
+      "park",
+      "cross",
+      "helmet",
+      "seat belt",
+      "passenger",
+      "pedestrian",
+      "signal",
+      "wave"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-fdf3f5c55c0c4e08",
+    "level": "A2",
+    "context": "Na calçada",
+    "objective": "Corrigir uma descrição;Usar formas negativas completas e contraídas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4e254ae46df047e5",
+        "en": "Were you running?",
+        "pt": "Você estava correndo?",
+        "speaker": "A",
+        "next": [
+          "r-10b95ecbae82483a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-10b95ecbae82483a",
+        "en": "No, I wasn't.",
+        "pt": "Não.",
+        "speaker": "B",
+        "next": [
+          "r-b1f8c2832e5d44a8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b1f8c2832e5d44a8",
+        "en": "And your kids?",
+        "pt": "E seus filhos?",
+        "speaker": "A",
+        "next": [
+          "r-180ae6e0367b41e9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-180ae6e0367b41e9",
+        "en": "They weren't running either.",
+        "pt": "Eles também não estavam correndo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u02-negative-scene-exam",
+    "level": "A2",
+    "target": "a2-u02-negative-scene",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-07f11ceb6e004b36",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "The girls ___ cycling. Contraia were not.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8f61137a67f44ebd",
+          "value": "weren't",
+          "variants": [],
+          "why": "Girls é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7755c2e6e4024dfd",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer capacete em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f27b6bcc21c74ed8",
+          "value": "helmet",
+          "variants": [],
+          "why": "Helmet protege a cabeça."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2fb9be696be64749",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The boys weren't playing. They were talking. Copie a ação real com ing.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a69d2427bf7547c8",
+          "value": "talking",
+          "variants": [],
+          "why": "A primeira atividade foi negada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-501c3533a8374f3b",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Negue uma atividade com I e explique a real.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4f0f2ccdf22f4451",
+          "value": "I wasn't running. I was walking.",
+          "variants": [],
+          "why": "Confira wasn't antes da primeira atividade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b8381b1e4c5d4864",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza Eles não estavam lendo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-199c5b6c512e410f",
+          "value": "They weren't reading.",
+          "variants": [
+            "They were not reading."
+          ],
+          "why": "O sujeito é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9e72864bf8234305",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem não estava andando? Diga o nome.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-019a3d02f2604ffe",
+          "value": "Jim",
+          "variants": [],
+          "why": "A negativa se refere a Jim."
+        },
+        "source": "Jim wasn't walking. Liz was walking alone."
+      },
+      {
+        "version": 1,
+        "id": "r-95195fe936ae4be6",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga que vocês não estavam trabalhando.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e797c76f17df4ad6",
+          "value": "We weren't working.",
+          "variants": [],
+          "why": "Pronuncie a negativa antes de working."
+        }
+      }
+    ]
+  }
+}

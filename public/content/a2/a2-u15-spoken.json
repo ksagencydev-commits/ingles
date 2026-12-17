@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "a2-u15-spoken",
+  "level": "A2",
+  "unit": "a2-u15",
+  "title": "Listening, Speaking e Conversation",
+  "pt": "Resolver um mal-entendido",
+  "objectives": [
+    "Captar números",
+    "Confirmar detalhes"
+  ],
+  "requires": [
+    "a2-u15-written"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-62059aa3593a4358",
+      "title": "Para que serve",
+      "body": "Quando escutar uma reserva, anote primeiro os dados principais. Separe nome, data e hora. Ouça novamente para verificar se houve uma correção com sorry ou actually."
+    },
+    {
+      "version": 1,
+      "id": "r-2eac553e53564494",
+      "title": "Como usar",
+      "body": "Para distinguir thirteen de thirty, ouça a sílaba final. Em números isolados, thirteen costuma destacar teen e thirty começa com mais força. Confira pelos algarismos se houver ruído."
+    },
+    {
+      "version": 1,
+      "id": "r-624b039eecff43aa",
+      "title": "Compare e pratique",
+      "body": "Use Did you say thirteen or thirty? para oferecer duas opções. Depois, repita o dado confirmado e espere a resposta. Em vez de adivinhar um nome, peça Could you spell that?"
+    }
+  ],
+  "table": [
+    [
+      "thirteen",
+      "treze"
+    ],
+    [
+      "thirty",
+      "trinta"
+    ],
+    [
+      "one three",
+      "um três"
+    ],
+    [
+      "three zero",
+      "três zero"
+    ]
+  ],
+  "summary": "Confirme dados importantes em voz alta.",
+  "mistakes": [
+    "Não confunda teen e ty.",
+    "Depois de did use say."
+  ],
+  "expressions": [
+    "did you say",
+    "could you repeat",
+    "let me check"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-e32629d5ad3145d8",
+      "en": "Can you clarify that?",
+      "pt": "Pode esclarecer isso?"
+    },
+    {
+      "version": 1,
+      "id": "r-36378ab651934bea",
+      "en": "I misheard the name.",
+      "pt": "Ouvi o nome errado."
+    },
+    {
+      "version": 1,
+      "id": "r-1b2dbf0fd6194d55",
+      "en": "It was a misunderstanding.",
+      "pt": "Foi um mal-entendido."
+    },
+    {
+      "version": 1,
+      "id": "r-fceb1f78405e4dd0",
+      "en": "Check the last digit.",
+      "pt": "Confira o último algarismo."
+    },
+    {
+      "version": 1,
+      "id": "r-944a0ef6a393437f",
+      "en": "My extension is ten.",
+      "pt": "Meu ramal é dez."
+    },
+    {
+      "version": 1,
+      "id": "r-dc04efad1fd6429e",
+      "en": "My surname is Bell.",
+      "pt": "Meu sobrenome é Bell."
+    },
+    {
+      "version": 1,
+      "id": "r-27109c31bdf3461f",
+      "en": "There's background noise.",
+      "pt": "Há ruído de fundo."
+    },
+    {
+      "version": 1,
+      "id": "r-843e3ece02794bc9",
+      "en": "The signal is weak.",
+      "pt": "O sinal está fraco."
+    },
+    {
+      "version": 1,
+      "id": "r-7ca445cedc014c65",
+      "en": "Please speak clearly.",
+      "pt": "Fale claramente."
+    },
+    {
+      "version": 1,
+      "id": "r-9c7ed2431d3a45ab",
+      "en": "Let me double-check.",
+      "pt": "Deixe-me conferir novamente."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-abd65a7d3d4d4599",
+      "level": "A2",
+      "en": "clarify",
+      "pt": "esclarecer",
+      "definition": "Tornar claro.",
+      "pronunciation": "clé-ra-fái",
+      "ipa": "/ˈklærəfaɪ/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-e32629d5ad3145d8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clarify"
+      ],
+      "collocation": "clarify a detail",
+      "usage": "Tornar claro.",
+      "error": "Não significa classificar.",
+      "tts": "clarify"
+    },
+    {
+      "version": 1,
+      "id": "r-a7f9289113024f11",
+      "level": "A2",
+      "en": "mishear",
+      "pt": "ouvir errado",
+      "definition": "Entender mal um som.",
+      "pronunciation": "mis-hír",
+      "ipa": "/mɪsˈhɪr/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-36378ab651934bea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mishear"
+      ],
+      "collocation": "mishear a name",
+      "usage": "Entender mal um som.",
+      "error": "Passado misheard.",
+      "tts": "mishear"
+    },
+    {
+      "version": 1,
+      "id": "r-ec21500d27804ae9",
+      "level": "A2",
+      "en": "misunderstanding",
+      "pt": "mal-entendido",
+      "definition": "Interpretação incorreta.",
+      "pronunciation": "mis-ân-der-stén-ding",
+      "ipa": "/ˌmɪsʌndɚˈstændɪŋ/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-1b2dbf0fd6194d55",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "misunderstanding"
+      ],
+      "collocation": "clear up a misunderstanding",
+      "usage": "Interpretação incorreta.",
+      "error": "Use a antes do nome.",
+      "tts": "misunderstanding"
+    },
+    {
+      "version": 1,
+      "id": "r-677a759f675d43d4",
+      "level": "A2",
+      "en": "digit",
+      "pt": "algarismo",
+      "definition": "Um símbolo numérico.",
+      "pronunciation": "djí-djit",
+      "ipa": "/ˈdɪdʒɪt/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-fceb1f78405e4dd0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "digit"
+      ],
+      "collocation": "last digit",
+      "usage": "Um símbolo numérico.",
+      "error": "Não é o número inteiro sempre.",
+      "tts": "digit"
+    },
+    {
+      "version": 1,
+      "id": "r-049239ddbc4c4da9",
+      "level": "A2",
+      "en": "extension",
+      "pt": "ramal",
+      "definition": "Número interno.",
+      "pronunciation": "ik-stén-chan",
+      "ipa": "/ɪkˈstɛnʃən/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-944a0ef6a393437f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "extension"
+      ],
+      "collocation": "phone extension",
+      "usage": "Número interno.",
+      "error": "Aqui indica telefonia.",
+      "tts": "extension"
+    },
+    {
+      "version": 1,
+      "id": "r-f82824a90e11485a",
+      "level": "A2",
+      "en": "surname",
+      "pt": "sobrenome",
+      "definition": "Nome de família.",
+      "pronunciation": "sâr-neim",
+      "ipa": "/ˈsɝneɪm/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-dc04efad1fd6429e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "surname"
+      ],
+      "collocation": "spell a surname",
+      "usage": "Nome de família.",
+      "error": "Não é primeiro nome.",
+      "tts": "surname"
+    },
+    {
+      "version": 1,
+      "id": "r-469444b9a5974ed7",
+      "level": "A2",
+      "en": "background noise",
+      "pt": "ruído de fundo",
+      "definition": "Som que interfere.",
+      "pronunciation": "bék-gráund nóiz",
+      "ipa": "/ˈbækɡraʊnd nɔɪz/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-27109c31bdf3461f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "background noise"
+      ],
+      "collocation": "loud background noise",
+      "usage": "Som que interfere.",
+      "error": "Noise é incontável aqui.",
+      "tts": "background noise"
+    },
+    {
+      "version": 1,
+      "id": "r-ddb69918041542e4",
+      "level": "A2",
+      "en": "signal",
+      "pt": "sinal",
+      "definition": "Recepção de comunicação.",
+      "pronunciation": "síg-nal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-843e3ece02794bc9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signal"
+      ],
+      "collocation": "weak signal",
+      "usage": "Recepção de comunicação.",
+      "error": "Não confunda com single.",
+      "tts": "signal"
+    },
+    {
+      "version": 1,
+      "id": "r-2731e87b916e4ba2",
+      "level": "A2",
+      "en": "clearly",
+      "pt": "claramente",
+      "definition": "De maneira inteligível.",
+      "pronunciation": "clír-li",
+      "ipa": "/ˈklɪrli/",
+      "pos": "advérbio",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-7ca445cedc014c65",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clearly"
+      ],
+      "collocation": "speak clearly",
+      "usage": "De maneira inteligível.",
+      "error": "Modifica verbo.",
+      "tts": "clearly"
+    },
+    {
+      "version": 1,
+      "id": "r-e5ab03b0d7464c7c",
+      "level": "A2",
+      "en": "double-check",
+      "pt": "conferir novamente",
+      "definition": "Verificar de novo.",
+      "pronunciation": "dâ-bol tchék",
+      "ipa": "/ˌdʌbəlˈtʃɛk/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-9c7ed2431d3a45ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "double-check"
+      ],
+      "collocation": "double-check details",
+      "usage": "Verificar de novo.",
+      "error": "Não é duplicar.",
+      "tts": "double-check"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-870c68a91a30449c",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-abd65a7d3d4d4599",
+      "example": "r-e32629d5ad3145d8",
+      "front": "clarify",
+      "back": "esclarecer",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Tornar claro."
+    },
+    {
+      "version": 1,
+      "id": "r-7f98eec4529e4145",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-a7f9289113024f11",
+      "example": "r-36378ab651934bea",
+      "front": "mishear",
+      "back": "ouvir errado",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Entender mal um som."
+    },
+    {
+      "version": 1,
+      "id": "r-b885da0eaed4436c",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-ec21500d27804ae9",
+      "example": "r-1b2dbf0fd6194d55",
+      "front": "misunderstanding",
+      "back": "mal-entendido",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Interpretação incorreta."
+    },
+    {
+      "version": 1,
+      "id": "r-6d2c72031cc042c5",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-677a759f675d43d4",
+      "example": "r-fceb1f78405e4dd0",
+      "front": "digit",
+      "back": "algarismo",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Um símbolo numérico."
+    },
+    {
+      "version": 1,
+      "id": "r-0037b4b6f1dc4598",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-049239ddbc4c4da9",
+      "example": "r-944a0ef6a393437f",
+      "front": "extension",
+      "back": "ramal",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Número interno."
+    },
+    {
+      "version": 1,
+      "id": "r-35f00af5d24142ac",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-f82824a90e11485a",
+      "example": "r-dc04efad1fd6429e",
+      "front": "surname",
+      "back": "sobrenome",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Nome de família."
+    },
+    {
+      "version": 1,
+      "id": "r-8f08c6f00adf41f9",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-469444b9a5974ed7",
+      "example": "r-27109c31bdf3461f",
+      "front": "background noise",
+      "back": "ruído de fundo",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Som que interfere."
+    },
+    {
+      "version": 1,
+      "id": "r-118cceaa39e349b1",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-ddb69918041542e4",
+      "example": "r-843e3ece02794bc9",
+      "front": "signal",
+      "back": "sinal",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Recepção de comunicação."
+    },
+    {
+      "version": 1,
+      "id": "r-46e8ad04c9e3477e",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-2731e87b916e4ba2",
+      "example": "r-7ca445cedc014c65",
+      "front": "clearly",
+      "back": "claramente",
+      "category": "Listening, Speaking e Conversation",
+      "why": "De maneira inteligível."
+    },
+    {
+      "version": 1,
+      "id": "r-995cec8f53824391",
+      "level": "A2",
+      "lesson": "a2-u15-spoken",
+      "word": "r-e5ab03b0d7464c7c",
+      "example": "r-9c7ed2431d3a45ab",
+      "front": "double-check",
+      "back": "conferir novamente",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Verificar de novo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-750d8e42e741488a",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escolha",
+      "prompt": "Did you ___ thirty?",
+      "difficulty": 1,
+      "options": [
+        "say",
+        "said",
+        "says"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b8a7676cb01040cc",
+        "value": "say",
+        "variants": [],
+        "why": "Did pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spoken",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70d961b4d98245be",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escolha",
+      "prompt": "Qual número é thirteen?",
+      "difficulty": 1,
+      "options": [
+        "13",
+        "30",
+        "3"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c6a1f1f4cd524aeb",
+        "value": "13",
+        "variants": [],
+        "why": "Teen indica dezena de dez."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spoken",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-04bc498293584b7d",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escolha",
+      "prompt": "Qual número é forty?",
+      "difficulty": 1,
+      "options": [
+        "14",
+        "40",
+        "4"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3435c89cf4f343eb",
+        "value": "40",
+        "variants": [],
+        "why": "Forty é quarenta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spoken",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d0dbfbd1faf94a39",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escolha",
+      "prompt": "Could you ___ your surname?",
+      "difficulty": 1,
+      "options": [
+        "spell",
+        "spells",
+        "spelled"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9e903cdb05f04767",
+        "value": "spell",
+        "variants": [],
+        "why": "Could pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spoken",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9574fb32abfc460f",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escolha",
+      "prompt": "Qual indica correção em Fifteen, sorry, fifty?",
+      "difficulty": 1,
+      "options": [
+        "fifty",
+        "fifteen",
+        "five"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b07a63948a494ecd",
+        "value": "fifty",
+        "variants": [],
+        "why": "Após sorry vem o dado corrigido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "spoken",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fabe613099de435a",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Lacuna",
+      "prompt": "I ___ (mishear) you yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-13db85fb4d97458e",
+        "value": "misheard",
+        "variants": [],
+        "why": "Hear vira heard."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spoken",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4a198102c4c84112",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Lacuna",
+      "prompt": "Let me ___ (check) that.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-026792952c61481c",
+        "value": "check",
+        "variants": [],
+        "why": "Após let me use base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spoken",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6b5e4153094d4300",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Lacuna",
+      "prompt": "Please speak ___ (clear). Use advérbio.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-437641c2e4f544e3",
+        "value": "clearly",
+        "variants": [],
+        "why": "Acrescente ly."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spoken",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cef43227395447ac",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Lacuna",
+      "prompt": "My last ___ is seven. Use digit.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-649bf6dcffd94d76",
+        "value": "digit",
+        "variants": [],
+        "why": "Um algarismo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "spoken",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-174fe61f8e3444ad",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escrita",
+      "prompt": "Corrija Did you said ten?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b6b4e30ab8194f81",
+        "value": "Did you say ten?",
+        "variants": [],
+        "why": "Did pede say."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spoken",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8477f7f405bf4ce4",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escrita",
+      "prompt": "Ordene — you / repeat / could / that.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6399d836817046e4",
+        "value": "Could you repeat that?",
+        "variants": [],
+        "why": "Could inicia o pedido."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spoken",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7e6954b2da84c4b",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Escrita",
+      "prompt": "Passe I hear you ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e375802a0c1c482c",
+        "value": "I heard you.",
+        "variants": [],
+        "why": "Hear vira heard."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "spoken",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b64f358395424756",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Tradução",
+      "prompt": "Traduza — Did you say thirty?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8a0e56b30ee947a4",
+        "value": "Você disse trinta?",
+        "variants": [
+          "Disse trinta?"
+        ],
+        "why": "Thirty é 30."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spoken",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ebd8bb04926454d",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Tradução",
+      "prompt": "Traduza com signal — O sinal está fraco.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f9f038f58104bab",
+        "value": "The signal is weak.",
+        "variants": [],
+        "why": "Weak indica fraco."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spoken",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95a3bccac53d42f6",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-spoken",
+      "kind": "Tradução",
+      "prompt": "Traduza — Let me check.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30a39d44e103482a",
+        "value": "Deixe-me conferir.",
+        "variants": [
+          "Deixa eu conferir.",
+          "Deixe-me verificar."
+        ],
+        "why": "Pedido de tempo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "spoken",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0c5d4c1de5604555",
+    "en": "I heard fifteen, but the receptionist said fifty. I checked the digits.",
+    "pt": "Ouvi quinze, mas a recepcionista disse cinquenta. Conferi os algarismos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-711586764e2642d8",
+    "level": "A2",
+    "title": "A phone booking",
+    "en": "I booked a room for June thirteenth. The clerk heard June thirtieth. I said one three, and she changed the booking to the correct date.",
+    "pt": "Reservei um quarto para treze de junho. A atendente ouviu trinta de junho. Disse um três e ela mudou a reserva para a data certa.",
+    "question": "Qual é o dia correto em números?",
+    "answer": {
+      "version": 1,
+      "id": "r-40559b9879b44fb4",
+      "value": "13",
+      "variants": [
+        "13 de junho"
+      ],
+      "why": "One three confirma treze."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "One three confirma treze.",
+    "minutes": 1,
+    "vocabulary": [
+      "clarify",
+      "mishear",
+      "misunderstanding",
+      "digit",
+      "extension",
+      "surname",
+      "background noise",
+      "signal",
+      "clearly",
+      "double-check"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-25267902f65042ab",
+    "level": "A2",
+    "en": "Your extension is sixteen. Sorry, sixty. That's six zero.",
+    "pt": "Seu ramal é dezesseis. Desculpe, sessenta. É seis zero.",
+    "question": "Qual é o ramal correto em números?",
+    "answer": {
+      "version": 1,
+      "id": "r-5198cb22d24a4d07",
+      "value": "60",
+      "variants": [],
+      "why": "Six zero confirma sessenta."
+    },
+    "seconds": 6,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a33203f2fa3844a1",
+    "level": "A2",
+    "prompt": "Confirme se ouviu quatorze ou quarenta.",
+    "en": "Did you say fourteen or forty?",
+    "pt": "Você disse quatorze ou quarenta?",
+    "criteria": [
+      "Use did",
+      "Contraste teen e ty"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "clarify",
+      "mishear",
+      "misunderstanding",
+      "digit",
+      "extension",
+      "surname",
+      "background noise",
+      "signal",
+      "clearly",
+      "double-check"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-cac31cf775044867",
+    "level": "A2",
+    "context": "Reserva",
+    "objective": "Captar números;Confirmar detalhes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-101cffeeb4614586",
+        "en": "Did you say fifty?",
+        "pt": "Disse cinquenta?",
+        "speaker": "A",
+        "next": [
+          "r-e28b579bd73a4e4c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e28b579bd73a4e4c",
+        "en": "No, fifteen.",
+        "pt": "Não, quinze.",
+        "speaker": "B",
+        "next": [
+          "r-c0ca001a49744dee"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c0ca001a49744dee",
+        "en": "One five?",
+        "pt": "Um cinco?",
+        "speaker": "A",
+        "next": [
+          "r-6d5e6e5bc8fd45b6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6d5e6e5bc8fd45b6",
+        "en": "That's right.",
+        "pt": "Isso mesmo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u15-spoken-exam",
+    "level": "A2",
+    "target": "a2-u15-spoken",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-903ea25439c24939",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete Could you ___ (repeat) the number?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d704e5b7ca37440f",
+          "value": "repeat",
+          "variants": [],
+          "why": "Modal pede base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-be87a033c9254481",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa ramal telefônico?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-02c4842e979146af",
+          "value": "extension",
+          "variants": [],
+          "why": "Número interno."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-03c88f333fdf4384",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "My surname is Reed. Qual o sobrenome?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-df5348b8ffc64285",
+          "value": "Reed",
+          "variants": [],
+          "why": "Surname pede nome de família."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-87e5bd88384a47a0",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça que soletrem um sobrenome.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f30ca959160b4029",
+          "value": "Could you spell your surname?",
+          "variants": [],
+          "why": "Use spell."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0729caadbae64214",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Please speak clearly.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5ef63fd7ec0348c5",
+          "value": "Por favor, fale claramente.",
+          "variants": [
+            "Fale claramente, por favor.",
+            "Fale com clareza, por favor."
+          ],
+          "why": "Clearly modifica speak."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6b8dd695cb9941d0",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é o portão correto em números?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-993f5cb1817e40d7",
+          "value": "18",
+          "variants": [],
+          "why": "One eight confirma dezoito."
+        },
+        "source": "Gate eighty, sorry, eighteen. One eight."
+      },
+      {
+        "version": 1,
+        "id": "r-643270f1f71e40f0",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça para repetir o último algarismo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-af6f54bdb7ce43c7",
+          "value": "Could you repeat the last digit?",
+          "variants": [],
+          "why": "Use last digit."
+        }
+      }
+    ]
+  }
+}

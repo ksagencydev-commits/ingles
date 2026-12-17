@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a2-u08-exam",
+  "level": "A2",
+  "target": "a2-u08",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-d32f931b68c645a3",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija They couldn't to skate.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-62ce5c5567634c15",
+        "value": "They couldn't skate.",
+        "variants": [
+          "They could not skate."
+        ],
+        "why": "Could exige verbo na forma básica."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e592dec0625d4a5b",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Diga crachá em inglês.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-b5c9a0b8abf64db2",
+        "value": "badge",
+        "variants": [],
+        "why": "É a identificação usada na roupa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ac768eb7a15a4efd",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Visitors may sketch but may not use flash. O que é proibido?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-27b6e225cd434232",
+        "value": "Usar flash.",
+        "variants": [
+          "O uso de flash.",
+          "Flash."
+        ],
+        "why": "May not indica uma regra neste aviso."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-82c88b8c45cd4125",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Relate uma habilidade antiga e um plano incerto.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-508cde0a16594cae",
+        "value": "I could dive at ten. I might swim tomorrow.",
+        "variants": [],
+        "why": "Combine could no passado e might na previsão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-96502be7e0844430",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com could — Poderia segurar esta caixa?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a14082c19fb64954",
+        "value": "Could you hold this box?",
+        "variants": [],
+        "why": "You indica quem deve segurar."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0fc7f35893e04a2f",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "O que é preciso levar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0491724a95b14b21",
+        "value": "Um lápis.",
+        "variants": [
+          "Lápis."
+        ],
+        "why": "Must estabelece o item obrigatório."
+      },
+      "source": "You must bring a pencil. You may bring a ruler too."
+    },
+    {
+      "version": 1,
+      "id": "r-165875d0ff8b4b6e",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Peça ajuda e depois solicite licença para usar um objeto.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-7e82ad3233104758",
+        "value": "Could you help me? May I use your ruler?",
+        "variants": [],
+        "why": "Distinga o pedido com you da permissão com I."
+      }
+    }
+  ]
+}

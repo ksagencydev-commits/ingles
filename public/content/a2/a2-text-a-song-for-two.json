@@ -1,0 +1,108 @@
+{
+  "id": "a2-text-a-song-for-two",
+  "version": 1,
+  "level": "A2",
+  "name": "A Song for Two",
+  "theme": "Romance",
+  "size": "Curto",
+  "counts": [
+    43,
+    44
+  ],
+  "title": "A Song for Two",
+  "genre": "Narrativa",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 43,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-song-for-two-e46b7e82",
+        "version": 1,
+        "en": "We met on a train to the coast. I was listening to music and she was reading a book.",
+        "pt": "Nós nos conhecemos em um trem para o litoral. Eu estava ouvindo música e ela estava lendo um livro.",
+        "alternatives": [
+          "Nós nos conhecemos num trem para o litoral. Eu estava ouvindo música e ela estava lendo um livro."
+        ],
+        "english": [
+          "We met on board a train to the coast. I was listening to music and she was reading a book."
+        ],
+        "synonyms": [
+          [
+            "coast",
+            "litoral"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "As duas formas com was descrevem atividades simultâneas."
+      },
+      {
+        "id": "a2-text-a-song-for-two-5be9750a",
+        "version": 1,
+        "en": "When I started singing quietly, she closed the book and sang the next line.",
+        "pt": "Quando comecei a cantar baixinho, ela fechou o livro e cantou o verso seguinte.",
+        "alternatives": [
+          "Quando comecei a cantar baixinho, ela fechou o livro e cantou o próximo verso."
+        ],
+        "english": [
+          "When I started singing softly, she closed the book and sang the next line."
+        ],
+        "synonyms": [
+          [
+            "line",
+            "verso"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Line aqui é uma parte da letra da música."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-song-for-two-008a747f",
+        "version": 1,
+        "en": "We've sung that song together every year since our wedding.",
+        "pt": "Cantamos essa música juntos todos os anos desde o nosso casamento.",
+        "alternatives": [
+          "Cantamos essa música juntos todo ano desde o nosso casamento."
+        ],
+        "english": [
+          "We have sung that song together every year since our wedding."
+        ],
+        "synonyms": [
+          [
+            "wedding",
+            "casamento"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Sung é o particípio de sing e since marca o ponto de partida."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "coast · litoral",
+    "line · verso",
+    "wedding · casamento"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-song-for-two-question",
+      "version": 1,
+      "prompt": "Onde o casal se conheceu?",
+      "value": "Em um trem.",
+      "variants": [],
+      "why": "O encontro aconteceu na viagem para o litoral."
+    }
+  ]
+}

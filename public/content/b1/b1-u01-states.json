@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "id": "b1-u01-states",
+  "level": "B1",
+  "unit": "b1-u01",
+  "title": "Stative e Dynamic Verbs",
+  "pt": "Uma degustação",
+  "objectives": [
+    "Distinguir estado e ação",
+    "Interpretar verbos de sentido variável"
+  ],
+  "requires": [
+    "b1-u01-temporary"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e3e81d6f5da84a7e",
+      "title": "Para que serve",
+      "body": "Em I think this soup needs salt, think expressa opinião. Em I'm thinking about changing the menu, descreve um processo mental em curso. Observe o sentido antes de decidir se o verbo pode aparecer no contínuo."
+    },
+    {
+      "version": 1,
+      "id": "r-7ecbe1ea9d664998",
+      "title": "Como usar",
+      "body": "Para posse, diga She has a restaurant. Para uma atividade, diga She's having lunch. Verbos como know, belong e own costumam descrever estados. Mesmo com right now, use I know the answer quando fala do conhecimento atual."
+    },
+    {
+      "version": 1,
+      "id": "r-da41fc378eb9469b",
+      "title": "Compare e pratique",
+      "body": "The sauce tastes sweet descreve uma característica percebida. The chef is tasting the sauce mostra alguém fazendo uma prova. Troque taste por smell e pense em quem percebe o cheiro e no que apresenta o aroma."
+    }
+  ],
+  "table": [
+    [
+      "I think",
+      "Acho"
+    ],
+    [
+      "I'm thinking",
+      "Estou pensando"
+    ],
+    [
+      "It tastes salty.",
+      "Tem gosto salgado."
+    ],
+    [
+      "I'm tasting it.",
+      "Estou provando."
+    ]
+  ],
+  "summary": "O significado determina se há estado ou atividade.",
+  "mistakes": [
+    "Evite I'm knowing.",
+    "Use belong to antes do dono."
+  ],
+  "expressions": [
+    "in my opinion",
+    "at present",
+    "think about"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ba6347b747e54353",
+      "en": "This knife belongs to Rita.",
+      "pt": "Esta faca pertence a Rita."
+    },
+    {
+      "version": 1,
+      "id": "r-a0cc67415a2541c1",
+      "en": "Luis owns a café.",
+      "pt": "Luis tem um café."
+    },
+    {
+      "version": 1,
+      "id": "r-dc9652c7d89c412e",
+      "en": "I owe the cook ten euros.",
+      "pt": "Devo dez euros ao cozinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-fa04bd1e988d4b28",
+      "en": "It resembles a pear.",
+      "pt": "Isso parece uma pera."
+    },
+    {
+      "version": 1,
+      "id": "r-2159421d11e249b4",
+      "en": "This cake contains nuts.",
+      "pt": "Este bolo contém castanhas."
+    },
+    {
+      "version": 1,
+      "id": "r-0bb32b6b8a364863",
+      "en": "The coffee has a rich aroma.",
+      "pt": "O café tem aroma intenso."
+    },
+    {
+      "version": 1,
+      "id": "r-9b0a213a2b76454b",
+      "en": "The sauce tastes bitter.",
+      "pt": "O molho tem gosto amargo."
+    },
+    {
+      "version": 1,
+      "id": "r-f5607aaf092e462a",
+      "en": "I'm adjusting the seasoning.",
+      "pt": "Estou ajustando o tempero."
+    },
+    {
+      "version": 1,
+      "id": "r-e89516a0154f47ae",
+      "en": "I remember this recipe book.",
+      "pt": "Lembro deste livro de receitas."
+    },
+    {
+      "version": 1,
+      "id": "r-efa9a758d8f046c0",
+      "en": "We're considering changing suppliers.",
+      "pt": "Estamos considerando mudar de fornecedores."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-af61a788c0fe4943",
+      "level": "B1",
+      "en": "belong to",
+      "pt": "pertencer a",
+      "definition": "Indicar o proprietário.",
+      "pronunciation": "bi-lón tú",
+      "ipa": "/bɪˈlɔŋ tuː/",
+      "pos": "expressão",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-ba6347b747e54353",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "belong to"
+      ],
+      "collocation": "belong to someone",
+      "usage": "Indicar o proprietário.",
+      "error": "Inclua to.",
+      "tts": "belong to"
+    },
+    {
+      "version": 1,
+      "id": "r-9b71536c057d4e67",
+      "level": "B1",
+      "en": "own",
+      "pt": "possuir",
+      "definition": "Ter como propriedade.",
+      "pronunciation": "ôun",
+      "ipa": "/oʊn/",
+      "pos": "verbo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-a0cc67415a2541c1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "own"
+      ],
+      "collocation": "own a café",
+      "usage": "Ter como propriedade.",
+      "error": "Não confunda com owe.",
+      "tts": "own"
+    },
+    {
+      "version": 1,
+      "id": "r-a7dbfeb8aea04d02",
+      "level": "B1",
+      "en": "owe",
+      "pt": "dever",
+      "definition": "Ter uma dívida.",
+      "pronunciation": "ôu",
+      "ipa": "/oʊ/",
+      "pos": "verbo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-dc9652c7d89c412e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "owe"
+      ],
+      "collocation": "owe someone money",
+      "usage": "Ter uma dívida.",
+      "error": "Sem n no final.",
+      "tts": "owe"
+    },
+    {
+      "version": 1,
+      "id": "r-8e2ef8fbea754bcd",
+      "level": "B1",
+      "en": "resemble",
+      "pt": "parecer-se com",
+      "definition": "Ter aparência semelhante.",
+      "pronunciation": "ri-zém-bol",
+      "ipa": "/rɪˈzɛmbəl/",
+      "pos": "verbo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-fa04bd1e988d4b28",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resemble"
+      ],
+      "collocation": "resemble a pear",
+      "usage": "Ter aparência semelhante.",
+      "error": "Não use to depois.",
+      "tts": "resemble"
+    },
+    {
+      "version": 1,
+      "id": "r-763598ddcf6a4ca6",
+      "level": "B1",
+      "en": "contain",
+      "pt": "conter",
+      "definition": "Ter um ingrediente.",
+      "pronunciation": "can-têin",
+      "ipa": "/kənˈteɪn/",
+      "pos": "verbo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-2159421d11e249b4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "contain"
+      ],
+      "collocation": "contain nuts",
+      "usage": "Ter um ingrediente.",
+      "error": "Use contains com it.",
+      "tts": "contain"
+    },
+    {
+      "version": 1,
+      "id": "r-b9fc8ebad44a430d",
+      "level": "B1",
+      "en": "aroma",
+      "pt": "aroma",
+      "definition": "Cheiro característico.",
+      "pronunciation": "a-rôu-ma",
+      "ipa": "/əˈroʊmə/",
+      "pos": "substantivo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-0bb32b6b8a364863",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "aroma"
+      ],
+      "collocation": "rich aroma",
+      "usage": "Cheiro característico.",
+      "error": "Use an.",
+      "tts": "aroma"
+    },
+    {
+      "version": 1,
+      "id": "r-1912c97b83314a75",
+      "level": "B1",
+      "en": "bitter",
+      "pt": "amargo",
+      "definition": "Sabor como café sem açúcar.",
+      "pronunciation": "bí-ter",
+      "ipa": "/ˈbɪtər/",
+      "pos": "adjetivo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-9b0a213a2b76454b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bitter"
+      ],
+      "collocation": "taste bitter",
+      "usage": "Sabor como café sem açúcar.",
+      "error": "Não confunda com sour.",
+      "tts": "bitter"
+    },
+    {
+      "version": 1,
+      "id": "r-3f77f806ab1c47da",
+      "level": "B1",
+      "en": "seasoning",
+      "pt": "tempero",
+      "definition": "Ingrediente que realça o sabor.",
+      "pronunciation": "sí-za-nin",
+      "ipa": "/ˈsiːzənɪŋ/",
+      "pos": "substantivo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-f5607aaf092e462a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seasoning"
+      ],
+      "collocation": "adjust the seasoning",
+      "usage": "Ingrediente que realça o sabor.",
+      "error": "Season aqui é temperar.",
+      "tts": "seasoning"
+    },
+    {
+      "version": 1,
+      "id": "r-26912e1740fb4e43",
+      "level": "B1",
+      "en": "recipe book",
+      "pt": "livro de receitas",
+      "definition": "Coletânea de receitas.",
+      "pronunciation": "ré-sa-pi buk",
+      "ipa": "/ˈrɛsəpi bʊk/",
+      "pos": "substantivo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-e89516a0154f47ae",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recipe book"
+      ],
+      "collocation": "open a recipe book",
+      "usage": "Coletânea de receitas.",
+      "error": "Recipe tem três sílabas.",
+      "tts": "recipe book"
+    },
+    {
+      "version": 1,
+      "id": "r-4c37b127e3dd446b",
+      "level": "B1",
+      "en": "consider",
+      "pt": "considerar",
+      "definition": "Avaliar uma possibilidade.",
+      "pronunciation": "can-sí-der",
+      "ipa": "/kənˈsɪdər/",
+      "pos": "verbo",
+      "category": "Stative e Dynamic Verbs",
+      "example": "r-efa9a758d8f046c0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "consider"
+      ],
+      "collocation": "consider changing",
+      "usage": "Avaliar uma possibilidade.",
+      "error": "Use ing na ação seguinte.",
+      "tts": "consider"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-96d5e1b35c364c66",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-af61a788c0fe4943",
+      "example": "r-ba6347b747e54353",
+      "front": "belong to",
+      "back": "pertencer a",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Indicar o proprietário."
+    },
+    {
+      "version": 1,
+      "id": "r-fbfaf7a1da974787",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-9b71536c057d4e67",
+      "example": "r-a0cc67415a2541c1",
+      "front": "own",
+      "back": "possuir",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Ter como propriedade."
+    },
+    {
+      "version": 1,
+      "id": "r-05ad4aa83eed4ab9",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-a7dbfeb8aea04d02",
+      "example": "r-dc9652c7d89c412e",
+      "front": "owe",
+      "back": "dever",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Ter uma dívida."
+    },
+    {
+      "version": 1,
+      "id": "r-26ae06eb87744ee1",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-8e2ef8fbea754bcd",
+      "example": "r-fa04bd1e988d4b28",
+      "front": "resemble",
+      "back": "parecer-se com",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Ter aparência semelhante."
+    },
+    {
+      "version": 1,
+      "id": "r-17e7ea25ce3f4da1",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-763598ddcf6a4ca6",
+      "example": "r-2159421d11e249b4",
+      "front": "contain",
+      "back": "conter",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Ter um ingrediente."
+    },
+    {
+      "version": 1,
+      "id": "r-b9a59fae692b4884",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-b9fc8ebad44a430d",
+      "example": "r-0bb32b6b8a364863",
+      "front": "aroma",
+      "back": "aroma",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Cheiro característico."
+    },
+    {
+      "version": 1,
+      "id": "r-e4e3d5150b684a5b",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-1912c97b83314a75",
+      "example": "r-9b0a213a2b76454b",
+      "front": "bitter",
+      "back": "amargo",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Sabor como café sem açúcar."
+    },
+    {
+      "version": 1,
+      "id": "r-e7d02046e64f48e3",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-3f77f806ab1c47da",
+      "example": "r-f5607aaf092e462a",
+      "front": "seasoning",
+      "back": "tempero",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Ingrediente que realça o sabor."
+    },
+    {
+      "version": 1,
+      "id": "r-7ecf158fb5714d25",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-26912e1740fb4e43",
+      "example": "r-e89516a0154f47ae",
+      "front": "recipe book",
+      "back": "livro de receitas",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Coletânea de receitas."
+    },
+    {
+      "version": 1,
+      "id": "r-77a914f3cd984579",
+      "level": "B1",
+      "lesson": "b1-u01-states",
+      "word": "r-4c37b127e3dd446b",
+      "example": "r-efa9a758d8f046c0",
+      "front": "consider",
+      "back": "considerar",
+      "category": "Stative e Dynamic Verbs",
+      "why": "Avaliar uma possibilidade."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7f585c3dd9df4015",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escolha",
+      "prompt": "I ___ this dish needs salt. (opinião)",
+      "difficulty": 2,
+      "options": [
+        "am thinking",
+        "think",
+        "thinking"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f3f025a5e71241b1",
+        "value": "think",
+        "variants": [],
+        "why": "Opinião pede forma simples."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "states",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a3548a161134d10",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escolha",
+      "prompt": "The chef ___ the soup right now. (ação)",
+      "difficulty": 2,
+      "options": [
+        "tastes like",
+        "is tasting",
+        "is tasted"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-823816b02c3d4885",
+        "value": "is tasting",
+        "variants": [],
+        "why": "Prova em curso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "states",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f3ff6a60b8884e05",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escolha",
+      "prompt": "This jar ___ sugar.",
+      "difficulty": 2,
+      "options": [
+        "is containing",
+        "contains",
+        "contain"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a94836af6140498b",
+        "value": "contains",
+        "variants": [],
+        "why": "Composição é estado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "states",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-43ab25cfc3124171",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escolha",
+      "prompt": "Qual indica posse?",
+      "difficulty": 2,
+      "options": [
+        "She's having tea.",
+        "She has a café.",
+        "She's opening a café."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1887ba99e59b4091",
+        "value": "She has a café.",
+        "variants": [],
+        "why": "Has mostra propriedade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "states",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11c9dca78b964fc0",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escolha",
+      "prompt": "The plates ___ to our neighbor.",
+      "difficulty": 2,
+      "options": [
+        "belongs",
+        "are belonging",
+        "belong"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1d76ccd19efa443d",
+        "value": "belong",
+        "variants": [],
+        "why": "Plates é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "states",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d6bf44cb4454b20",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Lacuna",
+      "prompt": "She ___ (own) three restaurants.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a4fea1466e804653",
+        "value": "owns",
+        "variants": [],
+        "why": "Posse pede simples."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "states",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bd2698e79a24cf9",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Lacuna",
+      "prompt": "I'm ___ (think) about a new menu.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57fd63d23de34f7f",
+        "value": "thinking",
+        "variants": [],
+        "why": "Processo em curso."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "states",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b6351a4e7bd4b01",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Lacuna",
+      "prompt": "The soup ___ (smell) wonderful.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5ace3601be094716",
+        "value": "smells",
+        "variants": [],
+        "why": "Característica percebida."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "states",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e29004fef984d3b",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Lacuna",
+      "prompt": "He is ___ (have) lunch now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b627c1fe299044cc",
+        "value": "having",
+        "variants": [],
+        "why": "Atividade, retire e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "states",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35d083409481450d",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escrita",
+      "prompt": "Corrija — I'm knowing the owner.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b5602614f4564337",
+        "value": "I know the owner.",
+        "variants": [],
+        "why": "Know indica estado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "states",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-201f5a6462c34ebc",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escrita",
+      "prompt": "Reescreva This cup is mine com belong.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c522267f174c402e",
+        "value": "This cup belongs to me.",
+        "variants": [],
+        "why": "Use to me."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "states",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f287039cbfea440b",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Escrita",
+      "prompt": "Passe para a ação em curso — She tastes the tea.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a78a216267c403a",
+        "value": "She's tasting the tea.",
+        "variants": [
+          "She is tasting the tea."
+        ],
+        "why": "Prova deliberada."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "states",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92ca1362ec6b4c4f",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Tradução",
+      "prompt": "Traduza com think — Acho que você tem razão.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-588c7c4f0d2f4a7c",
+        "value": "I think you're right.",
+        "variants": [
+          "I think you are right.",
+          "I think that you're right."
+        ],
+        "why": "Opinião no presente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "states",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7bf86d8d855b48c4",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Tradução",
+      "prompt": "Traduza — This smells like coffee.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e74827c77f04d9a",
+        "value": "Isto tem cheiro de café.",
+        "variants": [
+          "Isso tem cheiro de café."
+        ],
+        "why": "Like introduz a comparação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "states",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc38350eb26a40f9",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-states",
+      "kind": "Tradução",
+      "prompt": "Traduza com own — Ela possui duas lojas.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e916f4419c6745bc",
+        "value": "She owns two stores.",
+        "variants": [
+          "She owns two shops."
+        ],
+        "why": "Use owns."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "states",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1723fe5501174560",
+    "en": "I think the soup tastes fine, but the chef is thinking about adding more pepper.",
+    "pt": "Acho que a sopa está boa, mas o chef está pensando em acrescentar mais pimenta."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-747118cfd6b047b2",
+    "level": "B1",
+    "title": "Family business",
+    "en": "The bakery belongs to my aunt. She's having coffee with a new supplier today because she thinks our flour costs too much.",
+    "pt": "A padaria pertence à minha tia. Hoje ela está tomando café com um novo fornecedor porque acha que nossa farinha custa caro demais.",
+    "question": "Qual produto ela considera caro?",
+    "answer": {
+      "version": 1,
+      "id": "r-b13234a821c144f6",
+      "value": "A farinha.",
+      "variants": [
+        "Farinha."
+      ],
+      "why": "Flour é o sujeito de costs."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Flour é o sujeito de costs.",
+    "minutes": 1,
+    "vocabulary": [
+      "belong to",
+      "own",
+      "owe",
+      "resemble",
+      "contain",
+      "aroma",
+      "bitter",
+      "seasoning",
+      "recipe book",
+      "consider"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-aa63248ced704d28",
+    "level": "B1",
+    "en": "I know the sauce contains lemon. I'm tasting it now to check how sour it is.",
+    "pt": "Sei que o molho contém limão. Estou provando agora para conferir a acidez.",
+    "question": "Qual ingrediente já é conhecido?",
+    "answer": {
+      "version": 1,
+      "id": "r-7ba821b69bac4cd0",
+      "value": "Limão.",
+      "variants": [
+        "O limão."
+      ],
+      "why": "Know indica informação conhecida."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-5a550ce8492c49be",
+    "level": "B1",
+    "prompt": "Descreva uma opinião e uma ação com think.",
+    "en": "I think it's good. I'm thinking about buying it.",
+    "pt": "Acho bom. Estou pensando em comprar.",
+    "criteria": [
+      "Use think simples",
+      "Use thinking about"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "belong to",
+      "own",
+      "owe",
+      "resemble",
+      "contain",
+      "aroma",
+      "bitter",
+      "seasoning",
+      "recipe book",
+      "consider"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8a8e9107d17f4908",
+    "level": "B1",
+    "context": "No balcão",
+    "objective": "Distinguir estado e ação;Interpretar verbos de sentido variável",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6a09e758754b405a",
+        "en": "Does this cake contain milk?",
+        "pt": "Este bolo contém leite?",
+        "speaker": "A",
+        "next": [
+          "r-11ecd483d80d48ce"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-11ecd483d80d48ce",
+        "en": "I think so.",
+        "pt": "Acho que sim.",
+        "speaker": "B",
+        "next": [
+          "r-5799cbeef1564fe0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5799cbeef1564fe0",
+        "en": "Can you check?",
+        "pt": "Pode conferir?",
+        "speaker": "A",
+        "next": [
+          "r-93db907d7dbe4114"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-93db907d7dbe4114",
+        "en": "I'm reading the recipe now.",
+        "pt": "Estou lendo a receita agora.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u01-states-exam",
+    "level": "B1",
+    "target": "b1-u01-states",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-14c5cae3299c4305",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Corrija a posse — She is owning a bakery.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a7dff15294bd45e9",
+          "value": "She owns a bakery.",
+          "variants": [],
+          "why": "Own é estado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cad29cc6bbc848b8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual verbo significa dever dinheiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-df12a1bce5ab46f5",
+          "value": "owe",
+          "variants": [],
+          "why": "Não confunda com own."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2260f1a29fda4ed3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The chef is smelling the bread. Quem verifica o aroma?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-836dcfded46b48bd",
+          "value": "O chef.",
+          "variants": [
+            "Chef.",
+            "O cozinheiro."
+          ],
+          "why": "Ação intencional."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-df53574c0e5a43db",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Use have para descrever uma atividade agora.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6d5f32c82350436f",
+          "value": "I'm having breakfast.",
+          "variants": [],
+          "why": "Use am having."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d9425ad92bf546a4",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It belongs to me.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7f385d4d43fc4568",
+          "value": "Isso me pertence.",
+          "variants": [
+            "É meu.",
+            "Pertence a mim."
+          ],
+          "why": "Belong to indica posse."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8eb21ed72aef44c0",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que estão considerando mudar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a167fac758d549de",
+          "value": "O cardápio.",
+          "variants": [
+            "Cardápio.",
+            "Menu."
+          ],
+          "why": "Menu é objeto de changing."
+        },
+        "source": "We like our chef, but we're considering changing the menu."
+      },
+      {
+        "version": 1,
+        "id": "r-0c746e777eae4638",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva sabor e degustação.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-18716844f7a44401",
+          "value": "The coffee tastes bitter. I'm tasting a different one.",
+          "variants": [],
+          "why": "Alterne estado e ação."
+        }
+      }
+    ]
+  }
+}

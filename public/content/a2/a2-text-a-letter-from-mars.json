@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-a-letter-from-mars",
+  "version": 1,
+  "level": "A2",
+  "name": "A Letter from Mars",
+  "theme": "Ficção científica",
+  "size": "Curto",
+  "counts": [
+    45,
+    47
+  ],
+  "title": "A Letter from Mars",
+  "genre": "Carta",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 45,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-letter-from-mars-5f1534a0",
+        "version": 1,
+        "en": "Dear Maya, your painting has finally arrived! I've put it above my bed here on Mars.",
+        "pt": "Querida Maya, sua pintura finalmente chegou! Coloquei a pintura acima da minha cama aqui em Marte.",
+        "alternatives": [
+          "Querida Maya, sua pintura finalmente chegou! Coloquei a pintura sobre a minha cama aqui em Marte."
+        ],
+        "english": [
+          "Dear Maya, your painting has finally arrived! I have put it above my bed here on Mars."
+        ],
+        "synonyms": [
+          [
+            "painting",
+            "pintura"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "O resultado de put continua visível no quarto."
+      },
+      {
+        "id": "a2-text-a-letter-from-mars-ebde0f09",
+        "version": 1,
+        "en": "I see red dust every morning, so your blue sky makes me happy.",
+        "pt": "Vejo poeira vermelha toda manhã, então seu céu azul me deixa feliz.",
+        "alternatives": [
+          "Vejo poeira vermelha todas as manhãs, então seu céu azul me deixa feliz."
+        ],
+        "english": [
+          "I see red dust each morning, so your blue sky makes me happy."
+        ],
+        "synonyms": [
+          [
+            "dust",
+            "poeira"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Make seguido de pessoa e adjetivo descreve o efeito sobre alguém."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-letter-from-mars-b48642aa",
+        "version": 1,
+        "en": "Please tell Dad that his two daughters can still share a room, even on different planets.",
+        "pt": "Por favor, diga ao papai que as duas filhas dele ainda podem dividir um quarto, mesmo em planetas diferentes.",
+        "alternatives": [
+          "Por favor, diga ao papai que as duas filhas dele ainda podem compartilhar um quarto, mesmo em planetas diferentes."
+        ],
+        "english": [
+          "Please let Dad know that his two daughters can still share a room, even on different planets."
+        ],
+        "synonyms": [
+          [
+            "share",
+            "dividir"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 34,
+        "why": "Even destaca uma situação inesperada."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "painting · pintura",
+    "dust · poeira",
+    "share · dividir"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-letter-from-mars-question",
+      "version": 1,
+      "prompt": "De que cor é o céu na pintura?",
+      "value": "Azul.",
+      "variants": [],
+      "why": "A irmã pintou o céu da Terra para a narradora."
+    }
+  ]
+}

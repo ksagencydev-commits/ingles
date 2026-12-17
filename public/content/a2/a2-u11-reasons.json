@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "a2-u11-reasons",
+  "level": "A2",
+  "unit": "a2-u11",
+  "title": "Because e Because Of",
+  "pt": "Imprevistos na viagem",
+  "objectives": [
+    "Indicar causas",
+    "Escolher a estrutura da justificativa"
+  ],
+  "requires": [
+    "a2-u11-joining"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1dd57a98119c4059",
+      "title": "Para que serve",
+      "body": "I was late because the bus broke down conta por que houve atraso. Depois de because, apresente uma oração com sujeito e verbo. Aqui the bus é o sujeito e broke down descreve o problema."
+    },
+    {
+      "version": 1,
+      "id": "r-a1ac4458b8d34c3f",
+      "title": "Como usar",
+      "body": "Com because of, use um nome ou grupo nominal. We stopped because of the rain resume a causa em the rain. Para apresentar o mesmo fato com verbo, diga We stopped because it was raining."
+    },
+    {
+      "version": 1,
+      "id": "r-12e0165d18e54352",
+      "title": "Compare e pratique",
+      "body": "A causa também pode abrir a frase. Because of the fog, we waited inside. Repare na vírgula após a parte inicial. Experimente explicar uma mudança de plano usando primeiro uma ação e depois o nome do problema."
+    }
+  ],
+  "table": [
+    [
+      "oração",
+      "because it snowed"
+    ],
+    [
+      "nome",
+      "because of the snow"
+    ],
+    [
+      "oração negativa",
+      "because I didn't know"
+    ],
+    [
+      "pronome",
+      "because of me"
+    ]
+  ],
+  "summary": "Verifique se a causa contém uma oração ou um grupo nominal.",
+  "mistakes": [
+    "Evite because of it rained.",
+    "Não omita of antes de the rain."
+  ],
+  "expressions": [
+    "because of traffic",
+    "because I was late",
+    "because of us"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b8c0e2d9da6048b7",
+      "en": "We had a long delay.",
+      "pt": "Tivemos um grande atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-341b30940ac446ba",
+      "en": "The bus broke down.",
+      "pt": "O ônibus quebrou."
+    },
+    {
+      "version": 1,
+      "id": "r-dbac2443a1594b31",
+      "en": "We stopped because of a breakdown.",
+      "pt": "Paramos por causa de uma pane."
+    },
+    {
+      "version": 1,
+      "id": "r-0a2b62a1e07842bd",
+      "en": "We were late because of roadworks.",
+      "pt": "Atrasamos por causa das obras."
+    },
+    {
+      "version": 1,
+      "id": "r-dd3ebb80eed244ec",
+      "en": "We took a detour.",
+      "pt": "Fizemos um desvio."
+    },
+    {
+      "version": 1,
+      "id": "r-375caa3cbb124e92",
+      "en": "We got stuck in a traffic jam.",
+      "pt": "Ficamos presos num engarrafamento."
+    },
+    {
+      "version": 1,
+      "id": "r-3edd83257d21477a",
+      "en": "I had a flat tire.",
+      "pt": "Tive um pneu furado."
+    },
+    {
+      "version": 1,
+      "id": "r-691eaacd68a6414a",
+      "en": "There was a rail strike.",
+      "pt": "Houve greve ferroviária."
+    },
+    {
+      "version": 1,
+      "id": "r-19e719e6e0514f22",
+      "en": "We had a cancellation.",
+      "pt": "Tivemos um cancelamento."
+    },
+    {
+      "version": 1,
+      "id": "r-2a13e1af597e4bd5",
+      "en": "I missed my train.",
+      "pt": "Perdi o trem."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7c2825c8228e4c5f",
+      "level": "A2",
+      "en": "delay",
+      "pt": "atraso",
+      "definition": "Espera além do previsto.",
+      "pronunciation": "di-lêi",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-b8c0e2d9da6048b7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "delay"
+      ],
+      "collocation": "long delay",
+      "usage": "Espera além do previsto.",
+      "error": "Use a antes de long delay.",
+      "tts": "delay"
+    },
+    {
+      "version": 1,
+      "id": "r-0ca33d4ea6e84bb4",
+      "level": "A2",
+      "en": "break down",
+      "pt": "quebrar",
+      "definition": "Parar de funcionar.",
+      "pronunciation": "brêik dáun",
+      "ipa": "/breɪk daʊn/",
+      "pos": "expressão",
+      "category": "Because e Because Of",
+      "example": "r-341b30940ac446ba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "break down"
+      ],
+      "collocation": "cars break down",
+      "usage": "Parar de funcionar.",
+      "error": "O passado é broke down.",
+      "tts": "break down"
+    },
+    {
+      "version": 1,
+      "id": "r-4c3a0ba4f1084824",
+      "level": "A2",
+      "en": "breakdown",
+      "pt": "pane",
+      "definition": "Falha de funcionamento.",
+      "pronunciation": "brêik-dáun",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-dbac2443a1594b31",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "breakdown"
+      ],
+      "collocation": "engine breakdown",
+      "usage": "Falha de funcionamento.",
+      "error": "O nome é escrito junto.",
+      "tts": "breakdown"
+    },
+    {
+      "version": 1,
+      "id": "r-7fa3ca65b39c4622",
+      "level": "A2",
+      "en": "roadworks",
+      "pt": "obras na via",
+      "definition": "Reparos na estrada.",
+      "pronunciation": "rôud-uêrks",
+      "ipa": "/ˈroʊdwɜrks/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-0a2b62a1e07842bd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roadworks"
+      ],
+      "collocation": "major roadworks",
+      "usage": "Reparos na estrada.",
+      "error": "Mantenha s final.",
+      "tts": "roadworks"
+    },
+    {
+      "version": 1,
+      "id": "r-72fa813704984246",
+      "level": "A2",
+      "en": "detour",
+      "pt": "desvio",
+      "definition": "Rota alternativa provisória.",
+      "pronunciation": "dí-tur",
+      "ipa": "/ˈdiːtʊr/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-dd3ebb80eed244ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "detour"
+      ],
+      "collocation": "take a detour",
+      "usage": "Rota alternativa provisória.",
+      "error": "Use take com detour.",
+      "tts": "detour"
+    },
+    {
+      "version": 1,
+      "id": "r-1ae38053ba66481f",
+      "level": "A2",
+      "en": "traffic jam",
+      "pt": "engarrafamento",
+      "definition": "Fila de veículos parados.",
+      "pronunciation": "tré-fik djém",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-375caa3cbb124e92",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "traffic jam"
+      ],
+      "collocation": "a traffic jam",
+      "usage": "Fila de veículos parados.",
+      "error": "Traffic sozinho não leva a.",
+      "tts": "traffic jam"
+    },
+    {
+      "version": 1,
+      "id": "r-e592ad9f484d4a07",
+      "level": "A2",
+      "en": "flat tire",
+      "pt": "pneu furado",
+      "definition": "Pneu sem ar suficiente.",
+      "pronunciation": "flét tái-er",
+      "ipa": "/flæt taɪər/",
+      "pos": "expressão",
+      "category": "Because e Because Of",
+      "example": "r-3edd83257d21477a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flat tire"
+      ],
+      "collocation": "have a flat tire",
+      "usage": "Pneu sem ar suficiente.",
+      "error": "No Reino Unido escreve-se tyre.",
+      "tts": "flat tire"
+    },
+    {
+      "version": 1,
+      "id": "r-10bcf716a5f34dc1",
+      "level": "A2",
+      "en": "strike",
+      "pt": "greve",
+      "definition": "Paralisação de trabalhadores.",
+      "pronunciation": "stráik",
+      "ipa": "/straɪk/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-691eaacd68a6414a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strike"
+      ],
+      "collocation": "rail strike",
+      "usage": "Paralisação de trabalhadores.",
+      "error": "Use on em on strike.",
+      "tts": "strike"
+    },
+    {
+      "version": 1,
+      "id": "r-833eec59d971497b",
+      "level": "A2",
+      "en": "cancellation",
+      "pt": "cancelamento",
+      "definition": "Retirada de um serviço programado.",
+      "pronunciation": "cén-sa-lêi-chan",
+      "ipa": "/ˌkænsəˈleɪʃən/",
+      "pos": "substantivo",
+      "category": "Because e Because Of",
+      "example": "r-19e719e6e0514f22",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cancellation"
+      ],
+      "collocation": "flight cancellation",
+      "usage": "Retirada de um serviço programado.",
+      "error": "Use dois l nesta grafia.",
+      "tts": "cancellation"
+    },
+    {
+      "version": 1,
+      "id": "r-4c1761bcf9f043a7",
+      "level": "A2",
+      "en": "miss",
+      "pt": "perder",
+      "definition": "Chegar tarde para embarcar.",
+      "pronunciation": "mís",
+      "ipa": "/mɪs/",
+      "pos": "verbo",
+      "category": "Because e Because Of",
+      "example": "r-2a13e1af597e4bd5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "miss"
+      ],
+      "collocation": "miss a train",
+      "usage": "Chegar tarde para embarcar.",
+      "error": "Não use lose neste sentido.",
+      "tts": "miss"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-bdadefab04914726",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-7c2825c8228e4c5f",
+      "example": "r-b8c0e2d9da6048b7",
+      "front": "delay",
+      "back": "atraso",
+      "category": "Because e Because Of",
+      "why": "Espera além do previsto."
+    },
+    {
+      "version": 1,
+      "id": "r-4d73eb8bbb464fa4",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-0ca33d4ea6e84bb4",
+      "example": "r-341b30940ac446ba",
+      "front": "break down",
+      "back": "quebrar",
+      "category": "Because e Because Of",
+      "why": "Parar de funcionar."
+    },
+    {
+      "version": 1,
+      "id": "r-10af80ed1e1e4663",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-4c3a0ba4f1084824",
+      "example": "r-dbac2443a1594b31",
+      "front": "breakdown",
+      "back": "pane",
+      "category": "Because e Because Of",
+      "why": "Falha de funcionamento."
+    },
+    {
+      "version": 1,
+      "id": "r-d9175d0a483a4eb5",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-7fa3ca65b39c4622",
+      "example": "r-0a2b62a1e07842bd",
+      "front": "roadworks",
+      "back": "obras na via",
+      "category": "Because e Because Of",
+      "why": "Reparos na estrada."
+    },
+    {
+      "version": 1,
+      "id": "r-faa1ae6f48cf4e31",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-72fa813704984246",
+      "example": "r-dd3ebb80eed244ec",
+      "front": "detour",
+      "back": "desvio",
+      "category": "Because e Because Of",
+      "why": "Rota alternativa provisória."
+    },
+    {
+      "version": 1,
+      "id": "r-b0018fea74fd4bf8",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-1ae38053ba66481f",
+      "example": "r-375caa3cbb124e92",
+      "front": "traffic jam",
+      "back": "engarrafamento",
+      "category": "Because e Because Of",
+      "why": "Fila de veículos parados."
+    },
+    {
+      "version": 1,
+      "id": "r-837b9ec0d5d34381",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-e592ad9f484d4a07",
+      "example": "r-3edd83257d21477a",
+      "front": "flat tire",
+      "back": "pneu furado",
+      "category": "Because e Because Of",
+      "why": "Pneu sem ar suficiente."
+    },
+    {
+      "version": 1,
+      "id": "r-94bc820ff3c045b5",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-10bcf716a5f34dc1",
+      "example": "r-691eaacd68a6414a",
+      "front": "strike",
+      "back": "greve",
+      "category": "Because e Because Of",
+      "why": "Paralisação de trabalhadores."
+    },
+    {
+      "version": 1,
+      "id": "r-d1ee296a25df40e3",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-833eec59d971497b",
+      "example": "r-19e719e6e0514f22",
+      "front": "cancellation",
+      "back": "cancelamento",
+      "category": "Because e Because Of",
+      "why": "Retirada de um serviço programado."
+    },
+    {
+      "version": 1,
+      "id": "r-a23d4fca0c374426",
+      "level": "A2",
+      "lesson": "a2-u11-reasons",
+      "word": "r-4c1761bcf9f043a7",
+      "example": "r-2a13e1af597e4bd5",
+      "front": "miss",
+      "back": "perder",
+      "category": "Because e Because Of",
+      "why": "Chegar tarde para embarcar."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9bc280d8d069425f",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escolha",
+      "prompt": "We waited ___ the fog.",
+      "difficulty": 1,
+      "options": [
+        "because",
+        "because of",
+        "so"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cc742aa343784ef4",
+        "value": "because of",
+        "variants": [],
+        "why": "The fog é um grupo nominal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reasons",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-49158c6eb0544497",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escolha",
+      "prompt": "I ran ___ I was late.",
+      "difficulty": 1,
+      "options": [
+        "because",
+        "because of",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3b054c64a8324d8e",
+        "value": "because",
+        "variants": [],
+        "why": "I was late tem verbo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reasons",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8153a4c515e94576",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escolha",
+      "prompt": "Qual forma pode seguir because of?",
+      "difficulty": 1,
+      "options": [
+        "we left",
+        "it snowed",
+        "a strike"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-520cb8fce3144166",
+        "value": "a strike",
+        "variants": [],
+        "why": "É um nome com artigo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reasons",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b388adfe9764abe",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escolha",
+      "prompt": "The bus stopped ___ the engine failed.",
+      "difficulty": 1,
+      "options": [
+        "because of",
+        "because",
+        "but"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3949a7395b2949ae",
+        "value": "because",
+        "variants": [],
+        "why": "The engine failed é oração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reasons",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1eacb422a9a04f8d",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escolha",
+      "prompt": "Escolha o pronome em because of ___.",
+      "difficulty": 1,
+      "options": [
+        "I",
+        "my",
+        "me"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e51484cb75914065",
+        "value": "me",
+        "variants": [],
+        "why": "Of pede pronome objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reasons",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2fb5234919bb4007",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Lacuna",
+      "prompt": "I stayed home ___ (porque) I was ill.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7bc7e67001f0456d",
+        "value": "because",
+        "variants": [],
+        "why": "I was ill descreve a causa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reasons",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e666715e0174c0d",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Lacuna",
+      "prompt": "We walked ___ (por causa de) the strike.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cacc1290e0544abc",
+        "value": "because of",
+        "variants": [],
+        "why": "The strike nomeia o motivo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reasons",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b9f573974cb4759",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Lacuna",
+      "prompt": "They turned back ___ (porque) it snowed.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b00b4d7ebd3c47ae",
+        "value": "because",
+        "variants": [],
+        "why": "It snowed contém verbo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reasons",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ac6c32eefeb54a01",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Lacuna",
+      "prompt": "The trip changed because ___ the weather.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88ab822c3bd845e7",
+        "value": "of",
+        "variants": [],
+        "why": "O grupo nominal pede of."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reasons",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4442ee880df44369",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escrita",
+      "prompt": "Troque because it rained por because of the rain em We waited because it rained.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2d07933ed98e408c",
+        "value": "We waited because of the rain.",
+        "variants": [],
+        "why": "O nome substitui a oração."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reasons",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0c1eb877582e478d",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escrita",
+      "prompt": "Corrija I ran because of I was late.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9e26d30a171444ee",
+        "value": "I ran because I was late.",
+        "variants": [],
+        "why": "A oração dispensa of."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reasons",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f022837a57c84eb3",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Escrita",
+      "prompt": "Comece We stopped because of the fog pela causa.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8634e34276684abb",
+        "value": "Because of the fog, we stopped.",
+        "variants": [],
+        "why": "Use vírgula depois da causa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reasons",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4bd24d33f23549f7",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Tradução",
+      "prompt": "Traduza — We took a detour because of roadworks.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae9f22155b374d66",
+        "value": "Fizemos um desvio por causa das obras.",
+        "variants": [
+          "Fizemos um desvio por causa das obras na via."
+        ],
+        "why": "Roadworks nomeia a causa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reasons",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f8d10dbcf31463a",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Tradução",
+      "prompt": "Traduza com because — Corri porque perdi o ônibus.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dcf2547504fb4f23",
+        "value": "I ran because I missed the bus.",
+        "variants": [],
+        "why": "Missed indica perda do transporte."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reasons",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-66a1695e4f674fdc",
+      "level": "A2",
+      "unit": "a2-u11",
+      "lesson": "a2-u11-reasons",
+      "kind": "Tradução",
+      "prompt": "Traduza — Because of me, they waited.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc93d9eb1e3d40aa",
+        "value": "Por minha causa, eles esperaram.",
+        "variants": [
+          "Por minha causa, elas esperaram."
+        ],
+        "why": "Me identifica o motivo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reasons",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1db5ba9adec3435b",
+    "en": "I missed my train because the bus was late. The next train was canceled because of snow.",
+    "pt": "Perdi o trem porque o ônibus atrasou. O trem seguinte foi cancelado por causa da neve."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-3b8956c99d294c7f",
+    "level": "A2",
+    "title": "A different route",
+    "en": "The road was closed because of a fallen tree. We took a detour through a village. We stopped there because we needed fuel.",
+    "pt": "A estrada estava fechada por causa de uma árvore caída. Fizemos um desvio por uma vila. Paramos lá porque precisávamos de combustível.",
+    "question": "Do que precisávamos na vila?",
+    "answer": {
+      "version": 1,
+      "id": "r-7215d13eb302483f",
+      "value": "Combustível.",
+      "variants": [
+        "De combustível."
+      ],
+      "why": "A segunda causa explica a parada."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A segunda causa explica a parada.",
+    "minutes": 1,
+    "vocabulary": [
+      "delay",
+      "break down",
+      "breakdown",
+      "roadworks",
+      "detour",
+      "traffic jam",
+      "flat tire",
+      "strike",
+      "cancellation",
+      "miss"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5a310e3a32144428",
+    "level": "A2",
+    "en": "The ferry was late because of strong winds. The train left on time.",
+    "pt": "A balsa atrasou por causa de ventos fortes. O trem saiu na hora.",
+    "question": "O que atrasou a balsa?",
+    "answer": {
+      "version": 1,
+      "id": "r-bb571f6fd41941e9",
+      "value": "Ventos fortes.",
+      "variants": [
+        "Os ventos fortes.",
+        "Vento."
+      ],
+      "why": "A causa segue because of."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4c58120f2a4e4de0",
+    "level": "A2",
+    "prompt": "Explique um atraso de duas formas.",
+    "en": "I was late because it snowed. I was late because of the snow.",
+    "pt": "Atrasei porque nevou. Atrasei por causa da neve.",
+    "criteria": [
+      "Use uma oração",
+      "Depois use um nome"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "delay",
+      "break down",
+      "breakdown",
+      "roadworks",
+      "detour",
+      "traffic jam",
+      "flat tire",
+      "strike",
+      "cancellation",
+      "miss"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-e81b5b979d524337",
+    "level": "A2",
+    "context": "No ponto",
+    "objective": "Indicar causas;Escolher a estrutura da justificativa",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6ebc22f7e7204a33",
+        "en": "Why are we walking?",
+        "pt": "Por que estamos a pé?",
+        "speaker": "A",
+        "next": [
+          "r-ea921052068846da"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ea921052068846da",
+        "en": "Because the buses aren't running.",
+        "pt": "Porque os ônibus não estão circulando.",
+        "speaker": "B",
+        "next": [
+          "r-ce576c6d7d9e437e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ce576c6d7d9e437e",
+        "en": "Is it because of the strike?",
+        "pt": "É por causa da greve?",
+        "speaker": "A",
+        "next": [
+          "r-eccfeb3349874a18"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-eccfeb3349874a18",
+        "en": "Yes, it is.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u11-reasons-exam",
+    "level": "A2",
+    "target": "a2-u11-reasons",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-40f0c6508dc0462e",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — We stayed ___ the storm. Indique a causa.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8b67100d346f4835",
+          "value": "because of",
+          "variants": [],
+          "why": "The storm é um nome."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eccb90b98d6341fa",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga engarrafamento em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-801dbede46fb4e4e",
+          "value": "traffic jam",
+          "variants": [],
+          "why": "É uma fila de veículos parados."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9be6c0987d3647c1",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I took a taxi because I missed my bus. Qual transporte eu perdi?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-df84c37a49d249d5",
+          "value": "Ônibus.",
+          "variants": [
+            "O ônibus."
+          ],
+          "why": "Missed marca a perda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6c079fb6695e4aeb",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Justifique um cancelamento usando because of.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0aa8f228ad2f465d",
+          "value": "We canceled the trip because of rain.",
+          "variants": [],
+          "why": "Use um nome para a causa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-93ccca03aff34042",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I waited because it was dark.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3d49ffdddb5449c0",
+          "value": "Esperei porque estava escuro.",
+          "variants": [
+            "Eu esperei porque estava escuro."
+          ],
+          "why": "Because introduz a oração."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-10406d2ab52c4ec8",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que causou a parada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-55855d95af8a4abf",
+          "value": "Um pneu furado.",
+          "variants": [
+            "Pneu furado."
+          ],
+          "why": "Flat tire nomeia o problema."
+        },
+        "source": "We stopped because of a flat tire."
+      },
+      {
+        "version": 1,
+        "id": "r-7fa7483839b14ff6",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Explique por que chegou cedo usando because.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8437a90c5eab49be",
+          "value": "I arrived early because I took a taxi.",
+          "variants": [],
+          "why": "Dê uma causa com verbo."
+        }
+      }
+    ]
+  }
+}

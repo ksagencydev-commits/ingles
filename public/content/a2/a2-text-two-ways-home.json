@@ -1,0 +1,112 @@
+{
+  "id": "a2-text-two-ways-home",
+  "version": 1,
+  "level": "A2",
+  "name": "Two Ways Home",
+  "theme": "Transporte",
+  "size": "Curto",
+  "counts": [
+    45,
+    49
+  ],
+  "title": "Two Ways Home",
+  "genre": "Comparação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 45,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-two-ways-home-620cca1d",
+        "version": 1,
+        "en": "There are two ways to walk home from my new job. The road along the canal is shorter.",
+        "pt": "Há dois caminhos para voltar a pé para casa do meu novo trabalho. A rua ao longo do canal é mais curta.",
+        "alternatives": [
+          "Existem dois caminhos para voltar a pé para casa do meu novo trabalho. A rua ao longo do canal é mais curta."
+        ],
+        "english": [
+          "There are two routes to walk home from my new job. The road along the canal is shorter."
+        ],
+        "synonyms": [
+          [
+            "canal",
+            "canal"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "two"
+        ],
+        "weight": 33,
+        "why": "Along acompanha o percurso da rua ao lado da água."
+      },
+      {
+        "id": "a2-text-two-ways-home-0ae79e46",
+        "version": 1,
+        "en": "The walk through the square takes five minutes longer, but the lights are much brighter there.",
+        "pt": "A caminhada pela praça leva cinco minutos a mais, mas as luzes são bem mais fortes lá.",
+        "alternatives": [
+          "A caminhada pela praça leva cinco minutos a mais, mas as luzes são muito mais fortes lá."
+        ],
+        "english": [
+          "The walk through the square takes five minutes longer, but the lights are a lot brighter there."
+        ],
+        "synonyms": [
+          [
+            "square",
+            "praça"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "five"
+        ],
+        "weight": 33,
+        "why": "Much intensifica o comparativo brighter."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-two-ways-home-b0e744f9",
+        "version": 1,
+        "en": "At night I always go through the square because it's safer.",
+        "pt": "À noite sempre passo pela praça porque é mais seguro.",
+        "alternatives": [
+          "À noite eu sempre passo pela praça porque é mais seguro."
+        ],
+        "english": [
+          "At night I always go through the square because it is safer."
+        ],
+        "synonyms": [
+          [
+            "safer",
+            "mais seguro"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 34,
+        "why": "Safer compara as rotas sem repetir a segunda opção."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "canal · canal",
+    "square · praça",
+    "safer · mais seguro"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-two-ways-home-question",
+      "version": 1,
+      "prompt": "Qual caminho é mais seguro à noite?",
+      "value": "O caminho pela praça.",
+      "variants": [],
+      "why": "A iluminação da praça facilita a volta."
+    }
+  ]
+}

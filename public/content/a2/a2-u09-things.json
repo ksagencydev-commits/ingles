@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "a2-u09-things",
+  "level": "A2",
+  "unit": "a2-u09",
+  "title": "Something, Anything, Nothing e Everything",
+  "pt": "Achados e perdidos",
+  "objectives": [
+    "Descrever objetos indefinidos",
+    "Evitar dupla negação"
+  ],
+  "requires": [
+    "a2-u09-people"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-a7b66036ff444196",
+      "title": "Para que serve",
+      "body": "Se você sente um objeto dentro do bolso, diga There is something in my pocket. Para perguntar o que outra pessoa percebeu sem supor uma resposta positiva, use Did you find anything?"
+    },
+    {
+      "version": 1,
+      "id": "r-c884d3aaa4e94727",
+      "title": "Como usar",
+      "body": "Nothing já traz negação. I found nothing equivale a I didn't find anything. Everything significa tudo e exige verbo singular, como em Everything is fine."
+    },
+    {
+      "version": 1,
+      "id": "r-4701c0e3a7d64e60",
+      "title": "Compare e pratique",
+      "body": "Coloque o adjetivo depois desses pronomes. Algo novo é something new. Em ofertas, Would you like something cold? sugere uma opção concreta. Compare com Anything is possible, em que anything significa qualquer coisa."
+    }
+  ],
+  "table": [
+    [
+      "something",
+      "algo"
+    ],
+    [
+      "anything",
+      "qualquer coisa"
+    ],
+    [
+      "nothing",
+      "nada"
+    ],
+    [
+      "everything",
+      "tudo"
+    ]
+  ],
+  "summary": "Use nothing com verbo afirmativo ou anything com verbo negativo.",
+  "mistakes": [
+    "Evite didn't see nothing.",
+    "Coloque new depois de something."
+  ],
+  "expressions": [
+    "something useful",
+    "anything else",
+    "nothing special"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-dcf5495d39734e5b",
+      "en": "Someone took everything to lost property.",
+      "pt": "Alguém levou tudo aos achados e perdidos."
+    },
+    {
+      "version": 1,
+      "id": "r-1f4d3b336f1c44c5",
+      "en": "Is anything missing from your belongings?",
+      "pt": "Falta algo entre seus pertences?"
+    },
+    {
+      "version": 1,
+      "id": "r-ad81a984af944c83",
+      "en": "Something is stuck in the zipper.",
+      "pt": "Algo está preso no zíper."
+    },
+    {
+      "version": 1,
+      "id": "r-8a5c711e49104d88",
+      "en": "Nothing is in this compartment.",
+      "pt": "Não há nada neste compartimento."
+    },
+    {
+      "version": 1,
+      "id": "r-3ada3c4316d14de8",
+      "en": "Something fell off my key ring.",
+      "pt": "Algo caiu do meu chaveiro."
+    },
+    {
+      "version": 1,
+      "id": "r-210fbbbbff984f9e",
+      "en": "Everything fits in my pouch.",
+      "pt": "Tudo cabe na minha bolsinha."
+    },
+    {
+      "version": 1,
+      "id": "r-0108606312584fa9",
+      "en": "Did you lose anything valuable?",
+      "pt": "Você perdeu algo valioso?"
+    },
+    {
+      "version": 1,
+      "id": "r-4f2c43a0bb604b1d",
+      "en": "I noticed nothing unusual.",
+      "pt": "Não notei nada incomum."
+    },
+    {
+      "version": 1,
+      "id": "r-1a51bb290e544017",
+      "en": "I always misplace something.",
+      "pt": "Sempre perco alguma coisa."
+    },
+    {
+      "version": 1,
+      "id": "r-50cfe414c41b4a93",
+      "en": "Can we retrieve everything?",
+      "pt": "Podemos recuperar tudo?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-185b8a3d80464f94",
+      "level": "A2",
+      "en": "lost property",
+      "pt": "achados e perdidos",
+      "definition": "Setor de objetos perdidos.",
+      "pronunciation": "lóst pró-per-ti",
+      "ipa": "/lɔst ˈprɑpɚti/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-dcf5495d39734e5b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lost property"
+      ],
+      "collocation": "lost property office",
+      "usage": "Setor de objetos perdidos.",
+      "error": "Não pluralize property aqui.",
+      "tts": "lost property"
+    },
+    {
+      "version": 1,
+      "id": "r-0b8f9f8eb3f147c4",
+      "level": "A2",
+      "en": "belongings",
+      "pt": "pertences",
+      "definition": "Objetos pessoais.",
+      "pronunciation": "bi-lón-guinz",
+      "ipa": "/bɪˈlɔŋɪŋz/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-1f4d3b336f1c44c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "belongings"
+      ],
+      "collocation": "personal belongings",
+      "usage": "Objetos pessoais.",
+      "error": "Mantenha s final.",
+      "tts": "belongings"
+    },
+    {
+      "version": 1,
+      "id": "r-c116067ed3e14def",
+      "level": "A2",
+      "en": "zipper",
+      "pt": "zíper",
+      "definition": "Fecho de dentes.",
+      "pronunciation": "zí-per",
+      "ipa": "/ˈzɪpɚ/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-ad81a984af944c83",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "zipper"
+      ],
+      "collocation": "broken zipper",
+      "usage": "Fecho de dentes.",
+      "error": "Zip é outra forma.",
+      "tts": "zipper"
+    },
+    {
+      "version": 1,
+      "id": "r-c3322f3019554669",
+      "level": "A2",
+      "en": "compartment",
+      "pt": "compartimento",
+      "definition": "Divisão de bolsa.",
+      "pronunciation": "com-párt-ment",
+      "ipa": "/kəmˈpɑrtmənt/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-8a5c711e49104d88",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compartment"
+      ],
+      "collocation": "front compartment",
+      "usage": "Divisão de bolsa.",
+      "error": "Use in para o interior.",
+      "tts": "compartment"
+    },
+    {
+      "version": 1,
+      "id": "r-34a97e7aa8f5458a",
+      "level": "A2",
+      "en": "key ring",
+      "pt": "chaveiro",
+      "definition": "Argola para chaves.",
+      "pronunciation": "kí ring",
+      "ipa": "/ˈki rɪŋ/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-3ada3c4316d14de8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "key ring"
+      ],
+      "collocation": "metal key ring",
+      "usage": "Argola para chaves.",
+      "error": "Não é o profissional locksmith.",
+      "tts": "key ring"
+    },
+    {
+      "version": 1,
+      "id": "r-b2d05a9448e3494c",
+      "level": "A2",
+      "en": "pouch",
+      "pt": "bolsinha",
+      "definition": "Bolsa pequena flexível.",
+      "pronunciation": "páutch",
+      "ipa": "/paʊtʃ/",
+      "pos": "substantivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-210fbbbbff984f9e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pouch"
+      ],
+      "collocation": "small pouch",
+      "usage": "Bolsa pequena flexível.",
+      "error": "Não confunda com couch.",
+      "tts": "pouch"
+    },
+    {
+      "version": 1,
+      "id": "r-68d3309ede314a3f",
+      "level": "A2",
+      "en": "valuable",
+      "pt": "valioso",
+      "definition": "De alto valor.",
+      "pronunciation": "vé-liu-a-bol",
+      "ipa": "/ˈvæljuəbəl/",
+      "pos": "adjetivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-0108606312584fa9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "valuable"
+      ],
+      "collocation": "something valuable",
+      "usage": "De alto valor.",
+      "error": "Após something coloque o adjetivo.",
+      "tts": "valuable"
+    },
+    {
+      "version": 1,
+      "id": "r-ab340a897bfd4aad",
+      "level": "A2",
+      "en": "unusual",
+      "pt": "incomum",
+      "definition": "Fora do comum.",
+      "pronunciation": "ân-iú-ju-al",
+      "ipa": "/ʌnˈjuʒuəl/",
+      "pos": "adjetivo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-4f2c43a0bb604b1d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unusual"
+      ],
+      "collocation": "nothing unusual",
+      "usage": "Fora do comum.",
+      "error": "Antes do adjetivo isolado use an quando necessário.",
+      "tts": "unusual"
+    },
+    {
+      "version": 1,
+      "id": "r-48c1013ba2604cc4",
+      "level": "A2",
+      "en": "misplace",
+      "pt": "guardar no lugar errado",
+      "definition": "Perder temporariamente.",
+      "pronunciation": "mis-plêis",
+      "ipa": "/mɪsˈpleɪs/",
+      "pos": "verbo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-1a51bb290e544017",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "misplace"
+      ],
+      "collocation": "misplace keys",
+      "usage": "Perder temporariamente.",
+      "error": "Não implica roubo.",
+      "tts": "misplace"
+    },
+    {
+      "version": 1,
+      "id": "r-161f1e9b82a14f88",
+      "level": "A2",
+      "en": "retrieve",
+      "pt": "recuperar",
+      "definition": "Buscar de volta.",
+      "pronunciation": "ri-trív",
+      "ipa": "/rɪˈtriv/",
+      "pos": "verbo",
+      "category": "Something, Anything, Nothing e Everything",
+      "example": "r-50cfe414c41b4a93",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "retrieve"
+      ],
+      "collocation": "retrieve a bag",
+      "usage": "Buscar de volta.",
+      "error": "Evite confundir com receive.",
+      "tts": "retrieve"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-d28bf9f53b0c41d6",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-185b8a3d80464f94",
+      "example": "r-dcf5495d39734e5b",
+      "front": "lost property",
+      "back": "achados e perdidos",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Setor de objetos perdidos."
+    },
+    {
+      "version": 1,
+      "id": "r-30608d2a75994c07",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-0b8f9f8eb3f147c4",
+      "example": "r-1f4d3b336f1c44c5",
+      "front": "belongings",
+      "back": "pertences",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Objetos pessoais."
+    },
+    {
+      "version": 1,
+      "id": "r-302444eab2984b3a",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-c116067ed3e14def",
+      "example": "r-ad81a984af944c83",
+      "front": "zipper",
+      "back": "zíper",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Fecho de dentes."
+    },
+    {
+      "version": 1,
+      "id": "r-34f9caeb35344e0c",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-c3322f3019554669",
+      "example": "r-8a5c711e49104d88",
+      "front": "compartment",
+      "back": "compartimento",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Divisão de bolsa."
+    },
+    {
+      "version": 1,
+      "id": "r-d931f3f7d21e41fd",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-34a97e7aa8f5458a",
+      "example": "r-3ada3c4316d14de8",
+      "front": "key ring",
+      "back": "chaveiro",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Argola para chaves."
+    },
+    {
+      "version": 1,
+      "id": "r-7a43cacb882849c4",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-b2d05a9448e3494c",
+      "example": "r-210fbbbbff984f9e",
+      "front": "pouch",
+      "back": "bolsinha",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Bolsa pequena flexível."
+    },
+    {
+      "version": 1,
+      "id": "r-34571a7f2d184b17",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-68d3309ede314a3f",
+      "example": "r-0108606312584fa9",
+      "front": "valuable",
+      "back": "valioso",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "De alto valor."
+    },
+    {
+      "version": 1,
+      "id": "r-29c33fe8c7e54341",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-ab340a897bfd4aad",
+      "example": "r-4f2c43a0bb604b1d",
+      "front": "unusual",
+      "back": "incomum",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Fora do comum."
+    },
+    {
+      "version": 1,
+      "id": "r-d831befc69f441ec",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-48c1013ba2604cc4",
+      "example": "r-1a51bb290e544017",
+      "front": "misplace",
+      "back": "guardar no lugar errado",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Perder temporariamente."
+    },
+    {
+      "version": 1,
+      "id": "r-9c69ccc695024b62",
+      "level": "A2",
+      "lesson": "a2-u09-things",
+      "word": "r-161f1e9b82a14f88",
+      "example": "r-50cfe414c41b4a93",
+      "front": "retrieve",
+      "back": "recuperar",
+      "category": "Something, Anything, Nothing e Everything",
+      "why": "Buscar de volta."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a0721e2264a84c28",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escolha",
+      "prompt": "Everything ___ safe.",
+      "difficulty": 1,
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d20733351ed645ad",
+        "value": "is",
+        "variants": [],
+        "why": "Everything pede singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "things",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c45e89b9364242d4",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escolha",
+      "prompt": "I didn't find ___ in my bag.",
+      "difficulty": 1,
+      "options": [
+        "nothing",
+        "anything",
+        "everything else not"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-277cdb355e5c4ca9",
+        "value": "anything",
+        "variants": [],
+        "why": "A negativa já está em didn't."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "things",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bf1cee6e21c94c46",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escolha",
+      "prompt": "Qual ordem indica algo estranho?",
+      "difficulty": 1,
+      "options": [
+        "strange something",
+        "something strange",
+        "anything nothing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-909ec64b78ba4d64",
+        "value": "something strange",
+        "variants": [],
+        "why": "Adjetivo segue o pronome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "things",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6dddbff23f9b439b",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escolha",
+      "prompt": "___ means nada.",
+      "difficulty": 1,
+      "options": [
+        "Nothing",
+        "Everything",
+        "Something"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a795269d1ea641a0",
+        "value": "Nothing",
+        "variants": [],
+        "why": "Nothing nega sozinho."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "things",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-379e8fc41b7b4c69",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escolha",
+      "prompt": "Did you see ___? Use uma pergunta neutra sobre coisas.",
+      "difficulty": 1,
+      "options": [
+        "anyone",
+        "anything",
+        "someone"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dace05df2e6f4854",
+        "value": "anything",
+        "variants": [],
+        "why": "Anything não pressupõe resposta positiva."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "things",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d9a9b01a0cd4196",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Lacuna",
+      "prompt": "Everything ___ (fit) in the box. Use presente.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3d9137b17aeb4d56",
+        "value": "fits",
+        "variants": [],
+        "why": "Everything pede s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "things",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-04baf78da965430f",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Lacuna",
+      "prompt": "I found ___. Use uma palavra para nada.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-20441cc1a8f6498c",
+        "value": "nothing",
+        "variants": [],
+        "why": "Found é afirmativo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "things",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8871b3aaefc74f50",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Lacuna",
+      "prompt": "Would you like ___ hot? Use something.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f37e1e3b43ac4447",
+        "value": "something",
+        "variants": [],
+        "why": "Oferecemos uma opção."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "things",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-201f9c76b8884270",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Lacuna",
+      "prompt": "Is there anything ___? Complete com mais, no sentido de adicional.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5b730118ca1f40e5",
+        "value": "else",
+        "variants": [],
+        "why": "Else vem depois."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "things",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a169926ee53f428a",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escrita",
+      "prompt": "Corrija I didn't take nothing usando anything.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-16172b1a708b496f",
+        "value": "I didn't take anything.",
+        "variants": [],
+        "why": "Uma negação basta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "things",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73e9f1ec64fb4301",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escrita",
+      "prompt": "Ordene — useful / found / I / something.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c7f1e76387b444ab",
+        "value": "I found something useful.",
+        "variants": [],
+        "why": "Useful segue something."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "things",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-332b75a68f4343e4",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Escrita",
+      "prompt": "Reescreva I saw nothing com didn't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f02bde572154849",
+        "value": "I didn't see anything.",
+        "variants": [],
+        "why": "Após did use see."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "things",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41769fe2bc3a42ba",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Tradução",
+      "prompt": "Traduza — Everything is ready.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c57d11f518549f5",
+        "value": "Tudo está pronto.",
+        "variants": [
+          "Está tudo pronto."
+        ],
+        "why": "Everything exige singular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "things",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e79eabf36d340ad",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Tradução",
+      "prompt": "Traduza com something — Eu perdi algo.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b9ce071060ab4740",
+        "value": "I lost something.",
+        "variants": [],
+        "why": "Lost é passado de lose."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "things",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-919691513e6a4eb7",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-things",
+      "kind": "Tradução",
+      "prompt": "Traduza — Nothing is missing.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ccc86c62e4a1465c",
+        "value": "Não falta nada.",
+        "variants": [
+          "Nada está faltando."
+        ],
+        "why": "Nothing exclui qualquer falta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "things",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-de73e5d1610947f3",
+    "en": "I found something shiny under the seat, but nothing inside the bag.",
+    "pt": "Encontrei algo brilhante debaixo do banco, mas nada dentro da bolsa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-86d4701ce1034899",
+    "level": "A2",
+    "title": "A small sound",
+    "en": "I heard something inside my backpack. I checked the front pocket and found nothing. Then I opened the side pocket and found a small bell.",
+    "pt": "Ouvi algo dentro da mochila. Verifiquei o bolso da frente e não achei nada. Então abri o bolso lateral e encontrei um sininho.",
+    "question": "Em qual bolso estava o sininho?",
+    "answer": {
+      "version": 1,
+      "id": "r-115cf3ee720042da",
+      "value": "No lateral.",
+      "variants": [
+        "Lateral.",
+        "No bolso lateral.",
+        "Bolso lateral."
+      ],
+      "why": "Side indica a lateral."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Side indica a lateral.",
+    "minutes": 1,
+    "vocabulary": [
+      "lost property",
+      "belongings",
+      "zipper",
+      "compartment",
+      "key ring",
+      "pouch",
+      "valuable",
+      "unusual",
+      "misplace",
+      "retrieve"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-181d096055cf411f",
+    "level": "A2",
+    "en": "Everything is here except my watch. Did you see anything on the desk?",
+    "pt": "Está tudo aqui, exceto meu relógio. Você viu algo na escrivaninha?",
+    "question": "Qual objeto falta?",
+    "answer": {
+      "version": 1,
+      "id": "r-423bdb8917ae4ece",
+      "value": "Relógio.",
+      "variants": [
+        "O relógio."
+      ],
+      "why": "Except destaca a exceção."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-28b86224a3a44e03",
+    "level": "A2",
+    "prompt": "Pergunte se alguém viu algo incomum.",
+    "en": "Did you see anything unusual?",
+    "pt": "Você viu algo incomum?",
+    "criteria": [
+      "Use did",
+      "Coloque unusual por último"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "lost property",
+      "belongings",
+      "zipper",
+      "compartment",
+      "key ring",
+      "pouch",
+      "valuable",
+      "unusual",
+      "misplace",
+      "retrieve"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f5a4a4aa7cf74da3",
+    "level": "A2",
+    "context": "No balcão",
+    "objective": "Descrever objetos indefinidos;Evitar dupla negação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ba5b04560fc34c7c",
+        "en": "Did you lose anything?",
+        "pt": "Você perdeu alguma coisa?",
+        "speaker": "A",
+        "next": [
+          "r-c10f47c019c24dc9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c10f47c019c24dc9",
+        "en": "Yes, something small.",
+        "pt": "Sim, algo pequeno.",
+        "speaker": "B",
+        "next": [
+          "r-62066c8b76ee440a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-62066c8b76ee440a",
+        "en": "A key ring?",
+        "pt": "Um chaveiro?",
+        "speaker": "A",
+        "next": [
+          "r-bc06e7f7587c4290"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bc06e7f7587c4290",
+        "en": "Yes, that's it!",
+        "pt": "Sim, é isso!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u09-things-exam",
+    "level": "A2",
+    "target": "a2-u09-things",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9e1c2fb39723405d",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Escolha is ou are — Everything ___ clean.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-143cb762e1514e03",
+          "value": "is",
+          "variants": [],
+          "why": "Everything é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ad5d593b240e48a1",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual palavra significa zíper em inglês americano?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-243fe3caee22400b",
+          "value": "zipper",
+          "variants": [],
+          "why": "É o fecho com dentes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2dbffda20aff4548",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I checked the drawer. Nothing was there. Havia algo na gaveta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4da0b00d204b444e",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Nothing indica ausência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e3909db603af49d2",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Ofereça algo frio usando something.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4f2dfcd785b34b27",
+          "value": "Would you like something cold?",
+          "variants": [],
+          "why": "Cold vem depois do pronome."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ca907b0ff634148",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I heard nothing.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8167b2cf15fe4f95",
+          "value": "Não ouvi nada.",
+          "variants": [
+            "Eu não ouvi nada.",
+            "Nada ouvi."
+          ],
+          "why": "Heard já está no passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c1c9da7376624105",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que ficou na mesa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0dddf7655fc84996",
+          "value": "Nada.",
+          "variants": [
+            "Nada ficou."
+          ],
+          "why": "Nothing é o sujeito."
+        },
+        "source": "Nothing was left on the table."
+      },
+      {
+        "version": 1,
+        "id": "r-004eb6ba825548f2",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Afirme que encontrou algo valioso.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a548df7e9dd64bca",
+          "value": "I found something valuable.",
+          "variants": [],
+          "why": "Coloque valuable no fim."
+        }
+      }
+    ]
+  }
+}

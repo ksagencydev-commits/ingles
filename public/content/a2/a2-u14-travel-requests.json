@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u14-travel-requests",
+  "level": "A2",
+  "unit": "a2-u14",
+  "title": "Pedidos educados com Can e Could",
+  "pt": "No balcão de atendimento",
+  "objectives": [
+    "Pedir serviços",
+    "Distinguir solicitante e atendente"
+  ],
+  "requires": [
+    "a2-u14-prepositions"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-33b1978285724ebb",
+      "title": "Para que serve",
+      "body": "Ao precisar de um bilhete, diga Can I have a ticket to York, please? Você pede para receber algo. Com Can you print my ticket? a ação de imprimir cabe ao atendente. Repare na troca entre I e you."
+    },
+    {
+      "version": 1,
+      "id": "r-780bed09cc8e4058",
+      "title": "Como usar",
+      "body": "Could costuma deixar o pedido mais gentil entre desconhecidos. Could you show me the platform? inclui a pessoa que precisa de orientação. O verbo vem sem to. Acrescente please no fim ou antes do verbo principal."
+    },
+    {
+      "version": 1,
+      "id": "r-5e5c800ad0aa4819",
+      "title": "Compare e pratique",
+      "body": "Para confirmar um detalhe, diga Could you repeat the time, please? Se o atendente falar depressa, acrescente more slowly. Pratique primeiro o pedido de um bilhete e depois solicite a confirmação do horário."
+    }
+  ],
+  "table": [
+    [
+      "item",
+      "Can I have a ticket?"
+    ],
+    [
+      "ação",
+      "Can you print it?"
+    ],
+    [
+      "gentileza",
+      "Could you help me?"
+    ],
+    [
+      "repetição",
+      "Could you say that again?"
+    ]
+  ],
+  "summary": "Use I para pedir algo para si e you para indicar a ação do atendente.",
+  "mistakes": [
+    "Não use could you to print.",
+    "Não traduza pedir por ask sem for diante de um item."
+  ],
+  "expressions": [
+    "a ticket to York",
+    "more slowly",
+    "one more time"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-5d877ccfd3104e9c",
+      "en": "Can I have a single ticket?",
+      "pt": "Pode me dar uma passagem de ida?"
+    },
+    {
+      "version": 1,
+      "id": "r-5f791e1a6ca3468a",
+      "en": "I'd like a return ticket.",
+      "pt": "Quero uma passagem de ida e volta."
+    },
+    {
+      "version": 1,
+      "id": "r-a12bb14de3f540e0",
+      "en": "Can you check the fare?",
+      "pt": "Pode verificar a tarifa?"
+    },
+    {
+      "version": 1,
+      "id": "r-b1881f2de6274e40",
+      "en": "Can I see the timetable?",
+      "pt": "Posso ver o quadro de horários?"
+    },
+    {
+      "version": 1,
+      "id": "r-15102747492f438c",
+      "en": "Wait on platform two.",
+      "pt": "Espere na plataforma dois."
+    },
+    {
+      "version": 1,
+      "id": "r-71cd246c4c2243f5",
+      "en": "Could I have an aisle seat?",
+      "pt": "Posso ficar no corredor?"
+    },
+    {
+      "version": 1,
+      "id": "r-bce3d8f0d08f4070",
+      "en": "Can I have a window seat?",
+      "pt": "Posso ficar na janela?"
+    },
+    {
+      "version": 1,
+      "id": "r-d01a1d839d1a4912",
+      "en": "Could you print a receipt?",
+      "pt": "Pode imprimir um recibo?"
+    },
+    {
+      "version": 1,
+      "id": "r-9e7275b999914e45",
+      "en": "Is there a student discount?",
+      "pt": "Há desconto para estudante?"
+    },
+    {
+      "version": 1,
+      "id": "r-195838945de7476a",
+      "en": "Do we change trains here?",
+      "pt": "Trocamos de trem aqui?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-32a63e21b4eb45be",
+      "level": "A2",
+      "en": "single ticket",
+      "pt": "passagem de ida",
+      "definition": "Bilhete apenas de ida no inglês britânico.",
+      "pronunciation": "sín-gol tí-kit",
+      "ipa": "/ˈsɪŋɡəl ˈtɪkɪt/",
+      "pos": "expressão",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-5d877ccfd3104e9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "single ticket"
+      ],
+      "collocation": "a single ticket to Bath",
+      "usage": "Bilhete apenas de ida no inglês britânico.",
+      "error": "Não significa bilhete para solteiros.",
+      "tts": "single ticket"
+    },
+    {
+      "version": 1,
+      "id": "r-69506646e06c4679",
+      "level": "A2",
+      "en": "return ticket",
+      "pt": "passagem de ida e volta",
+      "definition": "Bilhete britânico para os dois trajetos.",
+      "pronunciation": "ri-târn tí-kit",
+      "ipa": "/rɪˈtɜrn ˈtɪkɪt/",
+      "pos": "expressão",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-5f791e1a6ca3468a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "return ticket"
+      ],
+      "collocation": "buy a return ticket",
+      "usage": "Bilhete britânico para os dois trajetos.",
+      "error": "Round-trip ticket é comum nos EUA.",
+      "tts": "return ticket"
+    },
+    {
+      "version": 1,
+      "id": "r-625085377113467f",
+      "level": "A2",
+      "en": "fare",
+      "pt": "tarifa",
+      "definition": "Preço do transporte.",
+      "pronunciation": "fér",
+      "ipa": "/fɛr/",
+      "pos": "substantivo",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-a12bb14de3f540e0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fare"
+      ],
+      "collocation": "train fare",
+      "usage": "Preço do transporte.",
+      "error": "Não confunda com fair.",
+      "tts": "fare"
+    },
+    {
+      "version": 1,
+      "id": "r-220325e76cee416f",
+      "level": "A2",
+      "en": "timetable",
+      "pt": "quadro de horários",
+      "definition": "Lista de partidas e chegadas.",
+      "pronunciation": "táim-têi-bol",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "pos": "substantivo",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-b1881f2de6274e40",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timetable"
+      ],
+      "collocation": "train timetable",
+      "usage": "Lista de partidas e chegadas.",
+      "error": "Escreva junto.",
+      "tts": "timetable"
+    },
+    {
+      "version": 1,
+      "id": "r-f5a900c76c184727",
+      "level": "A2",
+      "en": "platform",
+      "pt": "plataforma",
+      "definition": "Área para embarque no trem.",
+      "pronunciation": "plét-form",
+      "ipa": "/ˈplætfɔrm/",
+      "pos": "substantivo",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-15102747492f438c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "platform"
+      ],
+      "collocation": "platform number",
+      "usage": "Área para embarque no trem.",
+      "error": "Use on com o número da plataforma.",
+      "tts": "platform"
+    },
+    {
+      "version": 1,
+      "id": "r-a20d12c1ee1749d6",
+      "level": "A2",
+      "en": "aisle seat",
+      "pt": "assento no corredor",
+      "definition": "Lugar junto à passagem.",
+      "pronunciation": "áil sít",
+      "ipa": "/aɪl siːt/",
+      "pos": "expressão",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-71cd246c4c2243f5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "aisle seat"
+      ],
+      "collocation": "an aisle seat",
+      "usage": "Lugar junto à passagem.",
+      "error": "O s de aisle é mudo.",
+      "tts": "aisle seat"
+    },
+    {
+      "version": 1,
+      "id": "r-75f4f6861a7e47d8",
+      "level": "A2",
+      "en": "window seat",
+      "pt": "assento na janela",
+      "definition": "Lugar ao lado da janela.",
+      "pronunciation": "uín-dou sít",
+      "ipa": "/ˈwɪndoʊ siːt/",
+      "pos": "expressão",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-bce3d8f0d08f4070",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "window seat"
+      ],
+      "collocation": "a window seat",
+      "usage": "Lugar ao lado da janela.",
+      "error": "Window vem antes de seat.",
+      "tts": "window seat"
+    },
+    {
+      "version": 1,
+      "id": "r-e3550efe8afa4eef",
+      "level": "A2",
+      "en": "receipt",
+      "pt": "recibo",
+      "definition": "Comprovante de pagamento.",
+      "pronunciation": "ri-sít",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "substantivo",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-d01a1d839d1a4912",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receipt"
+      ],
+      "collocation": "print a receipt",
+      "usage": "Comprovante de pagamento.",
+      "error": "O p é mudo.",
+      "tts": "receipt"
+    },
+    {
+      "version": 1,
+      "id": "r-35c06b53753a4790",
+      "level": "A2",
+      "en": "discount",
+      "pt": "desconto",
+      "definition": "Redução de preço.",
+      "pronunciation": "dís-cáunt",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "substantivo",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-9e7275b999914e45",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "discount"
+      ],
+      "collocation": "student discount",
+      "usage": "Redução de preço.",
+      "error": "O nome tem força na primeira sílaba.",
+      "tts": "discount"
+    },
+    {
+      "version": 1,
+      "id": "r-bc3b67216afe46ec",
+      "level": "A2",
+      "en": "change trains",
+      "pt": "trocar de trem",
+      "definition": "Sair de um trem e embarcar em outro.",
+      "pronunciation": "tchêindj trêinz",
+      "ipa": "/tʃeɪndʒ treɪnz/",
+      "pos": "expressão",
+      "category": "Pedidos educados com Can e Could",
+      "example": "r-195838945de7476a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "change trains"
+      ],
+      "collocation": "change trains at Leeds",
+      "usage": "Sair de um trem e embarcar em outro.",
+      "error": "Use trains no plural.",
+      "tts": "change trains"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9a12d5e20d794e01",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-32a63e21b4eb45be",
+      "example": "r-5d877ccfd3104e9c",
+      "front": "single ticket",
+      "back": "passagem de ida",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Bilhete apenas de ida no inglês britânico."
+    },
+    {
+      "version": 1,
+      "id": "r-7079e1eaeab449aa",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-69506646e06c4679",
+      "example": "r-5f791e1a6ca3468a",
+      "front": "return ticket",
+      "back": "passagem de ida e volta",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Bilhete britânico para os dois trajetos."
+    },
+    {
+      "version": 1,
+      "id": "r-a9317508094f4df9",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-625085377113467f",
+      "example": "r-a12bb14de3f540e0",
+      "front": "fare",
+      "back": "tarifa",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Preço do transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-e5f59c4a0ba841e6",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-220325e76cee416f",
+      "example": "r-b1881f2de6274e40",
+      "front": "timetable",
+      "back": "quadro de horários",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Lista de partidas e chegadas."
+    },
+    {
+      "version": 1,
+      "id": "r-1690c7e23bf243d5",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-f5a900c76c184727",
+      "example": "r-15102747492f438c",
+      "front": "platform",
+      "back": "plataforma",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Área para embarque no trem."
+    },
+    {
+      "version": 1,
+      "id": "r-bc4298e4a8cb4392",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-a20d12c1ee1749d6",
+      "example": "r-71cd246c4c2243f5",
+      "front": "aisle seat",
+      "back": "assento no corredor",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Lugar junto à passagem."
+    },
+    {
+      "version": 1,
+      "id": "r-555107f71a954dcd",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-75f4f6861a7e47d8",
+      "example": "r-bce3d8f0d08f4070",
+      "front": "window seat",
+      "back": "assento na janela",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Lugar ao lado da janela."
+    },
+    {
+      "version": 1,
+      "id": "r-ea07304a9b874fe6",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-e3550efe8afa4eef",
+      "example": "r-d01a1d839d1a4912",
+      "front": "receipt",
+      "back": "recibo",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Comprovante de pagamento."
+    },
+    {
+      "version": 1,
+      "id": "r-a435be3975274ec1",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-35c06b53753a4790",
+      "example": "r-9e7275b999914e45",
+      "front": "discount",
+      "back": "desconto",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Redução de preço."
+    },
+    {
+      "version": 1,
+      "id": "r-aca4bc1f4b3d45ae",
+      "level": "A2",
+      "lesson": "a2-u14-travel-requests",
+      "word": "r-bc3b67216afe46ec",
+      "example": "r-195838945de7476a",
+      "front": "change trains",
+      "back": "trocar de trem",
+      "category": "Pedidos educados com Can e Could",
+      "why": "Sair de um trem e embarcar em outro."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-551209925696457a",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escolha",
+      "prompt": "Could you ___ my ticket, please?",
+      "difficulty": 1,
+      "options": [
+        "printing",
+        "print",
+        "to print"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2b0215b6cfdd419f",
+        "value": "print",
+        "variants": [],
+        "why": "Use a base verbal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "travel-requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d007c40204224c2f",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escolha",
+      "prompt": "Qual opção solicita um item para você?",
+      "difficulty": 1,
+      "options": [
+        "Can I have a map?",
+        "I have a map.",
+        "I had a map."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6e959c3180514c89",
+        "value": "Can I have a map?",
+        "variants": [],
+        "why": "I recebe o mapa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "travel-requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5d3ea12271044d64",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escolha",
+      "prompt": "Can I have ___ aisle seat?",
+      "difficulty": 1,
+      "options": [
+        "a",
+        "an",
+        "two"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-234b713eae204e98",
+        "value": "an",
+        "variants": [],
+        "why": "Aisle começa com som de vogal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "travel-requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60e50fd2a3d54b84",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escolha",
+      "prompt": "Qual pedido indica ida e volta no Reino Unido?",
+      "difficulty": 1,
+      "options": [
+        "A single ticket, please.",
+        "A receipt, please.",
+        "A return ticket, please."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-862330319f1c41e2",
+        "value": "A return ticket, please.",
+        "variants": [],
+        "why": "Return inclui o retorno."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "travel-requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ce79f92b8964cde",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escolha",
+      "prompt": "Qual pedido solicita repetição?",
+      "difficulty": 1,
+      "options": [
+        "Could you say that again?",
+        "Can I sit here?",
+        "Can you print it?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9a11d008b48c4357",
+        "value": "Could you say that again?",
+        "variants": [],
+        "why": "Again pede outra vez."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "travel-requests",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2fe52a6cf7ed450d",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Lacuna",
+      "prompt": "Could ___ (você) check the fare?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c3bc8e2ebb04363",
+        "value": "you",
+        "variants": [],
+        "why": "O atendente faz a consulta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "travel-requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-43e5e5d893674e76",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Lacuna",
+      "prompt": "Can I ___ (ter, use have) a receipt?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1753e4f9ca8f43c1",
+        "value": "have",
+        "variants": [],
+        "why": "Can I have solicita um item."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "travel-requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b5ce2c10351245af",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Lacuna",
+      "prompt": "Could you speak more ___ (devagar)?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-45006b8bdd624a83",
+        "value": "slowly",
+        "variants": [],
+        "why": "Slowly indica modo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "travel-requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-947f9bbed80c4a71",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Lacuna",
+      "prompt": "A single ticket ___ York, please. Indique destino.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ef2374e9612c4e68",
+        "value": "to",
+        "variants": [],
+        "why": "To aponta o destino."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "travel-requests",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-562f809ed7af47d6",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escrita",
+      "prompt": "Troque Can por Could em Can you check my seat?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d6f02a84fa0b4feb",
+        "value": "Could you check my seat?",
+        "variants": [],
+        "why": "Could suaviza o pedido."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "travel-requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3681dc154fc54c76",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escrita",
+      "prompt": "Corrija Could you to repeat that?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4ae5b16cc9f247f4",
+        "value": "Could you repeat that?",
+        "variants": [],
+        "why": "Retire to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "travel-requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2606f006ec644d6",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Escrita",
+      "prompt": "Peça Can I have a ticket? com destino Oxford e please no fim.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5886cb9955894ba5",
+        "value": "Can I have a ticket to Oxford, please?",
+        "variants": [],
+        "why": "Insira to antes da cidade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "travel-requests",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d9310397e354717",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Poderia imprimir meu bilhete?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a10b0d9e59c2460b",
+        "value": "Could you print my ticket?",
+        "variants": [],
+        "why": "You representa o atendente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "travel-requests",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b89366758a7a49fb",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza — Can I have a window seat?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e53fc5d2a7454454",
+        "value": "Posso ficar na janela?",
+        "variants": [
+          "Posso ter um assento na janela?",
+          "Posso ficar com um assento na janela?"
+        ],
+        "why": "Window seat é o lugar solicitado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "travel-requests",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3895640eef6d410a",
+      "level": "A2",
+      "unit": "a2-u14",
+      "lesson": "a2-u14-travel-requests",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you repeat the time?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f3b4130fbe374b2c",
+        "value": "Poderia repetir o horário?",
+        "variants": [
+          "Você poderia repetir o horário?",
+          "Pode repetir o horário?"
+        ],
+        "why": "Repeat recupera a informação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "travel-requests",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-67a93f3830fc420c",
+    "en": "Can I have a return ticket to Bath? Could you write down the platform number too?",
+    "pt": "Pode me dar uma passagem de ida e volta para Bath? Poderia anotar o número da plataforma também?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-9c73159ba36f4180",
+    "level": "A2",
+    "title": "A cheaper fare",
+    "en": "A single ticket costs twelve pounds. A return costs twenty. Eva is coming back tonight, so she buys a return ticket.",
+    "pt": "Uma passagem de ida custa doze libras. A de ida e volta custa vinte. Eva volta hoje à noite, então compra a de ida e volta.",
+    "question": "Quanto Eva paga em libras?",
+    "answer": {
+      "version": 1,
+      "id": "r-3254226bd1b64c70",
+      "value": "Vinte.",
+      "variants": [
+        "20"
+      ],
+      "why": "Ela escolhe o bilhete de vinte libras."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Ela escolhe o bilhete de vinte libras.",
+    "minutes": 1,
+    "vocabulary": [
+      "single ticket",
+      "return ticket",
+      "fare",
+      "timetable",
+      "platform",
+      "aisle seat",
+      "window seat",
+      "receipt",
+      "discount",
+      "change trains"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-2471b7b7ba154fee",
+    "level": "A2",
+    "en": "Could I have an aisle seat? My friend already has the window seat.",
+    "pt": "Posso ficar no corredor? Minha amiga já está com o assento na janela.",
+    "question": "Qual assento a pessoa pede?",
+    "answer": {
+      "version": 1,
+      "id": "r-e670094cb4e345d0",
+      "value": "Corredor.",
+      "variants": [
+        "No corredor.",
+        "O do corredor."
+      ],
+      "why": "Aisle indica corredor."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d9d3ec0f80a945a9",
+    "level": "A2",
+    "prompt": "Peça uma passagem e um recibo.",
+    "en": "Can I have a single ticket to York? Could you print a receipt?",
+    "pt": "Posso comprar uma passagem de ida para York? Pode imprimir um recibo?",
+    "criteria": [
+      "Use I para receber",
+      "Use you para pedir a ação"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "single ticket",
+      "return ticket",
+      "fare",
+      "timetable",
+      "platform",
+      "aisle seat",
+      "window seat",
+      "receipt",
+      "discount",
+      "change trains"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-723a07e7fcc648b4",
+    "level": "A2",
+    "context": "Na bilheteria",
+    "objective": "Pedir serviços;Distinguir solicitante e atendente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7d7b41ae3957481d",
+        "en": "Can I have a single to Leeds?",
+        "pt": "Uma ida para Leeds, por favor?",
+        "speaker": "A",
+        "next": [
+          "r-def31bfa62ab46be"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-def31bfa62ab46be",
+        "en": "Of course. That's ten pounds.",
+        "pt": "Claro. São dez libras.",
+        "speaker": "B",
+        "next": [
+          "r-bd29db1fe09141ae"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bd29db1fe09141ae",
+        "en": "Could you check my platform?",
+        "pt": "Poderia verificar minha plataforma?",
+        "speaker": "A",
+        "next": [
+          "r-647b6940da51414a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-647b6940da51414a",
+        "en": "Yes, it's platform four.",
+        "pt": "Sim, é a plataforma quatro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u14-travel-requests-exam",
+    "level": "A2",
+    "target": "a2-u14-travel-requests",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-090cd442de854a7a",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete — Can you ___ (show) me the timetable?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-85de987bce8647f0",
+          "value": "show",
+          "variants": [],
+          "why": "Use show sem to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-075ed1e6955741b9",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga tarifa de trem em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f9d50bb520a146b5",
+          "value": "train fare",
+          "variants": [],
+          "why": "Fare indica o preço."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b2574e6f54d04703",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Please change trains at York for Leeds. Onde trocar de trem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-66bde3de45a1437e",
+          "value": "York.",
+          "variants": [
+            "Em York."
+          ],
+          "why": "At marca a troca."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a64a170664bc43b8",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Peça ao atendente para falar devagar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-88265ab770894cf1",
+          "value": "Could you speak slowly, please?",
+          "variants": [],
+          "why": "Use could you e um advérbio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eb3b4ca085fa4d93",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Can I see the timetable?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1c6599e4ef26424d",
+          "value": "Posso ver o quadro de horários?",
+          "variants": [
+            "Posso ver a tabela de horários?",
+            "Posso ver os horários?"
+          ],
+          "why": "Timetable mostra os horários."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8d6d758144b84d85",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual plataforma foi confirmada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-77c3d3b3d2634f90",
+          "value": "Oito.",
+          "variants": [
+            "8",
+            "Plataforma oito."
+          ],
+          "why": "A segunda informação corrige a primeira."
+        },
+        "source": "Platform six? Sorry, it's platform eight."
+      },
+      {
+        "version": 1,
+        "id": "r-e781e766cc664cb6",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça gentilmente um assento no corredor.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3c7c1b4e74dc4591",
+          "value": "Could I have an aisle seat, please?",
+          "variants": [],
+          "why": "Use an antes de aisle."
+        }
+      }
+    ]
+  }
+}

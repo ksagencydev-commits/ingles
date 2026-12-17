@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "a2-u15-tenses",
+  "level": "A2",
+  "unit": "a2-u15",
+  "title": "Revisão dos tempos verbais",
+  "pt": "Um torneio local",
+  "objectives": [
+    "Escolher tempos pelo contexto",
+    "Relacionar eventos"
+  ],
+  "requires": [
+    "a2-u14-indirect"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-8b446723f11e4c39",
+      "title": "Para que serve",
+      "body": "Para contar como sua equipe se prepara, separe hábito e ação em curso. We train on Fridays indica rotina. We are training now mostra a ação em andamento."
+    },
+    {
+      "version": 1,
+      "id": "r-b017f9069f934370",
+      "title": "Como usar",
+      "body": "Use We won yesterday para um resultado datado e We have won twice para um balanço até agora. Em We were training when it rained, o treino já estava acontecendo."
+    },
+    {
+      "version": 1,
+      "id": "r-46bebfdf9f874ab2",
+      "title": "Compare e pratique",
+      "body": "Para um plano prévio, diga We are going to compete. Se alguém pedir ajuda e você decidir na hora, diga I'll help. Antes de responder, localize os acontecimentos no tempo."
+    }
+  ],
+  "table": [
+    [
+      "every day",
+      "I train"
+    ],
+    [
+      "right now",
+      "I am training"
+    ],
+    [
+      "yesterday",
+      "I trained"
+    ],
+    [
+      "so far",
+      "I have trained twice"
+    ]
+  ],
+  "summary": "Relacione a forma verbal ao sentido e ao momento.",
+  "mistakes": [
+    "Evite have won yesterday.",
+    "Após will use a base."
+  ],
+  "expressions": [
+    "so far",
+    "last season",
+    "right now"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-5bdd57f4189441bf",
+      "en": "We won the tournament.",
+      "pt": "Ganhamos o torneio."
+    },
+    {
+      "version": 1,
+      "id": "r-5b1891eb0297454e",
+      "en": "She became champion.",
+      "pt": "Ela se tornou campeã."
+    },
+    {
+      "version": 1,
+      "id": "r-670f613efaef4aa8",
+      "en": "I know my opponent.",
+      "pt": "Conheço meu adversário."
+    },
+    {
+      "version": 1,
+      "id": "r-667d30e7d4534d46",
+      "en": "The referee is speaking.",
+      "pt": "O árbitro está falando."
+    },
+    {
+      "version": 1,
+      "id": "r-d6eaa9ec52f74faa",
+      "en": "I heard the whistle.",
+      "pt": "Ouvi o apito."
+    },
+    {
+      "version": 1,
+      "id": "r-7410292f815747b9",
+      "en": "The scoreboard has changed.",
+      "pt": "O placar mudou."
+    },
+    {
+      "version": 1,
+      "id": "r-c6e00542a8064900",
+      "en": "He has won two medals.",
+      "pt": "Ele ganhou duas medalhas."
+    },
+    {
+      "version": 1,
+      "id": "r-abfdce648612484e",
+      "en": "We will compete tomorrow.",
+      "pt": "Vamos competir amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-034b2cfb14dd469c",
+      "en": "They defeated us.",
+      "pt": "Eles nos derrotaram."
+    },
+    {
+      "version": 1,
+      "id": "r-1aa77f15d2454ea2",
+      "en": "We drew yesterday.",
+      "pt": "Empatamos ontem."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-e3cb9155ad6a4471",
+      "level": "A2",
+      "en": "tournament",
+      "pt": "torneio",
+      "definition": "Competição com várias partidas.",
+      "pronunciation": "túr-na-ment",
+      "ipa": "/ˈtʊrnəmənt/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-5bdd57f4189441bf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tournament"
+      ],
+      "collocation": "local tournament",
+      "usage": "Competição com várias partidas.",
+      "error": "Não confunda com tour.",
+      "tts": "tournament"
+    },
+    {
+      "version": 1,
+      "id": "r-eb4ea3d7f96d4b3e",
+      "level": "A2",
+      "en": "champion",
+      "pt": "campeão",
+      "definition": "Vencedor de campeonato.",
+      "pronunciation": "tchém-pi-an",
+      "ipa": "/ˈtʃæmpiən/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-5b1891eb0297454e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "champion"
+      ],
+      "collocation": "national champion",
+      "usage": "Vencedor de campeonato.",
+      "error": "Championship é campeonato.",
+      "tts": "champion"
+    },
+    {
+      "version": 1,
+      "id": "r-3f26f60735e44a10",
+      "level": "A2",
+      "en": "opponent",
+      "pt": "adversário",
+      "definition": "Pessoa do outro lado da disputa.",
+      "pronunciation": "a-pôu-nent",
+      "ipa": "/əˈpoʊnənt/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-670f613efaef4aa8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "opponent"
+      ],
+      "collocation": "strong opponent",
+      "usage": "Pessoa do outro lado da disputa.",
+      "error": "Não é colega de equipe.",
+      "tts": "opponent"
+    },
+    {
+      "version": 1,
+      "id": "r-087e2d76f9ef4487",
+      "level": "A2",
+      "en": "referee",
+      "pt": "árbitro",
+      "definition": "Aplica as regras.",
+      "pronunciation": "re-fa-rí",
+      "ipa": "/ˌrɛfəˈri/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-667d30e7d4534d46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "referee"
+      ],
+      "collocation": "match referee",
+      "usage": "Aplica as regras.",
+      "error": "Destaque o final.",
+      "tts": "referee"
+    },
+    {
+      "version": 1,
+      "id": "r-7fe7ea94604543d9",
+      "level": "A2",
+      "en": "whistle",
+      "pt": "apito",
+      "definition": "Instrumento de sinalização.",
+      "pronunciation": "uís-sol",
+      "ipa": "/ˈwɪsəl/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-d6eaa9ec52f74faa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "whistle"
+      ],
+      "collocation": "blow a whistle",
+      "usage": "Instrumento de sinalização.",
+      "error": "O t não soa.",
+      "tts": "whistle"
+    },
+    {
+      "version": 1,
+      "id": "r-1881c1767e624a74",
+      "level": "A2",
+      "en": "scoreboard",
+      "pt": "placar",
+      "definition": "Painel de resultados.",
+      "pronunciation": "scór-bord",
+      "ipa": "/ˈskɔrbɔrd/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-7410292f815747b9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scoreboard"
+      ],
+      "collocation": "digital scoreboard",
+      "usage": "Painel de resultados.",
+      "error": "Score é a pontuação.",
+      "tts": "scoreboard"
+    },
+    {
+      "version": 1,
+      "id": "r-2da90fe20fa2400a",
+      "level": "A2",
+      "en": "medal",
+      "pt": "medalha",
+      "definition": "Prêmio esportivo.",
+      "pronunciation": "mé-dal",
+      "ipa": "/ˈmɛdəl/",
+      "pos": "substantivo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-c6e00542a8064900",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "medal"
+      ],
+      "collocation": "gold medal",
+      "usage": "Prêmio esportivo.",
+      "error": "Não confunda com metal.",
+      "tts": "medal"
+    },
+    {
+      "version": 1,
+      "id": "r-682ee3ebdec04ee4",
+      "level": "A2",
+      "en": "compete",
+      "pt": "competir",
+      "definition": "Participar de disputa.",
+      "pronunciation": "cam-pít",
+      "ipa": "/kəmˈpit/",
+      "pos": "verbo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-abfdce648612484e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compete"
+      ],
+      "collocation": "compete in a race",
+      "usage": "Participar de disputa.",
+      "error": "Use in para evento.",
+      "tts": "compete"
+    },
+    {
+      "version": 1,
+      "id": "r-de188e1522f04523",
+      "level": "A2",
+      "en": "defeat",
+      "pt": "derrotar",
+      "definition": "Vencer o adversário.",
+      "pronunciation": "di-fít",
+      "ipa": "/dɪˈfit/",
+      "pos": "verbo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-034b2cfb14dd469c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "defeat"
+      ],
+      "collocation": "defeat a team",
+      "usage": "Vencer o adversário.",
+      "error": "Use objeto direto.",
+      "tts": "defeat"
+    },
+    {
+      "version": 1,
+      "id": "r-e3b9b7705da448e8",
+      "level": "A2",
+      "en": "draw",
+      "pt": "empatar",
+      "definition": "Terminar com placar igual.",
+      "pronunciation": "dró",
+      "ipa": "/drɔ/",
+      "pos": "verbo",
+      "category": "Revisão dos tempos verbais",
+      "example": "r-1aa77f15d2454ea2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draw"
+      ],
+      "collocation": "draw a match",
+      "usage": "Terminar com placar igual.",
+      "error": "Passado drew.",
+      "tts": "draw"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-d5c023d68f034d4d",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-e3cb9155ad6a4471",
+      "example": "r-5bdd57f4189441bf",
+      "front": "tournament",
+      "back": "torneio",
+      "category": "Revisão dos tempos verbais",
+      "why": "Competição com várias partidas."
+    },
+    {
+      "version": 1,
+      "id": "r-af87161abe244a6f",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-eb4ea3d7f96d4b3e",
+      "example": "r-5b1891eb0297454e",
+      "front": "champion",
+      "back": "campeão",
+      "category": "Revisão dos tempos verbais",
+      "why": "Vencedor de campeonato."
+    },
+    {
+      "version": 1,
+      "id": "r-3f789b46d62e4a20",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-3f26f60735e44a10",
+      "example": "r-670f613efaef4aa8",
+      "front": "opponent",
+      "back": "adversário",
+      "category": "Revisão dos tempos verbais",
+      "why": "Pessoa do outro lado da disputa."
+    },
+    {
+      "version": 1,
+      "id": "r-f9403e32b0f94d72",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-087e2d76f9ef4487",
+      "example": "r-667d30e7d4534d46",
+      "front": "referee",
+      "back": "árbitro",
+      "category": "Revisão dos tempos verbais",
+      "why": "Aplica as regras."
+    },
+    {
+      "version": 1,
+      "id": "r-691490e417314ce4",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-7fe7ea94604543d9",
+      "example": "r-d6eaa9ec52f74faa",
+      "front": "whistle",
+      "back": "apito",
+      "category": "Revisão dos tempos verbais",
+      "why": "Instrumento de sinalização."
+    },
+    {
+      "version": 1,
+      "id": "r-3acd79b698f54309",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-1881c1767e624a74",
+      "example": "r-7410292f815747b9",
+      "front": "scoreboard",
+      "back": "placar",
+      "category": "Revisão dos tempos verbais",
+      "why": "Painel de resultados."
+    },
+    {
+      "version": 1,
+      "id": "r-42fcf9a274f24d38",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-2da90fe20fa2400a",
+      "example": "r-c6e00542a8064900",
+      "front": "medal",
+      "back": "medalha",
+      "category": "Revisão dos tempos verbais",
+      "why": "Prêmio esportivo."
+    },
+    {
+      "version": 1,
+      "id": "r-80c495406c824e0e",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-682ee3ebdec04ee4",
+      "example": "r-abfdce648612484e",
+      "front": "compete",
+      "back": "competir",
+      "category": "Revisão dos tempos verbais",
+      "why": "Participar de disputa."
+    },
+    {
+      "version": 1,
+      "id": "r-ef026f1a8f1344dc",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-de188e1522f04523",
+      "example": "r-034b2cfb14dd469c",
+      "front": "defeat",
+      "back": "derrotar",
+      "category": "Revisão dos tempos verbais",
+      "why": "Vencer o adversário."
+    },
+    {
+      "version": 1,
+      "id": "r-5f706c8e4f0f4e5d",
+      "level": "A2",
+      "lesson": "a2-u15-tenses",
+      "word": "r-e3b9b7705da448e8",
+      "example": "r-1aa77f15d2454ea2",
+      "front": "draw",
+      "back": "empatar",
+      "category": "Revisão dos tempos verbais",
+      "why": "Terminar com placar igual."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9fc206566ff54b43",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escolha",
+      "prompt": "Our team ___ yesterday. Use win.",
+      "difficulty": 1,
+      "options": [
+        "won",
+        "has won",
+        "wins"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6e75949ce3e547d0",
+        "value": "won",
+        "variants": [],
+        "why": "Yesterday pede passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tenses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3614c6e42fb047f7",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escolha",
+      "prompt": "Ben ___ now. Use train no progressivo.",
+      "difficulty": 1,
+      "options": [
+        "train",
+        "is training",
+        "trained"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a70b436fe2d7487d",
+        "value": "is training",
+        "variants": [],
+        "why": "Now indica ação atual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tenses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a732f0a42c7d46df",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escolha",
+      "prompt": "We have ___ twice so far. Use win.",
+      "difficulty": 1,
+      "options": [
+        "won",
+        "win",
+        "winning"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e17f941d065842b3",
+        "value": "won",
+        "variants": [],
+        "why": "Particípio de win."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tenses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-75c3bdc1971941f3",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escolha",
+      "prompt": "She ___ every Friday. Use compete.",
+      "difficulty": 1,
+      "options": [
+        "compete",
+        "competes",
+        "competing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-522ed2f8abe44990",
+        "value": "competes",
+        "variants": [],
+        "why": "She pede s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tenses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f664bc99d96d4d45",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escolha",
+      "prompt": "I'll ___ you after practice.",
+      "difficulty": 1,
+      "options": [
+        "help",
+        "helped",
+        "helping"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-657c80d3884c4a2e",
+        "value": "help",
+        "variants": [],
+        "why": "Will pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tenses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4f187b51f3d5404b",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Lacuna",
+      "prompt": "We ___ (draw) last night.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e13c2e0f5dd4dd7",
+        "value": "drew",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tenses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-80e0795fbf184e1d",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Lacuna",
+      "prompt": "He has ___ (see) the score.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2d7d5741008c46c5",
+        "value": "seen",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tenses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0f4779a15fe45f7",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Lacuna",
+      "prompt": "They ___ training when I arrived. Use be no passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3d7ba140e9594864",
+        "value": "were",
+        "variants": [],
+        "why": "They exige were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tenses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e4d3c05c9cf472f",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Lacuna",
+      "prompt": "We are going ___ compete.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-66e7d3f15fb74442",
+        "value": "to",
+        "variants": [],
+        "why": "Going to indica plano."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tenses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-276858c5cab94f56",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escrita",
+      "prompt": "Passe She wins ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce96a7d781294fd6",
+        "value": "She won.",
+        "variants": [],
+        "why": "Win vira won."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tenses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e639b1a662b2461e",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escrita",
+      "prompt": "Negue We trained yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-66748fed76bf4eb7",
+        "value": "We didn't train yesterday.",
+        "variants": [
+          "We did not train yesterday."
+        ],
+        "why": "Did pede base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tenses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5cf4f0922b3478b",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Escrita",
+      "prompt": "Ordene — ever / you / won / have.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-378aedba6cfb474b",
+        "value": "Have you ever won?",
+        "variants": [],
+        "why": "Have inicia a pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tenses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82063f11c6954964",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Tradução",
+      "prompt": "Traduza — The referee is talking.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-624b41201666421e",
+        "value": "O árbitro está falando.",
+        "variants": [
+          "O juiz está falando."
+        ],
+        "why": "Progressivo indica ação atual."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tenses",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5d07a479c0e24a3e",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Tradução",
+      "prompt": "Traduza com will — Eu vou competir.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-732e39a983df4b5c",
+        "value": "I will compete.",
+        "variants": [
+          "I'll compete."
+        ],
+        "why": "Use base após will."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tenses",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a534ae3287f94fc8",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-tenses",
+      "kind": "Tradução",
+      "prompt": "Traduza — We won two medals.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b30d3175ff954bb5",
+        "value": "Ganhamos duas medalhas.",
+        "variants": [
+          "Nós ganhamos duas medalhas."
+        ],
+        "why": "Won indica passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tenses",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-53700ec6fe504c32",
+    "en": "We were training when the referee arrived. We have played twice since then.",
+    "pt": "Estávamos treinando quando o árbitro chegou. Jogamos duas vezes desde então."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-0f027b1daecb4a75",
+    "level": "A2",
+    "title": "New season",
+    "en": "We usually play on Sundays. Last week we played on Friday because of the rain. Next week we are going to play indoors.",
+    "pt": "Normalmente jogamos aos domingos. Na semana passada jogamos na sexta por causa da chuva. Na próxima semana vamos jogar em local fechado.",
+    "question": "Em que dia jogaram na semana passada?",
+    "answer": {
+      "version": 1,
+      "id": "r-46841ea13ec649df",
+      "value": "Sexta.",
+      "variants": [
+        "Sexta-feira.",
+        "Na sexta-feira."
+      ],
+      "why": "Last week indica a exceção."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Last week indica a exceção.",
+    "minutes": 1,
+    "vocabulary": [
+      "tournament",
+      "champion",
+      "opponent",
+      "referee",
+      "whistle",
+      "scoreboard",
+      "medal",
+      "compete",
+      "defeat",
+      "draw"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-052f19685c904541",
+    "level": "A2",
+    "en": "I have won three medals. I won my first one last year.",
+    "pt": "Ganhei três medalhas. Ganhei a primeira no ano passado.",
+    "question": "Quando ganhou a primeira medalha?",
+    "answer": {
+      "version": 1,
+      "id": "r-08881b07229f4588",
+      "value": "Ano passado.",
+      "variants": [
+        "No ano passado."
+      ],
+      "why": "Last year data o fato."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-6db9013fa5fb4ace",
+    "level": "A2",
+    "prompt": "Conte uma rotina e um resultado passado.",
+    "en": "I train daily. I won yesterday.",
+    "pt": "Treino diariamente. Ganhei ontem.",
+    "criteria": [
+      "Use presente para hábito",
+      "Date o resultado"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "tournament",
+      "champion",
+      "opponent",
+      "referee",
+      "whistle",
+      "scoreboard",
+      "medal",
+      "compete",
+      "defeat",
+      "draw"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-593ef9cfbf094df1",
+    "level": "A2",
+    "context": "Competição",
+    "objective": "Escolher tempos pelo contexto;Relacionar eventos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fb09cff464e34d91",
+        "en": "Have you ever competed?",
+        "pt": "Já competiu?",
+        "speaker": "A",
+        "next": [
+          "r-b4481a5513e340fa"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b4481a5513e340fa",
+        "en": "Yes, twice.",
+        "pt": "Sim, duas vezes.",
+        "speaker": "B",
+        "next": [
+          "r-a114ac30609f4484"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a114ac30609f4484",
+        "en": "When did you start?",
+        "pt": "Quando começou?",
+        "speaker": "A",
+        "next": [
+          "r-20645449b8054855"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-20645449b8054855",
+        "en": "Last May.",
+        "pt": "Em maio passado.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u15-tenses-exam",
+    "level": "A2",
+    "target": "a2-u15-tenses",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d39489b51db24b68",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete We have ___ (play) twice.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b0a6618077144dc5",
+          "value": "played",
+          "variants": [],
+          "why": "Particípio regular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-52428a3f6e8a40fb",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer árbitro com palavra iniciada por r?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a36bffaa862e4d3c",
+          "value": "referee",
+          "variants": [],
+          "why": "Oficial do jogo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-161240cd5a0b439f",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We were running when the whistle blew. O que fazíamos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bfd0fe91fb414892",
+          "value": "Corríamos.",
+          "variants": [
+            "Estávamos correndo.",
+            "Correndo."
+          ],
+          "why": "Were running é a ação em curso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-abf6672aba1b4949",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Escreva um plano com going to e train.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-dbba994b975b4b1a",
+          "value": "I'm going to train tomorrow.",
+          "variants": [],
+          "why": "Inclua be antes de going."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0b97eb47e0e74543",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We drew last night.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2e65c9c8bd1f41e7",
+          "value": "Empatamos ontem à noite.",
+          "variants": [
+            "Nós empatamos ontem à noite."
+          ],
+          "why": "Drew indica empate."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-77c0dd0820e44b6a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual é o total de medalhas?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-09073bf72a3347f2",
+          "value": "Cinco.",
+          "variants": [
+            "5"
+          ],
+          "why": "Five indica total."
+        },
+        "source": "I've won five medals so far."
+      },
+      {
+        "version": 1,
+        "id": "r-473a66a27a2b42b5",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Pergunte se alguém já competiu.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6f4f40950891487f",
+          "value": "Have you ever competed?",
+          "variants": [],
+          "why": "Use ever antes do particípio."
+        }
+      }
+    ]
+  }
+}

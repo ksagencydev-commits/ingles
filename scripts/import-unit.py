@@ -3,6 +3,8 @@ import json, uuid, sys
 root = "public/content/"
 manifest = json.load(open(root + "manifest.json"))
 level = sys.argv[3].upper() if len(sys.argv) > 3 else "A1"
+band = level[0]
+base_difficulty = {"A1": 1, "A2": 1, "B1": 2, "B2": 3, "C1": 4, "C2": 5}[level]
 units = [u for l in manifest for u in l["units"]]
 unit = next(u for u in units if u["id"] == level.lower() + "-u" + sys.argv[1].zfill(2))
 assert unit == next(u for u in units if not u["lessons"]), "Unidade fora de ordem"
@@ -143,7 +145,7 @@ for block in open(sys.argv[2]).read().strip().split("\n###\n"):
                     lesson=L,
                     kind=kind,
                     prompt=q,
-                    difficulty=1 if opts else 2,
+                    difficulty=min(5, base_difficulty + (0 if opts else 1)),
                     options=opts,
                     answer=ans(a, w),
                     skill={
@@ -175,7 +177,7 @@ for block in open(sys.argv[2]).read().strip().split("\n###\n"):
         question=q,
         answer=ans(a, w),
         seconds=round(len(en.split()) * 0.65),
-        difficulty="Inicial",
+        difficulty={"A": "Inicial", "B": "Intermediária", "C": "Avançada"}[band],
     )
     q, en, p, c = next(lines).split("|")
     speaking = entry(
@@ -183,7 +185,7 @@ for block in open(sys.argv[2]).read().strip().split("\n###\n"):
         en=en,
         pt=p,
         criteria=c.split(";"),
-        seconds=30,
+        seconds={"A": 30, "B": 60, "C": 90}[band],
         vocabulary=[v["en"] for v in words],
     )
     context, *turns = next(lines).split("|")
@@ -203,7 +205,7 @@ for block in open(sys.argv[2]).read().strip().split("\n###\n"):
             pt=pt,
             objectives=objective.split(";"),
             requires=unit["lessons"][-1:] or previous,
-            minutes=25,
+            minutes={"A": 25, "B": 35, "C": 45}[band],
             theory=theory,
             table=table,
             summary=summary,
@@ -223,6 +225,22 @@ for block in open(sys.argv[2]).read().strip().split("\n###\n"):
     )
     unit["lessons"].append(L)
 assert len(outputs) == 6
+prompts = set()
+for prior in units:
+    if prior == unit:
+        break
+    if prior["level"] == level:
+        for lesson_id in prior["lessons"]:
+            with open(root + level.lower() + "/" + lesson_id + ".json") as source:
+                prompts.update(
+                    " ".join(q["prompt"].lower().split())
+                    for q in json.load(source)["exercises"]
+                )
+for lesson in outputs[:-1]:
+    for q in lesson["exercises"]:
+        prompt = " ".join(q["prompt"].lower().split())
+        assert prompt not in prompts, (lesson["id"], prompt)
+        prompts.add(prompt)
 from pathlib import Path
 
 (rootdir := Path(root) / level.lower()).mkdir(exist_ok=True)

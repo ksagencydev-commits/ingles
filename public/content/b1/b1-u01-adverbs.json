@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b1-u01-adverbs",
+  "level": "B1",
+  "unit": "b1-u01",
+  "title": "Advérbios",
+  "pt": "Hábitos de leitura",
+  "objectives": [
+    "Posicionar advérbios de frequência",
+    "Distinguir modo e intensidade"
+  ],
+  "requires": [
+    "b1-u01-states"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-a8ee0ea721234297",
+      "title": "Para que serve",
+      "body": "Uma leitora comenta I usually read slowly. Usually diz com que frequência o hábito acontece. Slowly responde a como ela lê. Os dois termos modificam read mas ocupam posições diferentes."
+    },
+    {
+      "version": 1,
+      "id": "r-328cce710d4048ca",
+      "title": "Como usar",
+      "body": "Em posição neutra use often antes do verbo principal, como em We often meet, e depois de be, como em We are often late. Com um auxiliar, coloque o advérbio depois dele em We can usually stay."
+    },
+    {
+      "version": 1,
+      "id": "r-7647374349224acc",
+      "title": "Compare e pratique",
+      "body": "Quando há objeto, coloque o modo depois dele. Diga I read each page carefully. Compare hard, com esforço, e hardly, quase não. She works hard elogia a dedicação. She hardly works descreve pouca atividade."
+    }
+  ],
+  "table": [
+    [
+      "often reads",
+      "lê com frequência"
+    ],
+    [
+      "is often late",
+      "frequentemente se atrasa"
+    ],
+    [
+      "works hard",
+      "trabalha muito"
+    ],
+    [
+      "hardly works",
+      "quase não trabalha"
+    ]
+  ],
+  "summary": "Identifique frequência, modo ou intensidade antes de posicionar.",
+  "mistakes": [
+    "Evite read carefully the book.",
+    "Hardly não significa com esforço."
+  ],
+  "expressions": [
+    "almost never",
+    "quite often",
+    "once in a while"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2497795ee56841e5",
+      "en": "I rarely miss a meeting.",
+      "pt": "Raramente falto a uma reunião."
+    },
+    {
+      "version": 1,
+      "id": "r-0e217aca0dd44d41",
+      "en": "He hardly ever reads fiction.",
+      "pt": "Ele quase nunca lê ficção."
+    },
+    {
+      "version": 1,
+      "id": "r-4935b1eaf2b844da",
+      "en": "We occasionally invite authors.",
+      "pt": "Às vezes convidamos autores."
+    },
+    {
+      "version": 1,
+      "id": "r-63dc8fdccc074b3a",
+      "en": "She reads poems aloud.",
+      "pt": "Ela lê poemas em voz alta."
+    },
+    {
+      "version": 1,
+      "id": "r-30b92d032d074c07",
+      "en": "We read silently first.",
+      "pt": "Primeiro lemos em silêncio."
+    },
+    {
+      "version": 1,
+      "id": "r-2cf807bf33544c90",
+      "en": "I examine each line closely.",
+      "pt": "Examino cada linha atentamente."
+    },
+    {
+      "version": 1,
+      "id": "r-7266f6a97bc74201",
+      "en": "I can barely hear you.",
+      "pt": "Mal consigo ouvir você."
+    },
+    {
+      "version": 1,
+      "id": "r-5f2c48e73fd5495a",
+      "en": "I'm nearly finished.",
+      "pt": "Estou quase terminando."
+    },
+    {
+      "version": 1,
+      "id": "r-3b2cd5818c8d4a9f",
+      "en": "It's fairly easy.",
+      "pt": "É razoavelmente fácil."
+    },
+    {
+      "version": 1,
+      "id": "r-6080cf12651b414d",
+      "en": "We meet twice a month.",
+      "pt": "Nos encontramos duas vezes por mês."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5e4cd4da6f814d6a",
+      "level": "B1",
+      "en": "rarely",
+      "pt": "raramente",
+      "definition": "Poucas vezes.",
+      "pronunciation": "rér-li",
+      "ipa": "/ˈrɛrli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-2497795ee56841e5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rarely"
+      ],
+      "collocation": "rarely miss",
+      "usage": "Poucas vezes.",
+      "error": "Não acrescente don't para esse sentido.",
+      "tts": "rarely"
+    },
+    {
+      "version": 1,
+      "id": "r-4873352d7299442a",
+      "level": "B1",
+      "en": "hardly ever",
+      "pt": "quase nunca",
+      "definition": "Frequência mínima.",
+      "pronunciation": "hárd-li é-ver",
+      "ipa": "/ˈhɑrdli ˈɛvər/",
+      "pos": "expressão",
+      "category": "Advérbios",
+      "example": "r-0e217aca0dd44d41",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hardly ever"
+      ],
+      "collocation": "hardly ever read",
+      "usage": "Frequência mínima.",
+      "error": "Evite not junto.",
+      "tts": "hardly ever"
+    },
+    {
+      "version": 1,
+      "id": "r-e89eae53c455448f",
+      "level": "B1",
+      "en": "occasionally",
+      "pt": "ocasionalmente",
+      "definition": "Em algumas ocasiões.",
+      "pronunciation": "a-kêi-ja-na-li",
+      "ipa": "/əˈkeɪʒənəli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-4935b1eaf2b844da",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "occasionally"
+      ],
+      "collocation": "occasionally visit",
+      "usage": "Em algumas ocasiões.",
+      "error": "Dois c e um s.",
+      "tts": "occasionally"
+    },
+    {
+      "version": 1,
+      "id": "r-5033f7265f684a92",
+      "level": "B1",
+      "en": "aloud",
+      "pt": "em voz alta",
+      "definition": "De forma audível.",
+      "pronunciation": "a-láud",
+      "ipa": "/əˈlaʊd/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-63dc8fdccc074b3a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "aloud"
+      ],
+      "collocation": "read aloud",
+      "usage": "De forma audível.",
+      "error": "Não confunda com allowed.",
+      "tts": "aloud"
+    },
+    {
+      "version": 1,
+      "id": "r-6f21465a52324549",
+      "level": "B1",
+      "en": "silently",
+      "pt": "em silêncio",
+      "definition": "Sem emitir som.",
+      "pronunciation": "sái-lant-li",
+      "ipa": "/ˈsaɪləntli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-30b92d032d074c07",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "silently"
+      ],
+      "collocation": "read silently",
+      "usage": "Sem emitir som.",
+      "error": "Use silent para descrever pessoa.",
+      "tts": "silently"
+    },
+    {
+      "version": 1,
+      "id": "r-2a2948f1082c43c0",
+      "level": "B1",
+      "en": "closely",
+      "pt": "atentamente",
+      "definition": "Com atenção a detalhes.",
+      "pronunciation": "clôus-li",
+      "ipa": "/ˈkloʊsli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-2cf807bf33544c90",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "closely"
+      ],
+      "collocation": "examine closely",
+      "usage": "Com atenção a detalhes.",
+      "error": "Close também indica perto.",
+      "tts": "closely"
+    },
+    {
+      "version": 1,
+      "id": "r-3d054ba1fcde4213",
+      "level": "B1",
+      "en": "barely",
+      "pt": "mal",
+      "definition": "Quase sem conseguir.",
+      "pronunciation": "bér-li",
+      "ipa": "/ˈbɛrli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-7266f6a97bc74201",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "barely"
+      ],
+      "collocation": "barely hear",
+      "usage": "Quase sem conseguir.",
+      "error": "Não equivale a badly.",
+      "tts": "barely"
+    },
+    {
+      "version": 1,
+      "id": "r-dd7451f93e4541f8",
+      "level": "B1",
+      "en": "nearly",
+      "pt": "quase",
+      "definition": "Perto de concluir.",
+      "pronunciation": "nír-li",
+      "ipa": "/ˈnɪrli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-5f2c48e73fd5495a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nearly"
+      ],
+      "collocation": "nearly finished",
+      "usage": "Perto de concluir.",
+      "error": "Não indica perto no espaço aqui.",
+      "tts": "nearly"
+    },
+    {
+      "version": 1,
+      "id": "r-10e27b50cef24fd4",
+      "level": "B1",
+      "en": "fairly",
+      "pt": "razoavelmente",
+      "definition": "Grau moderado.",
+      "pronunciation": "fér-li",
+      "ipa": "/ˈfɛrli/",
+      "pos": "advérbio",
+      "category": "Advérbios",
+      "example": "r-3b2cd5818c8d4a9f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fairly"
+      ],
+      "collocation": "fairly easy",
+      "usage": "Grau moderado.",
+      "error": "Use antes do adjetivo.",
+      "tts": "fairly"
+    },
+    {
+      "version": 1,
+      "id": "r-8028fe89dfed4b12",
+      "level": "B1",
+      "en": "twice a month",
+      "pt": "duas vezes por mês",
+      "definition": "Duas ocorrências mensais.",
+      "pronunciation": "tuáis a mânth",
+      "ipa": "/twaɪs ə mʌnθ/",
+      "pos": "expressão",
+      "category": "Advérbios",
+      "example": "r-6080cf12651b414d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "twice a month"
+      ],
+      "collocation": "meet twice a month",
+      "usage": "Duas ocorrências mensais.",
+      "error": "Inclua a.",
+      "tts": "twice a month"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f9c7acacf6ee4c3c",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-5e4cd4da6f814d6a",
+      "example": "r-2497795ee56841e5",
+      "front": "rarely",
+      "back": "raramente",
+      "category": "Advérbios",
+      "why": "Poucas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-afa866969915426d",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-4873352d7299442a",
+      "example": "r-0e217aca0dd44d41",
+      "front": "hardly ever",
+      "back": "quase nunca",
+      "category": "Advérbios",
+      "why": "Frequência mínima."
+    },
+    {
+      "version": 1,
+      "id": "r-9fc0dc0af7074313",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-e89eae53c455448f",
+      "example": "r-4935b1eaf2b844da",
+      "front": "occasionally",
+      "back": "ocasionalmente",
+      "category": "Advérbios",
+      "why": "Em algumas ocasiões."
+    },
+    {
+      "version": 1,
+      "id": "r-27047446e7a148d3",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-5033f7265f684a92",
+      "example": "r-63dc8fdccc074b3a",
+      "front": "aloud",
+      "back": "em voz alta",
+      "category": "Advérbios",
+      "why": "De forma audível."
+    },
+    {
+      "version": 1,
+      "id": "r-e019012ba25d4625",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-6f21465a52324549",
+      "example": "r-30b92d032d074c07",
+      "front": "silently",
+      "back": "em silêncio",
+      "category": "Advérbios",
+      "why": "Sem emitir som."
+    },
+    {
+      "version": 1,
+      "id": "r-e2c4ba99dd01499e",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-2a2948f1082c43c0",
+      "example": "r-2cf807bf33544c90",
+      "front": "closely",
+      "back": "atentamente",
+      "category": "Advérbios",
+      "why": "Com atenção a detalhes."
+    },
+    {
+      "version": 1,
+      "id": "r-bcf5091fdfbe4131",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-3d054ba1fcde4213",
+      "example": "r-7266f6a97bc74201",
+      "front": "barely",
+      "back": "mal",
+      "category": "Advérbios",
+      "why": "Quase sem conseguir."
+    },
+    {
+      "version": 1,
+      "id": "r-0c0b887c6e8140b0",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-dd7451f93e4541f8",
+      "example": "r-5f2c48e73fd5495a",
+      "front": "nearly",
+      "back": "quase",
+      "category": "Advérbios",
+      "why": "Perto de concluir."
+    },
+    {
+      "version": 1,
+      "id": "r-246d275d128d4eab",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-10e27b50cef24fd4",
+      "example": "r-3b2cd5818c8d4a9f",
+      "front": "fairly",
+      "back": "razoavelmente",
+      "category": "Advérbios",
+      "why": "Grau moderado."
+    },
+    {
+      "version": 1,
+      "id": "r-4f7622240f794267",
+      "level": "B1",
+      "lesson": "b1-u01-adverbs",
+      "word": "r-8028fe89dfed4b12",
+      "example": "r-6080cf12651b414d",
+      "front": "twice a month",
+      "back": "duas vezes por mês",
+      "category": "Advérbios",
+      "why": "Duas ocorrências mensais."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-3670ea2e429443ed",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escolha",
+      "prompt": "Qual frase indica pouco trabalho?",
+      "difficulty": 2,
+      "options": [
+        "She works hard.",
+        "She hardly works.",
+        "She works daily."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6331b9dd17ea44b8",
+        "value": "She hardly works.",
+        "variants": [],
+        "why": "Hardly reduz a quantidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adverbs",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-56f08142b1b645b5",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escolha",
+      "prompt": "He is ___ early. (geralmente)",
+      "difficulty": 2,
+      "options": [
+        "usual",
+        "usually",
+        "use"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-efb4164519a944e6",
+        "value": "usually",
+        "variants": [],
+        "why": "Após be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adverbs",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8e4dc58b82343dc",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escolha",
+      "prompt": "I can ___ hear her. (mal)",
+      "difficulty": 2,
+      "options": [
+        "barely",
+        "loud",
+        "hard"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-809c7ef6df87485b",
+        "value": "barely",
+        "variants": [],
+        "why": "Quase não escuto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adverbs",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc8815623ff64a3d",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escolha",
+      "prompt": "Qual posição é natural?",
+      "difficulty": 2,
+      "options": [
+        "Read carefully the note.",
+        "Read the note carefully.",
+        "Careful read the note."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ac486ef9ce92460c",
+        "value": "Read the note carefully.",
+        "variants": [],
+        "why": "Modo segue objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adverbs",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-20c0149856b24551",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escolha",
+      "prompt": "Qual indica frequência?",
+      "difficulty": 2,
+      "options": [
+        "silently",
+        "rarely",
+        "aloud"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-42790b6fe58b4f47",
+        "value": "rarely",
+        "variants": [],
+        "why": "Responde a quantas vezes."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "adverbs",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0afeba9bcd004ccc",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Lacuna",
+      "prompt": "We ___ (raramente) skip chapters.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3d6e76a8b4194247",
+        "value": "rarely",
+        "variants": [],
+        "why": "Antes de skip."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adverbs",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1a6067c896c14dd0",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Lacuna",
+      "prompt": "She reads ___ (em voz alta, uma palavra).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e600ba20a842476d",
+        "value": "aloud",
+        "variants": [],
+        "why": "Modo após read."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adverbs",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0db304f3ffd448d2",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Lacuna",
+      "prompt": "I work ___ (com esforço, use hard).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5cc6930703dc4039",
+        "value": "hard",
+        "variants": [],
+        "why": "Hard sem ly."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adverbs",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ae6b1fe595b4cac",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Lacuna",
+      "prompt": "It's ___ (razoavelmente, use fairly) short.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8f83475a954e4a4e",
+        "value": "fairly",
+        "variants": [],
+        "why": "Antes de short."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "adverbs",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-185949f67c2e48d7",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escrita",
+      "prompt": "Insira often em He is late na posição neutra.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b47d0cd01fe44628",
+        "value": "He is often late.",
+        "variants": [],
+        "why": "Após is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adverbs",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f6b2bfaef43b45c1",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escrita",
+      "prompt": "Insira usually em They can stay após can.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4244906630c44675",
+        "value": "They can usually stay.",
+        "variants": [],
+        "why": "Após auxiliar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adverbs",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abecad0b59b544db",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Escrita",
+      "prompt": "Corrija — We read silently the text.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0a0aa7fd90fa4109",
+        "value": "We read the text silently.",
+        "variants": [],
+        "why": "Preserve verbo e objeto juntos."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "adverbs",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bd77b18367845db",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Tradução",
+      "prompt": "Traduza usando hardly ever — Quase nunca viajo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8694dbd21138454b",
+        "value": "I hardly ever travel.",
+        "variants": [],
+        "why": "Sem not."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adverbs",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-52d66980d6404d0b",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Tradução",
+      "prompt": "Traduza — We meet twice a month.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f4bdddd02ad4374",
+        "value": "Nos encontramos duas vezes por mês.",
+        "variants": [
+          "Nós nos reunimos duas vezes por mês."
+        ],
+        "why": "Twice indica duas vezes."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adverbs",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5984ba008405423b",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-adverbs",
+      "kind": "Tradução",
+      "prompt": "Traduza com often — Ela lê com frequência.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-92aa554cd61b4b7c",
+        "value": "She often reads.",
+        "variants": [
+          "She reads often."
+        ],
+        "why": "Often expressa frequência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "adverbs",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-e5aa57d5122c4b6a",
+    "en": "We usually read the story silently before someone reads the final paragraph aloud.",
+    "pt": "Geralmente lemos a história em silêncio antes que alguém leia o parágrafo final em voz alta."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-772b73ca5fee4ca0",
+    "level": "B1",
+    "title": "Quiet club",
+    "en": "Our club meets twice a month. We rarely discuss the ending immediately because a few readers are usually still finishing the book when we arrive.",
+    "pt": "Nosso clube se reúne duas vezes por mês. Raramente discutimos o final logo de início porque alguns leitores geralmente ainda estão terminando o livro quando chegamos.",
+    "question": "Quantos encontros há por mês?",
+    "answer": {
+      "version": 1,
+      "id": "r-b31caebb96f947ac",
+      "value": "Dois.",
+      "variants": [
+        "2"
+      ],
+      "why": "Twice indica duas vezes."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Twice indica duas vezes.",
+    "minutes": 1,
+    "vocabulary": [
+      "rarely",
+      "hardly ever",
+      "occasionally",
+      "aloud",
+      "silently",
+      "closely",
+      "barely",
+      "nearly",
+      "fairly",
+      "twice a month"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fc4cfbbbe8b448fb",
+    "level": "B1",
+    "en": "I often borrow novels but hardly ever buy them. My shelf is nearly full.",
+    "pt": "Costumo pegar romances emprestados, mas quase nunca compro. Minha estante está quase cheia.",
+    "question": "O que faz com mais frequência, comprar ou pegar emprestado?",
+    "answer": {
+      "version": 1,
+      "id": "r-cedb14ddbc2e4812",
+      "value": "Pegar emprestado.",
+      "variants": [
+        "Pegar livros emprestados."
+      ],
+      "why": "Often supera hardly ever."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-74e32ceba7f248c6",
+    "level": "B1",
+    "prompt": "Explique como e com que frequência lê.",
+    "en": "I usually read slowly at night.",
+    "pt": "Geralmente leio devagar à noite.",
+    "criteria": [
+      "Use frequência",
+      "Acrescente modo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "rarely",
+      "hardly ever",
+      "occasionally",
+      "aloud",
+      "silently",
+      "closely",
+      "barely",
+      "nearly",
+      "fairly",
+      "twice a month"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-db77021a92eb4d27",
+    "level": "B1",
+    "context": "No clube",
+    "objective": "Posicionar advérbios de frequência;Distinguir modo e intensidade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7cc70058b9d64c62",
+        "en": "Do you often read aloud?",
+        "pt": "Lê muito em voz alta?",
+        "speaker": "A",
+        "next": [
+          "r-b9152610f66a420b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b9152610f66a420b",
+        "en": "Only occasionally.",
+        "pt": "Só de vez em quando.",
+        "speaker": "B",
+        "next": [
+          "r-3be9d3eecfb14248"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3be9d3eecfb14248",
+        "en": "Why so rarely?",
+        "pt": "Por que tão raramente?",
+        "speaker": "A",
+        "next": [
+          "r-bb12da9935e84f81"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bb12da9935e84f81",
+        "en": "I usually read on the train.",
+        "pt": "Geralmente leio no trem.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u01-adverbs-exam",
+    "level": "B1",
+    "target": "b1-u01-adverbs",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1aff8c8e11064c9e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Coloque rarely em I am tired após am.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f755e32d4bca4c82",
+          "value": "I am rarely tired.",
+          "variants": [],
+          "why": "Após be."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bf52836ea7b240cb",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga em voz alta em uma palavra inglesa.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1a920cf90e2f426b",
+          "value": "aloud",
+          "variants": [],
+          "why": "Indica modo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0d13e01b218347bf",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Sam hardly ever misses class. Falta frequentemente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cd7536071ae84d97",
+          "value": "Não.",
+          "variants": [
+            "Não"
+          ],
+          "why": "Hardly ever indica frequência baixa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1031efcd120e4119",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Use carefully depois de um objeto.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a095745b8d0a48f8",
+          "value": "I check the dates carefully.",
+          "variants": [],
+          "why": "Preserve o objeto após o verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6ed14c60b4544b71",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She's nearly ready.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e1caff1216ff4839",
+          "value": "Ela está quase pronta.",
+          "variants": [
+            "Está quase pronta."
+          ],
+          "why": "Nearly aproxima do estado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-921b154340c941f2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Como leem a primeira página?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d2db618673f54e03",
+          "value": "Em silêncio.",
+          "variants": [
+            "Silenciosamente."
+          ],
+          "why": "Silently indica modo."
+        },
+        "source": "We read the first page silently and the second aloud."
+      },
+      {
+        "version": 1,
+        "id": "r-b01d77958862472e",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Compare dois hábitos de frequência diferente.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f5c8abb51a0946ea",
+          "value": "I often read, but I rarely write.",
+          "variants": [],
+          "why": "Contraste often e rarely."
+        }
+      }
+    ]
+  }
+}

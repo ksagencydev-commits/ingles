@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "a2-u09-reciprocity",
+  "level": "A2",
+  "unit": "a2-u09",
+  "title": "Each Other",
+  "pt": "Ajuda mútua",
+  "objectives": [
+    "Indicar reciprocidade",
+    "Distinguir reflexivo e recíproco"
+  ],
+  "requires": [
+    "a2-u09-things"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-83e35e0a68194bb5",
+      "title": "Para que serve",
+      "body": "Quando Lia ajuda Dan e Dan ajuda Lia, resuma as duas ações com They help each other. Cada participante dirige a ação ao outro."
+    },
+    {
+      "version": 1,
+      "id": "r-82d1702d44f54867",
+      "title": "Como usar",
+      "body": "Use each other após o verbo ou uma preposição necessária. Diga We trust each other, mas We listen to each other. A expressão funciona para duplas e grupos."
+    },
+    {
+      "version": 1,
+      "id": "r-d7ff10d62ccc4d3b",
+      "title": "Compare e pratique",
+      "body": "They photographed themselves indica que tiraram fotos de si mesmos. They photographed each other indica que um fotografou o outro. Para falar de posse, use each other's antes do nome, como em each other's names."
+    }
+  ],
+  "table": [
+    [
+      "help each other",
+      "ajudar um ao outro"
+    ],
+    [
+      "talk to each other",
+      "conversar entre si"
+    ],
+    [
+      "each other's ideas",
+      "as ideias um do outro"
+    ]
+  ],
+  "summary": "Each other marca troca entre participantes.",
+  "mistakes": [
+    "Escreva duas palavras.",
+    "Mantenha to depois de listen."
+  ],
+  "expressions": [
+    "know each other",
+    "learn from each other",
+    "each other's names"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-20a4e259ae6e4b2c",
+      "en": "We have mutual respect.",
+      "pt": "Temos respeito mútuo."
+    },
+    {
+      "version": 1,
+      "id": "r-ea92ddaeaec74255",
+      "en": "We encourage each other.",
+      "pt": "Nós nos incentivamos."
+    },
+    {
+      "version": 1,
+      "id": "r-e6af912e454a40a8",
+      "en": "They forgave each other.",
+      "pt": "Eles se perdoaram."
+    },
+    {
+      "version": 1,
+      "id": "r-7b783c3689de4e7f",
+      "en": "We respect each other.",
+      "pt": "Nós nos respeitamos."
+    },
+    {
+      "version": 1,
+      "id": "r-bc8fb48c042e4772",
+      "en": "They hugged each other.",
+      "pt": "Eles se abraçaram."
+    },
+    {
+      "version": 1,
+      "id": "r-d368cf7b633b46c5",
+      "en": "We comforted each other.",
+      "pt": "Nós nos consolamos."
+    },
+    {
+      "version": 1,
+      "id": "r-f452dafaed3245e0",
+      "en": "They complimented each other.",
+      "pt": "Eles se elogiaram."
+    },
+    {
+      "version": 1,
+      "id": "r-2f9204a94a0a4e9b",
+      "en": "We rarely argue with each other.",
+      "pt": "Raramente discutimos um com o outro."
+    },
+    {
+      "version": 1,
+      "id": "r-82257d0a182c404c",
+      "en": "They apologized to each other.",
+      "pt": "Pediram desculpas um ao outro."
+    },
+    {
+      "version": 1,
+      "id": "r-901a4a31b616451f",
+      "en": "We keep in touch with each other.",
+      "pt": "Mantemos contato um com o outro."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f593dbf32a5e42aa",
+      "level": "A2",
+      "en": "mutual",
+      "pt": "mútuo",
+      "definition": "Compartilhado pelas partes.",
+      "pronunciation": "miú-tchu-al",
+      "ipa": "/ˈmjutʃuəl/",
+      "pos": "adjetivo",
+      "category": "Each Other",
+      "example": "r-20a4e259ae6e4b2c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mutual"
+      ],
+      "collocation": "mutual respect",
+      "usage": "Compartilhado pelas partes.",
+      "error": "Não confunda com individual.",
+      "tts": "mutual"
+    },
+    {
+      "version": 1,
+      "id": "r-77258b77f7c346ca",
+      "level": "A2",
+      "en": "encourage",
+      "pt": "incentivar",
+      "definition": "Dar ânimo.",
+      "pronunciation": "in-câ-ridj",
+      "ipa": "/ɪnˈkɝɪdʒ/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-ea92ddaeaec74255",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "encourage"
+      ],
+      "collocation": "encourage a friend",
+      "usage": "Dar ânimo.",
+      "error": "Use objeto sem to antes da pessoa.",
+      "tts": "encourage"
+    },
+    {
+      "version": 1,
+      "id": "r-1d40b6d8dcc448bc",
+      "level": "A2",
+      "en": "forgive",
+      "pt": "perdoar",
+      "definition": "Deixar de culpar.",
+      "pronunciation": "fer-guív",
+      "ipa": "/fɚˈɡɪv/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-e6af912e454a40a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forgive"
+      ],
+      "collocation": "forgive a mistake",
+      "usage": "Deixar de culpar.",
+      "error": "Passado forgave.",
+      "tts": "forgive"
+    },
+    {
+      "version": 1,
+      "id": "r-38732e6033fb466c",
+      "level": "A2",
+      "en": "respect",
+      "pt": "respeitar",
+      "definition": "Tratar com consideração.",
+      "pronunciation": "ri-spékt",
+      "ipa": "/rɪˈspɛkt/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-7b783c3689de4e7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "respect"
+      ],
+      "collocation": "respect others",
+      "usage": "Tratar com consideração.",
+      "error": "Use objeto direto.",
+      "tts": "respect"
+    },
+    {
+      "version": 1,
+      "id": "r-c1bb46fb5d46459f",
+      "level": "A2",
+      "en": "hug",
+      "pt": "abraçar",
+      "definition": "Envolver com os braços.",
+      "pronunciation": "râg",
+      "ipa": "/hʌɡ/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-bc8fb48c042e4772",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hug"
+      ],
+      "collocation": "hug a friend",
+      "usage": "Envolver com os braços.",
+      "error": "Dobre g em hugged.",
+      "tts": "hug"
+    },
+    {
+      "version": 1,
+      "id": "r-344793c27f014b5f",
+      "level": "A2",
+      "en": "comfort",
+      "pt": "consolar",
+      "definition": "Dar apoio emocional.",
+      "pronunciation": "câm-fert",
+      "ipa": "/ˈkʌmfɚt/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-d368cf7b633b46c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "comfort"
+      ],
+      "collocation": "comfort a child",
+      "usage": "Dar apoio emocional.",
+      "error": "Não limite a conforto físico.",
+      "tts": "comfort"
+    },
+    {
+      "version": 1,
+      "id": "r-ea91dae8998b4044",
+      "level": "A2",
+      "en": "compliment",
+      "pt": "elogiar",
+      "definition": "Expressar admiração.",
+      "pronunciation": "cóm-pla-ment",
+      "ipa": "/ˈkɑmpləˌmɛnt/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-f452dafaed3245e0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compliment"
+      ],
+      "collocation": "compliment a friend",
+      "usage": "Expressar admiração.",
+      "error": "Complement significa complementar.",
+      "tts": "compliment"
+    },
+    {
+      "version": 1,
+      "id": "r-ff0f3439e25641de",
+      "level": "A2",
+      "en": "argue",
+      "pt": "discutir",
+      "definition": "Ter desacordo.",
+      "pronunciation": "ár-guiu",
+      "ipa": "/ˈɑrɡju/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-2f9204a94a0a4e9b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "argue"
+      ],
+      "collocation": "argue with someone",
+      "usage": "Ter desacordo.",
+      "error": "Use with antes da pessoa.",
+      "tts": "argue"
+    },
+    {
+      "version": 1,
+      "id": "r-e7aec17d64674205",
+      "level": "A2",
+      "en": "apologize",
+      "pt": "pedir desculpas",
+      "definition": "Reconhecer uma falha.",
+      "pronunciation": "a-pó-la-djaiz",
+      "ipa": "/əˈpɑlədʒaɪz/",
+      "pos": "verbo",
+      "category": "Each Other",
+      "example": "r-82257d0a182c404c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "apologize"
+      ],
+      "collocation": "apologize to someone",
+      "usage": "Reconhecer uma falha.",
+      "error": "Use to antes da pessoa.",
+      "tts": "apologize"
+    },
+    {
+      "version": 1,
+      "id": "r-fa52edce4ed746e5",
+      "level": "A2",
+      "en": "keep in touch",
+      "pt": "manter contato",
+      "definition": "Continuar se comunicando.",
+      "pronunciation": "kíp in tâ tch",
+      "ipa": "/kip ɪn tʌtʃ/",
+      "pos": "expressão",
+      "category": "Each Other",
+      "example": "r-901a4a31b616451f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "keep in touch"
+      ],
+      "collocation": "keep in touch with",
+      "usage": "Continuar se comunicando.",
+      "error": "Use with antes da pessoa.",
+      "tts": "keep in touch"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9fb9c8a7394243d8",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-f593dbf32a5e42aa",
+      "example": "r-20a4e259ae6e4b2c",
+      "front": "mutual",
+      "back": "mútuo",
+      "category": "Each Other",
+      "why": "Compartilhado pelas partes."
+    },
+    {
+      "version": 1,
+      "id": "r-28a2db4fd8b04e37",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-77258b77f7c346ca",
+      "example": "r-ea92ddaeaec74255",
+      "front": "encourage",
+      "back": "incentivar",
+      "category": "Each Other",
+      "why": "Dar ânimo."
+    },
+    {
+      "version": 1,
+      "id": "r-2ac614246ce24ec6",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-1d40b6d8dcc448bc",
+      "example": "r-e6af912e454a40a8",
+      "front": "forgive",
+      "back": "perdoar",
+      "category": "Each Other",
+      "why": "Deixar de culpar."
+    },
+    {
+      "version": 1,
+      "id": "r-f50c023f1e4c4615",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-38732e6033fb466c",
+      "example": "r-7b783c3689de4e7f",
+      "front": "respect",
+      "back": "respeitar",
+      "category": "Each Other",
+      "why": "Tratar com consideração."
+    },
+    {
+      "version": 1,
+      "id": "r-da0a1c73d59b4f8d",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-c1bb46fb5d46459f",
+      "example": "r-bc8fb48c042e4772",
+      "front": "hug",
+      "back": "abraçar",
+      "category": "Each Other",
+      "why": "Envolver com os braços."
+    },
+    {
+      "version": 1,
+      "id": "r-800e057076c8463f",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-344793c27f014b5f",
+      "example": "r-d368cf7b633b46c5",
+      "front": "comfort",
+      "back": "consolar",
+      "category": "Each Other",
+      "why": "Dar apoio emocional."
+    },
+    {
+      "version": 1,
+      "id": "r-0dfbb5517a9943d1",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-ea91dae8998b4044",
+      "example": "r-f452dafaed3245e0",
+      "front": "compliment",
+      "back": "elogiar",
+      "category": "Each Other",
+      "why": "Expressar admiração."
+    },
+    {
+      "version": 1,
+      "id": "r-f1df9cc9ba8a44e8",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-ff0f3439e25641de",
+      "example": "r-2f9204a94a0a4e9b",
+      "front": "argue",
+      "back": "discutir",
+      "category": "Each Other",
+      "why": "Ter desacordo."
+    },
+    {
+      "version": 1,
+      "id": "r-57030e25d2ab4f13",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-e7aec17d64674205",
+      "example": "r-82257d0a182c404c",
+      "front": "apologize",
+      "back": "pedir desculpas",
+      "category": "Each Other",
+      "why": "Reconhecer uma falha."
+    },
+    {
+      "version": 1,
+      "id": "r-ca2d4dace9844746",
+      "level": "A2",
+      "lesson": "a2-u09-reciprocity",
+      "word": "r-fa52edce4ed746e5",
+      "example": "r-901a4a31b616451f",
+      "front": "keep in touch",
+      "back": "manter contato",
+      "category": "Each Other",
+      "why": "Continuar se comunicando."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4582c184b65a49f0",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escolha",
+      "prompt": "Qual forma indica ajuda recíproca?",
+      "difficulty": 1,
+      "options": [
+        "They help themselves.",
+        "They help each other.",
+        "They help me."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-542af38dd6564562",
+        "value": "They help each other.",
+        "variants": [],
+        "why": "A ação vai de um ao outro."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reciprocity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0cda59e00a3f42e6",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escolha",
+      "prompt": "We listen ___ each other.",
+      "difficulty": 1,
+      "options": [
+        "to",
+        "at",
+        "for to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-26f534b769a646e9",
+        "value": "to",
+        "variants": [],
+        "why": "Listen pede to antes do objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reciprocity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96ce548a6faa43c7",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escolha",
+      "prompt": "Como se escreve a expressão recíproca?",
+      "difficulty": 1,
+      "options": [
+        "eachother",
+        "each other",
+        "each another"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e8123a8aa36049f7",
+        "value": "each other",
+        "variants": [],
+        "why": "São duas palavras."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reciprocity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6fa4020bdc8a4663",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escolha",
+      "prompt": "They know each ___ names.",
+      "difficulty": 1,
+      "options": [
+        "other's",
+        "others",
+        "other"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ec707725a6f94087",
+        "value": "other's",
+        "variants": [],
+        "why": "O apóstrofo marca posse."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reciprocity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1dde2b8e65884c9d",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escolha",
+      "prompt": "Qual indica que cada um se viu no espelho?",
+      "difficulty": 1,
+      "options": [
+        "They saw me.",
+        "They saw themselves.",
+        "They saw each other."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-31892200b042421f",
+        "value": "They saw themselves.",
+        "variants": [],
+        "why": "Reflexivo indica a própria imagem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "reciprocity",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4f24cc94f42435f",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Lacuna",
+      "prompt": "We trust each ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fc7f3edff2b443bf",
+        "value": "other",
+        "variants": [],
+        "why": "Each other expressa reciprocidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reciprocity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da740fb2b0a64bd2",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Lacuna",
+      "prompt": "They learn ___ each other. Use de como origem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c624e74a62ca4f64",
+        "value": "from",
+        "variants": [],
+        "why": "Learn from indica fonte."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reciprocity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d2b6af89d684803",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Lacuna",
+      "prompt": "We talk ___ each other. Use to.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d899bb7f3874d4e",
+        "value": "to",
+        "variants": [],
+        "why": "Talk to introduz interlocutor."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reciprocity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8e62e9d74ece4ad9",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Lacuna",
+      "prompt": "They argue ___ each other. Use with.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b667c732b19c453a",
+        "value": "with",
+        "variants": [],
+        "why": "Argue with indica a outra parte."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "reciprocity",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce69a97ca82f403b",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escrita",
+      "prompt": "Junte Ana helps Jo e Jo helps Ana usando They.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f6a27d1203374bcf",
+        "value": "They help each other.",
+        "variants": [],
+        "why": "O sujeito plural pede help."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reciprocity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d7d7aa541fc47de",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escrita",
+      "prompt": "Corrija We listen each other.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10e1c18e2de949e0",
+        "value": "We listen to each other.",
+        "variants": [],
+        "why": "Não omita to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reciprocity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d8ebe88d86841a6",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Escrita",
+      "prompt": "Passe They hug each other ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7c1ebede97e415d",
+        "value": "They hugged each other.",
+        "variants": [],
+        "why": "Dobre g em hugged."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "reciprocity",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-44d510d0fbcd44e3",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Tradução",
+      "prompt": "Traduza — We know each other.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6a2c2721ad094168",
+        "value": "Nós nos conhecemos.",
+        "variants": [
+          "A gente se conhece."
+        ],
+        "why": "Conhecimento recíproco."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reciprocity",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ab2635b275e14741",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Tradução",
+      "prompt": "Traduza com each other — Eles se respeitam.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cabddfe1e1d14497",
+        "value": "They respect each other.",
+        "variants": [],
+        "why": "Respect dispensa preposição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reciprocity",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b73cf83a54444483",
+      "level": "A2",
+      "unit": "a2-u09",
+      "lesson": "a2-u09-reciprocity",
+      "kind": "Tradução",
+      "prompt": "Traduza — They called each other.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-440678db89f34e2d",
+        "value": "Eles ligaram um para o outro.",
+        "variants": [
+          "Elas ligaram uma para a outra.",
+          "Eles se ligaram."
+        ],
+        "why": "Cada pessoa ligou para a outra."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "reciprocity",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b1bab65a7a0642a1",
+    "en": "We read each other's stories and help each other with spelling.",
+    "pt": "Lemos as histórias um do outro e nos ajudamos com a ortografia."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5aac5024c85645ad",
+    "level": "A2",
+    "title": "Language partners",
+    "en": "Mia teaches Leo English. Leo teaches Mia Spanish. They meet on Fridays and correct each other's mistakes. They never laugh at each other.",
+    "pt": "Mia ensina inglês a Leo. Leo ensina espanhol a Mia. Eles se encontram às sextas e corrigem os erros um do outro. Nunca riem um do outro.",
+    "question": "Qual idioma Leo ensina?",
+    "answer": {
+      "version": 1,
+      "id": "r-47cefda3fe564fae",
+      "value": "Espanhol.",
+      "variants": [
+        "O espanhol."
+      ],
+      "why": "Leo teaches Mia Spanish identifica o idioma."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Leo teaches Mia Spanish identifica o idioma.",
+    "minutes": 1,
+    "vocabulary": [
+      "mutual",
+      "encourage",
+      "forgive",
+      "respect",
+      "hug",
+      "comfort",
+      "compliment",
+      "argue",
+      "apologize",
+      "keep in touch"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-f5d905f30f444f38",
+    "level": "A2",
+    "en": "We used to call each other on Sundays. Now we send each other messages every day.",
+    "pt": "Antes ligávamos um para o outro aos domingos. Agora trocamos mensagens todos os dias.",
+    "question": "Com que frequência trocam mensagens agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-f1ab65d3c3954c84",
+      "value": "Todos os dias.",
+      "variants": [
+        "Diariamente.",
+        "Todo dia."
+      ],
+      "why": "Every day indica a frequência atual."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-38909f9a03bf4ff4",
+    "level": "A2",
+    "prompt": "Diga que vocês aprendem um com o outro.",
+    "en": "We learn from each other.",
+    "pt": "Aprendemos um com o outro.",
+    "criteria": [
+      "Use learn from",
+      "Separe each e other"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "mutual",
+      "encourage",
+      "forgive",
+      "respect",
+      "hug",
+      "comfort",
+      "compliment",
+      "argue",
+      "apologize",
+      "keep in touch"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b1365d5be44d4dfb",
+    "level": "A2",
+    "context": "Amizade",
+    "objective": "Indicar reciprocidade;Distinguir reflexivo e recíproco",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-407c9f40711f4461",
+        "en": "Do you know each other?",
+        "pt": "Vocês se conhecem?",
+        "speaker": "A",
+        "next": [
+          "r-f507296c5ea94db3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f507296c5ea94db3",
+        "en": "Yes, we're neighbors.",
+        "pt": "Sim, somos vizinhos.",
+        "speaker": "B",
+        "next": [
+          "r-ba8be2f3c32246ed"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ba8be2f3c32246ed",
+        "en": "Do you work together?",
+        "pt": "Vocês trabalham juntos?",
+        "speaker": "A",
+        "next": [
+          "r-fe7051978d414fa2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fe7051978d414fa2",
+        "en": "No, but we help each other.",
+        "pt": "Não, mas nos ajudamos.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u09-reciprocity-exam",
+    "level": "A2",
+    "target": "a2-u09-reciprocity",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-65759a2432ac4dc4",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete We read each ___ books indicando posse.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-11be3267d66045f6",
+          "value": "other's",
+          "variants": [],
+          "why": "O apóstrofo indica posse."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c05ee3287fe34fb2",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual verbo com h significa abraçar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b472a5f9efba4a22",
+          "value": "hug",
+          "variants": [],
+          "why": "Hug envolve os braços."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-367f778e10f64424",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Ben and Kim encouraged each other. O apoio foi mútuo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0f5e762e1bc47ee",
+          "value": "Sim.",
+          "variants": [
+            "Foi."
+          ],
+          "why": "Each other marca reciprocidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-446f2c4e8eea4645",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Descreva dois amigos que se perdoaram.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a6f87791f7014453",
+          "value": "They forgave each other.",
+          "variants": [],
+          "why": "Use forgave no passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f4409e701cf5497e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We trust each other.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6f291f1a50b84605",
+          "value": "Confiamos um no outro.",
+          "variants": [
+            "Nós confiamos um no outro.",
+            "Confiamos uma na outra."
+          ],
+          "why": "Trust equivale a confiar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f48d5974938141d5",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quando os amigos se encontram?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fdfbd9648a464d99",
+          "value": "Às sextas.",
+          "variants": [
+            "Sexta-feira.",
+            "Às sextas-feiras."
+          ],
+          "why": "On Fridays indica repetição."
+        },
+        "source": "We see each other on Fridays."
+      },
+      {
+        "version": 1,
+        "id": "r-8ca19365fc3946f5",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga que vocês escutam um ao outro.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ab92e3269a984e4a",
+          "value": "We listen to each other.",
+          "variants": [],
+          "why": "Mantenha a preposição to."
+        }
+      }
+    ]
+  }
+}

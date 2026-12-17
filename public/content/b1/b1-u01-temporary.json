@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u01-temporary",
+  "level": "B1",
+  "unit": "b1-u01",
+  "title": "Present Continuous avançado",
+  "pt": "Mudanças no bairro",
+  "objectives": [
+    "Expressar tendências",
+    "Descrever situações temporárias"
+  ],
+  "requires": [
+    "b1-u01-present"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e403ba54c586464b",
+      "title": "Para que serve",
+      "body": "Our neighborhood is changing descreve uma transformação em curso. Você pode dizer isso durante um período de meses mesmo sem observar uma obra neste instante. Para destacar a tendência, use More people are cycling to work."
+    },
+    {
+      "version": 1,
+      "id": "r-482cccee19f74025",
+      "title": "Como usar",
+      "body": "Combine am, is ou are e a forma com ing. Em The number of shops is growing, o núcleo number é singular. Em More shops are opening, shops é plural. Para uma situação temporária use this month ou for now conforme o contexto."
+    },
+    {
+      "version": 1,
+      "id": "r-16201fddcff84b96",
+      "title": "Compare e pratique",
+      "body": "Compare He always parks here, observação de rotina, e He's always blocking the gate! A segunda frase pode mostrar irritação com uma repetição. Diga a mesma situação em voz neutra e depois com ênfase em always. O tom ajuda a revelar sua atitude."
+    }
+  ],
+  "table": [
+    [
+      "is changing",
+      "está mudando"
+    ],
+    [
+      "are becoming",
+      "estão se tornando"
+    ],
+    [
+      "is always complaining",
+      "vive reclamando"
+    ]
+  ],
+  "summary": "O contínuo cobre tendências e situações temporárias.",
+  "mistakes": [
+    "Não omita be.",
+    "Use getting com dois t."
+  ],
+  "expressions": [
+    "these days",
+    "for the time being",
+    "more and more"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f592bea6a2ea4582",
+      "en": "More pedestrians are using this street.",
+      "pt": "Mais pedestres estão usando esta rua."
+    },
+    {
+      "version": 1,
+      "id": "r-2f95698cde6b44ca",
+      "en": "They're adding a cycle lane.",
+      "pt": "Estão acrescentando uma ciclovia."
+    },
+    {
+      "version": 1,
+      "id": "r-8bf46fce75164dc2",
+      "en": "Commuters are switching to buses.",
+      "pt": "As pessoas estão passando a ir de ônibus ao trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-edba5707b91f4682",
+      "en": "We're facing a rent increase.",
+      "pt": "Estamos enfrentando um aumento no aluguel."
+    },
+    {
+      "version": 1,
+      "id": "r-e6e97396832e4a85",
+      "en": "They're renovating the library.",
+      "pt": "Estão reformando a biblioteca."
+    },
+    {
+      "version": 1,
+      "id": "r-09ee8a1d6bbc4cbc",
+      "en": "The bus network is expanding.",
+      "pt": "A rede de ônibus está crescendo."
+    },
+    {
+      "version": 1,
+      "id": "r-da5bf05ce41143e7",
+      "en": "Traffic is gradually improving.",
+      "pt": "O trânsito está melhorando aos poucos."
+    },
+    {
+      "version": 1,
+      "id": "r-88bf3bb805404602",
+      "en": "We're using a temporary entrance.",
+      "pt": "Estamos usando uma entrada temporária."
+    },
+    {
+      "version": 1,
+      "id": "r-fa7171831738478e",
+      "en": "They're always blocking our gate!",
+      "pt": "Eles vivem bloqueando nosso portão!"
+    },
+    {
+      "version": 1,
+      "id": "r-d5fcd3a8af1644fb",
+      "en": "Several families are moving out.",
+      "pt": "Várias famílias estão se mudando."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-b051df9a48794d87",
+      "level": "B1",
+      "en": "pedestrian",
+      "pt": "pedestre",
+      "definition": "Pessoa que anda a pé.",
+      "pronunciation": "pa-dés-tri-an",
+      "ipa": "/pəˈdɛstriən/",
+      "pos": "substantivo",
+      "category": "Present Continuous avançado",
+      "example": "r-f592bea6a2ea4582",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pedestrian"
+      ],
+      "collocation": "pedestrian area",
+      "usage": "Pessoa que anda a pé.",
+      "error": "Área de pedestres usa singular atributivo.",
+      "tts": "pedestrian"
+    },
+    {
+      "version": 1,
+      "id": "r-1e46ce820e314a11",
+      "level": "B1",
+      "en": "cycle lane",
+      "pt": "ciclovia",
+      "definition": "Faixa destinada a bicicletas.",
+      "pronunciation": "sái-col lêin",
+      "ipa": "/ˈsaɪkəl leɪn/",
+      "pos": "substantivo",
+      "category": "Present Continuous avançado",
+      "example": "r-2f95698cde6b44ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cycle lane"
+      ],
+      "collocation": "add a cycle lane",
+      "usage": "Faixa destinada a bicicletas.",
+      "error": "Cycle vem primeiro.",
+      "tts": "cycle lane"
+    },
+    {
+      "version": 1,
+      "id": "r-678c1401db7a4947",
+      "level": "B1",
+      "en": "commuter",
+      "pt": "pessoa que se desloca ao trabalho",
+      "definition": "Quem faz trajeto regular ao trabalho.",
+      "pronunciation": "ca-miú-ter",
+      "ipa": "/kəˈmjuːtər/",
+      "pos": "substantivo",
+      "category": "Present Continuous avançado",
+      "example": "r-8bf46fce75164dc2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "commuter"
+      ],
+      "collocation": "daily commuter",
+      "usage": "Quem faz trajeto regular ao trabalho.",
+      "error": "Dobre m.",
+      "tts": "commuter"
+    },
+    {
+      "version": 1,
+      "id": "r-0d41f1b7429f4bf9",
+      "level": "B1",
+      "en": "rent increase",
+      "pt": "aumento do aluguel",
+      "definition": "Alta no valor do aluguel.",
+      "pronunciation": "rént ín-cris",
+      "ipa": "/rɛnt ˈɪnkriːs/",
+      "pos": "substantivo",
+      "category": "Present Continuous avançado",
+      "example": "r-edba5707b91f4682",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rent increase"
+      ],
+      "collocation": "face a rent increase",
+      "usage": "Alta no valor do aluguel.",
+      "error": "Increase como nome destaca in.",
+      "tts": "rent increase"
+    },
+    {
+      "version": 1,
+      "id": "r-b84e48fe3589408e",
+      "level": "B1",
+      "en": "renovate",
+      "pt": "reformar",
+      "definition": "Recuperar um imóvel.",
+      "pronunciation": "ré-na-veit",
+      "ipa": "/ˈrɛnəveɪt/",
+      "pos": "verbo",
+      "category": "Present Continuous avançado",
+      "example": "r-e6e97396832e4a85",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "renovate"
+      ],
+      "collocation": "renovate a building",
+      "usage": "Recuperar um imóvel.",
+      "error": "Retire e em renovating.",
+      "tts": "renovate"
+    },
+    {
+      "version": 1,
+      "id": "r-ecafbb36250b4af4",
+      "level": "B1",
+      "en": "expand",
+      "pt": "ampliar",
+      "definition": "Aumentar alcance.",
+      "pronunciation": "ik-spénd",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "verbo",
+      "category": "Present Continuous avançado",
+      "example": "r-09ee8a1d6bbc4cbc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expand"
+      ],
+      "collocation": "expand a network",
+      "usage": "Aumentar alcance.",
+      "error": "Mantenha d.",
+      "tts": "expand"
+    },
+    {
+      "version": 1,
+      "id": "r-f997a32aa4ae478a",
+      "level": "B1",
+      "en": "gradually",
+      "pt": "gradualmente",
+      "definition": "Em etapas pequenas.",
+      "pronunciation": "gré-dju-a-li",
+      "ipa": "/ˈɡrædʒuəli/",
+      "pos": "advérbio",
+      "category": "Present Continuous avançado",
+      "example": "r-da5bf05ce41143e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gradually"
+      ],
+      "collocation": "gradually improve",
+      "usage": "Em etapas pequenas.",
+      "error": "Não use gradual como advérbio.",
+      "tts": "gradually"
+    },
+    {
+      "version": 1,
+      "id": "r-b1a8e4dd3d5e46f4",
+      "level": "B1",
+      "en": "temporary",
+      "pt": "temporário",
+      "definition": "Que dura um período limitado.",
+      "pronunciation": "tém-pa-ré-ri",
+      "ipa": "/ˈtɛmpərɛri/",
+      "pos": "adjetivo",
+      "category": "Present Continuous avançado",
+      "example": "r-88bf3bb805404602",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "temporary"
+      ],
+      "collocation": "temporary entrance",
+      "usage": "Que dura um período limitado.",
+      "error": "Temporarily é o advérbio.",
+      "tts": "temporary"
+    },
+    {
+      "version": 1,
+      "id": "r-29bf00b615b44c30",
+      "level": "B1",
+      "en": "block",
+      "pt": "bloquear",
+      "definition": "Impedir a passagem.",
+      "pronunciation": "blók",
+      "ipa": "/blɑk/",
+      "pos": "verbo",
+      "category": "Present Continuous avançado",
+      "example": "r-fa7171831738478e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "block"
+      ],
+      "collocation": "block a gate",
+      "usage": "Impedir a passagem.",
+      "error": "Mantenha ck.",
+      "tts": "block"
+    },
+    {
+      "version": 1,
+      "id": "r-9b3e52c41ce34233",
+      "level": "B1",
+      "en": "move out",
+      "pt": "mudar-se para fora",
+      "definition": "Deixar a residência.",
+      "pronunciation": "múv áut",
+      "ipa": "/muːv aʊt/",
+      "pos": "expressão",
+      "category": "Present Continuous avançado",
+      "example": "r-d5fcd3a8af1644fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "move out"
+      ],
+      "collocation": "move out of town",
+      "usage": "Deixar a residência.",
+      "error": "Use of antes do local.",
+      "tts": "move out"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-280736aaaedf4880",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-b051df9a48794d87",
+      "example": "r-f592bea6a2ea4582",
+      "front": "pedestrian",
+      "back": "pedestre",
+      "category": "Present Continuous avançado",
+      "why": "Pessoa que anda a pé."
+    },
+    {
+      "version": 1,
+      "id": "r-136e2da6dd9c407b",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-1e46ce820e314a11",
+      "example": "r-2f95698cde6b44ca",
+      "front": "cycle lane",
+      "back": "ciclovia",
+      "category": "Present Continuous avançado",
+      "why": "Faixa destinada a bicicletas."
+    },
+    {
+      "version": 1,
+      "id": "r-0f519ea3e7e9468b",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-678c1401db7a4947",
+      "example": "r-8bf46fce75164dc2",
+      "front": "commuter",
+      "back": "pessoa que se desloca ao trabalho",
+      "category": "Present Continuous avançado",
+      "why": "Quem faz trajeto regular ao trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-e17115a1c8254011",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-0d41f1b7429f4bf9",
+      "example": "r-edba5707b91f4682",
+      "front": "rent increase",
+      "back": "aumento do aluguel",
+      "category": "Present Continuous avançado",
+      "why": "Alta no valor do aluguel."
+    },
+    {
+      "version": 1,
+      "id": "r-0ce0850fc06d4dd2",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-b84e48fe3589408e",
+      "example": "r-e6e97396832e4a85",
+      "front": "renovate",
+      "back": "reformar",
+      "category": "Present Continuous avançado",
+      "why": "Recuperar um imóvel."
+    },
+    {
+      "version": 1,
+      "id": "r-e0567217cc3e421f",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-ecafbb36250b4af4",
+      "example": "r-09ee8a1d6bbc4cbc",
+      "front": "expand",
+      "back": "ampliar",
+      "category": "Present Continuous avançado",
+      "why": "Aumentar alcance."
+    },
+    {
+      "version": 1,
+      "id": "r-31977e067a0449f0",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-f997a32aa4ae478a",
+      "example": "r-da5bf05ce41143e7",
+      "front": "gradually",
+      "back": "gradualmente",
+      "category": "Present Continuous avançado",
+      "why": "Em etapas pequenas."
+    },
+    {
+      "version": 1,
+      "id": "r-02b59e0a58ca43ea",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-b1a8e4dd3d5e46f4",
+      "example": "r-88bf3bb805404602",
+      "front": "temporary",
+      "back": "temporário",
+      "category": "Present Continuous avançado",
+      "why": "Que dura um período limitado."
+    },
+    {
+      "version": 1,
+      "id": "r-05cc5c6226be45f0",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-29bf00b615b44c30",
+      "example": "r-fa7171831738478e",
+      "front": "block",
+      "back": "bloquear",
+      "category": "Present Continuous avançado",
+      "why": "Impedir a passagem."
+    },
+    {
+      "version": 1,
+      "id": "r-f8ee50ae49bc4455",
+      "level": "B1",
+      "lesson": "b1-u01-temporary",
+      "word": "r-9b3e52c41ce34233",
+      "example": "r-d5fcd3a8af1644fb",
+      "front": "move out",
+      "back": "mudar-se para fora",
+      "category": "Present Continuous avançado",
+      "why": "Deixar a residência."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-594097adbcf64c78",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escolha",
+      "prompt": "The number of cars ___ falling.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0a98c86fcc0142f6",
+        "value": "is",
+        "variants": [],
+        "why": "Number é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "temporary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4228bf78853643fb",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escolha",
+      "prompt": "More families ___ arriving this month.",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d1fe1710afb44e0a",
+        "value": "are",
+        "variants": [],
+        "why": "Families é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "temporary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-165f8ddf15b94ec0",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escolha",
+      "prompt": "Qual pode expressar irritação?",
+      "difficulty": 2,
+      "options": [
+        "You shouted once.",
+        "You're always shouting!",
+        "You seldom shout."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d70e7445fe1b4bb7",
+        "value": "You're always shouting!",
+        "variants": [],
+        "why": "Contínuo com always e ênfase."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "temporary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3596d26b40d3404f",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escolha",
+      "prompt": "The town is ___ bigger.",
+      "difficulty": 2,
+      "options": [
+        "geting",
+        "getting",
+        "gets"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fc8c93f2479b4bdd",
+        "value": "getting",
+        "variants": [],
+        "why": "Dobre o t."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "temporary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95643bf2542d40f8",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escolha",
+      "prompt": "Qual indica mudança em andamento?",
+      "difficulty": 2,
+      "options": [
+        "Rents rose.",
+        "Rents are rising.",
+        "Rents rarely rise."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-06cb705a1cca4e44",
+        "value": "Rents are rising.",
+        "variants": [],
+        "why": "Is ou are mais ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "temporary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-75fe936eb0d9433b",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Lacuna",
+      "prompt": "Our street ___ (be) becoming quieter.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ade61e970f5a4f94",
+        "value": "is",
+        "variants": [],
+        "why": "Street é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "temporary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fdb8a28470e34bab",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Lacuna",
+      "prompt": "The council is ___ (widen) the road.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-58e77ace4bb245f4",
+        "value": "widening",
+        "variants": [],
+        "why": "Acrescente ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "temporary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eebef3e77bea4bd5",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Lacuna",
+      "prompt": "I ___ (be) staying nearby for now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-585ce8ea2bbe49c3",
+        "value": "am",
+        "variants": [],
+        "why": "I pede am."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "temporary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a16bf7c4e35640be",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Lacuna",
+      "prompt": "Workers are ___ (move) the fence.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3ac129603a5c4277",
+        "value": "moving",
+        "variants": [],
+        "why": "Retire e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "temporary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2d83f2009b4647ed",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escrita",
+      "prompt": "Corrija — More cyclists is arriving.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2621197075bb4f3c",
+        "value": "More cyclists are arriving.",
+        "variants": [],
+        "why": "Sujeito plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "temporary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3512d0c9006547cd",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escrita",
+      "prompt": "Passe I work here para situação temporária com this week.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9c9ca2f9133b466d",
+        "value": "I'm working here this week.",
+        "variants": [
+          "I am working here this week."
+        ],
+        "why": "Use am working."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "temporary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fad8348b7d1643d9",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Escrita",
+      "prompt": "Expresse irritação no contínuo — He always shouts.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d6329a5a28094e89",
+        "value": "He's always shouting!",
+        "variants": [
+          "He is always shouting!"
+        ],
+        "why": "Always entre is e shouting."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "temporary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2c3e17db60134646",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Tradução",
+      "prompt": "Traduza usando change — O bairro está mudando.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-92bd71d96e1d446e",
+        "value": "The neighborhood is changing.",
+        "variants": [
+          "The neighbourhood is changing."
+        ],
+        "why": "Transformação em curso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "temporary",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fa62aebab41d4e06",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Tradução",
+      "prompt": "Traduza — We're renting a flat for now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4859ba8284d4357",
+        "value": "Estamos alugando um apartamento por enquanto.",
+        "variants": [
+          "Por enquanto estamos alugando um apartamento."
+        ],
+        "why": "For now indica duração temporária."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "temporary",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b54b1e7accf44d6c",
+      "level": "B1",
+      "unit": "b1-u01",
+      "lesson": "b1-u01-temporary",
+      "kind": "Tradução",
+      "prompt": "Traduza com rise — Os preços estão subindo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e15f22ae7d9a4fc2",
+        "value": "Prices are rising.",
+        "variants": [
+          "The prices are rising."
+        ],
+        "why": "Rise perde o e."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "temporary",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b5907bf527f94563",
+    "en": "More commuters are leaving their cars at home while the city is expanding its cycle network.",
+    "pt": "Mais pessoas estão deixando o carro em casa enquanto a cidade amplia sua rede de ciclovias."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-028132b9a6784d98",
+    "level": "B1",
+    "title": "A new entrance",
+    "en": "The library is getting a new roof this month. Workers are using the front steps to carry materials, so readers are entering through the garden for now.",
+    "pt": "A biblioteca está recebendo um telhado novo neste mês. Os operários estão usando a escada da frente para carregar materiais, então os leitores entram pelo jardim por enquanto.",
+    "question": "Por onde entram os leitores agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-651c6c32f9374e62",
+      "value": "Pelo jardim.",
+      "variants": [
+        "Jardim."
+      ],
+      "why": "Through the garden descreve o acesso provisório."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Through the garden descreve o acesso provisório.",
+    "minutes": 1,
+    "vocabulary": [
+      "pedestrian",
+      "cycle lane",
+      "commuter",
+      "rent increase",
+      "renovate",
+      "expand",
+      "gradually",
+      "temporary",
+      "block",
+      "move out"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b1f2b1cd28fb472b",
+    "level": "B1",
+    "en": "The market is growing so quickly that some sellers are moving their stalls into the next street.",
+    "pt": "A feira cresce tão rápido que alguns vendedores estão transferindo as barracas para a rua seguinte.",
+    "question": "O que estão transferindo?",
+    "answer": {
+      "version": 1,
+      "id": "r-668bf604b72e43f1",
+      "value": "As barracas.",
+      "variants": [
+        "Barracas."
+      ],
+      "why": "Stalls é objeto de moving."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-9520ae027cdd4a81",
+    "level": "B1",
+    "prompt": "Comente uma tendência e seu efeito.",
+    "en": "Rents are rising, so families are moving out.",
+    "pt": "Os aluguéis estão subindo, então famílias estão se mudando.",
+    "criteria": [
+      "Use duas formas contínuas",
+      "Ligue com so"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "pedestrian",
+      "cycle lane",
+      "commuter",
+      "rent increase",
+      "renovate",
+      "expand",
+      "gradually",
+      "temporary",
+      "block",
+      "move out"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-2255cc340ed14716",
+    "level": "B1",
+    "context": "No caminho",
+    "objective": "Expressar tendências;Descrever situações temporárias",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7dd6f9f7984946bc",
+        "en": "Why are you walking to work these days?",
+        "pt": "Por que está indo a pé ao trabalho ultimamente?",
+        "speaker": "A",
+        "next": [
+          "r-2922cb40b0764714"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2922cb40b0764714",
+        "en": "They're repairing the bridge.",
+        "pt": "Estão consertando a ponte.",
+        "speaker": "B",
+        "next": [
+          "r-dfbb196492204cfe"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dfbb196492204cfe",
+        "en": "Is traffic getting worse?",
+        "pt": "O trânsito está piorando?",
+        "speaker": "A",
+        "next": [
+          "r-7dc78e11676e4cc0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7dc78e11676e4cc0",
+        "en": "Yes, especially at rush hour.",
+        "pt": "Sim, principalmente na hora do rush.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u01-temporary-exam",
+    "level": "B1",
+    "target": "b1-u01-temporary",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2d0fadaf1d694468",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — More people ___ (be) cycling now.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b454865bc4c444f3",
+          "value": "are",
+          "variants": [],
+          "why": "People é plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6ca8d4c5d7794a91",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer reformar um prédio usando um verbo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b5382926e8384081",
+          "value": "renovate",
+          "variants": [],
+          "why": "Recuperar um imóvel."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1a586031f6694fdf",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We're using the back door until Friday. Até quando?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1cdfe6b1f7f945dc",
+          "value": "Sexta-feira.",
+          "variants": [
+            "Até sexta-feira.",
+            "Sexta."
+          ],
+          "why": "Until marca o limite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-12280bf2dfa24056",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma mudança temporária de rotina.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-af84c7dbd9694aaf",
+          "value": "I'm taking the train this month.",
+          "variants": [],
+          "why": "Inclua um período."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-599fad22262a4342",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The city is expanding.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9762823d1c954a91",
+          "value": "A cidade está crescendo.",
+          "variants": [
+            "A cidade está se expandindo."
+          ],
+          "why": "Expand indica crescimento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8c6be145f0f94c0a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que está diminuindo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e2e5bbae7a2046da",
+          "value": "O barulho.",
+          "variants": [
+            "Barulho.",
+            "Ruído."
+          ],
+          "why": "Noise acompanha decreasing."
+        },
+        "source": "Traffic is increasing, but noise is decreasing."
+      },
+      {
+        "version": 1,
+        "id": "r-552b33340f48476b",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Reclame de uma ação repetida com always.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-540fdbe884624b63",
+          "value": "They're always moving my bike!",
+          "variants": [],
+          "why": "Use always depois de are."
+        }
+      }
+    ]
+  }
+}

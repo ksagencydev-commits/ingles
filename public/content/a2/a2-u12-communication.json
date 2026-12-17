@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u12-communication",
+  "level": "A2",
+  "unit": "a2-u12",
+  "title": "Phrasal Verbs de comunicação",
+  "pt": "Ligações e recados",
+  "objectives": [
+    "Pedir clareza",
+    "Retornar ligações"
+  ],
+  "requires": [
+    "a2-u12-routine"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-67acdecd95324f4d",
+      "title": "Para que serve",
+      "body": "Em uma chamada ruim, peça Could you speak up? para aumentar o volume da voz ou Could you slow down? para reduzir a velocidade."
+    },
+    {
+      "version": 1,
+      "id": "r-b21fa801f1f847d3",
+      "title": "Como usar",
+      "body": "Se precisar desligar, ofereça ligar de volta com I'll call you back. Coloque you entre call e back. Para aguardar na linha, ouça Please hold on."
+    },
+    {
+      "version": 1,
+      "id": "r-2c2be5515bd24034",
+      "title": "Compare e pratique",
+      "body": "Hang up encerra uma ligação e get through indica conseguir completar a chamada. Compare I couldn't get through com I got through at last. Pratique um pedido gentil antes de desligar."
+    }
+  ],
+  "table": [
+    [
+      "speak up",
+      "falar mais alto"
+    ],
+    [
+      "hold on",
+      "aguardar"
+    ],
+    [
+      "call back",
+      "retornar a ligação"
+    ],
+    [
+      "hang up",
+      "desligar"
+    ]
+  ],
+  "summary": "Escolha a expressão pelo problema da chamada.",
+  "mistakes": [
+    "Evite call back me.",
+    "Não use speak up para pedir fala lenta."
+  ],
+  "expressions": [
+    "please hold on",
+    "call me back",
+    "speak up"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-7550f2e3530244a2",
+      "en": "Could you speak up?",
+      "pt": "Pode falar mais alto?"
+    },
+    {
+      "version": 1,
+      "id": "r-1c9fc2b326b14df8",
+      "en": "Please slow down.",
+      "pt": "Fale mais devagar, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-c99d0f2db0e74aa8",
+      "en": "Hold on a second.",
+      "pt": "Aguarde um segundo."
+    },
+    {
+      "version": 1,
+      "id": "r-5fa1f1fa998a4549",
+      "en": "She hung up.",
+      "pt": "Ela desligou."
+    },
+    {
+      "version": 1,
+      "id": "r-5a8a252814e84ce8",
+      "en": "I'll call you back.",
+      "pt": "Vou ligar de volta."
+    },
+    {
+      "version": 1,
+      "id": "r-683dfa0eb1c54a08",
+      "en": "I got through to reception.",
+      "pt": "Consegui falar com a recepção."
+    },
+    {
+      "version": 1,
+      "id": "r-7f0d2190329f404e",
+      "en": "We got cut off.",
+      "pt": "A ligação caiu."
+    },
+    {
+      "version": 1,
+      "id": "r-ca79490250a44864",
+      "en": "Put me through to sales.",
+      "pt": "Transfira para vendas."
+    },
+    {
+      "version": 1,
+      "id": "r-190aea3f5d8c45ba",
+      "en": "I wrote it down.",
+      "pt": "Anotei."
+    },
+    {
+      "version": 1,
+      "id": "r-cd74959d74924dba",
+      "en": "Please pass it on.",
+      "pt": "Por favor, repasse."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-baf8c99327074844",
+      "level": "A2",
+      "en": "speak up",
+      "pt": "falar mais alto",
+      "definition": "Aumentar o volume.",
+      "pronunciation": "spík âp",
+      "ipa": "/spik ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-7550f2e3530244a2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "speak up"
+      ],
+      "collocation": "please speak up",
+      "usage": "Aumentar o volume.",
+      "error": "Não indica velocidade.",
+      "tts": "speak up"
+    },
+    {
+      "version": 1,
+      "id": "r-3912e8afb71e48e6",
+      "level": "A2",
+      "en": "slow down",
+      "pt": "desacelerar",
+      "definition": "Reduzir a velocidade.",
+      "pronunciation": "slôu dáun",
+      "ipa": "/sloʊ daʊn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-1c9fc2b326b14df8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slow down"
+      ],
+      "collocation": "slow down a bit",
+      "usage": "Reduzir a velocidade.",
+      "error": "Não confunda com diminuir volume.",
+      "tts": "slow down"
+    },
+    {
+      "version": 1,
+      "id": "r-7bb84e6f7331461b",
+      "level": "A2",
+      "en": "hold on",
+      "pt": "aguardar",
+      "definition": "Esperar na linha.",
+      "pronunciation": "hôuld ón",
+      "ipa": "/hoʊld ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-c99d0f2db0e74aa8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hold on"
+      ],
+      "collocation": "hold on a moment",
+      "usage": "Esperar na linha.",
+      "error": "Passado held on.",
+      "tts": "hold on"
+    },
+    {
+      "version": 1,
+      "id": "r-e55d0c922a3e4a73",
+      "level": "A2",
+      "en": "hang up",
+      "pt": "desligar o telefone",
+      "definition": "Encerrar chamada.",
+      "pronunciation": "héng âp",
+      "ipa": "/hæŋ ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-5fa1f1fa998a4549",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hang up"
+      ],
+      "collocation": "hang up now",
+      "usage": "Encerrar chamada.",
+      "error": "Passado hung up.",
+      "tts": "hang up"
+    },
+    {
+      "version": 1,
+      "id": "r-a880b51c4e114ff7",
+      "level": "A2",
+      "en": "call back",
+      "pt": "ligar de volta",
+      "definition": "Retornar ligação.",
+      "pronunciation": "cól bék",
+      "ipa": "/kɔl bæk/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-5a8a252814e84ce8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "call back"
+      ],
+      "collocation": "call someone back",
+      "usage": "Retornar ligação.",
+      "error": "Use call me back.",
+      "tts": "call back"
+    },
+    {
+      "version": 1,
+      "id": "r-d55c12e94db54fbb",
+      "level": "A2",
+      "en": "get through",
+      "pt": "conseguir contato",
+      "definition": "Completar ligação.",
+      "pronunciation": "guét thru",
+      "ipa": "/ɡɛt θru/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-683dfa0eb1c54a08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get through"
+      ],
+      "collocation": "get through to reception",
+      "usage": "Completar ligação.",
+      "error": "Use to antes do destino.",
+      "tts": "get through"
+    },
+    {
+      "version": 1,
+      "id": "r-26b69b6fde4341e7",
+      "level": "A2",
+      "en": "cut off",
+      "pt": "interromper",
+      "definition": "Perder conexão.",
+      "pronunciation": "cât óf",
+      "ipa": "/kʌt ɔf/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-7f0d2190329f404e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cut off"
+      ],
+      "collocation": "get cut off",
+      "usage": "Perder conexão.",
+      "error": "Cut não muda no passado.",
+      "tts": "cut off"
+    },
+    {
+      "version": 1,
+      "id": "r-b379a4fd59f344b0",
+      "level": "A2",
+      "en": "put through",
+      "pt": "transferir ligação",
+      "definition": "Conectar a outra pessoa.",
+      "pronunciation": "put thru",
+      "ipa": "/pʊt θru/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-ca79490250a44864",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "put through"
+      ],
+      "collocation": "put me through",
+      "usage": "Conectar a outra pessoa.",
+      "error": "Use to para indicar setor.",
+      "tts": "put through"
+    },
+    {
+      "version": 1,
+      "id": "r-7b6bd8600feb4c78",
+      "level": "A2",
+      "en": "write down",
+      "pt": "anotar",
+      "definition": "Registrar por escrito.",
+      "pronunciation": "ráit dáun",
+      "ipa": "/raɪt daʊn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-190aea3f5d8c45ba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "write down"
+      ],
+      "collocation": "write down a number",
+      "usage": "Registrar por escrito.",
+      "error": "Passado wrote down.",
+      "tts": "write down"
+    },
+    {
+      "version": 1,
+      "id": "r-b301c18c6fde49ba",
+      "level": "A2",
+      "en": "pass on",
+      "pt": "repassar",
+      "definition": "Transmitir recado.",
+      "pronunciation": "pés ón",
+      "ipa": "/pæs ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-cd74959d74924dba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pass on"
+      ],
+      "collocation": "pass on a message",
+      "usage": "Transmitir recado.",
+      "error": "Use pass it on.",
+      "tts": "pass on"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0bc22841acd04f02",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-baf8c99327074844",
+      "example": "r-7550f2e3530244a2",
+      "front": "speak up",
+      "back": "falar mais alto",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Aumentar o volume."
+    },
+    {
+      "version": 1,
+      "id": "r-0405eafa7e924c4d",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-3912e8afb71e48e6",
+      "example": "r-1c9fc2b326b14df8",
+      "front": "slow down",
+      "back": "desacelerar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Reduzir a velocidade."
+    },
+    {
+      "version": 1,
+      "id": "r-48279829f5eb4a9c",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-7bb84e6f7331461b",
+      "example": "r-c99d0f2db0e74aa8",
+      "front": "hold on",
+      "back": "aguardar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Esperar na linha."
+    },
+    {
+      "version": 1,
+      "id": "r-34f9b9c1775f40b7",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-e55d0c922a3e4a73",
+      "example": "r-5fa1f1fa998a4549",
+      "front": "hang up",
+      "back": "desligar o telefone",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Encerrar chamada."
+    },
+    {
+      "version": 1,
+      "id": "r-e3f9898526fc4aff",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-a880b51c4e114ff7",
+      "example": "r-5a8a252814e84ce8",
+      "front": "call back",
+      "back": "ligar de volta",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Retornar ligação."
+    },
+    {
+      "version": 1,
+      "id": "r-5b64ca37775147de",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-d55c12e94db54fbb",
+      "example": "r-683dfa0eb1c54a08",
+      "front": "get through",
+      "back": "conseguir contato",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Completar ligação."
+    },
+    {
+      "version": 1,
+      "id": "r-fa52915bb41548c0",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-26b69b6fde4341e7",
+      "example": "r-7f0d2190329f404e",
+      "front": "cut off",
+      "back": "interromper",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Perder conexão."
+    },
+    {
+      "version": 1,
+      "id": "r-17beabe734834aa7",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-b379a4fd59f344b0",
+      "example": "r-ca79490250a44864",
+      "front": "put through",
+      "back": "transferir ligação",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Conectar a outra pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-1f7a79b40fe64208",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-7b6bd8600feb4c78",
+      "example": "r-190aea3f5d8c45ba",
+      "front": "write down",
+      "back": "anotar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Registrar por escrito."
+    },
+    {
+      "version": 1,
+      "id": "r-4aa0b2e14ca946be",
+      "level": "A2",
+      "lesson": "a2-u12-communication",
+      "word": "r-b301c18c6fde49ba",
+      "example": "r-cd74959d74924dba",
+      "front": "pass on",
+      "back": "repassar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Transmitir recado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d3116ec0390a4871",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escolha",
+      "prompt": "Qual pedido aumenta o volume da voz?",
+      "difficulty": 1,
+      "options": [
+        "Speak up.",
+        "Hang up.",
+        "Hold on."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-869967c1cb6a4737",
+        "value": "Speak up.",
+        "variants": [],
+        "why": "Up indica voz mais alta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "communication",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d1aeab89c64d4685",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escolha",
+      "prompt": "Call ___ back later.",
+      "difficulty": 1,
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-02d1318760a04de3",
+        "value": "me",
+        "variants": [],
+        "why": "Me é objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "communication",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c7709f94beff4d7b",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escolha",
+      "prompt": "She ___ up yesterday. Use hang.",
+      "difficulty": 1,
+      "options": [
+        "hung",
+        "hang",
+        "hangs"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2fc7628c741a44a7",
+        "value": "hung",
+        "variants": [],
+        "why": "Hang vira hung."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "communication",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f7bb83a7c984e3c",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escolha",
+      "prompt": "Qual pede espera na linha?",
+      "difficulty": 1,
+      "options": [
+        "Hold on.",
+        "Pass it on.",
+        "Hang up."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-619f6ca6f19a4164",
+        "value": "Hold on.",
+        "variants": [],
+        "why": "Hold on pede espera."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "communication",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3828a971687b46ea",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escolha",
+      "prompt": "Put me through ___ sales.",
+      "difficulty": 1,
+      "options": [
+        "to",
+        "of",
+        "in"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-839ea8a5dd8142b6",
+        "value": "to",
+        "variants": [],
+        "why": "To indica destino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "communication",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6dd3c4d5d33b483b",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Lacuna",
+      "prompt": "Write ___ my address. Use a partícula de anotar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-97115258147a49f3",
+        "value": "down",
+        "variants": [],
+        "why": "Write down registra."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "communication",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-749e3d2a0e3440c6",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Lacuna",
+      "prompt": "Could you slow ___? Fale mais devagar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8fccbd1e9d394b05",
+        "value": "down",
+        "variants": [],
+        "why": "Slow down reduz velocidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "communication",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76a3e18f7f764da7",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Lacuna",
+      "prompt": "We got cut ___. A ligação caiu.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-83dc8180f2764a40",
+        "value": "off",
+        "variants": [],
+        "why": "Cut off indica interrupção."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "communication",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dbae308ca0104da4",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Lacuna",
+      "prompt": "He ___ (write) down my number last night.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01b3a8e258e3493a",
+        "value": "wrote",
+        "variants": [],
+        "why": "Write vira wrote."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "communication",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17ae1e9313484642",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escrita",
+      "prompt": "Ordene — back / me / call / please.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0e847321caa54797",
+        "value": "Please call me back.",
+        "variants": [
+          "Call me back, please."
+        ],
+        "why": "Me separa call e back."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "communication",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a42e4c47eedb4d57",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escrita",
+      "prompt": "Passe I get through ao passado.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-39d7ee73140b4244",
+        "value": "I got through.",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "communication",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abad245a1c1a4186",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Escrita",
+      "prompt": "Troque the message por it em Pass on the message.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7f59462e86e64ffc",
+        "value": "Pass it on.",
+        "variants": [],
+        "why": "It entra no meio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "communication",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a1c66e2affd2447b",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Tradução",
+      "prompt": "Traduza — Hold on a second.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-408d039a2ff84df5",
+        "value": "Aguarde um segundo.",
+        "variants": [
+          "Espere um segundo."
+        ],
+        "why": "Hold on pede espera."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "communication",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc092359174544a1",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Tradução",
+      "prompt": "Traduza com hang up — Não desligue.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-44ade606642448bb",
+        "value": "Don't hang up.",
+        "variants": [
+          "Do not hang up."
+        ],
+        "why": "Use imperativo negativo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "communication",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e0650091473148f8",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-communication",
+      "kind": "Tradução",
+      "prompt": "Traduza — We got cut off.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e6ea2af982047f6",
+        "value": "A ligação caiu.",
+        "variants": [
+          "A chamada caiu."
+        ],
+        "why": "A chamada foi interrompida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "communication",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-206c05789513467f",
+    "en": "Please write down my number and call me back after lunch.",
+    "pt": "Por favor, anote meu número e me ligue de volta depois do almoço."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e576504794934a15",
+    "level": "A2",
+    "title": "A noisy street",
+    "en": "I called the hotel from a noisy street. I asked the receptionist to speak up. Then I wrote down the address and hung up.",
+    "pt": "Liguei para o hotel de uma rua barulhenta. Pedi à recepcionista que falasse mais alto. Depois anotei o endereço e desliguei.",
+    "question": "O que a pessoa anotou?",
+    "answer": {
+      "version": 1,
+      "id": "r-051f51f0d0df4629",
+      "value": "O endereço.",
+      "variants": [
+        "Endereço."
+      ],
+      "why": "Address indica endereço."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Address indica endereço.",
+    "minutes": 1,
+    "vocabulary": [
+      "speak up",
+      "slow down",
+      "hold on",
+      "hang up",
+      "call back",
+      "get through",
+      "cut off",
+      "put through",
+      "write down",
+      "pass on"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-1b678a8987a94e2d",
+    "level": "A2",
+    "en": "I can't talk now. I'll call you back at four, after class.",
+    "pt": "Não posso falar agora. Ligo de volta às quatro, depois da aula.",
+    "question": "A que horas vai retornar?",
+    "answer": {
+      "version": 1,
+      "id": "r-e56e662c144c4c45",
+      "value": "Quatro.",
+      "variants": [
+        "Às quatro.",
+        "4"
+      ],
+      "why": "At four indica a hora."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-992c4ea95fb24ab6",
+    "level": "A2",
+    "prompt": "Peça para falar mais devagar com educação.",
+    "en": "Could you slow down, please?",
+    "pt": "Pode falar mais devagar, por favor?",
+    "criteria": [
+      "Comece com could",
+      "Use slow down"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "speak up",
+      "slow down",
+      "hold on",
+      "hang up",
+      "call back",
+      "get through",
+      "cut off",
+      "put through",
+      "write down",
+      "pass on"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1182aa8c34884c71",
+    "level": "A2",
+    "context": "Ligação",
+    "objective": "Pedir clareza;Retornar ligações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-2fcd537ba5734194",
+        "en": "Can I speak to Jo?",
+        "pt": "Posso falar com Jo?",
+        "speaker": "A",
+        "next": [
+          "r-004e8b96ac0e4146"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-004e8b96ac0e4146",
+        "en": "Hold on, please.",
+        "pt": "Aguarde, por favor.",
+        "speaker": "B",
+        "next": [
+          "r-2eb284326b264623"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2eb284326b264623",
+        "en": "Is she there?",
+        "pt": "Ela está aí?",
+        "speaker": "A",
+        "next": [
+          "r-636b2d902b594e73"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-636b2d902b594e73",
+        "en": "No, she'll call you back.",
+        "pt": "Não, ela vai retornar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u12-communication-exam",
+    "level": "A2",
+    "target": "a2-u12-communication",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b041e5bf27234311",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Passe hang up ao passado.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9dab276e9c8c46b9",
+          "value": "hung up",
+          "variants": [],
+          "why": "Hang vira hung."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d53c8ab456b74929",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Que expressão com write significa anotar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-52620312ac6d4c87",
+          "value": "write down",
+          "variants": [],
+          "why": "Down completa o verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ff4ae2db59243a4",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We got cut off during the call. A ligação continuou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fa54b563163c4307",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Cut off indica interrupção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-767a4dc36e2b4818",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Ofereça retornar uma ligação.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8a5abf1bafbc42ab",
+          "value": "I'll call you back.",
+          "variants": [],
+          "why": "You separa o verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8ac3281552324069",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Please speak up.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-429aa11951d84af2",
+          "value": "Por favor, fale mais alto.",
+          "variants": [
+            "Fale mais alto, por favor."
+          ],
+          "why": "Up aumenta o volume."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1df18de971e74855",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Para qual setor transferem a ligação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f2363f2573f74ef8",
+          "value": "Vendas.",
+          "variants": [
+            "Para vendas."
+          ],
+          "why": "Sales indica vendas."
+        },
+        "source": "I'll put you through to sales."
+      },
+      {
+        "version": 1,
+        "id": "r-1a6e088dd4cd4520",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça para aguardar um instante.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0c7f18a894a04e44",
+          "value": "Please hold on a moment.",
+          "variants": [],
+          "why": "Use hold on."
+        }
+      }
+    ]
+  }
+}

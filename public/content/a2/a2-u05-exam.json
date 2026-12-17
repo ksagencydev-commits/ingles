@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "a2-u05-exam",
+  "level": "A2",
+  "target": "a2-u05",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-7c1b060cf9e74609",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Corrija My room is as larger as yours.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7bc0441d679749c7",
+        "value": "My room is as large as yours.",
+        "variants": [],
+        "why": "Use a forma básica entre as."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-595cef1cf5824643",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Dê o superlativo de good com artigo.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-be87e25d17554311",
+        "value": "the best",
+        "variants": [],
+        "why": "Best é irregular."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-25fa77301ef24668",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The bus is slower than the train but faster than the ferry. Qual transporte é o mais lento?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4562e912d05a4e16",
+        "value": "A balsa.",
+        "variants": [
+          "Balsa.",
+          "Ferry."
+        ],
+        "why": "A balsa fica abaixo do ônibus em velocidade."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-29a277b97fdb4df8",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Descreva dois hotéis comparando preço e conforto.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-42dbf94b4cac4f2b",
+        "value": "Hotel A is cheaper than Hotel B, but it isn't as comfortable.",
+        "variants": [],
+        "why": "Use um comparativo e uma igualdade negativa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b4f03946d3db4c18",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — É o prédio mais alto da cidade.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-49b8606cb4d24d8a",
+        "value": "It is the tallest building in the city.",
+        "variants": [
+          "It's the tallest building in town.",
+          "It's the tallest building in the city.",
+          "It is the tallest building in town."
+        ],
+        "why": "Use tallest com the."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-fd8dfe36ff6244e3",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual caminho é mais curto?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3549823d0fc8446f",
+        "value": "O do parque.",
+        "variants": [
+          "Pelo parque.",
+          "Parque."
+        ],
+        "why": "Shorter indica menor distância."
+      },
+      "source": "The path through the park is shorter, but the river path is more peaceful."
+    },
+    {
+      "version": 1,
+      "id": "r-60a8d8a49b31448a",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Compare três praças e destaque a mais animada.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-ac20032286904978",
+        "value": "Oak Square is bigger than Pine Square, but Rose Square is the liveliest of the three.",
+        "variants": [],
+        "why": "Combine than com um superlativo delimitado."
+      }
+    }
+  ]
+}

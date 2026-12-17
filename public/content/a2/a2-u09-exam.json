@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a2-u09-exam",
+  "level": "A2",
+  "target": "a2-u09",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-8bbc855b45c94c20",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Replace Ana and Rui in I invited Ana and Rui with an object pronoun. Escreva a frase.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9430a0aea7364cca",
+        "value": "I invited them.",
+        "variants": [],
+        "why": "Them retoma duas pessoas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-676b5c798f824632",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Como se diz incentivar em inglês com verbo iniciado por en?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-6597227eb17c4c44",
+        "value": "encourage",
+        "variants": [],
+        "why": "Encourage dá ânimo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a55937db89da49c8",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Everyone came, but nobody brought anything. O que trouxeram?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c35e64eed0eb454c",
+        "value": "Nada.",
+        "variants": [
+          "Não trouxeram nada."
+        ],
+        "why": "Nobody nega que alguém tenha trazido algo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-18313694333f4fcf",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Descreva uma ação individual e uma recíproca com myself e each other.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-f98b2a028f5949f2",
+        "value": "I introduced myself. Then we helped each other.",
+        "variants": [],
+        "why": "Diferencie autorreferência de troca."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c3706e831f824567",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Someone sent us something useful.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ff4d83b8d31b47f5",
+        "value": "Alguém nos enviou algo útil.",
+        "variants": [
+          "Alguém nos mandou algo útil.",
+          "Alguém enviou algo útil para nós."
+        ],
+        "why": "Us recebe o objeto descrito por something useful."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f315f8c2eb6347ad",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem preparou o jantar sem ajuda?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-14194ae2746c4400",
+        "value": "Rui.",
+        "variants": [
+          "O Rui."
+        ],
+        "why": "By himself indica autonomia."
+      },
+      "source": "Ana set the table, but Rui cooked dinner by himself."
+    },
+    {
+      "version": 1,
+      "id": "r-ba061e505a274eda",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte se todos conhecem uns aos outros.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-05146e2427424543",
+        "value": "Does everyone know each other?",
+        "variants": [],
+        "why": "Use does com everyone e know sem s."
+      }
+    }
+  ]
+}

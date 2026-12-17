@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-gate",
+  "title": "Mudança de portão",
+  "level": "A2",
+  "context": "O painel do aeroporto mudou durante o embarque.",
+  "objective": "Confirme o destino ou peça orientação.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-gate-start",
+      "speaker": "Agente",
+      "en": "Your flight now leaves from gate twelve.",
+      "pt": "Seu voo agora sai do portão doze.",
+      "next": [
+        "a2-conversation-gate-a",
+        "a2-conversation-gate-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-gate-a",
+      "speaker": "Você",
+      "en": "Is that the flight to Lima?",
+      "pt": "É o voo para Lima?",
+      "next": [
+        "a2-conversation-gate-aend"
+      ],
+      "why": "That retoma o voo anunciado e to indica o destino."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-gate-aend",
+      "speaker": "Agente",
+      "en": "Yes, the one at six fifteen.",
+      "pt": "Sim, o das seis e quinze.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-gate-b",
+      "speaker": "Você",
+      "en": "How do I get there from here?",
+      "pt": "Como chego lá daqui?",
+      "next": [
+        "a2-conversation-gate-bend"
+      ],
+      "why": "There substitui o nome do portão sem precisar de to."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-gate-bend",
+      "speaker": "Agente",
+      "en": "Go past the café and turn right.",
+      "pt": "Passe pelo café e vire à direita.",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Agente",
+    "Você"
+  ],
+  "vocabulary": [
+    "gate=portão",
+    "flight=voo"
+  ],
+  "expressions": [
+    "Is that the flight to Lima?=É o voo para Lima?",
+    "How do I get there from here?=Como chego lá daqui?"
+  ]
+}

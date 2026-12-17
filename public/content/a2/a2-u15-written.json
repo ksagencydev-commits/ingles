@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "a2-u15-written",
+  "level": "A2",
+  "unit": "a2-u15",
+  "title": "Reading, Writing e Translation",
+  "pt": "Revisar um convite",
+  "objectives": [
+    "Localizar detalhes",
+    "Preservar sentido na tradução"
+  ],
+  "requires": [
+    "a2-u15-modals"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1580a2eecd5749d3",
+      "title": "Para que serve",
+      "body": "Ao ler um convite, identifique evento, lugar, horário e resposta esperada. Em Please reply by Friday, Friday limita o prazo da resposta e pode ser diferente da data do evento."
+    },
+    {
+      "version": 1,
+      "id": "r-dbe843550d4643da",
+      "title": "Como usar",
+      "body": "Para responder, agradeça, diga se pode ir e confirme um detalhe. Thanks for inviting me. I can come. Should I bring anything? Se precisar recusar, use I'm sorry, I can't make it."
+    },
+    {
+      "version": 1,
+      "id": "r-140c7e5eb5a54980",
+      "title": "Compare e pratique",
+      "body": "Na tradução, preserve a intenção. I can't make it num convite significa Não vou poder ir. Confira datas, números e negativas antes de enviar. Compare on Friday com by Friday."
+    }
+  ],
+  "table": [
+    [
+      "on Friday",
+      "na sexta"
+    ],
+    [
+      "by Friday",
+      "até sexta"
+    ],
+    [
+      "at noon",
+      "ao meio-dia"
+    ],
+    [
+      "I can't make it",
+      "não vou poder ir"
+    ]
+  ],
+  "summary": "Separe o prazo da data do evento.",
+  "mistakes": [
+    "Não traduza make it literalmente em convites.",
+    "Use at antes da hora."
+  ],
+  "expressions": [
+    "thanks for inviting me",
+    "please reply",
+    "see you there"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-dd3936336a5d4be7",
+      "en": "I got an invitation.",
+      "pt": "Recebi um convite."
+    },
+    {
+      "version": 1,
+      "id": "r-33b32377c2c24fd0",
+      "en": "Check the recipient.",
+      "pt": "Confira o destinatário."
+    },
+    {
+      "version": 1,
+      "id": "r-32d967ba40df4f4b",
+      "en": "Who is the sender?",
+      "pt": "Quem é o remetente?"
+    },
+    {
+      "version": 1,
+      "id": "r-4e7001e77ae64957",
+      "en": "Read the subject line.",
+      "pt": "Leia o assunto do e-mail."
+    },
+    {
+      "version": 1,
+      "id": "r-3d6c9359da214dbc",
+      "en": "I saved a draft.",
+      "pt": "Salvei um rascunho."
+    },
+    {
+      "version": 1,
+      "id": "r-5ac811bc2511441d",
+      "en": "The map is an attachment.",
+      "pt": "O mapa é um anexo."
+    },
+    {
+      "version": 1,
+      "id": "r-8850d673c5194a85",
+      "en": "Please proofread this email.",
+      "pt": "Revise este e-mail."
+    },
+    {
+      "version": 1,
+      "id": "r-805ee7f8e66b46ea",
+      "en": "I had to decline.",
+      "pt": "Precisei recusar."
+    },
+    {
+      "version": 1,
+      "id": "r-d9ed8781bf78478b",
+      "en": "Please confirm attendance.",
+      "pt": "Confirme sua presença."
+    },
+    {
+      "version": 1,
+      "id": "r-8d9c6eede4024533",
+      "en": "We postponed the party.",
+      "pt": "Adiamos a festa."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4a3d662291e94832",
+      "level": "A2",
+      "en": "invitation",
+      "pt": "convite",
+      "definition": "Mensagem que convida.",
+      "pronunciation": "in-vi-têi-chan",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-dd3936336a5d4be7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "invitation"
+      ],
+      "collocation": "accept an invitation",
+      "usage": "Mensagem que convida.",
+      "error": "Invite também é verbo.",
+      "tts": "invitation"
+    },
+    {
+      "version": 1,
+      "id": "r-d6b925e448f84acc",
+      "level": "A2",
+      "en": "recipient",
+      "pt": "destinatário",
+      "definition": "Quem recebe a mensagem.",
+      "pronunciation": "ri-sí-pi-ant",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-33b32377c2c24fd0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recipient"
+      ],
+      "collocation": "email recipient",
+      "usage": "Quem recebe a mensagem.",
+      "error": "Não é sender.",
+      "tts": "recipient"
+    },
+    {
+      "version": 1,
+      "id": "r-da04605b7ff04cc6",
+      "level": "A2",
+      "en": "sender",
+      "pt": "remetente",
+      "definition": "Quem envia.",
+      "pronunciation": "sén-der",
+      "ipa": "/ˈsɛndɚ/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-32d967ba40df4f4b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sender"
+      ],
+      "collocation": "message sender",
+      "usage": "Quem envia.",
+      "error": "Não confunda com destinatário.",
+      "tts": "sender"
+    },
+    {
+      "version": 1,
+      "id": "r-94dfb7d68db14102",
+      "level": "A2",
+      "en": "subject line",
+      "pt": "assunto do e-mail",
+      "definition": "Linha que resume a mensagem.",
+      "pronunciation": "sâb-djikt láin",
+      "ipa": "/ˈsʌbdʒɪkt laɪn/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-4e7001e77ae64957",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "subject line"
+      ],
+      "collocation": "clear subject line",
+      "usage": "Linha que resume a mensagem.",
+      "error": "Não é o corpo do texto.",
+      "tts": "subject line"
+    },
+    {
+      "version": 1,
+      "id": "r-1141072835fb48bb",
+      "level": "A2",
+      "en": "draft",
+      "pt": "rascunho",
+      "definition": "Versão inicial.",
+      "pronunciation": "dréft",
+      "ipa": "/dræft/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-3d6c9359da214dbc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draft"
+      ],
+      "collocation": "save a draft",
+      "usage": "Versão inicial.",
+      "error": "Não é versão final.",
+      "tts": "draft"
+    },
+    {
+      "version": 1,
+      "id": "r-6fc61a6cfe284e1f",
+      "level": "A2",
+      "en": "attachment",
+      "pt": "anexo",
+      "definition": "Arquivo enviado junto.",
+      "pronunciation": "a-tétch-ment",
+      "ipa": "/əˈtætʃmənt/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-5ac811bc2511441d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attachment"
+      ],
+      "collocation": "email attachment",
+      "usage": "Arquivo enviado junto.",
+      "error": "Attach é verbo.",
+      "tts": "attachment"
+    },
+    {
+      "version": 1,
+      "id": "r-6f5fb0e10ae445f1",
+      "level": "A2",
+      "en": "proofread",
+      "pt": "revisar texto",
+      "definition": "Procurar erros de escrita.",
+      "pronunciation": "prúf-ríd",
+      "ipa": "/ˈprufrid/",
+      "pos": "verbo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-8850d673c5194a85",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "proofread"
+      ],
+      "collocation": "proofread a message",
+      "usage": "Procurar erros de escrita.",
+      "error": "O passado termina com som de red.",
+      "tts": "proofread"
+    },
+    {
+      "version": 1,
+      "id": "r-f38e12f9b6ab4262",
+      "level": "A2",
+      "en": "decline",
+      "pt": "recusar",
+      "definition": "Não aceitar educadamente.",
+      "pronunciation": "di-cláin",
+      "ipa": "/dɪˈklaɪn/",
+      "pos": "verbo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-805ee7f8e66b46ea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "decline"
+      ],
+      "collocation": "decline an invitation",
+      "usage": "Não aceitar educadamente.",
+      "error": "Aqui não significa diminuir.",
+      "tts": "decline"
+    },
+    {
+      "version": 1,
+      "id": "r-db2e4db40722464b",
+      "level": "A2",
+      "en": "attendance",
+      "pt": "presença",
+      "definition": "Participação num evento.",
+      "pronunciation": "a-tén-dans",
+      "ipa": "/əˈtɛndəns/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-d9ed8781bf78478b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attendance"
+      ],
+      "collocation": "confirm attendance",
+      "usage": "Participação num evento.",
+      "error": "Attend não é atender telefone.",
+      "tts": "attendance"
+    },
+    {
+      "version": 1,
+      "id": "r-1cb0a9ee960b4e9e",
+      "level": "A2",
+      "en": "postpone",
+      "pt": "adiar",
+      "definition": "Transferir para depois.",
+      "pronunciation": "poust-pôun",
+      "ipa": "/poʊstˈpoʊn/",
+      "pos": "verbo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-8d9c6eede4024533",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "postpone"
+      ],
+      "collocation": "postpone a meeting",
+      "usage": "Transferir para depois.",
+      "error": "Não significa cancelar.",
+      "tts": "postpone"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9ecc57dcec1c4eef",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-4a3d662291e94832",
+      "example": "r-dd3936336a5d4be7",
+      "front": "invitation",
+      "back": "convite",
+      "category": "Reading, Writing e Translation",
+      "why": "Mensagem que convida."
+    },
+    {
+      "version": 1,
+      "id": "r-e5b9dd3628494aa6",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-d6b925e448f84acc",
+      "example": "r-33b32377c2c24fd0",
+      "front": "recipient",
+      "back": "destinatário",
+      "category": "Reading, Writing e Translation",
+      "why": "Quem recebe a mensagem."
+    },
+    {
+      "version": 1,
+      "id": "r-5df1e0f6febb47cd",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-da04605b7ff04cc6",
+      "example": "r-32d967ba40df4f4b",
+      "front": "sender",
+      "back": "remetente",
+      "category": "Reading, Writing e Translation",
+      "why": "Quem envia."
+    },
+    {
+      "version": 1,
+      "id": "r-4846a183598c4c96",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-94dfb7d68db14102",
+      "example": "r-4e7001e77ae64957",
+      "front": "subject line",
+      "back": "assunto do e-mail",
+      "category": "Reading, Writing e Translation",
+      "why": "Linha que resume a mensagem."
+    },
+    {
+      "version": 1,
+      "id": "r-04a7490c42d64cd7",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-1141072835fb48bb",
+      "example": "r-3d6c9359da214dbc",
+      "front": "draft",
+      "back": "rascunho",
+      "category": "Reading, Writing e Translation",
+      "why": "Versão inicial."
+    },
+    {
+      "version": 1,
+      "id": "r-b944fa57495d4118",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-6fc61a6cfe284e1f",
+      "example": "r-5ac811bc2511441d",
+      "front": "attachment",
+      "back": "anexo",
+      "category": "Reading, Writing e Translation",
+      "why": "Arquivo enviado junto."
+    },
+    {
+      "version": 1,
+      "id": "r-4ec63b7ff166411d",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-6f5fb0e10ae445f1",
+      "example": "r-8850d673c5194a85",
+      "front": "proofread",
+      "back": "revisar texto",
+      "category": "Reading, Writing e Translation",
+      "why": "Procurar erros de escrita."
+    },
+    {
+      "version": 1,
+      "id": "r-f9b049ddfda34212",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-f38e12f9b6ab4262",
+      "example": "r-805ee7f8e66b46ea",
+      "front": "decline",
+      "back": "recusar",
+      "category": "Reading, Writing e Translation",
+      "why": "Não aceitar educadamente."
+    },
+    {
+      "version": 1,
+      "id": "r-32331e56bfd64b13",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-db2e4db40722464b",
+      "example": "r-d9ed8781bf78478b",
+      "front": "attendance",
+      "back": "presença",
+      "category": "Reading, Writing e Translation",
+      "why": "Participação num evento."
+    },
+    {
+      "version": 1,
+      "id": "r-b8c0004422744ef8",
+      "level": "A2",
+      "lesson": "a2-u15-written",
+      "word": "r-1cb0a9ee960b4e9e",
+      "example": "r-8d9c6eede4024533",
+      "front": "postpone",
+      "back": "adiar",
+      "category": "Reading, Writing e Translation",
+      "why": "Transferir para depois."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-e526d90144ec4d23",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escolha",
+      "prompt": "Reply ___ Monday. Indique prazo.",
+      "difficulty": 1,
+      "options": [
+        "by",
+        "at",
+        "in"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b0daad10874742f1",
+        "value": "by",
+        "variants": [],
+        "why": "By marca limite."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "written",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b8965a522dd444f",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escolha",
+      "prompt": "Meet us ___ noon.",
+      "difficulty": 1,
+      "options": [
+        "at",
+        "on",
+        "by on"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-61e533cb66554071",
+        "value": "at",
+        "variants": [],
+        "why": "At antecede noon."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "written",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b44fea72517d4317",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escolha",
+      "prompt": "Qual é o remetente?",
+      "difficulty": 1,
+      "options": [
+        "recipient",
+        "sender",
+        "draft"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-094ffa8b5a5e48a2",
+        "value": "sender",
+        "variants": [],
+        "why": "Sender envia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "written",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d4496cfefd104269",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escolha",
+      "prompt": "I can't make it num convite significa o quê?",
+      "difficulty": 1,
+      "options": [
+        "Não vou poder ir.",
+        "Vou fabricar isso.",
+        "Já cheguei."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d2c004a8be624e73",
+        "value": "Não vou poder ir.",
+        "variants": [],
+        "why": "Recusa contextual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "written",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6d7a2502baf427c",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escolha",
+      "prompt": "Thanks for ___ me. Use invite.",
+      "difficulty": 1,
+      "options": [
+        "inviting",
+        "invite",
+        "invited"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e4ff75ae37a8442d",
+        "value": "inviting",
+        "variants": [],
+        "why": "Após for use ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "written",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e51a59a2c2246cc",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Lacuna",
+      "prompt": "The party is ___ Saturday. Use on ou at.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c08492f107b74d87",
+        "value": "on",
+        "variants": [],
+        "why": "On acompanha dia."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "written",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6765eb345d6e4c42",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Lacuna",
+      "prompt": "Please ___ (confirm) attendance.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5055560bb26a47ad",
+        "value": "confirm",
+        "variants": [],
+        "why": "Imperativo usa base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "written",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d5328ee3550643c5",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Lacuna",
+      "prompt": "We ___ (postpone) the event yesterday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8580a48c8c644caa",
+        "value": "postponed",
+        "variants": [],
+        "why": "Acrescente d."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "written",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0cda14a8b7de4ce0",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Lacuna",
+      "prompt": "I can't ___ it. Complete a recusa com make.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7d3ae8bb8d54f0d",
+        "value": "make",
+        "variants": [],
+        "why": "Can pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "written",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6f43aac81af4bca",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escrita",
+      "prompt": "Corrija Thanks for invite me.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0e8a9bb6d1d54ded",
+        "value": "Thanks for inviting me.",
+        "variants": [],
+        "why": "Use ing após for."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "written",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd59e7d4b4a747ac",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escrita",
+      "prompt": "Ordene — there / you / see.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3de4fba2e667478f",
+        "value": "See you there.",
+        "variants": [],
+        "why": "Despedida de confirmação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "written",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4e2e706a2e744dc5",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Escrita",
+      "prompt": "Passe I can come à negativa curta.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b692ef939dc247bc",
+        "value": "I can't come.",
+        "variants": [],
+        "why": "Use can't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "written",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fb97f8806de74275",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Tradução",
+      "prompt": "Traduza — Please reply by Friday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-427ae0963dc7489b",
+        "value": "Por favor, responda até sexta.",
+        "variants": [
+          "Responda até sexta-feira, por favor.",
+          "Responda até sexta, por favor."
+        ],
+        "why": "By indica limite."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "written",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce109578aa4f4d17",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Tradução",
+      "prompt": "Traduza com draft — Salvei um rascunho.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-063a5b58452d45d6",
+        "value": "I saved a draft.",
+        "variants": [],
+        "why": "Draft é rascunho."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "written",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-216ce335adc04f8e",
+      "level": "A2",
+      "unit": "a2-u15",
+      "lesson": "a2-u15-written",
+      "kind": "Tradução",
+      "prompt": "Traduza — The party is on Sunday.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b0d7946830c24712",
+        "value": "A festa é no domingo.",
+        "variants": [
+          "A festa é domingo."
+        ],
+        "why": "On indica dia."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "written",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-cea534308bf24a62",
+    "en": "Thanks for inviting me. I can come on Saturday, but I'll be late.",
+    "pt": "Obrigado pelo convite. Posso ir no sábado, mas vou me atrasar."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b7417fe72da14756",
+    "level": "A2",
+    "title": "A picnic invitation",
+    "en": "Hi Kim! Our picnic is on Sunday at noon. Please reply by Thursday. Bring a cup, but don't bring food. We will provide lunch.",
+    "pt": "Oi, Kim! Nosso piquenique é domingo ao meio-dia. Responda até quinta. Traga um copo, mas não traga comida. Forneceremos o almoço.",
+    "question": "Até que dia Kim deve responder?",
+    "answer": {
+      "version": 1,
+      "id": "r-10aca745197d42c9",
+      "value": "Quinta.",
+      "variants": [
+        "Quinta-feira.",
+        "Até quinta."
+      ],
+      "why": "Thursday é o prazo da resposta."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Thursday é o prazo da resposta.",
+    "minutes": 1,
+    "vocabulary": [
+      "invitation",
+      "recipient",
+      "sender",
+      "subject line",
+      "draft",
+      "attachment",
+      "proofread",
+      "decline",
+      "attendance",
+      "postpone"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-63c9f64fa60e483e",
+    "level": "A2",
+    "en": "The party is now on Tuesday, not Monday. The time is still six.",
+    "pt": "A festa agora é terça, não segunda. O horário continua às seis.",
+    "question": "Qual é o novo dia?",
+    "answer": {
+      "version": 1,
+      "id": "r-e310b436b29b4495",
+      "value": "Terça.",
+      "variants": [
+        "Terça-feira."
+      ],
+      "why": "Tuesday substitui Monday."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-801e75a9cf6846aa",
+    "level": "A2",
+    "prompt": "Aceite o convite e pergunte o horário.",
+    "en": "Thanks! I can come. What time is it?",
+    "pt": "Obrigado! Posso ir. A que horas é?",
+    "criteria": [
+      "Agradeça",
+      "Confirme presença",
+      "Pergunte a hora"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "invitation",
+      "recipient",
+      "sender",
+      "subject line",
+      "draft",
+      "attachment",
+      "proofread",
+      "decline",
+      "attendance",
+      "postpone"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-62fc812a25d74aee",
+    "level": "A2",
+    "context": "Convite",
+    "objective": "Localizar detalhes;Preservar sentido na tradução",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6a2c857f2b4444ba",
+        "en": "Did you get my invitation?",
+        "pt": "Recebeu meu convite?",
+        "speaker": "A",
+        "next": [
+          "r-ff288613d8e14110"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ff288613d8e14110",
+        "en": "Yes, thanks!",
+        "pt": "Sim, obrigado!",
+        "speaker": "B",
+        "next": [
+          "r-d3d93ea39ddc4ff4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d3d93ea39ddc4ff4",
+        "en": "Can you come?",
+        "pt": "Pode vir?",
+        "speaker": "A",
+        "next": [
+          "r-9776b4c091794a0d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9776b4c091794a0d",
+        "en": "Sorry, I can't make it.",
+        "pt": "Desculpe, não vou poder ir.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u15-written-exam",
+    "level": "A2",
+    "target": "a2-u15-written",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-45dcf84fb84d4204",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete Thanks for ___ (ask).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-88ebf42481184107",
+          "value": "asking",
+          "variants": [],
+          "why": "For pede ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7a3858b6a1ba43d5",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como se diz anexo de e-mail em uma palavra?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-96e4548aafa44bf7",
+          "value": "attachment",
+          "variants": [],
+          "why": "Arquivo junto à mensagem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-96bfc10214de45ce",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Reply by noon. Meet at four. Qual é o prazo da resposta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8b7619a940df4f72",
+          "value": "Meio-dia.",
+          "variants": [
+            "Até meio-dia.",
+            "12h"
+          ],
+          "why": "By noon limita a resposta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08f1d029364a4601",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Recuse um convite com gentileza.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ff0ca8f7e5294846",
+          "value": "Thanks, but I can't make it.",
+          "variants": [],
+          "why": "Agradeça e recuse."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f98d6c6ffdc34d66",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — See you there!",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7e2363a531c04ff7",
+          "value": "Até lá!",
+          "variants": [
+            "Vejo você lá!",
+            "Nos vemos lá!"
+          ],
+          "why": "Despedida combinando local."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d279489d658a4ea1",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que objeto levar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-409002e9d5b44502",
+          "value": "Uma caneca.",
+          "variants": [
+            "Caneca."
+          ],
+          "why": "Mug identifica o objeto."
+        },
+        "source": "Please bring a mug, not a plate."
+      },
+      {
+        "version": 1,
+        "id": "r-575e6591f06f4da5",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Confirme que recebeu o convite.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1c2f05e5d0db4454",
+          "value": "I got your invitation.",
+          "variants": [],
+          "why": "Use got para recebimento."
+        }
+      }
+    ]
+  }
+}

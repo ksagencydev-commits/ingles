@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "a2-u03-will",
+  "level": "A2",
+  "unit": "a2-u03",
+  "title": "Future with Will",
+  "pt": "Decisões e promessas",
+  "objectives": [
+    "Oferecer ajuda",
+    "Fazer previsões"
+  ],
+  "requires": [
+    "a2-u02-when-while"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0b80c22f937544cc",
+      "title": "Para que serve",
+      "body": "Um colega chega com caixas pesadas. Você vê a dificuldade e decide ajudar na hora. Diga I'll carry one (Eu levo uma). Em português usamos o presente nessa oferta. Em inglês, will mostra o que você se dispõe a fazer a partir de agora."
+    },
+    {
+      "version": 1,
+      "id": "r-3181e904eb9e4235",
+      "title": "Como usar",
+      "body": "Use sujeito + will + verbo na forma básica. Tanto I will help quanto she will help seguem essa ordem. Não acrescente to nem o s de terceira pessoa. Na fala, una will ao pronome. I'll soa aproximadamente como áil e we'll como uíl."
+    },
+    {
+      "version": 1,
+      "id": "r-0e8c18c6843b4473",
+      "title": "Compare e pratique",
+      "body": "Compare I'll call you (promessa) e I think she'll call (previsão). I think indica uma opinião sobre o que deve acontecer. Imagine que o telefone toca. Ofereça-se para atender e depois tente prever quem está ligando."
+    }
+  ],
+  "table": [
+    [
+      "I will answer.",
+      "Eu atendo."
+    ],
+    [
+      "She'll help.",
+      "Ela vai ajudar."
+    ],
+    [
+      "It'll work.",
+      "Vai funcionar."
+    ]
+  ],
+  "summary": "Will acompanha a forma básica do verbo.",
+  "mistakes": [
+    "Evite will to call. Use will call.",
+    "Troque will helps por will help."
+  ],
+  "expressions": [
+    "I'll do it.",
+    "I think it'll work."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f8fe1296a1f04cff",
+      "en": "I'll carry your bag.",
+      "pt": "Vou carregar sua bolsa."
+    },
+    {
+      "version": 1,
+      "id": "r-5ad83daf89714623",
+      "en": "He'll lift the lid.",
+      "pt": "Ele vai levantar a tampa."
+    },
+    {
+      "version": 1,
+      "id": "r-857fc44362bd41b0",
+      "en": "The lid will fit.",
+      "pt": "A tampa vai servir."
+    },
+    {
+      "version": 1,
+      "id": "r-65d0144c8f8e4c94",
+      "en": "You'll spill the milk!",
+      "pt": "Você vai derramar o leite!"
+    },
+    {
+      "version": 1,
+      "id": "r-a7552e66bf0048a6",
+      "en": "I'll wipe the table.",
+      "pt": "Vou limpar a mesa."
+    },
+    {
+      "version": 1,
+      "id": "r-c57fe78e0ed740d5",
+      "en": "I'll fetch a towel.",
+      "pt": "Vou buscar uma toalha."
+    },
+    {
+      "version": 1,
+      "id": "r-1577d3a917af48c7",
+      "en": "I promise I'll stay.",
+      "pt": "Prometo que vou ficar."
+    },
+    {
+      "version": 1,
+      "id": "r-8ea46594f79847ed",
+      "en": "We'll manage alone.",
+      "pt": "Vamos dar conta sozinhos."
+    },
+    {
+      "version": 1,
+      "id": "r-fd13da37890a4785",
+      "en": "They'll probably agree.",
+      "pt": "Eles provavelmente vão concordar."
+    },
+    {
+      "version": 1,
+      "id": "r-d0c8c9e787cd46af",
+      "en": "I'll be back soon.",
+      "pt": "Volto em breve."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-62b7a6dcacd64559",
+      "level": "A2",
+      "en": "carry",
+      "pt": "carregar",
+      "definition": "Transportar algo nas mãos ou no corpo.",
+      "pronunciation": "ké-ri",
+      "ipa": "/ˈkæri/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-f8fe1296a1f04cff",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carry"
+      ],
+      "collocation": "carry a box",
+      "usage": "Transportar algo nas mãos ou no corpo.",
+      "error": "Após will mantenha o y.",
+      "tts": "carry"
+    },
+    {
+      "version": 1,
+      "id": "r-147f288b562d49ea",
+      "level": "A2",
+      "en": "lift",
+      "pt": "levantar",
+      "definition": "Mover algo para cima.",
+      "pronunciation": "líft",
+      "ipa": "/lɪft/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-5ad83daf89714623",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lift"
+      ],
+      "collocation": "lift the lid",
+      "usage": "Mover algo para cima.",
+      "error": "Não confunda com leave, sair.",
+      "tts": "lift"
+    },
+    {
+      "version": 1,
+      "id": "r-56c92cf04fbf42b7",
+      "level": "A2",
+      "en": "lid",
+      "pt": "tampa",
+      "definition": "Cobertura removível de um recipiente.",
+      "pronunciation": "líd",
+      "ipa": "/lɪd/",
+      "pos": "substantivo",
+      "category": "Future with Will",
+      "example": "r-857fc44362bd41b0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lid"
+      ],
+      "collocation": "plastic lid",
+      "usage": "Cobertura removível de um recipiente.",
+      "error": "Não é lead, liderar.",
+      "tts": "lid"
+    },
+    {
+      "version": 1,
+      "id": "r-94a6b0fa00f848b1",
+      "level": "A2",
+      "en": "spill",
+      "pt": "derramar",
+      "definition": "Deixar líquido cair sem querer.",
+      "pronunciation": "spíl",
+      "ipa": "/spɪl/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-65d0144c8f8e4c94",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spill"
+      ],
+      "collocation": "spill milk",
+      "usage": "Deixar líquido cair sem querer.",
+      "error": "Escreva dois eles no fim.",
+      "tts": "spill"
+    },
+    {
+      "version": 1,
+      "id": "r-d7c6a5da0a3b4b14",
+      "level": "A2",
+      "en": "wipe",
+      "pt": "limpar passando um pano",
+      "definition": "Remover sujeira com um pano.",
+      "pronunciation": "uáip",
+      "ipa": "/waɪp/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-a7552e66bf0048a6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wipe"
+      ],
+      "collocation": "wipe the table",
+      "usage": "Remover sujeira com um pano.",
+      "error": "O e final é mudo.",
+      "tts": "wipe"
+    },
+    {
+      "version": 1,
+      "id": "r-0078d1ba7ae34d57",
+      "level": "A2",
+      "en": "fetch",
+      "pt": "ir buscar",
+      "definition": "Ir até algo e trazê-lo de volta.",
+      "pronunciation": "fétch",
+      "ipa": "/fetʃ/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-c57fe78e0ed740d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fetch"
+      ],
+      "collocation": "fetch a towel",
+      "usage": "Ir até algo e trazê-lo de volta.",
+      "error": "Não significa apenas procurar.",
+      "tts": "fetch"
+    },
+    {
+      "version": 1,
+      "id": "r-89307e9c23c94028",
+      "level": "A2",
+      "en": "promise",
+      "pt": "prometer",
+      "definition": "Assumir um compromisso.",
+      "pronunciation": "pró-mis",
+      "ipa": "/ˈprɑmɪs/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-1577d3a917af48c7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "promise"
+      ],
+      "collocation": "promise to help",
+      "usage": "Assumir um compromisso.",
+      "error": "O final soa como s.",
+      "tts": "promise"
+    },
+    {
+      "version": 1,
+      "id": "r-27ee55d5118146d4",
+      "level": "A2",
+      "en": "manage",
+      "pt": "dar conta",
+      "definition": "Conseguir lidar com uma situação.",
+      "pronunciation": "mé-nidj",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "verbo",
+      "category": "Future with Will",
+      "example": "r-8ea46594f79847ed",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "manage"
+      ],
+      "collocation": "manage alone",
+      "usage": "Conseguir lidar com uma situação.",
+      "error": "Para citar a ação use manage to.",
+      "tts": "manage"
+    },
+    {
+      "version": 1,
+      "id": "r-0394a49f3f854181",
+      "level": "A2",
+      "en": "probably",
+      "pt": "provavelmente",
+      "definition": "Indica uma previsão provável.",
+      "pronunciation": "pró-ba-bli",
+      "ipa": "/ˈprɑbəbli/",
+      "pos": "advérbio",
+      "category": "Future with Will",
+      "example": "r-fd13da37890a4785",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "probably"
+      ],
+      "collocation": "will probably",
+      "usage": "Indica uma previsão provável.",
+      "error": "Não equivale a certainly.",
+      "tts": "probably"
+    },
+    {
+      "version": 1,
+      "id": "r-32281392278d462a",
+      "level": "A2",
+      "en": "soon",
+      "pt": "em breve",
+      "definition": "Daqui a pouco tempo.",
+      "pronunciation": "sún",
+      "ipa": "/suːn/",
+      "pos": "advérbio",
+      "category": "Future with Will",
+      "example": "r-d0c8c9e787cd46af",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soon"
+      ],
+      "collocation": "back soon",
+      "usage": "Daqui a pouco tempo.",
+      "error": "Não indica necessariamente cedo no dia.",
+      "tts": "soon"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-33fded0950374db2",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-62b7a6dcacd64559",
+      "example": "r-f8fe1296a1f04cff",
+      "front": "carry",
+      "back": "carregar",
+      "category": "Future with Will",
+      "why": "Transportar algo nas mãos ou no corpo."
+    },
+    {
+      "version": 1,
+      "id": "r-624ac2e9aa424009",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-147f288b562d49ea",
+      "example": "r-5ad83daf89714623",
+      "front": "lift",
+      "back": "levantar",
+      "category": "Future with Will",
+      "why": "Mover algo para cima."
+    },
+    {
+      "version": 1,
+      "id": "r-14245db9f174453e",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-56c92cf04fbf42b7",
+      "example": "r-857fc44362bd41b0",
+      "front": "lid",
+      "back": "tampa",
+      "category": "Future with Will",
+      "why": "Cobertura removível de um recipiente."
+    },
+    {
+      "version": 1,
+      "id": "r-ec5a5f3f2cce4df5",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-94a6b0fa00f848b1",
+      "example": "r-65d0144c8f8e4c94",
+      "front": "spill",
+      "back": "derramar",
+      "category": "Future with Will",
+      "why": "Deixar líquido cair sem querer."
+    },
+    {
+      "version": 1,
+      "id": "r-7c69888d403140ef",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-d7c6a5da0a3b4b14",
+      "example": "r-a7552e66bf0048a6",
+      "front": "wipe",
+      "back": "limpar passando um pano",
+      "category": "Future with Will",
+      "why": "Remover sujeira com um pano."
+    },
+    {
+      "version": 1,
+      "id": "r-45cb8238264c45ff",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-0078d1ba7ae34d57",
+      "example": "r-c57fe78e0ed740d5",
+      "front": "fetch",
+      "back": "ir buscar",
+      "category": "Future with Will",
+      "why": "Ir até algo e trazê-lo de volta."
+    },
+    {
+      "version": 1,
+      "id": "r-cbe4e52199714806",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-89307e9c23c94028",
+      "example": "r-1577d3a917af48c7",
+      "front": "promise",
+      "back": "prometer",
+      "category": "Future with Will",
+      "why": "Assumir um compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-23a38a143e2c4f5d",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-27ee55d5118146d4",
+      "example": "r-8ea46594f79847ed",
+      "front": "manage",
+      "back": "dar conta",
+      "category": "Future with Will",
+      "why": "Conseguir lidar com uma situação."
+    },
+    {
+      "version": 1,
+      "id": "r-4684a47c99824fce",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-0394a49f3f854181",
+      "example": "r-fd13da37890a4785",
+      "front": "probably",
+      "back": "provavelmente",
+      "category": "Future with Will",
+      "why": "Indica uma previsão provável."
+    },
+    {
+      "version": 1,
+      "id": "r-378a1a24a6664d30",
+      "level": "A2",
+      "lesson": "a2-u03-will",
+      "word": "r-32281392278d462a",
+      "example": "r-d0c8c9e787cd46af",
+      "front": "soon",
+      "back": "em breve",
+      "category": "Future with Will",
+      "why": "Daqui a pouco tempo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-99bf69e35a79454e",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escolha",
+      "prompt": "She will ___ the lid.",
+      "difficulty": 1,
+      "options": [
+        "lifts",
+        "lift",
+        "lifting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c7a2e776c30f4636",
+        "value": "lift",
+        "variants": [],
+        "why": "Use a base após will."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9e7318f42386430b",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escolha",
+      "prompt": "Oferta feita agora",
+      "difficulty": 1,
+      "options": [
+        "I helped.",
+        "I'll help.",
+        "I used to help."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1ef7be67ea5e4d81",
+        "value": "I'll help.",
+        "variants": [],
+        "why": "I'll anuncia a decisão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b156a98439a54954",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escolha",
+      "prompt": "O que significa I'll?",
+      "difficulty": 1,
+      "options": [
+        "I will",
+        "I am",
+        "I did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-60fe3ac69d39470e",
+        "value": "I will",
+        "variants": [],
+        "why": "A contração mantém o sujeito I."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4698da3cd8464af1",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escolha",
+      "prompt": "Uma previsão provável usa qual palavra?",
+      "difficulty": 1,
+      "options": [
+        "never",
+        "yesterday",
+        "probably"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-31fde71affcc4005",
+        "value": "probably",
+        "variants": [],
+        "why": "A palavra indica probabilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4654495a55fe40cb",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escolha",
+      "prompt": "Which means ir buscar?",
+      "difficulty": 1,
+      "options": [
+        "spill",
+        "fetch",
+        "wipe"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0882bf59f8874a5d",
+        "value": "fetch",
+        "variants": [],
+        "why": "Inclui trazer algo de volta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b21c108a4ac47f9",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Lacuna",
+      "prompt": "I ___ call you. Use o auxiliar futuro sem contrair.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d05e312e78cb4591",
+        "value": "will",
+        "variants": [],
+        "why": "Will vem antes de call."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-03fdf8dc233844d5",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Lacuna",
+      "prompt": "He'll ___ here soon. Use be.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6e5077980a8a40c2",
+        "value": "be",
+        "variants": [],
+        "why": "O auxiliar dispensa is."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7a4d790173144f5",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Lacuna",
+      "prompt": "We will ___ alone. Use manage.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e3ac8848466946bd",
+        "value": "manage",
+        "variants": [],
+        "why": "O sujeito não altera a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0b7d35fd7dc4343",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Lacuna",
+      "prompt": "I'll ___ the floor. Use wipe.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90f57cf9cd4448e8",
+        "value": "wipe",
+        "variants": [],
+        "why": "Wipe sugere passar um pano."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19a9012fffbe42ca",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escrita",
+      "prompt": "Contraia I will stay.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7d8ecf602d82403f",
+        "value": "I'll stay.",
+        "variants": [],
+        "why": "Una I e will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d12f673131654eda",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escrita",
+      "prompt": "Expanda They'll agree.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-08e13911651f43cc",
+        "value": "They will agree.",
+        "variants": [],
+        "why": "Recupere will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc12e8aa09eb4f26",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Escrita",
+      "prompt": "Ordene will / work / it como afirmação.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7a3d4252b2454d7d",
+        "value": "It will work.",
+        "variants": [],
+        "why": "O sujeito inicia a frase."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-406a783be4174b85",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Tradução",
+      "prompt": "Vou buscar uma toalha. Use fetch.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9c3cc60acb024909",
+        "value": "I'll fetch a towel.",
+        "variants": [
+          "I will fetch a towel."
+        ],
+        "why": "Fetch inclui o retorno."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c91c3608aff4f00",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Tradução",
+      "prompt": "Traduza We'll manage.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e110e3b790634a53",
+        "value": "Vamos dar conta.",
+        "variants": [
+          "Daremos conta.",
+          "Vamos conseguir."
+        ],
+        "why": "Manage expressa capacidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0a4c068ecc884073",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-will",
+      "kind": "Tradução",
+      "prompt": "Ela vai ligar em breve. Use will.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-80f5aafc255e4a1a",
+        "value": "She'll call soon.",
+        "variants": [
+          "She will call soon."
+        ],
+        "why": "Soon indica proximidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-4f5b9038a1e546bf",
+    "en": "Don't worry about the dishes. I'll wash them after lunch.",
+    "pt": "Não se preocupe com a louça. Vou lavá-la depois do almoço."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-11fed3ce511846b5",
+    "level": "A2",
+    "title": "A mudança",
+    "en": "Ben has three boxes and only two hands. His neighbor offers to carry the smallest box. Ben thinks the rest will fit in his car.",
+    "pt": "Ben tem três caixas e só duas mãos. Seu vizinho se oferece para carregar a menor caixa. Ben acha que o restante vai caber no carro.",
+    "question": "Quantas caixas tem Ben?",
+    "answer": {
+      "version": 1,
+      "id": "r-34e5d313bba54c0f",
+      "value": "três",
+      "variants": [
+        "3"
+      ],
+      "why": "Three boxes informa a quantidade inicial."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Three boxes informa a quantidade inicial.",
+    "minutes": 1,
+    "vocabulary": [
+      "carry",
+      "lift",
+      "lid",
+      "spill",
+      "wipe",
+      "fetch",
+      "promise",
+      "manage",
+      "probably",
+      "soon"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5147d18413c14dee",
+    "level": "A2",
+    "en": "The floor is wet. I'll get a cloth and dry it.",
+    "pt": "O chão está molhado. Vou pegar um pano e secá-lo.",
+    "question": "O que a pessoa vai pegar?",
+    "answer": {
+      "version": 1,
+      "id": "r-5dc2c0115aa44209",
+      "value": "um pano",
+      "variants": [
+        "pano"
+      ],
+      "why": "Cloth é o material para secar."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-de47dbc248494583",
+    "level": "A2",
+    "prompt": "Ofereça ajuda para carregar duas caixas.",
+    "en": "I'll carry two boxes for you.",
+    "pt": "Vou carregar duas caixas para você.",
+    "criteria": [
+      "Use will",
+      "Indique a quantidade"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "carry",
+      "lift",
+      "lid",
+      "spill",
+      "wipe",
+      "fetch",
+      "promise",
+      "manage",
+      "probably",
+      "soon"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d2489d076e4a4107",
+    "level": "A2",
+    "context": "Na cozinha",
+    "objective": "Oferecer ajuda;Fazer previsões",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-a87bec5926974737",
+        "en": "The milk is on the floor!",
+        "pt": "O leite está no chão!",
+        "speaker": "A",
+        "next": [
+          "r-23a6e888b71847d3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-23a6e888b71847d3",
+        "en": "I'll get a towel.",
+        "pt": "Vou pegar uma toalha.",
+        "speaker": "B",
+        "next": [
+          "r-c2b292c779cb4f64"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c2b292c779cb4f64",
+        "en": "Can you move the chair too?",
+        "pt": "Pode mover a cadeira também?",
+        "speaker": "A",
+        "next": [
+          "r-a524b261aa484068"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a524b261aa484068",
+        "en": "Sure, I'll do that first.",
+        "pt": "Claro, vou fazer isso primeiro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u03-will-exam",
+    "level": "A2",
+    "target": "a2-u03-will",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-fcc91dfc968349b1",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Complete she will ___ com help.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0d23634fb4ef4b05",
+          "value": "help",
+          "variants": [],
+          "why": "Não adicione s."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9dae69a1c8794eba",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer derramar com s?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1844d02b71ca4f4a",
+          "value": "spill",
+          "variants": [],
+          "why": "Spill descreve a queda de líquido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-359210cb3ce84ca5",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leia I'll carry the bags. O que será carregado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1c9af37abc61487e",
+          "value": "as bolsas",
+          "variants": [
+            "bolsas",
+            "as sacolas",
+            "sacolas"
+          ],
+          "why": "Bags identifica os objetos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-16bc27d69fda4117",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Prometa voltar em breve.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e15eaaf87b1a4518",
+          "value": "I promise I'll be back soon.",
+          "variants": [],
+          "why": "Combine promessa e prazo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c537f1ca760f4efb",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza He'll stay.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-889ed6ab02804610",
+          "value": "Ele vai ficar.",
+          "variants": [
+            "Ele ficará."
+          ],
+          "why": "He'll contém will."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7393a720f1dc4ade",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que objeto será levantado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bbe9806f46fc400f",
+          "value": "a tampa",
+          "variants": [
+            "tampa"
+          ],
+          "why": "Lid significa tampa."
+        },
+        "source": "I'll lift the lid carefully."
+      },
+      {
+        "version": 1,
+        "id": "r-5e28b41dac414a38",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Faça uma previsão sobre o tempo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6c3fd1eeceef40fa",
+          "value": "I think it'll rain.",
+          "variants": [],
+          "why": "Apresente a previsão com I think."
+        }
+      }
+    ]
+  }
+}

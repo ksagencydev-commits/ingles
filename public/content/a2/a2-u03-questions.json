@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "a2-u03-questions",
+  "level": "A2",
+  "unit": "a2-u03",
+  "title": "Will negativo e interrogativo",
+  "pt": "Perguntas e negativas",
+  "objectives": [
+    "Confirmar presença",
+    "Recusar ou negar previsões"
+  ],
+  "requires": [
+    "a2-u03-will"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-79380f333f6c4f70",
+      "title": "Para que serve",
+      "body": "Para organizar um jantar, você precisa descobrir quem virá. Will Jo come? pergunta se Jo vem. Jo won't come informa que ela não virá. A troca de posição entre o sujeito e will distingue uma pergunta direta de uma afirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-921565a039354947",
+      "title": "Como usar",
+      "body": "Na negativa use will not ou a forma curta won't. Nas perguntas coloque will antes do sujeito. Para saber o horário, coloque when antes de will. Em When will she arrive? o verbo arrive continua na forma básica."
+    },
+    {
+      "version": 1,
+      "id": "r-a8bebfc1985e414d",
+      "title": "Compare e pratique",
+      "body": "Em Will you join us? você pode ouvir um convite. Responda Yes, I will ou No, I won't. Evite terminar a resposta curta afirmativa em I'll. Leia as duas respostas em voz alta e depois mude o sujeito para we."
+    }
+  ],
+  "table": [
+    [
+      "Will he come?",
+      "Ele vem?"
+    ],
+    [
+      "He won't come.",
+      "Ele não virá."
+    ],
+    [
+      "When will he arrive?",
+      "Quando ele vai chegar?"
+    ]
+  ],
+  "summary": "Inverta will e sujeito para perguntar e use won't para negar.",
+  "mistakes": [
+    "Evite don't will. Use won't.",
+    "Escreva won't com o."
+  ],
+  "expressions": [
+    "Will you join us?",
+    "No, I won't."
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-592fe6f0ac3c4b56",
+      "en": "Will you join us?",
+      "pt": "Você vai se juntar a nós?"
+    },
+    {
+      "version": 1,
+      "id": "r-f5ebcc6e84594df0",
+      "en": "Will Sam attend the dinner?",
+      "pt": "Sam vai comparecer ao jantar?"
+    },
+    {
+      "version": 1,
+      "id": "r-72bce6f261f0419a",
+      "en": "Our guest won't eat meat.",
+      "pt": "Nosso convidado não vai comer carne."
+    },
+    {
+      "version": 1,
+      "id": "r-5aac86193a7447e1",
+      "en": "Will our host cook?",
+      "pt": "Nosso anfitrião vai cozinhar?"
+    },
+    {
+      "version": 1,
+      "id": "r-bc4634379d1c4fe2",
+      "en": "Will we need an extra seat?",
+      "pt": "Vamos precisar de um assento extra?"
+    },
+    {
+      "version": 1,
+      "id": "r-479f5db93f414812",
+      "en": "Who will bring dessert?",
+      "pt": "Quem vai trazer a sobremesa?"
+    },
+    {
+      "version": 1,
+      "id": "r-ff5ab6b06d1d40a9",
+      "en": "I won't miss dinner.",
+      "pt": "Não vou perder o jantar."
+    },
+    {
+      "version": 1,
+      "id": "r-e321ee8ffe42406c",
+      "en": "Will he mind the noise?",
+      "pt": "Ele vai se incomodar com o barulho?"
+    },
+    {
+      "version": 1,
+      "id": "r-f767c5b814014a1f",
+      "en": "Will you confirm the date?",
+      "pt": "Você vai confirmar a data?"
+    },
+    {
+      "version": 1,
+      "id": "r-85a79209cb8b413f",
+      "en": "We won't cancel dinner.",
+      "pt": "Não vamos cancelar o jantar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-0ac7ef74695a4942",
+      "level": "A2",
+      "en": "join",
+      "pt": "juntar-se a",
+      "definition": "Participar com outras pessoas.",
+      "pronunciation": "djóin",
+      "ipa": "/dʒɔɪn/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-592fe6f0ac3c4b56",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "join"
+      ],
+      "collocation": "join us",
+      "usage": "Participar com outras pessoas.",
+      "error": "Dispensa to antes de us.",
+      "tts": "join"
+    },
+    {
+      "version": 1,
+      "id": "r-8d379a70721347dc",
+      "level": "A2",
+      "en": "attend",
+      "pt": "comparecer a",
+      "definition": "Estar presente em um evento.",
+      "pronunciation": "a-ténd",
+      "ipa": "/əˈtend/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-f5ebcc6e84594df0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attend"
+      ],
+      "collocation": "attend dinner",
+      "usage": "Estar presente em um evento.",
+      "error": "Não significa atender ao telefone.",
+      "tts": "attend"
+    },
+    {
+      "version": 1,
+      "id": "r-27a3b4070a2c4507",
+      "level": "A2",
+      "en": "guest",
+      "pt": "convidado",
+      "definition": "Pessoa recebida para um evento.",
+      "pronunciation": "guést",
+      "ipa": "/ɡest/",
+      "pos": "substantivo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-72bce6f261f0419a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "guest"
+      ],
+      "collocation": "dinner guest",
+      "usage": "Pessoa recebida para um evento.",
+      "error": "Não confunda com guess, adivinhar.",
+      "tts": "guest"
+    },
+    {
+      "version": 1,
+      "id": "r-a637a3b797d6415d",
+      "level": "A2",
+      "en": "host",
+      "pt": "anfitrião",
+      "definition": "Quem recebe os convidados.",
+      "pronunciation": "rôust",
+      "ipa": "/hoʊst/",
+      "pos": "substantivo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-5aac86193a7447e1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "host"
+      ],
+      "collocation": "our host",
+      "usage": "Quem recebe os convidados.",
+      "error": "Não é o visitante.",
+      "tts": "host"
+    },
+    {
+      "version": 1,
+      "id": "r-6f3d349faf8144d1",
+      "level": "A2",
+      "en": "seat",
+      "pt": "assento",
+      "definition": "Lugar onde alguém pode sentar.",
+      "pronunciation": "sít",
+      "ipa": "/siːt/",
+      "pos": "substantivo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-bc4634379d1c4fe2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seat"
+      ],
+      "collocation": "extra seat",
+      "usage": "Lugar onde alguém pode sentar.",
+      "error": "Sit é o verbo sentar.",
+      "tts": "seat"
+    },
+    {
+      "version": 1,
+      "id": "r-a40b68a9f7364512",
+      "level": "A2",
+      "en": "bring",
+      "pt": "trazer",
+      "definition": "Levar algo até o local de referência.",
+      "pronunciation": "bríng",
+      "ipa": "/brɪŋ/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-479f5db93f414812",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bring"
+      ],
+      "collocation": "bring dessert",
+      "usage": "Levar algo até o local de referência.",
+      "error": "Depois de will não use brought.",
+      "tts": "bring"
+    },
+    {
+      "version": 1,
+      "id": "r-3f34f7904db3487d",
+      "level": "A2",
+      "en": "miss",
+      "pt": "perder",
+      "definition": "Deixar de participar de algo.",
+      "pronunciation": "mís",
+      "ipa": "/mɪs/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-ff5ab6b06d1d40a9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "miss"
+      ],
+      "collocation": "miss dinner",
+      "usage": "Deixar de participar de algo.",
+      "error": "Não use lose para faltar ao jantar.",
+      "tts": "miss"
+    },
+    {
+      "version": 1,
+      "id": "r-ce1ae505260f4f55",
+      "level": "A2",
+      "en": "mind",
+      "pt": "importar-se",
+      "definition": "Sentir incômodo com algo.",
+      "pronunciation": "máind",
+      "ipa": "/maɪnd/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-e321ee8ffe42406c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mind"
+      ],
+      "collocation": "mind the noise",
+      "usage": "Sentir incômodo com algo.",
+      "error": "Não confunda com mine, meu.",
+      "tts": "mind"
+    },
+    {
+      "version": 1,
+      "id": "r-e3ce4f39cc6444a4",
+      "level": "A2",
+      "en": "confirm",
+      "pt": "confirmar",
+      "definition": "Dar certeza sobre uma informação.",
+      "pronunciation": "can-fârm",
+      "ipa": "/kənˈfɝm/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-f767c5b814014a1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "confirm"
+      ],
+      "collocation": "confirm a date",
+      "usage": "Dar certeza sobre uma informação.",
+      "error": "Não confunda com conform, adequar-se.",
+      "tts": "confirm"
+    },
+    {
+      "version": 1,
+      "id": "r-1af565636157492c",
+      "level": "A2",
+      "en": "cancel",
+      "pt": "cancelar",
+      "definition": "Desmarcar um compromisso.",
+      "pronunciation": "kén-sal",
+      "ipa": "/ˈkænsəl/",
+      "pos": "verbo",
+      "category": "Will negativo e interrogativo",
+      "example": "r-85a79209cb8b413f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cancel"
+      ],
+      "collocation": "cancel dinner",
+      "usage": "Desmarcar um compromisso.",
+      "error": "Use um l na base.",
+      "tts": "cancel"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-7be684b54b674fb1",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-0ac7ef74695a4942",
+      "example": "r-592fe6f0ac3c4b56",
+      "front": "join",
+      "back": "juntar-se a",
+      "category": "Will negativo e interrogativo",
+      "why": "Participar com outras pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-0bfb573026ff4011",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-8d379a70721347dc",
+      "example": "r-f5ebcc6e84594df0",
+      "front": "attend",
+      "back": "comparecer a",
+      "category": "Will negativo e interrogativo",
+      "why": "Estar presente em um evento."
+    },
+    {
+      "version": 1,
+      "id": "r-96f34b7095e24d39",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-27a3b4070a2c4507",
+      "example": "r-72bce6f261f0419a",
+      "front": "guest",
+      "back": "convidado",
+      "category": "Will negativo e interrogativo",
+      "why": "Pessoa recebida para um evento."
+    },
+    {
+      "version": 1,
+      "id": "r-32e0a97720ff4942",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-a637a3b797d6415d",
+      "example": "r-5aac86193a7447e1",
+      "front": "host",
+      "back": "anfitrião",
+      "category": "Will negativo e interrogativo",
+      "why": "Quem recebe os convidados."
+    },
+    {
+      "version": 1,
+      "id": "r-0dd38bf779cd430d",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-6f3d349faf8144d1",
+      "example": "r-bc4634379d1c4fe2",
+      "front": "seat",
+      "back": "assento",
+      "category": "Will negativo e interrogativo",
+      "why": "Lugar onde alguém pode sentar."
+    },
+    {
+      "version": 1,
+      "id": "r-fc6198d4ac9e4adf",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-a40b68a9f7364512",
+      "example": "r-479f5db93f414812",
+      "front": "bring",
+      "back": "trazer",
+      "category": "Will negativo e interrogativo",
+      "why": "Levar algo até o local de referência."
+    },
+    {
+      "version": 1,
+      "id": "r-35e1a46846844247",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-3f34f7904db3487d",
+      "example": "r-ff5ab6b06d1d40a9",
+      "front": "miss",
+      "back": "perder",
+      "category": "Will negativo e interrogativo",
+      "why": "Deixar de participar de algo."
+    },
+    {
+      "version": 1,
+      "id": "r-3f1344521de24937",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-ce1ae505260f4f55",
+      "example": "r-e321ee8ffe42406c",
+      "front": "mind",
+      "back": "importar-se",
+      "category": "Will negativo e interrogativo",
+      "why": "Sentir incômodo com algo."
+    },
+    {
+      "version": 1,
+      "id": "r-8c0cbd8f3b944146",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-e3ce4f39cc6444a4",
+      "example": "r-f767c5b814014a1f",
+      "front": "confirm",
+      "back": "confirmar",
+      "category": "Will negativo e interrogativo",
+      "why": "Dar certeza sobre uma informação."
+    },
+    {
+      "version": 1,
+      "id": "r-60bd9356e94942ca",
+      "level": "A2",
+      "lesson": "a2-u03-questions",
+      "word": "r-1af565636157492c",
+      "example": "r-85a79209cb8b413f",
+      "front": "cancel",
+      "back": "cancelar",
+      "category": "Will negativo e interrogativo",
+      "why": "Desmarcar um compromisso."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c179f385a6164087",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escolha",
+      "prompt": "Contração de will not",
+      "difficulty": 1,
+      "options": [
+        "willn't",
+        "won't",
+        "wouldn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aba8a53434c94276",
+        "value": "won't",
+        "variants": [],
+        "why": "A vogal muda na contração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f925ad8835340bf",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escolha",
+      "prompt": "Resposta curta afirmativa a Will you come?",
+      "difficulty": 1,
+      "options": [
+        "Yes, I'll.",
+        "Yes, I do.",
+        "Yes, I will."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bc5a343c4ce44530",
+        "value": "Yes, I will.",
+        "variants": [],
+        "why": "Will fica inteiro no fim."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-680c66d154bc49f9",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escolha",
+      "prompt": "Pergunte quando ela vem.",
+      "difficulty": 1,
+      "options": [
+        "When will she come?",
+        "When she will come?",
+        "When does she will come?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d69b5a3ac4d94035",
+        "value": "When will she come?",
+        "variants": [],
+        "why": "Will vem antes de she."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3bcbff1107bd45b2",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escolha",
+      "prompt": "He won't ___ us.",
+      "difficulty": 1,
+      "options": [
+        "joins",
+        "join",
+        "joined"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-334052d00941496b",
+        "value": "join",
+        "variants": [],
+        "why": "Use a forma básica."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-77396b004c054200",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escolha",
+      "prompt": "Quem recebe os convidados?",
+      "difficulty": 1,
+      "options": [
+        "guest",
+        "seat",
+        "host"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c8fa07b8c14440e1",
+        "value": "host",
+        "variants": [],
+        "why": "O anfitrião organiza a recepção."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bd6295e95eb4abd",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Lacuna",
+      "prompt": "___ they attend? Use will.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de802b96cbb64263",
+        "value": "Will",
+        "variants": [],
+        "why": "Abra a pergunta com o auxiliar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-949b22fcbed045c8",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Lacuna",
+      "prompt": "We ___ cancel. Contraia will not.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-52373b497ed04907",
+        "value": "won't",
+        "variants": [],
+        "why": "Won't nega cancel."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c89d3c82e90a4fae",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Lacuna",
+      "prompt": "Will Liz come? No, she ___. Use a contração.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c28d2d00d6a54104",
+        "value": "won't",
+        "variants": [],
+        "why": "Repita o auxiliar na negativa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffa8326102864c6c",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Lacuna",
+      "prompt": "Will you cook? Yes, I ___.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b0aeb0080a194b9e",
+        "value": "will",
+        "variants": [],
+        "why": "Repita will sem contrair."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffd1428d378343c6",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escrita",
+      "prompt": "Negue They will eat com won't.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e570bb0a0d2d4a94",
+        "value": "They won't eat.",
+        "variants": [],
+        "why": "Troque will por won't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f6501229c4634597",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escrita",
+      "prompt": "Pergunte a partir de You will attend.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-449deb54a1a049be",
+        "value": "Will you attend?",
+        "variants": [],
+        "why": "Inverta o auxiliar e you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91cfc548e9a440ea",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Escrita",
+      "prompt": "Expanda He won't cook.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2f5b43d1a5fd4ae9",
+        "value": "He will not cook.",
+        "variants": [],
+        "why": "Won't representa will not."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e283b4a47a1f4ac0",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza Will she stay?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5ff4accc21624a37",
+        "value": "Ela vai ficar?",
+        "variants": [
+          "Ela ficará?"
+        ],
+        "why": "A pergunta verifica a intenção."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60a247e940914dbe",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Tradução",
+      "prompt": "Nós não vamos cancelar. Use will.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c13e5f5831c146cd",
+        "value": "We won't cancel.",
+        "variants": [
+          "We will not cancel."
+        ],
+        "why": "Negue antes de cancel."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0eafe160865d4a9e",
+      "level": "A2",
+      "unit": "a2-u03",
+      "lesson": "a2-u03-questions",
+      "kind": "Tradução",
+      "prompt": "Quem vai trazer a sobremesa? Use will.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-651e84f517374c45",
+        "value": "Who will bring dessert?",
+        "variants": [
+          "Who will bring the dessert?"
+        ],
+        "why": "Who é o próprio sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0d01c4b491d34747",
+    "en": "Will you bring the drinks? I won't have time to buy them.",
+    "pt": "Você vai trazer as bebidas? Não vou ter tempo de comprá-las."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-52fdf4f234a24283",
+    "level": "A2",
+    "title": "Mesa menor",
+    "en": "Ten guests confirmed on Monday. Today two friends called to say they won't come. Our host will keep eight seats at the table.",
+    "pt": "Dez convidados confirmaram na segunda. Hoje dois amigos ligaram para dizer que não virão. Nosso anfitrião vai manter oito lugares à mesa.",
+    "question": "Quantos lugares serão mantidos?",
+    "answer": {
+      "version": 1,
+      "id": "r-1d007b2ddadc4423",
+      "value": "oito",
+      "variants": [
+        "8"
+      ],
+      "why": "Eight seats já considera as ausências."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Eight seats já considera as ausências.",
+    "minutes": 1,
+    "vocabulary": [
+      "join",
+      "attend",
+      "guest",
+      "host",
+      "seat",
+      "bring",
+      "miss",
+      "mind",
+      "confirm",
+      "cancel"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d9e4a7922ae64832",
+    "level": "A2",
+    "en": "Will Pat bring the cake? No, she won't. Her sister will.",
+    "pt": "Pat vai trazer o bolo? Não. A irmã dela vai.",
+    "question": "Quem vai trazer o bolo?",
+    "answer": {
+      "version": 1,
+      "id": "r-5cadcbe30f8f47ba",
+      "value": "a irmã de Pat",
+      "variants": [
+        "a irmã dela",
+        "a irmã"
+      ],
+      "why": "Her sister will transfere a tarefa."
+    },
+    "seconds": 7,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b33c559247fb4f8e",
+    "level": "A2",
+    "prompt": "Pergunte se Tom virá e responda negativamente.",
+    "en": "Will Tom come? No, he won't.",
+    "pt": "Tom vai vir? Não.",
+    "criteria": [
+      "Inverta o auxiliar",
+      "Retome Tom com he"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "join",
+      "attend",
+      "guest",
+      "host",
+      "seat",
+      "bring",
+      "miss",
+      "mind",
+      "confirm",
+      "cancel"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4aa9772c509e4c16",
+    "level": "A2",
+    "context": "Convite por telefone",
+    "objective": "Confirmar presença;Recusar ou negar previsões",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-3c58e350a2bd4ac1",
+        "en": "Will you come on Sunday?",
+        "pt": "Você vem no domingo?",
+        "speaker": "A",
+        "next": [
+          "r-796e25a79a0e422a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-796e25a79a0e422a",
+        "en": "Yes, I will. Will Dan be there?",
+        "pt": "Sim. Dan vai estar lá?",
+        "speaker": "B",
+        "next": [
+          "r-90fbf146d83b43db"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-90fbf146d83b43db",
+        "en": "No, he won't.",
+        "pt": "Não.",
+        "speaker": "A",
+        "next": [
+          "r-2433938ccdd74cba"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2433938ccdd74cba",
+        "en": "I'll call him later then.",
+        "pt": "Então vou ligar para ele depois.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u03-questions-exam",
+    "level": "A2",
+    "target": "a2-u03-questions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-4a273a12a6a1497c",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Negue I will go sem contrair.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1b219869eddf4f3f",
+          "value": "I will not go.",
+          "variants": [],
+          "why": "Not segue will."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-00dd8d64a4b547f1",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer convidado com g?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ccbb63b920a44063",
+          "value": "guest",
+          "variants": [],
+          "why": "Guest é quem recebe o convite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-317188ad31564710",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Leia The host won't cook. Quem não cozinhará?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0e05d3b11dd84875",
+          "value": "o anfitrião",
+          "variants": [
+            "anfitrião"
+          ],
+          "why": "Host nomeia quem recebe."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ed3d4729a7d343df",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Pergunte se precisaremos de cadeiras.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-ba9a0b3c18b34ae0",
+          "value": "Will we need chairs?",
+          "variants": [],
+          "why": "Use will antes de we."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-23b0281ef33741ce",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza They won't come.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c642ad43f1db4da9",
+          "value": "Eles não virão.",
+          "variants": [
+            "Elas não virão.",
+            "Eles não vão vir.",
+            "Elas não vão vir."
+          ],
+          "why": "Won't marca ausência futura."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-40ad0a8e7ad84c41",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual dia foi descartado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3c6e13ae96fc492b",
+          "value": "sexta-feira",
+          "variants": [
+            "sexta"
+          ],
+          "why": "Won't exclui Friday."
+        },
+        "source": "We won't meet on Friday. Saturday is better."
+      },
+      {
+        "version": 1,
+        "id": "r-c24c9d02558940a1",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Convide um amigo para se juntar ao grupo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-67462a9c05fb443d",
+          "value": "Will you join us?",
+          "variants": [],
+          "why": "Use join sem to."
+        }
+      }
+    ]
+  }
+}

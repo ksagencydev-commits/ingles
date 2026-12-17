@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "a2-u07-should",
+  "level": "A2",
+  "unit": "a2-u07",
+  "title": "Should",
+  "pt": "Uma rotina mais tranquila",
+  "objectives": [
+    "Sugerir mudanças",
+    "Pedir conselho"
+  ],
+  "requires": [
+    "a2-u06-groups"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-41f5a23b4c5e4703",
+      "title": "Para que serve",
+      "body": "Uma amiga tem pouco tempo livre. You should take a break apresenta uma ideia que você considera boa. Ela continua livre para decidir. Em português, deveria costuma comunicar essa intenção melhor que tem que."
+    },
+    {
+      "version": 1,
+      "id": "r-97c9703354be44b8",
+      "title": "Como usar",
+      "body": "Use should para qualquer pessoa e acrescente o verbo na forma básica. Compare I should rest e He should rest. Para desaconselhar uma ação, use should not ou shouldn't. Depois de ambos, mantenha a base sem to."
+    },
+    {
+      "version": 1,
+      "id": "r-46de6dbfea124d26",
+      "title": "Compare e pratique",
+      "body": "Em Should I call now?, a pessoa pede opinião. Em What should I do?, o que pede uma resposta aberta. Responda à primeira com Yes, you should e à segunda com uma ação específica. Pense em uma sugestão para uma pausa entre tarefas."
+    }
+  ],
+  "table": [
+    [
+      "You should rest.",
+      "Você deveria descansar."
+    ],
+    [
+      "She shouldn't rush.",
+      "Ela não deveria se apressar."
+    ],
+    [
+      "Should we stop?",
+      "Deveríamos parar?"
+    ]
+  ],
+  "summary": "Should seguido de verbo apresenta um conselho.",
+  "mistakes": [
+    "Evite should to.",
+    "Não acrescente s a should."
+  ],
+  "expressions": [
+    "take a break",
+    "slow down",
+    "what should I do"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-5fe55e13c1944e29",
+      "en": "You should take a break.",
+      "pt": "Você deveria fazer uma pausa."
+    },
+    {
+      "version": 1,
+      "id": "r-c339ac1e8d604d5b",
+      "en": "We should slow down.",
+      "pt": "Deveríamos desacelerar."
+    },
+    {
+      "version": 1,
+      "id": "r-539b2be28bf545e1",
+      "en": "You shouldn't overwork yourself.",
+      "pt": "Você não deveria trabalhar demais."
+    },
+    {
+      "version": 1,
+      "id": "r-df04565560bc4621",
+      "en": "How should I unwind?",
+      "pt": "Como devo relaxar?"
+    },
+    {
+      "version": 1,
+      "id": "r-84de2434a6824f4e",
+      "en": "Should I take a nap?",
+      "pt": "Devo tirar um cochilo?"
+    },
+    {
+      "version": 1,
+      "id": "r-e6bc19f9d3204b46",
+      "en": "We should find a peaceful place.",
+      "pt": "Devemos achar um lugar tranquilo."
+    },
+    {
+      "version": 1,
+      "id": "r-1d6f1ec9e1f9477b",
+      "en": "Should I read before bedtime?",
+      "pt": "Devo ler antes de dormir?"
+    },
+    {
+      "version": 1,
+      "id": "r-c4e5c9ba2dd84ec1",
+      "en": "He should switch off the TV.",
+      "pt": "Ele deveria desligar a TV."
+    },
+    {
+      "version": 1,
+      "id": "r-0df9d25ba725423f",
+      "en": "She shouldn't rush home.",
+      "pt": "Ela não deveria correr para casa."
+    },
+    {
+      "version": 1,
+      "id": "r-63312abd241f430b",
+      "en": "What should I do in my spare time?",
+      "pt": "O que devo fazer no tempo livre?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-30e657b90c6d4084",
+      "level": "A2",
+      "en": "take a break",
+      "pt": "fazer uma pausa",
+      "definition": "Interromper a atividade por pouco tempo.",
+      "pronunciation": "têik a brêik",
+      "ipa": "/teɪk ə breɪk/",
+      "pos": "expressão",
+      "category": "Should",
+      "example": "r-5fe55e13c1944e29",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take a break"
+      ],
+      "collocation": "take a short break",
+      "usage": "Interromper a atividade por pouco tempo.",
+      "error": "Inclua a.",
+      "tts": "take a break"
+    },
+    {
+      "version": 1,
+      "id": "r-75b4dc3d742d4715",
+      "level": "A2",
+      "en": "slow down",
+      "pt": "desacelerar",
+      "definition": "Reduzir o ritmo.",
+      "pronunciation": "slôu dáun",
+      "ipa": "/sloʊ daʊn/",
+      "pos": "expressão",
+      "category": "Should",
+      "example": "r-c339ac1e8d604d5b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slow down"
+      ],
+      "collocation": "slow down a bit",
+      "usage": "Reduzir o ritmo.",
+      "error": "Não omita down aqui.",
+      "tts": "slow down"
+    },
+    {
+      "version": 1,
+      "id": "r-db4715a4c9c0461c",
+      "level": "A2",
+      "en": "overwork",
+      "pt": "trabalhar demais",
+      "definition": "Trabalhar além do desejado.",
+      "pronunciation": "ôu-ver-uârk",
+      "ipa": "/ˌoʊvərˈwɜrk/",
+      "pos": "verbo",
+      "category": "Should",
+      "example": "r-539b2be28bf545e1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overwork"
+      ],
+      "collocation": "overwork yourself",
+      "usage": "Trabalhar além do desejado.",
+      "error": "Escreva junto.",
+      "tts": "overwork"
+    },
+    {
+      "version": 1,
+      "id": "r-07db505e2f1a4755",
+      "level": "A2",
+      "en": "unwind",
+      "pt": "relaxar",
+      "definition": "Descontrair depois de esforço.",
+      "pronunciation": "ân-uáind",
+      "ipa": "/ʌnˈwaɪnd/",
+      "pos": "verbo",
+      "category": "Should",
+      "example": "r-df04565560bc4621",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unwind"
+      ],
+      "collocation": "unwind after work",
+      "usage": "Descontrair depois de esforço.",
+      "error": "O i soa como ai.",
+      "tts": "unwind"
+    },
+    {
+      "version": 1,
+      "id": "r-7c52745874104c86",
+      "level": "A2",
+      "en": "nap",
+      "pt": "cochilo",
+      "definition": "Sono curto.",
+      "pronunciation": "nép",
+      "ipa": "/næp/",
+      "pos": "substantivo",
+      "category": "Should",
+      "example": "r-84de2434a6824f4e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nap"
+      ],
+      "collocation": "take a nap",
+      "usage": "Sono curto.",
+      "error": "Use a antes de nap.",
+      "tts": "nap"
+    },
+    {
+      "version": 1,
+      "id": "r-7ae1fd43fbc84d12",
+      "level": "A2",
+      "en": "peaceful",
+      "pt": "tranquilo",
+      "definition": "Sem agitação.",
+      "pronunciation": "pís-fol",
+      "ipa": "/ˈpiːsfəl/",
+      "pos": "adjetivo",
+      "category": "Should",
+      "example": "r-e6bc19f9d3204b46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "peaceful"
+      ],
+      "collocation": "peaceful place",
+      "usage": "Sem agitação.",
+      "error": "Só um l final.",
+      "tts": "peaceful"
+    },
+    {
+      "version": 1,
+      "id": "r-55e1f358a7bd4902",
+      "level": "A2",
+      "en": "bedtime",
+      "pt": "hora de dormir",
+      "definition": "Momento habitual de ir dormir.",
+      "pronunciation": "béd-taim",
+      "ipa": "/ˈbɛdtaɪm/",
+      "pos": "substantivo",
+      "category": "Should",
+      "example": "r-1d6f1ec9e1f9477b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bedtime"
+      ],
+      "collocation": "before bedtime",
+      "usage": "Momento habitual de ir dormir.",
+      "error": "Escreva junto.",
+      "tts": "bedtime"
+    },
+    {
+      "version": 1,
+      "id": "r-37339ad431e2465c",
+      "level": "A2",
+      "en": "switch off",
+      "pt": "desligar",
+      "definition": "Desativar um aparelho.",
+      "pronunciation": "suítch óf",
+      "ipa": "/swɪtʃ ɔf/",
+      "pos": "expressão",
+      "category": "Should",
+      "example": "r-c4e5c9ba2dd84ec1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "switch off"
+      ],
+      "collocation": "switch off the TV",
+      "usage": "Desativar um aparelho.",
+      "error": "Use switch it off.",
+      "tts": "switch off"
+    },
+    {
+      "version": 1,
+      "id": "r-db722a0d562149a8",
+      "level": "A2",
+      "en": "rush",
+      "pt": "apressar-se",
+      "definition": "Mover-se com pressa.",
+      "pronunciation": "râsh",
+      "ipa": "/rʌʃ/",
+      "pos": "verbo",
+      "category": "Should",
+      "example": "r-0df9d25ba725423f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rush"
+      ],
+      "collocation": "rush home",
+      "usage": "Mover-se com pressa.",
+      "error": "Evite to antes de home.",
+      "tts": "rush"
+    },
+    {
+      "version": 1,
+      "id": "r-fda7fa5a5d6b438f",
+      "level": "A2",
+      "en": "spare time",
+      "pt": "tempo livre",
+      "definition": "Tempo disponível.",
+      "pronunciation": "spér táim",
+      "ipa": "/spɛr taɪm/",
+      "pos": "substantivo",
+      "category": "Should",
+      "example": "r-63312abd241f430b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spare time"
+      ],
+      "collocation": "in my spare time",
+      "usage": "Tempo disponível.",
+      "error": "Use in nesta expressão.",
+      "tts": "spare time"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6ccf8c7759564eba",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-30e657b90c6d4084",
+      "example": "r-5fe55e13c1944e29",
+      "front": "take a break",
+      "back": "fazer uma pausa",
+      "category": "Should",
+      "why": "Interromper a atividade por pouco tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-f24e23f746c9459b",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-75b4dc3d742d4715",
+      "example": "r-c339ac1e8d604d5b",
+      "front": "slow down",
+      "back": "desacelerar",
+      "category": "Should",
+      "why": "Reduzir o ritmo."
+    },
+    {
+      "version": 1,
+      "id": "r-2a9a1ec658034741",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-db4715a4c9c0461c",
+      "example": "r-539b2be28bf545e1",
+      "front": "overwork",
+      "back": "trabalhar demais",
+      "category": "Should",
+      "why": "Trabalhar além do desejado."
+    },
+    {
+      "version": 1,
+      "id": "r-b082004bb88c494f",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-07db505e2f1a4755",
+      "example": "r-df04565560bc4621",
+      "front": "unwind",
+      "back": "relaxar",
+      "category": "Should",
+      "why": "Descontrair depois de esforço."
+    },
+    {
+      "version": 1,
+      "id": "r-07e49efd3a36459f",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-7c52745874104c86",
+      "example": "r-84de2434a6824f4e",
+      "front": "nap",
+      "back": "cochilo",
+      "category": "Should",
+      "why": "Sono curto."
+    },
+    {
+      "version": 1,
+      "id": "r-3713d467bc114239",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-7ae1fd43fbc84d12",
+      "example": "r-e6bc19f9d3204b46",
+      "front": "peaceful",
+      "back": "tranquilo",
+      "category": "Should",
+      "why": "Sem agitação."
+    },
+    {
+      "version": 1,
+      "id": "r-09573c2967134e21",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-55e1f358a7bd4902",
+      "example": "r-1d6f1ec9e1f9477b",
+      "front": "bedtime",
+      "back": "hora de dormir",
+      "category": "Should",
+      "why": "Momento habitual de ir dormir."
+    },
+    {
+      "version": 1,
+      "id": "r-20e390dc78d34239",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-37339ad431e2465c",
+      "example": "r-c4e5c9ba2dd84ec1",
+      "front": "switch off",
+      "back": "desligar",
+      "category": "Should",
+      "why": "Desativar um aparelho."
+    },
+    {
+      "version": 1,
+      "id": "r-23c136c16d8745ad",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-db722a0d562149a8",
+      "example": "r-0df9d25ba725423f",
+      "front": "rush",
+      "back": "apressar-se",
+      "category": "Should",
+      "why": "Mover-se com pressa."
+    },
+    {
+      "version": 1,
+      "id": "r-696d570be7954618",
+      "level": "A2",
+      "lesson": "a2-u07-should",
+      "word": "r-fda7fa5a5d6b438f",
+      "example": "r-63312abd241f430b",
+      "front": "spare time",
+      "back": "tempo livre",
+      "category": "Should",
+      "why": "Tempo disponível."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-644cb629ef7f4115",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escolha",
+      "prompt": "He should ___ now.",
+      "difficulty": 1,
+      "options": [
+        "rests",
+        "rest",
+        "to rest"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2cbe56fdabcc4732",
+        "value": "rest",
+        "variants": [],
+        "why": "A base segue should."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "should",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ba674a236ff49ac",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escolha",
+      "prompt": "Qual forma pede opinião?",
+      "difficulty": 1,
+      "options": [
+        "I should wait.",
+        "Should I wait?",
+        "I waited."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-049bf0e9a17f4393",
+        "value": "Should I wait?",
+        "variants": [],
+        "why": "Inverta auxiliar e sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "should",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a2b299ba1ff4c15",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escolha",
+      "prompt": "We ___ rush. (conselho negativo)",
+      "difficulty": 1,
+      "options": [
+        "should",
+        "shouldn't",
+        "are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d48d2c9459b04f36",
+        "value": "shouldn't",
+        "variants": [],
+        "why": "A contração nega."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "should",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70e2ce83546940f1",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escolha",
+      "prompt": "What should Tom ___?",
+      "difficulty": 1,
+      "options": [
+        "does",
+        "doing",
+        "do"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9c72c89b100f48dd",
+        "value": "do",
+        "variants": [],
+        "why": "Do indica a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "should",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b86f1909d0b44a6",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escolha",
+      "prompt": "Qual expressão indica uma pausa?",
+      "difficulty": 1,
+      "options": [
+        "take a break",
+        "rush home",
+        "work late"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-50f7a35ab6614fb0",
+        "value": "take a break",
+        "variants": [],
+        "why": "Break interrompe o trabalho."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "should",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-04fef6c8c2a44f5a",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Lacuna",
+      "prompt": "She should ___ (slow) down.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d63adb455fd45a5",
+        "value": "slow",
+        "variants": [],
+        "why": "Não use s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "should",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b906bb469baa41c4",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Lacuna",
+      "prompt": "___ (deveria) I call Jo?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bf10858ac5414c1b",
+        "value": "Should",
+        "variants": [],
+        "why": "A pergunta começa com should."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "should",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-748f00fa0778440b",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Lacuna",
+      "prompt": "You ___ (não deveria, contraído) worry.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c565ccc09ad84728",
+        "value": "shouldn't",
+        "variants": [],
+        "why": "Junte should e not."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "should",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dfb1329bc7d54c19",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Lacuna",
+      "prompt": "We should take ___ break.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-79c1774c130240e7",
+        "value": "a",
+        "variants": [],
+        "why": "Break é contável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "should",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b687574f09d848e1",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escrita",
+      "prompt": "Corrija — He should sleeps.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7b78d37540a4207",
+        "value": "He should sleep.",
+        "variants": [],
+        "why": "Use a base sleep."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "should",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4e258664153b42bb",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escrita",
+      "prompt": "Negue You should rush sem contrair.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a80b713807d64284",
+        "value": "You should not rush.",
+        "variants": [],
+        "why": "Insira not."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "should",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a11666cf313d40ad",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Escrita",
+      "prompt": "Ordene — I / read / should / what / ?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22dba7939c3c47e4",
+        "value": "What should I read?",
+        "variants": [],
+        "why": "What abre a pergunta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "should",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1336fe838e29452e",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — Nós deveríamos parar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be9069adfa4f495f",
+        "value": "We should stop.",
+        "variants": [],
+        "why": "Stop indica parar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "should",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f177276671a44765",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Tradução",
+      "prompt": "Traduza — Should I wait here?",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a91a1caad9a7486c",
+        "value": "Devo esperar aqui?",
+        "variants": [
+          "Eu deveria esperar aqui?"
+        ],
+        "why": "I pergunta pela própria ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "should",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c8a5821461c94277",
+      "level": "A2",
+      "unit": "a2-u07",
+      "lesson": "a2-u07-should",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — Ela deveria relaxar.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9877eda7379b458d",
+        "value": "She should relax.",
+        "variants": [
+          "She should unwind."
+        ],
+        "why": "She não muda o verbo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "should",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-119cccd3ee9f48ac",
+    "en": "It's been a long day. We should sit outside for a while.",
+    "pt": "Foi um dia longo. Deveríamos sentar lá fora por um tempo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-879b485508404130",
+    "level": "A2",
+    "title": "A busy desk",
+    "en": "Eva works at home. At noon her friend calls and says they should have lunch in the garden together.",
+    "pt": "Eva trabalha em casa. Ao meio-dia a amiga liga e sugere que almocem juntas no jardim.",
+    "question": "Onde a amiga sugere almoçar?",
+    "answer": {
+      "version": 1,
+      "id": "r-aa2b2252a6be4168",
+      "value": "No jardim.",
+      "variants": [
+        "Jardim."
+      ],
+      "why": "In the garden indica o lugar."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "In the garden indica o lugar.",
+    "minutes": 1,
+    "vocabulary": [
+      "take a break",
+      "slow down",
+      "overwork",
+      "unwind",
+      "nap",
+      "peaceful",
+      "bedtime",
+      "switch off",
+      "rush",
+      "spare time"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-9f136ec4f03649df",
+    "level": "A2",
+    "en": "You should leave the laptop at home and bring a book instead.",
+    "pt": "Você deveria deixar o notebook em casa e trazer um livro no lugar dele.",
+    "question": "O que deve trazer?",
+    "answer": {
+      "version": 1,
+      "id": "r-836e16290fd845cd",
+      "value": "Um livro.",
+      "variants": [
+        "Livro."
+      ],
+      "why": "Bring indica o objeto a trazer."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-e21b368325594ed5",
+    "level": "A2",
+    "prompt": "Sugira uma pausa no jardim.",
+    "en": "We should take a break in the garden.",
+    "pt": "Deveríamos fazer uma pausa no jardim.",
+    "criteria": [
+      "Use should",
+      "Mencione um lugar"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "take a break",
+      "slow down",
+      "overwork",
+      "unwind",
+      "nap",
+      "peaceful",
+      "bedtime",
+      "switch off",
+      "rush",
+      "spare time"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-966108d5ec994e7f",
+    "level": "A2",
+    "context": "Fim do dia",
+    "objective": "Sugerir mudanças;Pedir conselho",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-010051e175f445b4",
+        "en": "Should I work late?",
+        "pt": "Devo trabalhar até tarde?",
+        "speaker": "A",
+        "next": [
+          "r-54ca9a1124b64012"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-54ca9a1124b64012",
+        "en": "No, you should go home.",
+        "pt": "Não, você deveria ir para casa.",
+        "speaker": "B",
+        "next": [
+          "r-3bfa8134787c4fee"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3bfa8134787c4fee",
+        "en": "What about the report?",
+        "pt": "E o relatório?",
+        "speaker": "A",
+        "next": [
+          "r-298711903d2f4a8a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-298711903d2f4a8a",
+        "en": "It can wait.",
+        "pt": "Pode esperar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u07-should-exam",
+    "level": "A2",
+    "target": "a2-u07-should",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-824e87844556464c",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Corrija — We should to leave.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-88b739e1fbc54f79",
+          "value": "We should leave.",
+          "variants": [],
+          "why": "Retire to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-328b2b3968534dc9",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Diga cochilo em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-57df0c271a5a41b8",
+          "value": "nap",
+          "variants": [],
+          "why": "Sono curto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c1d8477ccf5b472d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Tim should call his uncle. Para quem deve ligar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-673e7507deb04a6d",
+          "value": "Para o tio.",
+          "variants": [
+            "O tio.",
+            "Tio."
+          ],
+          "why": "Uncle é tio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ef9d0406b118496d",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Dê um conselho com read.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b6355e74353e4612",
+          "value": "You should read a novel.",
+          "variants": [],
+          "why": "Use a base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d38c3e16c6054559",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They should rest.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f433b33854444555",
+          "value": "Eles deveriam descansar.",
+          "variants": [
+            "Elas deveriam descansar."
+          ],
+          "why": "Should indica sugestão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7c801312f33242e9",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quando a pessoa sugere parar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-56f42caf01554fb8",
+          "value": "Ao meio-dia.",
+          "variants": [
+            "Meio-dia."
+          ],
+          "why": "Noon é meio-dia."
+        },
+        "source": "I think we should stop at noon."
+      },
+      {
+        "version": 1,
+        "id": "r-0454efd4764d40c2",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça uma sugestão sobre o jantar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bd4ebb4d3c5c45a0",
+          "value": "What should I cook for dinner?",
+          "variants": [],
+          "why": "Comece com What should."
+        }
+      }
+    ]
+  }
+}

@@ -90,6 +90,30 @@ try {
   await p.locator("textarea").last().fill("Eu tomo café da manhã em casa");
   await click("Corrigir");
   await p.getByText(/100% de correspondência/).waitFor();
+  const sample = JSON.parse(
+    fs.readFileSync("public/content/a2/a2-text-the-blue-bowl.json"),
+  );
+  await p.goto(url + "#/texto/" + sample.id);
+  await p.getByRole("heading", { name: sample.title }).waitFor();
+  const parts = sample.paragraphs.flat();
+  for (const [i, part] of parts.entries()) {
+    await p.locator("textarea").nth(i).fill(part.alternatives[0]);
+  }
+  await click("Corrigir");
+  await p.getByText(/100% de correspondência/).waitFor();
+  assert.equal(
+    await p.getByText(/Coincide com uma versão cadastrada/).count(),
+    parts.length,
+  );
+  await p.locator("textarea").last().fill("Minha tentativa");
+  assert.equal(
+    await p.getByText(/Coincide com uma versão cadastrada/).count(),
+    0,
+  );
+  await click("Corrigir");
+  await p.getByText(/Compare com as traduções abaixo/).waitFor();
+  await p.locator("textarea").last().fill(parts.at(-1).pt);
+  await click("Corrigir");
   await click("Prática");
   await p
     .getByText(/Redação/)
@@ -115,6 +139,14 @@ try {
     .getByText(/Conversação/)
     .first()
     .click();
+  const levelFilter = p.getByRole("combobox", { name: "Nível" });
+  await levelFilter.selectOption("A2");
+  await p
+    .getByText(/Chaves esquecidas/)
+    .first()
+    .waitFor();
+  assert.equal(await p.getByText(/Primeiro dia/).count(), 0);
+  await levelFilter.selectOption("A1");
   await p
     .getByText(/Primeiro dia/)
     .first()
@@ -127,7 +159,7 @@ try {
     const first = JSON.parse(
       fs.readFileSync("public/content/" + kind.toLowerCase() + "/index.json"),
     )[0];
-    await click(first.title);
+    await p.getByRole("button", { name: first.title }).first().click();
     await click("Voltar ao catálogo");
   }
   await click("Início");
@@ -230,10 +262,14 @@ try {
   await p.getByText("Comparar resposta").first().click();
   await p.locator("main [role=status]").first().waitFor();
   const levels = JSON.parse(fs.readFileSync("public/content/manifest.json"));
-  for (const u of levels[0].units.filter((u) => u.lessons.length)) {
+  for (const u of levels
+    .flatMap((level) => level.units)
+    .filter((u) => u.lessons.length)) {
     for (const id of u.lessons) {
       const data = JSON.parse(
-        fs.readFileSync("public/content/a1/" + id + ".json"),
+        fs.readFileSync(
+          "public/content/" + u.level.toLowerCase() + "/" + id + ".json",
+        ),
       );
       await p.goto(url + "#/estudo/" + id);
       await p
@@ -247,10 +283,40 @@ try {
       assert(!/[ɐ-ʿːˈˌθðæ]/.test(await p.locator("main").innerText()), id);
     }
   }
-  if (levels[0].units.every((u) => u.lessons.length === 5)) {
+  for (const level of levels) {
+    const available = level.units.filter((u) => u.lessons.length === 5);
+    if (!available.length) continue;
     await click("Curso");
-    await click("Avaliação de nível A1");
-    const paper = JSON.parse(fs.readFileSync("public/content/a1/a1-exam.json"));
+    await p.getByRole("button", { name: level.level, exact: true }).click();
+    await p
+      .getByRole("heading", {
+        name: "Unidade " + available.length + " · " + available.at(-1).title,
+        exact: true,
+      })
+      .waitFor();
+    assert(
+      await p.evaluate(() => document.body.scrollWidth <= innerWidth),
+      level.level,
+    );
+    if (available.length !== level.units.length) {
+      assert.equal(
+        await p.getByText("Avaliação de nível " + level.level).count(),
+        0,
+      );
+      await p
+        .getByRole("button")
+        .filter({ hasText: available.at(-1).topics[4] })
+        .last()
+        .click();
+      await p.waitForURL("**/#/estudo/" + available.at(-1).lessons[4]);
+      continue;
+    }
+    await click("Avaliação de nível " + level.level);
+    const paper = JSON.parse(
+      fs.readFileSync(
+        "public/content/" + level.id + "/" + level.id + "-exam.json",
+      ),
+    );
     for (const q of paper.questions) {
       if (q.options) await click(q.answer.value);
       else await p.fill("textarea", q.answer.value);

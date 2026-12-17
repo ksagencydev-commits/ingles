@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "a2-u05-shorter",
+  "level": "A2",
+  "unit": "a2-u05",
+  "title": "Comparativos curtos",
+  "pt": "Dois caminhos para a escola",
+  "objectives": [
+    "Comparar distâncias",
+    "Ajustar a grafia"
+  ],
+  "requires": [
+    "a2-u04-contrast"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-18cea264deb04caa",
+      "title": "Para que serve",
+      "body": "Na saída de casa, você tem duas opções. O caminho pela ponte leva menos tempo, mas tem mais trânsito. Diga The bridge is faster para destacar a rapidez da travessia. Quando o outro caminho já está claro, não é preciso nomeá-lo."
+    },
+    {
+      "version": 1,
+      "id": "r-bce387ec879a4da7",
+      "title": "Como usar",
+      "body": "Em geral, acrescente er ao adjetivo de uma sílaba. Se termina em e, acrescente apenas r. Para comparar diretamente, coloque than antes do segundo elemento. The path is wider than the bridge quer dizer que a trilha é mais larga que a ponte."
+    },
+    {
+      "version": 1,
+      "id": "r-ac3dad4cd69b440c",
+      "title": "Compare e pratique",
+      "body": "Em big, uma vogal curta fica entre consoantes. Dobre o g em bigger. Em busy, de duas sílabas, troque o y depois de consoante por i e forme busier. Pense em duas ruas do seu bairro. Qual delas fica mais movimentada de manhã?"
+    }
+  ],
+  "table": [
+    [
+      "short",
+      "shorter"
+    ],
+    [
+      "wide",
+      "wider"
+    ],
+    [
+      "big",
+      "bigger"
+    ],
+    [
+      "busy",
+      "busier"
+    ],
+    [
+      "steep",
+      "steeper"
+    ]
+  ],
+  "summary": "Use er e apresente a referência com than.",
+  "mistakes": [
+    "Não combine more com faster.",
+    "Diferencie than de then, depois."
+  ],
+  "expressions": [
+    "much shorter",
+    "a bit wider",
+    "busier than"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-bd91748179be4065",
+      "en": "This hill is steeper.",
+      "pt": "Este morro é mais íngreme."
+    },
+    {
+      "version": 1,
+      "id": "r-3d3f2dcb61e74a3d",
+      "en": "The lane is wider here.",
+      "pt": "A faixa é mais larga aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-b586c38743374de0",
+      "en": "That road is flatter.",
+      "pt": "Aquela estrada é mais plana."
+    },
+    {
+      "version": 1,
+      "id": "r-f6b8f7aff0824534",
+      "en": "The surface feels rough.",
+      "pt": "A superfície parece áspera ao toque."
+    },
+    {
+      "version": 1,
+      "id": "r-35ea7a46fdc24064",
+      "en": "This pavement is smoother.",
+      "pt": "Este pavimento é mais liso."
+    },
+    {
+      "version": 1,
+      "id": "r-8bf5ef8c1dd546c1",
+      "en": "The trail is muddier today.",
+      "pt": "A trilha está mais enlameada hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-e131056de0344ee7",
+      "en": "Use the bike lane.",
+      "pt": "Use a ciclofaixa."
+    },
+    {
+      "version": 1,
+      "id": "r-53fbd1f9b1fe4201",
+      "en": "We took a shortcut.",
+      "pt": "Pegamos um atalho."
+    },
+    {
+      "version": 1,
+      "id": "r-044bae80d0104f0a",
+      "en": "The footpath is dry.",
+      "pt": "O caminho para pedestres está seco."
+    },
+    {
+      "version": 1,
+      "id": "r-9633382c0d3f4871",
+      "en": "Slow down at the bend.",
+      "pt": "Reduza a velocidade na curva."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-3650716d1e494c20",
+      "level": "A2",
+      "en": "steep",
+      "pt": "íngreme",
+      "definition": "Com grande inclinação.",
+      "pronunciation": "stíp",
+      "ipa": "/stiːp/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-bd91748179be4065",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "steep"
+      ],
+      "collocation": "steep hill",
+      "usage": "Com grande inclinação.",
+      "error": "Não confunda com step, passo.",
+      "tts": "steep"
+    },
+    {
+      "version": 1,
+      "id": "r-d971f9da2ed14126",
+      "level": "A2",
+      "en": "wide",
+      "pt": "largo",
+      "definition": "Com bastante espaço de lado a lado.",
+      "pronunciation": "uáid",
+      "ipa": "/waɪd/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-3d3f2dcb61e74a3d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wide"
+      ],
+      "collocation": "wide lane",
+      "usage": "Com bastante espaço de lado a lado.",
+      "error": "Use wider com um e.",
+      "tts": "wide"
+    },
+    {
+      "version": 1,
+      "id": "r-dce2c7dfc67b4470",
+      "level": "A2",
+      "en": "flat",
+      "pt": "plano",
+      "definition": "Sem grandes desníveis.",
+      "pronunciation": "flét",
+      "ipa": "/flæt/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-b586c38743374de0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flat"
+      ],
+      "collocation": "flat road",
+      "usage": "Sem grandes desníveis.",
+      "error": "Dobre o t em flatter.",
+      "tts": "flat"
+    },
+    {
+      "version": 1,
+      "id": "r-244a37c973cd448b",
+      "level": "A2",
+      "en": "rough",
+      "pt": "irregular",
+      "definition": "De superfície acidentada.",
+      "pronunciation": "râf",
+      "ipa": "/rʌf/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-f6b8f7aff0824534",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rough"
+      ],
+      "collocation": "rough surface",
+      "usage": "De superfície acidentada.",
+      "error": "Gh tem som de f.",
+      "tts": "rough"
+    },
+    {
+      "version": 1,
+      "id": "r-542d154e1e784798",
+      "level": "A2",
+      "en": "smooth",
+      "pt": "liso",
+      "definition": "Sem irregularidades perceptíveis.",
+      "pronunciation": "smúdh",
+      "ipa": "/smuːð/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-35ea7a46fdc24064",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "smooth"
+      ],
+      "collocation": "smooth pavement",
+      "usage": "Sem irregularidades perceptíveis.",
+      "error": "O th é sonoro.",
+      "tts": "smooth"
+    },
+    {
+      "version": 1,
+      "id": "r-e444e48958664a63",
+      "level": "A2",
+      "en": "muddy",
+      "pt": "enlameado",
+      "definition": "Coberto de lama.",
+      "pronunciation": "mâ-di",
+      "ipa": "/ˈmʌdi/",
+      "pos": "adjetivo",
+      "category": "Comparativos curtos",
+      "example": "r-8bf5ef8c1dd546c1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "muddy"
+      ],
+      "collocation": "muddy trail",
+      "usage": "Coberto de lama.",
+      "error": "Troque y por i em muddier.",
+      "tts": "muddy"
+    },
+    {
+      "version": 1,
+      "id": "r-2e1d874975f54f97",
+      "level": "A2",
+      "en": "lane",
+      "pt": "faixa",
+      "definition": "Parte da via reservada a um fluxo.",
+      "pronunciation": "lêin",
+      "ipa": "/leɪn/",
+      "pos": "substantivo",
+      "category": "Comparativos curtos",
+      "example": "r-e131056de0344ee7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lane"
+      ],
+      "collocation": "bike lane",
+      "usage": "Parte da via reservada a um fluxo.",
+      "error": "Não confunda com line, linha.",
+      "tts": "lane"
+    },
+    {
+      "version": 1,
+      "id": "r-9ff381003b41416a",
+      "level": "A2",
+      "en": "shortcut",
+      "pt": "atalho",
+      "definition": "Caminho que reduz a distância.",
+      "pronunciation": "chórt-cât",
+      "ipa": "/ˈʃɔrtkʌt/",
+      "pos": "substantivo",
+      "category": "Comparativos curtos",
+      "example": "r-53fbd1f9b1fe4201",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortcut"
+      ],
+      "collocation": "take a shortcut",
+      "usage": "Caminho que reduz a distância.",
+      "error": "Escreva junto.",
+      "tts": "shortcut"
+    },
+    {
+      "version": 1,
+      "id": "r-7d6b60137d0645e6",
+      "level": "A2",
+      "en": "footpath",
+      "pt": "caminho para pedestres",
+      "definition": "Via destinada a quem anda a pé.",
+      "pronunciation": "fút-péth",
+      "ipa": "/ˈfʊtpæθ/",
+      "pos": "substantivo",
+      "category": "Comparativos curtos",
+      "example": "r-044bae80d0104f0a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footpath"
+      ],
+      "collocation": "public footpath",
+      "usage": "Via destinada a quem anda a pé.",
+      "error": "Use foot no singular.",
+      "tts": "footpath"
+    },
+    {
+      "version": 1,
+      "id": "r-6efb8bc0804f497d",
+      "level": "A2",
+      "en": "bend",
+      "pt": "curva",
+      "definition": "Mudança de direção da via.",
+      "pronunciation": "bénd",
+      "ipa": "/bɛnd/",
+      "pos": "substantivo",
+      "category": "Comparativos curtos",
+      "example": "r-9633382c0d3f4871",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bend"
+      ],
+      "collocation": "sharp bend",
+      "usage": "Mudança de direção da via.",
+      "error": "Use around para contornar.",
+      "tts": "bend"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b3856101a807463e",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-3650716d1e494c20",
+      "example": "r-bd91748179be4065",
+      "front": "steep",
+      "back": "íngreme",
+      "category": "Comparativos curtos",
+      "why": "Com grande inclinação."
+    },
+    {
+      "version": 1,
+      "id": "r-886c504c82734b53",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-d971f9da2ed14126",
+      "example": "r-3d3f2dcb61e74a3d",
+      "front": "wide",
+      "back": "largo",
+      "category": "Comparativos curtos",
+      "why": "Com bastante espaço de lado a lado."
+    },
+    {
+      "version": 1,
+      "id": "r-dc29e9b239d34a67",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-dce2c7dfc67b4470",
+      "example": "r-b586c38743374de0",
+      "front": "flat",
+      "back": "plano",
+      "category": "Comparativos curtos",
+      "why": "Sem grandes desníveis."
+    },
+    {
+      "version": 1,
+      "id": "r-7b09c1f64f714f0b",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-244a37c973cd448b",
+      "example": "r-f6b8f7aff0824534",
+      "front": "rough",
+      "back": "irregular",
+      "category": "Comparativos curtos",
+      "why": "De superfície acidentada."
+    },
+    {
+      "version": 1,
+      "id": "r-4bd2d1f179e44fe5",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-542d154e1e784798",
+      "example": "r-35ea7a46fdc24064",
+      "front": "smooth",
+      "back": "liso",
+      "category": "Comparativos curtos",
+      "why": "Sem irregularidades perceptíveis."
+    },
+    {
+      "version": 1,
+      "id": "r-959def34bcbd4600",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-e444e48958664a63",
+      "example": "r-8bf5ef8c1dd546c1",
+      "front": "muddy",
+      "back": "enlameado",
+      "category": "Comparativos curtos",
+      "why": "Coberto de lama."
+    },
+    {
+      "version": 1,
+      "id": "r-8ed1a5c016c045fa",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-2e1d874975f54f97",
+      "example": "r-e131056de0344ee7",
+      "front": "lane",
+      "back": "faixa",
+      "category": "Comparativos curtos",
+      "why": "Parte da via reservada a um fluxo."
+    },
+    {
+      "version": 1,
+      "id": "r-9e2055e525884135",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-9ff381003b41416a",
+      "example": "r-53fbd1f9b1fe4201",
+      "front": "shortcut",
+      "back": "atalho",
+      "category": "Comparativos curtos",
+      "why": "Caminho que reduz a distância."
+    },
+    {
+      "version": 1,
+      "id": "r-906873f5486b4cf6",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-7d6b60137d0645e6",
+      "example": "r-044bae80d0104f0a",
+      "front": "footpath",
+      "back": "caminho para pedestres",
+      "category": "Comparativos curtos",
+      "why": "Via destinada a quem anda a pé."
+    },
+    {
+      "version": 1,
+      "id": "r-275e4e1081bb47d5",
+      "level": "A2",
+      "lesson": "a2-u05-shorter",
+      "word": "r-6efb8bc0804f497d",
+      "example": "r-9633382c0d3f4871",
+      "front": "bend",
+      "back": "curva",
+      "category": "Comparativos curtos",
+      "why": "Mudança de direção da via."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-caf41c35f8824b20",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escolha",
+      "prompt": "This shortcut is ___ than the main road.",
+      "difficulty": 1,
+      "options": [
+        "shorter",
+        "short",
+        "more shorter"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6f9c59160db548e3",
+        "value": "shorter",
+        "variants": [],
+        "why": "Short recebe er."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shorter",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e865df8c8e074825",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escolha",
+      "prompt": "Qual comparativo dobra o t?",
+      "difficulty": 1,
+      "options": [
+        "wider",
+        "flatter",
+        "faster"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-095c702f23624d7c",
+        "value": "flatter",
+        "variants": [],
+        "why": "Flat termina em vogal curta e consoante."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shorter",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c39cc008310b472c",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escolha",
+      "prompt": "The lane is wider ___ the path.",
+      "difficulty": 1,
+      "options": [
+        "then",
+        "that",
+        "than"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8632f565498a47a7",
+        "value": "than",
+        "variants": [],
+        "why": "Than apresenta a referência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shorter",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b404d0a944f7463b",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escolha",
+      "prompt": "Qual forma vem de busy?",
+      "difficulty": 1,
+      "options": [
+        "busyer",
+        "busier",
+        "busyiest"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-313ff22761804228",
+        "value": "busier",
+        "variants": [],
+        "why": "Troque y por i."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shorter",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a5021c9b77154ac1",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escolha",
+      "prompt": "Qual caminho exige mais esforço na subida?",
+      "difficulty": 1,
+      "options": [
+        "a flatter path",
+        "a steeper path",
+        "a wider path"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4f442afa89ac43b9",
+        "value": "a steeper path",
+        "variants": [],
+        "why": "Steeper indica maior inclinação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "shorter",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12e36ca6fdb94f3d",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Lacuna",
+      "prompt": "Our bridge is ___ (wide) than yours.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a8cba0cf99764450",
+        "value": "wider",
+        "variants": [],
+        "why": "Acrescente r ao e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shorter",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3dabd84e11114f18",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Lacuna",
+      "prompt": "The park is ___ (big) than the square.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce2d1b36a21641a9",
+        "value": "bigger",
+        "variants": [],
+        "why": "Dobre a consoante final."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shorter",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2607100902e84864",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Lacuna",
+      "prompt": "This track is ___ (muddy) after rain.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b081a98f0a1445e",
+        "value": "muddier",
+        "variants": [],
+        "why": "Muddy termina em consoante e y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shorter",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70b5b87d7b254389",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Lacuna",
+      "prompt": "Walking is ___ (slow) than cycling.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0054a826b9cd4d4f",
+        "value": "slower",
+        "variants": [],
+        "why": "Não dobre w."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "shorter",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f36e97db4c764e54",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escrita",
+      "prompt": "Corrija This lane is more wider.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6546e42beba0443c",
+        "value": "This lane is wider.",
+        "variants": [],
+        "why": "Use só uma marca de comparação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shorter",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-418160b16b06449f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escrita",
+      "prompt": "Ordene — faster / is / the train / than / the bus. Comece pelo trem.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7832fcac807947d4",
+        "value": "The train is faster than the bus.",
+        "variants": [],
+        "why": "O trem recebe a característica."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shorter",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0b88519740054ac5",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Escrita",
+      "prompt": "Passe The road is rough para o comparativo sem referência explícita.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3703260c00ab414d",
+        "value": "The road is rougher.",
+        "variants": [],
+        "why": "Use rougher para indicar maior irregularidade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "shorter",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bb38021a66e74784",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Tradução",
+      "prompt": "Traduza com steep — Esta rua é mais íngreme.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e38d1da9ab8a488e",
+        "value": "This street is steeper.",
+        "variants": [],
+        "why": "This aponta para a rua próxima."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shorter",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-15b618572f674f4f",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Tradução",
+      "prompt": "Traduza — The path is flatter here.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f5a0ff62c2041b0",
+        "value": "O caminho é mais plano aqui.",
+        "variants": [
+          "A trilha é mais plana aqui."
+        ],
+        "why": "Flatter indica menos desnível."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shorter",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f26f1e5ef31c4ff6",
+      "level": "A2",
+      "unit": "a2-u05",
+      "lesson": "a2-u05-shorter",
+      "kind": "Tradução",
+      "prompt": "Traduza com busy — A ponte está mais movimentada hoje.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-257ca10c13324427",
+        "value": "The bridge is busier today.",
+        "variants": [
+          "Today the bridge is busier."
+        ],
+        "why": "Today situa a mudança."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "shorter",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-01d13489512b4e60",
+    "en": "The shortcut is shorter, but the main road is smoother. Take the main road with the baby.",
+    "pt": "O atalho é mais curto, mas a estrada principal é mais lisa. Vá pela estrada principal com o bebê."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c52878cea21445db",
+    "level": "A2",
+    "title": "Two ways home",
+    "en": "The footpath is shorter than the road. After rain it gets muddy. Today Ben is wearing new shoes, so he takes the road.",
+    "pt": "O caminho de pedestres é mais curto que a estrada. Depois da chuva fica enlameado. Hoje Ben está usando sapatos novos, então vai pela estrada.",
+    "question": "O que Ben quer proteger?",
+    "answer": {
+      "version": 1,
+      "id": "r-6c8fa0d4df744f36",
+      "value": "Os sapatos novos.",
+      "variants": [
+        "Seus sapatos.",
+        "Os sapatos."
+      ],
+      "why": "A lama explica a escolha."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A lama explica a escolha.",
+    "minutes": 1,
+    "vocabulary": [
+      "steep",
+      "wide",
+      "flat",
+      "rough",
+      "smooth",
+      "muddy",
+      "lane",
+      "shortcut",
+      "footpath",
+      "bend"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-2032205dfdb7463b",
+    "level": "A2",
+    "en": "The east gate is closer, but it opens at nine. Let's use the west gate.",
+    "pt": "O portão leste é mais perto, mas abre às nove. Vamos usar o portão oeste.",
+    "question": "Qual portão vão usar?",
+    "answer": {
+      "version": 1,
+      "id": "r-a52b4ce08f8d45ec",
+      "value": "Oeste.",
+      "variants": [
+        "O portão oeste."
+      ],
+      "why": "A sugestão vem após a informação do horário."
+    },
+    "seconds": 10,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-3e294f217ec5491c",
+    "level": "A2",
+    "prompt": "Compare duas ruas usando than.",
+    "en": "King Street is wider than Hill Street.",
+    "pt": "A rua King é mais larga que a rua Hill.",
+    "criteria": [
+      "Nomeie as ruas",
+      "Use wider antes de than"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "steep",
+      "wide",
+      "flat",
+      "rough",
+      "smooth",
+      "muddy",
+      "lane",
+      "shortcut",
+      "footpath",
+      "bend"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-9818f3477fda493f",
+    "level": "A2",
+    "context": "Na bicicleta",
+    "objective": "Comparar distâncias;Ajustar a grafia",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fc3ca4bb3b9e4b7e",
+        "en": "Which way is faster?",
+        "pt": "Qual caminho é mais rápido?",
+        "speaker": "A",
+        "next": [
+          "r-8600383c1c354abd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8600383c1c354abd",
+        "en": "The hill road.",
+        "pt": "A estrada do morro.",
+        "speaker": "B",
+        "next": [
+          "r-5b53f63045354cfc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5b53f63045354cfc",
+        "en": "Is it steeper too?",
+        "pt": "É mais íngreme também?",
+        "speaker": "A",
+        "next": [
+          "r-7ee9e752b326435b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7ee9e752b326435b",
+        "en": "Yes, let's take the flat road.",
+        "pt": "Sim, vamos pela estrada plana.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u05-shorter-exam",
+    "level": "A2",
+    "target": "a2-u05-shorter",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-57ba21c94fa94e31",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Escreva o comparativo de dry.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-91cfd749858d4a31",
+          "value": "drier",
+          "variants": [],
+          "why": "Consoante antes de y pede i."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-58e7f33aa0174b12",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Como dizer atalho em uma palavra?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-232469c4f4234605",
+          "value": "shortcut",
+          "variants": [],
+          "why": "Short e cut ficam juntos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c04f774f3af84457",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The north lane is wider than the south lane. Qual faixa é mais estreita?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bbdc81dbb6984ad8",
+          "value": "Sul.",
+          "variants": [
+            "A do sul.",
+            "A faixa sul."
+          ],
+          "why": "A do norte tem maior largura."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ecf90daf5d574acd",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Compare um ônibus e um carro usando big.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d4b113be406e4df8",
+          "value": "A bus is bigger than a car.",
+          "variants": [],
+          "why": "Observe o g dobrado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e45ea6570b6e46f2",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — This bend is sharper.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ba061967bd94484c",
+          "value": "Esta curva é mais fechada.",
+          "variants": [
+            "Essa curva é mais fechada."
+          ],
+          "why": "Sharp descreve uma curva acentuada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ec289d0ead914c3e",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual via tem mais movimento?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3226484d6d6b42f2",
+          "value": "A rua.",
+          "variants": [
+            "Rua."
+          ],
+          "why": "Busier identifica a mais movimentada."
+        },
+        "source": "The street is busier than the bridge."
+      },
+      {
+        "version": 1,
+        "id": "r-28e12886ee644901",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Diga por que prefere uma trilha.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3fae84f12b90438b",
+          "value": "I prefer this trail because it's flatter.",
+          "variants": [],
+          "why": "Use because para justificar."
+        }
+      }
+    ]
+  }
+}

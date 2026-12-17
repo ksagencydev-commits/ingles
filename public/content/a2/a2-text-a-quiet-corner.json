@@ -1,0 +1,110 @@
+{
+  "id": "a2-text-a-quiet-corner",
+  "version": 1,
+  "level": "A2",
+  "name": "A Quiet Corner",
+  "theme": "Estudos",
+  "size": "Curto",
+  "counts": [
+    47,
+    43
+  ],
+  "title": "A Quiet Corner",
+  "genre": "Recomendação",
+  "direction": "EN ↔ PT",
+  "difficulty": "A2",
+  "words": 47,
+  "paragraphs": [
+    [
+      {
+        "id": "a2-text-a-quiet-corner-21d88e7f",
+        "version": 1,
+        "en": "Have you ever tried to study at the main library after lunch? It's usually quite noisy near the entrance.",
+        "pt": "Você já tentou estudar na biblioteca central depois do almoço? Geralmente há bastante barulho perto da entrada.",
+        "alternatives": [
+          "Você já tentou estudar na biblioteca central depois do almoço? Normalmente há bastante barulho perto da entrada."
+        ],
+        "english": [
+          "Have you ever tried to study at the main library after lunch? It is usually quite noisy near the entrance."
+        ],
+        "synonyms": [
+          [
+            "entrance",
+            "entrada"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Have you ever pergunta sobre uma experiência em qualquer momento até hoje."
+      },
+      {
+        "id": "a2-text-a-quiet-corner-9c7560d7",
+        "version": 1,
+        "en": "The room upstairs is smaller, but it has better chairs and power outlets under the tables.",
+        "pt": "A sala de cima é menor, mas tem cadeiras melhores e tomadas embaixo das mesas.",
+        "alternatives": [
+          "A sala de cima é menor, mas tem cadeiras melhores e tomadas sob as mesas."
+        ],
+        "english": [
+          "The room upstairs is smaller, but it has better chairs and power outlets beneath the tables."
+        ],
+        "synonyms": [
+          [
+            "power outlets",
+            "tomadas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 33,
+        "why": "Better é o comparativo irregular de good."
+      }
+    ],
+    [
+      {
+        "id": "a2-text-a-quiet-corner-dce39bad",
+        "version": 1,
+        "en": "Take a sweater with you. It gets cold in there around four.",
+        "pt": "Leve um suéter. Fica frio lá dentro por volta das quatro.",
+        "alternatives": [
+          "Leve um agasalho. Fica frio lá dentro por volta das quatro."
+        ],
+        "english": [
+          "Take a sweater with you. It gets cold in there at about four."
+        ],
+        "synonyms": [
+          [
+            "around four",
+            "por volta das quatro"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "four"
+        ],
+        "weight": 34,
+        "why": "Get antes de cold indica uma mudança de temperatura."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "entrance · entrada",
+    "power outlets · tomadas",
+    "around four · por volta das quatro"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "a2-text-a-quiet-corner-question",
+      "version": 1,
+      "prompt": "Onde há tomadas?",
+      "value": "Embaixo das mesas.",
+      "variants": [],
+      "why": "O texto localiza as tomadas na sala de cima."
+    }
+  ]
+}

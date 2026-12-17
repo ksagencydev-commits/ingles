@@ -1,0 +1,71 @@
+{
+  "id": "a2-conversation-code",
+  "title": "O botão do jogo",
+  "level": "A2",
+  "context": "Você testa o jogo de um colega da oficina de programação.",
+  "objective": "Descreva um resultado observável.",
+  "version": 1,
+  "nodes": [
+    {
+      "version": 1,
+      "id": "a2-conversation-code-start",
+      "speaker": "Leo",
+      "en": "What happens when you press the green button?",
+      "pt": "O que acontece quando você aperta o botão verde?",
+      "next": [
+        "a2-conversation-code-a",
+        "a2-conversation-code-b"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-code-a",
+      "speaker": "Você",
+      "en": "The bird jumps twice instead of once.",
+      "pt": "O pássaro pula duas vezes em vez de uma.",
+      "next": [
+        "a2-conversation-code-aend"
+      ],
+      "why": "Twice e once dão a frequência exata para comparar o resultado."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-code-aend",
+      "speaker": "Leo",
+      "en": "I see it now. I'll check the code for the jump.",
+      "pt": "Agora estou vendo. Vou verificar o código do pulo.",
+      "next": []
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-code-b",
+      "speaker": "Você",
+      "en": "The score changes, but the bird doesn't move.",
+      "pt": "A pontuação muda, mas o pássaro não se mexe.",
+      "next": [
+        "a2-conversation-code-bend"
+      ],
+      "why": "Depois de doesn't o verbo move fica sem s."
+    },
+    {
+      "version": 1,
+      "id": "a2-conversation-code-bend",
+      "speaker": "Leo",
+      "en": "Can you show me that again, please?",
+      "pt": "Pode me mostrar isso de novo, por favor?",
+      "next": []
+    }
+  ],
+  "characters": [
+    "Leo",
+    "Você"
+  ],
+  "vocabulary": [
+    "button=botão",
+    "score=pontuação"
+  ],
+  "expressions": [
+    "The bird jumps twice instead of once.=O pássaro pula duas vezes em vez de uma.",
+    "The score changes, but the bird doesn't move.=A pontuação muda, mas o pássaro não se mexe."
+  ]
+}

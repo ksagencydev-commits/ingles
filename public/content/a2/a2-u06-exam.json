@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "a2-u06-exam",
+  "level": "A2",
+  "target": "a2-u06",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-11f019496e0c4892",
+      "skill": "Grammar",
+      "weight": 20,
+      "prompt": "Use much ou many — How ___ badges do we need?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a384e71e85334618",
+        "value": "many",
+        "variants": [],
+        "why": "Conte os crachás no plural."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ae9b1d5d634e4e6c",
+      "skill": "Vocabulary",
+      "weight": 15,
+      "prompt": "Qual palavra significa argila em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-95a1941f8f214795",
+        "value": "clay",
+        "variants": [],
+        "why": "É o material usado para modelar."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4ca8cb32c62a42d6",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We have a few jars but very little glue. Qual material está escasso?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-01c6413acd4047b2",
+        "value": "Cola.",
+        "variants": [
+          "A cola."
+        ],
+        "why": "Very little destaca escassez."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-2759040cdf964d4a",
+      "skill": "Writing",
+      "weight": 10,
+      "prompt": "Descreva uma falta e uma sobra com enough e too many.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-88671d703a224985",
+        "value": "We don't have enough cups, but we have too many plates.",
+        "variants": [],
+        "why": "Negue a suficiência e mencione excesso de itens contáveis."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-310a53e3dd6f4fb2",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Both tents are too small.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4ff6ed7f07da4472",
+        "value": "As duas barracas são pequenas demais.",
+        "variants": [
+          "Ambas as barracas são pequenas demais."
+        ],
+        "why": "Both inclui duas e too marca excesso."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bdd3733d06de44d2",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quantos visitantes compraram lembranças?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f377e9c84b1b4462",
+        "value": "Nenhum.",
+        "variants": [
+          "Zero.",
+          "0"
+        ],
+        "why": "None exclui todos os visitantes."
+      },
+      "source": "Most visitors took photos, but none of them bought souvenirs."
+    },
+    {
+      "version": 1,
+      "id": "r-4f5868649d7d43e1",
+      "skill": "Speaking",
+      "weight": 10,
+      "prompt": "Pergunte por uma quantidade de água e pelo número de baldes.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2d69054d9f424eb0",
+        "value": "How much water do we need? How many buckets do we need?",
+        "variants": [],
+        "why": "Use much com água e many com baldes."
+      }
+    }
+  ]
+}

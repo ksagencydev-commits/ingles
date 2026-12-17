@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "a2-u12-position",
+  "level": "A2",
+  "unit": "a2-u12",
+  "title": "Phrasal Verbs separáveis e inseparáveis",
+  "pt": "Organização da casa",
+  "objectives": [
+    "Posicionar pronomes",
+    "Reconhecer blocos fixos"
+  ],
+  "requires": [
+    "a2-u12-movement"
+  ],
+  "minutes": 25,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0f5b54a2920e4a48",
+      "title": "Para que serve",
+      "body": "Com turn off, você pode dizer Turn off the light ou Turn the light off. Esse verbo é separável. Ao substituir the light por it, a única posição comum é no meio, Turn it off."
+    },
+    {
+      "version": 1,
+      "id": "r-4d7c41265ef84225",
+      "title": "Como usar",
+      "body": "Com look after, a combinação é inseparável. Diga Look after the baby e Look after her. O pronome permanece depois de after."
+    },
+    {
+      "version": 1,
+      "id": "r-9d961146a69b4cf0",
+      "title": "Compare e pratique",
+      "body": "Memorize um exemplo com nome e outro com pronome para cada verbo. Compare Pick them up com Look for them. A posição depende da combinação, não do tamanho do objeto."
+    }
+  ],
+  "table": [
+    [
+      "turn off the light",
+      "turn it off"
+    ],
+    [
+      "pick up the bags",
+      "pick them up"
+    ],
+    [
+      "look after Ana",
+      "look after her"
+    ],
+    [
+      "look for shoes",
+      "look for them"
+    ]
+  ],
+  "summary": "Nos separáveis coloque o pronome no meio.",
+  "mistakes": [
+    "Evite turn off it.",
+    "Não separe look after."
+  ],
+  "expressions": [
+    "put it away",
+    "look for it",
+    "pick them up"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-897a2a51d90b46f8",
+      "en": "Turn it off.",
+      "pt": "Desligue isso."
+    },
+    {
+      "version": 1,
+      "id": "r-ec774a63dd0e401f",
+      "en": "Turn the fan on.",
+      "pt": "Ligue o ventilador."
+    },
+    {
+      "version": 1,
+      "id": "r-fa3588477ed443e4",
+      "en": "Pick them up.",
+      "pt": "Recolha os objetos."
+    },
+    {
+      "version": 1,
+      "id": "r-f376e6f3b28c48e4",
+      "en": "Put your coat away.",
+      "pt": "Guarde seu casaco."
+    },
+    {
+      "version": 1,
+      "id": "r-bf30801615174471",
+      "en": "Don't throw it away.",
+      "pt": "Não jogue isso fora."
+    },
+    {
+      "version": 1,
+      "id": "r-2d02caaf130746b9",
+      "en": "Can I try it on?",
+      "pt": "Posso experimentar?"
+    },
+    {
+      "version": 1,
+      "id": "r-42da2440d6c344ab",
+      "en": "Take care of them.",
+      "pt": "Cuide deles."
+    },
+    {
+      "version": 1,
+      "id": "r-c83e97e7441e48aa",
+      "en": "I ran into her.",
+      "pt": "Encontrei-a por acaso."
+    },
+    {
+      "version": 1,
+      "id": "r-43132be8c6b047f2",
+      "en": "I get along with him.",
+      "pt": "Dou-me bem com ele."
+    },
+    {
+      "version": 1,
+      "id": "r-0f01eade9a944fb7",
+      "en": "I came across it yesterday.",
+      "pt": "Achei isso por acaso ontem."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-06e733fa84d840f5",
+      "level": "A2",
+      "en": "turn off",
+      "pt": "desligar",
+      "definition": "Interromper funcionamento.",
+      "pronunciation": "târn óf",
+      "ipa": "/tɝn ɔf/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-897a2a51d90b46f8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn off"
+      ],
+      "collocation": "turn off lights",
+      "usage": "Interromper funcionamento.",
+      "error": "Use turn it off.",
+      "tts": "turn off"
+    },
+    {
+      "version": 1,
+      "id": "r-19ef09fd9fbd44c6",
+      "level": "A2",
+      "en": "turn on",
+      "pt": "ligar",
+      "definition": "Ativar aparelho.",
+      "pronunciation": "târn ón",
+      "ipa": "/tɝn ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-ec774a63dd0e401f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turn on"
+      ],
+      "collocation": "turn on lights",
+      "usage": "Ativar aparelho.",
+      "error": "Use turn it on.",
+      "tts": "turn on"
+    },
+    {
+      "version": 1,
+      "id": "r-c39b7143cd624dfc",
+      "level": "A2",
+      "en": "pick up",
+      "pt": "recolher",
+      "definition": "Retirar do chão.",
+      "pronunciation": "pík âp",
+      "ipa": "/pɪk ʌp/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-fa3588477ed443e4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pick up"
+      ],
+      "collocation": "pick up toys",
+      "usage": "Retirar do chão.",
+      "error": "Use pick them up.",
+      "tts": "pick up"
+    },
+    {
+      "version": 1,
+      "id": "r-b6eef7976e0d4184",
+      "level": "A2",
+      "en": "put away",
+      "pt": "guardar",
+      "definition": "Devolver ao lugar.",
+      "pronunciation": "put a-uêi",
+      "ipa": "/pʊt əˈweɪ/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-f376e6f3b28c48e4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "put away"
+      ],
+      "collocation": "put away clothes",
+      "usage": "Devolver ao lugar.",
+      "error": "Use put it away.",
+      "tts": "put away"
+    },
+    {
+      "version": 1,
+      "id": "r-7bbda142860a46c2",
+      "level": "A2",
+      "en": "throw away",
+      "pt": "jogar fora",
+      "definition": "Descartar.",
+      "pronunciation": "thrôu a-uêi",
+      "ipa": "/θroʊ əˈweɪ/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-bf30801615174471",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "throw away"
+      ],
+      "collocation": "throw away rubbish",
+      "usage": "Descartar.",
+      "error": "Passado threw away.",
+      "tts": "throw away"
+    },
+    {
+      "version": 1,
+      "id": "r-f8d51f253f7c4a85",
+      "level": "A2",
+      "en": "try on",
+      "pt": "experimentar roupa",
+      "definition": "Verificar caimento.",
+      "pronunciation": "trái ón",
+      "ipa": "/traɪ ɑn/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-2d02caaf130746b9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "try on"
+      ],
+      "collocation": "try on jeans",
+      "usage": "Verificar caimento.",
+      "error": "Use try them on.",
+      "tts": "try on"
+    },
+    {
+      "version": 1,
+      "id": "r-0ef10548a0d640f8",
+      "level": "A2",
+      "en": "take care of",
+      "pt": "cuidar de",
+      "definition": "Assumir cuidados.",
+      "pronunciation": "têik kér av",
+      "ipa": "/teɪk kɛr əv/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-42da2440d6c344ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take care of"
+      ],
+      "collocation": "take care of pets",
+      "usage": "Assumir cuidados.",
+      "error": "Mantenha of.",
+      "tts": "take care of"
+    },
+    {
+      "version": 1,
+      "id": "r-a9ef33ecbdbe45ca",
+      "level": "A2",
+      "en": "run into",
+      "pt": "encontrar por acaso",
+      "definition": "Encontrar sem planejar.",
+      "pronunciation": "rân ín-tu",
+      "ipa": "/rʌn ˈɪntu/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-c83e97e7441e48aa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "run into"
+      ],
+      "collocation": "run into a friend",
+      "usage": "Encontrar sem planejar.",
+      "error": "Não separe into.",
+      "tts": "run into"
+    },
+    {
+      "version": 1,
+      "id": "r-9699361b753a4c88",
+      "level": "A2",
+      "en": "get along with",
+      "pt": "dar-se bem com",
+      "definition": "Ter boa relação.",
+      "pronunciation": "guét a-lóng uíd",
+      "ipa": "/ɡɛt əˈlɔŋ wɪð/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-43132be8c6b047f2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get along with"
+      ],
+      "collocation": "get along with friends",
+      "usage": "Ter boa relação.",
+      "error": "Mantenha with.",
+      "tts": "get along with"
+    },
+    {
+      "version": 1,
+      "id": "r-d864b0a2aa454da8",
+      "level": "A2",
+      "en": "come across",
+      "pt": "encontrar por acaso",
+      "definition": "Achar inesperadamente.",
+      "pronunciation": "câm a-crós",
+      "ipa": "/kʌm əˈkrɔs/",
+      "pos": "verbo",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "example": "r-0f01eade9a944fb7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "come across"
+      ],
+      "collocation": "come across a photo",
+      "usage": "Achar inesperadamente.",
+      "error": "Não separe across.",
+      "tts": "come across"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5427872f58d54715",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-06e733fa84d840f5",
+      "example": "r-897a2a51d90b46f8",
+      "front": "turn off",
+      "back": "desligar",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Interromper funcionamento."
+    },
+    {
+      "version": 1,
+      "id": "r-712d87e622314bcb",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-19ef09fd9fbd44c6",
+      "example": "r-ec774a63dd0e401f",
+      "front": "turn on",
+      "back": "ligar",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Ativar aparelho."
+    },
+    {
+      "version": 1,
+      "id": "r-cfc29a4741844962",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-c39b7143cd624dfc",
+      "example": "r-fa3588477ed443e4",
+      "front": "pick up",
+      "back": "recolher",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Retirar do chão."
+    },
+    {
+      "version": 1,
+      "id": "r-8ecb7974b7994a02",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-b6eef7976e0d4184",
+      "example": "r-f376e6f3b28c48e4",
+      "front": "put away",
+      "back": "guardar",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Devolver ao lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-aee6e2cb1a944fa6",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-7bbda142860a46c2",
+      "example": "r-bf30801615174471",
+      "front": "throw away",
+      "back": "jogar fora",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Descartar."
+    },
+    {
+      "version": 1,
+      "id": "r-535c683b7ea943c2",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-f8d51f253f7c4a85",
+      "example": "r-2d02caaf130746b9",
+      "front": "try on",
+      "back": "experimentar roupa",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Verificar caimento."
+    },
+    {
+      "version": 1,
+      "id": "r-3dd2ca0fac57456e",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-0ef10548a0d640f8",
+      "example": "r-42da2440d6c344ab",
+      "front": "take care of",
+      "back": "cuidar de",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Assumir cuidados."
+    },
+    {
+      "version": 1,
+      "id": "r-125ee2ebcab4443c",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-a9ef33ecbdbe45ca",
+      "example": "r-c83e97e7441e48aa",
+      "front": "run into",
+      "back": "encontrar por acaso",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Encontrar sem planejar."
+    },
+    {
+      "version": 1,
+      "id": "r-dc60f901a3c64027",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-9699361b753a4c88",
+      "example": "r-43132be8c6b047f2",
+      "front": "get along with",
+      "back": "dar-se bem com",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Ter boa relação."
+    },
+    {
+      "version": 1,
+      "id": "r-34158576f7b845c3",
+      "level": "A2",
+      "lesson": "a2-u12-position",
+      "word": "r-d864b0a2aa454da8",
+      "example": "r-0f01eade9a944fb7",
+      "front": "come across",
+      "back": "encontrar por acaso",
+      "category": "Phrasal Verbs separáveis e inseparáveis",
+      "why": "Achar inesperadamente."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-90e2154e02314834",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escolha",
+      "prompt": "Como substituir the lamp em Turn off the lamp?",
+      "difficulty": 1,
+      "options": [
+        "Turn it off.",
+        "Turn off it.",
+        "Turn off them."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8fb3ff56b0434dd6",
+        "value": "Turn it off.",
+        "variants": [],
+        "why": "It fica no meio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "position",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d3046d5729814e97",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escolha",
+      "prompt": "Qual é inseparável?",
+      "difficulty": 1,
+      "options": [
+        "look after",
+        "turn off",
+        "pick up"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ab86d35321804121",
+        "value": "look after",
+        "variants": [],
+        "why": "After fica antes do objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "position",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e17dab2d301a4dd5",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escolha",
+      "prompt": "Pick ___ up. Use objeto de they.",
+      "difficulty": 1,
+      "options": [
+        "they",
+        "them",
+        "their"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7cd96bb7c764429e",
+        "value": "them",
+        "variants": [],
+        "why": "Them é objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "position",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efc6366c4feb4cc7",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escolha",
+      "prompt": "I ran ___ her yesterday. Encontro casual.",
+      "difficulty": 1,
+      "options": [
+        "into",
+        "off",
+        "up"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3c82698949b94142",
+        "value": "into",
+        "variants": [],
+        "why": "Run into indica acaso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "position",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b5e846dca0bd450b",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escolha",
+      "prompt": "Como guardar os livros usando them?",
+      "difficulty": 1,
+      "options": [
+        "Put them away.",
+        "Put away them.",
+        "Put they away."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d966cd16f25d4192",
+        "value": "Put them away.",
+        "variants": [],
+        "why": "Them entra no meio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "position",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1425f700d1514170",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Lacuna",
+      "prompt": "Try ___ on. Use it para o casaco.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-31ecbbb288614ab5",
+        "value": "it",
+        "variants": [],
+        "why": "It separa try e on."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "position",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c64e52063864807",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Lacuna",
+      "prompt": "Look after ___ (he).",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a3f8f64d21dc4a6c",
+        "value": "him",
+        "variants": [],
+        "why": "Him vem após after."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "position",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-40ca58b51b1d41d8",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Lacuna",
+      "prompt": "Take care ___ them.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f760e129fda149ff",
+        "value": "of",
+        "variants": [],
+        "why": "Of completa a expressão."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "position",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-80552a469d2f410a",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Lacuna",
+      "prompt": "I get along ___ my sister.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-725925bd70b046ba",
+        "value": "with",
+        "variants": [],
+        "why": "With indica companhia."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "position",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c2ffc089f974062",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escrita",
+      "prompt": "Corrija Turn on it.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ecb3a569fa15454d",
+        "value": "Turn it on.",
+        "variants": [],
+        "why": "It vai no meio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "position",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6cbf421aa2b14562",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escrita",
+      "prompt": "Substitua the bags em Pick up the bags.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-89aac5be23d44265",
+        "value": "Pick them up.",
+        "variants": [],
+        "why": "Bags vira them."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "position",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4f03748ec4944f10",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Escrita",
+      "prompt": "Corrija Look her after.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-237d30c543084e81",
+        "value": "Look after her.",
+        "variants": [],
+        "why": "Look after é inseparável."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "position",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7def5bff03a24fd4",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Tradução",
+      "prompt": "Traduza — Put your shoes away.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-391e2a5a7e2c4d6a",
+        "value": "Guarde seus sapatos.",
+        "variants": [
+          "Guarde os sapatos."
+        ],
+        "why": "Put away indica guardar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "position",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01e229fb2fd84b71",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Tradução",
+      "prompt": "Traduza com throw away e it — Jogue isso fora.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fa24c31495df4e05",
+        "value": "Throw it away.",
+        "variants": [],
+        "why": "It vem no meio."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "position",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3c33b1a0b7754cc9",
+      "level": "A2",
+      "unit": "a2-u12",
+      "lesson": "a2-u12-position",
+      "kind": "Tradução",
+      "prompt": "Traduza — I get along with him.",
+      "difficulty": 2,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a3e5e4e1d49b47d9",
+        "value": "Eu me dou bem com ele.",
+        "variants": [
+          "Me dou bem com ele.",
+          "Dou-me bem com ele."
+        ],
+        "why": "With introduz a pessoa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "position",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0c6704d8287c462a",
+    "en": "I came across some letters. I read them and put them away.",
+    "pt": "Encontrei algumas cartas por acaso. Li as cartas e as guardei."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-2fec74eec75a4af4",
+    "level": "A2",
+    "title": "Old toys",
+    "en": "We found old toys under the bed. Dad wanted to throw them away. We picked them up and gave them to our cousins instead.",
+    "pt": "Encontramos brinquedos antigos debaixo da cama. Papai queria jogá-los fora. Em vez disso, recolhemos os brinquedos e os demos aos nossos primos.",
+    "question": "Quem recebeu os brinquedos?",
+    "answer": {
+      "version": 1,
+      "id": "r-749bb45454dd4a60",
+      "value": "Os primos.",
+      "variants": [
+        "Primos.",
+        "Nossos primos."
+      ],
+      "why": "Cousins são primos."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Cousins são primos.",
+    "minutes": 1,
+    "vocabulary": [
+      "turn off",
+      "turn on",
+      "pick up",
+      "put away",
+      "throw away",
+      "try on",
+      "take care of",
+      "run into",
+      "get along with",
+      "come across"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-40d32c5fb8c442cd",
+    "level": "A2",
+    "en": "The radio is on. Please turn it off and put it away.",
+    "pt": "O rádio está ligado. Por favor, desligue e guarde o rádio.",
+    "question": "O que fazer primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-fdc8d406382949ef",
+      "value": "Desligar.",
+      "variants": [
+        "Desligar o rádio."
+      ],
+      "why": "Turn it off vem primeiro."
+    },
+    "seconds": 8,
+    "difficulty": "Inicial"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-61e03eae94c845d0",
+    "level": "A2",
+    "prompt": "Peça para recolher e guardar brinquedos usando them.",
+    "en": "Pick them up and put them away.",
+    "pt": "Recolha os brinquedos e guarde-os.",
+    "criteria": [
+      "Use them duas vezes",
+      "Coloque no meio"
+    ],
+    "seconds": 30,
+    "vocabulary": [
+      "turn off",
+      "turn on",
+      "pick up",
+      "put away",
+      "throw away",
+      "try on",
+      "take care of",
+      "run into",
+      "get along with",
+      "come across"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-c1bedb28bacf42ee",
+    "level": "A2",
+    "context": "Casaco",
+    "objective": "Posicionar pronomes;Reconhecer blocos fixos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-49e2199ba02a4d64",
+        "en": "Can I try this on?",
+        "pt": "Posso experimentar isto?",
+        "speaker": "A",
+        "next": [
+          "r-bd7f814f5e674a23"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bd7f814f5e674a23",
+        "en": "Sure, try it on.",
+        "pt": "Claro, experimente.",
+        "speaker": "B",
+        "next": [
+          "r-6b9d31a238924b78"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6b9d31a238924b78",
+        "en": "Does it fit?",
+        "pt": "Serve?",
+        "speaker": "A",
+        "next": [
+          "r-9fb2125c2be94fb2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9fb2125c2be94fb2",
+        "en": "Yes, it does.",
+        "pt": "Sim, serve.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "a2-u12-position-exam",
+    "level": "A2",
+    "target": "a2-u12-position",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d9835d555db74bca",
+        "skill": "Grammar",
+        "weight": 20,
+        "prompt": "Use it em Throw away the box.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e900142c53bf43d5",
+          "value": "Throw it away.",
+          "variants": [],
+          "why": "Pronome no meio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6b24d07508ef4a10",
+        "skill": "Vocabulary",
+        "weight": 15,
+        "prompt": "Qual expressão com get indica dar-se bem com?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c0fbf85e76574097",
+          "value": "get along with",
+          "variants": [],
+          "why": "Inclua with."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9428dfc75e474500",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I ran into Tom at the mall. Foi encontro planejado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-18f84e18652d4ec7",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Run into indica acaso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-21a9a9d804634c78",
+        "skill": "Writing",
+        "weight": 10,
+        "prompt": "Dê uma instrução com turn on e it.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b130ff9e934f4be0",
+          "value": "Turn it on.",
+          "variants": [],
+          "why": "Separe o verbo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ef6ba1196a754eec",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Take care of them.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e8b232e60f494b17",
+          "value": "Cuide deles.",
+          "variants": [
+            "Cuide delas."
+          ],
+          "why": "Of precede o pronome."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dfcd242079f54006",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que precisa ser guardado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1a6f93273d694349",
+          "value": "Os livros.",
+          "variants": [
+            "Livros."
+          ],
+          "why": "Books é retomado por them."
+        },
+        "source": "Your books are here. Put them away."
+      },
+      {
+        "version": 1,
+        "id": "r-cd8e7592e40a47c8",
+        "skill": "Speaking",
+        "weight": 10,
+        "prompt": "Peça para alguém cuidar dela usando look.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3d26ec26a3e746d1",
+          "value": "Please look after her.",
+          "variants": [],
+          "why": "Mantenha look after unido."
+        }
+      }
+    ]
+  }
+}
