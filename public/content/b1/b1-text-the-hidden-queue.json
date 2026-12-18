@@ -1,0 +1,84 @@
+{
+  "id": "b1-text-the-hidden-queue",
+  "version": 1,
+  "level": "B1",
+  "name": "The Hidden Queue",
+  "theme": "Tecnologia",
+  "size": "Muito curto",
+  "counts": [
+    39,
+    39
+  ],
+  "title": "The Hidden Queue",
+  "genre": "Relatório",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 39,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-the-hidden-queue-78f66a5d",
+        "version": 1,
+        "en": "Since Monday, three customers have reported missing messages. We tested the app on a train and finally understood the problem.",
+        "pt": "Desde segunda-feira, três clientes relataram o desaparecimento de mensagens. Testamos o aplicativo em um trem e finalmente entendemos o problema.",
+        "alternatives": [
+          "Desde segunda-feira, três clientes relataram o desaparecimento de mensagens. Testamos o aplicativo num trem e finalmente entendemos o problema."
+        ],
+        "english": [
+          "Since Monday, three customers have reported missing messages. We tested the app on a train and at last understood the problem."
+        ],
+        "synonyms": [
+          [
+            "missing messages",
+            "mensagens desaparecidas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [
+          "three"
+        ],
+        "weight": 50,
+        "why": "Since abre um período ainda relevante. Tested relata um teste específico encerrado."
+      },
+      {
+        "id": "b1-text-the-hidden-queue-92933b76",
+        "version": 1,
+        "en": "Whenever the signal drops, the screen goes blank, although the phone keeps the messages until it can send them.",
+        "pt": "Sempre que o sinal cai, a tela fica em branco, embora o celular guarde as mensagens até conseguir enviá-las.",
+        "alternatives": [
+          "Sempre que o sinal cai, a tela fica em branco, embora o telefone guarde as mensagens até conseguir enviá-las."
+        ],
+        "english": [
+          "Whenever the signal drops, the screen goes blank, although the phone stores the messages until it can send them."
+        ],
+        "synonyms": [
+          [
+            "signal",
+            "sinal"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Although introduz o contraste entre o que aparece e o que permanece salvo."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "missing messages · mensagens desaparecidas",
+    "signal · sinal"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-the-hidden-queue-question",
+      "version": 1,
+      "prompt": "O que acontece com as mensagens durante uma queda de conexão?",
+      "value": "Ficam guardadas no aparelho.",
+      "variants": [],
+      "why": "A lista vazia ocultava mensagens que ainda aguardavam envio."
+    }
+  ]
+}

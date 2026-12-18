@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "id": "b1-u05-will-going",
+  "level": "B1",
+  "unit": "b1-u05",
+  "title": "Will e Going To",
+  "pt": "Abertura de uma cafeteria",
+  "objectives": [
+    "Distinguir intenção e decisão imediata",
+    "Interpretar indícios"
+  ],
+  "requires": [
+    "b1-u04-narrative"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-5e1547d28f3e412e",
+      "title": "Para que serve",
+      "body": "Ao notar que acabou o leite, você pode decidir na hora e dizer I'll get some. Se já planejou a compra, diga I'm going to buy milk after lunch. A diferença depende da intenção que você quer destacar."
+    },
+    {
+      "version": 1,
+      "id": "r-1392fba246ec4598",
+      "title": "Como usar",
+      "body": "Use will com a forma básica em ofertas, promessas e previsões. Em I'll help you, a forma curta é I will. Para indicar uma intenção com going to, ajuste be ao sujeito. We are going to open a café exige are antes de going."
+    },
+    {
+      "version": 1,
+      "id": "r-09cc5152a6a1422c",
+      "title": "Compare e pratique",
+      "body": "I think people will love this café apresenta uma opinião. Look at those cups! They're going to fall aponta um indício visível. As duas construções podem fazer previsões. Escolha a que melhor comunica por que você espera esse resultado."
+    }
+  ],
+  "table": [
+    [
+      "decisão",
+      "I'll do it."
+    ],
+    [
+      "promessa",
+      "I won't forget."
+    ],
+    [
+      "plano",
+      "We're going to expand."
+    ],
+    [
+      "indício",
+      "It's going to fall."
+    ]
+  ],
+  "summary": "Observe se a decisão nasce agora ou se o plano já existia.",
+  "mistakes": [
+    "Não omita be antes de going to.",
+    "Evite will to buy."
+  ],
+  "expressions": [
+    "I think I'll",
+    "look at that",
+    "I promise I won't"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-14f901c8914345ea",
+      "en": "We're going to launch a new blend.",
+      "pt": "Vamos lançar uma mistura nova."
+    },
+    {
+      "version": 1,
+      "id": "r-f56901314fe54b7f",
+      "en": "I think customers will like this blend.",
+      "pt": "Acho que os clientes vão gostar desta mistura."
+    },
+    {
+      "version": 1,
+      "id": "r-445d11749b044d44",
+      "en": "I'll call the supplier.",
+      "pt": "Vou ligar para o fornecedor."
+    },
+    {
+      "version": 1,
+      "id": "r-ba4abf902c674fb7",
+      "en": "We'll keep some in stock.",
+      "pt": "Manteremos um pouco em estoque."
+    },
+    {
+      "version": 1,
+      "id": "r-3ec004d0b6874c03",
+      "en": "We're going to run out of milk.",
+      "pt": "Vamos ficar sem leite."
+    },
+    {
+      "version": 1,
+      "id": "r-3a6195132b3e4af7",
+      "en": "I'll refill the jar.",
+      "pt": "Vou encher o pote de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-387294b2f03e40e9",
+      "en": "You're going to spill your coffee.",
+      "pt": "Você vai derramar seu café."
+    },
+    {
+      "version": 1,
+      "id": "r-d011d8b19d564417",
+      "en": "I'll carry the tray.",
+      "pt": "Vou levar a bandeja."
+    },
+    {
+      "version": 1,
+      "id": "r-54338f16bc8a4c63",
+      "en": "We'll put the cups on the counter.",
+      "pt": "Poremos as xícaras no balcão."
+    },
+    {
+      "version": 1,
+      "id": "r-e97dd86ef61547a6",
+      "en": "They're going to expand the business.",
+      "pt": "Eles vão expandir o negócio."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-270bc544cd3746c3",
+      "level": "B1",
+      "en": "launch",
+      "pt": "lançar",
+      "definition": "Apresentar um novo produto ao mercado.",
+      "pronunciation": "lón tch",
+      "ipa": "/lɔntʃ/",
+      "pos": "verbo",
+      "category": "Will e Going To",
+      "example": "r-14f901c8914345ea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "launch"
+      ],
+      "collocation": "launch a product",
+      "usage": "Apresentar um novo produto ao mercado.",
+      "error": "Não confunda com lunch.",
+      "tts": "launch"
+    },
+    {
+      "version": 1,
+      "id": "r-ebecfd10a6a44a7c",
+      "level": "B1",
+      "en": "blend",
+      "pt": "mistura",
+      "definition": "Combinação de variedades.",
+      "pronunciation": "blénd",
+      "ipa": "/blɛnd/",
+      "pos": "substantivo",
+      "category": "Will e Going To",
+      "example": "r-f56901314fe54b7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "blend"
+      ],
+      "collocation": "coffee blend",
+      "usage": "Combinação de variedades.",
+      "error": "Não confunda com bland.",
+      "tts": "blend"
+    },
+    {
+      "version": 1,
+      "id": "r-3ecb3f8794dd44a9",
+      "level": "B1",
+      "en": "supplier",
+      "pt": "fornecedor",
+      "definition": "Quem fornece produtos a um negócio.",
+      "pronunciation": "sa-plái-er",
+      "ipa": "/səˈplaɪər/",
+      "pos": "substantivo",
+      "category": "Will e Going To",
+      "example": "r-445d11749b044d44",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "supplier"
+      ],
+      "collocation": "contact a supplier",
+      "usage": "Quem fornece produtos a um negócio.",
+      "error": "Supply vira supplier com i.",
+      "tts": "supplier"
+    },
+    {
+      "version": 1,
+      "id": "r-418479fd084c4905",
+      "level": "B1",
+      "en": "stock",
+      "pt": "estoque",
+      "definition": "Mercadorias disponíveis.",
+      "pronunciation": "stók",
+      "ipa": "/stɑk/",
+      "pos": "substantivo",
+      "category": "Will e Going To",
+      "example": "r-ba4abf902c674fb7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stock"
+      ],
+      "collocation": "in stock",
+      "usage": "Mercadorias disponíveis.",
+      "error": "Evite plural para quantidade geral.",
+      "tts": "stock"
+    },
+    {
+      "version": 1,
+      "id": "r-6864db4033144ca1",
+      "level": "B1",
+      "en": "run out of",
+      "pt": "ficar sem",
+      "definition": "Esgotar uma reserva.",
+      "pronunciation": "rân áut av",
+      "ipa": "/rʌn aʊt əv/",
+      "pos": "expressão",
+      "category": "Will e Going To",
+      "example": "r-3ec004d0b6874c03",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "run out of"
+      ],
+      "collocation": "run out of milk",
+      "usage": "Esgotar uma reserva.",
+      "error": "Inclua of antes do item.",
+      "tts": "run out of"
+    },
+    {
+      "version": 1,
+      "id": "r-ae6faf09489d4371",
+      "level": "B1",
+      "en": "refill",
+      "pt": "reabastecer",
+      "definition": "Encher novamente.",
+      "pronunciation": "ri-fíl",
+      "ipa": "/ˌriːˈfɪl/",
+      "pos": "verbo",
+      "category": "Will e Going To",
+      "example": "r-3a6195132b3e4af7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refill"
+      ],
+      "collocation": "refill the jar",
+      "usage": "Encher novamente.",
+      "error": "No verbo, destaque a segunda sílaba.",
+      "tts": "refill"
+    },
+    {
+      "version": 1,
+      "id": "r-fa735c1869ed442f",
+      "level": "B1",
+      "en": "spill",
+      "pt": "derramar",
+      "definition": "Deixar líquido cair sem intenção.",
+      "pronunciation": "spíl",
+      "ipa": "/spɪl/",
+      "pos": "verbo",
+      "category": "Will e Going To",
+      "example": "r-387294b2f03e40e9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spill"
+      ],
+      "collocation": "spill coffee",
+      "usage": "Deixar líquido cair sem intenção.",
+      "error": "Não confunda com spell.",
+      "tts": "spill"
+    },
+    {
+      "version": 1,
+      "id": "r-abb0907921214574",
+      "level": "B1",
+      "en": "tray",
+      "pt": "bandeja",
+      "definition": "Suporte plano usado para servir.",
+      "pronunciation": "trêi",
+      "ipa": "/treɪ/",
+      "pos": "substantivo",
+      "category": "Will e Going To",
+      "example": "r-d011d8b19d564417",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tray"
+      ],
+      "collocation": "carry a tray",
+      "usage": "Suporte plano usado para servir.",
+      "error": "Train é trem.",
+      "tts": "tray"
+    },
+    {
+      "version": 1,
+      "id": "r-66b5503086614841",
+      "level": "B1",
+      "en": "counter",
+      "pt": "balcão",
+      "definition": "Superfície onde se atende o público.",
+      "pronunciation": "cáun-ter",
+      "ipa": "/ˈkaʊntər/",
+      "pos": "substantivo",
+      "category": "Will e Going To",
+      "example": "r-54338f16bc8a4c63",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "counter"
+      ],
+      "collocation": "behind the counter",
+      "usage": "Superfície onde se atende o público.",
+      "error": "Use on para objetos sobre o balcão.",
+      "tts": "counter"
+    },
+    {
+      "version": 1,
+      "id": "r-64f65321d0d74892",
+      "level": "B1",
+      "en": "expand",
+      "pt": "expandir",
+      "definition": "Aumentar a capacidade da empresa.",
+      "pronunciation": "ic-spénd",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "verbo",
+      "category": "Will e Going To",
+      "example": "r-e97dd86ef61547a6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expand"
+      ],
+      "collocation": "expand the business",
+      "usage": "Aumentar a capacidade da empresa.",
+      "error": "Não confunda com spend.",
+      "tts": "expand"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-38dc1dcebcc1426b",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-270bc544cd3746c3",
+      "example": "r-14f901c8914345ea",
+      "front": "launch",
+      "back": "lançar",
+      "category": "Will e Going To",
+      "why": "Apresentar um novo produto ao mercado."
+    },
+    {
+      "version": 1,
+      "id": "r-3db7d7e97eea45b3",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-ebecfd10a6a44a7c",
+      "example": "r-f56901314fe54b7f",
+      "front": "blend",
+      "back": "mistura",
+      "category": "Will e Going To",
+      "why": "Combinação de variedades."
+    },
+    {
+      "version": 1,
+      "id": "r-c375e18802e648b8",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-3ecb3f8794dd44a9",
+      "example": "r-445d11749b044d44",
+      "front": "supplier",
+      "back": "fornecedor",
+      "category": "Will e Going To",
+      "why": "Quem fornece produtos a um negócio."
+    },
+    {
+      "version": 1,
+      "id": "r-a2396e097363491b",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-418479fd084c4905",
+      "example": "r-ba4abf902c674fb7",
+      "front": "stock",
+      "back": "estoque",
+      "category": "Will e Going To",
+      "why": "Mercadorias disponíveis."
+    },
+    {
+      "version": 1,
+      "id": "r-fc000605734a41be",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-6864db4033144ca1",
+      "example": "r-3ec004d0b6874c03",
+      "front": "run out of",
+      "back": "ficar sem",
+      "category": "Will e Going To",
+      "why": "Esgotar uma reserva."
+    },
+    {
+      "version": 1,
+      "id": "r-c805748d663c410d",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-ae6faf09489d4371",
+      "example": "r-3a6195132b3e4af7",
+      "front": "refill",
+      "back": "reabastecer",
+      "category": "Will e Going To",
+      "why": "Encher novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-7b21813c4d954604",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-fa735c1869ed442f",
+      "example": "r-387294b2f03e40e9",
+      "front": "spill",
+      "back": "derramar",
+      "category": "Will e Going To",
+      "why": "Deixar líquido cair sem intenção."
+    },
+    {
+      "version": 1,
+      "id": "r-d264efc38ccd46d3",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-abb0907921214574",
+      "example": "r-d011d8b19d564417",
+      "front": "tray",
+      "back": "bandeja",
+      "category": "Will e Going To",
+      "why": "Suporte plano usado para servir."
+    },
+    {
+      "version": 1,
+      "id": "r-94582079cd0c4ac3",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-66b5503086614841",
+      "example": "r-54338f16bc8a4c63",
+      "front": "counter",
+      "back": "balcão",
+      "category": "Will e Going To",
+      "why": "Superfície onde se atende o público."
+    },
+    {
+      "version": 1,
+      "id": "r-91f6d830e6854534",
+      "level": "B1",
+      "lesson": "b1-u05-will-going",
+      "word": "r-64f65321d0d74892",
+      "example": "r-e97dd86ef61547a6",
+      "front": "expand",
+      "back": "expandir",
+      "category": "Will e Going To",
+      "why": "Aumentar a capacidade da empresa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-e22c35013db44e62",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escolha",
+      "prompt": "A colleague drops a tray. Offer help immediately.",
+      "difficulty": 2,
+      "options": [
+        "I helped you.",
+        "I'll help you.",
+        "I help every day."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17b0e94ad390404b",
+        "value": "I'll help you.",
+        "variants": [],
+        "why": "Will apresenta oferta espontânea."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will-going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-20fe192054f04eb0",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escolha",
+      "prompt": "We ___ going to open a café.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dd682cb6b4c34ebf",
+        "value": "are",
+        "variants": [],
+        "why": "We exige are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will-going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-778228486f634bcb",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escolha",
+      "prompt": "Look at that leaning shelf! It ___ fall. Use a previsão com going.",
+      "difficulty": 2,
+      "options": [
+        "going to",
+        "is go to",
+        "is going to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9dd712318f5b4d0d",
+        "value": "is going to",
+        "variants": [],
+        "why": "O risco é visível."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will-going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b8320bd6dcc44c7",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escolha",
+      "prompt": "I promise I ___ forget. Faça uma promessa negativa com will.",
+      "difficulty": 2,
+      "options": [
+        "won't",
+        "don't",
+        "didn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-96e276a125cb4d66",
+        "value": "won't",
+        "variants": [],
+        "why": "Won't representa will not."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will-going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91243c01a612458c",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escolha",
+      "prompt": "They've decided. They ___ buy a new machine. Marque intenção anterior com going.",
+      "difficulty": 2,
+      "options": [
+        "is going to",
+        "are going to",
+        "going"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5152c400f9ea4a45",
+        "value": "are going to",
+        "variants": [],
+        "why": "O plano já existia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "will-going",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cfec5557df9f4c05",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Lacuna",
+      "prompt": "I'll ___ (call) the supplier now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aecd40d794294148",
+        "value": "call",
+        "variants": [],
+        "why": "Will pede a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will-going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37d6206eeaf149e1",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Lacuna",
+      "prompt": "She ___ (be) going to launch a new blend.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6a15bb000059456e",
+        "value": "is",
+        "variants": [],
+        "why": "She exige is."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will-going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3fedd97cfbb24e54",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Lacuna",
+      "prompt": "I ___ (will not, contraia) waste coffee.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2f633c09f0204ea8",
+        "value": "won't",
+        "variants": [],
+        "why": "A contração muda a grafia."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will-going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b3bfa449ba948a7",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Lacuna",
+      "prompt": "You're going ___ spill that drink.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-67b528235cd0482c",
+        "value": "to",
+        "variants": [],
+        "why": "A estrutura inclui to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "will-going",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-276c693d69da4e27",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escrita",
+      "prompt": "Corrija He going to refill the jar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7a7337f58b85458e",
+        "value": "He's going to refill the jar.",
+        "variants": [
+          "He is going to refill the jar."
+        ],
+        "why": "Inclua is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will-going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-39c0ac9d4860455f",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escrita",
+      "prompt": "Faça uma pergunta com Are a partir de You're going to expand.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9c3c1c6765f14067",
+        "value": "Are you going to expand?",
+        "variants": [],
+        "why": "Mova are antes de you."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will-going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3e7596fdc494a93",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Escrita",
+      "prompt": "Contraia I will check the stock.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b5c301f1df864fd7",
+        "value": "I'll check the stock.",
+        "variants": [],
+        "why": "I'll representa I will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "will-going",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3c0845f56e2f4d9a",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Tradução",
+      "prompt": "Traduza com will — Eu levo a bandeja. Use carry e ofereça ajuda.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-311cdc863ae84eca",
+        "value": "I'll carry the tray.",
+        "variants": [
+          "I will carry the tray."
+        ],
+        "why": "A oferta é feita agora."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will-going",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8aecfb87df0644ea",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Tradução",
+      "prompt": "Traduza — We're going to run out of milk.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-784fbe2c8bd74bcd",
+        "value": "Vamos ficar sem leite.",
+        "variants": [
+          "Nós vamos ficar sem leite.",
+          "O leite vai acabar."
+        ],
+        "why": "Run out of indica esgotamento."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will-going",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce39337578c0469f",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-will-going",
+      "kind": "Tradução",
+      "prompt": "Traduza com going to — Ela vai abrir uma cafeteria.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6b2079bdbc254df8",
+        "value": "She's going to open a café.",
+        "variants": [
+          "She is going to open a café.",
+          "She's going to open a coffee shop.",
+          "She is going to open a coffee shop."
+        ],
+        "why": "A intenção usa is."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "will-going",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0c69e32917074f0c",
+    "en": "We're going to open in June. The supplier hasn't called back yet, so I'll send a message now.",
+    "pt": "Vamos abrir em junho. O fornecedor ainda não retornou a ligação, então vou enviar uma mensagem agora."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-867212b98e954dec",
+    "level": "B1",
+    "title": "Opening day",
+    "en": "We planned a tasting last week and we're going to serve three blends. I've just noticed that the labels are missing. I'll write new ones before the guests arrive.",
+    "pt": "Planejamos uma degustação na semana passada e vamos servir três misturas. Acabei de perceber que faltam as etiquetas. Vou escrever outras antes que os convidados cheguem.",
+    "question": "O que a pessoa decidiu preparar agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-ffaf3bd6c5c34d8e",
+      "value": "Etiquetas.",
+      "variants": [
+        "Novas etiquetas.",
+        "As etiquetas."
+      ],
+      "why": "A ausência das etiquetas gerou a decisão imediata."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A ausência das etiquetas gerou a decisão imediata.",
+    "minutes": 1,
+    "vocabulary": [
+      "launch",
+      "blend",
+      "supplier",
+      "stock",
+      "run out of",
+      "refill",
+      "spill",
+      "tray",
+      "counter",
+      "expand"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-bd58e68a7b414c35",
+    "level": "B1",
+    "en": "We're going to paint the café on Friday. Oh, we need brushes too. I'll get them now.",
+    "pt": "Vamos pintar o café na sexta-feira. Ah, também precisamos de pincéis. Vou buscá-los agora.",
+    "question": "O que será buscado agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-79b0227130a64fe1",
+      "value": "Pincéis.",
+      "variants": [
+        "Os pincéis."
+      ],
+      "why": "Them retoma brushes."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-10eb8556b4ca495f",
+    "level": "B1",
+    "prompt": "Descreva um plano antigo e ofereça ajuda agora.",
+    "en": "I'm going to make lunch. I'll set the table too if you like.",
+    "pt": "Vou preparar o almoço. Também ponho a mesa se você quiser.",
+    "criteria": [
+      "Use going to para o plano",
+      "Faça a oferta com will"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "launch",
+      "blend",
+      "supplier",
+      "stock",
+      "run out of",
+      "refill",
+      "spill",
+      "tray",
+      "counter",
+      "expand"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ce39db907f5b47bd",
+    "level": "B1",
+    "context": "Hora do café",
+    "objective": "Distinguir intenção e decisão imediata;Interpretar indícios",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6d228248fc734a69",
+        "en": "What are you going to order?",
+        "pt": "O que vai pedir?",
+        "speaker": "A",
+        "next": [
+          "r-c6f11eb7b51d49a2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c6f11eb7b51d49a2",
+        "en": "I'm going to try the new blend.",
+        "pt": "Vou provar a mistura nova.",
+        "speaker": "B",
+        "next": [
+          "r-d450f9cab1b747a0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d450f9cab1b747a0",
+        "en": "Do you need a hand?",
+        "pt": "Precisa de ajuda?",
+        "speaker": "A",
+        "next": [
+          "r-4def7b1c51b14b14"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4def7b1c51b14b14",
+        "en": "Yes, please. I'll take the cups.",
+        "pt": "Sim, por favor. Eu levo as xícaras.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u05-will-going-exam",
+    "level": "B1",
+    "target": "b1-u05-will-going",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-62c7d2baf65842bd",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — They are going to ___ (open) soon.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d6cab137c9174437",
+          "value": "open",
+          "variants": [],
+          "why": "A base segue to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-56a2b6b5db3f4a84",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga fornecedor em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6bd85420d2bd439b",
+          "value": "supplier",
+          "variants": [],
+          "why": "É quem abastece o negócio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-756f87e6118941be",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I'll get more cups now. We're going to serve tea tomorrow. O que será servido amanhã?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3ebb7cbd70454a21",
+          "value": "Chá.",
+          "variants": [
+            "Tea."
+          ],
+          "why": "Tomorrow localiza a bebida planejada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-591b0321480b42f2",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma previsão baseada em indício visível.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-553f58bee5cf458c",
+          "value": "Look at that full cup. It's going to spill.",
+          "variants": [],
+          "why": "Dê um indício antes da previsão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f0368180ff8d45d1",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I'll call the supplier.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1e5d9e877ab140c6",
+          "value": "Vou ligar para o fornecedor.",
+          "variants": [
+            "Eu ligarei para o fornecedor."
+          ],
+          "why": "I'll indica quem fala."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b97fa075c7ec494a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual item está prestes a acabar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4423aa7e09e3451c",
+          "value": "Açúcar.",
+          "variants": [
+            "O açúcar."
+          ],
+          "why": "Run out of indica o item em falta."
+        },
+        "source": "We've got enough coffee, but we're going to run out of sugar."
+      },
+      {
+        "version": 1,
+        "id": "r-82a08c333d7e47db",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Faça uma promessa e um plano para o negócio.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f98addfc9a6545fc",
+          "value": "I won't forget the order. We're going to expand next year.",
+          "variants": [],
+          "why": "Combine will negativo e going to."
+        }
+      }
+    ]
+  }
+}

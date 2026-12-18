@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b1-u20-timeline",
+  "level": "B1",
+  "unit": "b1-u20",
+  "title": "Revisão verbal",
+  "pt": "Linha do tempo de uma expedição",
+  "objectives": [
+    "Ordenar eventos",
+    "Escolher aspecto"
+  ],
+  "requires": [
+    "b1-u19-tone"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3bcf5f051eaa43ef",
+      "title": "Para que serve",
+      "body": "First identify your reference point. Last Friday marca passado encerrado. By the time we arrived coloca a chegada como referência para olhar ainda mais para trás. The guide had left explica por que ninguém nos esperava."
+    },
+    {
+      "version": 1,
+      "id": "r-d12b9d3b4f1f4a90",
+      "title": "Como usar",
+      "body": "Compare We've walked ten miles com We've been walking for hours. A primeira destaca distância acumulada. A segunda destaca atividade e duração. Em We were walking when it started to rain o passado contínuo cria o cenário."
+    },
+    {
+      "version": 1,
+      "id": "r-4c4eacc5ead34829",
+      "title": "Compare e pratique",
+      "body": "Para planos, diferencie We're meeting tomorrow de We might meet tomorrow. O primeiro apresenta um acordo, o segundo uma possibilidade. Ao revisar, sublinhe datas, resultados e ações em andamento antes de escolher o tempo."
+    }
+  ],
+  "table": [
+    [
+      "anterior",
+      "We had left."
+    ],
+    [
+      "cenário",
+      "We were walking."
+    ],
+    [
+      "resultado",
+      "We've arrived."
+    ],
+    [
+      "plano",
+      "We're leaving tomorrow."
+    ]
+  ],
+  "summary": "Decida se o foco é ponto, processo ou resultado.",
+  "mistakes": [
+    "Evite Present Perfect com yesterday.",
+    "Não use had como marca de todo passado."
+  ],
+  "expressions": [
+    "by the time",
+    "ever since"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4ac98222140b4a7b",
+      "en": "I joined an expedition.",
+      "pt": "Participei de uma expedição."
+    },
+    {
+      "version": 1,
+      "id": "r-16d7aa0929cf4195",
+      "en": "We reached the trailhead early.",
+      "pt": "Chegamos cedo ao início da trilha."
+    },
+    {
+      "version": 1,
+      "id": "r-d2ba9e21f444414f",
+      "en": "We've reached the summit.",
+      "pt": "Chegamos ao cume."
+    },
+    {
+      "version": 1,
+      "id": "r-1a961d8acea2408f",
+      "en": "We were crossing a ridge.",
+      "pt": "Cruzávamos uma crista."
+    },
+    {
+      "version": 1,
+      "id": "r-6d7c4861373d4131",
+      "en": "We had crossed the valley.",
+      "pt": "Tínhamos atravessado o vale."
+    },
+    {
+      "version": 1,
+      "id": "r-4d4fa187cb8b422d",
+      "en": "The slope looked steep.",
+      "pt": "A encosta parecia íngreme."
+    },
+    {
+      "version": 1,
+      "id": "r-187a3f20a03c4a73",
+      "en": "We began the descent.",
+      "pt": "Começamos a descida."
+    },
+    {
+      "version": 1,
+      "id": "r-4f7c9f54dd2444c5",
+      "en": "We've gained altitude.",
+      "pt": "Ganhamos altitude."
+    },
+    {
+      "version": 1,
+      "id": "r-383ff0ff1b7b4c14",
+      "en": "We're leaving the campsite tomorrow.",
+      "pt": "Vamos sair do acampamento amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-0a24e203f4ef4430",
+      "en": "I've kept a journal since May.",
+      "pt": "Mantenho um diário desde maio."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-668dc6ba5e70414e",
+      "level": "B1",
+      "en": "expedition",
+      "pt": "expedição",
+      "definition": "Viagem organizada.",
+      "pronunciation": "eks-pa-dí-chan",
+      "ipa": "/ˌɛkspəˈdɪʃən/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-4ac98222140b4a7b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expedition"
+      ],
+      "collocation": "join an expedition",
+      "usage": "Viagem organizada.",
+      "error": "Use an.",
+      "tts": "expedition"
+    },
+    {
+      "version": 1,
+      "id": "r-1a583cf0da7a4384",
+      "level": "B1",
+      "en": "trailhead",
+      "pt": "início da trilha",
+      "definition": "Ponto inicial.",
+      "pronunciation": "trêil-hed",
+      "ipa": "/ˈtreɪlhɛd/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-16d7aa0929cf4195",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trailhead"
+      ],
+      "collocation": "reach the trailhead",
+      "usage": "Ponto inicial.",
+      "error": "Uma palavra.",
+      "tts": "trailhead"
+    },
+    {
+      "version": 1,
+      "id": "r-6083a8c52f0745dd",
+      "level": "B1",
+      "en": "summit",
+      "pt": "cume",
+      "definition": "Ponto mais alto.",
+      "pronunciation": "sâ-mit",
+      "ipa": "/ˈsʌmɪt/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-d2ba9e21f444414f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "summit"
+      ],
+      "collocation": "reach the summit",
+      "usage": "Ponto mais alto.",
+      "error": "Também pode ser reunião.",
+      "tts": "summit"
+    },
+    {
+      "version": 1,
+      "id": "r-d7f0ddf122e4409f",
+      "level": "B1",
+      "en": "ridge",
+      "pt": "crista",
+      "definition": "Linha elevada.",
+      "pronunciation": "rídj",
+      "ipa": "/rɪdʒ/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-1a961d8acea2408f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ridge"
+      ],
+      "collocation": "cross a ridge",
+      "usage": "Linha elevada.",
+      "error": "Não confunda com bridge.",
+      "tts": "ridge"
+    },
+    {
+      "version": 1,
+      "id": "r-9fb9cf2712ab40cd",
+      "level": "B1",
+      "en": "valley",
+      "pt": "vale",
+      "definition": "Área entre montanhas.",
+      "pronunciation": "vé-li",
+      "ipa": "/ˈvæli/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-6d7c4861373d4131",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "valley"
+      ],
+      "collocation": "cross the valley",
+      "usage": "Área entre montanhas.",
+      "error": "Plural valleys.",
+      "tts": "valley"
+    },
+    {
+      "version": 1,
+      "id": "r-db2c53d078754c56",
+      "level": "B1",
+      "en": "slope",
+      "pt": "encosta",
+      "definition": "Terreno inclinado.",
+      "pronunciation": "slôup",
+      "ipa": "/sloʊp/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-4d4fa187cb8b422d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slope"
+      ],
+      "collocation": "steep slope",
+      "usage": "Terreno inclinado.",
+      "error": "Não é topo.",
+      "tts": "slope"
+    },
+    {
+      "version": 1,
+      "id": "r-66da9bc66d1044e3",
+      "level": "B1",
+      "en": "descent",
+      "pt": "descida",
+      "definition": "Movimento para baixo.",
+      "pronunciation": "di-sént",
+      "ipa": "/dɪˈsɛnt/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-187a3f20a03c4a73",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "descent"
+      ],
+      "collocation": "begin the descent",
+      "usage": "Movimento para baixo.",
+      "error": "Não confunda com decent.",
+      "tts": "descent"
+    },
+    {
+      "version": 1,
+      "id": "r-5f2559e740f247a4",
+      "level": "B1",
+      "en": "altitude",
+      "pt": "altitude",
+      "definition": "Elevação sobre referência.",
+      "pronunciation": "él-ti-tud",
+      "ipa": "/ˈæltɪtuːd/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-4f7c9f54dd2444c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "altitude"
+      ],
+      "collocation": "gain altitude",
+      "usage": "Elevação sobre referência.",
+      "error": "Não confunda com attitude.",
+      "tts": "altitude"
+    },
+    {
+      "version": 1,
+      "id": "r-60215a6c9cfa4ed4",
+      "level": "B1",
+      "en": "campsite",
+      "pt": "acampamento",
+      "definition": "Área para acampar.",
+      "pronunciation": "kémp-sait",
+      "ipa": "/ˈkæmpsaɪt/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-383ff0ff1b7b4c14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "campsite"
+      ],
+      "collocation": "leave the campsite",
+      "usage": "Área para acampar.",
+      "error": "Não é website.",
+      "tts": "campsite"
+    },
+    {
+      "version": 1,
+      "id": "r-6ace4043ae4f4380",
+      "level": "B1",
+      "en": "journal",
+      "pt": "diário",
+      "definition": "Registro de experiências.",
+      "pronunciation": "djêr-nal",
+      "ipa": "/ˈdʒɜrnəl/",
+      "pos": "substantivo",
+      "category": "Revisão verbal",
+      "example": "r-0a24e203f4ef4430",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "journal"
+      ],
+      "collocation": "keep a journal",
+      "usage": "Registro de experiências.",
+      "error": "Nem sempre é jornal de notícias.",
+      "tts": "journal"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f2e0c33b1f4845b5",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-668dc6ba5e70414e",
+      "example": "r-4ac98222140b4a7b",
+      "front": "expedition",
+      "back": "expedição",
+      "category": "Revisão verbal",
+      "why": "Viagem organizada."
+    },
+    {
+      "version": 1,
+      "id": "r-09570adc65c44da0",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-1a583cf0da7a4384",
+      "example": "r-16d7aa0929cf4195",
+      "front": "trailhead",
+      "back": "início da trilha",
+      "category": "Revisão verbal",
+      "why": "Ponto inicial."
+    },
+    {
+      "version": 1,
+      "id": "r-fb373d6519714adc",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-6083a8c52f0745dd",
+      "example": "r-d2ba9e21f444414f",
+      "front": "summit",
+      "back": "cume",
+      "category": "Revisão verbal",
+      "why": "Ponto mais alto."
+    },
+    {
+      "version": 1,
+      "id": "r-776fe078d98a4896",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-d7f0ddf122e4409f",
+      "example": "r-1a961d8acea2408f",
+      "front": "ridge",
+      "back": "crista",
+      "category": "Revisão verbal",
+      "why": "Linha elevada."
+    },
+    {
+      "version": 1,
+      "id": "r-659133eb011c45e4",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-9fb9cf2712ab40cd",
+      "example": "r-6d7c4861373d4131",
+      "front": "valley",
+      "back": "vale",
+      "category": "Revisão verbal",
+      "why": "Área entre montanhas."
+    },
+    {
+      "version": 1,
+      "id": "r-55ee1c0f7fb64382",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-db2c53d078754c56",
+      "example": "r-4d4fa187cb8b422d",
+      "front": "slope",
+      "back": "encosta",
+      "category": "Revisão verbal",
+      "why": "Terreno inclinado."
+    },
+    {
+      "version": 1,
+      "id": "r-7527f032328f414f",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-66da9bc66d1044e3",
+      "example": "r-187a3f20a03c4a73",
+      "front": "descent",
+      "back": "descida",
+      "category": "Revisão verbal",
+      "why": "Movimento para baixo."
+    },
+    {
+      "version": 1,
+      "id": "r-081e10c745c9455d",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-5f2559e740f247a4",
+      "example": "r-4f7c9f54dd2444c5",
+      "front": "altitude",
+      "back": "altitude",
+      "category": "Revisão verbal",
+      "why": "Elevação sobre referência."
+    },
+    {
+      "version": 1,
+      "id": "r-5e13640e16b54d68",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-60215a6c9cfa4ed4",
+      "example": "r-383ff0ff1b7b4c14",
+      "front": "campsite",
+      "back": "acampamento",
+      "category": "Revisão verbal",
+      "why": "Área para acampar."
+    },
+    {
+      "version": 1,
+      "id": "r-e616b53e5f294af5",
+      "level": "B1",
+      "lesson": "b1-u20-timeline",
+      "word": "r-6ace4043ae4f4380",
+      "example": "r-0a24e203f4ef4430",
+      "front": "journal",
+      "back": "diário",
+      "category": "Revisão verbal",
+      "why": "Registro de experiências."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7c7fc8783d864133",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escolha",
+      "prompt": "Yesterday we ___ the ridge.",
+      "difficulty": 2,
+      "options": [
+        "have crossed",
+        "crossed",
+        "cross"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-42d02e95318b4ae0",
+        "value": "crossed",
+        "variants": [],
+        "why": "Yesterday encerra passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "timeline",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4425814016b841d4",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escolha",
+      "prompt": "Before we arrived, the guide ___ already left. Use Past Perfect.",
+      "difficulty": 2,
+      "options": [
+        "has",
+        "had",
+        "was"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bc69875a60a44674",
+        "value": "had",
+        "variants": [],
+        "why": "Anterioridade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "timeline",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-36935caccf5944d4",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escolha",
+      "prompt": "We ___ when the rain began. Use processo passado.",
+      "difficulty": 2,
+      "options": [
+        "were climbing",
+        "have climbed",
+        "climb"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8eb4efa724364941",
+        "value": "were climbing",
+        "variants": [],
+        "why": "Cenário."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "timeline",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c23db2992bac4a28",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escolha",
+      "prompt": "We've been walking ___ dawn.",
+      "difficulty": 2,
+      "options": [
+        "for",
+        "during",
+        "since"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f04a01f0c7314937",
+        "value": "since",
+        "variants": [],
+        "why": "Ponto inicial."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "timeline",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6fb19a3b7305482e",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escolha",
+      "prompt": "Which stresses a completed total?",
+      "difficulty": 2,
+      "options": [
+        "We're walking.",
+        "We've covered ten miles.",
+        "We may walk."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cba9cac0716645fd",
+        "value": "We've covered ten miles.",
+        "variants": [],
+        "why": "Distância medida."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "timeline",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35768e67f3b94a9e",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Lacuna",
+      "prompt": "We ___ (reach, passado) camp at dusk.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e4895f522b224663",
+        "value": "reached",
+        "variants": [],
+        "why": "Regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "timeline",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-659eb0977b124906",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Lacuna",
+      "prompt": "The guide had ___ (go) home.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0cb228e15609499b",
+        "value": "gone",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "timeline",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f83558ddc0f476e",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Lacuna",
+      "prompt": "We've been ___ (hike) for hours.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-67f7512df97e4fc8",
+        "value": "hiking",
+        "variants": [],
+        "why": "Retire e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "timeline",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70ef354a67c14aab",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Lacuna",
+      "prompt": "They ___ (be, passado) resting when I called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fb6c0d99d6a642c1",
+        "value": "were",
+        "variants": [],
+        "why": "They pede were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "timeline",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17311ab1b30c4a43",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escrita",
+      "prompt": "Corrija We have arrived yesterday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91972d0a47be4953",
+        "value": "We arrived yesterday.",
+        "variants": [],
+        "why": "Data fechada."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "timeline",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9759eab194a84515",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escrita",
+      "prompt": "Use Past Perfect em The bus left before we arrived para marcar anterioridade.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e54097d8be484ef2",
+        "value": "The bus had left before we arrived.",
+        "variants": [],
+        "why": "Had mais particípio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "timeline",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13056929a98c4779",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Escrita",
+      "prompt": "Pergunte com How long a partir de You've been hiking for hours.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-98cfbaf03dc64761",
+        "value": "How long have you been hiking?",
+        "variants": [],
+        "why": "Inverta have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "timeline",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bee2d236ab1e4028",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Tradução",
+      "prompt": "Traduza com since — Estamos caminhando desde as seis.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22cee2df32ec4967",
+        "value": "We've been walking since six.",
+        "variants": [
+          "We have been walking since six."
+        ],
+        "why": "Ponto de partida."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "timeline",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be4d21155bf04e01",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Tradução",
+      "prompt": "Traduza — The guide had already left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3aba474cbf764754",
+        "value": "O guia já tinha saído.",
+        "variants": [
+          "A guia já tinha saído.",
+          "O guia já havia partido."
+        ],
+        "why": "Fato anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "timeline",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c66ad20746fd4587",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-timeline",
+      "kind": "Tradução",
+      "prompt": "Traduza no passado contínuo — Eu estava escrevendo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c96861bcc7fe427d",
+        "value": "I was writing.",
+        "variants": [],
+        "why": "Processo passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "timeline",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b060cdecbfe443a3",
+    "en": "We had packed before sunrise. While we were crossing the valley, the guide found a shorter route.",
+    "pt": "Tínhamos feito as malas antes do nascer do sol. Enquanto atravessávamos o vale, o guia encontrou uma rota mais curta."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f280ced3d0a049a5",
+    "level": "B1",
+    "title": "A late start",
+    "en": "The others had left by the time I reached camp. I followed their footprints and caught up with them while they were having lunch. We've travelled together ever since.",
+    "pt": "Os outros já tinham saído quando cheguei ao acampamento. Segui suas pegadas e os alcancei enquanto almoçavam. Desde então viajamos juntos.",
+    "question": "O que faziam quando foram alcançados?",
+    "answer": {
+      "version": 1,
+      "id": "r-0c7517e8fc964ecb",
+      "value": "Almoçavam.",
+      "variants": [
+        "Estavam almoçando.",
+        "Almoçando.",
+        "Having lunch."
+      ],
+      "why": "Were having lunch mostra ação em curso."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Were having lunch mostra ação em curso.",
+    "minutes": 1,
+    "vocabulary": [
+      "expedition",
+      "trailhead",
+      "summit",
+      "ridge",
+      "valley",
+      "slope",
+      "descent",
+      "altitude",
+      "campsite",
+      "journal"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-50eed54c7c45426f",
+    "level": "B1",
+    "en": "We reached the village at four. The bus had left at three thirty.",
+    "pt": "Chegamos à vila às quatro. O ônibus tinha saído às três e meia.",
+    "question": "Quantos minutos antes saiu o ônibus?",
+    "answer": {
+      "version": 1,
+      "id": "r-d371c827769d43be",
+      "value": "30",
+      "variants": [
+        "Trinta.",
+        "Thirty."
+      ],
+      "why": "Meia hora."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fbfbd1ad5ec94ebf",
+    "level": "B1",
+    "prompt": "Narre uma chegada e algo ocorrido antes.",
+    "en": "When I reached camp, Jo had already cooked dinner.",
+    "pt": "Quando cheguei, Jo já tinha feito o jantar.",
+    "criteria": [
+      "Marque chegada",
+      "Use anterioridade"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "expedition",
+      "trailhead",
+      "summit",
+      "ridge",
+      "valley",
+      "slope",
+      "descent",
+      "altitude",
+      "campsite",
+      "journal"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-afe6cd6062f14bcf",
+    "level": "B1",
+    "context": "Encontro",
+    "objective": "Ordenar eventos;Escolher aspecto",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7410009884274f57",
+        "en": "Have you reached camp?",
+        "pt": "Chegaram ao acampamento?",
+        "speaker": "A",
+        "next": [
+          "r-c013dd37a687462c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c013dd37a687462c",
+        "en": "Yes, we arrived at noon.",
+        "pt": "Sim, chegamos ao meio-dia.",
+        "speaker": "B",
+        "next": [
+          "r-7e644620844a401f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7e644620844a401f",
+        "en": "Are you staying tonight?",
+        "pt": "Vão ficar hoje à noite?",
+        "speaker": "A",
+        "next": [
+          "r-2745a88a456f4f60"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2745a88a456f4f60",
+        "en": "Yes, we've booked a tent.",
+        "pt": "Sim, reservamos uma barraca.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u20-timeline-exam",
+    "level": "B1",
+    "target": "b1-u20-timeline",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-68966e87923a4be3",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The team had ___ (see) the map before departure.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-aeab4ccf1e864f89",
+          "value": "seen",
+          "variants": [],
+          "why": "Particípio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-297e7fe2270c41f7",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra indica cume com s?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-65668597642e47c7",
+          "value": "summit",
+          "variants": [],
+          "why": "Ponto mais alto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-40a5c528e3434064",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We left at dawn and arrived at noon. Quando chegamos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4c00adbcf5774514",
+          "value": "Ao meio-dia.",
+          "variants": [
+            "Meio-dia.",
+            "Noon."
+          ],
+          "why": "Arrived marca chegada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-75d1c3f884414ff9",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Contraste uma duração e um resultado de caminhada.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f679c2177f8749e7",
+          "value": "We've been hiking for hours and we've covered five miles.",
+          "variants": [],
+          "why": "Duração e distância."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f2268829425a48c8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We were resting at noon.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2ea2eb8c38344e41",
+          "value": "Estávamos descansando ao meio-dia.",
+          "variants": [
+            "Ao meio-dia estávamos descansando."
+          ],
+          "why": "Cenário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ebd1e9a4c11f4439",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem chegou primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3f0b73c9d40a4222",
+          "value": "Eva.",
+          "variants": [],
+          "why": "Had arrived indica anterioridade."
+        },
+        "source": "Eva had arrived before Ben got there."
+      },
+      {
+        "version": 1,
+        "id": "r-b363a80915384cd1",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Relate uma experiência e dê uma data.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2fa17f6a0c594404",
+          "value": "I've climbed a mountain. I climbed it last May.",
+          "variants": [],
+          "why": "Experiência e momento."
+        }
+      }
+    ]
+  }
+}

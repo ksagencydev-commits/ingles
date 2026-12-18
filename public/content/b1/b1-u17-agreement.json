@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u17-agreement",
+  "level": "B1",
+  "unit": "b1-u17",
+  "title": "Concordar e discordar",
+  "pt": "Discordância respeitosa",
+  "objectives": [
+    "Responder a opiniões",
+    "Reconhecer pontos válidos"
+  ],
+  "requires": [
+    "b1-u17-views"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0483ffbd4fd0450a",
+      "title": "Para que serve",
+      "body": "I agree with you confirma uma posição. Agree é verbo e não exige am. Para expressar concordância parcial, diga I agree up to a point e identifique o limite."
+    },
+    {
+      "version": 1,
+      "id": "r-5e3d3a214ec247d7",
+      "title": "Como usar",
+      "body": "I see your point, but the cost worries me reconhece uma razão antes de levantar outra. I disagree with the proposal questiona a ideia. Não critique a pessoa quando a objeção é ao plano."
+    },
+    {
+      "version": 1,
+      "id": "r-dbe95d091f494d11",
+      "title": "Compare e pratique",
+      "body": "Compare I agree with Ana, We agree on the price e We agreed to wait. With introduz pessoa ou ideia, on o assunto combinado e to uma ação aceita. Do you agree? pede resposta sem presumir apoio."
+    }
+  ],
+  "table": [
+    [
+      "apoio",
+      "I agree with you."
+    ],
+    [
+      "limite",
+      "I partly agree."
+    ],
+    [
+      "objeção",
+      "I see it differently."
+    ]
+  ],
+  "summary": "Use agree como verbo e explicite o ponto de discordância.",
+  "mistakes": [
+    "Evite I am agree.",
+    "Não confunda agree with e agree to do."
+  ],
+  "expressions": [
+    "up to a point",
+    "fair enough"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-70ef37c054174009",
+      "en": "I agree with Ana.",
+      "pt": "Concordo com Ana."
+    },
+    {
+      "version": 1,
+      "id": "r-e93253a483e54f9f",
+      "en": "I disagree with this plan.",
+      "pt": "Discordo deste plano."
+    },
+    {
+      "version": 1,
+      "id": "r-8efc04cd89854b16",
+      "en": "I partly agree.",
+      "pt": "Concordo em parte."
+    },
+    {
+      "version": 1,
+      "id": "r-d8d30a79e5a5488b",
+      "en": "I don't entirely agree.",
+      "pt": "Não concordo totalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-121b946bb5894ab8",
+      "en": "I respectfully disagree.",
+      "pt": "Discordo respeitosamente."
+    },
+    {
+      "version": 1,
+      "id": "r-488e5c4b86b24980",
+      "en": "I have one objection.",
+      "pt": "Tenho uma objeção."
+    },
+    {
+      "version": 1,
+      "id": "r-fbb29972b7904e80",
+      "en": "We reached a compromise.",
+      "pt": "Chegamos a um meio-termo."
+    },
+    {
+      "version": 1,
+      "id": "r-bd4df45f00124660",
+      "en": "That sounds reasonable.",
+      "pt": "Parece razoável."
+    },
+    {
+      "version": 1,
+      "id": "r-60e874d7b00e4b69",
+      "en": "You make a valid point.",
+      "pt": "Seu argumento é válido."
+    },
+    {
+      "version": 1,
+      "id": "r-80a0a31ec9a84f97",
+      "en": "We found common ground.",
+      "pt": "Achamos um ponto em comum."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-0583ce9c1feb46e8",
+      "level": "B1",
+      "en": "agree",
+      "pt": "concordar",
+      "definition": "Compartilhar posição.",
+      "pronunciation": "a-grí",
+      "ipa": "/əˈɡriː/",
+      "pos": "verbo",
+      "category": "Concordar e discordar",
+      "example": "r-70ef37c054174009",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "agree"
+      ],
+      "collocation": "agree with someone",
+      "usage": "Compartilhar posição.",
+      "error": "Dispensa be.",
+      "tts": "agree"
+    },
+    {
+      "version": 1,
+      "id": "r-c28e30db15b0446f",
+      "level": "B1",
+      "en": "disagree",
+      "pt": "discordar",
+      "definition": "Ter outra opinião.",
+      "pronunciation": "di-sa-grí",
+      "ipa": "/ˌdɪsəˈɡriː/",
+      "pos": "verbo",
+      "category": "Concordar e discordar",
+      "example": "r-e93253a483e54f9f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "disagree"
+      ],
+      "collocation": "disagree with a plan",
+      "usage": "Ter outra opinião.",
+      "error": "Use with.",
+      "tts": "disagree"
+    },
+    {
+      "version": 1,
+      "id": "r-a346f3a4a3864b09",
+      "level": "B1",
+      "en": "partly",
+      "pt": "em parte",
+      "definition": "Concordar parcialmente.",
+      "pronunciation": "párt-li",
+      "ipa": "/ˈpɑrtli/",
+      "pos": "advérbio",
+      "category": "Concordar e discordar",
+      "example": "r-8efc04cd89854b16",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "partly"
+      ],
+      "collocation": "partly agree",
+      "usage": "Concordar parcialmente.",
+      "error": "Antes de agree.",
+      "tts": "partly"
+    },
+    {
+      "version": 1,
+      "id": "r-9605e18ebafb4ba6",
+      "level": "B1",
+      "en": "entirely",
+      "pt": "inteiramente",
+      "definition": "Concordar totalmente.",
+      "pronunciation": "in-tái-er-li",
+      "ipa": "/ɪnˈtaɪərli/",
+      "pos": "advérbio",
+      "category": "Concordar e discordar",
+      "example": "r-d8d30a79e5a5488b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "entirely"
+      ],
+      "collocation": "entirely agree",
+      "usage": "Concordar totalmente.",
+      "error": "Not entirely limita.",
+      "tts": "entirely"
+    },
+    {
+      "version": 1,
+      "id": "r-f0cb6551229c4a93",
+      "level": "B1",
+      "en": "respectfully",
+      "pt": "respeitosamente",
+      "definition": "Marcar respeito.",
+      "pronunciation": "ri-spékt-fa-li",
+      "ipa": "/rɪˈspɛktfəli/",
+      "pos": "advérbio",
+      "category": "Concordar e discordar",
+      "example": "r-121b946bb5894ab8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "respectfully"
+      ],
+      "collocation": "respectfully disagree",
+      "usage": "Marcar respeito.",
+      "error": "Não confunda com respectively.",
+      "tts": "respectfully"
+    },
+    {
+      "version": 1,
+      "id": "r-b3da28f8d8854c2f",
+      "level": "B1",
+      "en": "objection",
+      "pt": "objeção",
+      "definition": "Razão para se opor.",
+      "pronunciation": "ab-djék-chan",
+      "ipa": "/əbˈdʒɛkʃən/",
+      "pos": "substantivo",
+      "category": "Concordar e discordar",
+      "example": "r-488e5c4b86b24980",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "objection"
+      ],
+      "collocation": "objection to",
+      "usage": "Razão para se opor.",
+      "error": "Use to.",
+      "tts": "objection"
+    },
+    {
+      "version": 1,
+      "id": "r-f9cde76ad86d4702",
+      "level": "B1",
+      "en": "compromise",
+      "pt": "acordo intermediário",
+      "definition": "Solução com concessões.",
+      "pronunciation": "cóm-pra-maiz",
+      "ipa": "/ˈkɑmprəmaɪz/",
+      "pos": "substantivo",
+      "category": "Concordar e discordar",
+      "example": "r-fbb29972b7904e80",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compromise"
+      ],
+      "collocation": "reach a compromise",
+      "usage": "Solução com concessões.",
+      "error": "Não é compromisso de agenda.",
+      "tts": "compromise"
+    },
+    {
+      "version": 1,
+      "id": "r-224abfac535b41de",
+      "level": "B1",
+      "en": "reasonable",
+      "pt": "razoável",
+      "definition": "Pedido sensato.",
+      "pronunciation": "rí-za-na-bol",
+      "ipa": "/ˈriːzənəbəl/",
+      "pos": "adjetivo",
+      "category": "Concordar e discordar",
+      "example": "r-bd4df45f00124660",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reasonable"
+      ],
+      "collocation": "reasonable request",
+      "usage": "Pedido sensato.",
+      "error": "Não significa perfeito.",
+      "tts": "reasonable"
+    },
+    {
+      "version": 1,
+      "id": "r-eeab59fce88d4283",
+      "level": "B1",
+      "en": "valid point",
+      "pt": "argumento válido",
+      "definition": "Observação pertinente.",
+      "pronunciation": "vé-lid póint",
+      "ipa": "/ˈvælɪd pɔɪnt/",
+      "pos": "expressão",
+      "category": "Concordar e discordar",
+      "example": "r-60e874d7b00e4b69",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "valid point"
+      ],
+      "collocation": "make a valid point",
+      "usage": "Observação pertinente.",
+      "error": "Não implica concordância total.",
+      "tts": "valid point"
+    },
+    {
+      "version": 1,
+      "id": "r-11c54a73620b42a9",
+      "level": "B1",
+      "en": "common ground",
+      "pt": "ponto em comum",
+      "definition": "Base compartilhada.",
+      "pronunciation": "có-man gráund",
+      "ipa": "/ˈkɑmən ɡraʊnd/",
+      "pos": "expressão",
+      "category": "Concordar e discordar",
+      "example": "r-80a0a31ec9a84f97",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "common ground"
+      ],
+      "collocation": "find common ground",
+      "usage": "Base compartilhada.",
+      "error": "Evite plural aqui.",
+      "tts": "common ground"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-cc3f74565a7948ae",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-0583ce9c1feb46e8",
+      "example": "r-70ef37c054174009",
+      "front": "agree",
+      "back": "concordar",
+      "category": "Concordar e discordar",
+      "why": "Compartilhar posição."
+    },
+    {
+      "version": 1,
+      "id": "r-b1f94d08059a4b38",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-c28e30db15b0446f",
+      "example": "r-e93253a483e54f9f",
+      "front": "disagree",
+      "back": "discordar",
+      "category": "Concordar e discordar",
+      "why": "Ter outra opinião."
+    },
+    {
+      "version": 1,
+      "id": "r-97261743207040bc",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-a346f3a4a3864b09",
+      "example": "r-8efc04cd89854b16",
+      "front": "partly",
+      "back": "em parte",
+      "category": "Concordar e discordar",
+      "why": "Concordar parcialmente."
+    },
+    {
+      "version": 1,
+      "id": "r-c5b5748806344983",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-9605e18ebafb4ba6",
+      "example": "r-d8d30a79e5a5488b",
+      "front": "entirely",
+      "back": "inteiramente",
+      "category": "Concordar e discordar",
+      "why": "Concordar totalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-0d17a1aea3474430",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-f0cb6551229c4a93",
+      "example": "r-121b946bb5894ab8",
+      "front": "respectfully",
+      "back": "respeitosamente",
+      "category": "Concordar e discordar",
+      "why": "Marcar respeito."
+    },
+    {
+      "version": 1,
+      "id": "r-95f8e8702ccb42f1",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-b3da28f8d8854c2f",
+      "example": "r-488e5c4b86b24980",
+      "front": "objection",
+      "back": "objeção",
+      "category": "Concordar e discordar",
+      "why": "Razão para se opor."
+    },
+    {
+      "version": 1,
+      "id": "r-393ada6d543043d6",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-f9cde76ad86d4702",
+      "example": "r-fbb29972b7904e80",
+      "front": "compromise",
+      "back": "acordo intermediário",
+      "category": "Concordar e discordar",
+      "why": "Solução com concessões."
+    },
+    {
+      "version": 1,
+      "id": "r-0b5fef749dbf487d",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-224abfac535b41de",
+      "example": "r-bd4df45f00124660",
+      "front": "reasonable",
+      "back": "razoável",
+      "category": "Concordar e discordar",
+      "why": "Pedido sensato."
+    },
+    {
+      "version": 1,
+      "id": "r-65276796720c484d",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-eeab59fce88d4283",
+      "example": "r-60e874d7b00e4b69",
+      "front": "valid point",
+      "back": "argumento válido",
+      "category": "Concordar e discordar",
+      "why": "Observação pertinente."
+    },
+    {
+      "version": 1,
+      "id": "r-9d0ab1225f744362",
+      "level": "B1",
+      "lesson": "b1-u17-agreement",
+      "word": "r-11c54a73620b42a9",
+      "example": "r-80a0a31ec9a84f97",
+      "front": "common ground",
+      "back": "ponto em comum",
+      "category": "Concordar e discordar",
+      "why": "Base compartilhada."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-25ff17928c8a4e8e",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escolha",
+      "prompt": "I agree ___ your colleague.",
+      "difficulty": 2,
+      "options": [
+        "to",
+        "with",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5bb371bee1d54524",
+        "value": "with",
+        "variants": [],
+        "why": "Pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agreement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a51b47ffb90f493e",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escolha",
+      "prompt": "Which accepts only part?",
+      "difficulty": 2,
+      "options": [
+        "I entirely agree.",
+        "I partly agree.",
+        "I completely agree."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a57ea82b89744fda",
+        "value": "I partly agree.",
+        "variants": [],
+        "why": "Partly limita."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agreement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c8ed18efcee4e2d",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escolha",
+      "prompt": "We agreed ___ wait until Friday.",
+      "difficulty": 2,
+      "options": [
+        "on",
+        "with",
+        "to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-58b8bb6a95c14622",
+        "value": "to",
+        "variants": [],
+        "why": "Ação aceita."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agreement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f9ec0e4a6bd459e",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escolha",
+      "prompt": "Which challenges the plan politely?",
+      "difficulty": 2,
+      "options": [
+        "That's stupid.",
+        "I see your point, but I disagree.",
+        "You're always wrong."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-db82ecb6c9494c78",
+        "value": "I see your point, but I disagree.",
+        "variants": [],
+        "why": "Reconhece argumento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agreement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6af31c0878e74d37",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escolha",
+      "prompt": "We agreed ___ a price. Use on.",
+      "difficulty": 2,
+      "options": [
+        "at",
+        "by",
+        "on"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a97d43dd9d064666",
+        "value": "on",
+        "variants": [],
+        "why": "Assunto definido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "agreement",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25f8c79f3ddd439f",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Lacuna",
+      "prompt": "She ___ (agree) with us.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7a4d7d2896fd415b",
+        "value": "agrees",
+        "variants": [],
+        "why": "Singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agreement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41e1f5deb9404f18",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Lacuna",
+      "prompt": "I see your ___, but it's late. Complete com point.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-71dc2f6a371f4e80",
+        "value": "point",
+        "variants": [],
+        "why": "Reconhece opinião."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agreement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c56f5ad590974886",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Lacuna",
+      "prompt": "We reached a ___ (meio-termo, com c).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9016ed0670824d83",
+        "value": "compromise",
+        "variants": [],
+        "why": "Acordo com concessões."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agreement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69c80fe27bbc474a",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Lacuna",
+      "prompt": "Do you agree ___ me?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2eabedde4df84768",
+        "value": "with",
+        "variants": [],
+        "why": "With antes do pronome."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "agreement",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d65bd4d9eda74717",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escrita",
+      "prompt": "Corrija I am agree with him.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d94175252d94f29",
+        "value": "I agree with him.",
+        "variants": [],
+        "why": "Retire am."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agreement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-368efedb2b4f419f",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escrita",
+      "prompt": "Passe They agree on the price para pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-40705b31fe27468c",
+        "value": "Do they agree on the price?",
+        "variants": [],
+        "why": "Do no plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agreement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b5d778c7a3ca475f",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Escrita",
+      "prompt": "Negue She agrees with Jo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82becafe2d474b37",
+        "value": "She doesn't agree with Jo.",
+        "variants": [
+          "She does not agree with Jo."
+        ],
+        "why": "Use doesn't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "agreement",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8c7114da00d487d",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Tradução",
+      "prompt": "Traduza com partly — Concordo em parte.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-20d2a34649f9444d",
+        "value": "I partly agree.",
+        "variants": [],
+        "why": "Advérbio antes do verbo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agreement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-55b5fd7cf81a4f8c",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Tradução",
+      "prompt": "Traduza — I see your point.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ba2d502fa34b43de",
+        "value": "Entendo seu ponto de vista.",
+        "variants": [
+          "Entendo o seu ponto.",
+          "Entendo seu argumento.",
+          "Entendo o que você quer dizer."
+        ],
+        "why": "Reconheça o ponto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agreement",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b9eac0226c8473d",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-agreement",
+      "kind": "Tradução",
+      "prompt": "Traduza com disagree — Discordamos do plano.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c3737f0824f64831",
+        "value": "We disagree with the plan.",
+        "variants": [
+          "We disagreed with the plan."
+        ],
+        "why": "With antes de plan."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "agreement",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-ef752d0a7e0f445a",
+    "en": "We agree on the goal but disagree on the date. Let's find a compromise before the next meeting.",
+    "pt": "Concordamos sobre o objetivo, mas discordamos sobre a data. Vamos achar um meio-termo antes da próxima reunião."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-65dd2c400d2d4f23",
+    "level": "B1",
+    "title": "A shorter trial",
+    "en": "Jo wants to test the service for six months. I agree that a trial is useful, but six months seems expensive. We agreed to try it for three months first.",
+    "pt": "Jo quer testar o serviço por seis meses. Concordo que um teste é útil, mas seis meses parece caro. Combinamos testar por três meses primeiro.",
+    "question": "Quantos meses foram combinados?",
+    "answer": {
+      "version": 1,
+      "id": "r-9b0af998522744cd",
+      "value": "Três.",
+      "variants": [
+        "3",
+        "Three."
+      ],
+      "why": "We agreed indica decisão final."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "We agreed indica decisão final.",
+    "minutes": 1,
+    "vocabulary": [
+      "agree",
+      "disagree",
+      "partly",
+      "entirely",
+      "respectfully",
+      "objection",
+      "compromise",
+      "reasonable",
+      "valid point",
+      "common ground"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-9b894f81d8454747",
+    "level": "B1",
+    "en": "I agree with the idea of a garden, but not with its location.",
+    "pt": "Concordo com a ideia de um jardim, mas não com sua localização.",
+    "question": "Qual ponto foi rejeitado?",
+    "answer": {
+      "version": 1,
+      "id": "r-90af5019e2cc4260",
+      "value": "Localização.",
+      "variants": [
+        "A localização.",
+        "Local.",
+        "Location."
+      ],
+      "why": "But not with limita apoio."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-6c6ec1af5a6e4c49",
+    "level": "B1",
+    "prompt": "Discorde de uma data e proponha outra.",
+    "en": "I see your point, but Friday is too soon. How about Monday?",
+    "pt": "Entendo, mas sexta é cedo demais. Que tal segunda?",
+    "criteria": [
+      "Reconheça posição",
+      "Ofereça opção"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "agree",
+      "disagree",
+      "partly",
+      "entirely",
+      "respectfully",
+      "objection",
+      "compromise",
+      "reasonable",
+      "valid point",
+      "common ground"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f5c8d10aa9f444be",
+    "level": "B1",
+    "context": "Horário",
+    "objective": "Responder a opiniões;Reconhecer pontos válidos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-74105c7788a84d2e",
+        "en": "Do you agree with me?",
+        "pt": "Concorda comigo?",
+        "speaker": "A",
+        "next": [
+          "r-d29ba849b21448ea"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d29ba849b21448ea",
+        "en": "Up to a point.",
+        "pt": "Até certo ponto.",
+        "speaker": "B",
+        "next": [
+          "r-7b7d7c5858ba4992"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7b7d7c5858ba4992",
+        "en": "What's the problem?",
+        "pt": "Qual é o problema?",
+        "speaker": "A",
+        "next": [
+          "r-a1904a17d2df4914"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a1904a17d2df4914",
+        "en": "The opening time.",
+        "pt": "O horário de abertura.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u17-agreement-exam",
+    "level": "B1",
+    "target": "b1-u17-agreement",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-7166793ddbd94bad",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "He ___ (disagree) with the manager.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-27a103ad1c384005",
+          "value": "disagrees",
+          "variants": [],
+          "why": "Terceira pessoa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b51e89b6f76a47fe",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga ponto em comum com ground.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-64587d0c17cc4854",
+          "value": "common ground",
+          "variants": [],
+          "why": "Base compartilhada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b9fe557b08464ec4",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We agree on price but not size. Em que concordamos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d4635fae6a414808",
+          "value": "Preço.",
+          "variants": [
+            "No preço.",
+            "Price."
+          ],
+          "why": "Price antes do contraste."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-57f498fd259e477d",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Faça uma concessão antes de discordar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5d10141db1884b4c",
+          "value": "That's reasonable, but I disagree about the timing.",
+          "variants": [],
+          "why": "Reconheça um ponto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f82509be6ccc48bb",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I respectfully disagree.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9daa9439014643ec",
+          "value": "Discordo respeitosamente.",
+          "variants": [
+            "Eu discordo respeitosamente."
+          ],
+          "why": "Advérbio de modo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-102120dee04742ca",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que dia ficou combinado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-66284cc9a0224dc5",
+          "value": "Sexta.",
+          "variants": [
+            "Sexta-feira.",
+            "Friday."
+          ],
+          "why": "Friday é o acordo."
+        },
+        "source": "We wanted Monday but agreed on Friday."
+      },
+      {
+        "version": 1,
+        "id": "r-c3158ba9bd834bab",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Proponha um meio-termo sobre duração.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-70cf4d244f044dfb",
+          "value": "Let's try two weeks instead of a month.",
+          "variants": [],
+          "why": "Apresente alternativa."
+        }
+      }
+    ]
+  }
+}

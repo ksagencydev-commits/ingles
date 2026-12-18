@@ -1,0 +1,82 @@
+{
+  "id": "b1-text-a-new-kind-of-silence",
+  "version": 1,
+  "level": "B1",
+  "name": "A New Kind of Silence",
+  "theme": "Moradia",
+  "size": "Muito curto",
+  "counts": [
+    37,
+    39
+  ],
+  "title": "A New Kind of Silence",
+  "genre": "Diário",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 37,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-a-new-kind-of-silence-a9db4f5c",
+        "version": 1,
+        "en": "I used to live above a busy market. Every morning, traders would set up their stalls before sunrise.",
+        "pt": "Eu morava em cima de um mercado movimentado. Todas as manhãs, os feirantes montavam as barracas antes do nascer do sol.",
+        "alternatives": [
+          "Eu morava em cima de um mercado movimentado. Toda manhã, os feirantes montavam as barracas antes do nascer do sol."
+        ],
+        "english": [
+          "I used to live above a busy market. Each morning, traders would set up their stalls before sunrise."
+        ],
+        "synonyms": [
+          [
+            "stalls",
+            "barracas"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Used to descreve a antiga moradia. Would recupera uma ação repetida naquela época."
+      },
+      {
+        "id": "b1-text-a-new-kind-of-silence-3399d325",
+        "version": 1,
+        "en": "I've moved to a quiet street, and I'm still getting used to the silence. I actually miss that noise.",
+        "pt": "Mudei para uma rua tranquila e ainda estou me acostumando ao silêncio. Na verdade, sinto falta daquele barulho.",
+        "alternatives": [
+          "Eu me mudei para uma rua tranquila e ainda estou me acostumando ao silêncio. Na verdade, sinto falta daquele barulho."
+        ],
+        "english": [
+          "I've moved to a quiet street, and I am still getting used to the silence. I actually miss that noise."
+        ],
+        "synonyms": [
+          [
+            "silence",
+            "silêncio"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Actually corrige uma expectativa. Getting used to indica adaptação em andamento."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "stalls · barracas",
+    "silence · silêncio"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-a-new-kind-of-silence-question",
+      "version": 1,
+      "prompt": "De que som a pessoa sente falta?",
+      "value": "Do barulho das barracas sendo montadas.",
+      "variants": [],
+      "why": "A antiga rotina tornou esse barulho familiar."
+    }
+  ]
+}

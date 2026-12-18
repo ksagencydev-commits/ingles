@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "b1-u12-exam",
+  "level": "B1",
+  "target": "b1-u12",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-eb44ee0033f7427a",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija Do you know when does the shop open?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5c196093023448b3",
+        "value": "Do you know when the shop opens?",
+        "variants": [],
+        "why": "Presente em opens sem does."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-770460c3bd804062",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer interfone em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d631f069584d4375",
+        "value": "intercom",
+        "variants": [],
+        "why": "Comunicação interna."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-274e464402914227",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The gate isn't open, is it? Yes, it is. O portão está aberto?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-43c6e91bcad445dc",
+        "value": "Sim.",
+        "variants": [],
+        "why": "Yes confirma estado positivo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5961f329aa1e4a15",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Escreva um pedido de confirmação formal com um motivo.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-89bf6e50adae425a",
+        "value": "Could you confirm the time? I need to book my train.",
+        "variants": [],
+        "why": "Inclua pergunta e justificativa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7460033e43d54704",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com tag contraída — Eles chegaram, né? Use arrive.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3f4293f2b47246a9",
+        "value": "They arrived, didn't they?",
+        "variants": [],
+        "why": "Passado simples pede did."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-14e3263622654833",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "O que a pessoa quer pedir emprestado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5bd2606674b64121",
+        "value": "Anotações.",
+        "variants": [
+          "As anotações.",
+          "Anotações de aula."
+        ],
+        "why": "Borrow significa pegar emprestado."
+      },
+      "source": "Would you mind lending me your notes? I missed the lecture."
+    },
+    {
+      "version": 1,
+      "id": "r-8ec5283a3c7e4aef",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Pergunte o horário diretamente e depois com Do you know.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-edd15f62c5024fc8",
+        "value": "What time is it? Do you know what time it is?",
+        "variants": [],
+        "why": "Mova is na forma indireta."
+      }
+    }
+  ]
+}

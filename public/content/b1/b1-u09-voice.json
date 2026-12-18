@@ -1,0 +1,1086 @@
+{
+  "version": 1,
+  "id": "b1-u09-voice",
+  "level": "B1",
+  "unit": "b1-u09",
+  "title": "Active versus Passive Voice",
+  "pt": "Reportagem local",
+  "objectives": [
+    "Manter o tema",
+    "Explicitar responsabilidade"
+  ],
+  "requires": [
+    "b1-u09-future"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b9e475af80b7434c",
+      "title": "Para que serve",
+      "body": "Compare The council approved the plan e The plan was approved by the council. A primeira responde a What did the council do? A segunda combina com uma notícia que já vinha discutindo o projeto."
+    },
+    {
+      "version": 1,
+      "id": "r-47ac1fa33f9142b3",
+      "title": "Como usar",
+      "body": "Para voltar à ativa, identifique quem fez a ação e preserve o tempo. The report was signed by her vira She signed the report. O pronome de objeto her muda para o sujeito she. Sem agente conhecido, alguém pode dizer Someone signed it."
+    },
+    {
+      "version": 1,
+      "id": "r-62e74977a5a443ea",
+      "title": "Compare e pratique",
+      "body": "Às vezes a passiva omite uma informação importante. Mistakes were made não identifica o responsável. Se você sabe quem errou e isso importa, prefira nomeá-lo. Em outros casos, como My bike was stolen, o agente pode ser desconhecido."
+    }
+  ],
+  "table": [
+    [
+      "they approved it",
+      "eles aprovaram"
+    ],
+    [
+      "it was approved",
+      "foi aprovado"
+    ],
+    [
+      "by them",
+      "por eles"
+    ]
+  ],
+  "summary": "Escolha o foco sem alterar tempo e participantes.",
+  "mistakes": [
+    "Não use by she.",
+    "Não invente o agente omitido."
+  ],
+  "expressions": [
+    "according to",
+    "by whom",
+    "in public"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0c6f1e4d4a394713",
+      "en": "The council approved it.",
+      "pt": "O conselho municipal aprovou."
+    },
+    {
+      "version": 1,
+      "id": "r-239f033f67d04b43",
+      "en": "The plan was approved.",
+      "pt": "O plano foi aprovado."
+    },
+    {
+      "version": 1,
+      "id": "r-47635a400a3446dd",
+      "en": "They rejected the bid.",
+      "pt": "Rejeitaram a proposta."
+    },
+    {
+      "version": 1,
+      "id": "r-3648a9023ef44073",
+      "en": "One bid was rejected.",
+      "pt": "Uma proposta foi rejeitada."
+    },
+    {
+      "version": 1,
+      "id": "r-817c85e5ad624d71",
+      "en": "We collected signatures.",
+      "pt": "Coletamos assinaturas."
+    },
+    {
+      "version": 1,
+      "id": "r-57682c14716544e7",
+      "en": "The petition was signed.",
+      "pt": "A petição foi assinada."
+    },
+    {
+      "version": 1,
+      "id": "r-8d2d81b0aa604bfd",
+      "en": "Residents demanded answers.",
+      "pt": "Moradores exigiram respostas."
+    },
+    {
+      "version": 1,
+      "id": "r-b69110739b434793",
+      "en": "Changes were demanded.",
+      "pt": "Exigiram mudanças."
+    },
+    {
+      "version": 1,
+      "id": "r-dc8be685de13471f",
+      "en": "The paper published the results.",
+      "pt": "O jornal publicou os resultados."
+    },
+    {
+      "version": 1,
+      "id": "r-1134c88bc3e24c32",
+      "en": "The vote was delayed.",
+      "pt": "A votação foi adiada."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-51cc75bdb3ff4e69",
+      "level": "B1",
+      "en": "council",
+      "pt": "conselho municipal",
+      "definition": "Órgão deliberativo.",
+      "pronunciation": "cáun-sol",
+      "ipa": "/ˈkaʊnsəl/",
+      "pos": "substantivo",
+      "category": "Active versus Passive Voice",
+      "example": "r-0c6f1e4d4a394713",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "council"
+      ],
+      "collocation": "local council",
+      "usage": "Órgão deliberativo.",
+      "error": "Counsel pode significar conselho pessoal.",
+      "tts": "council"
+    },
+    {
+      "version": 1,
+      "id": "r-24bef9c2feab490f",
+      "level": "B1",
+      "en": "approve",
+      "pt": "aprovar",
+      "definition": "Autorizar formalmente.",
+      "pronunciation": "a-prúv",
+      "ipa": "/əˈpruv/",
+      "pos": "verbo",
+      "category": "Active versus Passive Voice",
+      "example": "r-239f033f67d04b43",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "approve"
+      ],
+      "collocation": "approve a plan",
+      "usage": "Autorizar formalmente.",
+      "error": "Aprovar projeto dispensa of.",
+      "tts": "approve"
+    },
+    {
+      "version": 1,
+      "id": "r-74e551c4678445bc",
+      "level": "B1",
+      "en": "reject",
+      "pt": "rejeitar",
+      "definition": "Recusar proposta.",
+      "pronunciation": "ri-djékt",
+      "ipa": "/rɪˈdʒɛkt/",
+      "pos": "verbo",
+      "category": "Active versus Passive Voice",
+      "example": "r-47635a400a3446dd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reject"
+      ],
+      "collocation": "reject a bid",
+      "usage": "Recusar proposta.",
+      "error": "Verbo com final forte.",
+      "tts": "reject"
+    },
+    {
+      "version": 1,
+      "id": "r-a481889ce32742a9",
+      "level": "B1",
+      "en": "bid",
+      "pt": "proposta",
+      "definition": "Oferta em disputa.",
+      "pronunciation": "bíd",
+      "ipa": "/bɪd/",
+      "pos": "substantivo",
+      "category": "Active versus Passive Voice",
+      "example": "r-3648a9023ef44073",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bid"
+      ],
+      "collocation": "winning bid",
+      "usage": "Oferta em disputa.",
+      "error": "Não é sempre lance esportivo.",
+      "tts": "bid"
+    },
+    {
+      "version": 1,
+      "id": "r-0b2a80f4892e49aa",
+      "level": "B1",
+      "en": "signature",
+      "pt": "assinatura",
+      "definition": "Nome assinado.",
+      "pronunciation": "síg-na-tcher",
+      "ipa": "/ˈsɪɡnətʃɚ/",
+      "pos": "substantivo",
+      "category": "Active versus Passive Voice",
+      "example": "r-817c85e5ad624d71",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signature"
+      ],
+      "collocation": "collect signatures",
+      "usage": "Nome assinado.",
+      "error": "Subscription é assinatura de serviço.",
+      "tts": "signature"
+    },
+    {
+      "version": 1,
+      "id": "r-769d3b20a6984427",
+      "level": "B1",
+      "en": "petition",
+      "pt": "petição",
+      "definition": "Pedido coletivo formal.",
+      "pronunciation": "pa-tí-shan",
+      "ipa": "/pəˈtɪʃən/",
+      "pos": "substantivo",
+      "category": "Active versus Passive Voice",
+      "example": "r-57682c14716544e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "petition"
+      ],
+      "collocation": "sign a petition",
+      "usage": "Pedido coletivo formal.",
+      "error": "Não confunda com competition.",
+      "tts": "petition"
+    },
+    {
+      "version": 1,
+      "id": "r-92655d9e20dd4780",
+      "level": "B1",
+      "en": "residents",
+      "pt": "moradores",
+      "definition": "Pessoas que vivem ali.",
+      "pronunciation": "ré-zi-dents",
+      "ipa": "/ˈrɛzɪdənts/",
+      "pos": "substantivo",
+      "category": "Active versus Passive Voice",
+      "example": "r-8d2d81b0aa604bfd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "residents"
+      ],
+      "collocation": "local residents",
+      "usage": "Pessoas que vivem ali.",
+      "error": "Não são necessariamente proprietários.",
+      "tts": "residents"
+    },
+    {
+      "version": 1,
+      "id": "r-22818e467f444f4d",
+      "level": "B1",
+      "en": "demand",
+      "pt": "exigir",
+      "definition": "Pedir com firmeza.",
+      "pronunciation": "di-ménd",
+      "ipa": "/dɪˈmænd/",
+      "pos": "verbo",
+      "category": "Active versus Passive Voice",
+      "example": "r-b69110739b434793",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "demand"
+      ],
+      "collocation": "demand change",
+      "usage": "Pedir com firmeza.",
+      "error": "Mais forte que ask for.",
+      "tts": "demand"
+    },
+    {
+      "version": 1,
+      "id": "r-534095d7ae9a4295",
+      "level": "B1",
+      "en": "publish",
+      "pt": "publicar",
+      "definition": "Divulgar por escrito.",
+      "pronunciation": "pâ-blish",
+      "ipa": "/ˈpʌblɪʃ/",
+      "pos": "verbo",
+      "category": "Active versus Passive Voice",
+      "example": "r-dc8be685de13471f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "publish"
+      ],
+      "collocation": "publish findings",
+      "usage": "Divulgar por escrito.",
+      "error": "Publisher é editora.",
+      "tts": "publish"
+    },
+    {
+      "version": 1,
+      "id": "r-41303f253434458d",
+      "level": "B1",
+      "en": "delay",
+      "pt": "adiar",
+      "definition": "Retardar uma decisão.",
+      "pronunciation": "di-lêi",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "verbo",
+      "category": "Active versus Passive Voice",
+      "example": "r-1134c88bc3e24c32",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "delay"
+      ],
+      "collocation": "delay a vote",
+      "usage": "Retardar uma decisão.",
+      "error": "Também substantivo atraso.",
+      "tts": "delay"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-4146b674c35a4ee9",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-51cc75bdb3ff4e69",
+      "example": "r-0c6f1e4d4a394713",
+      "front": "council",
+      "back": "conselho municipal",
+      "category": "Active versus Passive Voice",
+      "why": "Órgão deliberativo."
+    },
+    {
+      "version": 1,
+      "id": "r-cbf7d48c38b148e1",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-24bef9c2feab490f",
+      "example": "r-239f033f67d04b43",
+      "front": "approve",
+      "back": "aprovar",
+      "category": "Active versus Passive Voice",
+      "why": "Autorizar formalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-d6a5d26f4669407d",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-74e551c4678445bc",
+      "example": "r-47635a400a3446dd",
+      "front": "reject",
+      "back": "rejeitar",
+      "category": "Active versus Passive Voice",
+      "why": "Recusar proposta."
+    },
+    {
+      "version": 1,
+      "id": "r-58d24767f8fe4284",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-a481889ce32742a9",
+      "example": "r-3648a9023ef44073",
+      "front": "bid",
+      "back": "proposta",
+      "category": "Active versus Passive Voice",
+      "why": "Oferta em disputa."
+    },
+    {
+      "version": 1,
+      "id": "r-7a0610e190ee4e4f",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-0b2a80f4892e49aa",
+      "example": "r-817c85e5ad624d71",
+      "front": "signature",
+      "back": "assinatura",
+      "category": "Active versus Passive Voice",
+      "why": "Nome assinado."
+    },
+    {
+      "version": 1,
+      "id": "r-c9cdde02364e4e7f",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-769d3b20a6984427",
+      "example": "r-57682c14716544e7",
+      "front": "petition",
+      "back": "petição",
+      "category": "Active versus Passive Voice",
+      "why": "Pedido coletivo formal."
+    },
+    {
+      "version": 1,
+      "id": "r-c91440072ffe4115",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-92655d9e20dd4780",
+      "example": "r-8d2d81b0aa604bfd",
+      "front": "residents",
+      "back": "moradores",
+      "category": "Active versus Passive Voice",
+      "why": "Pessoas que vivem ali."
+    },
+    {
+      "version": 1,
+      "id": "r-b2b4b2e7fe31467d",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-22818e467f444f4d",
+      "example": "r-b69110739b434793",
+      "front": "demand",
+      "back": "exigir",
+      "category": "Active versus Passive Voice",
+      "why": "Pedir com firmeza."
+    },
+    {
+      "version": 1,
+      "id": "r-b07fa1d788ab4821",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-534095d7ae9a4295",
+      "example": "r-dc8be685de13471f",
+      "front": "publish",
+      "back": "publicar",
+      "category": "Active versus Passive Voice",
+      "why": "Divulgar por escrito."
+    },
+    {
+      "version": 1,
+      "id": "r-c29e170e283c4b67",
+      "level": "B1",
+      "lesson": "b1-u09-voice",
+      "word": "r-41303f253434458d",
+      "example": "r-1134c88bc3e24c32",
+      "front": "delay",
+      "back": "adiar",
+      "category": "Active versus Passive Voice",
+      "why": "Retardar uma decisão."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7739f88319394c99",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escolha",
+      "prompt": "Qual explicita quem aprovou?",
+      "difficulty": 2,
+      "options": [
+        "It was approved.",
+        "Jo approved it.",
+        "Approval came late."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-71bbedfb0131461f",
+        "value": "Jo approved it.",
+        "variants": [],
+        "why": "Jo é agente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "voice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b441b2b1027a4104",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escolha",
+      "prompt": "The vote was delayed by ___. Use they.",
+      "difficulty": 2,
+      "options": [
+        "their",
+        "they",
+        "them"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d846d49b51f94139",
+        "value": "them",
+        "variants": [],
+        "why": "By pede objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "voice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-102677f2446d4089",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escolha",
+      "prompt": "The petition was signed by her. Na ativa, ___ signed it.",
+      "difficulty": 2,
+      "options": [
+        "She",
+        "Her",
+        "Hers"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9391123bde934d8b",
+        "value": "She",
+        "variants": [],
+        "why": "Sujeito feminino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "voice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4333a50083a24080",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escolha",
+      "prompt": "Residents ___ answers yesterday.",
+      "difficulty": 2,
+      "options": [
+        "were demanded",
+        "demanded",
+        "demand"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2427a3f8b1b14dbb",
+        "value": "demanded",
+        "variants": [],
+        "why": "Ativa passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "voice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-785b6e968c634cec",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escolha",
+      "prompt": "Qual mantém o foco no projeto?",
+      "difficulty": 2,
+      "options": [
+        "They delayed the project.",
+        "The project was delayed.",
+        "We discussed it."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-15ad1417f0e4458a",
+        "value": "The project was delayed.",
+        "variants": [],
+        "why": "Projeto como sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "voice",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-363484e03e414aab",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Lacuna",
+      "prompt": "The report was published by ___ (we).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5859278d1857483b",
+        "value": "us",
+        "variants": [],
+        "why": "Pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "voice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f29566567c6c4cf9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Lacuna",
+      "prompt": "They approved the plan. The plan ___ approved.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-32c53f9466ed44c4",
+        "value": "was",
+        "variants": [],
+        "why": "Singular passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "voice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be48d52c528749f8",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Lacuna",
+      "prompt": "The bid was rejected by him. ___ rejected it.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bd81218ba2dc45a1",
+        "value": "He",
+        "variants": [],
+        "why": "Pronome sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "voice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b17444bab7b74517",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Lacuna",
+      "prompt": "They will publish it. It will be ___ .",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5d6093ac533843f1",
+        "value": "published",
+        "variants": [],
+        "why": "Mantenha publish no particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "voice",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d44462eb6494509",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escrita",
+      "prompt": "Mude para ativa — The vote was delayed by Kim.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-87cfadab30b54587",
+        "value": "Kim delayed the vote.",
+        "variants": [],
+        "why": "Kim vira sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "voice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4abe7a4f5e0744cc",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escrita",
+      "prompt": "Mude para passiva mantendo agente — We signed the petition.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eb6337d8a1f348cf",
+        "value": "The petition was signed by us.",
+        "variants": [],
+        "why": "We muda para us."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "voice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0219e0a75d094c1a",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Escrita",
+      "prompt": "Passe para ativa — The report was published by them.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d74212075eef4c7a",
+        "value": "They published the report.",
+        "variants": [],
+        "why": "Them vira they."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "voice",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-beb468b675ad41c0",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Tradução",
+      "prompt": "Traduza — Residents demanded changes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-27eea2e493d349ed",
+        "value": "Moradores exigiram mudanças.",
+        "variants": [
+          "Os moradores exigiram mudanças."
+        ],
+        "why": "Demanded é exigiram."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "voice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-380fd1760eb0407a",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Tradução",
+      "prompt": "Traduza na passiva — O plano foi aprovado por ela.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ac66078f592a434d",
+        "value": "The plan was approved by her.",
+        "variants": [],
+        "why": "Use her."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "voice",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-88f9a4c042274c7f",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-voice",
+      "kind": "Tradução",
+      "prompt": "Traduza — Who rejected the bid?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01c9f5352b64450c",
+        "value": "Quem rejeitou a proposta?",
+        "variants": [
+          "Quem recusou a proposta?"
+        ],
+        "why": "Who é sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "voice",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-de66b92d89784ce2",
+    "en": "The newspaper reported that the vote was delayed but didn't say who made the decision.",
+    "pt": "O jornal informou que a votação foi adiada, mas não disse quem tomou a decisão."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-bece90e647e849eb",
+    "level": "B1",
+    "title": "Two headlines",
+    "en": "Our first headline said Trees were removed. A reader asked who had removed them. After checking the records, we changed it to Council workers removed trees. Both headlines were accurate, but the second answered the reader's question.",
+    "pt": "Nossa primeira manchete dizia Árvores foram removidas. Um leitor perguntou quem as removeu. Depois de conferir os registros, mudamos para Funcionários municipais removeram árvores. Ambas eram precisas, mas a segunda respondeu à pergunta do leitor.",
+    "question": "Qual manchete identifica o agente?",
+    "answer": {
+      "version": 1,
+      "id": "r-daac7488b7634ed5",
+      "value": "A segunda.",
+      "variants": [
+        "Segunda.",
+        "2"
+      ],
+      "why": "Council workers identifica a equipe."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Council workers identifica a equipe.",
+    "minutes": 1,
+    "vocabulary": [
+      "council",
+      "approve",
+      "reject",
+      "bid",
+      "signature",
+      "petition",
+      "residents",
+      "demand",
+      "publish",
+      "delay"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-7f2c188c74864943",
+    "level": "B1",
+    "en": "The proposal was written by Luis, but Ana presented it.",
+    "pt": "A proposta foi escrita por Luis, mas Ana a apresentou.",
+    "question": "Quem apresentou a proposta?",
+    "answer": {
+      "version": 1,
+      "id": "r-fc151bbc93964b12",
+      "value": "Ana",
+      "variants": [],
+      "why": "Ana é sujeito de presented."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a8c7d4bc28784484",
+    "level": "B1",
+    "prompt": "Diga o mesmo fato começando pelo grupo e pelo objeto.",
+    "en": "Volunteers painted the gate. The gate was painted by volunteers.",
+    "pt": "Voluntários pintaram o portão. O portão foi pintado por voluntários.",
+    "criteria": [
+      "Mantenha o passado",
+      "Alterne o foco"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "council",
+      "approve",
+      "reject",
+      "bid",
+      "signature",
+      "petition",
+      "residents",
+      "demand",
+      "publish",
+      "delay"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-13b993c99b924ce0",
+    "level": "B1",
+    "context": "Revisão",
+    "objective": "Manter o tema;Explicitar responsabilidade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fca8e8cfcaec4a92",
+        "en": "The report was lost.",
+        "pt": "O relatório foi perdido.",
+        "speaker": "A",
+        "next": [
+          "r-26a1f92e14ab4227"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-26a1f92e14ab4227",
+        "en": "Who lost it?",
+        "pt": "Quem o perdeu?",
+        "speaker": "B",
+        "next": [
+          "r-7273774bf56445a7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7273774bf56445a7",
+        "en": "I did.",
+        "pt": "Eu.",
+        "speaker": "A",
+        "next": [
+          "r-89f56cb66e3b445f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-89f56cb66e3b445f",
+        "en": "Then say so.",
+        "pt": "Então diga isso.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u09-voice-exam",
+    "level": "B1",
+    "target": "b1-u09-voice",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-dc83949fe43e4bea",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The plan was approved by ___ (she).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d3d3318e6b9243ff",
+          "value": "her",
+          "variants": [],
+          "why": "Após by use objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5f9c6f5e5ff14fee",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer petição em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b3171eeeaf594787",
+          "value": "petition",
+          "variants": [],
+          "why": "Pedido formal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a5409a7ac39f4dba",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The vote was delayed. O texto revela quem adiou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c455bdc1cf4d4ff5",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Agente omitido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1486b3ccd4b743cb",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma manchete ativa sobre uma decisão do conselho.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b9ed36c53f094c71",
+          "value": "Council rejects proposal.",
+          "variants": [],
+          "why": "Nomeie o responsável e use voz ativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-13f594a5026240f1",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They approved the plan.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0492034666e54f2b",
+          "value": "Eles aprovaram o plano.",
+          "variants": [
+            "Elas aprovaram o plano.",
+            "Aprovaram o plano."
+          ],
+          "why": "They é o agente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bd4efb17aa364967",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem escreveu o texto?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-785747e7a0c14028",
+          "value": "May",
+          "variants": [],
+          "why": "Written by identifica autoria."
+        },
+        "source": "It was written by May and read by Jim."
+      },
+      {
+        "version": 1,
+        "id": "r-a07ddeaf806b4835",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Transforme The letter was sent by Tom em fala ativa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d23ed723f54a4c94",
+          "value": "Tom sent the letter.",
+          "variants": [],
+          "why": "Preserve o tempo."
+        }
+      }
+    ]
+  }
+}

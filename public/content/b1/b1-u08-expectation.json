@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u08-expectation",
+  "level": "B1",
+  "unit": "b1-u08",
+  "title": "Should para expectativa",
+  "pt": "Estimativas de entrega",
+  "objectives": [
+    "Indicar resultado provável",
+    "Distinguir sugestão de previsão"
+  ],
+  "requires": [
+    "b1-u08-impossible"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3b80f3cc0d2446f6",
+      "title": "Para que serve",
+      "body": "Your order should arrive by Friday significa que, se tudo seguir o previsto, o pedido provavelmente chegará até sexta. Ninguém está dando conselho ao pacote. A base é o prazo normal."
+    },
+    {
+      "version": 1,
+      "id": "r-3322b5a6908f411a",
+      "title": "Como usar",
+      "body": "Use should e verbo básico. The repair shouldn't take long expressa expectativa negativa. Should we expect delays? pede uma estimativa. Em uma previsão, apresente o motivo ou a condição."
+    },
+    {
+      "version": 1,
+      "id": "r-b327fa2217d644a1",
+      "title": "Compare e pratique",
+      "body": "You should check the address recomenda uma ação. The address should be correct after the update prevê um resultado. Para garantia explícita, informe que a empresa confirmou o dado em vez de depender de should."
+    }
+  ],
+  "table": [
+    [
+      "prazo",
+      "It should arrive soon."
+    ],
+    [
+      "negativa",
+      "It shouldn't take long."
+    ],
+    [
+      "conselho",
+      "You should call."
+    ]
+  ],
+  "summary": "Use should para o curso esperado dos fatos.",
+  "mistakes": [
+    "Evite should arrives.",
+    "Não trate previsão como promessa."
+  ],
+  "expressions": [
+    "if all goes well",
+    "by then"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0aca6af0c4814b55",
+      "en": "The estimate should help.",
+      "pt": "A estimativa deve ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-b32ff3b932eb4bfd",
+      "en": "We should meet the deadline.",
+      "pt": "Devemos cumprir o prazo."
+    },
+    {
+      "version": 1,
+      "id": "r-a361f7ff88da4601",
+      "en": "Tracking should start soon.",
+      "pt": "O rastreamento deve começar logo."
+    },
+    {
+      "version": 1,
+      "id": "r-34b72b2c6d874716",
+      "en": "The status should change.",
+      "pt": "A situação deve mudar."
+    },
+    {
+      "version": 1,
+      "id": "r-157a2e41c8e549cb",
+      "en": "The delay should be short.",
+      "pt": "O atraso deve ser curto."
+    },
+    {
+      "version": 1,
+      "id": "r-c9f25601271d4ea8",
+      "en": "The batch should be ready.",
+      "pt": "O lote deve estar pronto."
+    },
+    {
+      "version": 1,
+      "id": "r-2fa292d5e71c4094",
+      "en": "Our supplier should reply.",
+      "pt": "Nosso fornecedor deve responder."
+    },
+    {
+      "version": 1,
+      "id": "r-9613933f75304668",
+      "en": "It should be in stock.",
+      "pt": "Deve estar em estoque."
+    },
+    {
+      "version": 1,
+      "id": "r-66c597cfdf4f4cc1",
+      "en": "The replacement should fit.",
+      "pt": "O substituto deve servir."
+    },
+    {
+      "version": 1,
+      "id": "r-fd6766ced6aa4e7c",
+      "en": "She should arrive shortly.",
+      "pt": "Ela deve chegar em breve."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-0baa7e87adaf40c6",
+      "level": "B1",
+      "en": "estimate",
+      "pt": "estimativa",
+      "definition": "Valor aproximado.",
+      "pronunciation": "és-ti-mat",
+      "ipa": "/ˈɛstɪmət/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-0aca6af0c4814b55",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "estimate"
+      ],
+      "collocation": "rough estimate",
+      "usage": "Valor aproximado.",
+      "error": "Não implica garantia.",
+      "tts": "estimate"
+    },
+    {
+      "version": 1,
+      "id": "r-350194bb1bfa4339",
+      "level": "B1",
+      "en": "deadline",
+      "pt": "prazo final",
+      "definition": "Limite para entrega.",
+      "pronunciation": "déd-lain",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-b32ff3b932eb4bfd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deadline"
+      ],
+      "collocation": "meet a deadline",
+      "usage": "Limite para entrega.",
+      "error": "Use by para até.",
+      "tts": "deadline"
+    },
+    {
+      "version": 1,
+      "id": "r-3a17bd1a6c3543bd",
+      "level": "B1",
+      "en": "tracking",
+      "pt": "rastreamento",
+      "definition": "Acompanhamento de envio.",
+      "pronunciation": "tré-king",
+      "ipa": "/ˈtrækɪŋ/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-a361f7ff88da4601",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tracking"
+      ],
+      "collocation": "tracking number",
+      "usage": "Acompanhamento de envio.",
+      "error": "Sem plural neste sentido.",
+      "tts": "tracking"
+    },
+    {
+      "version": 1,
+      "id": "r-861530fdf4834e1b",
+      "level": "B1",
+      "en": "status",
+      "pt": "situação",
+      "definition": "Estado atual.",
+      "pronunciation": "stêi-tas",
+      "ipa": "/ˈsteɪtəs/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-34b72b2c6d874716",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "status"
+      ],
+      "collocation": "order status",
+      "usage": "Estado atual.",
+      "error": "Não confunda com estatística.",
+      "tts": "status"
+    },
+    {
+      "version": 1,
+      "id": "r-8621bccfbe2f409f",
+      "level": "B1",
+      "en": "delay",
+      "pt": "atraso",
+      "definition": "Demora além do previsto.",
+      "pronunciation": "di-lêi",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-157a2e41c8e549cb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "delay"
+      ],
+      "collocation": "slight delay",
+      "usage": "Demora além do previsto.",
+      "error": "Não é cancelamento.",
+      "tts": "delay"
+    },
+    {
+      "version": 1,
+      "id": "r-2f362cdebc6541b9",
+      "level": "B1",
+      "en": "batch",
+      "pt": "lote",
+      "definition": "Grupo processado junto.",
+      "pronunciation": "bétch",
+      "ipa": "/bætʃ/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-c9f25601271d4ea8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "batch"
+      ],
+      "collocation": "next batch",
+      "usage": "Grupo processado junto.",
+      "error": "Plural batches.",
+      "tts": "batch"
+    },
+    {
+      "version": 1,
+      "id": "r-bcdf63aefc1f4173",
+      "level": "B1",
+      "en": "supplier",
+      "pt": "fornecedor",
+      "definition": "Empresa que fornece itens.",
+      "pronunciation": "sa-plái-er",
+      "ipa": "/səˈplaɪər/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-2fa292d5e71c4094",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "supplier"
+      ],
+      "collocation": "local supplier",
+      "usage": "Empresa que fornece itens.",
+      "error": "Não é cliente.",
+      "tts": "supplier"
+    },
+    {
+      "version": 1,
+      "id": "r-468e62fa23954d04",
+      "level": "B1",
+      "en": "stock",
+      "pt": "estoque",
+      "definition": "Mercadoria disponível.",
+      "pronunciation": "stók",
+      "ipa": "/stɑk/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-9613933f75304668",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stock"
+      ],
+      "collocation": "in stock",
+      "usage": "Mercadoria disponível.",
+      "error": "Use in e não on.",
+      "tts": "stock"
+    },
+    {
+      "version": 1,
+      "id": "r-5824f40f950743d5",
+      "level": "B1",
+      "en": "replacement",
+      "pt": "substituto",
+      "definition": "Item enviado no lugar de outro.",
+      "pronunciation": "ri-plêis-mant",
+      "ipa": "/rɪˈpleɪsmənt/",
+      "pos": "substantivo",
+      "category": "Should para expectativa",
+      "example": "r-66c597cfdf4f4cc1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "replacement"
+      ],
+      "collocation": "send a replacement",
+      "usage": "Item enviado no lugar de outro.",
+      "error": "Não implica reembolso.",
+      "tts": "replacement"
+    },
+    {
+      "version": 1,
+      "id": "r-c34a9b51e66046af",
+      "level": "B1",
+      "en": "shortly",
+      "pt": "em breve",
+      "definition": "Dentro de pouco tempo.",
+      "pronunciation": "chórt-li",
+      "ipa": "/ˈʃɔrtli/",
+      "pos": "advérbio",
+      "category": "Should para expectativa",
+      "example": "r-fd6766ced6aa4e7c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortly"
+      ],
+      "collocation": "arrive shortly",
+      "usage": "Dentro de pouco tempo.",
+      "error": "Não é tamanho.",
+      "tts": "shortly"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-a69862eaf8eb46b1",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-0baa7e87adaf40c6",
+      "example": "r-0aca6af0c4814b55",
+      "front": "estimate",
+      "back": "estimativa",
+      "category": "Should para expectativa",
+      "why": "Valor aproximado."
+    },
+    {
+      "version": 1,
+      "id": "r-2a4cf04417654135",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-350194bb1bfa4339",
+      "example": "r-b32ff3b932eb4bfd",
+      "front": "deadline",
+      "back": "prazo final",
+      "category": "Should para expectativa",
+      "why": "Limite para entrega."
+    },
+    {
+      "version": 1,
+      "id": "r-db69841007934259",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-3a17bd1a6c3543bd",
+      "example": "r-a361f7ff88da4601",
+      "front": "tracking",
+      "back": "rastreamento",
+      "category": "Should para expectativa",
+      "why": "Acompanhamento de envio."
+    },
+    {
+      "version": 1,
+      "id": "r-6c8aae7a805f4e24",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-861530fdf4834e1b",
+      "example": "r-34b72b2c6d874716",
+      "front": "status",
+      "back": "situação",
+      "category": "Should para expectativa",
+      "why": "Estado atual."
+    },
+    {
+      "version": 1,
+      "id": "r-3781e2e87d2946eb",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-8621bccfbe2f409f",
+      "example": "r-157a2e41c8e549cb",
+      "front": "delay",
+      "back": "atraso",
+      "category": "Should para expectativa",
+      "why": "Demora além do previsto."
+    },
+    {
+      "version": 1,
+      "id": "r-d2203cb9d7ba43d2",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-2f362cdebc6541b9",
+      "example": "r-c9f25601271d4ea8",
+      "front": "batch",
+      "back": "lote",
+      "category": "Should para expectativa",
+      "why": "Grupo processado junto."
+    },
+    {
+      "version": 1,
+      "id": "r-301c4c24183c4795",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-bcdf63aefc1f4173",
+      "example": "r-2fa292d5e71c4094",
+      "front": "supplier",
+      "back": "fornecedor",
+      "category": "Should para expectativa",
+      "why": "Empresa que fornece itens."
+    },
+    {
+      "version": 1,
+      "id": "r-b4f76bf24f644599",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-468e62fa23954d04",
+      "example": "r-9613933f75304668",
+      "front": "stock",
+      "back": "estoque",
+      "category": "Should para expectativa",
+      "why": "Mercadoria disponível."
+    },
+    {
+      "version": 1,
+      "id": "r-2010704da3a64e30",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-5824f40f950743d5",
+      "example": "r-66c597cfdf4f4cc1",
+      "front": "replacement",
+      "back": "substituto",
+      "category": "Should para expectativa",
+      "why": "Item enviado no lugar de outro."
+    },
+    {
+      "version": 1,
+      "id": "r-2ab7810b2da64a3d",
+      "level": "B1",
+      "lesson": "b1-u08-expectation",
+      "word": "r-c34a9b51e66046af",
+      "example": "r-fd6766ced6aa4e7c",
+      "front": "shortly",
+      "back": "em breve",
+      "category": "Should para expectativa",
+      "why": "Dentro de pouco tempo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-2b104dc24402434e",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escolha",
+      "prompt": "The order should ___ by Friday.",
+      "difficulty": 2,
+      "options": [
+        "arrive",
+        "arrives",
+        "arriving"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1409a2239aef4a49",
+        "value": "arrive",
+        "variants": [],
+        "why": "Use base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "expectation",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0dc624bbe5ec4cd4",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escolha",
+      "prompt": "Which is an expectation?",
+      "difficulty": 2,
+      "options": [
+        "You should rest.",
+        "The paint should dry soon.",
+        "You should apologize."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8fcd54b731cf4884",
+        "value": "The paint should dry soon.",
+        "variants": [],
+        "why": "O tempo de secagem fundamenta previsão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "expectation",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12299097fd284dc5",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escolha",
+      "prompt": "We left early. We ___ be there by noon. Use expectativa.",
+      "difficulty": 2,
+      "options": [
+        "should",
+        "must to",
+        "should to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-64fe69308761425a",
+        "value": "should",
+        "variants": [],
+        "why": "Resultado provável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "expectation",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b1a2b0e85754353",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escolha",
+      "prompt": "The check shouldn't ___ long.",
+      "difficulty": 2,
+      "options": [
+        "taking",
+        "takes",
+        "take"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d5eecdb4afff4ca9",
+        "value": "take",
+        "variants": [],
+        "why": "Base após negativo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "expectation",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8368a36b52e74f92",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escolha",
+      "prompt": "Which promises less certainty?",
+      "difficulty": 2,
+      "options": [
+        "I guarantee delivery today.",
+        "It should arrive today.",
+        "Delivery today is certain."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eff93cc33202498c",
+        "value": "It should arrive today.",
+        "variants": [],
+        "why": "Should deixa margem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "expectation",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a59ce3d8941d460d",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Lacuna",
+      "prompt": "The stock should ___ (last) a week.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-15fe92abf2404012",
+        "value": "last",
+        "variants": [],
+        "why": "Base verbal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "expectation",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b5e1ae80ecef4d1f",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Lacuna",
+      "prompt": "The update shouldn't ___ (cause) delays.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-70fd108b98bc414b",
+        "value": "cause",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "expectation",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b96903215971465f",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Lacuna",
+      "prompt": "Our supplier should ___ (reply) soon.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f0c70994620d4d70",
+        "value": "reply",
+        "variants": [],
+        "why": "Não altere y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "expectation",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94742fab35ef47ba",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Lacuna",
+      "prompt": "Should we ___ (expect) rain?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8aea7ea295b74032",
+        "value": "expect",
+        "variants": [],
+        "why": "Base após sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "expectation",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-16004cda1adb41ac",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escrita",
+      "prompt": "Negue It should take long.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c34e596573c34881",
+        "value": "It shouldn't take long.",
+        "variants": [
+          "It should not take long."
+        ],
+        "why": "Negue o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "expectation",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cf09d58018140c4",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escrita",
+      "prompt": "Corrija She should arrives soon.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2559b0bba3c94d13",
+        "value": "She should arrive soon.",
+        "variants": [],
+        "why": "Retire s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "expectation",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc086232fdc34720",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Escrita",
+      "prompt": "Transforme We should expect delays em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-debe6c2381784881",
+        "value": "Should we expect delays?",
+        "variants": [],
+        "why": "Inverta o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "expectation",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d57ff57ed76a487a",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — O trem deve chegar logo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b2f209dc02d4f42",
+        "value": "The train should arrive soon.",
+        "variants": [
+          "The train should arrive shortly."
+        ],
+        "why": "Previsão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "expectation",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8f02ea4e02b4805",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Tradução",
+      "prompt": "Traduza — It shouldn't be expensive.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b30d9eb0349246d2",
+        "value": "Não deve ser caro.",
+        "variants": [
+          "Não deve ser cara."
+        ],
+        "why": "Expectativa negativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "expectation",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e67c7c43b9448b8",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-expectation",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — Eles devem estar prontos amanhã.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8c6b100361494044",
+        "value": "They should be ready tomorrow.",
+        "variants": [],
+        "why": "Ready acompanha be."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "expectation",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-17ad6a0c50034630",
+    "en": "The first batch should leave today. If traffic is light, the replacement should reach you by noon tomorrow.",
+    "pt": "O primeiro lote deve sair hoje. Se o trânsito estiver leve, o substituto deve chegar até amanhã ao meio-dia."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-0169da3d4aeb44b5",
+    "level": "B1",
+    "title": "Waiting for parts",
+    "en": "The supplier normally delivers within two days. We placed our order on Monday, so the parts should arrive by Wednesday. We can't promise a repair date until we see them.",
+    "pt": "O fornecedor normalmente entrega em dois dias. Fizemos o pedido na segunda, então as peças devem chegar até quarta. Não podemos prometer uma data de reparo até vê-las.",
+    "question": "Qual dia é o limite esperado da entrega?",
+    "answer": {
+      "version": 1,
+      "id": "r-cb4aa7195a044b02",
+      "value": "Quarta.",
+      "variants": [
+        "Quarta-feira.",
+        "Wednesday."
+      ],
+      "why": "Dois dias após segunda."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Dois dias após segunda.",
+    "minutes": 1,
+    "vocabulary": [
+      "estimate",
+      "deadline",
+      "tracking",
+      "status",
+      "delay",
+      "batch",
+      "supplier",
+      "stock",
+      "replacement",
+      "shortly"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-98fe6298a4db4788",
+    "level": "B1",
+    "en": "The repair should cost around fifty pounds, but we'll confirm the price tomorrow.",
+    "pt": "O conserto deve custar cerca de cinquenta libras, mas confirmaremos amanhã.",
+    "question": "O preço está confirmado?",
+    "answer": {
+      "version": 1,
+      "id": "r-624758b291664328",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "Around e should indicam estimativa."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7cc913a9b5ce4fad",
+    "level": "B1",
+    "prompt": "Estime uma entrega e justifique.",
+    "en": "It should arrive today because it left yesterday.",
+    "pt": "Deve chegar hoje porque saiu ontem.",
+    "criteria": [
+      "Dê prazo",
+      "Inclua motivo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "estimate",
+      "deadline",
+      "tracking",
+      "status",
+      "delay",
+      "batch",
+      "supplier",
+      "stock",
+      "replacement",
+      "shortly"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-c357e214324d4adb",
+    "level": "B1",
+    "context": "Oficina",
+    "objective": "Indicar resultado provável;Distinguir sugestão de previsão",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-20eb7a24d1a24249",
+        "en": "When will it be ready?",
+        "pt": "Quando ficará pronto?",
+        "speaker": "A",
+        "next": [
+          "r-476ec7c28a8c433a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-476ec7c28a8c433a",
+        "en": "It should be ready by five.",
+        "pt": "Deve ficar pronto até as cinco.",
+        "speaker": "B",
+        "next": [
+          "r-fe6c9ce3465844e1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fe6c9ce3465844e1",
+        "en": "Is that certain?",
+        "pt": "É certeza?",
+        "speaker": "A",
+        "next": [
+          "r-2f10e5a55b20410f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2f10e5a55b20410f",
+        "en": "I'll confirm at four.",
+        "pt": "Confirmarei às quatro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u08-expectation-exam",
+    "level": "B1",
+    "target": "b1-u08-expectation",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1b4c70e88afe445c",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The file should ___ (open) now.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7cd8b14435c946bd",
+          "value": "open",
+          "variants": [],
+          "why": "Modal pede base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-89224f027e484329",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga em breve usando palavra iniciada por sh.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-60209e0ef3494cbd",
+          "value": "shortly",
+          "variants": [],
+          "why": "Intervalo breve."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a30e03abdb50471b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It should be ready by Friday. Is Friday guaranteed?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7781fff39a104b82",
+          "value": "No.",
+          "variants": [
+            "Não."
+          ],
+          "why": "Should permite dúvida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-61317941dc5e4931",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma previsão negativa sobre a espera.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a1a96ef0fa264421",
+          "value": "It shouldn't take long.",
+          "variants": [],
+          "why": "Use shouldn't mais base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-955d05dfc90d4421",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We should arrive by ten.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5965f5185e1d4c1c",
+          "value": "Devemos chegar até as dez.",
+          "variants": [
+            "Devemos chegar até às dez."
+          ],
+          "why": "By indica limite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0d3e1072898f431b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em que mês a loja deve abrir?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2623dac28eca4ed9",
+          "value": "Maio.",
+          "variants": [
+            "May."
+          ],
+          "why": "May é mês após in."
+        },
+        "source": "The shop should open in May."
+      },
+      {
+        "version": 1,
+        "id": "r-9de3a80834314c2e",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Faça um conselho e uma previsão com should.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-09557aa6c1924c9f",
+          "value": "You should leave now. You should get there by six.",
+          "variants": [],
+          "why": "Diferencie ação recomendada e resultado."
+        }
+      }
+    ]
+  }
+}

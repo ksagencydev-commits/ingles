@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u07-real",
+  "level": "B1",
+  "unit": "b1-u07",
+  "title": "Zero e First Conditional",
+  "pt": "Funcionamento de um ateliê",
+  "objectives": [
+    "Descrever padrões",
+    "Prever consequências"
+  ],
+  "requires": [
+    "b1-u06-adapt"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e2df060feb4c45b6",
+      "title": "Para que serve",
+      "body": "If the ink runs out, the printer stops descreve o funcionamento habitual da impressora. No Zero Conditional, use presente simples tanto na condição quanto no resultado. A tradução pode trazer quando ou sempre que."
+    },
+    {
+      "version": 1,
+      "id": "r-69306c52d2474c3e",
+      "title": "Como usar",
+      "body": "Para uma encomenda específica, diga If the ink runs out tonight, we'll finish tomorrow. No First Conditional, o presente depois de if aponta para o futuro. Will seguido de verbo básico marca a previsão. A condição pode ir ao fim sem vírgula."
+    },
+    {
+      "version": 1,
+      "id": "r-46b3d04b12b1418e",
+      "title": "Compare e pratique",
+      "body": "Compare What happens if it jams? com What will happen if it jams today? A primeira pergunta busca uma regra, a segunda trata de hoje. Na negativa, diga If it doesn't jam, we'll finish early. Não use won't no lugar de doesn't nessa condição comum."
+    }
+  ],
+  "table": [
+    [
+      "If it jams, it stops.",
+      "Se emperra, para."
+    ],
+    [
+      "If it jams, I'll call.",
+      "Se emperrar, vou ligar."
+    ],
+    [
+      "I'll call if it jams.",
+      "Vou ligar se emperrar."
+    ]
+  ],
+  "summary": "Identifique se o resultado é habitual ou previsto.",
+  "mistakes": [
+    "Não use if it will jam nessa previsão.",
+    "Evite will calls."
+  ],
+  "expressions": [
+    "run out of ink",
+    "finish early",
+    "as a rule"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c720dcbaa74149d9",
+      "en": "If ink spills, it stains.",
+      "pt": "Se a tinta derrama, mancha."
+    },
+    {
+      "version": 1,
+      "id": "r-aa4d90c00f384c08",
+      "en": "If it jams, I'll wait.",
+      "pt": "Se emperrar, esperarei."
+    },
+    {
+      "version": 1,
+      "id": "r-4dfc3d1db52144d1",
+      "en": "If the cartridge leaks, call me.",
+      "pt": "Se o cartucho vazar, me ligue."
+    },
+    {
+      "version": 1,
+      "id": "r-73ff359d14b84837",
+      "en": "Wet ink smudges easily.",
+      "pt": "Tinta molhada borra facilmente."
+    },
+    {
+      "version": 1,
+      "id": "r-ae1dcf001cbf44c4",
+      "en": "We'll use glossy paper if possible.",
+      "pt": "Usaremos papel brilhante se possível."
+    },
+    {
+      "version": 1,
+      "id": "r-5e082dfaa7484b46",
+      "en": "If you pack, I'll label.",
+      "pt": "Se você embalar, eu etiqueto."
+    },
+    {
+      "version": 1,
+      "id": "r-b5fee4065df1406b",
+      "en": "The first batch dries quickly.",
+      "pt": "O primeiro lote seca depressa."
+    },
+    {
+      "version": 1,
+      "id": "r-c35339694eec4a01",
+      "en": "Colors fade if exposed to sunlight.",
+      "pt": "Cores desbotam se expostas ao sol."
+    },
+    {
+      "version": 1,
+      "id": "r-800c359c27804a5e",
+      "en": "If a nozzle fails, lines appear.",
+      "pt": "Se um bico falha, aparecem linhas."
+    },
+    {
+      "version": 1,
+      "id": "r-beb97e55addc479e",
+      "en": "I'll trim the edges later.",
+      "pt": "Vou aparar as bordas depois."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-2c64a49f523c49dd",
+      "level": "B1",
+      "en": "ink",
+      "pt": "tinta de impressão",
+      "definition": "Líquido para imprimir.",
+      "pronunciation": "ink",
+      "ipa": "/ɪŋk/",
+      "pos": "substantivo",
+      "category": "Zero e First Conditional",
+      "example": "r-c720dcbaa74149d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ink"
+      ],
+      "collocation": "black ink",
+      "usage": "Líquido para imprimir.",
+      "error": "Geralmente incontável.",
+      "tts": "ink"
+    },
+    {
+      "version": 1,
+      "id": "r-507a89d89841481d",
+      "level": "B1",
+      "en": "jam",
+      "pt": "emperrar",
+      "definition": "Parar por obstrução.",
+      "pronunciation": "djém",
+      "ipa": "/dʒæm/",
+      "pos": "verbo",
+      "category": "Zero e First Conditional",
+      "example": "r-aa4d90c00f384c08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jam"
+      ],
+      "collocation": "jam again",
+      "usage": "Parar por obstrução.",
+      "error": "Dobre m em jammed.",
+      "tts": "jam"
+    },
+    {
+      "version": 1,
+      "id": "r-4700058cb34941f3",
+      "level": "B1",
+      "en": "cartridge",
+      "pt": "cartucho",
+      "definition": "Recipiente de tinta.",
+      "pronunciation": "cár-tridj",
+      "ipa": "/ˈkɑrtrɪdʒ/",
+      "pos": "substantivo",
+      "category": "Zero e First Conditional",
+      "example": "r-4dfc3d1db52144d1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cartridge"
+      ],
+      "collocation": "replace a cartridge",
+      "usage": "Recipiente de tinta.",
+      "error": "Mantenha dge.",
+      "tts": "cartridge"
+    },
+    {
+      "version": 1,
+      "id": "r-707d557581134088",
+      "level": "B1",
+      "en": "smudge",
+      "pt": "borrar",
+      "definition": "Espalhar tinta sem querer.",
+      "pronunciation": "smâdj",
+      "ipa": "/smʌdʒ/",
+      "pos": "verbo",
+      "category": "Zero e First Conditional",
+      "example": "r-73ff359d14b84837",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "smudge"
+      ],
+      "collocation": "smudge the ink",
+      "usage": "Espalhar tinta sem querer.",
+      "error": "Use smudges com he.",
+      "tts": "smudge"
+    },
+    {
+      "version": 1,
+      "id": "r-209ed5bc3b814b18",
+      "level": "B1",
+      "en": "glossy",
+      "pt": "brilhante",
+      "definition": "Com superfície lustrosa.",
+      "pronunciation": "gló-si",
+      "ipa": "/ˈɡlɔsi/",
+      "pos": "adjetivo",
+      "category": "Zero e First Conditional",
+      "example": "r-ae1dcf001cbf44c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "glossy"
+      ],
+      "collocation": "glossy paper",
+      "usage": "Com superfície lustrosa.",
+      "error": "Use dois s.",
+      "tts": "glossy"
+    },
+    {
+      "version": 1,
+      "id": "r-ed9063f7a94a4d44",
+      "level": "B1",
+      "en": "label",
+      "pt": "etiquetar",
+      "definition": "Identificar por escrito.",
+      "pronunciation": "lêi-bal",
+      "ipa": "/ˈleɪbəl/",
+      "pos": "verbo",
+      "category": "Zero e First Conditional",
+      "example": "r-5e082dfaa7484b46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "label"
+      ],
+      "collocation": "label boxes",
+      "usage": "Identificar por escrito.",
+      "error": "Não confunda com table.",
+      "tts": "label"
+    },
+    {
+      "version": 1,
+      "id": "r-14d9e6d0ccdb47a8",
+      "level": "B1",
+      "en": "batch",
+      "pt": "lote",
+      "definition": "Grupo produzido junto.",
+      "pronunciation": "bétch",
+      "ipa": "/bætʃ/",
+      "pos": "substantivo",
+      "category": "Zero e First Conditional",
+      "example": "r-b5fee4065df1406b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "batch"
+      ],
+      "collocation": "first batch",
+      "usage": "Grupo produzido junto.",
+      "error": "Plural batches.",
+      "tts": "batch"
+    },
+    {
+      "version": 1,
+      "id": "r-5d56de238a72421e",
+      "level": "B1",
+      "en": "fade",
+      "pt": "desbotar",
+      "definition": "Perder cor.",
+      "pronunciation": "fêid",
+      "ipa": "/feɪd/",
+      "pos": "verbo",
+      "category": "Zero e First Conditional",
+      "example": "r-c35339694eec4a01",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fade"
+      ],
+      "collocation": "fade slowly",
+      "usage": "Perder cor.",
+      "error": "Retire e em fading.",
+      "tts": "fade"
+    },
+    {
+      "version": 1,
+      "id": "r-24e7f6b61bc14f73",
+      "level": "B1",
+      "en": "nozzle",
+      "pt": "bico",
+      "definition": "Saída de líquido.",
+      "pronunciation": "nó-zal",
+      "ipa": "/ˈnɑzəl/",
+      "pos": "substantivo",
+      "category": "Zero e First Conditional",
+      "example": "r-800c359c27804a5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nozzle"
+      ],
+      "collocation": "blocked nozzle",
+      "usage": "Saída de líquido.",
+      "error": "Use dois z.",
+      "tts": "nozzle"
+    },
+    {
+      "version": 1,
+      "id": "r-023dbf7632964644",
+      "level": "B1",
+      "en": "trim",
+      "pt": "aparar",
+      "definition": "Cortar excessos.",
+      "pronunciation": "trim",
+      "ipa": "/trɪm/",
+      "pos": "verbo",
+      "category": "Zero e First Conditional",
+      "example": "r-beb97e55addc479e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trim"
+      ],
+      "collocation": "trim edges",
+      "usage": "Cortar excessos.",
+      "error": "Dobre m em trimming.",
+      "tts": "trim"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-09edda53addc43b6",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-2c64a49f523c49dd",
+      "example": "r-c720dcbaa74149d9",
+      "front": "ink",
+      "back": "tinta de impressão",
+      "category": "Zero e First Conditional",
+      "why": "Líquido para imprimir."
+    },
+    {
+      "version": 1,
+      "id": "r-51fa844a8fcd488b",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-507a89d89841481d",
+      "example": "r-aa4d90c00f384c08",
+      "front": "jam",
+      "back": "emperrar",
+      "category": "Zero e First Conditional",
+      "why": "Parar por obstrução."
+    },
+    {
+      "version": 1,
+      "id": "r-8906cbc65cc44e59",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-4700058cb34941f3",
+      "example": "r-4dfc3d1db52144d1",
+      "front": "cartridge",
+      "back": "cartucho",
+      "category": "Zero e First Conditional",
+      "why": "Recipiente de tinta."
+    },
+    {
+      "version": 1,
+      "id": "r-63118f17557b49a4",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-707d557581134088",
+      "example": "r-73ff359d14b84837",
+      "front": "smudge",
+      "back": "borrar",
+      "category": "Zero e First Conditional",
+      "why": "Espalhar tinta sem querer."
+    },
+    {
+      "version": 1,
+      "id": "r-73c16601ae4c47b1",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-209ed5bc3b814b18",
+      "example": "r-ae1dcf001cbf44c4",
+      "front": "glossy",
+      "back": "brilhante",
+      "category": "Zero e First Conditional",
+      "why": "Com superfície lustrosa."
+    },
+    {
+      "version": 1,
+      "id": "r-77483beba22f4cb4",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-ed9063f7a94a4d44",
+      "example": "r-5e082dfaa7484b46",
+      "front": "label",
+      "back": "etiquetar",
+      "category": "Zero e First Conditional",
+      "why": "Identificar por escrito."
+    },
+    {
+      "version": 1,
+      "id": "r-866d8d5c4c2e492c",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-14d9e6d0ccdb47a8",
+      "example": "r-b5fee4065df1406b",
+      "front": "batch",
+      "back": "lote",
+      "category": "Zero e First Conditional",
+      "why": "Grupo produzido junto."
+    },
+    {
+      "version": 1,
+      "id": "r-8db723f308e3491d",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-5d56de238a72421e",
+      "example": "r-c35339694eec4a01",
+      "front": "fade",
+      "back": "desbotar",
+      "category": "Zero e First Conditional",
+      "why": "Perder cor."
+    },
+    {
+      "version": 1,
+      "id": "r-a643548945024dcc",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-24e7f6b61bc14f73",
+      "example": "r-800c359c27804a5e",
+      "front": "nozzle",
+      "back": "bico",
+      "category": "Zero e First Conditional",
+      "why": "Saída de líquido."
+    },
+    {
+      "version": 1,
+      "id": "r-04fc6bf8fce343a4",
+      "level": "B1",
+      "lesson": "b1-u07-real",
+      "word": "r-023dbf7632964644",
+      "example": "r-beb97e55addc479e",
+      "front": "trim",
+      "back": "aparar",
+      "category": "Zero e First Conditional",
+      "why": "Cortar excessos."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-763ae3a6a2a347a1",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escolha",
+      "prompt": "General rule — If paper gets wet, it ___.",
+      "difficulty": 2,
+      "options": [
+        "curl",
+        "curls",
+        "curled"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-71bac4ab43b04354",
+        "value": "curls",
+        "variants": [],
+        "why": "Fato recorrente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "real",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-125a7cc777884130",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escolha",
+      "prompt": "If Jo ___ early tomorrow, we'll start.",
+      "difficulty": 2,
+      "options": [
+        "will arrive",
+        "arrives",
+        "arrive"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fd9b8bd192ec44b1",
+        "value": "arrives",
+        "variants": [],
+        "why": "Presente após if."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "real",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-157cd6ede93f4121",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escolha",
+      "prompt": "Which describes one future order?",
+      "difficulty": 2,
+      "options": [
+        "We always print receipts.",
+        "We'll print it if you pay today.",
+        "We printed it."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7209770defaf49ea",
+        "value": "We'll print it if you pay today.",
+        "variants": [],
+        "why": "Today limita o pedido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "real",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61b8436dbf9645b7",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escolha",
+      "prompt": "What will you ___ if it leaks?",
+      "difficulty": 2,
+      "options": [
+        "doing",
+        "does",
+        "do"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7184888d9f3b4bcc",
+        "value": "do",
+        "variants": [],
+        "why": "Will pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "real",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0b32f0dd8c9c4679",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escolha",
+      "prompt": "If a nozzle ___ work, gaps appear.",
+      "difficulty": 2,
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9847665084b74b52",
+        "value": "doesn't",
+        "variants": [],
+        "why": "Singular negativo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "real",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5189ce219469499e",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Lacuna",
+      "prompt": "If he ___ (press) twice, two copies appear.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7b183da7f0224d6c",
+        "value": "presses",
+        "variants": [],
+        "why": "Press recebe es."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "real",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f16b3d6e516445f",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Lacuna",
+      "prompt": "We'll wait if it ___ (rain) tonight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-601da7a8a9af4694",
+        "value": "rains",
+        "variants": [],
+        "why": "Presente na condição."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "real",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ed1a336363694408",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Lacuna",
+      "prompt": "If the ink dries, I ___ (sign, com will) today.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7684f17887c44181",
+        "value": "will sign",
+        "variants": [
+          "'ll sign"
+        ],
+        "why": "Resultado futuro."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "real",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-523be950eb80457e",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Lacuna",
+      "prompt": "What ___ (happen) if customers cancel, as a rule?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e0a1f187435944ad",
+        "value": "happens",
+        "variants": [],
+        "why": "Pergunta sobre rotina."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "real",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c0770590a9bd410d",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escrita",
+      "prompt": "Reordene começando com If — I'll call if it breaks.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82c2d1f1ae1542e7",
+        "value": "If it breaks, I'll call.",
+        "variants": [
+          "If it breaks, I will call."
+        ],
+        "why": "Separe com vírgula."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "real",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-161a7e2e9cbb4ba4",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escrita",
+      "prompt": "Negue a condição com contração — If she pays, we'll print.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5c6eb770751447a3",
+        "value": "If she doesn't pay, we'll print.",
+        "variants": [],
+        "why": "Doesn't mais base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "real",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bd428bb8caa14e08",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Escrita",
+      "prompt": "Transforme em pergunta — They will wait if we ask.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d3a1eaadbf8144d5",
+        "value": "Will they wait if we ask?",
+        "variants": [],
+        "why": "Inverta will e they."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "real",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81882f7925384221",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Tradução",
+      "prompt": "Traduza com fade — As cores desbotam se você lavar isto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-44c9e579939f4b32",
+        "value": "Colors fade if you wash this.",
+        "variants": [
+          "Colours fade if you wash this."
+        ],
+        "why": "Padrão geral."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "real",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-202948ca51034db0",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Tradução",
+      "prompt": "Traduza — If it leaks, I'll stop.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-84e0b25fe8944fd1",
+        "value": "Se vazar, vou parar.",
+        "variants": [
+          "Se vazar, eu paro.",
+          "Se vazar, pararei."
+        ],
+        "why": "Previsão específica."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "real",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9816f88666ff4989",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-real",
+      "kind": "Tradução",
+      "prompt": "Traduza com call — Ligaremos se precisarmos de tinta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4beec502b0b4d76",
+        "value": "We'll call if we need ink.",
+        "variants": [
+          "We will call if we need ink."
+        ],
+        "why": "Need no presente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "real",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-0c76865b2f0b4b45",
+    "en": "If a customer orders more than fifty copies, we usually offer a discount. If you order today, we'll deliver tomorrow too.",
+    "pt": "Se um cliente pede mais de cinquenta cópias, geralmente oferecemos desconto. Se pedir hoje, também entregaremos amanhã."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-6f2634e1ab5e47cc",
+    "level": "B1",
+    "title": "Late order",
+    "en": "Our studio closes automatically if nobody enters for an hour. Tonight, if the driver arrives after closing time, I'll meet him at the side gate with his posters.",
+    "pt": "Nosso estúdio fecha automaticamente se ninguém entrar por uma hora. Hoje, se o motorista chegar depois do fechamento, vou encontrá-lo no portão lateral com os cartazes.",
+    "question": "Onde será o encontro se houver atraso?",
+    "answer": {
+      "version": 1,
+      "id": "r-329a5db1f7d141bf",
+      "value": "No portão lateral.",
+      "variants": [
+        "Portão lateral."
+      ],
+      "why": "Side gate identifica o local."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Side gate identifica o local.",
+    "minutes": 1,
+    "vocabulary": [
+      "ink",
+      "jam",
+      "cartridge",
+      "smudge",
+      "glossy",
+      "label",
+      "batch",
+      "fade",
+      "nozzle",
+      "trim"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-951c442581284e91",
+    "level": "B1",
+    "en": "If the first batch is ready by noon, I'll send it by bike. Otherwise, I'll take it myself.",
+    "pt": "Se o primeiro lote ficar pronto até o meio-dia, vou enviá-lo de bicicleta. Caso contrário, levarei pessoalmente.",
+    "question": "Como será enviado se ficar pronto cedo?",
+    "answer": {
+      "version": 1,
+      "id": "r-894307d279584782",
+      "value": "De bicicleta.",
+      "variants": [
+        "Bicicleta."
+      ],
+      "why": "By bike indica o meio."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-498d962dbb6a403e",
+    "level": "B1",
+    "prompt": "Explique uma regra e um plano do estúdio.",
+    "en": "If ink spills, we clean it up. If it spills today, I'll help.",
+    "pt": "Se a tinta derrama, limpamos. Se derramar hoje, vou ajudar.",
+    "criteria": [
+      "Diferencie hábito e previsão",
+      "Use if"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "ink",
+      "jam",
+      "cartridge",
+      "smudge",
+      "glossy",
+      "label",
+      "batch",
+      "fade",
+      "nozzle",
+      "trim"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-0fff7bc520b842a5",
+    "level": "B1",
+    "context": "Pedido urgente",
+    "objective": "Descrever padrões;Prever consequências",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-2888b46acb7448b0",
+        "en": "What happens if we order online?",
+        "pt": "O que acontece se pedirmos online?",
+        "speaker": "A",
+        "next": [
+          "r-f038118835784217"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f038118835784217",
+        "en": "We send a receipt.",
+        "pt": "Enviamos um recibo.",
+        "speaker": "B",
+        "next": [
+          "r-91177a21016b4f23"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-91177a21016b4f23",
+        "en": "Will you deliver if we pay now?",
+        "pt": "Entregam se pagarmos agora?",
+        "speaker": "A",
+        "next": [
+          "r-9b9c7697acfa44a7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9b9c7697acfa44a7",
+        "en": "Yes, we'll deliver tonight.",
+        "pt": "Sim, entregaremos hoje à noite.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u07-real-exam",
+    "level": "B1",
+    "target": "b1-u07-real",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2d156c0b263d47b3",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — If Pat ___ (agree), we'll start at six.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0b534f23baad48fb",
+          "value": "agrees",
+          "variants": [],
+          "why": "Pat é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5e293e8063f44f54",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa lote de produção?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6d160ee1a98d4ac1",
+          "value": "batch",
+          "variants": [],
+          "why": "Conjunto produzido junto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b1e3c5d63c3b4200",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "If the machine stops, a bell rings. O que toca?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0a1b20d9fec549cb",
+          "value": "Um sino.",
+          "variants": [
+            "Sino.",
+            "Uma campainha."
+          ],
+          "why": "Bell sinaliza a parada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-15e820d156964f47",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma regra de embalagem com if.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5476fe9ffd28494a",
+          "value": "If customers buy glass, we wrap it.",
+          "variants": [],
+          "why": "Use dois presentes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2f5452a0d0944db0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We'll leave if it snows.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-83060c93fb874619",
+          "value": "Sairemos se nevar.",
+          "variants": [
+            "Vamos sair se nevar."
+          ],
+          "why": "Will prevê a saída."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f6e8551dd31c49aa",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas caixas serão enviadas se houver espaço?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4e74b02a8cc43ad",
+          "value": "Quatro.",
+          "variants": [
+            "4"
+          ],
+          "why": "Four é a quantidade."
+        },
+        "source": "If there's room, we'll send four boxes instead of two."
+      },
+      {
+        "version": 1,
+        "id": "r-6d5937b1b04748fc",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Preveja o que fará se o pedido atrasar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-379d04421858404b",
+          "value": "If the order is late, I'll call the shop.",
+          "variants": [],
+          "why": "Use presente e will."
+        }
+      }
+    ]
+  }
+}

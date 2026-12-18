@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b2-u01-simple",
+  "level": "B2",
+  "unit": "b2-u01",
+  "title": "Simple Tenses in Review",
+  "pt": "Cobertura de uma eleição",
+  "objectives": [
+    "Separar fatos e previsões",
+    "Interpretar manchetes"
+  ],
+  "requires": [
+    "b1-u20-challenge"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-cbdddaf206c34013",
+      "title": "Para que serve",
+      "body": "News reports often combine three time frames. The board meets every month describes a regular arrangement. It met yesterday places one meeting in a finished period. It will probably meet again soon expresses a prediction. Em português, observe se há rotina, evento datado ou expectativa."
+    },
+    {
+      "version": 1,
+      "id": "r-3f286621d7904a3f",
+      "title": "Como usar",
+      "body": "Use the base form for the present, adding s for the third person singular. In questions, does and did carry the tense. Compare Does she chair the board? and Did she chair it last year? With be, invert directly. Was she responsible? Após will mantenha o verbo na base."
+    },
+    {
+      "version": 1,
+      "id": "r-52302b29435645de",
+      "title": "Compare e pratique",
+      "body": "A headline such as Mayor wins vote may report a completed event. In the body of the article, write The mayor won the vote on Tuesday. O presente de manchete aproxima o fato do leitor. Não transfira essa convenção automaticamente para um relato pessoal datado."
+    }
+  ],
+  "table": [
+    [
+      "the board meets",
+      "rotina"
+    ],
+    [
+      "the board met",
+      "evento concluído"
+    ],
+    [
+      "the board will meet",
+      "previsão"
+    ],
+    [
+      "board meets today",
+      "agenda ou manchete"
+    ]
+  ],
+  "summary": "Use o gênero e a referência temporal para interpretar formas simples.",
+  "mistakes": [
+    "Evite did she chaired.",
+    "Não suponha que toda manchete esteja no futuro."
+  ],
+  "expressions": [
+    "as a rule",
+    "last quarter",
+    "in all likelihood"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-114379167a0e41f4",
+      "en": "The ballot took place on Friday.",
+      "pt": "A votação ocorreu na sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-ca96582021f841a2",
+      "en": "Who chairs the panel?",
+      "pt": "Quem preside o painel?"
+    },
+    {
+      "version": 1,
+      "id": "r-b8d9054d09dc4f88",
+      "en": "They elected Nina president.",
+      "pt": "Elegeram Nina presidente."
+    },
+    {
+      "version": 1,
+      "id": "r-4645b08d01a74ffb",
+      "en": "Turnout rose last year.",
+      "pt": "O comparecimento aumentou ano passado."
+    },
+    {
+      "version": 1,
+      "id": "r-31de77a70b7c440b",
+      "en": "The poll predicts a tie.",
+      "pt": "A pesquisa prevê empate."
+    },
+    {
+      "version": 1,
+      "id": "r-a68a1edc9c7946e7",
+      "en": "The vote ended in a tie.",
+      "pt": "A votação terminou empatada."
+    },
+    {
+      "version": 1,
+      "id": "r-a12bd7bc7a3840f9",
+      "en": "Each district elects a representative.",
+      "pt": "Cada distrito elege um representante."
+    },
+    {
+      "version": 1,
+      "id": "r-0a9cf3e608074958",
+      "en": "The district will gain a seat.",
+      "pt": "O distrito ganhará uma vaga."
+    },
+    {
+      "version": 1,
+      "id": "r-bd8f7db007234104",
+      "en": "She pledged to listen.",
+      "pt": "Ela prometeu ouvir."
+    },
+    {
+      "version": 1,
+      "id": "r-4e0c27c54bfb4eec",
+      "en": "He won't step down.",
+      "pt": "Ele não deixará o cargo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ddec90f847d74ab2",
+      "level": "B2",
+      "en": "ballot",
+      "pt": "votação",
+      "definition": "Voto por cédula ou processo de votação.",
+      "pronunciation": "bé-lat",
+      "ipa": "/ˈbælət/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-114379167a0e41f4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ballot"
+      ],
+      "collocation": "secret ballot",
+      "usage": "Voto por cédula ou processo de votação.",
+      "error": "Não confunda com ballet.",
+      "tts": "ballot"
+    },
+    {
+      "version": 1,
+      "id": "r-aad679bf55a8481e",
+      "level": "B2",
+      "en": "chair",
+      "pt": "presidir",
+      "definition": "Conduzir reunião.",
+      "pronunciation": "tchér",
+      "ipa": "/tʃɛr/",
+      "pos": "verbo",
+      "category": "Simple Tenses in Review",
+      "example": "r-ca96582021f841a2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chair"
+      ],
+      "collocation": "chair a meeting",
+      "usage": "Conduzir reunião.",
+      "error": "Não exige over.",
+      "tts": "chair"
+    },
+    {
+      "version": 1,
+      "id": "r-dc89b7edb7364594",
+      "level": "B2",
+      "en": "elect",
+      "pt": "eleger",
+      "definition": "Escolher por voto.",
+      "pronunciation": "i-lékt",
+      "ipa": "/ɪˈlɛkt/",
+      "pos": "verbo",
+      "category": "Simple Tenses in Review",
+      "example": "r-b8d9054d09dc4f88",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "elect"
+      ],
+      "collocation": "elect a representative",
+      "usage": "Escolher por voto.",
+      "error": "Não use to antes do cargo direto.",
+      "tts": "elect"
+    },
+    {
+      "version": 1,
+      "id": "r-49110494c59f4b21",
+      "level": "B2",
+      "en": "turnout",
+      "pt": "comparecimento",
+      "definition": "Participação efetiva.",
+      "pronunciation": "târn-aut",
+      "ipa": "/ˈtɝnaʊt/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-4645b08d01a74ffb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "turnout"
+      ],
+      "collocation": "voter turnout",
+      "usage": "Participação efetiva.",
+      "error": "Uma palavra como nome.",
+      "tts": "turnout"
+    },
+    {
+      "version": 1,
+      "id": "r-a7f5ed70d6b143b6",
+      "level": "B2",
+      "en": "poll",
+      "pt": "pesquisa de opinião",
+      "definition": "Consulta de preferências.",
+      "pronunciation": "pôul",
+      "ipa": "/poʊl/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-31de77a70b7c440b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "poll"
+      ],
+      "collocation": "opinion poll",
+      "usage": "Consulta de preferências.",
+      "error": "Não implica resultado oficial.",
+      "tts": "poll"
+    },
+    {
+      "version": 1,
+      "id": "r-242a1af8a3c04621",
+      "level": "B2",
+      "en": "tie",
+      "pt": "empate",
+      "definition": "Igualdade de votos.",
+      "pronunciation": "tái",
+      "ipa": "/taɪ/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-a68a1edc9c7946e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tie"
+      ],
+      "collocation": "end in a tie",
+      "usage": "Igualdade de votos.",
+      "error": "Também gravata.",
+      "tts": "tie"
+    },
+    {
+      "version": 1,
+      "id": "r-b2cd3aa29dea4b46",
+      "level": "B2",
+      "en": "representative",
+      "pt": "representante",
+      "definition": "Pessoa que representa outras.",
+      "pronunciation": "re-pri-zén-ta-tiv",
+      "ipa": "/ˌrɛprɪˈzɛntətɪv/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-a12bd7bc7a3840f9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "representative"
+      ],
+      "collocation": "elected representative",
+      "usage": "Pessoa que representa outras.",
+      "error": "Não é sempre vendedor.",
+      "tts": "representative"
+    },
+    {
+      "version": 1,
+      "id": "r-e8215b0a10a2454c",
+      "level": "B2",
+      "en": "district",
+      "pt": "distrito",
+      "definition": "Divisão territorial.",
+      "pronunciation": "dís-trikt",
+      "ipa": "/ˈdɪstrɪkt/",
+      "pos": "substantivo",
+      "category": "Simple Tenses in Review",
+      "example": "r-0a9cf3e608074958",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "district"
+      ],
+      "collocation": "rural district",
+      "usage": "Divisão territorial.",
+      "error": "Não confunda com distance.",
+      "tts": "district"
+    },
+    {
+      "version": 1,
+      "id": "r-6a49d0f217104446",
+      "level": "B2",
+      "en": "pledge",
+      "pt": "prometer formalmente",
+      "definition": "Assumir compromisso.",
+      "pronunciation": "plédj",
+      "ipa": "/plɛdʒ/",
+      "pos": "verbo",
+      "category": "Simple Tenses in Review",
+      "example": "r-bd8f7db007234104",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pledge"
+      ],
+      "collocation": "pledge support",
+      "usage": "Assumir compromisso.",
+      "error": "Pode receber nome ou to e verbo.",
+      "tts": "pledge"
+    },
+    {
+      "version": 1,
+      "id": "r-7885d2629ca74618",
+      "level": "B2",
+      "en": "step down",
+      "pt": "deixar o cargo",
+      "definition": "Renunciar a uma função.",
+      "pronunciation": "stép daun",
+      "ipa": "/stɛp daʊn/",
+      "pos": "expressão",
+      "category": "Simple Tenses in Review",
+      "example": "r-4e0c27c54bfb4eec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "step down"
+      ],
+      "collocation": "step down as chair",
+      "usage": "Renunciar a uma função.",
+      "error": "Use as para cargo.",
+      "tts": "step down"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-1e6c711fbe154ba7",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-ddec90f847d74ab2",
+      "example": "r-114379167a0e41f4",
+      "front": "ballot",
+      "back": "votação",
+      "category": "Simple Tenses in Review",
+      "why": "Voto por cédula ou processo de votação."
+    },
+    {
+      "version": 1,
+      "id": "r-e273e8bb0bf04641",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-aad679bf55a8481e",
+      "example": "r-ca96582021f841a2",
+      "front": "chair",
+      "back": "presidir",
+      "category": "Simple Tenses in Review",
+      "why": "Conduzir reunião."
+    },
+    {
+      "version": 1,
+      "id": "r-08e5cb47e6b644f2",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-dc89b7edb7364594",
+      "example": "r-b8d9054d09dc4f88",
+      "front": "elect",
+      "back": "eleger",
+      "category": "Simple Tenses in Review",
+      "why": "Escolher por voto."
+    },
+    {
+      "version": 1,
+      "id": "r-59fa755d4d6d4dcf",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-49110494c59f4b21",
+      "example": "r-4645b08d01a74ffb",
+      "front": "turnout",
+      "back": "comparecimento",
+      "category": "Simple Tenses in Review",
+      "why": "Participação efetiva."
+    },
+    {
+      "version": 1,
+      "id": "r-d8ed6499ee8440d6",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-a7f5ed70d6b143b6",
+      "example": "r-31de77a70b7c440b",
+      "front": "poll",
+      "back": "pesquisa de opinião",
+      "category": "Simple Tenses in Review",
+      "why": "Consulta de preferências."
+    },
+    {
+      "version": 1,
+      "id": "r-5b537517aef64336",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-242a1af8a3c04621",
+      "example": "r-a68a1edc9c7946e7",
+      "front": "tie",
+      "back": "empate",
+      "category": "Simple Tenses in Review",
+      "why": "Igualdade de votos."
+    },
+    {
+      "version": 1,
+      "id": "r-add1d45090b945ee",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-b2cd3aa29dea4b46",
+      "example": "r-a12bd7bc7a3840f9",
+      "front": "representative",
+      "back": "representante",
+      "category": "Simple Tenses in Review",
+      "why": "Pessoa que representa outras."
+    },
+    {
+      "version": 1,
+      "id": "r-c75086e2e544499e",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-e8215b0a10a2454c",
+      "example": "r-0a9cf3e608074958",
+      "front": "district",
+      "back": "distrito",
+      "category": "Simple Tenses in Review",
+      "why": "Divisão territorial."
+    },
+    {
+      "version": 1,
+      "id": "r-6096e9c7a114437d",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-6a49d0f217104446",
+      "example": "r-bd8f7db007234104",
+      "front": "pledge",
+      "back": "prometer formalmente",
+      "category": "Simple Tenses in Review",
+      "why": "Assumir compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-fcae8b6926ad44ca",
+      "level": "B2",
+      "lesson": "b2-u01-simple",
+      "word": "r-7885d2629ca74618",
+      "example": "r-4e0c27c54bfb4eec",
+      "front": "step down",
+      "back": "deixar o cargo",
+      "category": "Simple Tenses in Review",
+      "why": "Renunciar a uma função."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-da8ddf87f06e46c2",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escolha",
+      "prompt": "Every district ___ one delegate each spring.",
+      "difficulty": 3,
+      "options": [
+        "elect",
+        "elects",
+        "elected yesterday"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e40be8bb84194285",
+        "value": "elects",
+        "variants": [],
+        "why": "Every district é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "simple",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2c435c4dd2bf430e",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escolha",
+      "prompt": "Did the chair ___ support last night?",
+      "difficulty": 3,
+      "options": [
+        "pledge",
+        "pledged",
+        "pledges"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7eb2ae2b4f9b49eb",
+        "value": "pledge",
+        "variants": [],
+        "why": "Did marca o passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "simple",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fda9e0d34a94d6c",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escolha",
+      "prompt": "Predict tomorrow's outcome with will. Turnout ___ rise.",
+      "difficulty": 3,
+      "options": [
+        "did",
+        "has",
+        "will"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-375d91a1ec114202",
+        "value": "will",
+        "variants": [],
+        "why": "Will precede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "simple",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f7e87918e7a41e6",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escolha",
+      "prompt": "Headline Mayor wins vote. Which sentence fits a dated report?",
+      "difficulty": 3,
+      "options": [
+        "The mayor wins yesterday.",
+        "The mayor won on Friday.",
+        "The mayor has won last Friday."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-29d8db8b81944548",
+        "value": "The mayor won on Friday.",
+        "variants": [],
+        "why": "Data passada pede won."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "simple",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f1570fd9d9fa45a4",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escolha",
+      "prompt": "Which asks about the subject without emphasis?",
+      "difficulty": 3,
+      "options": [
+        "Who chaired the meeting?",
+        "Who did chaired the meeting?",
+        "Who chairs yesterday?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-00e6c1374938420e",
+        "value": "Who chaired the meeting?",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "simple",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de857738f0674a73",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Lacuna",
+      "prompt": "The vote ___ (end) in a tie last week.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5f81b1c97bb84578",
+        "value": "ended",
+        "variants": [],
+        "why": "Passado regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "simple",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ca32224846924b6b",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Lacuna",
+      "prompt": "Each member ___ (have) a vote under current rules.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0cd062b46d5f4489",
+        "value": "has",
+        "variants": [],
+        "why": "Each é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "simple",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c05c36e04174283",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Lacuna",
+      "prompt": "___ she responsible last year? Use be.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-33062dcf5cd945a0",
+        "value": "Was",
+        "variants": [],
+        "why": "Inversão de was."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "simple",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-524657179b294ec1",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Lacuna",
+      "prompt": "The chair won't ___ (resign) this month.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0b1b8821f0084177",
+        "value": "resign",
+        "variants": [],
+        "why": "Modal pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "simple",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-24d7de9291954903",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escrita",
+      "prompt": "Make a neutral question from Lee chaired the debate.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f1b2afc456034cbf",
+        "value": "Did Lee chair the debate?",
+        "variants": [],
+        "why": "Did e base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "simple",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a2ccb8c7ee2147d2",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escrita",
+      "prompt": "Negate The board meets weekly using doesn't.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5fd6cd4cf0e5495b",
+        "value": "The board doesn't meet weekly.",
+        "variants": [],
+        "why": "Retire s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "simple",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4888b89bce444a59",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Escrita",
+      "prompt": "Rewrite the headline Council approves budget as a full sentence ending yesterday. Include the before both nouns.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8d51350f9f96447e",
+        "value": "The council approved the budget yesterday.",
+        "variants": [],
+        "why": "Passe approve ao passado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "simple",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5150fdadddae42ef",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Tradução",
+      "prompt": "Traduza — Turnout rose last year.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b28a86e8555d4547",
+        "value": "O comparecimento aumentou no ano passado.",
+        "variants": [
+          "A participação aumentou no ano passado."
+        ],
+        "why": "Rise tem passado rose."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "simple",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-40db26552ae944e4",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Tradução",
+      "prompt": "Translate using step down — Ela não deixará o cargo.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5ee24561d3e94149",
+        "value": "She won't step down.",
+        "variants": [
+          "She will not step down."
+        ],
+        "why": "Will not nega previsão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "simple",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38b060bb5bc8412a",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-simple",
+      "kind": "Tradução",
+      "prompt": "Traduza — Who chaired the debate?",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e5f858585e9a43ba",
+        "value": "Quem presidiu o debate?",
+        "variants": [
+          "Quem conduziu o debate?"
+        ],
+        "why": "Who é sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "simple",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-920f0b2c3d594d89",
+    "en": "The committee normally meets in public, but it held a private vote last night and will announce the result tomorrow.",
+    "pt": "O comitê normalmente se reúne em público, mas fez uma votação privada ontem à noite e anunciará o resultado amanhã."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b55d32765bf148c4",
+    "level": "B2",
+    "title": "A narrow result",
+    "en": "The association elects a chair every two years. On Monday both candidates received thirty votes. Under the current rules, a second ballot takes place within a week. The secretary expects more members to attend this time, but nobody knows whether turnout will actually rise.",
+    "pt": "A associação elege um presidente a cada dois anos. Na segunda ambos receberam trinta votos. Pelas regras atuais, uma segunda votação ocorre em até uma semana. A secretária espera mais participantes desta vez, mas ninguém sabe se o comparecimento aumentará.",
+    "question": "Which event is required by the rules?",
+    "answer": {
+      "version": 1,
+      "id": "r-fa04242b48034e39",
+      "value": "A second ballot.",
+      "variants": [
+        "A second vote.",
+        "Another ballot."
+      ],
+      "why": "Takes place enuncia uma regra, enquanto expects indica previsão."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Takes place enuncia uma regra, enquanto expects indica previsão.",
+    "minutes": 1,
+    "vocabulary": [
+      "ballot",
+      "chair",
+      "elect",
+      "turnout",
+      "poll",
+      "tie",
+      "representative",
+      "district",
+      "pledge",
+      "step down"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-9cf84feffc944db5",
+    "level": "B2",
+    "en": "The panel meets monthly, but it met twice in March. I doubt it will do that again.",
+    "pt": "O painel se reúne mensalmente, mas se reuniu duas vezes em março. Duvido que isso se repita.",
+    "question": "In which month did the schedule change?",
+    "answer": {
+      "version": 1,
+      "id": "r-3e7af910277246a6",
+      "value": "March.",
+      "variants": [
+        "In March."
+      ],
+      "why": "Twice indica exceção."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fd3d3cfee9454136",
+    "level": "B2",
+    "prompt": "Report a rule, an exception last year and a prediction.",
+    "en": "We elect a chair annually. Last year we held two ballots. I think one will be enough this year.",
+    "pt": "Elegemos um presidente anualmente. Ano passado houve duas votações. Acho que uma bastará neste ano.",
+    "criteria": [
+      "Distinguish three time frames",
+      "Signal uncertainty"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "ballot",
+      "chair",
+      "elect",
+      "turnout",
+      "poll",
+      "tie",
+      "representative",
+      "district",
+      "pledge",
+      "step down"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-78dab703a68740a0",
+    "level": "B2",
+    "context": "News desk",
+    "objective": "Separar fatos e previsões;Interpretar manchetes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-2c751663351f40f5",
+        "en": "Who won yesterday?",
+        "pt": "Quem ganhou ontem?",
+        "speaker": "A",
+        "next": [
+          "r-3626cbbba3e94256"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3626cbbba3e94256",
+        "en": "Nobody. It was a tie.",
+        "pt": "Ninguém. Houve empate.",
+        "speaker": "B",
+        "next": [
+          "r-99f53ce500644304"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-99f53ce500644304",
+        "en": "What happens now?",
+        "pt": "O que acontece agora?",
+        "speaker": "A",
+        "next": [
+          "r-1015a652596e4c24"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1015a652596e4c24",
+        "en": "The rules require another vote.",
+        "pt": "As regras exigem outra votação.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u01-simple-exam",
+    "level": "B2",
+    "target": "b2-u01-simple",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-087fa78bf8dc437c",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Did the council ___ (meet) last Thursday?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2f7fa3b47d9f4e30",
+          "value": "meet",
+          "variants": [],
+          "why": "Did pede base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9b70af3fe682421a",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which noun beginning with t means voter participation?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e9791c73c2b14d28",
+          "value": "turnout",
+          "variants": [],
+          "why": "Total de participantes."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d9c72b93fe4440a6",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Our club meets twice a year. How many regular meetings occur annually?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2ff68466387643ee",
+          "value": "Two.",
+          "variants": [
+            "2"
+          ],
+          "why": "Twice a year indica duas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bddf1e059ee846c9",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Write a headline and a dated opening sentence.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1a5262c14ef144df",
+          "value": "Board elects new chair. The board elected Ava on Monday.",
+          "variants": [],
+          "why": "Use presente na manchete e passado no relato."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5a9105f7c5a549cc",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Translate with elect — Cada distrito elege dois membros.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8b9ce33728454f3a",
+          "value": "Each district elects two members.",
+          "variants": [
+            "Every district elects two members."
+          ],
+          "why": "Each e every exigem singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7e70c3c90a5e4857",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "How many votes separated the candidates?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5a700e9222554131",
+          "value": "One.",
+          "variants": [
+            "1",
+            "One vote."
+          ],
+          "why": "Diferença de um."
+        },
+        "source": "Lee received forty votes and Max received thirty-nine."
+      },
+      {
+        "version": 1,
+        "id": "r-40ce7ac91fe94506",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explain a current rule and predict a change.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c9d02ae016664d56",
+          "value": "We vote in person. I think we'll vote online next year.",
+          "variants": [],
+          "why": "Use presente simples e will."
+        }
+      }
+    ]
+  }
+}

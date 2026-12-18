@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "b1-u14-exam",
+  "level": "B1",
+  "target": "b1-u14",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-a65b9c4bf5b4494a",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — Could you call back her later?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-cf18b08947564053",
+        "value": "Could you call her back later?",
+        "variants": [],
+        "why": "Her entre as partes."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-71b24799ae2f4219",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer colocar o trabalho em dia com catch?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5517b0871b5f4471",
+        "value": "catch up on work",
+        "variants": [
+          "catch up on my work"
+        ],
+        "why": "On antes de work."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e2293dbcc20046c2",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Jo and Sam fell out on Friday but made up on Monday. Quando fizeram as pazes?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-62a8b75470b34446",
+        "value": "Segunda.",
+        "variants": [
+          "Segunda-feira.",
+          "Monday."
+        ],
+        "why": "Made up marca reconciliação."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0152eaf4b11f4af4",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Narre duas etapas de pesquisa e entrega.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-79493655e4bb4615",
+        "value": "I looked up the figures and handed in my report.",
+        "variants": [],
+        "why": "Use duas combinações com passado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a1dbe3b2a6314a95",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Our business took off.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-64aecb6b90224f40",
+        "value": "Nosso negócio decolou.",
+        "variants": [
+          "Nossa empresa decolou.",
+          "Nosso negócio cresceu rapidamente."
+        ],
+        "why": "Business indica sucesso."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e52e92f7d98645ea",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem desligou intencionalmente?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fab55323aa3e4c77",
+        "value": "Ninguém.",
+        "variants": [
+          "Nobody.",
+          "No one."
+        ],
+        "why": "A chamada caiu."
+      },
+      "source": "Neither of us hung up. We got cut off."
+    },
+    {
+      "version": 1,
+      "id": "r-75172782fb4143eb",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Peça para a pessoa falar mais alto e retornar se a ligação cair.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a45516e5b031493b",
+        "value": "Please speak up. If we get cut off, call me back.",
+        "variants": [],
+        "why": "Use três expressões adequadas."
+      }
+    }
+  ]
+}

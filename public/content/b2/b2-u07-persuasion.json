@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b2-u07-persuasion",
+  "level": "B2",
+  "unit": "b2-u07",
+  "title": "Get Someone To Do",
+  "pt": "Convencimento e colaboração",
+  "objectives": [
+    "Expressar esforço",
+    "Usar to antes do verbo"
+  ],
+  "requires": [
+    "b2-u07-delegate"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-361f1b59cb144557",
+      "title": "Para que serve",
+      "body": "We got the owner to extend the deadline suggests we managed to secure the owner's cooperation. It may involve persuasion, a request or simply finding a way. A pessoa depois de got realiza a ação."
+    },
+    {
+      "version": 1,
+      "id": "r-7a7070c6d64c4602",
+      "title": "Como usar",
+      "body": "Use get plus person plus to plus base form. Can you get them to reconsider? Keep to even with pronouns. Compare I had Jo call with I got Jo to call. The first often assigns a task. The second draws attention to obtaining a response."
+    },
+    {
+      "version": 1,
+      "id": "r-fdc3a1695dff49a8",
+      "title": "Compare e pratique",
+      "body": "A negative can occur in different places. I couldn't get him to sign means the attempt failed. I got him not to sign means I persuaded him to avoid signing. Observe o alcance da negação antes de escolher a tradução."
+    }
+  ],
+  "table": [
+    [
+      "get him to sign",
+      "conseguir que assine"
+    ],
+    [
+      "get him not to sign",
+      "convencê-lo a não assinar"
+    ],
+    [
+      "couldn't get him to sign",
+      "não conseguir que assinasse"
+    ]
+  ],
+  "summary": "Get com executor exige to antes do verbo.",
+  "mistakes": [
+    "Evite got them agree.",
+    "Não confunda falha em convencer e convencimento para não agir."
+  ],
+  "expressions": [
+    "manage to",
+    "after several attempts",
+    "eventually"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b6755b232c5e4ca0",
+      "en": "I persuaded Jo to stay.",
+      "pt": "Convenci Jo a ficar."
+    },
+    {
+      "version": 1,
+      "id": "r-acbbef31aefd41d5",
+      "en": "We got them to reconsider.",
+      "pt": "Conseguimos que reconsiderassem."
+    },
+    {
+      "version": 1,
+      "id": "r-369024b911244f11",
+      "en": "I got both sides to compromise.",
+      "pt": "Consegui que ambos cedessem."
+    },
+    {
+      "version": 1,
+      "id": "r-be48a3bf53954218",
+      "en": "He was reluctant to sign.",
+      "pt": "Ele relutava em assinar."
+    },
+    {
+      "version": 1,
+      "id": "r-20f6ca96462a4d0c",
+      "en": "We offered an incentive.",
+      "pt": "Oferecemos um incentivo."
+    },
+    {
+      "version": 1,
+      "id": "r-049d5e15b5384a0d",
+      "en": "We got Ana to endorse it.",
+      "pt": "Conseguimos o apoio público de Ana."
+    },
+    {
+      "version": 1,
+      "id": "r-51618633769d470b",
+      "en": "Can you get them to participate?",
+      "pt": "Consegue que participem?"
+    },
+    {
+      "version": 1,
+      "id": "r-b9706a05c09f472f",
+      "en": "We got the owner to negotiate.",
+      "pt": "Conseguimos que o dono negociasse."
+    },
+    {
+      "version": 1,
+      "id": "r-2721b48903c64118",
+      "en": "I got him to withdraw the offer.",
+      "pt": "Consegui que retirasse a oferta."
+    },
+    {
+      "version": 1,
+      "id": "r-95192f819b2940bd",
+      "en": "They eventually agreed.",
+      "pt": "Por fim concordaram."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-660af0c0a64640a1",
+      "level": "B2",
+      "en": "persuade",
+      "pt": "convencer",
+      "definition": "Levar alguém a agir.",
+      "pronunciation": "per-suêid",
+      "ipa": "/pɚˈsweɪd/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-b6755b232c5e4ca0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "persuade"
+      ],
+      "collocation": "persuade someone to help",
+      "usage": "Levar alguém a agir.",
+      "error": "Use pessoa e to.",
+      "tts": "persuade"
+    },
+    {
+      "version": 1,
+      "id": "r-c3764d80b2e24eee",
+      "level": "B2",
+      "en": "reconsider",
+      "pt": "reconsiderar",
+      "definition": "Avaliar novamente.",
+      "pronunciation": "ri-can-sí-der",
+      "ipa": "/ˌrikənˈsɪdɚ/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-acbbef31aefd41d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reconsider"
+      ],
+      "collocation": "reconsider a decision",
+      "usage": "Avaliar novamente.",
+      "error": "Não exige about.",
+      "tts": "reconsider"
+    },
+    {
+      "version": 1,
+      "id": "r-baeb78a9e8474d72",
+      "level": "B2",
+      "en": "compromise",
+      "pt": "fazer concessões",
+      "definition": "Ceder para chegar a acordo.",
+      "pronunciation": "cóm-pra-maiz",
+      "ipa": "/ˈkɑmprəmaɪz/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-369024b911244f11",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compromise"
+      ],
+      "collocation": "compromise on price",
+      "usage": "Ceder para chegar a acordo.",
+      "error": "Não é sempre compromisso agendado.",
+      "tts": "compromise"
+    },
+    {
+      "version": 1,
+      "id": "r-b0b71214e4c84d77",
+      "level": "B2",
+      "en": "reluctant",
+      "pt": "relutante",
+      "definition": "Pouco disposto.",
+      "pronunciation": "ri-lâk-tant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pos": "adjetivo",
+      "category": "Get Someone To Do",
+      "example": "r-be48a3bf53954218",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reluctant"
+      ],
+      "collocation": "reluctant to sign",
+      "usage": "Pouco disposto.",
+      "error": "Use to para ação.",
+      "tts": "reluctant"
+    },
+    {
+      "version": 1,
+      "id": "r-0a15af95c36b4a98",
+      "level": "B2",
+      "en": "incentive",
+      "pt": "incentivo",
+      "definition": "Motivo para agir.",
+      "pronunciation": "in-sén-tiv",
+      "ipa": "/ɪnˈsɛntɪv/",
+      "pos": "substantivo",
+      "category": "Get Someone To Do",
+      "example": "r-20f6ca96462a4d0c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "incentive"
+      ],
+      "collocation": "offer an incentive",
+      "usage": "Motivo para agir.",
+      "error": "Não é sempre prêmio em dinheiro.",
+      "tts": "incentive"
+    },
+    {
+      "version": 1,
+      "id": "r-90618170cebf496d",
+      "level": "B2",
+      "en": "endorse",
+      "pt": "apoiar publicamente",
+      "definition": "Declarar apoio.",
+      "pronunciation": "in-dórs",
+      "ipa": "/ɪnˈdɔrs/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-049d5e15b5384a0d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "endorse"
+      ],
+      "collocation": "endorse a proposal",
+      "usage": "Declarar apoio.",
+      "error": "Não é sempre comprar.",
+      "tts": "endorse"
+    },
+    {
+      "version": 1,
+      "id": "r-820ddb98e13840b6",
+      "level": "B2",
+      "en": "participate",
+      "pt": "participar",
+      "definition": "Tomar parte.",
+      "pronunciation": "par-tí-si-peit",
+      "ipa": "/pɑrˈtɪsəpeɪt/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-51618633769d470b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "participate"
+      ],
+      "collocation": "participate in a project",
+      "usage": "Tomar parte.",
+      "error": "Use in.",
+      "tts": "participate"
+    },
+    {
+      "version": 1,
+      "id": "r-8de37a531ecc456e",
+      "level": "B2",
+      "en": "negotiate",
+      "pt": "negociar",
+      "definition": "Discutir condições.",
+      "pronunciation": "ni-gôu-shi-eit",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-b9706a05c09f472f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "negotiate"
+      ],
+      "collocation": "negotiate terms",
+      "usage": "Discutir condições.",
+      "error": "Não garante acordo.",
+      "tts": "negotiate"
+    },
+    {
+      "version": 1,
+      "id": "r-1720ee94c1bb41f4",
+      "level": "B2",
+      "en": "withdraw",
+      "pt": "retirar",
+      "definition": "Voltar atrás em oferta.",
+      "pronunciation": "uid-dró",
+      "ipa": "/wɪðˈdrɔ/",
+      "pos": "verbo",
+      "category": "Get Someone To Do",
+      "example": "r-2721b48903c64118",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "withdraw"
+      ],
+      "collocation": "withdraw an offer",
+      "usage": "Voltar atrás em oferta.",
+      "error": "Passado withdrew.",
+      "tts": "withdraw"
+    },
+    {
+      "version": 1,
+      "id": "r-d440aa4c02e64112",
+      "level": "B2",
+      "en": "eventually",
+      "pt": "por fim",
+      "definition": "Depois de algum tempo.",
+      "pronunciation": "i-vén-tchu-a-li",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "pos": "advérbio",
+      "category": "Get Someone To Do",
+      "example": "r-95192f819b2940bd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "eventually"
+      ],
+      "collocation": "eventually agree",
+      "usage": "Depois de algum tempo.",
+      "error": "Não significa ocasionalmente.",
+      "tts": "eventually"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-1681af390a694562",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-660af0c0a64640a1",
+      "example": "r-b6755b232c5e4ca0",
+      "front": "persuade",
+      "back": "convencer",
+      "category": "Get Someone To Do",
+      "why": "Levar alguém a agir."
+    },
+    {
+      "version": 1,
+      "id": "r-36077cd1df5a4d56",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-c3764d80b2e24eee",
+      "example": "r-acbbef31aefd41d5",
+      "front": "reconsider",
+      "back": "reconsiderar",
+      "category": "Get Someone To Do",
+      "why": "Avaliar novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-0fe9033d458c43f0",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-baeb78a9e8474d72",
+      "example": "r-369024b911244f11",
+      "front": "compromise",
+      "back": "fazer concessões",
+      "category": "Get Someone To Do",
+      "why": "Ceder para chegar a acordo."
+    },
+    {
+      "version": 1,
+      "id": "r-e4ea56b5afb54770",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-b0b71214e4c84d77",
+      "example": "r-be48a3bf53954218",
+      "front": "reluctant",
+      "back": "relutante",
+      "category": "Get Someone To Do",
+      "why": "Pouco disposto."
+    },
+    {
+      "version": 1,
+      "id": "r-18871738ddbb4de8",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-0a15af95c36b4a98",
+      "example": "r-20f6ca96462a4d0c",
+      "front": "incentive",
+      "back": "incentivo",
+      "category": "Get Someone To Do",
+      "why": "Motivo para agir."
+    },
+    {
+      "version": 1,
+      "id": "r-0db1439549fb45b7",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-90618170cebf496d",
+      "example": "r-049d5e15b5384a0d",
+      "front": "endorse",
+      "back": "apoiar publicamente",
+      "category": "Get Someone To Do",
+      "why": "Declarar apoio."
+    },
+    {
+      "version": 1,
+      "id": "r-50322fc987604f3c",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-820ddb98e13840b6",
+      "example": "r-51618633769d470b",
+      "front": "participate",
+      "back": "participar",
+      "category": "Get Someone To Do",
+      "why": "Tomar parte."
+    },
+    {
+      "version": 1,
+      "id": "r-f83f28028ece4610",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-8de37a531ecc456e",
+      "example": "r-b9706a05c09f472f",
+      "front": "negotiate",
+      "back": "negociar",
+      "category": "Get Someone To Do",
+      "why": "Discutir condições."
+    },
+    {
+      "version": 1,
+      "id": "r-0e90f54c4cf74a64",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-1720ee94c1bb41f4",
+      "example": "r-2721b48903c64118",
+      "front": "withdraw",
+      "back": "retirar",
+      "category": "Get Someone To Do",
+      "why": "Voltar atrás em oferta."
+    },
+    {
+      "version": 1,
+      "id": "r-ef1add7b9d754069",
+      "level": "B2",
+      "lesson": "b2-u07-persuasion",
+      "word": "r-d440aa4c02e64112",
+      "example": "r-95192f819b2940bd",
+      "front": "eventually",
+      "back": "por fim",
+      "category": "Get Someone To Do",
+      "why": "Depois de algum tempo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7d6ff368a5bf441e",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escolha",
+      "prompt": "We got Leo ___ the proposal.",
+      "difficulty": 3,
+      "options": [
+        "reconsider",
+        "to reconsider",
+        "reconsidered"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-04d5299a0a0f46a3",
+        "value": "to reconsider",
+        "variants": [],
+        "why": "Get pede to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "persuasion",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12c65cd0fd934529",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escolha",
+      "prompt": "Can you get ___ to help? Use they.",
+      "difficulty": 3,
+      "options": [
+        "them",
+        "they",
+        "their"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-136912bbfbdf47cc",
+        "value": "them",
+        "variants": [],
+        "why": "Objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "persuasion",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-57097f2219ab45eb",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escolha",
+      "prompt": "Which means persuasion failed?",
+      "difficulty": 3,
+      "options": [
+        "I got her to stay.",
+        "I got her not to stay.",
+        "I couldn't get her to stay."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fb24e5848add4c63",
+        "value": "I couldn't get her to stay.",
+        "variants": [],
+        "why": "Couldn't nega êxito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "persuasion",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ae1116d7475472b",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escolha",
+      "prompt": "She got her team ___ accept the offer.",
+      "difficulty": 3,
+      "options": [
+        "for",
+        "to",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-10b1e63fed2a45f4",
+        "value": "to",
+        "variants": [],
+        "why": "Liga agente à ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "persuasion",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6b7b6cce2d10482f",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escolha",
+      "prompt": "Which means we persuaded him against signing?",
+      "difficulty": 3,
+      "options": [
+        "We got him not to sign.",
+        "We couldn't get him to sign.",
+        "We got him to sign."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ded466ede179484c",
+        "value": "We got him not to sign.",
+        "variants": [],
+        "why": "Negação da ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "persuasion",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-249773b04ef54d42",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Lacuna",
+      "prompt": "I finally ___ them to agree yesterday. Use get.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8b9d976457e14202",
+        "value": "got",
+        "variants": [],
+        "why": "Passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "persuasion",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-80f52c9b08c54694",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Lacuna",
+      "prompt": "We got ___ (she) to attend.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-265905d67e114f0b",
+        "value": "her",
+        "variants": [],
+        "why": "Pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "persuasion",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e97c645bf2364bef",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Lacuna",
+      "prompt": "Could you get Tim to ___ (call) me?",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-961cb6492a544094",
+        "value": "call",
+        "variants": [],
+        "why": "Base após to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "persuasion",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-363df6360dbb4974",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Lacuna",
+      "prompt": "They got us ___ participate. Use infinitive marker.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a793397e9be402d",
+        "value": "to",
+        "variants": [],
+        "why": "Get someone to do."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "persuasion",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8e6219aae684197",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escrita",
+      "prompt": "Correct I got him help us.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b8d909d8b51b4d07",
+        "value": "I got him to help us.",
+        "variants": [],
+        "why": "Inclua to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "persuasion",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a1622c96b0c44a9f",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escrita",
+      "prompt": "Change I had Ben call to a past construction with get.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-33c558d359ff460a",
+        "value": "I got Ben to call.",
+        "variants": [],
+        "why": "Acrescente to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "persuasion",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e0e9d24b5554e29",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Escrita",
+      "prompt": "Negate only the final action in I got Lee to sign, using not before to.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-19487cb0f4f24465",
+        "value": "I got Lee not to sign.",
+        "variants": [],
+        "why": "Not antes do infinitivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "persuasion",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08b931091cbe4f2c",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Tradução",
+      "prompt": "Traduza — We got them to agree.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b214ae1e2f7f4802",
+        "value": "Conseguimos que concordassem.",
+        "variants": [
+          "Conseguimos que eles concordassem.",
+          "Fizemos com que concordassem."
+        ],
+        "why": "Êxito em obter acordo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "persuasion",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0907b7dd28e049de",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Tradução",
+      "prompt": "Translate with got — Consegui que Ana esperasse.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c7aab3f6762b4974",
+        "value": "I got Ana to wait.",
+        "variants": [],
+        "why": "To wait após Ana."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "persuasion",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-424982b254ad4a02",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-persuasion",
+      "kind": "Tradução",
+      "prompt": "Traduza — I couldn't get him to stay.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ab92b32570d94ad5",
+        "value": "Não consegui que ele ficasse.",
+        "variants": [
+          "Não consegui convencê-lo a ficar."
+        ],
+        "why": "Tentativa sem sucesso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "persuasion",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5ebc4b1365cc4b10",
+    "en": "After several calls, we got the landlord to reconsider the rent, but we couldn't get him to repair the lift.",
+    "pt": "Depois de várias ligações, conseguimos que o proprietário reconsiderasse o aluguel, mas não que consertasse o elevador."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-efa7055960c04128",
+    "level": "B2",
+    "title": "A reluctant guest",
+    "en": "The author was reluctant to travel for a single event. We got her to participate by offering a video call instead. She agreed to answer questions for twenty minutes but declined our request to record the conversation.",
+    "pt": "A autora relutava em viajar para um único evento. Conseguimos sua participação oferecendo uma videochamada. Ela aceitou responder perguntas por vinte minutos, mas recusou nosso pedido de gravar a conversa.",
+    "question": "What alternative made participation possible?",
+    "answer": {
+      "version": 1,
+      "id": "r-00c349030fef452d",
+      "value": "A video call.",
+      "variants": [
+        "Video call.",
+        "A video conference."
+      ],
+      "why": "By offering explica o meio."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "By offering explica o meio.",
+    "minutes": 1,
+    "vocabulary": [
+      "persuade",
+      "reconsider",
+      "compromise",
+      "reluctant",
+      "incentive",
+      "endorse",
+      "participate",
+      "negotiate",
+      "withdraw",
+      "eventually"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5633f8f7b706449d",
+    "level": "B2",
+    "en": "We got the shop to exchange the lamp, but they wouldn't refund the delivery fee.",
+    "pt": "Conseguimos que a loja trocasse a luminária, mas não quiseram devolver o frete.",
+    "question": "What was exchanged?",
+    "answer": {
+      "version": 1,
+      "id": "r-17a9e254755746c1",
+      "value": "A lamp.",
+      "variants": [
+        "The lamp.",
+        "Lamp."
+      ],
+      "why": "Exchange refere-se à luminária."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8e89d918d9cd4f27",
+    "level": "B2",
+    "prompt": "Explain one successful request and one failed attempt.",
+    "en": "I got them to change the date, but I couldn't get them to reduce the fee.",
+    "pt": "Consegui que mudassem a data, mas não que reduzissem a taxa.",
+    "criteria": [
+      "Contrast outcomes",
+      "Use to twice"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "persuade",
+      "reconsider",
+      "compromise",
+      "reluctant",
+      "incentive",
+      "endorse",
+      "participate",
+      "negotiate",
+      "withdraw",
+      "eventually"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-111a7f249bf044c4",
+    "level": "B2",
+    "context": "After negotiations",
+    "objective": "Expressar esforço;Usar to antes do verbo",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-15b8ad6b61144663",
+        "en": "Did they agree?",
+        "pt": "Concordaram?",
+        "speaker": "A",
+        "next": [
+          "r-fd92507e7bf5412b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fd92507e7bf5412b",
+        "en": "I got them to reconsider.",
+        "pt": "Consegui que reconsiderassem.",
+        "speaker": "B",
+        "next": [
+          "r-7e0238d9e58d477b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7e0238d9e58d477b",
+        "en": "So is it settled?",
+        "pt": "Então está resolvido?",
+        "speaker": "A",
+        "next": [
+          "r-3fd42a9f3d084bdc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3fd42a9f3d084bdc",
+        "en": "Not yet.",
+        "pt": "Ainda não.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u07-persuasion-exam",
+    "level": "B2",
+    "target": "b2-u07-persuasion",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-21d52dd564694dfb",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete She got us ___ reconsider the price.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e7a4ac034ea74cba",
+          "value": "to",
+          "variants": [],
+          "why": "Infinitivo com to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-207499a137d14160",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which adverb meaning in the end resembles eventualmente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-66459308785e4790",
+          "value": "eventually",
+          "variants": [],
+          "why": "Falso cognato."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f213f72ab91746e6",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I got him not to leave. Did persuasion succeed?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-93bf91a16eea47de",
+          "value": "Yes.",
+          "variants": [
+            "Yes, it did."
+          ],
+          "why": "Convenceu a ficar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-60f99725af194ffc",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Write about persuading a friend to join a club.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-78b33b23fa184892",
+          "value": "I got a friend to join our club.",
+          "variants": [],
+          "why": "Inclua executor e to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e7e7982d7004727",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They eventually agreed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-38517aec8b6247eb",
+          "value": "Por fim concordaram.",
+          "variants": [
+            "Finalmente concordaram.",
+            "Eles acabaram concordando."
+          ],
+          "why": "Eventually significa ao final."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-216217ef364142a6",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Who agreed to help?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-03aa8c0548b24a96",
+          "value": "Rosa",
+          "variants": [],
+          "why": "Rosa é executora."
+        },
+        "source": "I got Rosa to help, but Dan refused."
+      },
+      {
+        "version": 1,
+        "id": "r-cb900030b4e54e58",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Ask a colleague to get a supplier to call.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3fb14f3f462d4871",
+          "value": "Can you get the supplier to call?",
+          "variants": [],
+          "why": "Use get e to."
+        }
+      }
+    ]
+  }
+}

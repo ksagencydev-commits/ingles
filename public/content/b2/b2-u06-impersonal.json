@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b2-u06-impersonal",
+  "level": "B2",
+  "unit": "b2-u06",
+  "title": "Impersonal Passive",
+  "pt": "Notícias e atribuição",
+  "objectives": [
+    "Relatar alegações",
+    "Preservar incerteza"
+  ],
+  "requires": [
+    "b2-u06-recipients"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-09d4d0554832433b",
+      "title": "Para que serve",
+      "body": "It is believed that the old theatre will reopen reports a belief without naming the people who hold it. Here, it fills the subject position without referring to a particular thing. Em português podemos usar Acredita-se que ou Segundo se acredita."
+    },
+    {
+      "version": 1,
+      "id": "r-8ad9008a338244de",
+      "title": "Como usar",
+      "body": "Use it plus a form of be, a reporting participle and a that clause. It was reported that the roof had collapsed. The reporting time and event time are separate. Was reported situa a notícia e had collapsed indica o fato relatado como anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-e6b1910f94b9403c",
+      "title": "Compare e pratique",
+      "body": "Compare It is claimed that sales doubled with Sales doubled. The first attributes the claim, while the second presents it directly. Se a identidade da fonte for importante, prefira The director claims that. Uma passiva não comprova a alegação."
+    }
+  ],
+  "table": [
+    [
+      "belief",
+      "It is believed that..."
+    ],
+    [
+      "past report",
+      "It was reported that..."
+    ],
+    [
+      "expectation",
+      "It is expected that..."
+    ]
+  ],
+  "summary": "Match the strength of the reporting verb to the evidence.",
+  "mistakes": [
+    "Não use Is believed sem it.",
+    "Não trate reported como prova."
+  ],
+  "expressions": [
+    "according to initial reports",
+    "so far"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-450178f6cd0348b1",
+      "en": "It is alleged that funds were missing.",
+      "pt": "Alega-se que faltava dinheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-318b78d94cf44d51",
+      "en": "The vote was reportedly delayed.",
+      "pt": "Segundo relatos, a votação foi adiada."
+    },
+    {
+      "version": 1,
+      "id": "r-3a2242b63e06442f",
+      "en": "It is estimated that costs will rise.",
+      "pt": "Estima-se que os custos subirão."
+    },
+    {
+      "version": 1,
+      "id": "r-7e1a4422282f44ee",
+      "en": "It is predicted that demand will grow.",
+      "pt": "Prevê-se aumento da demanda."
+    },
+    {
+      "version": 1,
+      "id": "r-b0fed19e997e45f0",
+      "en": "Damage is being assessed.",
+      "pt": "Os danos estão sendo avaliados."
+    },
+    {
+      "version": 1,
+      "id": "r-bfbaa52555724aa0",
+      "en": "It is rumoured that she will resign.",
+      "pt": "Há boatos de que ela irá renunciar."
+    },
+    {
+      "version": 1,
+      "id": "r-63f2b148ec304bb2",
+      "en": "The report remains unconfirmed.",
+      "pt": "O relato segue sem confirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-d44d5a3e11444c63",
+      "en": "A spokesperson confirmed the date.",
+      "pt": "Uma porta-voz confirmou a data."
+    },
+    {
+      "version": 1,
+      "id": "r-582bf3eb18e24da5",
+      "en": "A statement has been issued.",
+      "pt": "Foi emitida uma declaração."
+    },
+    {
+      "version": 1,
+      "id": "r-7408cce892314e7d",
+      "en": "Clear attribution matters.",
+      "pt": "Atribuir a fonte importa."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-e90d0c1bf25c4614",
+      "level": "B2",
+      "en": "allege",
+      "pt": "alegar",
+      "definition": "Apresentar alegação não comprovada.",
+      "pronunciation": "a-lédj",
+      "ipa": "/əˈlɛdʒ/",
+      "pos": "verbo",
+      "category": "Impersonal Passive",
+      "example": "r-450178f6cd0348b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "allege"
+      ],
+      "collocation": "it is alleged that",
+      "usage": "Apresentar alegação não comprovada.",
+      "error": "Não implica culpa comprovada.",
+      "tts": "allege"
+    },
+    {
+      "version": 1,
+      "id": "r-dd116367267e4d95",
+      "level": "B2",
+      "en": "reportedly",
+      "pt": "segundo relatos",
+      "definition": "Marca origem indireta.",
+      "pronunciation": "ri-pór-ti-dli",
+      "ipa": "/rɪˈpɔrtɪdli/",
+      "pos": "advérbio",
+      "category": "Impersonal Passive",
+      "example": "r-318b78d94cf44d51",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reportedly"
+      ],
+      "collocation": "reportedly delayed",
+      "usage": "Marca origem indireta.",
+      "error": "Não é confirmação.",
+      "tts": "reportedly"
+    },
+    {
+      "version": 1,
+      "id": "r-d38fec5fce054f14",
+      "level": "B2",
+      "en": "estimate",
+      "pt": "estimar",
+      "definition": "Calcular aproximadamente.",
+      "pronunciation": "és-ta-meit",
+      "ipa": "/ˈɛstəmeɪt/",
+      "pos": "verbo",
+      "category": "Impersonal Passive",
+      "example": "r-3a2242b63e06442f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "estimate"
+      ],
+      "collocation": "estimate costs",
+      "usage": "Calcular aproximadamente.",
+      "error": "Verbo termina em eit.",
+      "tts": "estimate"
+    },
+    {
+      "version": 1,
+      "id": "r-3c413064e4724edc",
+      "level": "B2",
+      "en": "predict",
+      "pt": "prever",
+      "definition": "Antecipar resultado.",
+      "pronunciation": "pri-díct",
+      "ipa": "/prɪˈdɪkt/",
+      "pos": "verbo",
+      "category": "Impersonal Passive",
+      "example": "r-7e1a4422282f44ee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "predict"
+      ],
+      "collocation": "predict growth",
+      "usage": "Antecipar resultado.",
+      "error": "Não é garantia.",
+      "tts": "predict"
+    },
+    {
+      "version": 1,
+      "id": "r-bdb1856373ca4b7b",
+      "level": "B2",
+      "en": "assess",
+      "pt": "avaliar",
+      "definition": "Examinar extensão.",
+      "pronunciation": "a-sés",
+      "ipa": "/əˈsɛs/",
+      "pos": "verbo",
+      "category": "Impersonal Passive",
+      "example": "r-b0fed19e997e45f0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assess"
+      ],
+      "collocation": "assess damage",
+      "usage": "Examinar extensão.",
+      "error": "Não confunda com access.",
+      "tts": "assess"
+    },
+    {
+      "version": 1,
+      "id": "r-d51ec096c6d14886",
+      "level": "B2",
+      "en": "rumour",
+      "pt": "boato",
+      "definition": "Relato sem confirmação.",
+      "pronunciation": "rú-mer",
+      "ipa": "/ˈruːmər/",
+      "pos": "substantivo",
+      "category": "Impersonal Passive",
+      "example": "r-bfbaa52555724aa0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rumour"
+      ],
+      "collocation": "spread a rumour",
+      "usage": "Relato sem confirmação.",
+      "error": "Nos EUA rumor.",
+      "tts": "rumour"
+    },
+    {
+      "version": 1,
+      "id": "r-90bc51da71da49e3",
+      "level": "B2",
+      "en": "unconfirmed",
+      "pt": "não confirmado",
+      "definition": "Ainda sem comprovação.",
+      "pronunciation": "an-can-fêrmd",
+      "ipa": "/ˌʌnkənˈfɜrmd/",
+      "pos": "adjetivo",
+      "category": "Impersonal Passive",
+      "example": "r-63f2b148ec304bb2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unconfirmed"
+      ],
+      "collocation": "unconfirmed report",
+      "usage": "Ainda sem comprovação.",
+      "error": "Não é necessariamente falso.",
+      "tts": "unconfirmed"
+    },
+    {
+      "version": 1,
+      "id": "r-96f2a0b73f584e24",
+      "level": "B2",
+      "en": "spokesperson",
+      "pt": "porta-voz",
+      "definition": "Quem representa instituição.",
+      "pronunciation": "spôuks-per-san",
+      "ipa": "/ˈspoʊkspɜrsən/",
+      "pos": "substantivo",
+      "category": "Impersonal Passive",
+      "example": "r-d44d5a3e11444c63",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spokesperson"
+      ],
+      "collocation": "official spokesperson",
+      "usage": "Quem representa instituição.",
+      "error": "Uma pessoa, não a instituição.",
+      "tts": "spokesperson"
+    },
+    {
+      "version": 1,
+      "id": "r-30943ff3abe64dd7",
+      "level": "B2",
+      "en": "statement",
+      "pt": "declaração",
+      "definition": "Mensagem formal.",
+      "pronunciation": "stêit-mant",
+      "ipa": "/ˈsteɪtmənt/",
+      "pos": "substantivo",
+      "category": "Impersonal Passive",
+      "example": "r-582bf3eb18e24da5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "statement"
+      ],
+      "collocation": "issue a statement",
+      "usage": "Mensagem formal.",
+      "error": "Nem sempre fato comprovado.",
+      "tts": "statement"
+    },
+    {
+      "version": 1,
+      "id": "r-d460183de0014b68",
+      "level": "B2",
+      "en": "attribution",
+      "pt": "atribuição",
+      "definition": "Identificação de origem.",
+      "pronunciation": "a-tri-biú-chan",
+      "ipa": "/ˌætrɪˈbjuːʃən/",
+      "pos": "substantivo",
+      "category": "Impersonal Passive",
+      "example": "r-7408cce892314e7d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attribution"
+      ],
+      "collocation": "clear attribution",
+      "usage": "Identificação de origem.",
+      "error": "Não é prova automática.",
+      "tts": "attribution"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-17489656e16d459c",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-e90d0c1bf25c4614",
+      "example": "r-450178f6cd0348b1",
+      "front": "allege",
+      "back": "alegar",
+      "category": "Impersonal Passive",
+      "why": "Apresentar alegação não comprovada."
+    },
+    {
+      "version": 1,
+      "id": "r-753de7c27fd04f19",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-dd116367267e4d95",
+      "example": "r-318b78d94cf44d51",
+      "front": "reportedly",
+      "back": "segundo relatos",
+      "category": "Impersonal Passive",
+      "why": "Marca origem indireta."
+    },
+    {
+      "version": 1,
+      "id": "r-cba31011d260437e",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-d38fec5fce054f14",
+      "example": "r-3a2242b63e06442f",
+      "front": "estimate",
+      "back": "estimar",
+      "category": "Impersonal Passive",
+      "why": "Calcular aproximadamente."
+    },
+    {
+      "version": 1,
+      "id": "r-34dea94f6d31402c",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-3c413064e4724edc",
+      "example": "r-7e1a4422282f44ee",
+      "front": "predict",
+      "back": "prever",
+      "category": "Impersonal Passive",
+      "why": "Antecipar resultado."
+    },
+    {
+      "version": 1,
+      "id": "r-8e36ba918813463c",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-bdb1856373ca4b7b",
+      "example": "r-b0fed19e997e45f0",
+      "front": "assess",
+      "back": "avaliar",
+      "category": "Impersonal Passive",
+      "why": "Examinar extensão."
+    },
+    {
+      "version": 1,
+      "id": "r-2365667f27b040bd",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-d51ec096c6d14886",
+      "example": "r-bfbaa52555724aa0",
+      "front": "rumour",
+      "back": "boato",
+      "category": "Impersonal Passive",
+      "why": "Relato sem confirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-da363f63297e42e7",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-90bc51da71da49e3",
+      "example": "r-63f2b148ec304bb2",
+      "front": "unconfirmed",
+      "back": "não confirmado",
+      "category": "Impersonal Passive",
+      "why": "Ainda sem comprovação."
+    },
+    {
+      "version": 1,
+      "id": "r-662f5228758d449f",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-96f2a0b73f584e24",
+      "example": "r-d44d5a3e11444c63",
+      "front": "spokesperson",
+      "back": "porta-voz",
+      "category": "Impersonal Passive",
+      "why": "Quem representa instituição."
+    },
+    {
+      "version": 1,
+      "id": "r-7fa5cde6fc254c44",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-30943ff3abe64dd7",
+      "example": "r-582bf3eb18e24da5",
+      "front": "statement",
+      "back": "declaração",
+      "category": "Impersonal Passive",
+      "why": "Mensagem formal."
+    },
+    {
+      "version": 1,
+      "id": "r-24a09e9ef5d948f3",
+      "level": "B2",
+      "lesson": "b2-u06-impersonal",
+      "word": "r-d460183de0014b68",
+      "example": "r-7408cce892314e7d",
+      "front": "attribution",
+      "back": "atribuição",
+      "category": "Impersonal Passive",
+      "why": "Identificação de origem."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-1c1e4a567172438a",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escolha",
+      "prompt": "___ is believed that the hall will reopen.",
+      "difficulty": 3,
+      "options": [
+        "There",
+        "It",
+        "They"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5f1b7d32abac4ae7",
+        "value": "It",
+        "variants": [],
+        "why": "Sujeito formal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impersonal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efcbe136ee2048e0",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escolha",
+      "prompt": "It was ___ that the price had changed.",
+      "difficulty": 3,
+      "options": [
+        "report",
+        "reported",
+        "reporting"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8b1539fb3980450c",
+        "value": "reported",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impersonal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6db62dc856c14fd0",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escolha",
+      "prompt": "Which presents a claim without endorsing it directly?",
+      "difficulty": 3,
+      "options": [
+        "Costs fell.",
+        "Costs definitely fell.",
+        "It is claimed that costs fell."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e849e342e1414b00",
+        "value": "It is claimed that costs fell.",
+        "variants": [],
+        "why": "Atribuição explícita."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impersonal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-90350b4c0b254b4d",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escolha",
+      "prompt": "Which names the source most clearly?",
+      "difficulty": 3,
+      "options": [
+        "It is said to be ready.",
+        "The mayor says the project is ready.",
+        "People say it is ready."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-49947c5ddecc48f3",
+        "value": "The mayor says the project is ready.",
+        "variants": [],
+        "why": "Fonte identificada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impersonal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-84accc2806464223",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escolha",
+      "prompt": "It is expected ___ sales will recover.",
+      "difficulty": 3,
+      "options": [
+        "that",
+        "to",
+        "what"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-98994f39b9704848",
+        "value": "that",
+        "variants": [],
+        "why": "Conector oracional."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impersonal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-684fd9dc5dbd4ff9",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Lacuna",
+      "prompt": "It is ___ (believe) that the road is safe.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-61a2bb5eb3e744ba",
+        "value": "believed",
+        "variants": [],
+        "why": "Particípio regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impersonal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-391137165eec4534",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Lacuna",
+      "prompt": "It was ___ (say) that he had resigned.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-62a45e2b205f46b8",
+        "value": "said",
+        "variants": [],
+        "why": "Irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impersonal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c3270270331435c",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Lacuna",
+      "prompt": "It ___ (be, passado) reported that rain had stopped.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0b7224d3588b49ac",
+        "value": "was",
+        "variants": [],
+        "why": "It singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impersonal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0face14e315e4b53",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Lacuna",
+      "prompt": "It is ___ (estimate) that ten places remain.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-df7ef2c63c59488e",
+        "value": "estimated",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impersonal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-369c1e81cf38433f",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escrita",
+      "prompt": "Begin with It — People say that the hall is empty.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2180f234140b4a38",
+        "value": "It is said that the hall is empty.",
+        "variants": [],
+        "why": "Passiva impessoal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impersonal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f74189342bdd46ca",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escrita",
+      "prompt": "Begin with It — They reported that the ship had arrived.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1bc1d45bb8b34dc6",
+        "value": "It was reported that the ship had arrived.",
+        "variants": [],
+        "why": "Preserve passado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impersonal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b39166d2d61d4f39",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Escrita",
+      "prompt": "Correct Is expected that demand will rise.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-750ae38cf62a4dcb",
+        "value": "It is expected that demand will rise.",
+        "variants": [],
+        "why": "Inclua sujeito formal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impersonal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d8354e7129ea4f8a",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Tradução",
+      "prompt": "Traduza com It is believed — Acredita-se que o autor mora aqui.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a2f8df6242c4e40",
+        "value": "It is believed that the author lives here.",
+        "variants": [],
+        "why": "Use oração completa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impersonal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbc3f749f92d4e4b",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Tradução",
+      "prompt": "Traduza — It was reported that the road was closed.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4a47b4400e824398",
+        "value": "Foi informado que a estrada estava fechada.",
+        "variants": [
+          "Noticiou-se que a estrada estava fechada.",
+          "Foi noticiado que a estrada estava fechada."
+        ],
+        "why": "Relato passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impersonal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-12ecda062e4f4642",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-impersonal",
+      "kind": "Tradução",
+      "prompt": "Traduza com estimate na passiva impessoal — Estima-se que dez vagas restam.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6b74951805cd4328",
+        "value": "It is estimated that ten places remain.",
+        "variants": [
+          "It is estimated that ten spots remain."
+        ],
+        "why": "That introduz estimativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impersonal",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1676a2e2b49b4a28",
+    "en": "It was initially reported that the entire building had been sold. A spokesperson later confirmed that only the ground floor had changed hands.",
+    "pt": "Inicialmente noticiou-se que todo o prédio fora vendido. Depois uma porta-voz confirmou que só o térreo havia mudado de dono."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-6b6400f8f6954361",
+    "level": "B2",
+    "title": "Conflicting reports",
+    "en": "It is rumoured that a new gallery will open in the station. The operator has confirmed that a room is available but has denied signing any lease. The proposed opening date remains unconfirmed.",
+    "pt": "Há boatos de que uma nova galeria abrirá na estação. A operadora confirmou que há uma sala disponível, mas negou ter assinado contrato. A data proposta segue sem confirmação.",
+    "question": "Has the operator confirmed a lease?",
+    "answer": {
+      "version": 1,
+      "id": "r-9ae7bea534ca4a23",
+      "value": "No.",
+      "variants": [
+        "Não."
+      ],
+      "why": "Denied signing exclui confirmação."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Denied signing exclui confirmação.",
+    "minutes": 1,
+    "vocabulary": [
+      "allege",
+      "reportedly",
+      "estimate",
+      "predict",
+      "assess",
+      "rumour",
+      "unconfirmed",
+      "spokesperson",
+      "statement",
+      "attribution"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-66f2106771314e09",
+    "level": "B2",
+    "en": "It is estimated that eighty people attended, although only sixty signed the register.",
+    "pt": "Estima-se que oitenta pessoas compareceram, embora apenas sessenta tenham assinado a lista.",
+    "question": "How many signed the register?",
+    "answer": {
+      "version": 1,
+      "id": "r-1a4dd1d73f2e413f",
+      "value": "Sixty.",
+      "variants": [
+        "60"
+      ],
+      "why": "Eighty é estimativa de presença."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d7843de8712041ea",
+    "level": "B2",
+    "prompt": "State a rumour and then identify a confirmed fact.",
+    "en": "It is rumoured that classes will move online. The school has confirmed only a timetable change.",
+    "pt": "Há boatos de que as aulas passarão para a internet. A escola só confirmou mudança no horário.",
+    "criteria": [
+      "Diferencie rumor e confirmação",
+      "Identifique fonte"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "allege",
+      "reportedly",
+      "estimate",
+      "predict",
+      "assess",
+      "rumour",
+      "unconfirmed",
+      "spokesperson",
+      "statement",
+      "attribution"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-79bba09d968d41aa",
+    "level": "B2",
+    "context": "Notícia",
+    "objective": "Relatar alegações;Preservar incerteza",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-0ab4826b66754dce",
+        "en": "Is the closure official?",
+        "pt": "O fechamento é oficial?",
+        "speaker": "A",
+        "next": [
+          "r-9cc8a69ce45c46b9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9cc8a69ce45c46b9",
+        "en": "No, it's only been reported.",
+        "pt": "Não, só foi noticiado.",
+        "speaker": "B",
+        "next": [
+          "r-29ad2ce18d1744e5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-29ad2ce18d1744e5",
+        "en": "Who can confirm it?",
+        "pt": "Quem pode confirmar?",
+        "speaker": "A",
+        "next": [
+          "r-4552c6615954410f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4552c6615954410f",
+        "en": "The station manager.",
+        "pt": "O gerente da estação.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u06-impersonal-exam",
+    "level": "B2",
+    "target": "b2-u06-impersonal",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d809513fedd74143",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "It is ___ (predict) that attendance will fall.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ae272742b53a4103",
+          "value": "predicted",
+          "variants": [],
+          "why": "Particípio regular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c9e3f1de35f742d1",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Name an official representative with s.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c57f7634b0d24755",
+          "value": "spokesperson",
+          "variants": [
+            "a spokesperson"
+          ],
+          "why": "Porta-voz."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c539e0255b56426c",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It is alleged that money disappeared. Is the allegation necessarily proven?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6b32303bd0cc49f8",
+          "value": "No.",
+          "variants": [
+            "Não."
+          ],
+          "why": "Alegação não prova fato."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba8a008ab2414312",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Report an estimate without naming its author.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a146f0634af44b01",
+          "value": "It is estimated that repairs will take a week.",
+          "variants": [],
+          "why": "Use sujeito it."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3c6b9a4964c14338",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It is said that he lives alone.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-66d3dbb2c3de44e4",
+          "value": "Dizem que ele mora sozinho.",
+          "variants": [
+            "Diz-se que ele vive sozinho.",
+            "Dizem que ele vive sozinho."
+          ],
+          "why": "Atribuição impessoal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5cbd7f78c08c40ee",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Who confirmed the opening date?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-069fb20d509c4a02",
+          "value": "The manager.",
+          "variants": [
+            "Manager.",
+            "Gerente."
+          ],
+          "why": "Manager é fonte."
+        },
+        "source": "It was rumoured to be May, but the manager confirmed June."
+      },
+      {
+        "version": 1,
+        "id": "r-28689cb1e32d4df5",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Contrast a direct claim and an attributed version.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9dc1400e4a4c42f6",
+          "value": "The shop is closing. It is reported that the shop is closing.",
+          "variants": [],
+          "why": "Preserve conteúdo e altere atribuição."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b1-u04-earlier",
+  "level": "B1",
+  "unit": "b1-u04",
+  "title": "Past Perfect afirmativo",
+  "pt": "Preparativos de um evento",
+  "objectives": [
+    "Situar eventos anteriores",
+    "Combinar had e particípio"
+  ],
+  "requires": [
+    "b1-u03-duration"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3d6f35d09fb44de6",
+      "title": "Para que serve",
+      "body": "Imagine que você chegou ao teatro às oito. A apresentação começou às sete e meia. Ao contar a história a partir da chegada, diga When I arrived, the performance had started. Had started faz o leitor voltar ao evento anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-0561f1ebbc754fb9",
+      "title": "Como usar",
+      "body": "Use had para todas as pessoas e acrescente o particípio. Nos regulares ocorre a forma em ed, como had booked. Nos irregulares, recupere a terceira forma, como had begun. A contração em She'd begun representa she had."
+    },
+    {
+      "version": 1,
+      "id": "r-8500090503d54d66",
+      "title": "Compare e pratique",
+      "body": "Em By the time we arrived, they had opened the doors, a chegada é o ponto de referência. A abertura aconteceu antes. Desenhe duas marcas com horários e conte a cena começando pela segunda. Depois troque a ordem das orações e observe que a cronologia permanece."
+    }
+  ],
+  "table": [
+    [
+      "I had booked",
+      "eu tinha reservado"
+    ],
+    [
+      "she had begun",
+      "ela tinha começado"
+    ],
+    [
+      "they'd left",
+      "eles tinham saído"
+    ]
+  ],
+  "summary": "Had e particípio olham para trás a partir de outro momento passado.",
+  "mistakes": [
+    "Evite had began.",
+    "Não varie had com a pessoa."
+  ],
+  "expressions": [
+    "by the time",
+    "before then",
+    "already"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-43a103c9b5e549ce",
+      "en": "We had booked the venue by March.",
+      "pt": "Já tínhamos reservado o local em março."
+    },
+    {
+      "version": 1,
+      "id": "r-1838ecf9d82047d3",
+      "en": "They'd held a dress rehearsal before we arrived.",
+      "pt": "Tinham feito um ensaio geral antes de chegarmos."
+    },
+    {
+      "version": 1,
+      "id": "r-34ca321a1add4fe1",
+      "en": "The cast had left by midnight.",
+      "pt": "À meia-noite o elenco já tinha saído."
+    },
+    {
+      "version": 1,
+      "id": "r-6892ff3c56bb45d9",
+      "en": "The box office had closed when I arrived.",
+      "pt": "A bilheteria já havia fechado quando cheguei."
+    },
+    {
+      "version": 1,
+      "id": "r-9e17033ce1df48f7",
+      "en": "I'd checked my seat number twice.",
+      "pt": "Eu tinha conferido meu assento duas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-8a69737e176c45a4",
+      "en": "We had ushered everyone in before eight.",
+      "pt": "Tínhamos conduzido todos para dentro antes das oito."
+    },
+    {
+      "version": 1,
+      "id": "r-eff32732ae774e27",
+      "en": "He had set up the speakers by noon.",
+      "pt": "Ele já tinha montado os alto-falantes ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-9f7a21a4451a44c6",
+      "en": "Jo had adjusted the lighting before the show.",
+      "pt": "Jo tinha ajustado a iluminação antes do espetáculo."
+    },
+    {
+      "version": 1,
+      "id": "r-bd18425974934e27",
+      "en": "They had painted the backdrop by Friday.",
+      "pt": "Já tinham pintado o cenário na sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-c7fa962822484732",
+      "en": "By the time I sat down, the music had begun.",
+      "pt": "Quando me sentei, a música já tinha começado."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7165c9f0840742ad",
+      "level": "B1",
+      "en": "venue",
+      "pt": "local do evento",
+      "definition": "Espaço para evento.",
+      "pronunciation": "vén-iu",
+      "ipa": "/ˈvɛnjuː/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-43a103c9b5e549ce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "venue"
+      ],
+      "collocation": "book a venue",
+      "usage": "Espaço para evento.",
+      "error": "Não confunda com avenue.",
+      "tts": "venue"
+    },
+    {
+      "version": 1,
+      "id": "r-87de9479fbb44fe7",
+      "level": "B1",
+      "en": "dress rehearsal",
+      "pt": "ensaio geral",
+      "definition": "Ensaio com figurino.",
+      "pronunciation": "drés ri-hâr-sal",
+      "ipa": "/drɛs rɪˈhɜrsəl/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-1838ecf9d82047d3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dress rehearsal"
+      ],
+      "collocation": "hold a dress rehearsal",
+      "usage": "Ensaio com figurino.",
+      "error": "Não traduza dress isoladamente.",
+      "tts": "dress rehearsal"
+    },
+    {
+      "version": 1,
+      "id": "r-32e9def712ef465d",
+      "level": "B1",
+      "en": "cast",
+      "pt": "elenco",
+      "definition": "Grupo de atores.",
+      "pronunciation": "cést",
+      "ipa": "/kæst/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-34ca321a1add4fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cast"
+      ],
+      "collocation": "the whole cast",
+      "usage": "Grupo de atores.",
+      "error": "Cast também é verbo.",
+      "tts": "cast"
+    },
+    {
+      "version": 1,
+      "id": "r-a81ec9ce43f84f3b",
+      "level": "B1",
+      "en": "box office",
+      "pt": "bilheteria",
+      "definition": "Ponto de venda de ingressos.",
+      "pronunciation": "bóks ó-fis",
+      "ipa": "/bɑks ˈɔfɪs/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-6892ff3c56bb45d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "box office"
+      ],
+      "collocation": "at the box office",
+      "usage": "Ponto de venda de ingressos.",
+      "error": "Use at para o local.",
+      "tts": "box office"
+    },
+    {
+      "version": 1,
+      "id": "r-41cc89a87e4c4fb3",
+      "level": "B1",
+      "en": "seat number",
+      "pt": "número do assento",
+      "definition": "Identificador de lugar.",
+      "pronunciation": "sít nâm-ber",
+      "ipa": "/siːt ˈnʌmbər/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-9e17033ce1df48f7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seat number"
+      ],
+      "collocation": "check a seat number",
+      "usage": "Identificador de lugar.",
+      "error": "Seat fica no singular.",
+      "tts": "seat number"
+    },
+    {
+      "version": 1,
+      "id": "r-0ad82a12150b40cd",
+      "level": "B1",
+      "en": "usher in",
+      "pt": "acompanhar para dentro",
+      "definition": "Conduzir pessoas na entrada.",
+      "pronunciation": "â-sher in",
+      "ipa": "/ˈʌʃər ɪn/",
+      "pos": "expressão",
+      "category": "Past Perfect afirmativo",
+      "example": "r-8a69737e176c45a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "usher in"
+      ],
+      "collocation": "usher guests in",
+      "usage": "Conduzir pessoas na entrada.",
+      "error": "Use usher them in.",
+      "tts": "usher in"
+    },
+    {
+      "version": 1,
+      "id": "r-179f696c4d4f4429",
+      "level": "B1",
+      "en": "set up",
+      "pt": "montar",
+      "definition": "Preparar equipamento.",
+      "pronunciation": "sét âp",
+      "ipa": "/sɛt ʌp/",
+      "pos": "expressão",
+      "category": "Past Perfect afirmativo",
+      "example": "r-eff32732ae774e27",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "set up"
+      ],
+      "collocation": "set up equipment",
+      "usage": "Preparar equipamento.",
+      "error": "Particípio set.",
+      "tts": "set up"
+    },
+    {
+      "version": 1,
+      "id": "r-3872f5c1e60f4bba",
+      "level": "B1",
+      "en": "lighting",
+      "pt": "iluminação",
+      "definition": "Conjunto de luzes.",
+      "pronunciation": "lái-tin",
+      "ipa": "/ˈlaɪtɪŋ/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-9f7a21a4451a44c6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lighting"
+      ],
+      "collocation": "adjust the lighting",
+      "usage": "Conjunto de luzes.",
+      "error": "Lightning significa relâmpago.",
+      "tts": "lighting"
+    },
+    {
+      "version": 1,
+      "id": "r-cbd8de35aef64052",
+      "level": "B1",
+      "en": "backdrop",
+      "pt": "pano de fundo",
+      "definition": "Fundo visual de um cenário.",
+      "pronunciation": "bék-dróp",
+      "ipa": "/ˈbækdrɑp/",
+      "pos": "substantivo",
+      "category": "Past Perfect afirmativo",
+      "example": "r-bd18425974934e27",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backdrop"
+      ],
+      "collocation": "paint a backdrop",
+      "usage": "Fundo visual de um cenário.",
+      "error": "Escreva junto.",
+      "tts": "backdrop"
+    },
+    {
+      "version": 1,
+      "id": "r-16a9c84aa3cc4792",
+      "level": "B1",
+      "en": "by the time",
+      "pt": "quando já",
+      "definition": "Apresenta limite temporal.",
+      "pronunciation": "bái da táim",
+      "ipa": "/baɪ ðə taɪm/",
+      "pos": "expressão",
+      "category": "Past Perfect afirmativo",
+      "example": "r-c7fa962822484732",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "by the time"
+      ],
+      "collocation": "by the time we arrived",
+      "usage": "Apresenta limite temporal.",
+      "error": "Depois use uma oração.",
+      "tts": "by the time"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-189a3e25bc2447f7",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-7165c9f0840742ad",
+      "example": "r-43a103c9b5e549ce",
+      "front": "venue",
+      "back": "local do evento",
+      "category": "Past Perfect afirmativo",
+      "why": "Espaço para evento."
+    },
+    {
+      "version": 1,
+      "id": "r-b983ae4763094a51",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-87de9479fbb44fe7",
+      "example": "r-1838ecf9d82047d3",
+      "front": "dress rehearsal",
+      "back": "ensaio geral",
+      "category": "Past Perfect afirmativo",
+      "why": "Ensaio com figurino."
+    },
+    {
+      "version": 1,
+      "id": "r-8741acd25d1148b8",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-32e9def712ef465d",
+      "example": "r-34ca321a1add4fe1",
+      "front": "cast",
+      "back": "elenco",
+      "category": "Past Perfect afirmativo",
+      "why": "Grupo de atores."
+    },
+    {
+      "version": 1,
+      "id": "r-0346b2aad34e4c23",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-a81ec9ce43f84f3b",
+      "example": "r-6892ff3c56bb45d9",
+      "front": "box office",
+      "back": "bilheteria",
+      "category": "Past Perfect afirmativo",
+      "why": "Ponto de venda de ingressos."
+    },
+    {
+      "version": 1,
+      "id": "r-6e3d5fe450db4405",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-41cc89a87e4c4fb3",
+      "example": "r-9e17033ce1df48f7",
+      "front": "seat number",
+      "back": "número do assento",
+      "category": "Past Perfect afirmativo",
+      "why": "Identificador de lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-2cd51dc0381541da",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-0ad82a12150b40cd",
+      "example": "r-8a69737e176c45a4",
+      "front": "usher in",
+      "back": "acompanhar para dentro",
+      "category": "Past Perfect afirmativo",
+      "why": "Conduzir pessoas na entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-303ee0d56214433a",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-179f696c4d4f4429",
+      "example": "r-eff32732ae774e27",
+      "front": "set up",
+      "back": "montar",
+      "category": "Past Perfect afirmativo",
+      "why": "Preparar equipamento."
+    },
+    {
+      "version": 1,
+      "id": "r-800d8c7450234e60",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-3872f5c1e60f4bba",
+      "example": "r-9f7a21a4451a44c6",
+      "front": "lighting",
+      "back": "iluminação",
+      "category": "Past Perfect afirmativo",
+      "why": "Conjunto de luzes."
+    },
+    {
+      "version": 1,
+      "id": "r-c1be39d977014a80",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-cbd8de35aef64052",
+      "example": "r-bd18425974934e27",
+      "front": "backdrop",
+      "back": "pano de fundo",
+      "category": "Past Perfect afirmativo",
+      "why": "Fundo visual de um cenário."
+    },
+    {
+      "version": 1,
+      "id": "r-6f3f351e7c664c13",
+      "level": "B1",
+      "lesson": "b1-u04-earlier",
+      "word": "r-16a9c84aa3cc4792",
+      "example": "r-c7fa962822484732",
+      "front": "by the time",
+      "back": "quando já",
+      "category": "Past Perfect afirmativo",
+      "why": "Apresenta limite temporal."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8df15dcda9ef409f",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escolha",
+      "prompt": "The concert had ___ when we entered.",
+      "difficulty": 2,
+      "options": [
+        "began",
+        "begun",
+        "begin"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f9956500adfe4014",
+        "value": "begun",
+        "variants": [],
+        "why": "Begin, began, begun."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "earlier",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70f112697ab34016",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escolha",
+      "prompt": "By noon, she ___ already left. (Past Perfect)",
+      "difficulty": 2,
+      "options": [
+        "has",
+        "had",
+        "have"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4ea3a429e76149bf",
+        "value": "had",
+        "variants": [],
+        "why": "Had vale para she."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "earlier",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f9cf23c2207e4c18",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escolha",
+      "prompt": "We'd booked the hall. O que significa We'd?",
+      "difficulty": 2,
+      "options": [
+        "We would",
+        "We did",
+        "We had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-af652695de8346b7",
+        "value": "We had",
+        "variants": [],
+        "why": "Booked é particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "earlier",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc6cfdde70b74da4",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escolha",
+      "prompt": "When I called, they had left. Qual evento veio primeiro?",
+      "difficulty": 2,
+      "options": [
+        "A ligação.",
+        "A saída.",
+        "Ambos juntos."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1de5165a876d46c5",
+        "value": "A saída.",
+        "variants": [],
+        "why": "Had left recua no tempo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "earlier",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d62687b2bc904b8f",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escolha",
+      "prompt": "Which form follows had for write?",
+      "difficulty": 2,
+      "options": [
+        "wrote",
+        "written",
+        "write"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c11c4ffae73b45dc",
+        "value": "written",
+        "variants": [],
+        "why": "Terceira forma."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "earlier",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f4f2ae5fec1497a",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Lacuna",
+      "prompt": "He had ___ (take) my seat before I arrived.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-544a43d2e5b34407",
+        "value": "taken",
+        "variants": [],
+        "why": "Take vira taken."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "earlier",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c60ccadbc9140e4",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Lacuna",
+      "prompt": "By Friday we ___ (have, Past Perfect) sold out.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9af2936a4bba4fbf",
+        "value": "had",
+        "variants": [],
+        "why": "Passado de have."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "earlier",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-55c55b7db7844cd9",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Lacuna",
+      "prompt": "The lights had ___ (go) out when I entered.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-071861abefad4e58",
+        "value": "gone",
+        "variants": [],
+        "why": "Go vira gone."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "earlier",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7a5e11ef0054a21",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Lacuna",
+      "prompt": "I had already ___ (see) the play by then.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-90a86789f0624cdd",
+        "value": "seen",
+        "variants": [],
+        "why": "Seen é particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "earlier",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ae4cfc551284279",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escrita",
+      "prompt": "Corrija — They had chose the cast.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c2ca5650d0e94dbc",
+        "value": "They had chosen the cast.",
+        "variants": [],
+        "why": "Use chosen."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "earlier",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f761f676be6d4c9e",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escrita",
+      "prompt": "Contraia She had opened the doors.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9505c287e5d54b72",
+        "value": "She'd opened the doors.",
+        "variants": [],
+        "why": "Had vira 'd."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "earlier",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abd7cb0781f94128",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Escrita",
+      "prompt": "Reescreva I booked a seat no Past Perfect.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8547d55814bb494a",
+        "value": "I had booked a seat.",
+        "variants": [
+          "I'd booked a seat."
+        ],
+        "why": "Acrescente had."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "earlier",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e5f5606808a4fd1",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Tradução",
+      "prompt": "Traduza no Past Perfect — A peça tinha começado.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f568d849af224418",
+        "value": "The play had started.",
+        "variants": [
+          "The play had begun."
+        ],
+        "why": "Use particípio."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "earlier",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8aaae8ea2f64f79",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Tradução",
+      "prompt": "Traduza — We'd already eaten.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-10c69dad6db74ecd",
+        "value": "Já tínhamos comido.",
+        "variants": [
+          "Nós já havíamos comido."
+        ],
+        "why": "Already indica já."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "earlier",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da616f148614430e",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-earlier",
+      "kind": "Tradução",
+      "prompt": "Traduza com leave — Ele tinha saído antes do almoço.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-defac415895c4a90",
+        "value": "He had left before lunch.",
+        "variants": [
+          "He'd left before lunch."
+        ],
+        "why": "Leave vira left."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "earlier",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-df65245b362c4e59",
+    "en": "By the time we found our seats, the actors had begun the first scene.",
+    "pt": "Quando encontramos nossos lugares, os atores já tinham começado a primeira cena."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8004d1be7f2f4f12",
+    "level": "B1",
+    "title": "A late guest",
+    "en": "Nina reached the theater at eight. The staff had closed the main entrance ten minutes earlier, but a volunteer was waiting at the side door to let late guests in.",
+    "pt": "Nina chegou ao teatro às oito. A equipe havia fechado a entrada principal dez minutos antes, mas um voluntário esperava na porta lateral para receber os atrasados.",
+    "question": "A que horas a entrada principal fechou?",
+    "answer": {
+      "version": 1,
+      "id": "r-eb9f9dc62c354037",
+      "value": "Às sete e cinquenta.",
+      "variants": [
+        "Sete e cinquenta.",
+        "7h50",
+        "19h50",
+        "7:50"
+      ],
+      "why": "Dez minutos antes das oito."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Dez minutos antes das oito.",
+    "minutes": 1,
+    "vocabulary": [
+      "venue",
+      "dress rehearsal",
+      "cast",
+      "box office",
+      "seat number",
+      "usher in",
+      "set up",
+      "lighting",
+      "backdrop",
+      "by the time"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e35a7f5e20644eec",
+    "level": "B1",
+    "en": "When I reached the hall, the band had finished its first song and the audience was clapping.",
+    "pt": "Quando cheguei ao salão, a banda tinha terminado a primeira música e o público estava aplaudindo.",
+    "question": "Quantas músicas haviam terminado?",
+    "answer": {
+      "version": 1,
+      "id": "r-77eaf2b2a6b54073",
+      "value": "Uma.",
+      "variants": [
+        "1"
+      ],
+      "why": "First song é a primeira."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-cfb56bc952354af1",
+    "level": "B1",
+    "prompt": "Relate uma chegada depois do início da peça.",
+    "en": "When I got there, the play had started.",
+    "pt": "Quando cheguei, a peça já tinha começado.",
+    "criteria": [
+      "Marque a chegada",
+      "Use had started"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "venue",
+      "dress rehearsal",
+      "cast",
+      "box office",
+      "seat number",
+      "usher in",
+      "set up",
+      "lighting",
+      "backdrop",
+      "by the time"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-fa4f5dfda4054e6e",
+    "level": "B1",
+    "context": "Na porta",
+    "objective": "Situar eventos anteriores;Combinar had e particípio",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-11a9bdbc7ddb477c",
+        "en": "Did you see the opening scene?",
+        "pt": "Viu a cena de abertura?",
+        "speaker": "A",
+        "next": [
+          "r-d254af34918c4761"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d254af34918c4761",
+        "en": "No, it had ended by then.",
+        "pt": "Não, já tinha terminado.",
+        "speaker": "B",
+        "next": [
+          "r-d1469652eda1473b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d1469652eda1473b",
+        "en": "How late were you?",
+        "pt": "Quanto se atrasou?",
+        "speaker": "A",
+        "next": [
+          "r-1626cc873bd946ba"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1626cc873bd946ba",
+        "en": "About ten minutes.",
+        "pt": "Uns dez minutos.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u04-earlier-exam",
+    "level": "B1",
+    "target": "b1-u04-earlier",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-26771b0946fd4e26",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — The guests had ___ (sit) down by six.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bdc90df801844960",
+          "value": "sat",
+          "variants": [],
+          "why": "Sit vira sat."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a94f1be84d694ef0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer bilheteria?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a84abf9d65234922",
+          "value": "box office",
+          "variants": [],
+          "why": "Venda de ingressos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6adeefadd8fb4aed",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "When I arrived, Mia had gone home. Quem saiu primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0b73e74dda4040ac",
+          "value": "Mia.",
+          "variants": [],
+          "why": "Had gone marca a saída anterior."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-59b5bc15a6f14012",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva algo já concluído antes de uma festa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-42cadf7c6b1c4b2d",
+          "value": "We had decorated the hall before the party began.",
+          "variants": [],
+          "why": "Use had e passado simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-65a9ecff19b842e8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The cast had left.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f3bcfceef0844fce",
+          "value": "O elenco tinha saído.",
+          "variants": [
+            "O elenco havia saído."
+          ],
+          "why": "Cast é coletivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9117ba42ee66426c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que já tinham pintado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c301757f2b284203",
+          "value": "O cenário.",
+          "variants": [
+            "O pano de fundo.",
+            "Cenário."
+          ],
+          "why": "Backdrop é o fundo."
+        },
+        "source": "By Monday, they had painted the backdrop but still needed chairs."
+      },
+      {
+        "version": 1,
+        "id": "r-00fc29f715a74be6",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva uma preparação concluída antes do show.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bd76d84c5fd9488f",
+          "value": "I'd set up the microphones before the show started.",
+          "variants": [],
+          "why": "Use 'd e set."
+        }
+      }
+    ]
+  }
+}

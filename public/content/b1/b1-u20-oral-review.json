@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u20-oral-review",
+  "level": "B1",
+  "unit": "b1-u20",
+  "title": "Listening, Speaking e Conversation",
+  "pt": "Negociação de uma mudança",
+  "objectives": [
+    "Confirmar detalhes",
+    "Reagir a correções"
+  ],
+  "requires": [
+    "b1-u20-text-review"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-ca0e764a6ee54862",
+      "title": "Para que serve",
+      "body": "Listen for corrections. Meet me at four, sorry, at five muda a instrução. Em fala natural, sorry, I mean e actually podem sinalizar reparo. Registre a informação final e peça confirmação se houver ambiguidade."
+    },
+    {
+      "version": 1,
+      "id": "r-9579445d10d7482f",
+      "title": "Como usar",
+      "body": "Use Do you mean five in the afternoon? para confirmar. Se a mudança causar problema, diga I'm afraid I can't make it at five. Sugira alternativa com Would six work for you?"
+    },
+    {
+      "version": 1,
+      "id": "r-e9d46997959742a4",
+      "title": "Compare e pratique",
+      "body": "Feche retomando hora, local e tarefa. So we're meeting at six outside the station, right? Compare com Really? que mostra surpresa, mas não repete os dados necessários para resolver um erro."
+    }
+  ],
+  "table": [
+    [
+      "correção",
+      "I mean Friday."
+    ],
+    [
+      "confirmação",
+      "Did you say five?"
+    ],
+    [
+      "alternativa",
+      "Would six work?"
+    ]
+  ],
+  "summary": "Ouça a correção, confirme o detalhe e combine o próximo passo.",
+  "mistakes": [
+    "Não preserve a primeira hora após correção.",
+    "Evite confundir thirteen e thirty."
+  ],
+  "expressions": [
+    "just to check",
+    "let me repeat that"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ddc4feae83024523",
+      "en": "Could you clarify the time?",
+      "pt": "Poderia esclarecer o horário?"
+    },
+    {
+      "version": 1,
+      "id": "r-a05d063de1974790",
+      "en": "Please repeat the number.",
+      "pt": "Repita o número, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-dcb1fdfbb32b4946",
+      "en": "I misheard your name.",
+      "pt": "Ouvi seu nome errado."
+    },
+    {
+      "version": 1,
+      "id": "r-0537c45e45804476",
+      "en": "Let me correct that.",
+      "pt": "Deixe-me corrigir isso."
+    },
+    {
+      "version": 1,
+      "id": "r-890a375e89214fcb",
+      "en": "Our arrangements changed.",
+      "pt": "Nossos planos mudaram."
+    },
+    {
+      "version": 1,
+      "id": "r-32f9f96c51294ef7",
+      "en": "Can I suggest an alternative?",
+      "pt": "Posso sugerir outra opção?"
+    },
+    {
+      "version": 1,
+      "id": "r-e85e4923b26d4b5f",
+      "en": "I'm available at six.",
+      "pt": "Estou livre às seis."
+    },
+    {
+      "version": 1,
+      "id": "r-8000160823b3418f",
+      "en": "Does Friday suit you?",
+      "pt": "Sexta serve para você?"
+    },
+    {
+      "version": 1,
+      "id": "r-57eaf1f2f24d4766",
+      "en": "I can't make it today.",
+      "pt": "Não consigo ir hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-233ace1b91704a11",
+      "en": "I'll double-check the room.",
+      "pt": "Vou conferir a sala de novo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6875f3501dc74c01",
+      "level": "B1",
+      "en": "clarify",
+      "pt": "esclarecer",
+      "definition": "Eliminar dúvida.",
+      "pronunciation": "clé-ra-fai",
+      "ipa": "/ˈklærəfaɪ/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-ddc4feae83024523",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clarify"
+      ],
+      "collocation": "clarify a detail",
+      "usage": "Eliminar dúvida.",
+      "error": "Não exige about antes de objeto.",
+      "tts": "clarify"
+    },
+    {
+      "version": 1,
+      "id": "r-067689a066a54ee6",
+      "level": "B1",
+      "en": "repeat",
+      "pt": "repetir",
+      "definition": "Dizer novamente.",
+      "pronunciation": "ri-pít",
+      "ipa": "/rɪˈpiːt/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-a05d063de1974790",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "repeat"
+      ],
+      "collocation": "repeat a number",
+      "usage": "Dizer novamente.",
+      "error": "Não precisa again.",
+      "tts": "repeat"
+    },
+    {
+      "version": 1,
+      "id": "r-ef42dfb014d743f9",
+      "level": "B1",
+      "en": "mishear",
+      "pt": "ouvir errado",
+      "definition": "Entender som incorretamente.",
+      "pronunciation": "mis-hír",
+      "ipa": "/mɪsˈhɪr/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-dcb1fdfbb32b4946",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mishear"
+      ],
+      "collocation": "mishear a name",
+      "usage": "Entender som incorretamente.",
+      "error": "Passado misheard.",
+      "tts": "mishear"
+    },
+    {
+      "version": 1,
+      "id": "r-f764b9a51b314a54",
+      "level": "B1",
+      "en": "correct",
+      "pt": "corrigir",
+      "definition": "Reparar erro.",
+      "pronunciation": "ca-rékt",
+      "ipa": "/kəˈrɛkt/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-0537c45e45804476",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "correct"
+      ],
+      "collocation": "correct a mistake",
+      "usage": "Reparar erro.",
+      "error": "Aqui é verbo.",
+      "tts": "correct"
+    },
+    {
+      "version": 1,
+      "id": "r-905a3384cab54d1e",
+      "level": "B1",
+      "en": "arrangement",
+      "pt": "combinação",
+      "definition": "Plano combinado.",
+      "pronunciation": "a-rêindj-mant",
+      "ipa": "/əˈreɪndʒmənt/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-890a375e89214fcb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "arrangement"
+      ],
+      "collocation": "confirm arrangements",
+      "usage": "Plano combinado.",
+      "error": "Não é sempre arranjo físico.",
+      "tts": "arrangement"
+    },
+    {
+      "version": 1,
+      "id": "r-5fefd6b462e543fa",
+      "level": "B1",
+      "en": "alternative",
+      "pt": "alternativa",
+      "definition": "Outra opção.",
+      "pronunciation": "ol-têr-na-tiv",
+      "ipa": "/ɔlˈtɜrnətɪv/",
+      "pos": "substantivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-32f9f96c51294ef7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alternative"
+      ],
+      "collocation": "suggest an alternative",
+      "usage": "Outra opção.",
+      "error": "Use an.",
+      "tts": "alternative"
+    },
+    {
+      "version": 1,
+      "id": "r-fdf41e6cb11c49ef",
+      "level": "B1",
+      "en": "available",
+      "pt": "disponível",
+      "definition": "Livre para compromisso.",
+      "pronunciation": "a-vêi-la-bol",
+      "ipa": "/əˈveɪləbəl/",
+      "pos": "adjetivo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-e85e4923b26d4b5f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ],
+      "collocation": "available at six",
+      "usage": "Livre para compromisso.",
+      "error": "Não use have available para dizer estou livre.",
+      "tts": "available"
+    },
+    {
+      "version": 1,
+      "id": "r-9a693ff082434dcc",
+      "level": "B1",
+      "en": "suit",
+      "pt": "convir",
+      "definition": "Ser conveniente.",
+      "pronunciation": "sút",
+      "ipa": "/suːt/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-8000160823b3418f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "suit"
+      ],
+      "collocation": "suit someone",
+      "usage": "Ser conveniente.",
+      "error": "Sem to antes da pessoa.",
+      "tts": "suit"
+    },
+    {
+      "version": 1,
+      "id": "r-7dffa2197e034914",
+      "level": "B1",
+      "en": "make it",
+      "pt": "conseguir comparecer",
+      "definition": "Poder chegar ou participar.",
+      "pronunciation": "mêik it",
+      "ipa": "/meɪk ɪt/",
+      "pos": "expressão",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-57eaf1f2f24d4766",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make it"
+      ],
+      "collocation": "can't make it",
+      "usage": "Poder chegar ou participar.",
+      "error": "It integra expressão.",
+      "tts": "make it"
+    },
+    {
+      "version": 1,
+      "id": "r-2e5423d895274388",
+      "level": "B1",
+      "en": "double-check",
+      "pt": "conferir de novo",
+      "definition": "Verificar outra vez.",
+      "pronunciation": "dâ-bol tchéc",
+      "ipa": "/ˌdʌbəl ˈtʃɛk/",
+      "pos": "verbo",
+      "category": "Listening, Speaking e Conversation",
+      "example": "r-233ace1b91704a11",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "double-check"
+      ],
+      "collocation": "double-check details",
+      "usage": "Verificar outra vez.",
+      "error": "Não exige duas novas verificações.",
+      "tts": "double-check"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b512a298dd574d90",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-6875f3501dc74c01",
+      "example": "r-ddc4feae83024523",
+      "front": "clarify",
+      "back": "esclarecer",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Eliminar dúvida."
+    },
+    {
+      "version": 1,
+      "id": "r-be5578197851475f",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-067689a066a54ee6",
+      "example": "r-a05d063de1974790",
+      "front": "repeat",
+      "back": "repetir",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Dizer novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-0b3241f374c7435e",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-ef42dfb014d743f9",
+      "example": "r-dcb1fdfbb32b4946",
+      "front": "mishear",
+      "back": "ouvir errado",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Entender som incorretamente."
+    },
+    {
+      "version": 1,
+      "id": "r-980d57539d384f42",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-f764b9a51b314a54",
+      "example": "r-0537c45e45804476",
+      "front": "correct",
+      "back": "corrigir",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Reparar erro."
+    },
+    {
+      "version": 1,
+      "id": "r-cf8b036153e6445b",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-905a3384cab54d1e",
+      "example": "r-890a375e89214fcb",
+      "front": "arrangement",
+      "back": "combinação",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Plano combinado."
+    },
+    {
+      "version": 1,
+      "id": "r-0311a4b8604a4c08",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-5fefd6b462e543fa",
+      "example": "r-32f9f96c51294ef7",
+      "front": "alternative",
+      "back": "alternativa",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Outra opção."
+    },
+    {
+      "version": 1,
+      "id": "r-e4b8885cabe94b27",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-fdf41e6cb11c49ef",
+      "example": "r-e85e4923b26d4b5f",
+      "front": "available",
+      "back": "disponível",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Livre para compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-1d03e8047a7a431b",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-9a693ff082434dcc",
+      "example": "r-8000160823b3418f",
+      "front": "suit",
+      "back": "convir",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Ser conveniente."
+    },
+    {
+      "version": 1,
+      "id": "r-fb9edbe21c424685",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-7dffa2197e034914",
+      "example": "r-57eaf1f2f24d4766",
+      "front": "make it",
+      "back": "conseguir comparecer",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Poder chegar ou participar."
+    },
+    {
+      "version": 1,
+      "id": "r-1634c92401374587",
+      "level": "B1",
+      "lesson": "b1-u20-oral-review",
+      "word": "r-2e5423d895274388",
+      "example": "r-233ace1b91704a11",
+      "front": "double-check",
+      "back": "conferir de novo",
+      "category": "Listening, Speaking e Conversation",
+      "why": "Verificar outra vez."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-394d2911055f4c28",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escolha",
+      "prompt": "Monday, sorry, Tuesday. Which day stands?",
+      "difficulty": 2,
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-960a840347da4492",
+        "value": "Tuesday",
+        "variants": [],
+        "why": "Correção final."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "oral-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a70574682e694c07",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escolha",
+      "prompt": "Which confirms a number?",
+      "difficulty": 2,
+      "options": [
+        "Really?",
+        "Did you say thirteen?",
+        "Thank you."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ea0d97fbf8a24769",
+        "value": "Did you say thirteen?",
+        "variants": [],
+        "why": "Repete dado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "oral-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7c4baa4f43d6445c",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escolha",
+      "prompt": "Which politely declines?",
+      "difficulty": 2,
+      "options": [
+        "See you there.",
+        "I'm afraid I can't make it.",
+        "That suits me."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7ac742f80f414e39",
+        "value": "I'm afraid I can't make it.",
+        "variants": [],
+        "why": "Recusa suave."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "oral-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7417224fd7484af5",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escolha",
+      "prompt": "Would Friday ___ for you?",
+      "difficulty": 2,
+      "options": [
+        "works",
+        "work",
+        "worked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-69d062c9162e4262",
+        "value": "work",
+        "variants": [],
+        "why": "Base após would."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "oral-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6dca8bec5d804eee",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escolha",
+      "prompt": "Which suggests an alternative?",
+      "difficulty": 2,
+      "options": [
+        "How about six instead?",
+        "That's fine.",
+        "I agree."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-04f4acaa51ff40ce",
+        "value": "How about six instead?",
+        "variants": [],
+        "why": "Instead substitui horário."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "oral-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eacf11308eee4f8e",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Lacuna",
+      "prompt": "Does noon ___ (suit) you?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-71c6216257fa4989",
+        "value": "suit",
+        "variants": [],
+        "why": "Base após does."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "oral-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e0a1486ddba142d0",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Lacuna",
+      "prompt": "I ___ (mishear, passado) the address.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ef6d50c714e4ba3",
+        "value": "misheard",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "oral-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4496cbe1f5294a93",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Lacuna",
+      "prompt": "Could you ___ (repeat) the street name?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c8726fea5a3c4d40",
+        "value": "repeat",
+        "variants": [],
+        "why": "Base modal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "oral-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-42828bcd6fdc4eed",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Lacuna",
+      "prompt": "I can't make ___ at nine.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e08285d72b4845c4",
+        "value": "it",
+        "variants": [],
+        "why": "Expressão fixa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "oral-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8524e3898a10441c",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escrita",
+      "prompt": "Corrija Did you said fourteen?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b5c93cfe5f2241b3",
+        "value": "Did you say fourteen?",
+        "variants": [],
+        "why": "Did exige base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "oral-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fbd9d48e85f841bc",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escrita",
+      "prompt": "Transforme Saturday suits you em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d8904bebb98433d",
+        "value": "Does Saturday suit you?",
+        "variants": [],
+        "why": "Use does."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "oral-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eec3c85d2b064537",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Escrita",
+      "prompt": "Substitua five por six em Would five work for you?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4cf3adcb23d64900",
+        "value": "Would six work for you?",
+        "variants": [],
+        "why": "Proposta condicional."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "oral-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df8107c09e8f4362",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Tradução",
+      "prompt": "Traduza — I can't make it tomorrow.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5bf7482e78946fc",
+        "value": "Não consigo ir amanhã.",
+        "variants": [
+          "Não posso ir amanhã.",
+          "Não poderei comparecer amanhã."
+        ],
+        "why": "Comparecimento."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "oral-review",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b0bcbdf307454a71",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Tradução",
+      "prompt": "Traduza com mean — Você quer dizer sexta?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dde3efaf6b0d4ca4",
+        "value": "Do you mean Friday?",
+        "variants": [],
+        "why": "Confirmação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "oral-review",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ec2141cdf416436c",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-oral-review",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you repeat that?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aab8e751c0164c35",
+        "value": "Poderia repetir isso?",
+        "variants": [
+          "Você poderia repetir isso?",
+          "Poderia repetir?"
+        ],
+        "why": "Pedido educado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "oral-review",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-d25d5d6ccc0d46fd",
+    "en": "I thought you said thirteen. Did you mean thirty? Let me double-check the room number before we leave.",
+    "pt": "Achei que você disse treze. Quis dizer trinta? Deixe-me conferir o número da sala antes de sairmos."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e374545f060c45c4",
+    "level": "B1",
+    "title": "Three messages",
+    "en": "At nine, Ben suggested meeting outside the bank. At ten, he changed the location to the café. At eleven, he confirmed the café but moved the meeting from two to three.",
+    "pt": "Às nove Ben sugeriu o banco. Às dez mudou para o café. Às onze confirmou o café, mas passou a reunião das duas para as três.",
+    "question": "Qual local ficou confirmado?",
+    "answer": {
+      "version": 1,
+      "id": "r-5a5fae923a3440b5",
+      "value": "Café.",
+      "variants": [
+        "O café.",
+        "The café."
+      ],
+      "why": "A última mensagem preservou o local."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A última mensagem preservou o local.",
+    "minutes": 1,
+    "vocabulary": [
+      "clarify",
+      "repeat",
+      "mishear",
+      "correct",
+      "arrangement",
+      "alternative",
+      "available",
+      "suit",
+      "make it",
+      "double-check"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5720f60de3924e62",
+    "level": "B1",
+    "en": "Please meet me in room sixteen. Sorry, I mean sixty, six zero. The time is still four.",
+    "pt": "Encontre-me na sala dezesseis. Desculpe, quis dizer sessenta, seis zero. O horário continua às quatro.",
+    "question": "Sala definitiva em algarismos?",
+    "answer": {
+      "version": 1,
+      "id": "r-95779f3cfa614b75",
+      "value": "60",
+      "variants": [],
+      "why": "Six zero confirma sixty."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8325c8d84fbc4367",
+    "level": "B1",
+    "prompt": "Recuse quatro horas e proponha cinco.",
+    "en": "I'm afraid I can't make it at four. Would five suit you?",
+    "pt": "Infelizmente não consigo ir às quatro. Cinco serve?",
+    "criteria": [
+      "Recuse com respeito",
+      "Proponha horário"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "clarify",
+      "repeat",
+      "mishear",
+      "correct",
+      "arrangement",
+      "alternative",
+      "available",
+      "suit",
+      "make it",
+      "double-check"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-263ad30c66dc4c6c",
+    "level": "B1",
+    "context": "Correção",
+    "objective": "Confirmar detalhes;Reagir a correções",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-98601a4490b447b4",
+        "en": "Did you say fifteen?",
+        "pt": "Disse quinze?",
+        "speaker": "A",
+        "next": [
+          "r-6e6e1662de5c45be"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6e6e1662de5c45be",
+        "en": "No, fifty.",
+        "pt": "Não, cinquenta.",
+        "speaker": "B",
+        "next": [
+          "r-275a26239eec4555"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-275a26239eec4555",
+        "en": "Five zero?",
+        "pt": "Cinco zero?",
+        "speaker": "A",
+        "next": [
+          "r-536fd24c070f4d90"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-536fd24c070f4d90",
+        "en": "Exactly.",
+        "pt": "Exatamente.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u20-oral-review-exam",
+    "level": "B1",
+    "target": "b1-u20-oral-review",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3b816bfbca864c76",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Would eight ___ (suit) everyone?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-17837a0c3d40461a",
+          "value": "suit",
+          "variants": [],
+          "why": "Use a base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-69c861d0dbbd4c73",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual verbo com c significa esclarecer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-217128251d8241af",
+          "value": "clarify",
+          "variants": [],
+          "why": "Eliminar dúvida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-911cf6a40f6b4b5e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Friday, I mean Thursday. Qual dia vale?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c147e3ec51c2418f",
+          "value": "Quinta.",
+          "variants": [
+            "Quinta-feira.",
+            "Thursday."
+          ],
+          "why": "I mean corrige."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-37ed19c195604209",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Confirme o local e a hora de um encontro.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-18044fc0447e4ce2",
+          "value": "Are we meeting at the bank at five?",
+          "variants": [],
+          "why": "Inclua ambos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f6f96194e25c4ea1",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Does noon suit you?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4a1160e49aec4bd0",
+          "value": "Meio-dia serve para você?",
+          "variants": [
+            "Meio-dia é bom para você?"
+          ],
+          "why": "Suit indica conveniência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c1ace538d9ce4892",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual horário final em números?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-85282b44d4af4515",
+          "value": "7",
+          "variants": [
+            "7:00",
+            "19:00"
+          ],
+          "why": "Seven substitui six."
+        },
+        "source": "Let's meet at six, actually at seven this evening."
+      },
+      {
+        "version": 1,
+        "id": "r-41481620933f4844",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça repetição e confirme o número vinte.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-da2fc8440f2b448d",
+          "value": "Could you repeat that? Did you say twenty?",
+          "variants": [],
+          "why": "Pedido e confirmação."
+        }
+      }
+    ]
+  }
+}

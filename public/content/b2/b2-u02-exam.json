@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b2-u02-exam",
+  "level": "B2",
+  "target": "b2-u02",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-fdf0896c85304b73",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete with the full continuous form — By dusk, the crew ___ (search) for hours.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7b67395c708b4bf7",
+        "value": "had been searching",
+        "variants": [],
+        "why": "Had been seguido de ing."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a4cfd6361acc4320",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Which noun beginning with b describes a mechanical failure?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0a207cdb843a41f4",
+        "value": "breakdown",
+        "variants": [],
+        "why": "Pane de equipamento."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a90379ff3ec04190",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The guests had left when the host noticed the missing keys. What happened first?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-563c56ee865343f2",
+        "value": "The guests left.",
+        "variants": [
+          "The guests had left.",
+          "The departure."
+        ],
+        "why": "A saída antecede a descoberta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c8a4c11bf7174252",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Contrast the length of an investigation with one completed finding.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-856a8317340446e7",
+        "value": "They had been investigating for months but had identified only one witness.",
+        "variants": [],
+        "why": "Combine duração e resultado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b3c20f68430249fe",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com how long — Havia quanto tempo ela vinha estudando antes da prova?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a9edf49e4b0047aa",
+        "value": "How long had she been studying before the exam?",
+        "variants": [
+          "How long had she been studying before the test?"
+        ],
+        "why": "Inverta had e she."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0dbebad25fad4b06",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "What had interrupted the rehearsal?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7dd98b3dea084433",
+        "value": "A power cut.",
+        "variants": [
+          "The power cut.",
+          "A power outage."
+        ],
+        "why": "O corte ocorreu antes do retorno."
+      },
+      "source": "By the time the director returned, a power cut had interrupted the rehearsal twice."
+    },
+    {
+      "version": 1,
+      "id": "r-955d3e8132234850",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Tell a short story backwards, beginning with a surprising discovery.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-698458ae1cbd4158",
+        "value": "I found my bag in the kitchen. My brother had moved it while I was looking outside.",
+        "variants": [],
+        "why": "Organize descoberta, causa anterior e ação simultânea."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u16-make-do",
+  "level": "B1",
+  "unit": "b1-u16",
+  "title": "Make e Do",
+  "pt": "Organização de um evento",
+  "objectives": [
+    "Selecionar make ou do",
+    "Flexionar combinações"
+  ],
+  "requires": [
+    "b1-u16-pairs"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-dad6cacf73ff4e32",
+      "title": "Para que serve",
+      "body": "Make costuma destacar o resultado criado em make a list ou make a decision. Do costuma destacar a atividade em do research ou do the cleaning. Essas ideias ajudam na memória, mas o uso estabelecido decide. Diga make an effort mesmo que esforço seja uma atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-18e7ddb096924b5f",
+      "title": "Como usar",
+      "body": "Flexione só o verbo conforme o tempo. We made progress yesterday e She has done the work. Progress e research são normalmente incontáveis. Não acrescente a antes deles. Com mistake, use make a mistake."
+    },
+    {
+      "version": 1,
+      "id": "r-0454eb96869a4201",
+      "title": "Compare e pratique",
+      "body": "Em Did you do the shopping?, did marca a pergunta no passado e do carrega o significado. Compare com Did you make a booking? A negativa fica We didn't make a booking. Pratique mantendo o nome e mudando o tempo da frase."
+    }
+  ],
+  "table": [
+    [
+      "make a decision",
+      "tomar uma decisão"
+    ],
+    [
+      "do research",
+      "fazer pesquisa"
+    ],
+    [
+      "make progress",
+      "progredir"
+    ]
+  ],
+  "summary": "Memorize o bloco incluindo o artigo quando houver.",
+  "mistakes": [
+    "Evite do a mistake.",
+    "Não use a progress."
+  ],
+  "expressions": [
+    "do your best",
+    "make an effort",
+    "do business"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-bfa57fde7e1649c5",
+      "en": "We made a booking online.",
+      "pt": "Fizemos uma reserva online."
+    },
+    {
+      "version": 1,
+      "id": "r-72dece2d473d4e46",
+      "en": "She did research on venues.",
+      "pt": "Pesquisou locais."
+    },
+    {
+      "version": 1,
+      "id": "r-57198bed38ec4813",
+      "en": "We've made progress.",
+      "pt": "Progredimos."
+    },
+    {
+      "version": 1,
+      "id": "r-fd07baa831dc4eb2",
+      "en": "Who did the shopping?",
+      "pt": "Quem fez as compras?"
+    },
+    {
+      "version": 1,
+      "id": "r-cf53fb6dd1e84e87",
+      "en": "He made an effort to help.",
+      "pt": "Ele se esforçou para ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-eee66cada2f6445b",
+      "en": "Could you do me a favour?",
+      "pt": "Poderia me fazer um favor?"
+    },
+    {
+      "version": 1,
+      "id": "r-2be057a1aa2f4ede",
+      "en": "Ana made a short speech.",
+      "pt": "Ana fez um discurso curto."
+    },
+    {
+      "version": 1,
+      "id": "r-340c7e95c45f4267",
+      "en": "Rumours can do harm.",
+      "pt": "Boatos podem causar dano."
+    },
+    {
+      "version": 1,
+      "id": "r-3548d1113d214050",
+      "en": "Did we make a profit?",
+      "pt": "Tivemos lucro?"
+    },
+    {
+      "version": 1,
+      "id": "r-e191404c1c8a4c2f",
+      "en": "We do business locally.",
+      "pt": "Fazemos negócios locais."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-fb3314940f8b44c3",
+      "level": "B1",
+      "en": "make a booking",
+      "pt": "fazer reserva",
+      "definition": "Reservar lugar.",
+      "pronunciation": "mêik a bú-king",
+      "ipa": "/meɪk ə ˈbʊkɪŋ/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-bfa57fde7e1649c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make a booking"
+      ],
+      "collocation": "make a booking online",
+      "usage": "Reservar lugar.",
+      "error": "Use a.",
+      "tts": "make a booking"
+    },
+    {
+      "version": 1,
+      "id": "r-3dbb987ef3894fe0",
+      "level": "B1",
+      "en": "do research",
+      "pt": "pesquisar",
+      "definition": "Investigar tema.",
+      "pronunciation": "dú rí-sartch",
+      "ipa": "/duː ˈriːsɜrtʃ/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-72dece2d473d4e46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "do research"
+      ],
+      "collocation": "do research on costs",
+      "usage": "Investigar tema.",
+      "error": "Evite researches nesse uso.",
+      "tts": "do research"
+    },
+    {
+      "version": 1,
+      "id": "r-d1dab845d6de4209",
+      "level": "B1",
+      "en": "make progress",
+      "pt": "progredir",
+      "definition": "Avançar.",
+      "pronunciation": "mêik pró-gres",
+      "ipa": "/meɪk ˈprɑɡrɛs/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-57198bed38ec4813",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make progress"
+      ],
+      "collocation": "make steady progress",
+      "usage": "Avançar.",
+      "error": "Sem a.",
+      "tts": "make progress"
+    },
+    {
+      "version": 1,
+      "id": "r-060fedc59cc94adf",
+      "level": "B1",
+      "en": "do the shopping",
+      "pt": "fazer compras",
+      "definition": "Comprar itens necessários.",
+      "pronunciation": "dú da chó-ping",
+      "ipa": "/duː ðə ˈʃɑpɪŋ/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-fd07baa831dc4eb2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "do the shopping"
+      ],
+      "collocation": "do the weekly shopping",
+      "usage": "Comprar itens necessários.",
+      "error": "Inclua the.",
+      "tts": "do the shopping"
+    },
+    {
+      "version": 1,
+      "id": "r-9931a13d0f534a09",
+      "level": "B1",
+      "en": "make an effort",
+      "pt": "fazer esforço",
+      "definition": "Empenhar-se.",
+      "pronunciation": "mêik an é-fert",
+      "ipa": "/meɪk ən ˈɛfərt/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-cf53fb6dd1e84e87",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make an effort"
+      ],
+      "collocation": "make an effort to help",
+      "usage": "Empenhar-se.",
+      "error": "Use an.",
+      "tts": "make an effort"
+    },
+    {
+      "version": 1,
+      "id": "r-2b3117bf98a145c8",
+      "level": "B1",
+      "en": "do a favour",
+      "pt": "fazer um favor",
+      "definition": "Ajudar uma pessoa.",
+      "pronunciation": "dú a fêi-ver",
+      "ipa": "/duː ə ˈfeɪvər/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-eee66cada2f6445b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "do a favour"
+      ],
+      "collocation": "do someone a favour",
+      "usage": "Ajudar uma pessoa.",
+      "error": "Favor é grafia americana.",
+      "tts": "do a favour"
+    },
+    {
+      "version": 1,
+      "id": "r-ad52db18606943fa",
+      "level": "B1",
+      "en": "make a speech",
+      "pt": "fazer um discurso",
+      "definition": "Falar ao público.",
+      "pronunciation": "mêik a spítch",
+      "ipa": "/meɪk ə spiːtʃ/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-2be057a1aa2f4ede",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make a speech"
+      ],
+      "collocation": "make a short speech",
+      "usage": "Falar ao público.",
+      "error": "Give também funciona.",
+      "tts": "make a speech"
+    },
+    {
+      "version": 1,
+      "id": "r-126f6a5aaeb341d4",
+      "level": "B1",
+      "en": "do harm",
+      "pt": "causar dano",
+      "definition": "Prejudicar.",
+      "pronunciation": "dú harm",
+      "ipa": "/duː hɑrm/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-340c7e95c45f4267",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "do harm"
+      ],
+      "collocation": "do more harm",
+      "usage": "Prejudicar.",
+      "error": "Sem a no uso geral.",
+      "tts": "do harm"
+    },
+    {
+      "version": 1,
+      "id": "r-c11356de4fc147ae",
+      "level": "B1",
+      "en": "make a profit",
+      "pt": "lucrar",
+      "definition": "Ganhar após despesas.",
+      "pronunciation": "mêik a pró-fit",
+      "ipa": "/meɪk ə ˈprɑfɪt/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-3548d1113d214050",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "make a profit"
+      ],
+      "collocation": "make a small profit",
+      "usage": "Ganhar após despesas.",
+      "error": "Use a com valor individual.",
+      "tts": "make a profit"
+    },
+    {
+      "version": 1,
+      "id": "r-a7cd46a427e34dd4",
+      "level": "B1",
+      "en": "do business",
+      "pt": "fazer negócios",
+      "definition": "Negociar comercialmente.",
+      "pronunciation": "dú bíz-nas",
+      "ipa": "/duː ˈbɪznəs/",
+      "pos": "expressão",
+      "category": "Make e Do",
+      "example": "r-e191404c1c8a4c2f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "do business"
+      ],
+      "collocation": "do business with",
+      "usage": "Negociar comercialmente.",
+      "error": "With precede parceiro.",
+      "tts": "do business"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-279e92edc9454789",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-fb3314940f8b44c3",
+      "example": "r-bfa57fde7e1649c5",
+      "front": "make a booking",
+      "back": "fazer reserva",
+      "category": "Make e Do",
+      "why": "Reservar lugar."
+    },
+    {
+      "version": 1,
+      "id": "r-70474db5f691471d",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-3dbb987ef3894fe0",
+      "example": "r-72dece2d473d4e46",
+      "front": "do research",
+      "back": "pesquisar",
+      "category": "Make e Do",
+      "why": "Investigar tema."
+    },
+    {
+      "version": 1,
+      "id": "r-64ef665ea01a4a30",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-d1dab845d6de4209",
+      "example": "r-57198bed38ec4813",
+      "front": "make progress",
+      "back": "progredir",
+      "category": "Make e Do",
+      "why": "Avançar."
+    },
+    {
+      "version": 1,
+      "id": "r-836a3ff6b5b945bb",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-060fedc59cc94adf",
+      "example": "r-fd07baa831dc4eb2",
+      "front": "do the shopping",
+      "back": "fazer compras",
+      "category": "Make e Do",
+      "why": "Comprar itens necessários."
+    },
+    {
+      "version": 1,
+      "id": "r-7c48d552328e473e",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-9931a13d0f534a09",
+      "example": "r-cf53fb6dd1e84e87",
+      "front": "make an effort",
+      "back": "fazer esforço",
+      "category": "Make e Do",
+      "why": "Empenhar-se."
+    },
+    {
+      "version": 1,
+      "id": "r-00ac3d5a65624fe7",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-2b3117bf98a145c8",
+      "example": "r-eee66cada2f6445b",
+      "front": "do a favour",
+      "back": "fazer um favor",
+      "category": "Make e Do",
+      "why": "Ajudar uma pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-a72cdcfd499f4192",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-ad52db18606943fa",
+      "example": "r-2be057a1aa2f4ede",
+      "front": "make a speech",
+      "back": "fazer um discurso",
+      "category": "Make e Do",
+      "why": "Falar ao público."
+    },
+    {
+      "version": 1,
+      "id": "r-a051f973dfff4735",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-126f6a5aaeb341d4",
+      "example": "r-340c7e95c45f4267",
+      "front": "do harm",
+      "back": "causar dano",
+      "category": "Make e Do",
+      "why": "Prejudicar."
+    },
+    {
+      "version": 1,
+      "id": "r-f79c5c5ddfe14fa4",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-c11356de4fc147ae",
+      "example": "r-3548d1113d214050",
+      "front": "make a profit",
+      "back": "lucrar",
+      "category": "Make e Do",
+      "why": "Ganhar após despesas."
+    },
+    {
+      "version": 1,
+      "id": "r-6948e1e642f94468",
+      "level": "B1",
+      "lesson": "b1-u16-make-do",
+      "word": "r-a7cd46a427e34dd4",
+      "example": "r-e191404c1c8a4c2f",
+      "front": "do business",
+      "back": "fazer negócios",
+      "category": "Make e Do",
+      "why": "Negociar comercialmente."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9a248b098b8243d2",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escolha",
+      "prompt": "Can you ___ me a favour?",
+      "difficulty": 2,
+      "options": [
+        "make",
+        "do",
+        "made"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-96d37efebd6e4578",
+        "value": "do",
+        "variants": [],
+        "why": "Do someone a favour."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "make-do",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-78ff34e4f65d488e",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escolha",
+      "prompt": "We ___ a profit last month.",
+      "difficulty": 2,
+      "options": [
+        "did",
+        "make",
+        "made"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-634f419131ea4d7d",
+        "value": "made",
+        "variants": [],
+        "why": "Passado de make."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "make-do",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-330fb6e6d84a4e28",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escolha",
+      "prompt": "Which is natural?",
+      "difficulty": 2,
+      "options": [
+        "do research",
+        "make a research",
+        "do a research"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2d04a819a4cf4ef0",
+        "value": "do research",
+        "variants": [],
+        "why": "Research incontável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "make-do",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d275f1ac63964f48",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escolha",
+      "prompt": "Did you ___ the shopping?",
+      "difficulty": 2,
+      "options": [
+        "made",
+        "did",
+        "do"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-94cfbc1f2ccd42ce",
+        "value": "do",
+        "variants": [],
+        "why": "Did pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "make-do",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a3db91c824dd4a4f",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escolha",
+      "prompt": "She has ___ progress.",
+      "difficulty": 2,
+      "options": [
+        "done",
+        "made",
+        "making"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9cec62e288764126",
+        "value": "made",
+        "variants": [],
+        "why": "Particípio de make."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "make-do",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3ec823890ee4c6f",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Lacuna",
+      "prompt": "Yesterday I ___ (make) a decision.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fc329c4371b843ce",
+        "value": "made",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "make-do",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a648cc1349041b5",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Lacuna",
+      "prompt": "We've ___ (do) our best.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-31e1f996512a48ab",
+        "value": "done",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "make-do",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d739ecf419da45d3",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Lacuna",
+      "prompt": "He ___ (make, presente) mistakes sometimes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a1944963d7e74ee3",
+        "value": "makes",
+        "variants": [],
+        "why": "Singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "make-do",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d803011bb5bf487d",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Lacuna",
+      "prompt": "She didn't ___ (do) the cleaning.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a4331e02db646f6",
+        "value": "do",
+        "variants": [],
+        "why": "Base após didn't."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "make-do",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37d659a37ec7467a",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escrita",
+      "prompt": "Corrija — We did a mistake.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b04fed70bda6485d",
+        "value": "We made a mistake.",
+        "variants": [],
+        "why": "Make com mistake."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "make-do",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7dba7dc9d9f64b04",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escrita",
+      "prompt": "Pergunte — You made a booking.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d3837080b0774958",
+        "value": "Did you make a booking?",
+        "variants": [],
+        "why": "Did mais make."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "make-do",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-67580f747e5a4bf9",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Escrita",
+      "prompt": "Retire o artigo indevido — She made a progress.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e661da075b5448d8",
+        "value": "She made progress.",
+        "variants": [],
+        "why": "Progress incontável."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "make-do",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ad2d84a806d241e6",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Tradução",
+      "prompt": "Traduza com do — Fizemos o nosso melhor.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-49901c536f1345f9",
+        "value": "We did our best.",
+        "variants": [],
+        "why": "Did no passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "make-do",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ebaed4158fd241c2",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Tradução",
+      "prompt": "Traduza — They made a profit.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2b2dfde4f0124460",
+        "value": "Eles lucraram.",
+        "variants": [
+          "Elas lucraram.",
+          "Tiveram lucro.",
+          "Eles tiveram lucro."
+        ],
+        "why": "Profit é lucro."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "make-do",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-34149bb2a3044682",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-make-do",
+      "kind": "Tradução",
+      "prompt": "Traduza com make — Fiz um esforço.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b5b168d25f6481e",
+        "value": "I made an effort.",
+        "variants": [],
+        "why": "An antes de effort."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "make-do",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8082658410784ecc",
+    "en": "We did some research before making a decision. Even with cheaper tickets, we managed to make a small profit.",
+    "pt": "Fizemos uma pesquisa antes de tomar uma decisão. Mesmo com ingressos mais baratos, conseguimos um pequeno lucro."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c9aa6b725b5c446f",
+    "level": "B1",
+    "title": "An honest mistake",
+    "en": "The organiser made a mistake when booking the hall. She had chosen the wrong date. The owner did us a favour and changed it without charging extra.",
+    "pt": "A organizadora cometeu um erro ao reservar o salão. Escolheu a data errada. O dono nos fez um favor e mudou sem cobrar a mais.",
+    "question": "O que estava errado?",
+    "answer": {
+      "version": 1,
+      "id": "r-c44c0cf1933d4562",
+      "value": "A data.",
+      "variants": [
+        "Data."
+      ],
+      "why": "Wrong date identifica o erro."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Wrong date identifica o erro.",
+    "minutes": 1,
+    "vocabulary": [
+      "make a booking",
+      "do research",
+      "make progress",
+      "do the shopping",
+      "make an effort",
+      "do a favour",
+      "make a speech",
+      "do harm",
+      "make a profit",
+      "do business"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5056bd5843c6487e",
+    "level": "B1",
+    "en": "I did the shopping while my partner made a list of guests and booked the hall.",
+    "pt": "Fiz as compras enquanto meu parceiro fez uma lista de convidados e reservou o salão.",
+    "question": "Quem fez as compras?",
+    "answer": {
+      "version": 1,
+      "id": "r-22c6333dc48b40bb",
+      "value": "O narrador.",
+      "variants": [
+        "A pessoa que fala.",
+        "Eu."
+      ],
+      "why": "I é sujeito de did."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1b0350370c2548d4",
+    "level": "B1",
+    "prompt": "Divida tarefas de evento usando make e do.",
+    "en": "I'll do the shopping if you make a list.",
+    "pt": "Farei as compras se você fizer uma lista.",
+    "criteria": [
+      "Use dois blocos",
+      "Diferencie as pessoas"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "make a booking",
+      "do research",
+      "make progress",
+      "do the shopping",
+      "make an effort",
+      "do a favour",
+      "make a speech",
+      "do harm",
+      "make a profit",
+      "do business"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-00caac59e41e4ead",
+    "level": "B1",
+    "context": "Na saída",
+    "objective": "Selecionar make ou do;Flexionar combinações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9cef04300f4b43c8",
+        "en": "Did we make a profit?",
+        "pt": "Lucramos?",
+        "speaker": "A",
+        "next": [
+          "r-77664f3b370c4499"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-77664f3b370c4499",
+        "en": "No, but we did our best.",
+        "pt": "Não, mas demos nosso melhor.",
+        "speaker": "B",
+        "next": [
+          "r-e74051a98e634648"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e74051a98e634648",
+        "en": "Any mistakes?",
+        "pt": "Algum erro?",
+        "speaker": "A",
+        "next": [
+          "r-ed73672586a64e37"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ed73672586a64e37",
+        "en": "We made a few.",
+        "pt": "Cometemos alguns.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u16-make-do-exam",
+    "level": "B1",
+    "target": "b1-u16-make-do",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d2b2770db2714baf",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — She has ___ (do) the shopping.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-020425f6c3b5434f",
+          "value": "done",
+          "variants": [],
+          "why": "Depois de has use particípio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d57a2678b7fc4a36",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer progredir com make?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b5b2d1e0e35d4bbc",
+          "value": "make progress",
+          "variants": [],
+          "why": "Sem artigo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3578cc6a3d5d431d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We made no profit but covered our costs. Houve lucro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-872e7c49976f4839",
+          "value": "Não.",
+          "variants": [
+            "Não houve lucro."
+          ],
+          "why": "No profit exclui lucro."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b009db9369ec4da0",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Peça um favor usando do.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e5e78ce30e11465a",
+          "value": "Could you do me a favour?",
+          "variants": [],
+          "why": "Coloque me antes do artigo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-51cbc62034af489a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I made a mistake.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2ba5906e3a044b40",
+          "value": "Cometi um erro.",
+          "variants": [
+            "Eu cometi um erro.",
+            "Errei."
+          ],
+          "why": "Make nesse bloco é cometer."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-53521259586d4928",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem fez o discurso?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4c52e937351a442f",
+          "value": "Dora.",
+          "variants": [
+            "A Dora."
+          ],
+          "why": "Dora é sujeito de made."
+        },
+        "source": "Tom did the research, but Dora made the speech."
+      },
+      {
+        "version": 1,
+        "id": "r-33b338a9ab1c4a5f",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Relate uma decisão e o trabalho anterior.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3c9a6015cada4f45",
+          "value": "We did research and made a decision.",
+          "variants": [],
+          "why": "Use did e made."
+        }
+      }
+    ]
+  }
+}

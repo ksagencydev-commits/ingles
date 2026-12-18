@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b1-u12-order",
+  "level": "B1",
+  "unit": "b1-u12",
+  "title": "Word Order in Questions",
+  "pt": "Atendimento técnico",
+  "objectives": [
+    "Distinguir sujeito e objeto",
+    "Posicionar auxiliares"
+  ],
+  "requires": [
+    "b1-u12-embedded"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-93fbe3b557e846a2",
+      "title": "Para que serve",
+      "body": "Who called Jo? pergunta pelo sujeito. Who did Jo call? pergunta pelo objeto. Ao encaixar essas frases depois de Do you know, a primeira mantém who called Jo e a segunda vira who Jo called."
+    },
+    {
+      "version": 1,
+      "id": "r-08f891a9c44e4b36",
+      "title": "Como usar",
+      "body": "Em perguntas diretas com verbos comuns, do, does ou did ajudam a marcar o tempo. Na parte interna, dispense esse auxiliar de pergunta e devolva a marca ao verbo. Why did it stop? vira Can you explain why it stopped?"
+    },
+    {
+      "version": 1,
+      "id": "r-800eb1f3a12c42ac",
+      "title": "Compare e pratique",
+      "body": "Se o auxiliar carrega sentido próprio, conserve-o depois do sujeito. Where can I sign in? vira Could you show me where I can sign in? Na negativa também preserve o auxiliar necessário, como em I wonder why it doesn't work."
+    }
+  ],
+  "table": [
+    [
+      "what happened?",
+      "what happened"
+    ],
+    [
+      "what did you change?",
+      "what you changed"
+    ],
+    [
+      "why can't I log in?",
+      "why I can't log in"
+    ]
+  ],
+  "summary": "Descubra quem age antes de reorganizar a frase.",
+  "mistakes": [
+    "Não apague can quando indica possibilidade.",
+    "Não use did com changed."
+  ],
+  "expressions": [
+    "can you explain",
+    "could you show me",
+    "what went wrong"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-1d6441471bd04446",
+      "en": "Which shortcut works?",
+      "pt": "Qual atalho funciona?"
+    },
+    {
+      "version": 1,
+      "id": "r-7d2970cbb6b542ed",
+      "en": "Do you know where the toolbar went?",
+      "pt": "Sabe onde foi parar a barra de ferramentas?"
+    },
+    {
+      "version": 1,
+      "id": "r-c8ce3992e978481f",
+      "en": "Why did the cursor move?",
+      "pt": "Por que o cursor se moveu?"
+    },
+    {
+      "version": 1,
+      "id": "r-cbc45e5ae71b4a69",
+      "en": "Who changed this setting?",
+      "pt": "Quem alterou esta configuração?"
+    },
+    {
+      "version": 1,
+      "id": "r-cd37d97186db41b2",
+      "en": "I wonder why the attachment disappeared.",
+      "pt": "Por que será que o anexo sumiu?"
+    },
+    {
+      "version": 1,
+      "id": "r-a031e863fd5748a1",
+      "en": "Can you show me how I can hide the sidebar?",
+      "pt": "Pode mostrar como ocultar a barra lateral?"
+    },
+    {
+      "version": 1,
+      "id": "r-0a5aff966fc34e18",
+      "en": "How can I undo this?",
+      "pt": "Como desfaço isso?"
+    },
+    {
+      "version": 1,
+      "id": "r-c98d38155a2e41c4",
+      "en": "Do you know who renamed it?",
+      "pt": "Sabe quem mudou o nome?"
+    },
+    {
+      "version": 1,
+      "id": "r-5453d4854beb4bbf",
+      "en": "Where did the preview go?",
+      "pt": "Onde foi parar a prévia?"
+    },
+    {
+      "version": 1,
+      "id": "r-1ee1c99c7f7c4477",
+      "en": "Can you explain why it froze?",
+      "pt": "Pode explicar por que travou?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5288e18ee55847ad",
+      "level": "B1",
+      "en": "shortcut",
+      "pt": "atalho",
+      "definition": "Combinação rápida de teclas.",
+      "pronunciation": "chórt-cât",
+      "ipa": "/ˈʃɔrtkʌt/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-1d6441471bd04446",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortcut"
+      ],
+      "collocation": "keyboard shortcut",
+      "usage": "Combinação rápida de teclas.",
+      "error": "Não é sempre caminho físico.",
+      "tts": "shortcut"
+    },
+    {
+      "version": 1,
+      "id": "r-16a14897fd624f09",
+      "level": "B1",
+      "en": "toolbar",
+      "pt": "barra de ferramentas",
+      "definition": "Área de comandos.",
+      "pronunciation": "túl-bar",
+      "ipa": "/ˈtulbɑr/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-7d2970cbb6b542ed",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "toolbar"
+      ],
+      "collocation": "show the toolbar",
+      "usage": "Área de comandos.",
+      "error": "Escreva junto.",
+      "tts": "toolbar"
+    },
+    {
+      "version": 1,
+      "id": "r-e2e9358084d9401d",
+      "level": "B1",
+      "en": "cursor",
+      "pt": "cursor",
+      "definition": "Indicador na tela.",
+      "pronunciation": "câr-ser",
+      "ipa": "/ˈkɝsɚ/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-c8ce3992e978481f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cursor"
+      ],
+      "collocation": "move the cursor",
+      "usage": "Indicador na tela.",
+      "error": "Acento inicial.",
+      "tts": "cursor"
+    },
+    {
+      "version": 1,
+      "id": "r-e0644288bc3743f4",
+      "level": "B1",
+      "en": "setting",
+      "pt": "configuração",
+      "definition": "Preferência ajustável.",
+      "pronunciation": "sé-ting",
+      "ipa": "/ˈsɛtɪŋ/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-cbc45e5ae71b4a69",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "setting"
+      ],
+      "collocation": "change a setting",
+      "usage": "Preferência ajustável.",
+      "error": "Settings indica conjunto.",
+      "tts": "setting"
+    },
+    {
+      "version": 1,
+      "id": "r-a9eee2c353ed4b13",
+      "level": "B1",
+      "en": "attachment",
+      "pt": "anexo",
+      "definition": "Arquivo enviado junto.",
+      "pronunciation": "a-tétch-ment",
+      "ipa": "/əˈtætʃmənt/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-cd37d97186db41b2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attachment"
+      ],
+      "collocation": "open an attachment",
+      "usage": "Arquivo enviado junto.",
+      "error": "Attach é verbo.",
+      "tts": "attachment"
+    },
+    {
+      "version": 1,
+      "id": "r-761dc9a7093a4c32",
+      "level": "B1",
+      "en": "sidebar",
+      "pt": "barra lateral",
+      "definition": "Painel ao lado.",
+      "pronunciation": "sáid-bar",
+      "ipa": "/ˈsaɪdbɑr/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-a031e863fd5748a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sidebar"
+      ],
+      "collocation": "hide the sidebar",
+      "usage": "Painel ao lado.",
+      "error": "Não confunda com toolbar.",
+      "tts": "sidebar"
+    },
+    {
+      "version": 1,
+      "id": "r-7ce8d08b40bf4d6b",
+      "level": "B1",
+      "en": "undo",
+      "pt": "desfazer",
+      "definition": "Reverter ação.",
+      "pronunciation": "ân-dú",
+      "ipa": "/ʌnˈdu/",
+      "pos": "verbo",
+      "category": "Word Order in Questions",
+      "example": "r-0a5aff966fc34e18",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "undo"
+      ],
+      "collocation": "undo a change",
+      "usage": "Reverter ação.",
+      "error": "Passado undid.",
+      "tts": "undo"
+    },
+    {
+      "version": 1,
+      "id": "r-811b0a4ade7d4287",
+      "level": "B1",
+      "en": "rename",
+      "pt": "mudar o nome",
+      "definition": "Atribuir outro nome.",
+      "pronunciation": "ri-nêim",
+      "ipa": "/riˈneɪm/",
+      "pos": "verbo",
+      "category": "Word Order in Questions",
+      "example": "r-c98d38155a2e41c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rename"
+      ],
+      "collocation": "rename a file",
+      "usage": "Atribuir outro nome.",
+      "error": "Não altera conteúdo.",
+      "tts": "rename"
+    },
+    {
+      "version": 1,
+      "id": "r-42f2905c335a447b",
+      "level": "B1",
+      "en": "preview",
+      "pt": "prévia",
+      "definition": "Visualização antecipada.",
+      "pronunciation": "prí-viu",
+      "ipa": "/ˈprivju/",
+      "pos": "substantivo",
+      "category": "Word Order in Questions",
+      "example": "r-5453d4854beb4bbf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "preview"
+      ],
+      "collocation": "print preview",
+      "usage": "Visualização antecipada.",
+      "error": "Review é revisão.",
+      "tts": "preview"
+    },
+    {
+      "version": 1,
+      "id": "r-333ead50030b41cb",
+      "level": "B1",
+      "en": "freeze",
+      "pt": "travar",
+      "definition": "Parar de responder.",
+      "pronunciation": "fríz",
+      "ipa": "/friz/",
+      "pos": "verbo",
+      "category": "Word Order in Questions",
+      "example": "r-1ee1c99c7f7c4477",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "freeze"
+      ],
+      "collocation": "screen freezes",
+      "usage": "Parar de responder.",
+      "error": "Passado froze.",
+      "tts": "freeze"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f1e7aee4995343aa",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-5288e18ee55847ad",
+      "example": "r-1d6441471bd04446",
+      "front": "shortcut",
+      "back": "atalho",
+      "category": "Word Order in Questions",
+      "why": "Combinação rápida de teclas."
+    },
+    {
+      "version": 1,
+      "id": "r-060e1e4994e14c9e",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-16a14897fd624f09",
+      "example": "r-7d2970cbb6b542ed",
+      "front": "toolbar",
+      "back": "barra de ferramentas",
+      "category": "Word Order in Questions",
+      "why": "Área de comandos."
+    },
+    {
+      "version": 1,
+      "id": "r-a792b32fba7b4b34",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-e2e9358084d9401d",
+      "example": "r-c8ce3992e978481f",
+      "front": "cursor",
+      "back": "cursor",
+      "category": "Word Order in Questions",
+      "why": "Indicador na tela."
+    },
+    {
+      "version": 1,
+      "id": "r-47b8e5819d294ccb",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-e0644288bc3743f4",
+      "example": "r-cbc45e5ae71b4a69",
+      "front": "setting",
+      "back": "configuração",
+      "category": "Word Order in Questions",
+      "why": "Preferência ajustável."
+    },
+    {
+      "version": 1,
+      "id": "r-bed550ba1bc14150",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-a9eee2c353ed4b13",
+      "example": "r-cd37d97186db41b2",
+      "front": "attachment",
+      "back": "anexo",
+      "category": "Word Order in Questions",
+      "why": "Arquivo enviado junto."
+    },
+    {
+      "version": 1,
+      "id": "r-90db7b9f56f447fc",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-761dc9a7093a4c32",
+      "example": "r-a031e863fd5748a1",
+      "front": "sidebar",
+      "back": "barra lateral",
+      "category": "Word Order in Questions",
+      "why": "Painel ao lado."
+    },
+    {
+      "version": 1,
+      "id": "r-beb110f160ce4755",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-7ce8d08b40bf4d6b",
+      "example": "r-0a5aff966fc34e18",
+      "front": "undo",
+      "back": "desfazer",
+      "category": "Word Order in Questions",
+      "why": "Reverter ação."
+    },
+    {
+      "version": 1,
+      "id": "r-0309b1848c044569",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-811b0a4ade7d4287",
+      "example": "r-c98d38155a2e41c4",
+      "front": "rename",
+      "back": "mudar o nome",
+      "category": "Word Order in Questions",
+      "why": "Atribuir outro nome."
+    },
+    {
+      "version": 1,
+      "id": "r-0ca8f28b84cc4019",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-42f2905c335a447b",
+      "example": "r-5453d4854beb4bbf",
+      "front": "preview",
+      "back": "prévia",
+      "category": "Word Order in Questions",
+      "why": "Visualização antecipada."
+    },
+    {
+      "version": 1,
+      "id": "r-517777e4782745a8",
+      "level": "B1",
+      "lesson": "b1-u12-order",
+      "word": "r-333ead50030b41cb",
+      "example": "r-1ee1c99c7f7c4477",
+      "front": "freeze",
+      "back": "travar",
+      "category": "Word Order in Questions",
+      "why": "Parar de responder."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-769631e4c34e4c25",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escolha",
+      "prompt": "Do you know who ___ the file? Pergunte pelo autor no passado.",
+      "difficulty": 2,
+      "options": [
+        "renamed",
+        "rename",
+        "renaming"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-190a821c5e054f00",
+        "value": "renamed",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b37a2fb1d4db4f60",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escolha",
+      "prompt": "Could you show me where ___ click?",
+      "difficulty": 2,
+      "options": [
+        "should I",
+        "I should",
+        "I to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9ee93236fdc043e8",
+        "value": "I should",
+        "variants": [],
+        "why": "Modal após sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13513d174f3040e4",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escolha",
+      "prompt": "Why ___ the window close yesterday?",
+      "difficulty": 2,
+      "options": [
+        "does",
+        "was",
+        "did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f8f39c7a415e4fbf",
+        "value": "did",
+        "variants": [],
+        "why": "Pergunta direta passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-059391af8caf40a5",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escolha",
+      "prompt": "Can you explain why it ___ work? Presente negativo.",
+      "difficulty": 2,
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b0ad6f1b43f14bb5",
+        "value": "doesn't",
+        "variants": [],
+        "why": "Negativa requer auxiliar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9aa4096a6a784c85",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta busca o objeto de called?",
+      "difficulty": 2,
+      "options": [
+        "Who called Ana?",
+        "Who did Ana call?",
+        "Who called?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b1b01afe79ca46b4",
+        "value": "Who did Ana call?",
+        "variants": [],
+        "why": "Ana é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "order",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-785c8c08c9634983",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Lacuna",
+      "prompt": "Do you know what ___ (happen) yesterday?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-798220c58fdc4db6",
+        "value": "happened",
+        "variants": [],
+        "why": "Who ou what como sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-42b63d61f96841bf",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Lacuna",
+      "prompt": "Can you tell me where she ___ (save) it yesterday?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7f7e344a5fdf4db6",
+        "value": "saved",
+        "variants": [],
+        "why": "Passado no verbo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d48825243f3d491f",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Lacuna",
+      "prompt": "I wonder why it ___ (freeze) last night.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1bc42f5629984b61",
+        "value": "froze",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01279b60f85544b7",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Lacuna",
+      "prompt": "What did you ___ (change) yesterday?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e66cba7a7764e4b",
+        "value": "change",
+        "variants": [],
+        "why": "Did pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "order",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6787cacf777e4147",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escrita",
+      "prompt": "Reescreva Why did it stop? após Do you know.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-39eee888758e4f13",
+        "value": "Do you know why it stopped?",
+        "variants": [],
+        "why": "Dobre p."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-738e6a2e9bc9466e",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escrita",
+      "prompt": "Corrija Can you explain where is the cursor?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e27d848730ed46ea",
+        "value": "Can you explain where the cursor is?",
+        "variants": [],
+        "why": "Sujeito antes de is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-63538a91d79b4a5c",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Escrita",
+      "prompt": "Comece Who called Tom? com Do you know.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-db12cb527f524137",
+        "value": "Do you know who called Tom?",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "order",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1ff6da909fcd40a9",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Tradução",
+      "prompt": "Traduza — Who did Jo call?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-17b12988435145b0",
+        "value": "Para quem Jo ligou?",
+        "variants": [
+          "Para quem a Jo ligou?",
+          "Quem Jo chamou?"
+        ],
+        "why": "Jo fez a ligação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b51d2175746a4c77",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Tradução",
+      "prompt": "Traduza com Do you know — Você sabe quem ligou?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bb321fb2ed02418f",
+        "value": "Do you know who called?",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bd41e062e51e4ce8",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-order",
+      "kind": "Tradução",
+      "prompt": "Traduza — What went wrong?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a2a90a067c504382",
+        "value": "O que deu errado?",
+        "variants": [
+          "O que saiu errado?"
+        ],
+        "why": "Went é passado de go."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "order",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8bef481f776e403d",
+    "en": "Could you show me how I can undo the change without closing the whole document?",
+    "pt": "Poderia mostrar como posso desfazer a alteração sem fechar o documento inteiro?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c062f12410474b35",
+    "level": "B1",
+    "title": "A hidden panel",
+    "en": "Dan wanted to know why the toolbar had disappeared. I asked him which shortcut he had used. He had pressed the key that hides all panels. Pressing it again solved the problem.",
+    "pt": "Dan queria saber por que a barra tinha sumido. Perguntei qual atalho tinha usado. Ele havia pressionado a tecla que oculta todos os painéis. Pressioná-la de novo resolveu o problema.",
+    "question": "Quantas vezes ao todo ele pressionou a tecla?",
+    "answer": {
+      "version": 1,
+      "id": "r-3e2a48db54b74618",
+      "value": "Duas.",
+      "variants": [
+        "2",
+        "Duas vezes."
+      ],
+      "why": "Again indica repetição."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Again indica repetição.",
+    "minutes": 1,
+    "vocabulary": [
+      "shortcut",
+      "toolbar",
+      "cursor",
+      "setting",
+      "attachment",
+      "sidebar",
+      "undo",
+      "rename",
+      "preview",
+      "freeze"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b167feb4048e4f15",
+    "level": "B1",
+    "en": "I know who sent the message. I don't know who received it.",
+    "pt": "Sei quem enviou a mensagem. Não sei quem a recebeu.",
+    "question": "Qual pessoa ainda é desconhecida?",
+    "answer": {
+      "version": 1,
+      "id": "r-2f2644a788304fb4",
+      "value": "O destinatário.",
+      "variants": [
+        "Destinatário.",
+        "Quem recebeu."
+      ],
+      "why": "Received indica recebimento."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a5abdf6b1744492c",
+    "level": "B1",
+    "prompt": "Pergunte por uma falha direta e indiretamente.",
+    "en": "Why did the screen freeze? Do you know why the screen froze?",
+    "pt": "Por que a tela travou? Sabe por que a tela travou?",
+    "criteria": [
+      "Use did e froze",
+      "Mantenha o sentido"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "shortcut",
+      "toolbar",
+      "cursor",
+      "setting",
+      "attachment",
+      "sidebar",
+      "undo",
+      "rename",
+      "preview",
+      "freeze"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b723337651d24616",
+    "level": "B1",
+    "context": "No suporte",
+    "objective": "Distinguir sujeito e objeto;Posicionar auxiliares",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-cf68254984ab4189",
+        "en": "What happened?",
+        "pt": "O que aconteceu?",
+        "speaker": "A",
+        "next": [
+          "r-30d3ab02fb824b56"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-30d3ab02fb824b56",
+        "en": "My preview disappeared.",
+        "pt": "Minha prévia sumiu.",
+        "speaker": "B",
+        "next": [
+          "r-0a082a11380646b0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0a082a11380646b0",
+        "en": "Do you remember what you clicked?",
+        "pt": "Lembra em que clicou?",
+        "speaker": "A",
+        "next": [
+          "r-362e0f035d4148ea"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-362e0f035d4148ea",
+        "en": "The blue icon.",
+        "pt": "No ícone azul.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u12-order-exam",
+    "level": "B1",
+    "target": "b1-u12-order",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-db68fc8a081e43b8",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Do you know why she ___ (leave) yesterday?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-01d7e9c198834e86",
+          "value": "left",
+          "variants": [],
+          "why": "Passado irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-26a1e677ffdf4c2f",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer atalho de teclado em duas palavras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0e20a41dcd744582",
+          "value": "keyboard shortcut",
+          "variants": [],
+          "why": "Shortcut é atalho."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-370a34de20a5438d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Who called Max? Max fez a ligação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f816e82cef0344c2",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Max recebeu a chamada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e1a00f54ffa3464d",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Pergunte indiretamente por um arquivo salvo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f650d6538a354053",
+          "value": "Do you know where I saved the file?",
+          "variants": [],
+          "why": "Não inverta I e saved."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a569fead6f41478a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Who sent it?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-753e17f4e7d44f78",
+          "value": "Quem enviou isso?",
+          "variants": [
+            "Quem mandou?",
+            "Quem enviou?"
+          ],
+          "why": "Who é sujeito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-504dc4dc6c9c47d2",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que parou de responder?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9d0e109379a046ba",
+          "value": "A tela.",
+          "variants": [
+            "Tela."
+          ],
+          "why": "Froze significa travou."
+        },
+        "source": "Do you know why the screen froze when I clicked here?"
+      },
+      {
+        "version": 1,
+        "id": "r-30468a07e5794695",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte quem moveu o cursor.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-aa9e8962f15c4305",
+          "value": "Who moved the cursor?",
+          "variants": [],
+          "why": "Who dispensa did."
+        }
+      }
+    ]
+  }
+}

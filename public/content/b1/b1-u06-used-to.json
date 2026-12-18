@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b1-u06-used-to",
+  "level": "B1",
+  "unit": "b1-u06",
+  "title": "Used To",
+  "pt": "O bairro que mudou",
+  "objectives": [
+    "Evocar hábitos antigos",
+    "Contrastar estados passados"
+  ],
+  "requires": [
+    "b1-u05-future-continuous"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-4647aafc6aa54654",
+      "title": "Para que serve",
+      "body": "There used to be a cinema here apresenta uma situação antiga que já mudou. I used to go there every week acrescenta um hábito. Em ambos os casos o ouvinte entende que hoje é diferente."
+    },
+    {
+      "version": 1,
+      "id": "r-96cdca97472043c8",
+      "title": "Como usar",
+      "body": "Na afirmativa use used to e a forma básica para qualquer pessoa. She used to live nearby. Na negativa e na pergunta com did, prefira a grafia use to. She didn't use to drive. Did she use to walk?"
+    },
+    {
+      "version": 1,
+      "id": "r-1f1aa1aa92fc4f16",
+      "title": "Compare e pratique",
+      "body": "Se quiser reforçar o contraste, acrescente but now. I used to walk to work, but now I cycle. Para um único passeio com data, escolha I walked there yesterday."
+    }
+  ],
+  "table": [
+    [
+      "I used to walk",
+      "eu costumava caminhar"
+    ],
+    [
+      "I didn't use to walk",
+      "eu não costumava caminhar"
+    ],
+    [
+      "did you use to walk?",
+      "você costumava caminhar?"
+    ]
+  ],
+  "summary": "Used to descreve hábito ou estado passado que mudou.",
+  "mistakes": [
+    "Evite used to went.",
+    "Depois de did escreva use to."
+  ],
+  "expressions": [
+    "back then",
+    "but now",
+    "there used to be"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-a4718ac363414fd9",
+      "en": "This neighborhood used to be quiet.",
+      "pt": "Este bairro era tranquilo."
+    },
+    {
+      "version": 1,
+      "id": "r-df5d4353350240e0",
+      "en": "The mill used to be a landmark.",
+      "pt": "O moinho era um ponto de referência."
+    },
+    {
+      "version": 1,
+      "id": "r-7883636e880845e6",
+      "en": "There used to be a mill here.",
+      "pt": "Aqui havia um moinho."
+    },
+    {
+      "version": 1,
+      "id": "r-40a590cfd62c41d5",
+      "en": "We used to play in the alley.",
+      "pt": "Brincávamos no beco."
+    },
+    {
+      "version": 1,
+      "id": "r-304b6664b3ad401f",
+      "en": "The pavement used to be wider.",
+      "pt": "A calçada era mais larga."
+    },
+    {
+      "version": 1,
+      "id": "r-470c534cbd71446c",
+      "en": "I used to take the tram.",
+      "pt": "Eu costumava pegar o bonde."
+    },
+    {
+      "version": 1,
+      "id": "r-9fb584591d5f49cc",
+      "en": "Mia used to own a bookshop.",
+      "pt": "Mia tinha uma livraria."
+    },
+    {
+      "version": 1,
+      "id": "r-7d3e3bed176442d6",
+      "en": "The grocer used to deliver bread.",
+      "pt": "O merceeiro entregava pão."
+    },
+    {
+      "version": 1,
+      "id": "r-43e77eb8e7c94cc2",
+      "en": "This lot used to be vacant.",
+      "pt": "Este terreno ficava vazio."
+    },
+    {
+      "version": 1,
+      "id": "r-76e87a78cff14821",
+      "en": "Back then, we used to walk everywhere.",
+      "pt": "Naquela época íamos a pé a todo lugar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-82e650f637084c56",
+      "level": "B1",
+      "en": "neighborhood",
+      "pt": "bairro",
+      "definition": "Área residencial próxima.",
+      "pronunciation": "nêi-ber-hud",
+      "ipa": "/ˈneɪbɚhʊd/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-a4718ac363414fd9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "neighborhood"
+      ],
+      "collocation": "quiet neighborhood",
+      "usage": "Área residencial próxima.",
+      "error": "A grafia britânica inclui u.",
+      "tts": "neighborhood"
+    },
+    {
+      "version": 1,
+      "id": "r-29a8fb482d6144f9",
+      "level": "B1",
+      "en": "landmark",
+      "pt": "ponto de referência",
+      "definition": "Lugar reconhecível.",
+      "pronunciation": "lénd-mark",
+      "ipa": "/ˈlændmɑrk/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-df5d4353350240e0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landmark"
+      ],
+      "collocation": "local landmark",
+      "usage": "Lugar reconhecível.",
+      "error": "Não exige importância histórica.",
+      "tts": "landmark"
+    },
+    {
+      "version": 1,
+      "id": "r-82bffc22c4244994",
+      "level": "B1",
+      "en": "mill",
+      "pt": "moinho",
+      "definition": "Construção para moer grãos.",
+      "pronunciation": "míl",
+      "ipa": "/mɪl/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-7883636e880845e6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mill"
+      ],
+      "collocation": "water mill",
+      "usage": "Construção para moer grãos.",
+      "error": "Não confunda com meal.",
+      "tts": "mill"
+    },
+    {
+      "version": 1,
+      "id": "r-f16f9a366e2247b8",
+      "level": "B1",
+      "en": "alley",
+      "pt": "beco",
+      "definition": "Passagem estreita.",
+      "pronunciation": "é-li",
+      "ipa": "/ˈæli/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-40a590cfd62c41d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alley"
+      ],
+      "collocation": "narrow alley",
+      "usage": "Passagem estreita.",
+      "error": "Ally é aliado.",
+      "tts": "alley"
+    },
+    {
+      "version": 1,
+      "id": "r-41706e3e9f544450",
+      "level": "B1",
+      "en": "pavement",
+      "pt": "calçada",
+      "definition": "Área de pedestres no Reino Unido.",
+      "pronunciation": "pêiv-ment",
+      "ipa": "/ˈpeɪvmənt/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-304b6664b3ad401f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pavement"
+      ],
+      "collocation": "wide pavement",
+      "usage": "Área de pedestres no Reino Unido.",
+      "error": "Nos EUA prefira sidewalk para calçada.",
+      "tts": "pavement"
+    },
+    {
+      "version": 1,
+      "id": "r-08202572d8754aef",
+      "level": "B1",
+      "en": "tram",
+      "pt": "bonde",
+      "definition": "Veículo urbano sobre trilhos.",
+      "pronunciation": "trém",
+      "ipa": "/træm/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-470c534cbd71446c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tram"
+      ],
+      "collocation": "take a tram",
+      "usage": "Veículo urbano sobre trilhos.",
+      "error": "Não confunda com train.",
+      "tts": "tram"
+    },
+    {
+      "version": 1,
+      "id": "r-d667d56ff51047d5",
+      "level": "B1",
+      "en": "bookshop",
+      "pt": "livraria",
+      "definition": "Loja de livros.",
+      "pronunciation": "búk-chop",
+      "ipa": "/ˈbʊkʃɑp/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-9fb584591d5f49cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bookshop"
+      ],
+      "collocation": "secondhand bookshop",
+      "usage": "Loja de livros.",
+      "error": "Library é biblioteca.",
+      "tts": "bookshop"
+    },
+    {
+      "version": 1,
+      "id": "r-a121d04854d04f29",
+      "level": "B1",
+      "en": "grocer",
+      "pt": "merceeiro",
+      "definition": "Pessoa que vende mantimentos.",
+      "pronunciation": "grôu-ser",
+      "ipa": "/ˈɡroʊsɚ/",
+      "pos": "substantivo",
+      "category": "Used To",
+      "example": "r-7d3e3bed176442d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grocer"
+      ],
+      "collocation": "local grocer",
+      "usage": "Pessoa que vende mantimentos.",
+      "error": "Groceries são compras de alimentos.",
+      "tts": "grocer"
+    },
+    {
+      "version": 1,
+      "id": "r-1d8c229f194b45ad",
+      "level": "B1",
+      "en": "vacant",
+      "pt": "vazio",
+      "definition": "Sem ocupação.",
+      "pronunciation": "vêi-kant",
+      "ipa": "/ˈveɪkənt/",
+      "pos": "adjetivo",
+      "category": "Used To",
+      "example": "r-43e77eb8e7c94cc2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vacant"
+      ],
+      "collocation": "vacant lot",
+      "usage": "Sem ocupação.",
+      "error": "Não significa de férias.",
+      "tts": "vacant"
+    },
+    {
+      "version": 1,
+      "id": "r-3c06fc050b34464d",
+      "level": "B1",
+      "en": "back then",
+      "pt": "naquela época",
+      "definition": "Remete a momento passado.",
+      "pronunciation": "bék den",
+      "ipa": "/bæk ðɛn/",
+      "pos": "expressão",
+      "category": "Used To",
+      "example": "r-76e87a78cff14821",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "back then"
+      ],
+      "collocation": "live here back then",
+      "usage": "Remete a momento passado.",
+      "error": "Não traduzir como voltar.",
+      "tts": "back then"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-8a7995415d7d4e27",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-82e650f637084c56",
+      "example": "r-a4718ac363414fd9",
+      "front": "neighborhood",
+      "back": "bairro",
+      "category": "Used To",
+      "why": "Área residencial próxima."
+    },
+    {
+      "version": 1,
+      "id": "r-695a039be3e94624",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-29a8fb482d6144f9",
+      "example": "r-df5d4353350240e0",
+      "front": "landmark",
+      "back": "ponto de referência",
+      "category": "Used To",
+      "why": "Lugar reconhecível."
+    },
+    {
+      "version": 1,
+      "id": "r-730ac9c6e1a545c5",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-82bffc22c4244994",
+      "example": "r-7883636e880845e6",
+      "front": "mill",
+      "back": "moinho",
+      "category": "Used To",
+      "why": "Construção para moer grãos."
+    },
+    {
+      "version": 1,
+      "id": "r-61264e32b0c14213",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-f16f9a366e2247b8",
+      "example": "r-40a590cfd62c41d5",
+      "front": "alley",
+      "back": "beco",
+      "category": "Used To",
+      "why": "Passagem estreita."
+    },
+    {
+      "version": 1,
+      "id": "r-222ed36a46da45ef",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-41706e3e9f544450",
+      "example": "r-304b6664b3ad401f",
+      "front": "pavement",
+      "back": "calçada",
+      "category": "Used To",
+      "why": "Área de pedestres no Reino Unido."
+    },
+    {
+      "version": 1,
+      "id": "r-cec3c9d8a70c4746",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-08202572d8754aef",
+      "example": "r-470c534cbd71446c",
+      "front": "tram",
+      "back": "bonde",
+      "category": "Used To",
+      "why": "Veículo urbano sobre trilhos."
+    },
+    {
+      "version": 1,
+      "id": "r-3cf1d8af25c94a38",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-d667d56ff51047d5",
+      "example": "r-9fb584591d5f49cc",
+      "front": "bookshop",
+      "back": "livraria",
+      "category": "Used To",
+      "why": "Loja de livros."
+    },
+    {
+      "version": 1,
+      "id": "r-2c79484aa2ac4d19",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-a121d04854d04f29",
+      "example": "r-7d3e3bed176442d6",
+      "front": "grocer",
+      "back": "merceeiro",
+      "category": "Used To",
+      "why": "Pessoa que vende mantimentos."
+    },
+    {
+      "version": 1,
+      "id": "r-642abd6cc0cf4999",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-1d8c229f194b45ad",
+      "example": "r-43e77eb8e7c94cc2",
+      "front": "vacant",
+      "back": "vazio",
+      "category": "Used To",
+      "why": "Sem ocupação."
+    },
+    {
+      "version": 1,
+      "id": "r-a04f8bf76218474f",
+      "level": "B1",
+      "lesson": "b1-u06-used-to",
+      "word": "r-3c06fc050b34464d",
+      "example": "r-76e87a78cff14821",
+      "front": "back then",
+      "back": "naquela época",
+      "category": "Used To",
+      "why": "Remete a momento passado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-723f3f3d190a4a9e",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escolha",
+      "prompt": "We used to ___ near a mill.",
+      "difficulty": 2,
+      "options": [
+        "live",
+        "lived",
+        "living"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f8ec885560764a7c",
+        "value": "live",
+        "variants": [],
+        "why": "Após to use base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "used-to",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d180d0e63c94e3c",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escolha",
+      "prompt": "Did you ___ to take the tram?",
+      "difficulty": 2,
+      "options": [
+        "use",
+        "used",
+        "using"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fc8afe9ee2e348e6",
+        "value": "use",
+        "variants": [],
+        "why": "Did já marca passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "used-to",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f1096f9b0534a46",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escolha",
+      "prompt": "There ___ to be a bookshop here.",
+      "difficulty": 2,
+      "options": [
+        "used",
+        "using",
+        "uses"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4161a1b0fb93479d",
+        "value": "used",
+        "variants": [],
+        "why": "Used to be indica existência passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "used-to",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a120cdc6f6e843ad",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escolha",
+      "prompt": "Qual descreve um hábito abandonado?",
+      "difficulty": 2,
+      "options": [
+        "I cycle to work.",
+        "I used to cycle to work.",
+        "I'll cycle to work."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a56c27c79888416a",
+        "value": "I used to cycle to work.",
+        "variants": [],
+        "why": "Used to sugere mudança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "used-to",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d944bbfe06994b6d",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escolha",
+      "prompt": "She didn't ___ to drive.",
+      "difficulty": 2,
+      "options": [
+        "used",
+        "use",
+        "uses"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a69bdcf7557240a0",
+        "value": "use",
+        "variants": [],
+        "why": "Didn't pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "used-to",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-599279552353488d",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Lacuna",
+      "prompt": "The shop used ___ close early.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b19f048455f42ae",
+        "value": "to",
+        "variants": [],
+        "why": "To precede a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "used-to",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e72ee3d429c4386",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Lacuna",
+      "prompt": "He used to ___ (own) a mill.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9f45afdd9b6d4936",
+        "value": "own",
+        "variants": [],
+        "why": "Use infinitivo sem flexão adicional."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "used-to",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-690466ea803e441a",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Lacuna",
+      "prompt": "___ the children use to play here? Use did.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5c1fc2f3b7854ff7",
+        "value": "Did",
+        "variants": [],
+        "why": "Did inicia a pergunta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "used-to",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a0ae3b4192d4ea7",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Lacuna",
+      "prompt": "I ___ to live here, but now I live abroad. Use used.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a331e367ab58449b",
+        "value": "used",
+        "variants": [],
+        "why": "Contraste com hoje."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "used-to",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8b3b936eb19a4a93",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escrita",
+      "prompt": "Negue We used to walk home com didn't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0b476529f6a74de7",
+        "value": "We didn't use to walk home.",
+        "variants": [],
+        "why": "Retire d após didn't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "used-to",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b5b60e875fb34a09",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escrita",
+      "prompt": "Transforme She used to live here em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2f337fcbc424be6",
+        "value": "Did she use to live here?",
+        "variants": [],
+        "why": "Use did e use."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "used-to",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fccbc039dd204982",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Escrita",
+      "prompt": "Corrija I used to went there.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-882e10bb16fb42b3",
+        "value": "I used to go there.",
+        "variants": [],
+        "why": "Go é a forma básica."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "used-to",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c1c3663e76554177",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Tradução",
+      "prompt": "Traduza — There used to be a cinema here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6eb7ed4fb5c241fc",
+        "value": "Havia um cinema aqui.",
+        "variants": [
+          "Aqui havia um cinema.",
+          "Antes havia um cinema aqui."
+        ],
+        "why": "Indica situação passada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "used-to",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bcd162e9dd864990",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Tradução",
+      "prompt": "Traduza com used to — Eu morava perto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8af8022537464cd8",
+        "value": "I used to live nearby.",
+        "variants": [
+          "I used to live close by."
+        ],
+        "why": "Estado antigo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "used-to",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-111bd119189143d8",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-used-to",
+      "kind": "Tradução",
+      "prompt": "Traduza — Did you use to drive?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec090d17790048a4",
+        "value": "Você costumava dirigir?",
+        "variants": [
+          "Você dirigia antes?",
+          "Costumava dirigir?"
+        ],
+        "why": "Did introduz pergunta passada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "used-to",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-06abedb903b6456a",
+    "en": "We used to know every shop owner, but now the whole street looks different.",
+    "pt": "Conhecíamos todos os comerciantes, mas agora a rua inteira parece diferente."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b0c28815c61a4f3a",
+    "level": "B1",
+    "title": "The old corner",
+    "en": "There used to be a bakery opposite our school. Every Friday we used to buy warm rolls there. The owners retired last year, and now a small bookshop occupies the building.",
+    "pt": "Havia uma padaria em frente à nossa escola. Toda sexta comprávamos pãezinhos quentes lá. Os donos se aposentaram no ano passado e agora uma pequena livraria ocupa o prédio.",
+    "question": "O que funciona no prédio hoje?",
+    "answer": {
+      "version": 1,
+      "id": "r-8da87a4398e7490f",
+      "value": "Uma livraria.",
+      "variants": [
+        "Livraria.",
+        "Uma pequena livraria."
+      ],
+      "why": "Now identifica o uso atual."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Now identifica o uso atual.",
+    "minutes": 1,
+    "vocabulary": [
+      "neighborhood",
+      "landmark",
+      "mill",
+      "alley",
+      "pavement",
+      "tram",
+      "bookshop",
+      "grocer",
+      "vacant",
+      "back then"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-3d1f378e6d984cbb",
+    "level": "B1",
+    "en": "I used to take the tram to school, but now I ride my bike because the tram line closed.",
+    "pt": "Costumava ir de bonde à escola, mas agora vou de bicicleta porque a linha de bonde fechou.",
+    "question": "Como a pessoa vai à escola agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-6dd05ea62f8e4ac3",
+      "value": "De bicicleta.",
+      "variants": [
+        "Bicicleta."
+      ],
+      "why": "Now introduz a mudança."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-469b44fd632140c8",
+    "level": "B1",
+    "prompt": "Compare seu transporte antigo e atual.",
+    "en": "I used to drive, but now I walk.",
+    "pt": "Antes eu dirigia, mas agora caminho.",
+    "criteria": [
+      "Use used to",
+      "Contraste com now"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "neighborhood",
+      "landmark",
+      "mill",
+      "alley",
+      "pavement",
+      "tram",
+      "bookshop",
+      "grocer",
+      "vacant",
+      "back then"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f9a3eb0f18a34eb1",
+    "level": "B1",
+    "context": "Memórias",
+    "objective": "Evocar hábitos antigos;Contrastar estados passados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-e7a5435d555846e7",
+        "en": "Did you use to live nearby?",
+        "pt": "Você morava perto?",
+        "speaker": "A",
+        "next": [
+          "r-133eb0439e054d1e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-133eb0439e054d1e",
+        "en": "Yes, above the bookshop.",
+        "pt": "Sim, em cima da livraria.",
+        "speaker": "B",
+        "next": [
+          "r-38ceb6d7225642d5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-38ceb6d7225642d5",
+        "en": "Is it still there?",
+        "pt": "Ainda está lá?",
+        "speaker": "A",
+        "next": [
+          "r-bbc628f8d5814f09"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bbc628f8d5814f09",
+        "en": "No, it's a café now.",
+        "pt": "Não, agora é um café.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u06-used-to-exam",
+    "level": "B1",
+    "target": "b1-u06-used-to",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ecc3843ee27d47ce",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Did Leo ___ to work here?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9340c5c89bf841a1",
+          "value": "use",
+          "variants": [],
+          "why": "Did exige use."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-749605ffe8a649aa",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Que palavra britânica significa bonde?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a44ec4f0672249db",
+          "value": "tram",
+          "variants": [],
+          "why": "Transporte sobre trilhos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8984c73278df4f9d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "There used to be a park here, but now there's a mall. O que havia antes?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb22d3d93600451e",
+          "value": "Um parque.",
+          "variants": [
+            "Parque."
+          ],
+          "why": "Used to marca o passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a591abb36f044aef",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva uma loja que já não existe usando there used to be.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-24da8f70c404496e",
+          "value": "There used to be a bakery here.",
+          "variants": [],
+          "why": "Use be para existência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8eb39905b9c44b7a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I used to play outside.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-421d307f63cf482a",
+          "value": "Eu costumava brincar lá fora.",
+          "variants": [
+            "Eu brincava lá fora.",
+            "Brincava ao ar livre."
+          ],
+          "why": "Used to indica hábito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-efc620c22f1840ab",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem entregava pão antes?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-03bac7f9ee384a05",
+          "value": "O merceeiro.",
+          "variants": [
+            "Merceeiro."
+          ],
+          "why": "Grocer indica o comerciante."
+        },
+        "source": "The grocer used to deliver bread on Sundays."
+      },
+      {
+        "version": 1,
+        "id": "r-a823aad95e60402b",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte se alguém morava na cidade antigamente.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c332305458074ec6",
+          "value": "Did you use to live in town?",
+          "variants": [],
+          "why": "Use did e use to."
+        }
+      }
+    ]
+  }
+}

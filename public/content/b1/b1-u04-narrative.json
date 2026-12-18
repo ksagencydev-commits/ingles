@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "b1-u04-narrative",
+  "level": "B1",
+  "unit": "b1-u04",
+  "title": "Narrative Tenses",
+  "pt": "Um achado na praia",
+  "objectives": [
+    "Criar cenário",
+    "Alternar eventos e antecedentes"
+  ],
+  "requires": [
+    "b1-u04-sequence"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3d4b1ee6deab4986",
+      "title": "Para que serve",
+      "body": "The wind was blowing when I found a box abre uma cena. O contínuo fornece o pano de fundo. O passado simples marca a descoberta que muda a história. Ao dizer Someone had buried it near the rocks, você acrescenta um evento anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-dcd00cb271504256",
+      "title": "Como usar",
+      "body": "Planeje três camadas. O que estava acontecendo? Use was ou were e ing. O que aconteceu em seguida? Use o passado simples. O que já tinha acontecido antes da descoberta? Use had e particípio."
+    },
+    {
+      "version": 1,
+      "id": "r-d4f48b1c457a4a7d",
+      "title": "Compare e pratique",
+      "body": "Depois de explicar o antecedente, volte ao tempo principal. I opened the box and took a photo retoma a ação. Leia sua história em voz alta. Se o ouvinte não souber em que momento está, acrescente earlier ou a minute later."
+    }
+  ],
+  "table": [
+    [
+      "was walking",
+      "estava andando"
+    ],
+    [
+      "noticed",
+      "percebeu"
+    ],
+    [
+      "had buried",
+      "tinha enterrado"
+    ]
+  ],
+  "summary": "Construa cenário, acontecimento e antecedente com formas distintas.",
+  "mistakes": [
+    "Evite was walk.",
+    "Não use had found para toda descoberta principal."
+  ],
+  "expressions": [
+    "all of a sudden",
+    "earlier that day",
+    "a moment later"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-abad4eb9b64e46d9",
+      "en": "We were walking along the shoreline.",
+      "pt": "Caminhávamos pela costa."
+    },
+    {
+      "version": 1,
+      "id": "r-cf9bf0c2384c4f35",
+      "en": "The tide was rising.",
+      "pt": "A maré estava subindo."
+    },
+    {
+      "version": 1,
+      "id": "r-baa38993cd3042c0",
+      "en": "A piece of driftwood floated past.",
+      "pt": "Um pedaço de madeira passou boiando."
+    },
+    {
+      "version": 1,
+      "id": "r-e26a13d4af0049f4",
+      "en": "Someone had buried a box.",
+      "pt": "Alguém tinha enterrado uma caixa."
+    },
+    {
+      "version": 1,
+      "id": "r-84373cdc39cc45c2",
+      "en": "A wave uncovered the stone.",
+      "pt": "Uma onda descobriu a pedra."
+    },
+    {
+      "version": 1,
+      "id": "r-8bc93bf5108c440b",
+      "en": "I picked up a rusty key.",
+      "pt": "Peguei uma chave enferrujada."
+    },
+    {
+      "version": 1,
+      "id": "r-ca6a716059944484",
+      "en": "Someone had engraved a name on it.",
+      "pt": "Alguém tinha gravado um nome naquilo."
+    },
+    {
+      "version": 1,
+      "id": "r-2b093b2381dc42bb",
+      "en": "We found a faded photo.",
+      "pt": "Encontramos uma foto desbotada."
+    },
+    {
+      "version": 1,
+      "id": "r-121c644f3de0434c",
+      "en": "I recognized the face.",
+      "pt": "Reconheci o rosto."
+    },
+    {
+      "version": 1,
+      "id": "r-b86f770d3e1141a5",
+      "en": "All of a sudden, the wind stopped.",
+      "pt": "De repente, o vento parou."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-9d93362d23d24cb0",
+      "level": "B1",
+      "en": "shoreline",
+      "pt": "linha da costa",
+      "definition": "Faixa entre água e terra.",
+      "pronunciation": "shór-lain",
+      "ipa": "/ˈʃɔrlaɪn/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses",
+      "example": "r-abad4eb9b64e46d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shoreline"
+      ],
+      "collocation": "along the shoreline",
+      "usage": "Faixa entre água e terra.",
+      "error": "Escreva junto.",
+      "tts": "shoreline"
+    },
+    {
+      "version": 1,
+      "id": "r-2c2bc26f629f42d2",
+      "level": "B1",
+      "en": "tide",
+      "pt": "maré",
+      "definition": "Variação no nível do mar.",
+      "pronunciation": "táid",
+      "ipa": "/taɪd/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses",
+      "example": "r-cf9bf0c2384c4f35",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tide"
+      ],
+      "collocation": "rising tide",
+      "usage": "Variação no nível do mar.",
+      "error": "Tied é outra palavra.",
+      "tts": "tide"
+    },
+    {
+      "version": 1,
+      "id": "r-6c5099d327f24b68",
+      "level": "B1",
+      "en": "driftwood",
+      "pt": "madeira trazida pela água",
+      "definition": "Madeira carregada pela corrente.",
+      "pronunciation": "dríft-uud",
+      "ipa": "/ˈdrɪftwʊd/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses",
+      "example": "r-baa38993cd3042c0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "driftwood"
+      ],
+      "collocation": "a piece of driftwood",
+      "usage": "Madeira carregada pela corrente.",
+      "error": "Use piece para contar.",
+      "tts": "driftwood"
+    },
+    {
+      "version": 1,
+      "id": "r-1572883df43c4ffb",
+      "level": "B1",
+      "en": "bury",
+      "pt": "enterrar",
+      "definition": "Cobrir com terra ou areia.",
+      "pronunciation": "bé-ri",
+      "ipa": "/ˈbɛri/",
+      "pos": "verbo",
+      "category": "Narrative Tenses",
+      "example": "r-e26a13d4af0049f4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bury"
+      ],
+      "collocation": "bury a box",
+      "usage": "Cobrir com terra ou areia.",
+      "error": "Troque y por i em buried.",
+      "tts": "bury"
+    },
+    {
+      "version": 1,
+      "id": "r-e0ac9ddc4de64078",
+      "level": "B1",
+      "en": "uncover",
+      "pt": "descobrir",
+      "definition": "Retirar o que cobre.",
+      "pronunciation": "ân-câ-ver",
+      "ipa": "/ʌnˈkʌvər/",
+      "pos": "verbo",
+      "category": "Narrative Tenses",
+      "example": "r-84373cdc39cc45c2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "uncover"
+      ],
+      "collocation": "uncover a stone",
+      "usage": "Retirar o que cobre.",
+      "error": "Não confunda com cover.",
+      "tts": "uncover"
+    },
+    {
+      "version": 1,
+      "id": "r-922e87134e684fc7",
+      "level": "B1",
+      "en": "rusty",
+      "pt": "enferrujado",
+      "definition": "Coberto de ferrugem.",
+      "pronunciation": "râs-ti",
+      "ipa": "/ˈrʌsti/",
+      "pos": "adjetivo",
+      "category": "Narrative Tenses",
+      "example": "r-8bc93bf5108c440b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rusty"
+      ],
+      "collocation": "rusty key",
+      "usage": "Coberto de ferrugem.",
+      "error": "Rust é o nome.",
+      "tts": "rusty"
+    },
+    {
+      "version": 1,
+      "id": "r-cb5b525443524fd7",
+      "level": "B1",
+      "en": "engrave",
+      "pt": "gravar em superfície",
+      "definition": "Marcar metal ou pedra.",
+      "pronunciation": "in-grêiv",
+      "ipa": "/ɪnˈɡreɪv/",
+      "pos": "verbo",
+      "category": "Narrative Tenses",
+      "example": "r-ca6a716059944484",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "engrave"
+      ],
+      "collocation": "engrave a name",
+      "usage": "Marcar metal ou pedra.",
+      "error": "Gravar áudio é record.",
+      "tts": "engrave"
+    },
+    {
+      "version": 1,
+      "id": "r-9ef32a2e34cc44fd",
+      "level": "B1",
+      "en": "faded",
+      "pt": "desbotado",
+      "definition": "Que perdeu intensidade da cor.",
+      "pronunciation": "fêi-did",
+      "ipa": "/ˈfeɪdɪd/",
+      "pos": "adjetivo",
+      "category": "Narrative Tenses",
+      "example": "r-2b093b2381dc42bb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "faded"
+      ],
+      "collocation": "faded photo",
+      "usage": "Que perdeu intensidade da cor.",
+      "error": "Ed forma sílaba.",
+      "tts": "faded"
+    },
+    {
+      "version": 1,
+      "id": "r-f8c1c10bbd4c4c82",
+      "level": "B1",
+      "en": "recognize",
+      "pt": "reconhecer",
+      "definition": "Identificar algo conhecido.",
+      "pronunciation": "ré-ca-gu-naiz",
+      "ipa": "/ˈrɛkəɡnaɪz/",
+      "pos": "verbo",
+      "category": "Narrative Tenses",
+      "example": "r-121c644f3de0434c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recognize"
+      ],
+      "collocation": "recognize a face",
+      "usage": "Identificar algo conhecido.",
+      "error": "Recognise é grafia britânica.",
+      "tts": "recognize"
+    },
+    {
+      "version": 1,
+      "id": "r-836c5ff97fe34e02",
+      "level": "B1",
+      "en": "all of a sudden",
+      "pt": "de repente",
+      "definition": "Introduz mudança inesperada.",
+      "pronunciation": "ól av a sâ-dan",
+      "ipa": "/ɔl əv ə ˈsʌdən/",
+      "pos": "expressão",
+      "category": "Narrative Tenses",
+      "example": "r-b86f770d3e1141a5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "all of a sudden"
+      ],
+      "collocation": "all of a sudden",
+      "usage": "Introduz mudança inesperada.",
+      "error": "Inclua a.",
+      "tts": "all of a sudden"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3bda94ea12374c2f",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-9d93362d23d24cb0",
+      "example": "r-abad4eb9b64e46d9",
+      "front": "shoreline",
+      "back": "linha da costa",
+      "category": "Narrative Tenses",
+      "why": "Faixa entre água e terra."
+    },
+    {
+      "version": 1,
+      "id": "r-9c4f1b004a3f404e",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-2c2bc26f629f42d2",
+      "example": "r-cf9bf0c2384c4f35",
+      "front": "tide",
+      "back": "maré",
+      "category": "Narrative Tenses",
+      "why": "Variação no nível do mar."
+    },
+    {
+      "version": 1,
+      "id": "r-882f0ffd34b742c9",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-6c5099d327f24b68",
+      "example": "r-baa38993cd3042c0",
+      "front": "driftwood",
+      "back": "madeira trazida pela água",
+      "category": "Narrative Tenses",
+      "why": "Madeira carregada pela corrente."
+    },
+    {
+      "version": 1,
+      "id": "r-3643d64dbeda41d3",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-1572883df43c4ffb",
+      "example": "r-e26a13d4af0049f4",
+      "front": "bury",
+      "back": "enterrar",
+      "category": "Narrative Tenses",
+      "why": "Cobrir com terra ou areia."
+    },
+    {
+      "version": 1,
+      "id": "r-5055e3bb641b49fe",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-e0ac9ddc4de64078",
+      "example": "r-84373cdc39cc45c2",
+      "front": "uncover",
+      "back": "descobrir",
+      "category": "Narrative Tenses",
+      "why": "Retirar o que cobre."
+    },
+    {
+      "version": 1,
+      "id": "r-61be9f4339aa425e",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-922e87134e684fc7",
+      "example": "r-8bc93bf5108c440b",
+      "front": "rusty",
+      "back": "enferrujado",
+      "category": "Narrative Tenses",
+      "why": "Coberto de ferrugem."
+    },
+    {
+      "version": 1,
+      "id": "r-de44ed174ffc4f8d",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-cb5b525443524fd7",
+      "example": "r-ca6a716059944484",
+      "front": "engrave",
+      "back": "gravar em superfície",
+      "category": "Narrative Tenses",
+      "why": "Marcar metal ou pedra."
+    },
+    {
+      "version": 1,
+      "id": "r-7f5e1222143c434e",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-9ef32a2e34cc44fd",
+      "example": "r-2b093b2381dc42bb",
+      "front": "faded",
+      "back": "desbotado",
+      "category": "Narrative Tenses",
+      "why": "Que perdeu intensidade da cor."
+    },
+    {
+      "version": 1,
+      "id": "r-b1ff4daebeab4cdd",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-f8c1c10bbd4c4c82",
+      "example": "r-121c644f3de0434c",
+      "front": "recognize",
+      "back": "reconhecer",
+      "category": "Narrative Tenses",
+      "why": "Identificar algo conhecido."
+    },
+    {
+      "version": 1,
+      "id": "r-d856a0605a914572",
+      "level": "B1",
+      "lesson": "b1-u04-narrative",
+      "word": "r-836c5ff97fe34e02",
+      "example": "r-b86f770d3e1141a5",
+      "front": "all of a sudden",
+      "back": "de repente",
+      "category": "Narrative Tenses",
+      "why": "Introduz mudança inesperada."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d9a633a83da947ed",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escolha",
+      "prompt": "I was ___ when I noticed a key.",
+      "difficulty": 2,
+      "options": [
+        "walk",
+        "walking",
+        "walked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-afc31e7200914975",
+        "value": "walking",
+        "variants": [],
+        "why": "Cenário em andamento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-185637d3fc0144b0",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escolha",
+      "prompt": "Someone had ___ a name on it.",
+      "difficulty": 2,
+      "options": [
+        "engrave",
+        "engraved",
+        "engraving"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-af8284994f6a4d44",
+        "value": "engraved",
+        "variants": [],
+        "why": "Particípio regular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7062678fcfa84edb",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escolha",
+      "prompt": "Qual indica o cenário em curso?",
+      "difficulty": 2,
+      "options": [
+        "Waves were breaking.",
+        "I stopped.",
+        "I had left."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3d79206232274d0f",
+        "value": "Waves were breaking.",
+        "variants": [],
+        "why": "Were mais ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f78781bc8554ecd",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escolha",
+      "prompt": "I opened the box and ___ a note.",
+      "difficulty": 2,
+      "options": [
+        "finds",
+        "finding",
+        "found"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-69f101c1b98c4f20",
+        "value": "found",
+        "variants": [],
+        "why": "Sequência principal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3358cccaa85c4f9a",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escolha",
+      "prompt": "What happened earlier in I found a ring Jo had lost?",
+      "difficulty": 2,
+      "options": [
+        "I found the ring.",
+        "Jo lost the ring.",
+        "Both together."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-65c5ddb9710a4564",
+        "value": "Jo lost the ring.",
+        "variants": [],
+        "why": "Had lost é anterior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4292d4e4a5704091",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Lacuna",
+      "prompt": "The waves ___ (be, passado) crashing against the rocks.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8f51d59e4565431b",
+        "value": "were",
+        "variants": [],
+        "why": "Waves é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd64ef4f678b4273",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Lacuna",
+      "prompt": "We had ___ (bring) a camera.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0e4bce175e494099",
+        "value": "brought",
+        "variants": [],
+        "why": "Bring vira brought."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-af58ce4f058b415f",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Lacuna",
+      "prompt": "I ___ (notice, Simple Past) a mark on the lid.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b91a091692da49ae",
+        "value": "noticed",
+        "variants": [],
+        "why": "Evento pontual."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d8e862d074c4da3",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Lacuna",
+      "prompt": "The sun was ___ (set) behind us.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-38ae98e62b01469f",
+        "value": "setting",
+        "variants": [],
+        "why": "Dobre t."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-718f3b0f025e409c",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escrita",
+      "prompt": "Corrija — We were wait when Jo called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3ec6090053ab43bb",
+        "value": "We were waiting when Jo called.",
+        "variants": [],
+        "why": "Use ing."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-95a20aa890a246b8",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escrita",
+      "prompt": "Reescreva They buried it no passado perfeito.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-202ee0e4b3d34941",
+        "value": "They had buried it.",
+        "variants": [
+          "They'd buried it."
+        ],
+        "why": "Had mais buried."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a8e9d8bb15d436c",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Escrita",
+      "prompt": "Use passado simples para avançar — I open the box and smile.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b688a1af924a46a3",
+        "value": "I opened the box and smiled.",
+        "variants": [],
+        "why": "Dois eventos principais."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5f8fc3989c144b5",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza — The tide was rising.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-df8557c68faf494e",
+        "value": "A maré estava subindo.",
+        "variants": [
+          "A maré subia."
+        ],
+        "why": "Ação em curso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4054f803f6794097",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza com find — Encontrei uma chave enferrujada.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1e1e1e5716944891",
+        "value": "I found a rusty key.",
+        "variants": [],
+        "why": "Found é passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79bad8d8f1eb49db",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza com lose — Ela tinha perdido o anel.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8f96b0de290a47e1",
+        "value": "She had lost the ring.",
+        "variants": [
+          "She'd lost the ring."
+        ],
+        "why": "Lost é particípio."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-9ffe2191c303418b",
+    "en": "While I was cleaning the frame, I recognized a picture my grandfather had taken years earlier.",
+    "pt": "Enquanto limpava a moldura, reconheci uma foto que meu avô tinha tirado anos antes."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-92bd91fd900c4916",
+    "level": "B1",
+    "title": "Message in a tin",
+    "en": "We were collecting shells when Pia spotted a tin near the rocks. A child had hidden a note inside it two summers earlier. We read the note and wrote a reply.",
+    "pt": "Estávamos recolhendo conchas quando Pia viu uma lata perto das pedras. Uma criança tinha escondido um bilhete nela dois verões antes. Lemos o bilhete e escrevemos uma resposta.",
+    "question": "O que a criança tinha escondido?",
+    "answer": {
+      "version": 1,
+      "id": "r-304103eb6d614e70",
+      "value": "Um bilhete.",
+      "variants": [
+        "Bilhete."
+      ],
+      "why": "Had hidden introduz a ação anterior."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Had hidden introduz a ação anterior.",
+    "minutes": 1,
+    "vocabulary": [
+      "shoreline",
+      "tide",
+      "driftwood",
+      "bury",
+      "uncover",
+      "rusty",
+      "engrave",
+      "faded",
+      "recognize",
+      "all of a sudden"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b7b6d63c136b4e0d",
+    "level": "B1",
+    "en": "I was looking for shells when I found a bracelet that my cousin had lost in June.",
+    "pt": "Procurava conchas quando achei uma pulseira que minha prima tinha perdido em junho.",
+    "question": "O que procurava inicialmente?",
+    "answer": {
+      "version": 1,
+      "id": "r-786c636185eb4339",
+      "value": "Conchas.",
+      "variants": [
+        "As conchas."
+      ],
+      "why": "Looking for é a busca antes da descoberta."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-6ddb766fcfd64fbf",
+    "level": "B1",
+    "prompt": "Crie uma cena com uma descoberta e um antecedente.",
+    "en": "I was walking when I found a toy someone had dropped.",
+    "pt": "Eu caminhava quando encontrei um brinquedo que alguém tinha deixado cair.",
+    "criteria": [
+      "Use três tempos",
+      "Destaque a descoberta"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "shoreline",
+      "tide",
+      "driftwood",
+      "bury",
+      "uncover",
+      "rusty",
+      "engrave",
+      "faded",
+      "recognize",
+      "all of a sudden"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-6abab986d9b748e9",
+    "level": "B1",
+    "context": "No caminho de volta",
+    "objective": "Criar cenário;Alternar eventos e antecedentes",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4bb365d90c5a4eea",
+        "en": "What were you doing when you found it?",
+        "pt": "O que fazia quando encontrou isso?",
+        "speaker": "A",
+        "next": [
+          "r-d8602438050d4dc4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d8602438050d4dc4",
+        "en": "I was picking up shells.",
+        "pt": "Estava pegando conchas.",
+        "speaker": "B",
+        "next": [
+          "r-489c3816b505472e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-489c3816b505472e",
+        "en": "Had you seen it before?",
+        "pt": "Já tinha visto isso antes?",
+        "speaker": "A",
+        "next": [
+          "r-01c4d69bb03a4147"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-01c4d69bb03a4147",
+        "en": "Yes, it was my old watch!",
+        "pt": "Sim, era meu relógio antigo!",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u04-narrative-exam",
+    "level": "B1",
+    "target": "b1-u04-narrative",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b19b99386c7c4ea1",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — We were ___ (dig) when we found it.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fd342c66a77d48a4",
+          "value": "digging",
+          "variants": [],
+          "why": "Dobre g."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-03e68bac49aa4042",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer maré?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4a6a7c2059904248",
+          "value": "tide",
+          "variants": [],
+          "why": "Variação do nível do mar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-249280a130014bc8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I read the letter Kim had written. Quem escreveu a carta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ebcbd946ff44422a",
+          "value": "Kim.",
+          "variants": [],
+          "why": "Kim é sujeito de had written."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ea19375020884880",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva o cenário e um evento inesperado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-63e11cde06e2458c",
+          "value": "It was raining when a bird landed beside me.",
+          "variants": [],
+          "why": "Use contínuo e simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2cc22bd264ed4095",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Someone had buried it.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ed9a973899b2415f",
+          "value": "Alguém tinha enterrado isso.",
+          "variants": [
+            "Alguém havia enterrado aquilo."
+          ],
+          "why": "Ação anterior."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e09fdeeb817f4096",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que objeto a onda revelou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8293568c9ae94602",
+          "value": "Uma caixa.",
+          "variants": [
+            "Caixa."
+          ],
+          "why": "Box indica objeto."
+        },
+        "source": "We were leaving when a wave uncovered a box."
+      },
+      {
+        "version": 1,
+        "id": "r-f3565871fc644c92",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Conclua uma história com dois fatos sucessivos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2a382d0e5ee841cf",
+          "value": "I took a photo and called my sister.",
+          "variants": [],
+          "why": "Use passado simples nos dois."
+        }
+      }
+    ]
+  }
+}

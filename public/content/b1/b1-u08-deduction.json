@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b1-u08-deduction",
+  "level": "B1",
+  "unit": "b1-u08",
+  "title": "Must para dedução",
+  "pt": "Conclusões a partir de pistas",
+  "objectives": [
+    "Interpretar evidências",
+    "Distinguir obrigação de conclusão"
+  ],
+  "requires": [
+    "b1-u08-possibility"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-bfd5a4823c1f4042",
+      "title": "Para que serve",
+      "body": "The lights are on and I hear voices. Someone must be inside. Aqui must expressa a conclusão que parece mais convincente diante das pistas. Não estamos impondo uma regra a ninguém."
+    },
+    {
+      "version": 1,
+      "id": "r-e2cfbe0e1dd749b1",
+      "title": "Como usar",
+      "body": "Use must com base para dedução presente. Para uma ação em curso use must be e ing. They must be rehearsing sugere que o ensaio explica a música. Para testar a inferência, pergunte Could it be a recording?"
+    },
+    {
+      "version": 1,
+      "id": "r-6a14b364635243ec",
+      "title": "Compare e pratique",
+      "body": "Compare You must show your ticket, regra de entrada, com You must be tired, conclusão após uma viagem. Se a pista for fraca, prefira might. Para dizer que algo parece impossível, prefira can't."
+    }
+  ],
+  "table": [
+    [
+      "estado",
+      "He must be tired."
+    ],
+    [
+      "ação",
+      "He must be running."
+    ],
+    [
+      "regra",
+      "He must wear a badge."
+    ]
+  ],
+  "summary": "Explique a pista antes da conclusão.",
+  "mistakes": [
+    "Evite must to be.",
+    "Não traduza toda ocorrência como obrigação."
+  ],
+  "expressions": [
+    "judging by",
+    "that explains it"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-cd9d09d482104cb6",
+      "en": "That must be a clue.",
+      "pt": "Isso deve ser uma pista."
+    },
+    {
+      "version": 1,
+      "id": "r-bd23a326949e480d",
+      "en": "There must be more evidence.",
+      "pt": "Deve haver mais evidências."
+    },
+    {
+      "version": 1,
+      "id": "r-b7660ae202ef4140",
+      "en": "Those must be his footprints.",
+      "pt": "Devem ser as pegadas dele."
+    },
+    {
+      "version": 1,
+      "id": "r-9152dc5631e74623",
+      "en": "They must be rehearsing.",
+      "pt": "Devem estar ensaiando."
+    },
+    {
+      "version": 1,
+      "id": "r-033a58ea86fc46f3",
+      "en": "That must be an echo.",
+      "pt": "Isso deve ser um eco."
+    },
+    {
+      "version": 1,
+      "id": "r-b787876398d544fa",
+      "en": "That scent must be lavender.",
+      "pt": "Esse aroma deve ser lavanda."
+    },
+    {
+      "version": 1,
+      "id": "r-18d7774ac95c4803",
+      "en": "Your coat must be soaked.",
+      "pt": "Seu casaco deve estar encharcado."
+    },
+    {
+      "version": 1,
+      "id": "r-95ade4523b424991",
+      "en": "You must be exhausted.",
+      "pt": "Você deve estar exausto."
+    },
+    {
+      "version": 1,
+      "id": "r-63041e19ee484bb5",
+      "en": "That must be the source.",
+      "pt": "Essa deve ser a origem."
+    },
+    {
+      "version": 1,
+      "id": "r-c6b19bc3452b4519",
+      "en": "That must be the most likely explanation.",
+      "pt": "Essa deve ser a explicação mais provável."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6ed612f9046b46d9",
+      "level": "B1",
+      "en": "clue",
+      "pt": "pista",
+      "definition": "Indício para deduzir.",
+      "pronunciation": "clú",
+      "ipa": "/kluː/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-cd9d09d482104cb6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clue"
+      ],
+      "collocation": "a useful clue",
+      "usage": "Indício para deduzir.",
+      "error": "Não é pista de corrida.",
+      "tts": "clue"
+    },
+    {
+      "version": 1,
+      "id": "r-6a7c9fd45616477e",
+      "level": "B1",
+      "en": "evidence",
+      "pt": "evidência",
+      "definition": "Informações de apoio.",
+      "pronunciation": "é-vi-dans",
+      "ipa": "/ˈɛvɪdəns/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-bd23a326949e480d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "evidence"
+      ],
+      "collocation": "strong evidence",
+      "usage": "Informações de apoio.",
+      "error": "Evite evidences no uso geral.",
+      "tts": "evidence"
+    },
+    {
+      "version": 1,
+      "id": "r-3857d212b3b0446a",
+      "level": "B1",
+      "en": "footprint",
+      "pt": "pegada",
+      "definition": "Marca de um pé.",
+      "pronunciation": "fút-print",
+      "ipa": "/ˈfʊtprɪnt/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-b7660ae202ef4140",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footprint"
+      ],
+      "collocation": "muddy footprint",
+      "usage": "Marca de um pé.",
+      "error": "Use footprints para várias.",
+      "tts": "footprint"
+    },
+    {
+      "version": 1,
+      "id": "r-9235f3021c5547dc",
+      "level": "B1",
+      "en": "rehearse",
+      "pt": "ensaiar",
+      "definition": "Praticar apresentação.",
+      "pronunciation": "ri-hârs",
+      "ipa": "/rɪˈhɜrs/",
+      "pos": "verbo",
+      "category": "Must para dedução",
+      "example": "r-9152dc5631e74623",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rehearse"
+      ],
+      "collocation": "rehearse a song",
+      "usage": "Praticar apresentação.",
+      "error": "Não confunda com hear.",
+      "tts": "rehearse"
+    },
+    {
+      "version": 1,
+      "id": "r-de0c28fd40dc405f",
+      "level": "B1",
+      "en": "echo",
+      "pt": "eco",
+      "definition": "Som refletido.",
+      "pronunciation": "é-kou",
+      "ipa": "/ˈɛkoʊ/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-033a58ea86fc46f3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "echo"
+      ],
+      "collocation": "hear an echo",
+      "usage": "Som refletido.",
+      "error": "Use an.",
+      "tts": "echo"
+    },
+    {
+      "version": 1,
+      "id": "r-0b25e45efa7b4590",
+      "level": "B1",
+      "en": "scent",
+      "pt": "aroma",
+      "definition": "Cheiro característico.",
+      "pronunciation": "sént",
+      "ipa": "/sɛnt/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-b787876398d544fa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scent"
+      ],
+      "collocation": "fresh scent",
+      "usage": "Cheiro característico.",
+      "error": "C não soa.",
+      "tts": "scent"
+    },
+    {
+      "version": 1,
+      "id": "r-ab189ffef9724691",
+      "level": "B1",
+      "en": "soaked",
+      "pt": "encharcado",
+      "definition": "Muito molhado.",
+      "pronunciation": "sôukt",
+      "ipa": "/soʊkt/",
+      "pos": "adjetivo",
+      "category": "Must para dedução",
+      "example": "r-18d7774ac95c4803",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soaked"
+      ],
+      "collocation": "soaked coat",
+      "usage": "Muito molhado.",
+      "error": "Final soa t.",
+      "tts": "soaked"
+    },
+    {
+      "version": 1,
+      "id": "r-c71abd720c9b4047",
+      "level": "B1",
+      "en": "exhausted",
+      "pt": "exausto",
+      "definition": "Muito cansado.",
+      "pronunciation": "ig-zós-tid",
+      "ipa": "/ɪɡˈzɔstɪd/",
+      "pos": "adjetivo",
+      "category": "Must para dedução",
+      "example": "r-95ade4523b424991",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exhausted"
+      ],
+      "collocation": "feel exhausted",
+      "usage": "Muito cansado.",
+      "error": "Não confunda com exhausting.",
+      "tts": "exhausted"
+    },
+    {
+      "version": 1,
+      "id": "r-b9b488eb84ff4fbc",
+      "level": "B1",
+      "en": "source",
+      "pt": "origem",
+      "definition": "Ponto de origem.",
+      "pronunciation": "sórs",
+      "ipa": "/sɔrs/",
+      "pos": "substantivo",
+      "category": "Must para dedução",
+      "example": "r-63041e19ee484bb5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "source"
+      ],
+      "collocation": "source of noise",
+      "usage": "Ponto de origem.",
+      "error": "Use of antes do ruído.",
+      "tts": "source"
+    },
+    {
+      "version": 1,
+      "id": "r-c24db957af3b43e7",
+      "level": "B1",
+      "en": "likely",
+      "pt": "provável",
+      "definition": "Com boa chance.",
+      "pronunciation": "lái-kli",
+      "ipa": "/ˈlaɪkli/",
+      "pos": "adjetivo",
+      "category": "Must para dedução",
+      "example": "r-c6b19bc3452b4519",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "likely"
+      ],
+      "collocation": "likely explanation",
+      "usage": "Com boa chance.",
+      "error": "Não é like isolado.",
+      "tts": "likely"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-33c91b33274746a7",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-6ed612f9046b46d9",
+      "example": "r-cd9d09d482104cb6",
+      "front": "clue",
+      "back": "pista",
+      "category": "Must para dedução",
+      "why": "Indício para deduzir."
+    },
+    {
+      "version": 1,
+      "id": "r-1fda042c6e3a4795",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-6a7c9fd45616477e",
+      "example": "r-bd23a326949e480d",
+      "front": "evidence",
+      "back": "evidência",
+      "category": "Must para dedução",
+      "why": "Informações de apoio."
+    },
+    {
+      "version": 1,
+      "id": "r-576f39efc5454de6",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-3857d212b3b0446a",
+      "example": "r-b7660ae202ef4140",
+      "front": "footprint",
+      "back": "pegada",
+      "category": "Must para dedução",
+      "why": "Marca de um pé."
+    },
+    {
+      "version": 1,
+      "id": "r-3ae7c8e5a0ce4919",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-9235f3021c5547dc",
+      "example": "r-9152dc5631e74623",
+      "front": "rehearse",
+      "back": "ensaiar",
+      "category": "Must para dedução",
+      "why": "Praticar apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-bcec2ba4e578477d",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-de0c28fd40dc405f",
+      "example": "r-033a58ea86fc46f3",
+      "front": "echo",
+      "back": "eco",
+      "category": "Must para dedução",
+      "why": "Som refletido."
+    },
+    {
+      "version": 1,
+      "id": "r-3caf85d322c4429c",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-0b25e45efa7b4590",
+      "example": "r-b787876398d544fa",
+      "front": "scent",
+      "back": "aroma",
+      "category": "Must para dedução",
+      "why": "Cheiro característico."
+    },
+    {
+      "version": 1,
+      "id": "r-d274ad60d8994222",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-ab189ffef9724691",
+      "example": "r-18d7774ac95c4803",
+      "front": "soaked",
+      "back": "encharcado",
+      "category": "Must para dedução",
+      "why": "Muito molhado."
+    },
+    {
+      "version": 1,
+      "id": "r-01c0214afa6c4059",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-c71abd720c9b4047",
+      "example": "r-95ade4523b424991",
+      "front": "exhausted",
+      "back": "exausto",
+      "category": "Must para dedução",
+      "why": "Muito cansado."
+    },
+    {
+      "version": 1,
+      "id": "r-58013e1671584194",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-b9b488eb84ff4fbc",
+      "example": "r-63041e19ee484bb5",
+      "front": "source",
+      "back": "origem",
+      "category": "Must para dedução",
+      "why": "Ponto de origem."
+    },
+    {
+      "version": 1,
+      "id": "r-ab0ad8d2601a4d02",
+      "level": "B1",
+      "lesson": "b1-u08-deduction",
+      "word": "r-c24db957af3b43e7",
+      "example": "r-c6b19bc3452b4519",
+      "front": "likely",
+      "back": "provável",
+      "category": "Must para dedução",
+      "why": "Com boa chance."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a924fe0d068b46cb",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escolha",
+      "prompt": "You ran all day. You must ___ tired.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "be",
+        "to be"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0cf4174477a6438a",
+        "value": "be",
+        "variants": [],
+        "why": "Estado após modal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "deduction",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-86cd9293e59447f5",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escolha",
+      "prompt": "Which is a deduction?",
+      "difficulty": 2,
+      "options": [
+        "You must sign here.",
+        "You must be cold after that swim.",
+        "You must obey the rules."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5302cb31b2d24686",
+        "value": "You must be cold after that swim.",
+        "variants": [],
+        "why": "O mergulho motiva conclusão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "deduction",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2232035f0ef84e64",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escolha",
+      "prompt": "I hear music. They must be ___.",
+      "difficulty": 2,
+      "options": [
+        "rehearse",
+        "rehearsing",
+        "rehearsed"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fdc47cae2c3b4180",
+        "value": "rehearsing",
+        "variants": [],
+        "why": "Ação em curso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "deduction",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2100da2883004031",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escolha",
+      "prompt": "Which expresses a rule?",
+      "difficulty": 2,
+      "options": [
+        "That must be Sam.",
+        "You must be tired.",
+        "Visitors must sign in."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aed2bf7caa744364",
+        "value": "Visitors must sign in.",
+        "variants": [],
+        "why": "Exigência ao visitante."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "deduction",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f51e73fe5d344392",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escolha",
+      "prompt": "Which leaves more doubt than must?",
+      "difficulty": 2,
+      "options": [
+        "might",
+        "definitely",
+        "certainly"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4f9e9dc6d1594a26",
+        "value": "might",
+        "variants": [],
+        "why": "Menor confiança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "deduction",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-799d4ed4d5864190",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Lacuna",
+      "prompt": "He must ___ (know) the answer.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b463ac94fc64f96",
+        "value": "know",
+        "variants": [],
+        "why": "Base verbal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "deduction",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60844d0a68834c4a",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Lacuna",
+      "prompt": "They must be ___ (dance) upstairs.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7a2e53cde0414de5",
+        "value": "dancing",
+        "variants": [],
+        "why": "Retire e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "deduction",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ef7a55431c96453a",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Lacuna",
+      "prompt": "The smell must ___ (come) from here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-641bead438ef4285",
+        "value": "come",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "deduction",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-260d87e11a694981",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Lacuna",
+      "prompt": "There must ___ (be) another exit.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-80402fd9a7894c16",
+        "value": "be",
+        "variants": [],
+        "why": "Base de be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "deduction",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ba5f50c319a4e56",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escrita",
+      "prompt": "Corrija It musts be late.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9e4ff8531c114f97",
+        "value": "It must be late.",
+        "variants": [],
+        "why": "Modal invariável."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "deduction",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-09d6e7b96a0847a1",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escrita",
+      "prompt": "Use must em I'm sure she's busy.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4db4f11bd80b4a38",
+        "value": "She must be busy.",
+        "variants": [],
+        "why": "Conclusão presente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "deduction",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65cd22b24af14e01",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Escrita",
+      "prompt": "Reescreva I'm sure they're sleeping com must.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d9f91e7d99854c15",
+        "value": "They must be sleeping.",
+        "variants": [],
+        "why": "Preserve ing."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "deduction",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7607a49888be4e49",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Tradução",
+      "prompt": "Traduza com must — Você deve estar com fome.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-600a549934474c1b",
+        "value": "You must be hungry.",
+        "variants": [],
+        "why": "Hungry é adjetivo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "deduction",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d10d9f7e32e640f0",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Tradução",
+      "prompt": "Traduza — This must be the entrance.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f877730700e449ea",
+        "value": "Esta deve ser a entrada.",
+        "variants": [
+          "Essa deve ser a entrada.",
+          "Aqui deve ser a entrada."
+        ],
+        "why": "Pista de localização."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "deduction",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d783a056a06d467d",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-deduction",
+      "kind": "Tradução",
+      "prompt": "Traduza com must — Ele deve morar perto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b3d5353cea1c436d",
+        "value": "He must live nearby.",
+        "variants": [
+          "He must live close by."
+        ],
+        "why": "Live sem s."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "deduction",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-19173d3a1c344e84",
+    "en": "There are muddy footprints on the stairs. Someone must be upstairs, but I can't tell who it is.",
+    "pt": "Há pegadas de lama na escada. Alguém deve estar no andar de cima, mas não sei dizer quem é."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8eecb563612f4205",
+    "level": "B1",
+    "title": "The bakery",
+    "en": "The door is locked, yet the smell of fresh bread fills the street. I can see flour on the baker's coat through the window. He must be working already.",
+    "pt": "A porta está trancada, mas o cheiro de pão fresco enche a rua. Pela janela vejo farinha no casaco do padeiro. Ele já deve estar trabalhando.",
+    "question": "Qual alimento dá uma pista?",
+    "answer": {
+      "version": 1,
+      "id": "r-29fa906e27ce4019",
+      "value": "Pão.",
+      "variants": [
+        "Pão fresco.",
+        "Bread."
+      ],
+      "why": "O cheiro indica atividade."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O cheiro indica atividade.",
+    "minutes": 1,
+    "vocabulary": [
+      "clue",
+      "evidence",
+      "footprint",
+      "rehearse",
+      "echo",
+      "scent",
+      "soaked",
+      "exhausted",
+      "source",
+      "likely"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-950c2b370dcf46c4",
+    "level": "B1",
+    "en": "The floor is wet and I hear thunder. It must be raining outside.",
+    "pt": "O chão está molhado e ouço trovões. Deve estar chovendo lá fora.",
+    "question": "Qual som dá uma pista?",
+    "answer": {
+      "version": 1,
+      "id": "r-666db809a735441d",
+      "value": "Trovão.",
+      "variants": [
+        "Trovões.",
+        "Thunder."
+      ],
+      "why": "Thunder significa trovão."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-664b671fc2dd4ffa",
+    "level": "B1",
+    "prompt": "Relate uma pista e sua conclusão.",
+    "en": "Her desk is empty. She must be in a meeting.",
+    "pt": "A mesa dela está vazia. Deve estar em reunião.",
+    "criteria": [
+      "Indique pista",
+      "Use must be"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "clue",
+      "evidence",
+      "footprint",
+      "rehearse",
+      "echo",
+      "scent",
+      "soaked",
+      "exhausted",
+      "source",
+      "likely"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-268626b978f54820",
+    "level": "B1",
+    "context": "Ruído",
+    "objective": "Interpretar evidências;Distinguir obrigação de conclusão",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-674d6cbc3a44429f",
+        "en": "What's that noise?",
+        "pt": "Que barulho é esse?",
+        "speaker": "A",
+        "next": [
+          "r-e9855b7131d74785"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e9855b7131d74785",
+        "en": "It must be the band.",
+        "pt": "Deve ser a banda.",
+        "speaker": "B",
+        "next": [
+          "r-61a63132679d43f4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-61a63132679d43f4",
+        "en": "Why?",
+        "pt": "Por quê?",
+        "speaker": "A",
+        "next": [
+          "r-b37c23555332477e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b37c23555332477e",
+        "en": "I can hear drums.",
+        "pt": "Ouço bateria.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u08-deduction-exam",
+    "level": "B1",
+    "target": "b1-u08-deduction",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d7f975eaacb947eb",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "He must be ___ (cook) now.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bb85721ddc68417b",
+          "value": "cooking",
+          "variants": [],
+          "why": "Ação em curso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c0e8a6a1fd004052",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual termo significa pegada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8d5f4ef4f48e431f",
+          "value": "footprint",
+          "variants": [],
+          "why": "Marca do pé."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-47a9420b9a654789",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The kettle is hot. Someone must be making tea. O que está quente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-72644ec73b274e2f",
+          "value": "A chaleira.",
+          "variants": [
+            "Chaleira.",
+            "Kettle."
+          ],
+          "why": "Kettle fornece a pista."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-28fb1d16416f430f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Deduzir cansaço após viagem longa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-91223bbeeff54f3d",
+          "value": "You must be tired after that trip.",
+          "variants": [],
+          "why": "Inclua evidência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6da3dfb0669a4030",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They must be at home.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cf9a9fa7db72463a",
+          "value": "Eles devem estar em casa.",
+          "variants": [
+            "Elas devem estar em casa.",
+            "Devem estar em casa."
+          ],
+          "why": "Conclusão de localização."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bfcbcbbc7d8d48bb",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual instrumento foi ouvido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9c05dd9286b54e38",
+          "value": "Piano.",
+          "variants": [
+            "O piano."
+          ],
+          "why": "Piano é a pista."
+        },
+        "source": "I hear a piano. Jo must be practising."
+      },
+      {
+        "version": 1,
+        "id": "r-68bf773eceea422c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Diferencie uma regra de uma dedução com must.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2fe3902ab7554d0d",
+          "value": "You must pay here. You must be new here.",
+          "variants": [],
+          "why": "Contraste exigência e interpretação."
+        }
+      }
+    ]
+  }
+}

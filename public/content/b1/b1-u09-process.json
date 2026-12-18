@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b1-u09-process",
+  "level": "B1",
+  "unit": "b1-u09",
+  "title": "Present Simple Passive",
+  "pt": "Fabricação de papel",
+  "objectives": [
+    "Explicar etapas",
+    "Concordar be"
+  ],
+  "requires": [
+    "b1-u09-focus"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d3e9f3efb19c4383",
+      "title": "Para que serve",
+      "body": "How is paper made? A pergunta investiga o processo habitual. Em inglês técnico, é comum seguir o material de uma etapa para outra sem repetir o nome de quem opera as máquinas."
+    },
+    {
+      "version": 1,
+      "id": "r-fee833d706244ead",
+      "title": "Como usar",
+      "body": "Use am, is ou are e o particípio. Paper is dried, mas Sheets are dried. Observe que o particípio fica igual. Na negativa, The water isn't wasted indica que a água não é desperdiçada."
+    },
+    {
+      "version": 1,
+      "id": "r-599ba19d53ac43dc",
+      "title": "Compare e pratique",
+      "body": "Compare Workers clean the rollers com The rollers are cleaned. Para perguntar sobre frequência, diga How often are the rollers cleaned? Se a ação está acontecendo neste instante, are being cleaned destaca a execução em curso."
+    }
+  ],
+  "table": [
+    [
+      "paper is cut",
+      "papel é cortado"
+    ],
+    [
+      "sheets are packed",
+      "folhas são embaladas"
+    ],
+    [
+      "is it reused?",
+      "isso é reutilizado?"
+    ]
+  ],
+  "summary": "Use a passiva simples para processos habituais.",
+  "mistakes": [
+    "Não use does antes de is.",
+    "Paper como material pede is."
+  ],
+  "expressions": [
+    "at each stage",
+    "once a week",
+    "in batches"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-d8280254818c4f6d",
+      "en": "Pulp is mixed with water.",
+      "pt": "Polpa é misturada com água."
+    },
+    {
+      "version": 1,
+      "id": "r-2de24720b2064f2e",
+      "en": "Fibres are separated.",
+      "pt": "Fibras são separadas."
+    },
+    {
+      "version": 1,
+      "id": "r-b3fcb8607a194f12",
+      "en": "Rollers are checked daily.",
+      "pt": "Rolos são verificados diariamente."
+    },
+    {
+      "version": 1,
+      "id": "r-c29ecef291a847da",
+      "en": "The sheets are pressed.",
+      "pt": "As folhas são prensadas."
+    },
+    {
+      "version": 1,
+      "id": "r-34e5efdcaa024292",
+      "en": "The tank is rinsed.",
+      "pt": "O tanque é enxaguado."
+    },
+    {
+      "version": 1,
+      "id": "r-ba0589e99d0e4769",
+      "en": "This paper isn't bleached.",
+      "pt": "Este papel não é branqueado."
+    },
+    {
+      "version": 1,
+      "id": "r-daf937a33ace4244",
+      "en": "Each bundle is weighed.",
+      "pt": "Cada feixe é pesado."
+    },
+    {
+      "version": 1,
+      "id": "r-7e942c8e440b45d0",
+      "en": "Edges are trimmed.",
+      "pt": "Bordas são aparadas."
+    },
+    {
+      "version": 1,
+      "id": "r-594f24a1659a4e85",
+      "en": "How is paper dyed?",
+      "pt": "Como se tinge o papel?"
+    },
+    {
+      "version": 1,
+      "id": "r-ba67a74479d44719",
+      "en": "Boxes are stored in a warehouse.",
+      "pt": "Caixas são guardadas num armazém."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-e87e4cda14de43d4",
+      "level": "B1",
+      "en": "pulp",
+      "pt": "polpa",
+      "definition": "Massa fibrosa.",
+      "pronunciation": "pâlp",
+      "ipa": "/pʌlp/",
+      "pos": "substantivo",
+      "category": "Present Simple Passive",
+      "example": "r-d8280254818c4f6d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pulp"
+      ],
+      "collocation": "wood pulp",
+      "usage": "Massa fibrosa.",
+      "error": "Incontável.",
+      "tts": "pulp"
+    },
+    {
+      "version": 1,
+      "id": "r-5252d02108da483b",
+      "level": "B1",
+      "en": "fibre",
+      "pt": "fibra",
+      "definition": "Filamento vegetal.",
+      "pronunciation": "fái-ber",
+      "ipa": "/ˈfaɪbɚ/",
+      "pos": "substantivo",
+      "category": "Present Simple Passive",
+      "example": "r-2de24720b2064f2e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fibre"
+      ],
+      "collocation": "plant fibre",
+      "usage": "Filamento vegetal.",
+      "error": "Fiber é grafia americana.",
+      "tts": "fibre"
+    },
+    {
+      "version": 1,
+      "id": "r-0a9ed47f86294576",
+      "level": "B1",
+      "en": "roller",
+      "pt": "rolo",
+      "definition": "Cilindro giratório.",
+      "pronunciation": "rôu-ler",
+      "ipa": "/ˈroʊlɚ/",
+      "pos": "substantivo",
+      "category": "Present Simple Passive",
+      "example": "r-b3fcb8607a194f12",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roller"
+      ],
+      "collocation": "metal roller",
+      "usage": "Cilindro giratório.",
+      "error": "Não é régua.",
+      "tts": "roller"
+    },
+    {
+      "version": 1,
+      "id": "r-7954e55510c1447e",
+      "level": "B1",
+      "en": "press",
+      "pt": "prensar",
+      "definition": "Aplicar pressão.",
+      "pronunciation": "prés",
+      "ipa": "/prɛs/",
+      "pos": "verbo",
+      "category": "Present Simple Passive",
+      "example": "r-c29ecef291a847da",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "press"
+      ],
+      "collocation": "press sheets",
+      "usage": "Aplicar pressão.",
+      "error": "Particípio pressed.",
+      "tts": "press"
+    },
+    {
+      "version": 1,
+      "id": "r-4cf7c2b8cfd64bbe",
+      "level": "B1",
+      "en": "rinse",
+      "pt": "enxaguar",
+      "definition": "Retirar resíduos com água.",
+      "pronunciation": "ríns",
+      "ipa": "/rɪns/",
+      "pos": "verbo",
+      "category": "Present Simple Passive",
+      "example": "r-34e5efdcaa024292",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rinse"
+      ],
+      "collocation": "rinse a tank",
+      "usage": "Retirar resíduos com água.",
+      "error": "Não confunda com rise.",
+      "tts": "rinse"
+    },
+    {
+      "version": 1,
+      "id": "r-bb9fd571cd504860",
+      "level": "B1",
+      "en": "bleach",
+      "pt": "branquear",
+      "definition": "Clarear material.",
+      "pronunciation": "blítch",
+      "ipa": "/blitʃ/",
+      "pos": "verbo",
+      "category": "Present Simple Passive",
+      "example": "r-ba0589e99d0e4769",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bleach"
+      ],
+      "collocation": "bleach paper",
+      "usage": "Clarear material.",
+      "error": "Também nome de alvejante.",
+      "tts": "bleach"
+    },
+    {
+      "version": 1,
+      "id": "r-0138570e824f4a94",
+      "level": "B1",
+      "en": "bundle",
+      "pt": "feixe",
+      "definition": "Conjunto amarrado.",
+      "pronunciation": "bân-dol",
+      "ipa": "/ˈbʌndəl/",
+      "pos": "substantivo",
+      "category": "Present Simple Passive",
+      "example": "r-daf937a33ace4244",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bundle"
+      ],
+      "collocation": "small bundle",
+      "usage": "Conjunto amarrado.",
+      "error": "Conte os feixes.",
+      "tts": "bundle"
+    },
+    {
+      "version": 1,
+      "id": "r-050fc45d2d64447b",
+      "level": "B1",
+      "en": "trim",
+      "pt": "aparar",
+      "definition": "Cortar sobras.",
+      "pronunciation": "trím",
+      "ipa": "/trɪm/",
+      "pos": "verbo",
+      "category": "Present Simple Passive",
+      "example": "r-7e942c8e440b45d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trim"
+      ],
+      "collocation": "trim edges",
+      "usage": "Cortar sobras.",
+      "error": "Dobre m em trimmed.",
+      "tts": "trim"
+    },
+    {
+      "version": 1,
+      "id": "r-52e7fe1907c74352",
+      "level": "B1",
+      "en": "dye",
+      "pt": "tingir",
+      "definition": "Dar cor.",
+      "pronunciation": "dái",
+      "ipa": "/daɪ/",
+      "pos": "verbo",
+      "category": "Present Simple Passive",
+      "example": "r-594f24a1659a4e85",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dye"
+      ],
+      "collocation": "dye paper",
+      "usage": "Dar cor.",
+      "error": "Die significa morrer.",
+      "tts": "dye"
+    },
+    {
+      "version": 1,
+      "id": "r-3c423e229bbc4eb6",
+      "level": "B1",
+      "en": "warehouse",
+      "pt": "armazém",
+      "definition": "Local de estoque.",
+      "pronunciation": "uér-haus",
+      "ipa": "/ˈwɛrhaʊs/",
+      "pos": "substantivo",
+      "category": "Present Simple Passive",
+      "example": "r-ba67a74479d44719",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "warehouse"
+      ],
+      "collocation": "large warehouse",
+      "usage": "Local de estoque.",
+      "error": "Não é loja necessariamente.",
+      "tts": "warehouse"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-9aeb73b9a01743fc",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-e87e4cda14de43d4",
+      "example": "r-d8280254818c4f6d",
+      "front": "pulp",
+      "back": "polpa",
+      "category": "Present Simple Passive",
+      "why": "Massa fibrosa."
+    },
+    {
+      "version": 1,
+      "id": "r-7da4be880b7141db",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-5252d02108da483b",
+      "example": "r-2de24720b2064f2e",
+      "front": "fibre",
+      "back": "fibra",
+      "category": "Present Simple Passive",
+      "why": "Filamento vegetal."
+    },
+    {
+      "version": 1,
+      "id": "r-2ebbe1222fa54941",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-0a9ed47f86294576",
+      "example": "r-b3fcb8607a194f12",
+      "front": "roller",
+      "back": "rolo",
+      "category": "Present Simple Passive",
+      "why": "Cilindro giratório."
+    },
+    {
+      "version": 1,
+      "id": "r-a4dbca940cde452f",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-7954e55510c1447e",
+      "example": "r-c29ecef291a847da",
+      "front": "press",
+      "back": "prensar",
+      "category": "Present Simple Passive",
+      "why": "Aplicar pressão."
+    },
+    {
+      "version": 1,
+      "id": "r-77ef693a43d841b7",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-4cf7c2b8cfd64bbe",
+      "example": "r-34e5efdcaa024292",
+      "front": "rinse",
+      "back": "enxaguar",
+      "category": "Present Simple Passive",
+      "why": "Retirar resíduos com água."
+    },
+    {
+      "version": 1,
+      "id": "r-6d4bb48029ab44ef",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-bb9fd571cd504860",
+      "example": "r-ba0589e99d0e4769",
+      "front": "bleach",
+      "back": "branquear",
+      "category": "Present Simple Passive",
+      "why": "Clarear material."
+    },
+    {
+      "version": 1,
+      "id": "r-9496cdfd93de4834",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-0138570e824f4a94",
+      "example": "r-daf937a33ace4244",
+      "front": "bundle",
+      "back": "feixe",
+      "category": "Present Simple Passive",
+      "why": "Conjunto amarrado."
+    },
+    {
+      "version": 1,
+      "id": "r-875921fc263244e6",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-050fc45d2d64447b",
+      "example": "r-7e942c8e440b45d0",
+      "front": "trim",
+      "back": "aparar",
+      "category": "Present Simple Passive",
+      "why": "Cortar sobras."
+    },
+    {
+      "version": 1,
+      "id": "r-e47025c7f4694e2b",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-52e7fe1907c74352",
+      "example": "r-594f24a1659a4e85",
+      "front": "dye",
+      "back": "tingir",
+      "category": "Present Simple Passive",
+      "why": "Dar cor."
+    },
+    {
+      "version": 1,
+      "id": "r-42dad2ffd5a44169",
+      "level": "B1",
+      "lesson": "b1-u09-process",
+      "word": "r-3c423e229bbc4eb6",
+      "example": "r-ba67a74479d44719",
+      "front": "warehouse",
+      "back": "armazém",
+      "category": "Present Simple Passive",
+      "why": "Local de estoque."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-16f081d337d34349",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escolha",
+      "prompt": "Pulp ___ washed daily.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a5687c3c53794729",
+        "value": "is",
+        "variants": [],
+        "why": "Massa singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "process",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-315f595cc1d94a4f",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escolha",
+      "prompt": "The sheets are ___ (cut).",
+      "difficulty": 2,
+      "options": [
+        "cutted",
+        "cutting",
+        "cut"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7ac6956bfc4b462c",
+        "value": "cut",
+        "variants": [],
+        "why": "Particípio invariável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "process",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1934dd9eeab6429e",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escolha",
+      "prompt": "___ the tanks rinsed daily?",
+      "difficulty": 2,
+      "options": [
+        "Are",
+        "Do",
+        "Is"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-553d2f52cf544edd",
+        "value": "Are",
+        "variants": [],
+        "why": "Plural com be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "process",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-13e8d8e2a8884750",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escolha",
+      "prompt": "Qual descreve processo habitual?",
+      "difficulty": 2,
+      "options": [
+        "Paper was pressed.",
+        "Paper is pressed daily.",
+        "Paper will be pressed."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b8b4300f7d874fe1",
+        "value": "Paper is pressed daily.",
+        "variants": [],
+        "why": "Daily indica rotina."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "process",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2815ae4ed77a4b16",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escolha",
+      "prompt": "Each bundle ___ weighed.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "do"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c7b00a23e60f41b2",
+        "value": "is",
+        "variants": [],
+        "why": "Each seleciona singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "process",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe9a5fe466c34b95",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Lacuna",
+      "prompt": "Water ___ reused here. Use be no presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f8d5b76cc47e4229",
+        "value": "is",
+        "variants": [],
+        "why": "Incontável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "process",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2927136f953e4afc",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Lacuna",
+      "prompt": "Fibres are ___ (separate).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4f259bf96e445fa",
+        "value": "separated",
+        "variants": [],
+        "why": "Particípio regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "process",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-77777942d6944731",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Lacuna",
+      "prompt": "The edges are ___ (trim).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c94e630b99244f1",
+        "value": "trimmed",
+        "variants": [],
+        "why": "Dobre m."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "process",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6bc1fc5a98be4518",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Lacuna",
+      "prompt": "How often ___ rollers checked? Use be no presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2fcbea770b964c6b",
+        "value": "are",
+        "variants": [],
+        "why": "Rollers é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "process",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c5d319191f42464e",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escrita",
+      "prompt": "Reescreva sem agente — They wash the pulp.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0ef0f5ccd2fe407c",
+        "value": "The pulp is washed.",
+        "variants": [],
+        "why": "Pulp pede is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "process",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3fa567c09684333",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escrita",
+      "prompt": "Pergunte a partir de The paper is dyed here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4b08d67d4cd4933",
+        "value": "Is the paper dyed here?",
+        "variants": [],
+        "why": "Inverta is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "process",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c0ca494cf5354853",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Escrita",
+      "prompt": "Negue Boxes are stored here com aren't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-defc00f047374e4d",
+        "value": "Boxes aren't stored here.",
+        "variants": [],
+        "why": "Contraia are not."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "process",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-989371c31833487d",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Tradução",
+      "prompt": "Traduza — The tank is rinsed daily.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0cb4022696de4e25",
+        "value": "O tanque é enxaguado diariamente.",
+        "variants": [
+          "O tanque é enxaguado todos os dias."
+        ],
+        "why": "Daily equivale a todos os dias."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "process",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8d06465e60842bf",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Tradução",
+      "prompt": "Traduza em passiva — As folhas são cortadas.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dd9db2b396ea4459",
+        "value": "The sheets are cut.",
+        "variants": [],
+        "why": "Cut não muda."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "process",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7dce3f6a009f4b9e",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-process",
+      "kind": "Tradução",
+      "prompt": "Traduza — Is water reused?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d761fb1fcd240f3",
+        "value": "A água é reutilizada?",
+        "variants": [
+          "Reutiliza-se água?"
+        ],
+        "why": "Use interrogação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "process",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-63f3e8dd14784624",
+    "en": "After the pulp is washed, it is pressed into thin sheets and left to dry.",
+    "pt": "Depois de lavada, a polpa é prensada em folhas finas e deixada para secar."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-cbb318aac7ac41af",
+    "level": "B1",
+    "title": "Blue paper",
+    "en": "At our mill, blue paper is made from old jeans. Metal buttons are removed first. The fabric is then cut into strips. No blue dye is added because the cloth already has enough colour.",
+    "pt": "Na nossa fábrica, papel azul é feito de jeans velho. Primeiro retiram os botões de metal. Depois cortam o tecido em tiras. Não se acrescenta corante azul porque o tecido já tem cor suficiente.",
+    "question": "O que é retirado primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-012e7ef8902540c1",
+      "value": "Botões de metal.",
+      "variants": [
+        "Os botões de metal.",
+        "Botões."
+      ],
+      "why": "First indica a primeira etapa."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "First indica a primeira etapa.",
+    "minutes": 1,
+    "vocabulary": [
+      "pulp",
+      "fibre",
+      "roller",
+      "press",
+      "rinse",
+      "bleach",
+      "bundle",
+      "trim",
+      "dye",
+      "warehouse"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-f92ba35a1cb343c1",
+    "level": "B1",
+    "en": "The rollers are checked twice a day but cleaned only once.",
+    "pt": "Os rolos são verificados duas vezes ao dia, mas limpos só uma vez.",
+    "question": "Quantas vezes são limpos por dia?",
+    "answer": {
+      "version": 1,
+      "id": "r-88124134b5eb48af",
+      "value": "Uma.",
+      "variants": [
+        "1",
+        "Uma vez."
+      ],
+      "why": "Once acompanha cleaned."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8328578a8f014506",
+    "level": "B1",
+    "prompt": "Descreva a rotina de uma pequena fábrica.",
+    "en": "Paper is cut here. The sheets are packed by hand.",
+    "pt": "Aqui se corta papel. As folhas são embaladas à mão.",
+    "criteria": [
+      "Use is e are",
+      "Indique método"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "pulp",
+      "fibre",
+      "roller",
+      "press",
+      "rinse",
+      "bleach",
+      "bundle",
+      "trim",
+      "dye",
+      "warehouse"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-81d34191a97d4bfc",
+    "level": "B1",
+    "context": "Na fábrica",
+    "objective": "Explicar etapas;Concordar be",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ae37651792c24e77",
+        "en": "Is the water wasted?",
+        "pt": "A água é desperdiçada?",
+        "speaker": "A",
+        "next": [
+          "r-297ba855b5cc46f4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-297ba855b5cc46f4",
+        "en": "No, it's reused.",
+        "pt": "Não, é reutilizada.",
+        "speaker": "B",
+        "next": [
+          "r-0142ba45ce744e5f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0142ba45ce744e5f",
+        "en": "How is it cleaned?",
+        "pt": "Como é limpa?",
+        "speaker": "A",
+        "next": [
+          "r-a377e477c9f64041"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a377e477c9f64041",
+        "en": "It's filtered twice.",
+        "pt": "É filtrada duas vezes.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u09-process-exam",
+    "level": "B1",
+    "target": "b1-u09-process",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-0394c0a04b864405",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The fibres ___ washed every day.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-216a808a31e6451e",
+          "value": "are",
+          "variants": [],
+          "why": "Plural presente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7b56c11027c445b5",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer armazém em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ef78b93fbc4d4019",
+          "value": "warehouse",
+          "variants": [],
+          "why": "Local de estoque."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-190404ab9a2f426a",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The paper isn't dyed. Ele é tingido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8cb6a25784054c24",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Isn't nega."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b5e78c6700444989",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva duas etapas de embalagem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a2c0c67bf5fd42e3",
+          "value": "Sheets are counted. Each bundle is wrapped.",
+          "variants": [],
+          "why": "Alterne plural e singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba1259aad4574074",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Paper is made here.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb964470c0304878",
+          "value": "O papel é feito aqui.",
+          "variants": [
+            "Papel é feito aqui.",
+            "Faz-se papel aqui."
+          ],
+          "why": "Processo local."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-09c709e028794def",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que material é reutilizado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5384cffa667a497e",
+          "value": "Água.",
+          "variants": [
+            "A água."
+          ],
+          "why": "Water recebe a ação."
+        },
+        "source": "Water is reused, but the dye is not."
+      },
+      {
+        "version": 1,
+        "id": "r-e041252372404537",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte com que frequência as caixas são verificadas.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8de9410dedf2450c",
+          "value": "How often are the boxes checked?",
+          "variants": [],
+          "why": "How often e inversão."
+        }
+      }
+    ]
+  }
+}

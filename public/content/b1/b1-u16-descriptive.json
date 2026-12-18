@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u16-descriptive",
+  "level": "B1",
+  "unit": "b1-u16",
+  "title": "Adjective + Noun",
+  "pt": "Descrição de notícias",
+  "objectives": [
+    "Combinar intensificadores e nomes",
+    "Escolher registro"
+  ],
+  "requires": [
+    "b1-u16-actions"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-9505eed9c98b4adc",
+      "title": "Para que serve",
+      "body": "Uma manchete pode mencionar a sharp increase in prices. Sharp aqui indica mudança brusca. Em a sharp knife, o sentido é literal. O substantivo orienta a interpretação do adjetivo."
+    },
+    {
+      "version": 1,
+      "id": "r-2a14fa583d99436e",
+      "title": "Como usar",
+      "body": "O adjetivo costuma vir antes do nome e não recebe plural em inglês. Compare a major problem e two major problems. Use a com major problem, mas geralmente sem artigo em reliable information, pois information é incontável."
+    },
+    {
+      "version": 1,
+      "id": "r-5b09ff984ddf42fd",
+      "title": "Compare e pratique",
+      "body": "Escolha o par pelo efeito. A slight delay reduz a gravidade percebida, enquanto a serious delay destaca consequências. Para perguntar, diga Was there a slight delay? Para negar, There wasn't a major change. Não transfira a ordem portuguesa automaticamente."
+    }
+  ],
+  "table": [
+    [
+      "sharp increase",
+      "aumento brusco"
+    ],
+    [
+      "slight delay",
+      "pequeno atraso"
+    ],
+    [
+      "major problems",
+      "grandes problemas"
+    ]
+  ],
+  "summary": "Cheque o substantivo e o sentido do par.",
+  "mistakes": [
+    "Evite problems majors.",
+    "Não pluralize information."
+  ],
+  "expressions": [
+    "strong evidence",
+    "close friend",
+    "high demand"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4f359e9feb8a4847",
+      "en": "We saw a sharp increase in sales.",
+      "pt": "Vimos aumento brusco nas vendas."
+    },
+    {
+      "version": 1,
+      "id": "r-bbb491b8a50c4689",
+      "en": "There's a slight delay.",
+      "pt": "Há um pequeno atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-ffc7b04d7e6d4be1",
+      "en": "Housing is a major issue.",
+      "pt": "Moradia é questão importante."
+    },
+    {
+      "version": 1,
+      "id": "r-86d6d370ab754569",
+      "en": "There's strong evidence of growth.",
+      "pt": "Há fortes evidências de crescimento."
+    },
+    {
+      "version": 1,
+      "id": "r-06906997f5f045f2",
+      "en": "Bikes are in high demand.",
+      "pt": "Bicicletas têm muita procura."
+    },
+    {
+      "version": 1,
+      "id": "r-ffb2ae8d88184853",
+      "en": "A close friend called.",
+      "pt": "Um amigo próximo ligou."
+    },
+    {
+      "version": 1,
+      "id": "r-f5cac63f76424949",
+      "en": "Parents expressed deep concern.",
+      "pt": "Pais manifestaram profunda preocupação."
+    },
+    {
+      "version": 1,
+      "id": "r-9a3bd69ee1324938",
+      "en": "We need reliable information.",
+      "pt": "Precisamos de informação confiável."
+    },
+    {
+      "version": 1,
+      "id": "r-3ad1640dd13a4c30",
+      "en": "That's a rough estimate.",
+      "pt": "É uma estimativa aproximada."
+    },
+    {
+      "version": 1,
+      "id": "r-84258d5046cd4583",
+      "en": "We offer a wide range of books.",
+      "pt": "Oferecemos grande variedade de livros."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ece204bc64eb4b9c",
+      "level": "B1",
+      "en": "sharp increase",
+      "pt": "aumento brusco",
+      "definition": "Crescimento acentuado.",
+      "pronunciation": "chárp ín-cris",
+      "ipa": "/ʃɑrp ˈɪnkriːs/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-4f359e9feb8a4847",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sharp increase"
+      ],
+      "collocation": "a sharp increase in",
+      "usage": "Crescimento acentuado.",
+      "error": "In antes do setor.",
+      "tts": "sharp increase"
+    },
+    {
+      "version": 1,
+      "id": "r-3509e290461e42a6",
+      "level": "B1",
+      "en": "slight delay",
+      "pt": "pequeno atraso",
+      "definition": "Espera curta.",
+      "pronunciation": "sláit di-lêi",
+      "ipa": "/slaɪt dɪˈleɪ/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-bbb491b8a50c4689",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slight delay"
+      ],
+      "collocation": "a slight delay",
+      "usage": "Espera curta.",
+      "error": "Gh não soa.",
+      "tts": "slight delay"
+    },
+    {
+      "version": 1,
+      "id": "r-b061ab8e0bdd4b95",
+      "level": "B1",
+      "en": "major issue",
+      "pt": "questão importante",
+      "definition": "Tema de grande peso.",
+      "pronunciation": "mêi-djer í-chu",
+      "ipa": "/ˈmeɪdʒər ˈɪʃuː/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-ffc7b04d7e6d4be1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "major issue"
+      ],
+      "collocation": "a major issue",
+      "usage": "Tema de grande peso.",
+      "error": "Major não é tamanho físico aqui.",
+      "tts": "major issue"
+    },
+    {
+      "version": 1,
+      "id": "r-e337d37b22324971",
+      "level": "B1",
+      "en": "strong evidence",
+      "pt": "fortes evidências",
+      "definition": "Indícios convincentes.",
+      "pronunciation": "stróng é-vi-dans",
+      "ipa": "/strɔŋ ˈɛvɪdəns/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-86d6d370ab754569",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strong evidence"
+      ],
+      "collocation": "strong evidence of",
+      "usage": "Indícios convincentes.",
+      "error": "Evidence incontável.",
+      "tts": "strong evidence"
+    },
+    {
+      "version": 1,
+      "id": "r-fe105dab09954dcd",
+      "level": "B1",
+      "en": "high demand",
+      "pt": "alta demanda",
+      "definition": "Muita procura.",
+      "pronunciation": "hái di-ménd",
+      "ipa": "/haɪ dɪˈmænd/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-06906997f5f045f2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "high demand"
+      ],
+      "collocation": "in high demand",
+      "usage": "Muita procura.",
+      "error": "Use for antes do produto.",
+      "tts": "high demand"
+    },
+    {
+      "version": 1,
+      "id": "r-30899a3d64bd4d7d",
+      "level": "B1",
+      "en": "close friend",
+      "pt": "amigo próximo",
+      "definition": "Pessoa íntima.",
+      "pronunciation": "clôus frénd",
+      "ipa": "/kloʊs frɛnd/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-ffb2ae8d88184853",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "close friend"
+      ],
+      "collocation": "a close friend",
+      "usage": "Pessoa íntima.",
+      "error": "Close termina em s aqui.",
+      "tts": "close friend"
+    },
+    {
+      "version": 1,
+      "id": "r-86025643aea043ed",
+      "level": "B1",
+      "en": "deep concern",
+      "pt": "profunda preocupação",
+      "definition": "Preocupação intensa.",
+      "pronunciation": "díp can-sârn",
+      "ipa": "/diːp kənˈsɜrn/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-f5cac63f76424949",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deep concern"
+      ],
+      "collocation": "express deep concern",
+      "usage": "Preocupação intensa.",
+      "error": "Use about para tema.",
+      "tts": "deep concern"
+    },
+    {
+      "version": 1,
+      "id": "r-5eda820c3eeb445d",
+      "level": "B1",
+      "en": "reliable information",
+      "pt": "informação confiável",
+      "definition": "Dados dignos de confiança.",
+      "pronunciation": "ri-lái-a-bal in-fer-mêi-chan",
+      "ipa": "/rɪˈlaɪəbəl ˌɪnfərˈmeɪʃən/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-9a3bd69ee1324938",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reliable information"
+      ],
+      "collocation": "seek reliable information",
+      "usage": "Dados dignos de confiança.",
+      "error": "Sem an.",
+      "tts": "reliable information"
+    },
+    {
+      "version": 1,
+      "id": "r-b0f264a7cf6b43fa",
+      "level": "B1",
+      "en": "rough estimate",
+      "pt": "estimativa aproximada",
+      "definition": "Cálculo preliminar.",
+      "pronunciation": "râf és-ti-mat",
+      "ipa": "/rʌf ˈɛstəmət/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-3ad1640dd13a4c30",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rough estimate"
+      ],
+      "collocation": "give a rough estimate",
+      "usage": "Cálculo preliminar.",
+      "error": "Gh soa como f.",
+      "tts": "rough estimate"
+    },
+    {
+      "version": 1,
+      "id": "r-93a1544103254d37",
+      "level": "B1",
+      "en": "wide range",
+      "pt": "ampla variedade",
+      "definition": "Diversidade de opções.",
+      "pronunciation": "uáid rêindj",
+      "ipa": "/waɪd reɪndʒ/",
+      "pos": "expressão",
+      "category": "Adjective + Noun",
+      "example": "r-84258d5046cd4583",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wide range"
+      ],
+      "collocation": "a wide range of",
+      "usage": "Diversidade de opções.",
+      "error": "Range singular.",
+      "tts": "wide range"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3397afaa3f51468d",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-ece204bc64eb4b9c",
+      "example": "r-4f359e9feb8a4847",
+      "front": "sharp increase",
+      "back": "aumento brusco",
+      "category": "Adjective + Noun",
+      "why": "Crescimento acentuado."
+    },
+    {
+      "version": 1,
+      "id": "r-cf8248e57d9e491b",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-3509e290461e42a6",
+      "example": "r-bbb491b8a50c4689",
+      "front": "slight delay",
+      "back": "pequeno atraso",
+      "category": "Adjective + Noun",
+      "why": "Espera curta."
+    },
+    {
+      "version": 1,
+      "id": "r-ccd09e7eb2b94b13",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-b061ab8e0bdd4b95",
+      "example": "r-ffc7b04d7e6d4be1",
+      "front": "major issue",
+      "back": "questão importante",
+      "category": "Adjective + Noun",
+      "why": "Tema de grande peso."
+    },
+    {
+      "version": 1,
+      "id": "r-7242d5f9d4d14847",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-e337d37b22324971",
+      "example": "r-86d6d370ab754569",
+      "front": "strong evidence",
+      "back": "fortes evidências",
+      "category": "Adjective + Noun",
+      "why": "Indícios convincentes."
+    },
+    {
+      "version": 1,
+      "id": "r-f29c8f1a3a9949ec",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-fe105dab09954dcd",
+      "example": "r-06906997f5f045f2",
+      "front": "high demand",
+      "back": "alta demanda",
+      "category": "Adjective + Noun",
+      "why": "Muita procura."
+    },
+    {
+      "version": 1,
+      "id": "r-8273ac6bb43b4e55",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-30899a3d64bd4d7d",
+      "example": "r-ffb2ae8d88184853",
+      "front": "close friend",
+      "back": "amigo próximo",
+      "category": "Adjective + Noun",
+      "why": "Pessoa íntima."
+    },
+    {
+      "version": 1,
+      "id": "r-8dcb8ca727be44c3",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-86025643aea043ed",
+      "example": "r-f5cac63f76424949",
+      "front": "deep concern",
+      "back": "profunda preocupação",
+      "category": "Adjective + Noun",
+      "why": "Preocupação intensa."
+    },
+    {
+      "version": 1,
+      "id": "r-fe7f46991dbb4212",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-5eda820c3eeb445d",
+      "example": "r-9a3bd69ee1324938",
+      "front": "reliable information",
+      "back": "informação confiável",
+      "category": "Adjective + Noun",
+      "why": "Dados dignos de confiança."
+    },
+    {
+      "version": 1,
+      "id": "r-578242eb00cc441d",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-b0f264a7cf6b43fa",
+      "example": "r-3ad1640dd13a4c30",
+      "front": "rough estimate",
+      "back": "estimativa aproximada",
+      "category": "Adjective + Noun",
+      "why": "Cálculo preliminar."
+    },
+    {
+      "version": 1,
+      "id": "r-fea343d23b684ca5",
+      "level": "B1",
+      "lesson": "b1-u16-descriptive",
+      "word": "r-93a1544103254d37",
+      "example": "r-84258d5046cd4583",
+      "front": "wide range",
+      "back": "ampla variedade",
+      "category": "Adjective + Noun",
+      "why": "Diversidade de opções."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f2ad19648cf1460c",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escolha",
+      "prompt": "Which suggests a short wait?",
+      "difficulty": 2,
+      "options": [
+        "a slight delay",
+        "a major crisis",
+        "a long wait"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7e868c79678e46e4",
+        "value": "a slight delay",
+        "variants": [],
+        "why": "Slight reduz intensidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "descriptive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-958ffd0952e64b7d",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escolha",
+      "prompt": "Two ___ affected sales.",
+      "difficulty": 2,
+      "options": [
+        "majors problems",
+        "major problems",
+        "problems majors"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8e3e7e8d40654424",
+        "value": "major problems",
+        "variants": [],
+        "why": "Adjetivo invariável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "descriptive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17f38c3c5f654f62",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escolha",
+      "prompt": "Which is uncountable here?",
+      "difficulty": 2,
+      "options": [
+        "a close friend",
+        "a rough estimate",
+        "reliable information"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a75dbc30175a4bdc",
+        "value": "reliable information",
+        "variants": [],
+        "why": "Information não recebe plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "descriptive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d100ecfc3a374adf",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escolha",
+      "prompt": "Demand is high ___ tickets.",
+      "difficulty": 2,
+      "options": [
+        "to",
+        "for",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fa64afb1278a4c6d",
+        "value": "for",
+        "variants": [],
+        "why": "Demand for."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "descriptive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-029a55b3125c44bb",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escolha",
+      "prompt": "A rough estimate is…",
+      "difficulty": 2,
+      "options": [
+        "exact",
+        "final",
+        "approximate"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4e62bce83f724d7b",
+        "value": "approximate",
+        "variants": [],
+        "why": "Rough indica aproximação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "descriptive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d7f230d90ce4634",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Lacuna",
+      "prompt": "We offer a wide range ___ services.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-99fe59614f64452a",
+        "value": "of",
+        "variants": [],
+        "why": "Range of."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "descriptive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb2c8acbebe647a2",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Lacuna",
+      "prompt": "A sharp increase ___ costs worried us.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ed55de638d3e41b1",
+        "value": "in",
+        "variants": [],
+        "why": "Increase in."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "descriptive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01cbd443334041de",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Lacuna",
+      "prompt": "We need two ___ (major) changes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-103eb0908a1a406a",
+        "value": "major",
+        "variants": [],
+        "why": "Sem plural no adjetivo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "descriptive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d341d06c020e4351",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Lacuna",
+      "prompt": "There ___ (be, presente) strong evidence.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f2c1cd6dea164999",
+        "value": "is",
+        "variants": [],
+        "why": "Evidence incontável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "descriptive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-55fd3001ea9b48aa",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escrita",
+      "prompt": "Corrija — We need reliable informations.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b2fe1a60fe44dee",
+        "value": "We need reliable information.",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "descriptive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e66270725b14b29",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escrita",
+      "prompt": "Passe ao plural — a close friend.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cee2ceda1c6f4d9d",
+        "value": "close friends",
+        "variants": [],
+        "why": "Plural só no nome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "descriptive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82a9a8b1658c4ecf",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Escrita",
+      "prompt": "Reordene — delay a slight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-db328353f5904c00",
+        "value": "a slight delay",
+        "variants": [],
+        "why": "Adjetivo antes do nome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "descriptive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b09a7ac3214f4b39",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Tradução",
+      "prompt": "Traduza — There was a slight delay.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cd3b8bf89fa5456d",
+        "value": "Houve um pequeno atraso.",
+        "variants": [
+          "Havia um pequeno atraso."
+        ],
+        "why": "Slight indica pouca duração."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "descriptive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8f4d813b132d4332",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Tradução",
+      "prompt": "Traduza com rough — É uma estimativa aproximada.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68849e2c5b5b41ce",
+        "value": "It's a rough estimate.",
+        "variants": [
+          "It is a rough estimate."
+        ],
+        "why": "Use a."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "descriptive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81b61e5abf3a49ba",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-descriptive",
+      "kind": "Tradução",
+      "prompt": "Traduza — Bikes are in high demand.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-99c1497b10f04fd4",
+        "value": "Bicicletas estão em alta demanda.",
+        "variants": [
+          "Há muita procura por bicicletas.",
+          "Bicicletas têm muita procura."
+        ],
+        "why": "Procura elevada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "descriptive",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-16606e08fbd44b03",
+    "en": "Despite a sharp increase in demand, the clinic reported only a slight delay in appointments this month.",
+    "pt": "Apesar de um aumento brusco na demanda, a clínica relatou apenas um pequeno atraso nas consultas neste mês."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-bca16c7ebfc24ee3",
+    "level": "B1",
+    "title": "Early figures",
+    "en": "The council gave a rough estimate of the repair costs. A reporter described it as the final price. The council later explained that engineers were still checking the bridge.",
+    "pt": "O conselho deu uma estimativa aproximada dos custos de reparo. Um repórter a chamou de preço final. Depois o conselho explicou que engenheiros ainda verificavam a ponte.",
+    "question": "O preço já era definitivo?",
+    "answer": {
+      "version": 1,
+      "id": "r-5be521601788467a",
+      "value": "Não.",
+      "variants": [
+        "Não era."
+      ],
+      "why": "Rough estimate é preliminar."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Rough estimate é preliminar.",
+    "minutes": 1,
+    "vocabulary": [
+      "sharp increase",
+      "slight delay",
+      "major issue",
+      "strong evidence",
+      "high demand",
+      "close friend",
+      "deep concern",
+      "reliable information",
+      "rough estimate",
+      "wide range"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-cca409123f804b0e",
+    "level": "B1",
+    "en": "We have strong evidence that demand is rising, but only a rough estimate of next year's sales.",
+    "pt": "Temos fortes evidências de aumento na demanda, mas só uma estimativa aproximada das vendas do próximo ano.",
+    "question": "Que dado ainda é aproximado?",
+    "answer": {
+      "version": 1,
+      "id": "r-5a80a9b7d4e64f77",
+      "value": "As vendas do próximo ano.",
+      "variants": [
+        "Vendas do próximo ano.",
+        "A previsão de vendas."
+      ],
+      "why": "Rough qualifica a estimativa."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-04873b1b6f3d40e0",
+    "level": "B1",
+    "prompt": "Descreva uma alta e um problema menor.",
+    "en": "We saw a sharp increase in orders and a slight delay in shipping.",
+    "pt": "Vimos forte alta nos pedidos e pequeno atraso nos envios.",
+    "criteria": [
+      "Contraste intensidade",
+      "Use dois pares"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "sharp increase",
+      "slight delay",
+      "major issue",
+      "strong evidence",
+      "high demand",
+      "close friend",
+      "deep concern",
+      "reliable information",
+      "rough estimate",
+      "wide range"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1a5e97e174e448ab",
+    "level": "B1",
+    "context": "Na redação",
+    "objective": "Combinar intensificadores e nomes;Escolher registro",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6b0c12b761cd49ee",
+        "en": "Is that a final figure?",
+        "pt": "É o número final?",
+        "speaker": "A",
+        "next": [
+          "r-dc5e964c153e41c0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dc5e964c153e41c0",
+        "en": "No, a rough estimate.",
+        "pt": "Não, uma estimativa aproximada.",
+        "speaker": "B",
+        "next": [
+          "r-f0442d01cebf4915"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f0442d01cebf4915",
+        "en": "Any major issues?",
+        "pt": "Algum problema sério?",
+        "speaker": "A",
+        "next": [
+          "r-144ebcf7ae004266"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-144ebcf7ae004266",
+        "en": "Just a slight delay.",
+        "pt": "Só um pequeno atraso.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u16-descriptive-exam",
+    "level": "B1",
+    "target": "b1-u16-descriptive",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-11dab57ddeda4b2d",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Corrija — two majors issues.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c082d342a30341f5",
+          "value": "two major issues",
+          "variants": [],
+          "why": "Adjetivo invariável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08ece23fba3041a4",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga ampla variedade de com range.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a0659fa2da6740ea",
+          "value": "a wide range of",
+          "variants": [
+            "wide range of"
+          ],
+          "why": "Range pede of."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f41cea7a7d6c4780",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Only a slight delay occurred. O atraso foi grave?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-71d0e134442c448c",
+          "value": "Não.",
+          "variants": [
+            "Não foi."
+          ],
+          "why": "Slight indica pequeno."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8d2956ac1b934b57",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma frase com high demand.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-cf4f5e4d40cf44bc",
+          "value": "Tickets are in high demand.",
+          "variants": [],
+          "why": "Use in high demand."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2717a42e49d346dd",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — She is a close friend.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-295af7a6a97345fd",
+          "value": "Ela é uma amiga próxima.",
+          "variants": [
+            "Ela é uma amiga íntima."
+          ],
+          "why": "Close indica intimidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cc7d7adee0c64d4c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em que houve aumento brusco?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e5d23c3eca644090",
+          "value": "Nos preços.",
+          "variants": [
+            "Preços.",
+            "Nos preços dos alimentos."
+          ],
+          "why": "Prices aponta a mudança."
+        },
+        "source": "The report describes a sharp increase in food prices."
+      },
+      {
+        "version": 1,
+        "id": "r-fa35e71d487d4581",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Diferencie estimativa e certeza em inglês.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bfc8b31aa9084bd3",
+          "value": "It's a rough estimate. We need reliable information.",
+          "variants": [],
+          "why": "Combine rough e reliable."
+        }
+      }
+    ]
+  }
+}

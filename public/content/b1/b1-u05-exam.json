@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u05-exam",
+  "level": "B1",
+  "target": "b1-u05",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-5183dc3ebdbd45fa",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete — I'll send the file as soon as Jo ___ (approve) it.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4fb6534843dd46cb",
+        "value": "approves",
+        "variants": [],
+        "why": "Jo exige presente singular na temporal."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7822aa61344b41d4",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Qual verbo significa antecipar com bring?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-923ade2e0c114828",
+        "value": "bring forward",
+        "variants": [],
+        "why": "Forward indica data mais próxima."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ce70a189c85f443a",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The bus leaves at five. We're meeting at four thirty. Quantos minutos há entre os eventos?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ed417269fd974403",
+        "value": "30",
+        "variants": [
+          "Trinta.",
+          "30 minutos."
+        ],
+        "why": "Meia hora de diferença."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-2dbd842bf9554d23",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Escreva uma previsão baseada em nuvens e uma oferta de ajuda.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-5d179b1410354560",
+        "value": "It's going to rain. I'll lend you my coat.",
+        "variants": [],
+        "why": "Diferencie evidência de oferta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b979a07597b44498",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com futuro contínuo — Estarei lendo às dez.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3c61865e033043a1",
+        "value": "I'll be reading at ten.",
+        "variants": [
+          "I will be reading at ten."
+        ],
+        "why": "Use will be reading."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0e3da1a76001449f",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Em que dia será a entrevista?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9cab12ed7c374133",
+        "value": "Quinta.",
+        "variants": [
+          "Quinta-feira.",
+          "Thursday."
+        ],
+        "why": "Thursday é a nova data."
+      },
+      "source": "We're moving your interview from Tuesday to Thursday."
+    },
+    {
+      "version": 1,
+      "id": "r-369b795c80cb451d",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Confirme um compromisso e diga quando ligará depois.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2c596df809dd44d7",
+        "value": "I'm meeting Jo at two. I'll call when I get home.",
+        "variants": [],
+        "why": "Combine presente contínuo e oração temporal."
+      }
+    }
+  ]
+}

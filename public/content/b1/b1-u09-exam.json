@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "b1-u09-exam",
+  "level": "B1",
+  "target": "b1-u09",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-709d1285fc38426f",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — These lamps are make locally.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-635e0eb9ca204660",
+        "value": "These lamps are made locally.",
+        "variants": [],
+        "why": "Use particípio made."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d93b4bc529f34fe4",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer financiar com um verbo de quatro letras?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f2b7e8e39276423b",
+        "value": "fund",
+        "variants": [],
+        "why": "Fornecer recursos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e59bba430c5548ee",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The old bridge was kept, but the road was widened. O que foi alargado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-0dbd4ef41f5545d1",
+        "value": "A estrada.",
+        "variants": [
+          "Estrada.",
+          "A rua."
+        ],
+        "why": "Widened refere-se à estrada."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f1f4cd6bccbe43ba",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Descreva como um produto é preparado e como será entregue.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-878b46cb4b6e4aa3",
+        "value": "The bread is baked here. It will be delivered by bike.",
+        "variants": [],
+        "why": "Use presente e futuro passivos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-27e86fee777f4c70",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza na passiva — A decisão foi anunciada ontem.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2a45929bb22c4bd1",
+        "value": "The decision was announced yesterday.",
+        "variants": [],
+        "why": "Was e particípio."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-96cf612385544e33",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem financiou o jardim?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-15cb43cbcdd3454f",
+        "value": "Moradores.",
+        "variants": [
+          "Os moradores.",
+          "Moradores locais."
+        ],
+        "why": "Funded by indica financiamento."
+      },
+      "source": "The garden was designed by pupils and funded by local residents."
+    },
+    {
+      "version": 1,
+      "id": "r-db47faf85e4f4bad",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Relate uma descoberta sem conhecer o agente e depois identifique quem a confirmou.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-db89e9bd3b854a15",
+        "value": "A coin was found in the garden. A historian confirmed its age.",
+        "variants": [],
+        "why": "Alterne passiva e ativa."
+      }
+    }
+  ]
+}

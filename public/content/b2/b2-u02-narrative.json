@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "b2-u02-narrative",
+  "level": "B2",
+  "unit": "b2-u02",
+  "title": "Narrative Tenses avançados",
+  "pt": "Uma cena de suspense",
+  "objectives": [
+    "Shift narrative focus",
+    "Build a flashback"
+  ],
+  "requires": [
+    "b2-u02-contrast"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-25b5d5736cf6411f",
+      "title": "Para que serve",
+      "body": "Use the Simple Past to move events forward. I opened the door and switched on the light. Use the Past Continuous to reveal the scene already in progress. Rain was running down the windows. Essa mudança de foco separa ação principal e cenário."
+    },
+    {
+      "version": 1,
+      "id": "r-7dd297f28e3242fc",
+      "title": "Como usar",
+      "body": "The Past Perfect takes us further back. Someone had moved the furniture. The Past Perfect Continuous can explain physical traces. Someone had been dragging a chair, and fresh marks crossed the floor. A duração ou repetição importa mais que uma contagem exata."
+    },
+    {
+      "version": 1,
+      "id": "r-06827f5ba0994a14",
+      "title": "Compare e pratique",
+      "body": "Once the earlier timeline is clear, a narrator may continue a longer flashback in the Simple Past. Use a cue like An hour earlier to avoid confusion. Return with Back in the hallway. Not every sentence in a past narrative needs had."
+    }
+  ],
+  "table": [
+    [
+      "I entered.",
+      "Entrei."
+    ],
+    [
+      "Rain was falling.",
+      "Chovia."
+    ],
+    [
+      "Someone had left.",
+      "Alguém tinha saído."
+    ],
+    [
+      "Someone had been waiting.",
+      "Alguém vinha esperando."
+    ]
+  ],
+  "summary": "Give the reader a clear time anchor before shifting focus.",
+  "mistakes": [
+    "Não marque cada evento principal com had.",
+    "Não deduza a identidade de alguém só por vestígios."
+  ],
+  "expressions": [
+    "an hour earlier",
+    "back in the hall",
+    "at that very moment"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c94fcb1c3ba64b8a",
+      "en": "I stepped into the hallway.",
+      "pt": "Entrei no corredor."
+    },
+    {
+      "version": 1,
+      "id": "r-d24c338e70cb4e5b",
+      "en": "The lights were flickering.",
+      "pt": "As luzes piscavam."
+    },
+    {
+      "version": 1,
+      "id": "r-aa7bca9531e745b2",
+      "en": "A floorboard creaked.",
+      "pt": "Uma tábua rangeu."
+    },
+    {
+      "version": 1,
+      "id": "r-a5e0747ebaa04f64",
+      "en": "I caught a glimpse of a coat.",
+      "pt": "Vi de relance um casaco."
+    },
+    {
+      "version": 1,
+      "id": "r-c67f518bfa604f44",
+      "en": "Someone had been dragging a chair.",
+      "pt": "Alguém vinha arrastando uma cadeira."
+    },
+    {
+      "version": 1,
+      "id": "r-be354a0184e54574",
+      "en": "The chair had left scratches.",
+      "pt": "A cadeira deixara arranhões."
+    },
+    {
+      "version": 1,
+      "id": "r-86c9b6be168041ab",
+      "en": "I heard footsteps upstairs.",
+      "pt": "Ouvi passos no andar de cima."
+    },
+    {
+      "version": 1,
+      "id": "r-51974012f45e4bb9",
+      "en": "Someone had lifted the latch.",
+      "pt": "Alguém levantara o trinco."
+    },
+    {
+      "version": 1,
+      "id": "r-867a549f195e432c",
+      "en": "A voice echoed through the hall.",
+      "pt": "Uma voz ecoou pelo salão."
+    },
+    {
+      "version": 1,
+      "id": "r-cda63063ea874d7d",
+      "en": "The figure had vanished.",
+      "pt": "A figura sumira."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6677e4b03dc9465f",
+      "level": "B2",
+      "en": "hallway",
+      "pt": "corredor",
+      "definition": "Passage inside a building.",
+      "pronunciation": "hól-uêi",
+      "ipa": "/ˈhɔlweɪ/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-c94fcb1c3ba64b8a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hallway"
+      ],
+      "collocation": "narrow hallway",
+      "usage": "Passage inside a building.",
+      "error": "Use in the hallway.",
+      "tts": "hallway"
+    },
+    {
+      "version": 1,
+      "id": "r-b473fc443b894590",
+      "level": "B2",
+      "en": "flicker",
+      "pt": "piscar de modo irregular",
+      "definition": "Shine unevenly.",
+      "pronunciation": "flí-ker",
+      "ipa": "/ˈflɪkər/",
+      "pos": "verbo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-d24c338e70cb4e5b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flicker"
+      ],
+      "collocation": "lights flicker",
+      "usage": "Shine unevenly.",
+      "error": "Não confunda com piscar os olhos.",
+      "tts": "flicker"
+    },
+    {
+      "version": 1,
+      "id": "r-0b90778e554145d9",
+      "level": "B2",
+      "en": "creak",
+      "pt": "ranger",
+      "definition": "Make a high sound under pressure.",
+      "pronunciation": "crík",
+      "ipa": "/kriːk/",
+      "pos": "verbo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-aa7bca9531e745b2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "creak"
+      ],
+      "collocation": "stairs creak",
+      "usage": "Make a high sound under pressure.",
+      "error": "Creek é riacho.",
+      "tts": "creak"
+    },
+    {
+      "version": 1,
+      "id": "r-a15c4f627a654b6e",
+      "level": "B2",
+      "en": "glimpse",
+      "pt": "vislumbre",
+      "definition": "Brief sight.",
+      "pronunciation": "glimps",
+      "ipa": "/ɡlɪmps/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-a5e0747ebaa04f64",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "glimpse"
+      ],
+      "collocation": "catch a glimpse of",
+      "usage": "Brief sight.",
+      "error": "Use of para o objeto.",
+      "tts": "glimpse"
+    },
+    {
+      "version": 1,
+      "id": "r-f5ed168ef3a549ad",
+      "level": "B2",
+      "en": "drag",
+      "pt": "arrastar",
+      "definition": "Pull along a surface.",
+      "pronunciation": "drég",
+      "ipa": "/dræɡ/",
+      "pos": "verbo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-c67f518bfa604f44",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "drag"
+      ],
+      "collocation": "drag a chair",
+      "usage": "Pull along a surface.",
+      "error": "Dobre g em dragging.",
+      "tts": "drag"
+    },
+    {
+      "version": 1,
+      "id": "r-c48e7a828eb446c8",
+      "level": "B2",
+      "en": "scratch",
+      "pt": "arranhão",
+      "definition": "Thin mark on a surface.",
+      "pronunciation": "scrétch",
+      "ipa": "/skrætʃ/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-be354a0184e54574",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scratch"
+      ],
+      "collocation": "leave a scratch",
+      "usage": "Thin mark on a surface.",
+      "error": "Plural scratches.",
+      "tts": "scratch"
+    },
+    {
+      "version": 1,
+      "id": "r-1955bcd41e264280",
+      "level": "B2",
+      "en": "footstep",
+      "pt": "passo audível",
+      "definition": "Sound of walking.",
+      "pronunciation": "fút-step",
+      "ipa": "/ˈfʊtstɛp/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-86c9b6be168041ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footstep"
+      ],
+      "collocation": "hear footsteps",
+      "usage": "Sound of walking.",
+      "error": "Comum no plural.",
+      "tts": "footstep"
+    },
+    {
+      "version": 1,
+      "id": "r-83ff82a64ace40ca",
+      "level": "B2",
+      "en": "latch",
+      "pt": "trinco",
+      "definition": "Simple door fastener.",
+      "pronunciation": "létch",
+      "ipa": "/lætʃ/",
+      "pos": "substantivo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-51974012f45e4bb9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "latch"
+      ],
+      "collocation": "lift the latch",
+      "usage": "Simple door fastener.",
+      "error": "Plural latches.",
+      "tts": "latch"
+    },
+    {
+      "version": 1,
+      "id": "r-95dafacd8b654737",
+      "level": "B2",
+      "en": "echo",
+      "pt": "ecoar",
+      "definition": "Repeat as reflected sound.",
+      "pronunciation": "é-cou",
+      "ipa": "/ˈɛkoʊ/",
+      "pos": "verbo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-867a549f195e432c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "echo"
+      ],
+      "collocation": "echo through a room",
+      "usage": "Repeat as reflected sound.",
+      "error": "Ch soa como k.",
+      "tts": "echo"
+    },
+    {
+      "version": 1,
+      "id": "r-5e799fdcef534a24",
+      "level": "B2",
+      "en": "vanish",
+      "pt": "sumir",
+      "definition": "Disappear suddenly.",
+      "pronunciation": "vé-nich",
+      "ipa": "/ˈvænɪʃ/",
+      "pos": "verbo",
+      "category": "Narrative Tenses avançados",
+      "example": "r-cda63063ea874d7d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vanish"
+      ],
+      "collocation": "vanish from sight",
+      "usage": "Disappear suddenly.",
+      "error": "Sem objeto direto comum.",
+      "tts": "vanish"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b900ca2bb29d4d19",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-6677e4b03dc9465f",
+      "example": "r-c94fcb1c3ba64b8a",
+      "front": "hallway",
+      "back": "corredor",
+      "category": "Narrative Tenses avançados",
+      "why": "Passage inside a building."
+    },
+    {
+      "version": 1,
+      "id": "r-697682ad41a947c1",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-b473fc443b894590",
+      "example": "r-d24c338e70cb4e5b",
+      "front": "flicker",
+      "back": "piscar de modo irregular",
+      "category": "Narrative Tenses avançados",
+      "why": "Shine unevenly."
+    },
+    {
+      "version": 1,
+      "id": "r-d41353efc7ba48d8",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-0b90778e554145d9",
+      "example": "r-aa7bca9531e745b2",
+      "front": "creak",
+      "back": "ranger",
+      "category": "Narrative Tenses avançados",
+      "why": "Make a high sound under pressure."
+    },
+    {
+      "version": 1,
+      "id": "r-9603bff4cf244db6",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-a15c4f627a654b6e",
+      "example": "r-a5e0747ebaa04f64",
+      "front": "glimpse",
+      "back": "vislumbre",
+      "category": "Narrative Tenses avançados",
+      "why": "Brief sight."
+    },
+    {
+      "version": 1,
+      "id": "r-7a5a90cbba80408d",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-f5ed168ef3a549ad",
+      "example": "r-c67f518bfa604f44",
+      "front": "drag",
+      "back": "arrastar",
+      "category": "Narrative Tenses avançados",
+      "why": "Pull along a surface."
+    },
+    {
+      "version": 1,
+      "id": "r-a49736f4fb3c4d65",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-c48e7a828eb446c8",
+      "example": "r-be354a0184e54574",
+      "front": "scratch",
+      "back": "arranhão",
+      "category": "Narrative Tenses avançados",
+      "why": "Thin mark on a surface."
+    },
+    {
+      "version": 1,
+      "id": "r-2eb997c5b7eb4688",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-1955bcd41e264280",
+      "example": "r-86c9b6be168041ab",
+      "front": "footstep",
+      "back": "passo audível",
+      "category": "Narrative Tenses avançados",
+      "why": "Sound of walking."
+    },
+    {
+      "version": 1,
+      "id": "r-076f8187be1d4963",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-83ff82a64ace40ca",
+      "example": "r-51974012f45e4bb9",
+      "front": "latch",
+      "back": "trinco",
+      "category": "Narrative Tenses avançados",
+      "why": "Simple door fastener."
+    },
+    {
+      "version": 1,
+      "id": "r-8a47dcd834bb493d",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-95dafacd8b654737",
+      "example": "r-867a549f195e432c",
+      "front": "echo",
+      "back": "ecoar",
+      "category": "Narrative Tenses avançados",
+      "why": "Repeat as reflected sound."
+    },
+    {
+      "version": 1,
+      "id": "r-35e7e49d74c04d37",
+      "level": "B2",
+      "lesson": "b2-u02-narrative",
+      "word": "r-5e799fdcef534a24",
+      "example": "r-cda63063ea874d7d",
+      "front": "vanish",
+      "back": "sumir",
+      "category": "Narrative Tenses avançados",
+      "why": "Disappear suddenly."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-5a23a2481faf46f3",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escolha",
+      "prompt": "I entered and ___ the door. Move events forward.",
+      "difficulty": 3,
+      "options": [
+        "closed",
+        "had been close",
+        "closing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5172c2b2131a45af",
+        "value": "closed",
+        "variants": [],
+        "why": "Sequência principal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c75f19f20aea4654",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escolha",
+      "prompt": "Background — The wind ___ when I woke.",
+      "difficulty": 3,
+      "options": [
+        "had blow",
+        "was blowing",
+        "is blow"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ebb27358fb2a4c92",
+        "value": "was blowing",
+        "variants": [],
+        "why": "Ação em andamento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-724bf1e806d9473e",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escolha",
+      "prompt": "The safe was empty. Someone ___ the cash earlier.",
+      "difficulty": 3,
+      "options": [
+        "had took",
+        "has taking",
+        "had taken"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e76e2d67441d4236",
+        "value": "had taken",
+        "variants": [],
+        "why": "Anterioridade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e2373e3f36145bc",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escolha",
+      "prompt": "Which phrase signals a flashback?",
+      "difficulty": 3,
+      "options": [
+        "Two hours earlier",
+        "Right now",
+        "Next year"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b7cebaf077104eae",
+        "value": "Two hours earlier",
+        "variants": [],
+        "why": "Retorno temporal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-59b9dff674db46fd",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escolha",
+      "prompt": "The candle was warm. It ___ for hours before we arrived. Focus on process.",
+      "difficulty": 3,
+      "options": [
+        "had burn",
+        "had been burning",
+        "was burn"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6fc8e301667d4d13",
+        "value": "had been burning",
+        "variants": [],
+        "why": "Processo anterior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "narrative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8114a241f934a41",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Lacuna",
+      "prompt": "I ___ (hear, passado simples) a crash and ran.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4ea0b85a36384867",
+        "value": "heard",
+        "variants": [],
+        "why": "Irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-062193c6b1304a8d",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Lacuna",
+      "prompt": "The lamps were ___ (flicker) as I approached.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-97aae4152959498c",
+        "value": "flickering",
+        "variants": [],
+        "why": "Cenário contínuo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fccb94698634475",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Lacuna",
+      "prompt": "Somebody had ___ (hide) the key.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d5270fa69e634dce",
+        "value": "hidden",
+        "variants": [],
+        "why": "Particípio de hide."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ccbb3ae074d241ee",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Lacuna",
+      "prompt": "The dog had been ___ (dig) near the gate.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1b971b301a4f4cd9",
+        "value": "digging",
+        "variants": [],
+        "why": "Dobre g."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "narrative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-095d2510b97e422d",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escrita",
+      "prompt": "Combine with when — I entered. Rain was falling. Begin Rain.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-70f8ad805fd744ad",
+        "value": "Rain was falling when I entered.",
+        "variants": [],
+        "why": "Cenário antes da ação."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-545b035312b34b5c",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escrita",
+      "prompt": "Show earlier completion with had — Someone moved the chair.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-66d9bfecfc2248bd",
+        "value": "Someone had moved the chair.",
+        "variants": [],
+        "why": "Anterioridade explícita."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a074f68d4b734cf2",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Escrita",
+      "prompt": "Correct — I had saw the mark before.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91e205ab820a4c95",
+        "value": "I had seen the mark before.",
+        "variants": [],
+        "why": "Particípio seen."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "narrative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4a2fa97b9b5044ce",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza — The floor was shaking.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6897523277104e44",
+        "value": "O chão estava tremendo.",
+        "variants": [
+          "O piso tremia.",
+          "O chão tremia."
+        ],
+        "why": "Cenário passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9feaba853ed0467c",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza com had — A figura tinha sumido.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3fcf42e9a3664ec0",
+        "value": "The figure had vanished.",
+        "variants": [
+          "The figure had disappeared."
+        ],
+        "why": "Anterioridade no relato."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aa2dcaf6db9d4f69",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-narrative",
+      "kind": "Tradução",
+      "prompt": "Traduza com hear — Ouvi passos lá em cima.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-18aa63ab52be4c0f",
+        "value": "I heard footsteps upstairs.",
+        "variants": [],
+        "why": "Evento pontual."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "narrative",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-da214830c10f4c21",
+    "en": "I was reaching for the latch when a voice called my name. Until then, I had assumed the building was empty.",
+    "pt": "Eu estava estendendo a mão para o trinco quando uma voz chamou meu nome. Até então, eu achava que o prédio estava vazio."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-008617cb72134209",
+    "level": "B2",
+    "title": "The rehearsal room",
+    "en": "While rain was beating against the windows, I noticed a dark trail across the stage. Someone had been dragging a heavy box. I followed the marks and found the missing costumes inside a crate that the cleaners had moved earlier.",
+    "pt": "Enquanto a chuva batia nas janelas, notei um rastro escuro no palco. Alguém vinha arrastando uma caixa pesada. Segui as marcas e achei os figurinos perdidos num caixote que a equipe de limpeza movera antes.",
+    "question": "What did the narrator find inside the crate?",
+    "answer": {
+      "version": 1,
+      "id": "r-4950ad6bcbb042bf",
+      "value": "Costumes.",
+      "variants": [
+        "The missing costumes.",
+        "The costumes."
+      ],
+      "why": "O caixote continha os figurinos."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O caixote continha os figurinos.",
+    "minutes": 1,
+    "vocabulary": [
+      "hallway",
+      "flicker",
+      "creak",
+      "glimpse",
+      "drag",
+      "scratch",
+      "footstep",
+      "latch",
+      "echo",
+      "vanish"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-42992c290a99487e",
+    "level": "B2",
+    "en": "I was opening the window when the phone rang. I had been waiting for that call since sunrise.",
+    "pt": "Eu abria a janela quando o telefone tocou. Vinha esperando aquela ligação desde o nascer do sol.",
+    "question": "What interrupted the action?",
+    "answer": {
+      "version": 1,
+      "id": "r-3c6c768920d54c08",
+      "value": "The phone.",
+      "variants": [
+        "The phone rang.",
+        "A phone call.",
+        "The call."
+      ],
+      "why": "When introduz o evento pontual."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1f3160a3cbec44d4",
+    "level": "B2",
+    "prompt": "Build a scene with a background, an event and an earlier cause.",
+    "en": "I was reading when the lamp went out. I'd forgotten to charge its battery.",
+    "pt": "Eu lia quando a luminária apagou. Esquecera de carregar a bateria.",
+    "criteria": [
+      "Use three time perspectives",
+      "Explain the cause"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "hallway",
+      "flicker",
+      "creak",
+      "glimpse",
+      "drag",
+      "scratch",
+      "footstep",
+      "latch",
+      "echo",
+      "vanish"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-bd5448cec0a84535",
+    "level": "B2",
+    "context": "Back at the gate",
+    "objective": "Shift narrative focus;Build a flashback",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-968d9e92c20246a8",
+        "en": "Why did you stop?",
+        "pt": "Por que parou?",
+        "speaker": "A",
+        "next": [
+          "r-384b1bcfa1974a17"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-384b1bcfa1974a17",
+        "en": "I heard a creak.",
+        "pt": "Ouvi um rangido.",
+        "speaker": "B",
+        "next": [
+          "r-4e8a47f3e6e94d2f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4e8a47f3e6e94d2f",
+        "en": "Had you noticed the gate?",
+        "pt": "Tinha notado o portão?",
+        "speaker": "A",
+        "next": [
+          "r-30312a6d7cca4e33"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-30312a6d7cca4e33",
+        "en": "No, I'd been looking up.",
+        "pt": "Não, estava olhando para cima.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u02-narrative-exam",
+    "level": "B2",
+    "target": "b2-u02-narrative",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-84a49eeed613426c",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Use the participle — I had ___ (see) that coat earlier.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5e8db98b55704f77",
+          "value": "seen",
+          "variants": [],
+          "why": "See vira seen."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5ba7af135dfe497e",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "What verb means disappear and starts with v?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4f59c43c37a94221",
+          "value": "vanish",
+          "variants": [],
+          "why": "Sumir."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-13ea5c2813c84089",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I was leaving when the bell rang. Which event interrupted my departure?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-364a51d756cf4b58",
+          "value": "The bell.",
+          "variants": [
+            "The bell rang.",
+            "The ringing bell."
+          ],
+          "why": "Rang é o evento pontual."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eb672c50755444d1",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Write a sentence showing the door had closed before arrival.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-280e56af215f4086",
+          "value": "The door had closed before I arrived.",
+          "variants": [],
+          "why": "Distinga os dois momentos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c4972f64e6e84423",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The lights were flickering.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6759f4af66304564",
+          "value": "As luzes piscavam.",
+          "variants": [
+            "As luzes estavam piscando."
+          ],
+          "why": "Flicker indica oscilação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9187216f6b364c2e",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "What had been making the noise?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-545e422320444592",
+          "value": "A loose window.",
+          "variants": [
+            "The window.",
+            "A window."
+          ],
+          "why": "Window explica o som."
+        },
+        "source": "We thought someone was knocking, but a loose window had been making the noise."
+      },
+      {
+        "version": 1,
+        "id": "r-479ae758de5c4671",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Tell a brief story with a flashback.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-795a3c57a8d040b9",
+          "value": "I found a photo. Years earlier, my father had hidden it in that book.",
+          "variants": [],
+          "why": "Marque retorno no tempo."
+        }
+      }
+    ]
+  }
+}

@@ -37,3 +37,9 @@ As 15 unidades curriculares do A2 estão disponíveis. As unidades 7 a 15 acresc
 O comando `node scripts/check-course.mjs a2` verifica as aulas e provas separadamente das metas de acervo. O teste em Chrome percorreu as 150 aulas de A1 e A2, as duas provas de nível e a opção de nova tentativa, com o navegador offline. O teste de interface não substitui a revisão pedagógica.
 
 A auditoria integral do A2 continua pendente. Há 760 fichas com 663 grafias distintas de 1.200, 49 textos de tradução de 150 e 30 diálogos de 30. Ainda faltam os bancos independentes de escrita, leitura, escuta e fala, as oficinas e o material específico de pronúncia. Concluir e revisar esses itens antes de iniciar B1.
+
+## B1 · Unidade 20
+
+As 20 unidades, 100 aulas, 1.500 exercícios e 121 avaliações passaram em `node scripts/check-course.mjs b1`. O teste no Chrome offline percorreu as 250 aulas publicadas, as provas de nível de A1 a B1 e a opção de tentar novamente. A prova B1 possui 14 questões, incluindo autoavaliação de escrita e fala.
+
+A publicação da trilha curricular de B1 a C2 foi priorizada pelo pedido de continuação. A auditoria integral de B1 ainda acusa 854 grafias distintas de 1.800, com 1.000 fichas. Há 6 traduções independentes de 200. Os demais bancos B1 e as pendências A2 permanecem em aberto. Não considerar o acervo completo enquanto as auditorias de nível estiverem pendentes.

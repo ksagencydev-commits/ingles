@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u13-exam",
+  "level": "B1",
+  "target": "b1-u13",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-ec8653fcb9a14fe9",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — She enjoys to cook but refuses cleaning.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-3a6a85179f8e4303",
+        "value": "She enjoys cooking but refuses to clean.",
+        "variants": [],
+        "why": "Enjoy pede ing e refuse pede to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4b4941712d0a4baa",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Que verbo com p significa convencer alguém a agir?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-88344fb837ea420c",
+        "value": "persuade",
+        "variants": [],
+        "why": "Persuade someone to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-52a85c96198d43eb",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We stopped to read the sign and then kept walking. Para que paramos?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-cc7553a3a315462a",
+        "value": "Para ler a placa.",
+        "variants": [
+          "Ler a placa."
+        ],
+        "why": "To read indica objetivo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5125a9906db4441f",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Escreva uma decisão e uma pessoa que a incentivou.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-869b5c18d51443ce",
+        "value": "I decided to sing because Jo encouraged me to try.",
+        "variants": [],
+        "why": "Use infinitivos com e sem objeto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-39b71951a4de4d91",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — They let us choose our seats.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5953ea31a6994578",
+        "value": "Eles nos deixaram escolher nossos lugares.",
+        "variants": [
+          "Deixaram que escolhêssemos nossos lugares.",
+          "Elas nos deixaram escolher nossos lugares."
+        ],
+        "why": "Let indica permissão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-85ab74c3244740bc",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "O que a pessoa lembrou de trazer?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e2364ce2dcc9474b",
+        "value": "Uma caneta.",
+        "variants": [
+          "Caneta.",
+          "A caneta."
+        ],
+        "why": "Pen foi trazida."
+      },
+      "source": "I forgot my notebook but remembered to bring a pen."
+    },
+    {
+      "version": 1,
+      "id": "r-ee7b3ae15c3c4889",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Proponha um teste e descreva uma tentativa anterior.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-99fae9a7f5274878",
+        "value": "Try moving closer. I tried to listen from here yesterday.",
+        "variants": [],
+        "why": "Diferencie método e esforço."
+      }
+    }
+  ]
+}

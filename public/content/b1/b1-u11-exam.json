@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u11-exam",
+  "level": "B1",
+  "target": "b1-u11",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-fd928e18654d41af",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Una com whose — I met a chef. His restaurant closed.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-6059af6096a1476d",
+        "value": "I met a chef whose restaurant closed.",
+        "variants": [],
+        "why": "Whose substitui his."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5872bbb3232d4591",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como se diz elenco de um filme em uma palavra?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4f811aa2d69c4280",
+        "value": "cast",
+        "variants": [],
+        "why": "Grupo de atores."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f0c5386117924109",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Employees who drive need permits. Quem precisa de autorização?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fa3850d5568e412a",
+        "value": "Quem dirige.",
+        "variants": [
+          "Funcionários que dirigem.",
+          "Os funcionários que dirigem."
+        ],
+        "why": "A restritiva identifica motoristas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ee6441e3ca0e45bc",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Comente a profissão de um amigo usando vírgulas.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-fb07d0481f5d4a22",
+        "value": "Ali, who works as a nurse, lives here.",
+        "variants": [],
+        "why": "Use comentário entre vírgulas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3b68b77f76fa42fb",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza sem relativo explícito — O filme que escolhemos ganhou.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8b296f511e3b4d77",
+        "value": "The film we chose won.",
+        "variants": [
+          "The movie we chose won."
+        ],
+        "why": "We é sujeito da oração interna."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5760ea79e1b94d2f",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual local passou a ser biblioteca?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a8a18668b6304375",
+        "value": "A escola.",
+        "variants": [
+          "Escola.",
+          "The school."
+        ],
+        "why": "Where we studied detalha school."
+      },
+      "source": "The school where we studied is now a library."
+    },
+    {
+      "version": 1,
+      "id": "r-291c74e72a294de8",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Descreva uma pessoa com who e um lugar com where.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-07c95a2181f44455",
+        "value": "I know a chef who works in the café where we met.",
+        "variants": [],
+        "why": "Conecte profissão e local."
+      }
+    }
+  ]
+}

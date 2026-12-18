@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "b2-u05-strong",
+  "level": "B2",
+  "unit": "b2-u05",
+  "title": "Must Have e Can't Have",
+  "pt": "Reconstruindo evidências",
+  "objectives": [
+    "Make strong deductions",
+    "Separate certainty from proof"
+  ],
+  "requires": [
+    "b2-u04-alternatives"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-2f0c3809d9ae4c0e",
+      "title": "Para que serve",
+      "body": "The floor is wet and the windows are open. It must have rained. This is a strong conclusion about the past based on present clues. Não é uma obrigação de chover. Compare She had to leave, que indica necessidade, com She must have left, uma conclusão do falante."
+    },
+    {
+      "version": 1,
+      "id": "r-22c01c3e4e344e1c",
+      "title": "Como usar",
+      "body": "Build the deduction with must or can't, followed by have and a past participle. He can't have taken the car because the keys are still here. A negativa expressa incompatibilidade com a evidência. Couldn't have também pode indicar impossibilidade passada."
+    },
+    {
+      "version": 1,
+      "id": "r-ec20700549af4454",
+      "title": "Compare e pratique",
+      "body": "Ask Could she have missed the train? to test an explanation. If several explanations are equally plausible, soften must to might. Mesmo uma dedução forte pode ser revista. Se alguém lavou o chão, a chuva deixa de ser a única explicação provável."
+    }
+  ],
+  "table": [
+    [
+      "must have left",
+      "deve ter saído"
+    ],
+    [
+      "can't have left",
+      "não pode ter saído"
+    ],
+    [
+      "had to leave",
+      "teve de sair"
+    ]
+  ],
+  "summary": "Use the evidence to justify the strength of your conclusion.",
+  "mistakes": [
+    "Evite must has.",
+    "Não use mustn't como negativa padrão da dedução passada nesta estrutura."
+  ],
+  "expressions": [
+    "judging by",
+    "given the evidence",
+    "there's no way"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-c26c9a6e57924a98",
+      "en": "That deduction must have been wrong.",
+      "pt": "Essa dedução deve ter sido errada."
+    },
+    {
+      "version": 1,
+      "id": "r-70e61ae96cfb45d1",
+      "en": "The witness must have heard it.",
+      "pt": "A testemunha deve ter ouvido."
+    },
+    {
+      "version": 1,
+      "id": "r-5979178e3ea547cb",
+      "en": "A child must have left these footprints.",
+      "pt": "Uma criança deve ter deixado estas pegadas."
+    },
+    {
+      "version": 1,
+      "id": "r-3b30f4b2e7914109",
+      "en": "The envelope was still sealed.",
+      "pt": "O envelope ainda estava lacrado."
+    },
+    {
+      "version": 1,
+      "id": "r-720cb403c0b54d1f",
+      "en": "The lock remained intact.",
+      "pt": "A fechadura permaneceu intacta."
+    },
+    {
+      "version": 1,
+      "id": "r-70e1c68a91f24787",
+      "en": "His alibi must have been checked.",
+      "pt": "O álibi dele deve ter sido conferido."
+    },
+    {
+      "version": 1,
+      "id": "r-186ec79841394a59",
+      "en": "She must have overheard us.",
+      "pt": "Ela deve ter nos ouvido sem querer."
+    },
+    {
+      "version": 1,
+      "id": "r-f654e9822b2f4fe1",
+      "en": "His voice was unmistakable.",
+      "pt": "A voz dele era inconfundível."
+    },
+    {
+      "version": 1,
+      "id": "r-f07ba78217c94949",
+      "en": "The dates contradict his account.",
+      "pt": "As datas contradizem o relato dele."
+    },
+    {
+      "version": 1,
+      "id": "r-4556a66fcd494b14",
+      "en": "The damage was undeniable.",
+      "pt": "O dano era inegável."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6ec9335329d84152",
+      "level": "B2",
+      "en": "deduction",
+      "pt": "dedução",
+      "definition": "Conclusion drawn from evidence.",
+      "pronunciation": "di-dâc-chan",
+      "ipa": "/dɪˈdʌkʃən/",
+      "pos": "substantivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-c26c9a6e57924a98",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deduction"
+      ],
+      "collocation": "make a deduction",
+      "usage": "Conclusion drawn from evidence.",
+      "error": "Aqui não é desconto.",
+      "tts": "deduction"
+    },
+    {
+      "version": 1,
+      "id": "r-b218d221f7b34a41",
+      "level": "B2",
+      "en": "witness",
+      "pt": "testemunha",
+      "definition": "Someone who observed an event.",
+      "pronunciation": "uít-nas",
+      "ipa": "/ˈwɪtnəs/",
+      "pos": "substantivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-70e61ae96cfb45d1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "witness"
+      ],
+      "collocation": "reliable witness",
+      "usage": "Someone who observed an event.",
+      "error": "Plural witnesses.",
+      "tts": "witness"
+    },
+    {
+      "version": 1,
+      "id": "r-5af0ba5cf4f0438b",
+      "level": "B2",
+      "en": "footprint",
+      "pt": "pegada",
+      "definition": "Mark made by a foot.",
+      "pronunciation": "fút-print",
+      "ipa": "/ˈfʊtprɪnt/",
+      "pos": "substantivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-5979178e3ea547cb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footprint"
+      ],
+      "collocation": "leave footprints",
+      "usage": "Mark made by a foot.",
+      "error": "Uma palavra.",
+      "tts": "footprint"
+    },
+    {
+      "version": 1,
+      "id": "r-7c0644b2293242ec",
+      "level": "B2",
+      "en": "sealed",
+      "pt": "lacrado",
+      "definition": "Closed with a seal.",
+      "pronunciation": "síld",
+      "ipa": "/siːld/",
+      "pos": "adjetivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-3b30f4b2e7914109",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sealed"
+      ],
+      "collocation": "sealed envelope",
+      "usage": "Closed with a seal.",
+      "error": "Não confunda com sold.",
+      "tts": "sealed"
+    },
+    {
+      "version": 1,
+      "id": "r-b2dff1c9b08046e1",
+      "level": "B2",
+      "en": "intact",
+      "pt": "intacto",
+      "definition": "Not damaged or opened.",
+      "pronunciation": "in-téct",
+      "ipa": "/ɪnˈtækt/",
+      "pos": "adjetivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-720cb403c0b54d1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "intact"
+      ],
+      "collocation": "remain intact",
+      "usage": "Not damaged or opened.",
+      "error": "Uma palavra.",
+      "tts": "intact"
+    },
+    {
+      "version": 1,
+      "id": "r-e7d1c9bbec874945",
+      "level": "B2",
+      "en": "alibi",
+      "pt": "álibi",
+      "definition": "Account of being elsewhere.",
+      "pronunciation": "é-la-bai",
+      "ipa": "/ˈæləbaɪ/",
+      "pos": "substantivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-70e1c68a91f24787",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alibi"
+      ],
+      "collocation": "check an alibi",
+      "usage": "Account of being elsewhere.",
+      "error": "Use an.",
+      "tts": "alibi"
+    },
+    {
+      "version": 1,
+      "id": "r-abe30b57e6ee4619",
+      "level": "B2",
+      "en": "overhear",
+      "pt": "ouvir por acaso",
+      "definition": "Hear unintentionally.",
+      "pronunciation": "ou-ver-hír",
+      "ipa": "/ˌoʊvərˈhɪr/",
+      "pos": "verbo",
+      "category": "Must Have e Can't Have",
+      "example": "r-186ec79841394a59",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overhear"
+      ],
+      "collocation": "overhear a conversation",
+      "usage": "Hear unintentionally.",
+      "error": "Particípio overheard.",
+      "tts": "overhear"
+    },
+    {
+      "version": 1,
+      "id": "r-ef1697161ced4f2a",
+      "level": "B2",
+      "en": "unmistakable",
+      "pt": "inconfundível",
+      "definition": "Easy to recognise.",
+      "pronunciation": "an-mi-stêi-ca-bal",
+      "ipa": "/ˌʌnmɪˈsteɪkəbəl/",
+      "pos": "adjetivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-f654e9822b2f4fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unmistakable"
+      ],
+      "collocation": "unmistakable voice",
+      "usage": "Easy to recognise.",
+      "error": "Não significa infalível.",
+      "tts": "unmistakable"
+    },
+    {
+      "version": 1,
+      "id": "r-926e1362763d44b5",
+      "level": "B2",
+      "en": "contradict",
+      "pt": "contradizer",
+      "definition": "Conflict with a statement.",
+      "pronunciation": "con-tra-díct",
+      "ipa": "/ˌkɑntrəˈdɪkt/",
+      "pos": "verbo",
+      "category": "Must Have e Can't Have",
+      "example": "r-f07ba78217c94949",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "contradict"
+      ],
+      "collocation": "contradict an account",
+      "usage": "Conflict with a statement.",
+      "error": "Sem with antes do objeto.",
+      "tts": "contradict"
+    },
+    {
+      "version": 1,
+      "id": "r-d96691664810442d",
+      "level": "B2",
+      "en": "undeniable",
+      "pt": "inegável",
+      "definition": "Hard to dispute.",
+      "pronunciation": "an-di-nái-a-bal",
+      "ipa": "/ˌʌndɪˈnaɪəbəl/",
+      "pos": "adjetivo",
+      "category": "Must Have e Can't Have",
+      "example": "r-4556a66fcd494b14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "undeniable"
+      ],
+      "collocation": "undeniable evidence",
+      "usage": "Hard to dispute.",
+      "error": "Não confunda com unlikely.",
+      "tts": "undeniable"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-be993c6598204675",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-6ec9335329d84152",
+      "example": "r-c26c9a6e57924a98",
+      "front": "deduction",
+      "back": "dedução",
+      "category": "Must Have e Can't Have",
+      "why": "Conclusion drawn from evidence."
+    },
+    {
+      "version": 1,
+      "id": "r-dfc0af3226424abd",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-b218d221f7b34a41",
+      "example": "r-70e61ae96cfb45d1",
+      "front": "witness",
+      "back": "testemunha",
+      "category": "Must Have e Can't Have",
+      "why": "Someone who observed an event."
+    },
+    {
+      "version": 1,
+      "id": "r-cc4f7f8b89f34407",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-5af0ba5cf4f0438b",
+      "example": "r-5979178e3ea547cb",
+      "front": "footprint",
+      "back": "pegada",
+      "category": "Must Have e Can't Have",
+      "why": "Mark made by a foot."
+    },
+    {
+      "version": 1,
+      "id": "r-9ebf9545b2b44e40",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-7c0644b2293242ec",
+      "example": "r-3b30f4b2e7914109",
+      "front": "sealed",
+      "back": "lacrado",
+      "category": "Must Have e Can't Have",
+      "why": "Closed with a seal."
+    },
+    {
+      "version": 1,
+      "id": "r-2ae5571175a74662",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-b2dff1c9b08046e1",
+      "example": "r-720cb403c0b54d1f",
+      "front": "intact",
+      "back": "intacto",
+      "category": "Must Have e Can't Have",
+      "why": "Not damaged or opened."
+    },
+    {
+      "version": 1,
+      "id": "r-b132840a824e4cdc",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-e7d1c9bbec874945",
+      "example": "r-70e1c68a91f24787",
+      "front": "alibi",
+      "back": "álibi",
+      "category": "Must Have e Can't Have",
+      "why": "Account of being elsewhere."
+    },
+    {
+      "version": 1,
+      "id": "r-bb6bd3c643e244fb",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-abe30b57e6ee4619",
+      "example": "r-186ec79841394a59",
+      "front": "overhear",
+      "back": "ouvir por acaso",
+      "category": "Must Have e Can't Have",
+      "why": "Hear unintentionally."
+    },
+    {
+      "version": 1,
+      "id": "r-4fccf7628fc84d1d",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-ef1697161ced4f2a",
+      "example": "r-f654e9822b2f4fe1",
+      "front": "unmistakable",
+      "back": "inconfundível",
+      "category": "Must Have e Can't Have",
+      "why": "Easy to recognise."
+    },
+    {
+      "version": 1,
+      "id": "r-5b77d34215c34e40",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-926e1362763d44b5",
+      "example": "r-f07ba78217c94949",
+      "front": "contradict",
+      "back": "contradizer",
+      "category": "Must Have e Can't Have",
+      "why": "Conflict with a statement."
+    },
+    {
+      "version": 1,
+      "id": "r-de60f7428c3a47b9",
+      "level": "B2",
+      "lesson": "b2-u05-strong",
+      "word": "r-d96691664810442d",
+      "example": "r-4556a66fcd494b14",
+      "front": "undeniable",
+      "back": "inegável",
+      "category": "Must Have e Can't Have",
+      "why": "Hard to dispute."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-28c0519b9e4c4276",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escolha",
+      "prompt": "She was abroad all week. She ___ attended yesterday's local meeting in person.",
+      "difficulty": 3,
+      "options": [
+        "must have",
+        "can't have",
+        "has to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7a7ad52ba26c43ab",
+        "value": "can't have",
+        "variants": [],
+        "why": "Presença física incompatível."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "strong",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4dff2b503ec4d93",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escolha",
+      "prompt": "The only key is missing. Someone must have ___ it.",
+      "difficulty": 3,
+      "options": [
+        "took",
+        "take",
+        "taken"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8c6324f1e488490b",
+        "value": "taken",
+        "variants": [],
+        "why": "Particípio de take."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "strong",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08ec0dd0ef0e4c7c",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escolha",
+      "prompt": "Which expresses past obligation?",
+      "difficulty": 3,
+      "options": [
+        "I had to leave.",
+        "I must have left.",
+        "I might have left."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8c4fe6643d2d4b0e",
+        "value": "I had to leave.",
+        "variants": [],
+        "why": "Had to exprime necessidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "strong",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4021263847af4a0a",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escolha",
+      "prompt": "He must ___ forgotten the code.",
+      "difficulty": 3,
+      "options": [
+        "has",
+        "have",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3ab77ed60f3b47de",
+        "value": "have",
+        "variants": [],
+        "why": "Modal seguido de base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "strong",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-638aa7af8fc2449b",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escolha",
+      "prompt": "Which asks about a possible past cause?",
+      "difficulty": 3,
+      "options": [
+        "Could a storm have caused it?",
+        "Must a storm causes it?",
+        "Did a storm having caused it?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5670cbb252f04991",
+        "value": "Could a storm have caused it?",
+        "variants": [],
+        "why": "Could mais have."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "strong",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f1e7b2ab6b3c4718",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Lacuna",
+      "prompt": "The bell was loud. They must have ___ (hear) it.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aedf22f62e8245ed",
+        "value": "heard",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "strong",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8e79982c7ba34065",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Lacuna",
+      "prompt": "She can't have ___ (write) both notes.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9c88b449239f472d",
+        "value": "written",
+        "variants": [],
+        "why": "Use written."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "strong",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c802b1fd1bbf48ea",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Lacuna",
+      "prompt": "The gate must have ___ (be) open.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f23d49b6fb444a4a",
+        "value": "been",
+        "variants": [],
+        "why": "Particípio de be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "strong",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60e65db056b94206",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Lacuna",
+      "prompt": "He must have ___ (forget) the date.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c13fae66be9a4c56",
+        "value": "forgotten",
+        "variants": [],
+        "why": "Particípio de forget."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "strong",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-552153dbf6344145",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escrita",
+      "prompt": "Express strong disbelief with can't — Jo took the train.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2285856297e41b5",
+        "value": "Jo can't have taken the train.",
+        "variants": [
+          "Jo cannot have taken the train."
+        ],
+        "why": "Use taken."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "strong",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38daadef53124c1f",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escrita",
+      "prompt": "Correct — He must has seen us.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a7a7fe821cea479c",
+        "value": "He must have seen us.",
+        "variants": [],
+        "why": "Have invariável."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "strong",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9a8eed80dd664853",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Escrita",
+      "prompt": "Use must have to infer — The dog escaped.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c27edc28fa1c45f5",
+        "value": "The dog must have escaped.",
+        "variants": [],
+        "why": "Conclusão forte."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "strong",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc1f31a19b0441aa",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Tradução",
+      "prompt": "Traduza com must — Ela deve ter saído cedo.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-00dd767207264c60",
+        "value": "She must have left early.",
+        "variants": [],
+        "why": "Must have left."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "strong",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bc904c3deeaf4db0",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Tradução",
+      "prompt": "Traduza — He can't have known.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-587be4eba60d43c8",
+        "value": "Ele não pode ter sabido.",
+        "variants": [
+          "Ele não podia saber.",
+          "Não é possível que ele soubesse."
+        ],
+        "why": "Negativa de dedução."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "strong",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f53b31d8f94841a6",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-strong",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Eles podem ter esquecido? Use pergunta.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4fc3b58146a438e",
+        "value": "Could they have forgotten?",
+        "variants": [],
+        "why": "Inverta modal e sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "strong",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5032538b25d1490e",
+    "en": "The box was still sealed when we arrived, so the missing photograph can't have been removed through the lid that morning.",
+    "pt": "A caixa ainda estava lacrada quando chegamos, então a fotografia desaparecida não pode ter sido retirada pela tampa naquela manhã."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f84331753a6a4a0f",
+    "level": "B2",
+    "title": "A second entrance",
+    "en": "The caretaker insisted that nobody had used the main door because its seal was intact. Fresh footprints crossed the dusty floor, however. A window overlooking the yard was open, and the dust on its frame had been disturbed.",
+    "pt": "O zelador insistiu que ninguém usara a porta principal porque o lacre estava intacto. Porém pegadas recentes cruzavam o chão empoeirado. Uma janela para o pátio estava aberta e o pó da moldura fora mexido.",
+    "question": "Which alternative entrance does the evidence suggest?",
+    "answer": {
+      "version": 1,
+      "id": "r-6b0271b1e8634e76",
+      "value": "The window.",
+      "variants": [
+        "A window.",
+        "The open window."
+      ],
+      "why": "A poeira alterada e a janela aberta sustentam a hipótese."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A poeira alterada e a janela aberta sustentam a hipótese.",
+    "minutes": 1,
+    "vocabulary": [
+      "deduction",
+      "witness",
+      "footprint",
+      "sealed",
+      "intact",
+      "alibi",
+      "overhear",
+      "unmistakable",
+      "contradict",
+      "undeniable"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-052cea84a7674d69",
+    "level": "B2",
+    "en": "The package can't have arrived before noon. I checked the empty porch at twelve and saw the driver at twelve fifteen.",
+    "pt": "O pacote não pode ter chegado antes do meio-dia. Conferi a varanda vazia ao meio-dia e vi o motorista às doze e quinze.",
+    "question": "When did the speaker see the driver?",
+    "answer": {
+      "version": 1,
+      "id": "r-2af5b379e2624218",
+      "value": "At twelve fifteen.",
+      "variants": [
+        "12:15",
+        "At 12:15.",
+        "Twelve fifteen."
+      ],
+      "why": "O segundo horário corresponde ao motorista."
+    },
+    "seconds": 14,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-19e46dbad3cb4b4e",
+    "level": "B2",
+    "prompt": "Make a strong deduction and explain which clue supports it.",
+    "en": "Someone must have used the sink because the basin is wet and the towel is damp.",
+    "pt": "Alguém deve ter usado a pia porque a cuba e a toalha estão úmidas.",
+    "criteria": [
+      "Use modal perfect",
+      "Link evidence to claim"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "deduction",
+      "witness",
+      "footprint",
+      "sealed",
+      "intact",
+      "alibi",
+      "overhear",
+      "unmistakable",
+      "contradict",
+      "undeniable"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1d6f836a906445d2",
+    "level": "B2",
+    "context": "A puzzle",
+    "objective": "Make strong deductions;Separate certainty from proof",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-db811c30b24b4895",
+        "en": "Could Ben have called?",
+        "pt": "Ben pode ter ligado?",
+        "speaker": "A",
+        "next": [
+          "r-49f422fdfd484b19"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-49f422fdfd484b19",
+        "en": "It can't have been Ben.",
+        "pt": "Não pode ter sido Ben.",
+        "speaker": "B",
+        "next": [
+          "r-418a256470344881"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-418a256470344881",
+        "en": "How do you know?",
+        "pt": "Como sabe?",
+        "speaker": "A",
+        "next": [
+          "r-e044c9176ace47a6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e044c9176ace47a6",
+        "en": "He was sitting beside me without a phone.",
+        "pt": "Estava ao meu lado sem telefone.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u05-strong-exam",
+    "level": "B2",
+    "target": "b2-u05-strong",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-740fbf42d84c4d81",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Correct — She must have went home.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-54243d9a8b864f1c",
+          "value": "She must have gone home.",
+          "variants": [],
+          "why": "Particípio gone."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5e10d5b2557643d8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Name a mark left by a shoe on soft ground.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5a1623f21b764d5a",
+          "value": "footprint",
+          "variants": [
+            "a footprint"
+          ],
+          "why": "Pegada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-99d0ed711e1f40d8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The seal was intact. Does this support opening through the sealed lid?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-20830f44b3514855",
+          "value": "No.",
+          "variants": [
+            "No, it doesn't."
+          ],
+          "why": "Lacre preservado enfraquece a hipótese."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6c676fe6b133489e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Infer that an earlier visitor left a note.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c0ad07230a044426",
+          "value": "An earlier visitor must have left the note.",
+          "variants": [],
+          "why": "Modal mais have e particípio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-95706ba57ad54dd0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They must have seen it.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-05113193486d47ab",
+          "value": "Eles devem ter visto isso.",
+          "variants": [
+            "Elas devem ter visto isso.",
+            "Devem ter visto."
+          ],
+          "why": "Inferência forte."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ac9fcee6687f48fa",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "What can't the speaker have left at home?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4a23cd287c924dc5",
+          "value": "The wallet.",
+          "variants": [
+            "A wallet.",
+            "My wallet.",
+            "Wallet."
+          ],
+          "why": "O objeto está no bolso."
+        },
+        "source": "I can't have left my wallet at home. It's right here in my coat pocket."
+      },
+      {
+        "version": 1,
+        "id": "r-efb6142490954a54",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Reject one explanation and justify a stronger one.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d78a17a375f2468e",
+          "value": "It can't have snowed. The ground is dry. Someone must have moved the white cloth.",
+          "variants": [],
+          "why": "Give evidence and contrast two conclusions."
+        }
+      }
+    ]
+  }
+}

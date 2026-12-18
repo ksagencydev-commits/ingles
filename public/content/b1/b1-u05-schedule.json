@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u05-schedule",
+  "level": "B1",
+  "unit": "b1-u05",
+  "title": "Simple Present para horários",
+  "pt": "Programação oficial",
+  "objectives": [
+    "Consultar horários",
+    "Separar agenda pública de intenção"
+  ],
+  "requires": [
+    "b1-u05-appointments"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-6c6b90c6b1034e17",
+      "title": "Para que serve",
+      "body": "The ferry leaves at dawn tomorrow informa um horário estabelecido. O presente simples permite citar uma programação futura quando o falante consulta um calendário, cartaz ou tabela."
+    },
+    {
+      "version": 1,
+      "id": "r-0e22253437f14fa5",
+      "title": "Como usar",
+      "body": "Use a forma básica com sujeitos plurais e acrescente s ou es com terceira pessoa singular. What time does the show begin? mantém begin sem s após does. The gates don't open until nine significa que só abrem às nove."
+    },
+    {
+      "version": 1,
+      "id": "r-e8c4367183804944",
+      "title": "Compare e pratique",
+      "body": "The train leaves at six apresenta o serviço. We're taking the six o'clock train descreve nossa escolha pessoal. Confira a programação antes de combinar o encontro. Evite tratar uma previsão incerta como horário oficial."
+    }
+  ],
+  "table": [
+    [
+      "singular",
+      "The bus stops here."
+    ],
+    [
+      "plural",
+      "Classes start in May."
+    ],
+    [
+      "pergunta",
+      "When does it end?"
+    ]
+  ],
+  "summary": "Cite o horário oficial no presente simples.",
+  "mistakes": [
+    "Não duplique s após does.",
+    "Use at com horas."
+  ],
+  "expressions": [
+    "on weekdays",
+    "according to the timetable"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-e3f3659200fd48a6",
+      "en": "The timetable changes tomorrow.",
+      "pt": "A tabela muda amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-ebe98126354c4df3",
+      "en": "Departure is at noon.",
+      "pt": "A partida é ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-5c6b57dec9fd4b04",
+      "en": "Arrival depends on traffic.",
+      "pt": "A chegada depende do trânsito."
+    },
+    {
+      "version": 1,
+      "id": "r-0f7fdf9873fb4a42",
+      "en": "The shuttle runs hourly.",
+      "pt": "O circular passa de hora em hora."
+    },
+    {
+      "version": 1,
+      "id": "r-39875e0fda734f46",
+      "en": "It runs on weekdays.",
+      "pt": "Funciona de segunda a sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-d68b8aaefe4649ec",
+      "en": "The interval lasts ten minutes.",
+      "pt": "O intervalo dura dez minutos."
+    },
+    {
+      "version": 1,
+      "id": "r-8a53ca8c68b6419d",
+      "en": "Boarding commences at noon.",
+      "pt": "O embarque começa ao meio-dia."
+    },
+    {
+      "version": 1,
+      "id": "r-899a9424f46d4573",
+      "en": "This service terminates at York.",
+      "pt": "Esta linha termina em York."
+    },
+    {
+      "version": 1,
+      "id": "r-64cd9d8717bc4f66",
+      "en": "The matinee starts at two.",
+      "pt": "A matinê começa às duas."
+    },
+    {
+      "version": 1,
+      "id": "r-ea8c6443ad714d66",
+      "en": "Last admission is at five.",
+      "pt": "A última entrada é às cinco."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-278bb7c6690944b8",
+      "level": "B1",
+      "en": "timetable",
+      "pt": "quadro de horários",
+      "definition": "Lista de partidas.",
+      "pronunciation": "táim-tei-bol",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-e3f3659200fd48a6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timetable"
+      ],
+      "collocation": "check the timetable",
+      "usage": "Lista de partidas.",
+      "error": "Evite traduzir literalmente como mesa.",
+      "tts": "timetable"
+    },
+    {
+      "version": 1,
+      "id": "r-37e3de502e72419e",
+      "level": "B1",
+      "en": "departure",
+      "pt": "partida",
+      "definition": "Saída programada.",
+      "pronunciation": "di-pár-tcher",
+      "ipa": "/dɪˈpɑrtʃər/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-ebe98126354c4df3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "departure"
+      ],
+      "collocation": "departure time",
+      "usage": "Saída programada.",
+      "error": "Não confunda com chegada.",
+      "tts": "departure"
+    },
+    {
+      "version": 1,
+      "id": "r-f0e8c3387e684c03",
+      "level": "B1",
+      "en": "arrival",
+      "pt": "chegada",
+      "definition": "Momento de chegar.",
+      "pronunciation": "a-rái-val",
+      "ipa": "/əˈraɪvəl/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-5c6b57dec9fd4b04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "arrival"
+      ],
+      "collocation": "arrival time",
+      "usage": "Momento de chegar.",
+      "error": "Use arrive como verbo.",
+      "tts": "arrival"
+    },
+    {
+      "version": 1,
+      "id": "r-dbcf3c3f5b064734",
+      "level": "B1",
+      "en": "shuttle",
+      "pt": "transporte circular",
+      "definition": "Serviço entre pontos fixos.",
+      "pronunciation": "châ-tol",
+      "ipa": "/ˈʃʌtəl/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-0f7fdf9873fb4a42",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shuttle"
+      ],
+      "collocation": "airport shuttle",
+      "usage": "Serviço entre pontos fixos.",
+      "error": "Confira o contexto de transporte.",
+      "tts": "shuttle"
+    },
+    {
+      "version": 1,
+      "id": "r-a92e192d06654599",
+      "level": "B1",
+      "en": "weekday",
+      "pt": "dia de semana",
+      "definition": "Dia de segunda a sexta.",
+      "pronunciation": "uík-dei",
+      "ipa": "/ˈwiːkdeɪ/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-39875e0fda734f46",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "weekday"
+      ],
+      "collocation": "on weekdays",
+      "usage": "Dia de segunda a sexta.",
+      "error": "Use on com o plural.",
+      "tts": "weekday"
+    },
+    {
+      "version": 1,
+      "id": "r-35bdbb9154f44949",
+      "level": "B1",
+      "en": "interval",
+      "pt": "intervalo",
+      "definition": "Pausa programada.",
+      "pronunciation": "ín-ter-val",
+      "ipa": "/ˈɪntərvəl/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-d68b8aaefe4649ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "interval"
+      ],
+      "collocation": "short interval",
+      "usage": "Pausa programada.",
+      "error": "Acentue o início.",
+      "tts": "interval"
+    },
+    {
+      "version": 1,
+      "id": "r-f819134d68294d84",
+      "level": "B1",
+      "en": "commence",
+      "pt": "começar",
+      "definition": "Começar em avisos formais.",
+      "pronunciation": "ca-méns",
+      "ipa": "/kəˈmɛns/",
+      "pos": "verbo",
+      "category": "Simple Present para horários",
+      "example": "r-8a53ca8c68b6419d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "commence"
+      ],
+      "collocation": "commence at noon",
+      "usage": "Começar em avisos formais.",
+      "error": "Em conversa prefira start.",
+      "tts": "commence"
+    },
+    {
+      "version": 1,
+      "id": "r-ee0f7b9272894320",
+      "level": "B1",
+      "en": "terminate",
+      "pt": "encerrar o trajeto",
+      "definition": "Chegar ao ponto final.",
+      "pronunciation": "têr-mi-neit",
+      "ipa": "/ˈtɜrmɪneɪt/",
+      "pos": "verbo",
+      "category": "Simple Present para horários",
+      "example": "r-899a9424f46d4573",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "terminate"
+      ],
+      "collocation": "terminate at",
+      "usage": "Chegar ao ponto final.",
+      "error": "Use at com estação.",
+      "tts": "terminate"
+    },
+    {
+      "version": 1,
+      "id": "r-6d1d96c108e54cf5",
+      "level": "B1",
+      "en": "matinee",
+      "pt": "sessão da tarde",
+      "definition": "Apresentação diurna.",
+      "pronunciation": "mé-ta-nêi",
+      "ipa": "/ˌmætəˈneɪ/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-64cd9d8717bc4f66",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "matinee"
+      ],
+      "collocation": "Saturday matinee",
+      "usage": "Apresentação diurna.",
+      "error": "Não significa necessariamente manhã.",
+      "tts": "matinee"
+    },
+    {
+      "version": 1,
+      "id": "r-2511b26d82b44f5e",
+      "level": "B1",
+      "en": "admission",
+      "pt": "entrada",
+      "definition": "Acesso permitido.",
+      "pronunciation": "ad-mí-chan",
+      "ipa": "/ədˈmɪʃən/",
+      "pos": "substantivo",
+      "category": "Simple Present para horários",
+      "example": "r-ea8c6443ad714d66",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "admission"
+      ],
+      "collocation": "last admission",
+      "usage": "Acesso permitido.",
+      "error": "Não confunda com fechamento.",
+      "tts": "admission"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6c5e46a99d564c8d",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-278bb7c6690944b8",
+      "example": "r-e3f3659200fd48a6",
+      "front": "timetable",
+      "back": "quadro de horários",
+      "category": "Simple Present para horários",
+      "why": "Lista de partidas."
+    },
+    {
+      "version": 1,
+      "id": "r-274ae9a932ee4047",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-37e3de502e72419e",
+      "example": "r-ebe98126354c4df3",
+      "front": "departure",
+      "back": "partida",
+      "category": "Simple Present para horários",
+      "why": "Saída programada."
+    },
+    {
+      "version": 1,
+      "id": "r-b75816862f23419d",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-f0e8c3387e684c03",
+      "example": "r-5c6b57dec9fd4b04",
+      "front": "arrival",
+      "back": "chegada",
+      "category": "Simple Present para horários",
+      "why": "Momento de chegar."
+    },
+    {
+      "version": 1,
+      "id": "r-74ced92f18574306",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-dbcf3c3f5b064734",
+      "example": "r-0f7fdf9873fb4a42",
+      "front": "shuttle",
+      "back": "transporte circular",
+      "category": "Simple Present para horários",
+      "why": "Serviço entre pontos fixos."
+    },
+    {
+      "version": 1,
+      "id": "r-9b75f7f5fe39406c",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-a92e192d06654599",
+      "example": "r-39875e0fda734f46",
+      "front": "weekday",
+      "back": "dia de semana",
+      "category": "Simple Present para horários",
+      "why": "Dia de segunda a sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-b22c7ac9234d4ccc",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-35bdbb9154f44949",
+      "example": "r-d68b8aaefe4649ec",
+      "front": "interval",
+      "back": "intervalo",
+      "category": "Simple Present para horários",
+      "why": "Pausa programada."
+    },
+    {
+      "version": 1,
+      "id": "r-630c677dd53247a4",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-f819134d68294d84",
+      "example": "r-8a53ca8c68b6419d",
+      "front": "commence",
+      "back": "começar",
+      "category": "Simple Present para horários",
+      "why": "Começar em avisos formais."
+    },
+    {
+      "version": 1,
+      "id": "r-b586a4e886814ce0",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-ee0f7b9272894320",
+      "example": "r-899a9424f46d4573",
+      "front": "terminate",
+      "back": "encerrar o trajeto",
+      "category": "Simple Present para horários",
+      "why": "Chegar ao ponto final."
+    },
+    {
+      "version": 1,
+      "id": "r-08f0eaedaf634495",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-6d1d96c108e54cf5",
+      "example": "r-64cd9d8717bc4f66",
+      "front": "matinee",
+      "back": "sessão da tarde",
+      "category": "Simple Present para horários",
+      "why": "Apresentação diurna."
+    },
+    {
+      "version": 1,
+      "id": "r-c12319b61f474573",
+      "level": "B1",
+      "lesson": "b1-u05-schedule",
+      "word": "r-2511b26d82b44f5e",
+      "example": "r-ea8c6443ad714d66",
+      "front": "admission",
+      "back": "entrada",
+      "category": "Simple Present para horários",
+      "why": "Acesso permitido."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-11c846bb151d4b45",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escolha",
+      "prompt": "The shuttle ___ at four tomorrow.",
+      "difficulty": 2,
+      "options": [
+        "leave",
+        "leaves",
+        "leaving"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ce058ce2bf9c48a6",
+        "value": "leaves",
+        "variants": [],
+        "why": "Shuttle é singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "schedule",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35dc7d5a96114a5a",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escolha",
+      "prompt": "When ___ the gates open on Monday?",
+      "difficulty": 2,
+      "options": [
+        "does",
+        "do",
+        "is"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fbf909f5262a4a88",
+        "value": "do",
+        "variants": [],
+        "why": "Gates está no plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "schedule",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-555219f4c7714ba2",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escolha",
+      "prompt": "Which is an official schedule?",
+      "difficulty": 2,
+      "options": [
+        "I might go.",
+        "I hope to go.",
+        "The film starts at six."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-664ed3afd79a43c2",
+        "value": "The film starts at six.",
+        "variants": [],
+        "why": "O cinema define a hora."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "schedule",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-77d9f47684894c19",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escolha",
+      "prompt": "Does boarding ___ at noon?",
+      "difficulty": 2,
+      "options": [
+        "commences",
+        "commence",
+        "commenced"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fe8092cd2a0640ee",
+        "value": "commence",
+        "variants": [],
+        "why": "Use base após does."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "schedule",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1be69933698c4c78",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escolha",
+      "prompt": "Last admission is at five. Can you enter at six?",
+      "difficulty": 2,
+      "options": [
+        "Yes.",
+        "No.",
+        "Only at six."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-07a1513fc6da4d6f",
+        "value": "No.",
+        "variants": [],
+        "why": "A entrada já terminou."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "schedule",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-611359e11fc54e24",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Lacuna",
+      "prompt": "The course ___ (end) next Friday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7cd296e1c454608",
+        "value": "ends",
+        "variants": [],
+        "why": "Course exige s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "schedule",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7ab6f042a9444e5",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Lacuna",
+      "prompt": "The ferries ___ (run) every Sunday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae078058623f4a29",
+        "value": "run",
+        "variants": [],
+        "why": "Plural sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "schedule",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7e8c8ef36984a5d",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Lacuna",
+      "prompt": "What time ___ (do) the museum close tomorrow?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8603e50837794b6f",
+        "value": "does",
+        "variants": [],
+        "why": "Museum é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "schedule",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f4f5ba2a10b479f",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Lacuna",
+      "prompt": "The service ___ (stop) at Bath tomorrow.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82f0be96835d47d3",
+        "value": "stops",
+        "variants": [],
+        "why": "Acrescente s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "schedule",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d8fe81128984814",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escrita",
+      "prompt": "Negue The show begins at ten.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-853e55ecdae245c1",
+        "value": "The show doesn't begin at ten.",
+        "variants": [
+          "The show does not begin at ten."
+        ],
+        "why": "Após doesn't use begin."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "schedule",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2939749d99d14c43",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escrita",
+      "prompt": "Pergunte pela hora de partida com What time e the ferry leaves.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-db8bf0d699d54100",
+        "value": "What time does the ferry leave?",
+        "variants": [],
+        "why": "Use does antes do sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "schedule",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-16e64a0b85b44820",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Escrita",
+      "prompt": "Corrija The doors opens at five.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bb98f7a47b934dfd",
+        "value": "The doors open at five.",
+        "variants": [],
+        "why": "Doors é plural."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "schedule",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6483c88eb7864cc5",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Tradução",
+      "prompt": "Traduza com start — A aula começa amanhã.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b68360268fb41eb",
+        "value": "The class starts tomorrow.",
+        "variants": [
+          "The lesson starts tomorrow."
+        ],
+        "why": "Use starts no singular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "schedule",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f5a09cf2d2f74c2c",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Tradução",
+      "prompt": "Traduza — The interval lasts fifteen minutes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ff2129f12cd545d8",
+        "value": "O intervalo dura quinze minutos.",
+        "variants": [
+          "O intervalo dura 15 minutos."
+        ],
+        "why": "Last indica duração."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "schedule",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de000c68e6fc4f68",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-schedule",
+      "kind": "Tradução",
+      "prompt": "Traduza com close — O museu fecha às seis?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a90cd157d6074eb3",
+        "value": "Does the museum close at six?",
+        "variants": [
+          "Does the museum close at six o'clock?"
+        ],
+        "why": "Use does para perguntar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "schedule",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-313e2cca8b0f4594",
+    "en": "The first shuttle reaches the theatre at two. The matinee begins ten minutes later.",
+    "pt": "O primeiro circular chega ao teatro às duas. A matinê começa dez minutos depois."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-20bd2c37e4434662",
+    "level": "B1",
+    "title": "The late service",
+    "en": "On weekdays the last shuttle leaves at ten. On Saturdays it leaves an hour earlier. The play ends at nine fifteen on Saturday.",
+    "pt": "Durante a semana o último circular sai às dez. Aos sábados sai uma hora antes. A peça termina às nove e quinze no sábado.",
+    "question": "É possível pegar o último circular depois da peça no sábado?",
+    "answer": {
+      "version": 1,
+      "id": "r-aa42459f2d104633",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "A última saída é às nove."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A última saída é às nove.",
+    "minutes": 1,
+    "vocabulary": [
+      "timetable",
+      "departure",
+      "arrival",
+      "shuttle",
+      "weekday",
+      "interval",
+      "commence",
+      "terminate",
+      "matinee",
+      "admission"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-d8d2837eb6084edb",
+    "level": "B1",
+    "en": "The gallery closes at six, but last admission is at half past five.",
+    "pt": "A galeria fecha às seis, mas a última entrada é às cinco e meia.",
+    "question": "Última entrada em algarismos?",
+    "answer": {
+      "version": 1,
+      "id": "r-8a4446d9cc0e4dd0",
+      "value": "5:30",
+      "variants": [
+        "17:30",
+        "17h30"
+      ],
+      "why": "Half past indica meia hora."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7d2616d241b74242",
+    "level": "B1",
+    "prompt": "Compare a partida oficial com seu plano pessoal.",
+    "en": "The train leaves at eight. I'm taking the bus instead.",
+    "pt": "O trem sai às oito. Vou de ônibus em vez disso.",
+    "criteria": [
+      "Cite a hora",
+      "Diferencie horário de plano"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "timetable",
+      "departure",
+      "arrival",
+      "shuttle",
+      "weekday",
+      "interval",
+      "commence",
+      "terminate",
+      "matinee",
+      "admission"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-92b64879e90a4e29",
+    "level": "B1",
+    "context": "Na estação",
+    "objective": "Consultar horários;Separar agenda pública de intenção",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8277ed52e1c648ff",
+        "en": "Does the express stop here?",
+        "pt": "O expresso para aqui?",
+        "speaker": "A",
+        "next": [
+          "r-26263cfbc4cb490d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-26263cfbc4cb490d",
+        "en": "Only on weekdays.",
+        "pt": "Só nos dias de semana.",
+        "speaker": "B",
+        "next": [
+          "r-06f2ff4701f14fa8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-06f2ff4701f14fa8",
+        "en": "What runs on Sundays?",
+        "pt": "O que circula aos domingos?",
+        "speaker": "A",
+        "next": [
+          "r-640a818eb0e74273"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-640a818eb0e74273",
+        "en": "The local train does.",
+        "pt": "O trem local.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u05-schedule-exam",
+    "level": "B1",
+    "target": "b1-u05-schedule",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-83d20c862b2a49c5",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The service ___ (terminate) here tomorrow.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6a20a501fb35442e",
+          "value": "terminates",
+          "variants": [],
+          "why": "Sujeito singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08df8e022049464b",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz partida com d?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6c074e0270814319",
+          "value": "departure",
+          "variants": [],
+          "why": "Indica saída."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-132823110e0345e1",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Doors open at six. The concert starts at seven. Quantos minutos separam os eventos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f83bb6fb52a54561",
+          "value": "60",
+          "variants": [
+            "Sessenta.",
+            "60 minutos."
+          ],
+          "why": "Uma hora de diferença."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-70b0340edec34987",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Informe dois horários de uma feira.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-90e55c16a1ef403c",
+          "value": "The fair opens at eight and closes at five.",
+          "variants": [],
+          "why": "Use terceira pessoa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4a94210abed94128",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — When does the term end?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-71429178549a4b9e",
+          "value": "Quando termina o semestre?",
+          "variants": [
+            "Quando o semestre termina?",
+            "Quando termina o período?"
+          ],
+          "why": "Term é período letivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1c1820f88edb4be6",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em que dia começa o curso?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cadcd690ba844f52",
+          "value": "Segunda.",
+          "variants": [
+            "Segunda-feira.",
+            "Monday."
+          ],
+          "why": "A data foi alterada."
+        },
+        "source": "The course starts on Monday, not Sunday."
+      },
+      {
+        "version": 1,
+        "id": "r-77c7e7ae55f342d8",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte o horário de chegada do trem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-af4ecc08f38e434a",
+          "value": "What time does the train arrive?",
+          "variants": [],
+          "why": "Use does e arrive."
+        }
+      }
+    ]
+  }
+}

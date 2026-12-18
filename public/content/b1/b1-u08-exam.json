@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u08-exam",
+  "level": "B1",
+  "target": "b1-u08",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-1a095c7a193243f4",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — The guide might knows the route.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-b8da747502ee4fed",
+        "value": "The guide might know the route.",
+        "variants": [],
+        "why": "Modal seguido de base."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6fb070d6975d4ed4",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Qual adjetivo em inglês significa vago e começa com v?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-af7e98918c824ca6",
+        "value": "vacant",
+        "variants": [],
+        "why": "Sem ocupantes."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6cbaec16d0084872",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The notice says closed all day. It can't be open now. O que fundamenta a conclusão?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-53405e4d12b049b2",
+        "value": "O aviso.",
+        "variants": [
+          "Aviso.",
+          "The notice."
+        ],
+        "why": "Notice informa fechamento."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cd7823525ed84c3a",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Expresse incerteza e depois uma conclusão baseada em evidência.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-1d555dab518e4694",
+        "value": "It might be my bag. My name is on it, so it must be mine.",
+        "variants": [],
+        "why": "Associe a pista ao modal mais forte."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5935eba6d78648bc",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com should — A encomenda deve chegar até sexta.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ea7baecdba264837",
+        "value": "The parcel should arrive by Friday.",
+        "variants": [
+          "The package should arrive by Friday."
+        ],
+        "why": "Use by com limite esperado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d4cd860830b14d05",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem deve estar ensaiando segundo o relato?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d3b8a13f99324437",
+        "value": "A banda.",
+        "variants": [
+          "Banda.",
+          "The band."
+        ],
+        "why": "A música sustenta a conclusão."
+      },
+      "source": "I hear guitars in the hall. The band must be rehearsing."
+    },
+    {
+      "version": 1,
+      "id": "r-acd4274d1d92499c",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Use might e can't para discutir dois locais.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-92e4ff9dc1db450d",
+        "value": "She might be in the hall. She can't be outside because the gate is locked.",
+        "variants": [],
+        "why": "Indique possibilidade e exclusão."
+      }
+    }
+  ]
+}

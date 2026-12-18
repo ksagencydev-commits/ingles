@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b1-u15-degree",
+  "level": "B1",
+  "unit": "b1-u15",
+  "title": "Repetition and Degree",
+  "pt": "Revisão de projetos",
+  "objectives": [
+    "Expressar repetição",
+    "Indicar excesso ou insuficiência"
+  ],
+  "requires": [
+    "b1-u15-negative"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3c6e8f2394754e51",
+      "title": "Para que serve",
+      "body": "Se o título precisa de nova redação, diga Please rewrite the title. Re antes de write indica escrever novamente. Em Did you reread it? o auxiliar did conserva a base verbal."
+    },
+    {
+      "version": 1,
+      "id": "r-fba83c22284547f8",
+      "title": "Como usar",
+      "body": "Over indica excesso em overcook e under indica quantidade insuficiente em undercook. A referência é o resultado esperado. Compare We overestimated the cost e We underestimated the cost. No primeiro caso a estimativa ficou acima do valor real."
+    },
+    {
+      "version": 1,
+      "id": "r-a30e273cc1d847a7",
+      "title": "Compare e pratique",
+      "body": "Nem todo início semelhante é um prefixo produtivo. Receive não significa receber outra vez. Alguns hífens distinguem sentidos, como re-sign a contract, assinar de novo, e resign, pedir demissão. Verifique a palavra inteira antes de separar as partes."
+    }
+  ],
+  "table": [
+    [
+      "write",
+      "rewrite"
+    ],
+    [
+      "cook",
+      "overcook"
+    ],
+    [
+      "estimate",
+      "underestimate"
+    ],
+    [
+      "sign",
+      "re-sign"
+    ]
+  ],
+  "summary": "Re repete, over excede e under fica aquém.",
+  "mistakes": [
+    "Evite rewrite again quando a repetição já está clara.",
+    "Não retire o hífen de re-sign sem verificar o sentido."
+  ],
+  "expressions": [
+    "start over",
+    "over budget",
+    "under pressure"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-54c63e5e1d1d46af",
+      "en": "I rewrote the ending.",
+      "pt": "Reescrevi o fim."
+    },
+    {
+      "version": 1,
+      "id": "r-586c3d854e1d4e3e",
+      "en": "Please reread the note.",
+      "pt": "Releia o bilhete."
+    },
+    {
+      "version": 1,
+      "id": "r-34eb7968485e4a74",
+      "en": "They reopened the case.",
+      "pt": "Reabriram o caso."
+    },
+    {
+      "version": 1,
+      "id": "r-34a289376aaa46b1",
+      "en": "Can we reprint it?",
+      "pt": "Podemos reimprimir?"
+    },
+    {
+      "version": 1,
+      "id": "r-aeb03d3466da4b43",
+      "en": "We overestimated demand.",
+      "pt": "Superestimamos a demanda."
+    },
+    {
+      "version": 1,
+      "id": "r-0209eeba933343eb",
+      "en": "I underestimated costs.",
+      "pt": "Subestimei os custos."
+    },
+    {
+      "version": 1,
+      "id": "r-7f728dfccd0a4b10",
+      "en": "Don't overcook the pasta.",
+      "pt": "Não cozinhe demais a massa."
+    },
+    {
+      "version": 1,
+      "id": "r-7e016edcee2a42e8",
+      "en": "We feel underpaid.",
+      "pt": "Sentimos que ganhamos pouco."
+    },
+    {
+      "version": 1,
+      "id": "r-1d4a199b58674b26",
+      "en": "They overbooked the flight.",
+      "pt": "Aceitaram reservas demais para o voo."
+    },
+    {
+      "version": 1,
+      "id": "r-e9d5b89f89b8476f",
+      "en": "Will you re-sign the deal?",
+      "pt": "Vai assinar o acordo novamente?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-14c5b4e885ad4c76",
+      "level": "B1",
+      "en": "rewrite",
+      "pt": "reescrever",
+      "definition": "Escrever nova versão.",
+      "pronunciation": "ri-ráit",
+      "ipa": "/riˈraɪt/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-54c63e5e1d1d46af",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rewrite"
+      ],
+      "collocation": "rewrite a draft",
+      "usage": "Escrever nova versão.",
+      "error": "Passado rewrote.",
+      "tts": "rewrite"
+    },
+    {
+      "version": 1,
+      "id": "r-7dbf133857f8480a",
+      "level": "B1",
+      "en": "reread",
+      "pt": "reler",
+      "definition": "Ler de novo.",
+      "pronunciation": "ri-ríd",
+      "ipa": "/riˈrid/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-586c3d854e1d4e3e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reread"
+      ],
+      "collocation": "reread a note",
+      "usage": "Ler de novo.",
+      "error": "Passado soa ri-réd.",
+      "tts": "reread"
+    },
+    {
+      "version": 1,
+      "id": "r-b3b6438d96d240ba",
+      "level": "B1",
+      "en": "reopen",
+      "pt": "reabrir",
+      "definition": "Abrir novamente.",
+      "pronunciation": "ri-ôu-pen",
+      "ipa": "/riˈoʊpən/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-34eb7968485e4a74",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reopen"
+      ],
+      "collocation": "reopen a case",
+      "usage": "Abrir novamente.",
+      "error": "Não duplique p.",
+      "tts": "reopen"
+    },
+    {
+      "version": 1,
+      "id": "r-3c7f1483e379483a",
+      "level": "B1",
+      "en": "reprint",
+      "pt": "reimprimir",
+      "definition": "Imprimir outra vez.",
+      "pronunciation": "ri-prínt",
+      "ipa": "/riˈprɪnt/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-34a289376aaa46b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reprint"
+      ],
+      "collocation": "reprint a book",
+      "usage": "Imprimir outra vez.",
+      "error": "Substantivo tem outro acento.",
+      "tts": "reprint"
+    },
+    {
+      "version": 1,
+      "id": "r-0111a391969b4dcd",
+      "level": "B1",
+      "en": "overestimate",
+      "pt": "superestimar",
+      "definition": "Estimar acima do real.",
+      "pronunciation": "ôu-ver-és-ti-meit",
+      "ipa": "/ˌoʊvərˈɛstəmeɪt/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-aeb03d3466da4b43",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overestimate"
+      ],
+      "collocation": "overestimate demand",
+      "usage": "Estimar acima do real.",
+      "error": "Não confunda com aumentar.",
+      "tts": "overestimate"
+    },
+    {
+      "version": 1,
+      "id": "r-25ee500156c14f42",
+      "level": "B1",
+      "en": "underestimate",
+      "pt": "subestimar",
+      "definition": "Estimar abaixo do real.",
+      "pronunciation": "ân-der-és-ti-meit",
+      "ipa": "/ˌʌndərˈɛstəmeɪt/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-0209eeba933343eb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "underestimate"
+      ],
+      "collocation": "underestimate costs",
+      "usage": "Estimar abaixo do real.",
+      "error": "Não significa reduzir.",
+      "tts": "underestimate"
+    },
+    {
+      "version": 1,
+      "id": "r-64848b9239704db9",
+      "level": "B1",
+      "en": "overcook",
+      "pt": "cozinhar demais",
+      "definition": "Passar do ponto.",
+      "pronunciation": "ôu-ver-cúk",
+      "ipa": "/ˌoʊvɚˈkʊk/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-7f728dfccd0a4b10",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overcook"
+      ],
+      "collocation": "overcook pasta",
+      "usage": "Passar do ponto.",
+      "error": "Não implica queimar.",
+      "tts": "overcook"
+    },
+    {
+      "version": 1,
+      "id": "r-02588bfab91d45cc",
+      "level": "B1",
+      "en": "underpaid",
+      "pt": "mal remunerado",
+      "definition": "Pago abaixo do justo.",
+      "pronunciation": "ân-der-pêid",
+      "ipa": "/ˌʌndɚˈpeɪd/",
+      "pos": "adjetivo",
+      "category": "Repetition and Degree",
+      "example": "r-7e016edcee2a42e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "underpaid"
+      ],
+      "collocation": "underpaid workers",
+      "usage": "Pago abaixo do justo.",
+      "error": "Não significa sem salário.",
+      "tts": "underpaid"
+    },
+    {
+      "version": 1,
+      "id": "r-28eabd7b0c01499f",
+      "level": "B1",
+      "en": "overbook",
+      "pt": "reservar além da capacidade",
+      "definition": "Aceitar reservas demais.",
+      "pronunciation": "ôu-ver-búk",
+      "ipa": "/ˌoʊvɚˈbʊk/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-1d4a199b58674b26",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overbook"
+      ],
+      "collocation": "overbook a flight",
+      "usage": "Aceitar reservas demais.",
+      "error": "Não indica lotação exata.",
+      "tts": "overbook"
+    },
+    {
+      "version": 1,
+      "id": "r-8126f773bfaa4c73",
+      "level": "B1",
+      "en": "re-sign",
+      "pt": "assinar novamente",
+      "definition": "Firmar de novo.",
+      "pronunciation": "ri-sáin",
+      "ipa": "/riˈsaɪn/",
+      "pos": "verbo",
+      "category": "Repetition and Degree",
+      "example": "r-e9d5b89f89b8476f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "re-sign"
+      ],
+      "collocation": "re-sign a deal",
+      "usage": "Firmar de novo.",
+      "error": "Resign é renunciar.",
+      "tts": "re-sign"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-1ea8ccb863db4689",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-14c5b4e885ad4c76",
+      "example": "r-54c63e5e1d1d46af",
+      "front": "rewrite",
+      "back": "reescrever",
+      "category": "Repetition and Degree",
+      "why": "Escrever nova versão."
+    },
+    {
+      "version": 1,
+      "id": "r-546b1a2f73f94b46",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-7dbf133857f8480a",
+      "example": "r-586c3d854e1d4e3e",
+      "front": "reread",
+      "back": "reler",
+      "category": "Repetition and Degree",
+      "why": "Ler de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-9209fd2166f14332",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-b3b6438d96d240ba",
+      "example": "r-34eb7968485e4a74",
+      "front": "reopen",
+      "back": "reabrir",
+      "category": "Repetition and Degree",
+      "why": "Abrir novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-bbb95b82e0d040fc",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-3c7f1483e379483a",
+      "example": "r-34a289376aaa46b1",
+      "front": "reprint",
+      "back": "reimprimir",
+      "category": "Repetition and Degree",
+      "why": "Imprimir outra vez."
+    },
+    {
+      "version": 1,
+      "id": "r-65af6bba72e7456b",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-0111a391969b4dcd",
+      "example": "r-aeb03d3466da4b43",
+      "front": "overestimate",
+      "back": "superestimar",
+      "category": "Repetition and Degree",
+      "why": "Estimar acima do real."
+    },
+    {
+      "version": 1,
+      "id": "r-7c1e4cddc34d4bff",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-25ee500156c14f42",
+      "example": "r-0209eeba933343eb",
+      "front": "underestimate",
+      "back": "subestimar",
+      "category": "Repetition and Degree",
+      "why": "Estimar abaixo do real."
+    },
+    {
+      "version": 1,
+      "id": "r-620a562d385e401b",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-64848b9239704db9",
+      "example": "r-7f728dfccd0a4b10",
+      "front": "overcook",
+      "back": "cozinhar demais",
+      "category": "Repetition and Degree",
+      "why": "Passar do ponto."
+    },
+    {
+      "version": 1,
+      "id": "r-f8855ffb79424b0c",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-02588bfab91d45cc",
+      "example": "r-7e016edcee2a42e8",
+      "front": "underpaid",
+      "back": "mal remunerado",
+      "category": "Repetition and Degree",
+      "why": "Pago abaixo do justo."
+    },
+    {
+      "version": 1,
+      "id": "r-854bf6c981924a4f",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-28eabd7b0c01499f",
+      "example": "r-1d4a199b58674b26",
+      "front": "overbook",
+      "back": "reservar além da capacidade",
+      "category": "Repetition and Degree",
+      "why": "Aceitar reservas demais."
+    },
+    {
+      "version": 1,
+      "id": "r-c89e370ef4c7480e",
+      "level": "B1",
+      "lesson": "b1-u15-degree",
+      "word": "r-8126f773bfaa4c73",
+      "example": "r-e9d5b89f89b8476f",
+      "front": "re-sign",
+      "back": "assinar novamente",
+      "category": "Repetition and Degree",
+      "why": "Firmar de novo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-3c340cb536be4261",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escolha",
+      "prompt": "Print the page again. Which verb replaces print again?",
+      "difficulty": 2,
+      "options": [
+        "overprint",
+        "reprint",
+        "underpay"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3fbbb59b2ce04e71",
+        "value": "reprint",
+        "variants": [],
+        "why": "Re indica repetição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "degree",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81dff946ad2644e2",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escolha",
+      "prompt": "We expected 90 visitors but got 50. We ___ demand.",
+      "difficulty": 2,
+      "options": [
+        "overestimated",
+        "underestimated",
+        "met"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5d94f0a0658445a0",
+        "value": "overestimated",
+        "variants": [],
+        "why": "Previsão maior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "degree",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ba37a5b47564d84",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escolha",
+      "prompt": "Qual verbo indica assinar novamente?",
+      "difficulty": 2,
+      "options": [
+        "resign",
+        "design",
+        "re-sign"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b127d06f1d384e6b",
+        "value": "re-sign",
+        "variants": [],
+        "why": "Hífen distingue resign."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "degree",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fa10a9750fe34ef7",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escolha",
+      "prompt": "Paid less than they deserve, workers feel ___.",
+      "difficulty": 2,
+      "options": [
+        "overpaid",
+        "underpaid",
+        "unpaid"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c138e839488a4c53",
+        "value": "underpaid",
+        "variants": [],
+        "why": "Pagamento insuficiente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "degree",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7e071fa726804efc",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escolha",
+      "prompt": "Qual passado de rewrite?",
+      "difficulty": 2,
+      "options": [
+        "rewrote",
+        "rewrited",
+        "rewritten"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5426d476eb8c4f93",
+        "value": "rewrote",
+        "variants": [],
+        "why": "Write vira wrote."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "degree",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-766eaed562d947b8",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Lacuna",
+      "prompt": "Use prefixo para abrir novamente em inglês, base open.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b4a0026db12e4fd2",
+        "value": "reopen",
+        "variants": [],
+        "why": "Re mais open."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "degree",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-807f4e2bc1af4316",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Lacuna",
+      "prompt": "Escreva o contrário de overestimate usando under.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-29833f4e061a429c",
+        "value": "underestimate",
+        "variants": [],
+        "why": "Estimativa baixa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "degree",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74e88bd69ae84b05",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Lacuna",
+      "prompt": "Complete Don't ___ the rice com cook e prefixo de excesso.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4f6bf7f5efb94cdf",
+        "value": "overcook",
+        "variants": [],
+        "why": "Over indica excesso."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "degree",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a03b8db88384356",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Lacuna",
+      "prompt": "Use re e read para dizer reler.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7102d3ca17504b26",
+        "value": "reread",
+        "variants": [],
+        "why": "Mantenha a base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "degree",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e423be09956401c",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escrita",
+      "prompt": "Troque write again por um verbo em Write the title again.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-04faa19c58994d3c",
+        "value": "Rewrite the title.",
+        "variants": [],
+        "why": "Re evita again."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "degree",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54f141b2c4cc4645",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escrita",
+      "prompt": "Passe We reopen the shop para o passado simples.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4f5913bb296462d",
+        "value": "We reopened the shop.",
+        "variants": [],
+        "why": "Verbo regular."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "degree",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b287405d4d754c31",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Escrita",
+      "prompt": "Negue They overbooked the hotel com didn't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-07b0c9b8f8db47f7",
+        "value": "They didn't overbook the hotel.",
+        "variants": [],
+        "why": "Use base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "degree",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea13ea752a2745b3",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Tradução",
+      "prompt": "Traduza — I underestimated the cost.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-abd9891676f34147",
+        "value": "Subestimei o custo.",
+        "variants": [
+          "Eu subestimei o custo."
+        ],
+        "why": "Estimativa insuficiente."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "degree",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-548bfe0e3c7a4e56",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Tradução",
+      "prompt": "Traduza com reprint — Precisamos reimprimir o livro.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-08ceaf651bf4457c",
+        "value": "We need to reprint the book.",
+        "variants": [],
+        "why": "Reprint inclui de novo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "degree",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d852a2a71dbb4866",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-degree",
+      "kind": "Tradução",
+      "prompt": "Traduza — Don't overcook it.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-125f58b29fdd4f5a",
+        "value": "Não cozinhe demais.",
+        "variants": [
+          "Não cozinhe isso demais."
+        ],
+        "why": "Over indica excesso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "degree",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b180553b12044a66",
+    "en": "We underestimated demand and had to reprint the guide before the exhibition reopened.",
+    "pt": "Subestimamos a demanda e tivemos de reimprimir o guia antes que a exposição reabrisse."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f997761879c14a40",
+    "level": "B1",
+    "title": "A second batch",
+    "en": "We printed eighty programmes because only sixty people had booked seats. A school group arrived without a booking. By noon we needed forty more copies, so we reopened the print room.",
+    "pt": "Imprimimos oitenta programas porque apenas sessenta pessoas tinham reservado lugares. Uma turma escolar chegou sem reserva. Ao meio-dia precisávamos de mais quarenta cópias, então reabrimos a sala de impressão.",
+    "question": "Quantas cópias extras foram necessárias?",
+    "answer": {
+      "version": 1,
+      "id": "r-81999c17dbc64879",
+      "value": "Quarenta.",
+      "variants": [
+        "40"
+      ],
+      "why": "Forty more indica adicionais."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Forty more indica adicionais.",
+    "minutes": 1,
+    "vocabulary": [
+      "rewrite",
+      "reread",
+      "reopen",
+      "reprint",
+      "overestimate",
+      "underestimate",
+      "overcook",
+      "underpaid",
+      "overbook",
+      "re-sign"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e77a87e892ef4218",
+    "level": "B1",
+    "en": "We overestimated the rent but underestimated the cost of repairs.",
+    "pt": "Superestimamos o aluguel, mas subestimamos o custo dos reparos.",
+    "question": "Que gasto foi estimado abaixo do real?",
+    "answer": {
+      "version": 1,
+      "id": "r-ab1cf68920434b09",
+      "value": "Reparos.",
+      "variants": [
+        "Os reparos.",
+        "Custo dos reparos."
+      ],
+      "why": "Underestimated introduz repairs."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7d3d330062dc4809",
+    "level": "B1",
+    "prompt": "Explique um erro de estimativa e uma ação repetida.",
+    "en": "I underestimated demand, so I reordered the books.",
+    "pt": "Subestimei a demanda e encomendei os livros novamente.",
+    "criteria": [
+      "Use under e re",
+      "Relacione causa e efeito"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "rewrite",
+      "reread",
+      "reopen",
+      "reprint",
+      "overestimate",
+      "underestimate",
+      "overcook",
+      "underpaid",
+      "overbook",
+      "re-sign"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ae5d4c1c4bdd4916",
+    "level": "B1",
+    "context": "Na gráfica",
+    "objective": "Expressar repetição;Indicar excesso ou insuficiência",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-1bf606b21473483f",
+        "en": "Should we reprint everything?",
+        "pt": "Devemos reimprimir tudo?",
+        "speaker": "A",
+        "next": [
+          "r-612ac299fcb94e7b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-612ac299fcb94e7b",
+        "en": "No, just the cover.",
+        "pt": "Não, só a capa.",
+        "speaker": "B",
+        "next": [
+          "r-4d9854a5810545b9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4d9854a5810545b9",
+        "en": "Did we overestimate sales?",
+        "pt": "Superestimamos as vendas?",
+        "speaker": "A",
+        "next": [
+          "r-b2bd7dfa275f41c6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b2bd7dfa275f41c6",
+        "en": "Yes, slightly.",
+        "pt": "Sim, um pouco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u15-degree-exam",
+    "level": "B1",
+    "target": "b1-u15-degree",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d1f3e503c3c8428e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Yesterday I ___ (rewrite) the report.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-946701e517674652",
+          "value": "rewrote",
+          "variants": [],
+          "why": "Passado irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7b30d7a46df94ef1",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer reservar além da capacidade com book?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6c1089848a204dae",
+          "value": "overbook",
+          "variants": [],
+          "why": "Over marca excesso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e7ed968636c94fd3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We expected ten and received twenty. Subestimamos o número?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f24f7f973ccf4f2d",
+          "value": "Sim.",
+          "variants": [],
+          "why": "A previsão ficou abaixo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c95a6cd39f614084",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Peça nova leitura de um parágrafo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5e493ae4ef1e4c0d",
+          "value": "Please reread the paragraph.",
+          "variants": [],
+          "why": "Use re antes de read."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6bbca9c9b0d447b0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They reopened the shop.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4ba6a8ff4b6148eb",
+          "value": "Eles reabriram a loja.",
+          "variants": [
+            "Reabriram a loja.",
+            "Elas reabriram a loja."
+          ],
+          "why": "A loja abriu de novo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1100950551ad4afa",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que será reimpresso?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2f63de9d58f244c3",
+          "value": "A capa.",
+          "variants": [
+            "Capa."
+          ],
+          "why": "Cover é capa."
+        },
+        "source": "We won't reprint the pages, only the cover."
+      },
+      {
+        "version": 1,
+        "id": "r-e14bd52cc81d4eff",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Diga que superestimou o tempo necessário.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-73b90f51695f449b",
+          "value": "I overestimated the time we needed.",
+          "variants": [],
+          "why": "Compare previsão e necessidade."
+        }
+      }
+    ]
+  }
+}

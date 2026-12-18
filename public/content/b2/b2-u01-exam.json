@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "b2-u01-exam",
+  "level": "B2",
+  "target": "b2-u01",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-d2ffca9d492e48a2",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Correct By next week we will have wrote the article.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-90b66dd9650a43a3",
+        "value": "By next week we will have written the article.",
+        "variants": [],
+        "why": "Have exige particípio."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-102b65f67d1e4d01",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Which word starting with b means accumulated unfinished work?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-99d65d8307be42d6",
+        "value": "backlog",
+        "variants": [],
+        "why": "Pendências acumuladas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a0a710f2399e4063",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We had recorded five tracks before June. Since then we've added two. How many are complete now?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5f9454f1eee14f08",
+        "value": "Seven.",
+        "variants": [
+          "7"
+        ],
+        "why": "Cinco mais duas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b11523e11e3b48b7",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Write a progress note contrasting effort with a finished result.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-b7c40db2023a4e4d",
+        "value": "We've been testing the software all week. We've fixed four bugs so far.",
+        "variants": [],
+        "why": "Alterne processo e resultado contado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9df0818d034b4365",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Translate using past perfect — O trem já tinha partido quando chegamos.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2e91039339b34c7c",
+        "value": "The train had already left when we arrived.",
+        "variants": [
+          "The train had already departed when we arrived."
+        ],
+        "why": "A partida antecede a chegada."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-47744402282f4ba0",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "What will the speaker be doing at three?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-61ad9ebe194242e3",
+        "value": "Editing.",
+        "variants": [
+          "Editing a film.",
+          "Editing the film."
+        ],
+        "why": "At three fixa a atividade."
+      },
+      "source": "I usually teach at three, but tomorrow at that time I'll be editing a film."
+    },
+    {
+      "version": 1,
+      "id": "r-034d62c7decb4c21",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Describe a routine, a temporary exception and a future deadline.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-21df335a972b4cf4",
+        "value": "I normally work alone. This week I'm training an assistant. By Friday we'll have finished the first module.",
+        "variants": [],
+        "why": "Use três referências e verbos adequados."
+      }
+    }
+  ]
+}

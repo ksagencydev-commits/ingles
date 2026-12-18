@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b2-u06-perfect-passive",
+  "level": "B2",
+  "unit": "b2-u06",
+  "title": "Perfect Passive",
+  "pt": "Resultados sem foco no agente",
+  "objectives": [
+    "Construir passiva perfeita",
+    "Ancorar resultados no tempo"
+  ],
+  "requires": [
+    "b2-u05-modal-perfect"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-890a82fff8c24b52",
+      "title": "Para que serve",
+      "body": "The laboratory has verified the figures puts the laboratory first. The figures have been verified shifts attention to the result. A passiva é útil quando o documento importa mais que a identidade de quem conferiu os dados."
+    },
+    {
+      "version": 1,
+      "id": "r-323a7182f3a54c74",
+      "title": "Como usar",
+      "body": "Choose have or has from the new subject, add been and the past participle. Has the sample been tested? The reports haven't been released. For an earlier result viewed from the past, use had been. By Friday the findings will have been published."
+    },
+    {
+      "version": 1,
+      "id": "r-6100b9544edd4ba6",
+      "title": "Compare e pratique",
+      "body": "Compare The report was sent yesterday with The report has been sent. A data encerrada favorece Simple Past. Acrescente by an independent team se a autoria justificar confiança. Não esconda um agente relevante apenas para soar formal."
+    }
+  ],
+  "table": [
+    [
+      "present",
+      "It has been checked."
+    ],
+    [
+      "past",
+      "It had been checked."
+    ],
+    [
+      "future",
+      "It will have been checked."
+    ]
+  ],
+  "summary": "Match the auxiliary to the subject and the reference time.",
+  "mistakes": [
+    "Não omita been.",
+    "Não use verified como verbo ativo após has been com objeto direto."
+  ],
+  "expressions": [
+    "to date",
+    "by the time"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-84ad1eef6a4140ca",
+      "en": "The figures have been verified.",
+      "pt": "Os números foram verificados."
+    },
+    {
+      "version": 1,
+      "id": "r-63461e48ea444ecc",
+      "en": "No details have been disclosed.",
+      "pt": "Nenhum detalhe foi divulgado."
+    },
+    {
+      "version": 1,
+      "id": "r-61c89f30278343de",
+      "en": "Names have been withheld.",
+      "pt": "Os nomes foram omitidos."
+    },
+    {
+      "version": 1,
+      "id": "r-61fee8933bc34cbe",
+      "en": "The text has been amended.",
+      "pt": "O texto foi alterado."
+    },
+    {
+      "version": 1,
+      "id": "r-669ceefd22d94fe1",
+      "en": "Peer review has been completed.",
+      "pt": "A avaliação por pares foi concluída."
+    },
+    {
+      "version": 1,
+      "id": "r-9b73457f3c5c4c87",
+      "en": "The findings have been published.",
+      "pt": "Os resultados foram publicados."
+    },
+    {
+      "version": 1,
+      "id": "r-628b4a938a7640ff",
+      "en": "A discrepancy has been found.",
+      "pt": "Foi encontrada uma divergência."
+    },
+    {
+      "version": 1,
+      "id": "r-ac2f558e76164217",
+      "en": "The claim has been retracted.",
+      "pt": "A afirmação foi retirada."
+    },
+    {
+      "version": 1,
+      "id": "r-df273858c8604ede",
+      "en": "The proposal has been endorsed.",
+      "pt": "A proposta foi endossada."
+    },
+    {
+      "version": 1,
+      "id": "r-2d4fdaf8b52e426f",
+      "en": "The accounts had been audited.",
+      "pt": "As contas tinham sido auditadas."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ca9d6aae95b94b7f",
+      "level": "B2",
+      "en": "verify",
+      "pt": "verificar",
+      "definition": "Checar exatidão.",
+      "pronunciation": "vé-ra-fai",
+      "ipa": "/ˈvɛrəfaɪ/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-84ad1eef6a4140ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "verify"
+      ],
+      "collocation": "verify figures",
+      "usage": "Checar exatidão.",
+      "error": "Y vira ied.",
+      "tts": "verify"
+    },
+    {
+      "version": 1,
+      "id": "r-b78e89e5aeaf4d2d",
+      "level": "B2",
+      "en": "disclose",
+      "pt": "divulgar",
+      "definition": "Tornar público.",
+      "pronunciation": "dis-clôuz",
+      "ipa": "/dɪsˈkloʊz/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-63461e48ea444ecc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "disclose"
+      ],
+      "collocation": "disclose details",
+      "usage": "Tornar público.",
+      "error": "Não confunda com close.",
+      "tts": "disclose"
+    },
+    {
+      "version": 1,
+      "id": "r-f41f93e3fc4a40a3",
+      "level": "B2",
+      "en": "withhold",
+      "pt": "reter",
+      "definition": "Deixar de divulgar.",
+      "pronunciation": "uid-hôuld",
+      "ipa": "/wɪðˈhoʊld/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-61c89f30278343de",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "withhold"
+      ],
+      "collocation": "withhold information",
+      "usage": "Deixar de divulgar.",
+      "error": "Particípio withheld.",
+      "tts": "withhold"
+    },
+    {
+      "version": 1,
+      "id": "r-f09c0e8cb46640cb",
+      "level": "B2",
+      "en": "amend",
+      "pt": "alterar",
+      "definition": "Modificar formalmente.",
+      "pronunciation": "a-ménd",
+      "ipa": "/əˈmɛnd/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-61fee8933bc34cbe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "amend"
+      ],
+      "collocation": "amend a document",
+      "usage": "Modificar formalmente.",
+      "error": "Objeto direto.",
+      "tts": "amend"
+    },
+    {
+      "version": 1,
+      "id": "r-280af4cc8b784cdc",
+      "level": "B2",
+      "en": "peer review",
+      "pt": "avaliação por pares",
+      "definition": "Análise por especialistas.",
+      "pronunciation": "pír ri-viú",
+      "ipa": "/pɪr rɪˈvjuː/",
+      "pos": "expressão",
+      "category": "Perfect Passive",
+      "example": "r-669ceefd22d94fe1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "peer review"
+      ],
+      "collocation": "undergo peer review",
+      "usage": "Análise por especialistas.",
+      "error": "Não implica certeza absoluta.",
+      "tts": "peer review"
+    },
+    {
+      "version": 1,
+      "id": "r-66a3afc41ef44206",
+      "level": "B2",
+      "en": "finding",
+      "pt": "constatação",
+      "definition": "Resultado de análise.",
+      "pronunciation": "fáin-ding",
+      "ipa": "/ˈfaɪndɪŋ/",
+      "pos": "substantivo",
+      "category": "Perfect Passive",
+      "example": "r-9b73457f3c5c4c87",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "finding"
+      ],
+      "collocation": "publish findings",
+      "usage": "Resultado de análise.",
+      "error": "Frequentemente plural.",
+      "tts": "finding"
+    },
+    {
+      "version": 1,
+      "id": "r-5b0ec80c1bc047a3",
+      "level": "B2",
+      "en": "discrepancy",
+      "pt": "divergência",
+      "definition": "Diferença entre dados.",
+      "pronunciation": "dis-cré-pan-si",
+      "ipa": "/dɪsˈkrɛpənsi/",
+      "pos": "substantivo",
+      "category": "Perfect Passive",
+      "example": "r-628b4a938a7640ff",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "discrepancy"
+      ],
+      "collocation": "resolve a discrepancy",
+      "usage": "Diferença entre dados.",
+      "error": "Plural discrepancies.",
+      "tts": "discrepancy"
+    },
+    {
+      "version": 1,
+      "id": "r-e514abf1d404474c",
+      "level": "B2",
+      "en": "retract",
+      "pt": "retirar formalmente",
+      "definition": "Voltar atrás em declaração.",
+      "pronunciation": "ri-tréct",
+      "ipa": "/rɪˈtrækt/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-ac2f558e76164217",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "retract"
+      ],
+      "collocation": "retract a statement",
+      "usage": "Voltar atrás em declaração.",
+      "error": "Não implica apagar registro.",
+      "tts": "retract"
+    },
+    {
+      "version": 1,
+      "id": "r-ab1fbe9300bf4044",
+      "level": "B2",
+      "en": "endorse",
+      "pt": "endossar",
+      "definition": "Apoiar oficialmente.",
+      "pronunciation": "in-dórs",
+      "ipa": "/ɪnˈdɔrs/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-df273858c8604ede",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "endorse"
+      ],
+      "collocation": "endorse a proposal",
+      "usage": "Apoiar oficialmente.",
+      "error": "Não é executar.",
+      "tts": "endorse"
+    },
+    {
+      "version": 1,
+      "id": "r-0053827b869d45c7",
+      "level": "B2",
+      "en": "audit",
+      "pt": "auditar",
+      "definition": "Examinar registros.",
+      "pronunciation": "ó-dit",
+      "ipa": "/ˈɔdɪt/",
+      "pos": "verbo",
+      "category": "Perfect Passive",
+      "example": "r-2d4fdaf8b52e426f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "audit"
+      ],
+      "collocation": "audit accounts",
+      "usage": "Examinar registros.",
+      "error": "Como nome significa auditoria.",
+      "tts": "audit"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3a80a96eae1f46ad",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-ca9d6aae95b94b7f",
+      "example": "r-84ad1eef6a4140ca",
+      "front": "verify",
+      "back": "verificar",
+      "category": "Perfect Passive",
+      "why": "Checar exatidão."
+    },
+    {
+      "version": 1,
+      "id": "r-0168aecb20ca48fe",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-b78e89e5aeaf4d2d",
+      "example": "r-63461e48ea444ecc",
+      "front": "disclose",
+      "back": "divulgar",
+      "category": "Perfect Passive",
+      "why": "Tornar público."
+    },
+    {
+      "version": 1,
+      "id": "r-24f184b3567d4088",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-f41f93e3fc4a40a3",
+      "example": "r-61c89f30278343de",
+      "front": "withhold",
+      "back": "reter",
+      "category": "Perfect Passive",
+      "why": "Deixar de divulgar."
+    },
+    {
+      "version": 1,
+      "id": "r-0c58e5dba940450c",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-f09c0e8cb46640cb",
+      "example": "r-61fee8933bc34cbe",
+      "front": "amend",
+      "back": "alterar",
+      "category": "Perfect Passive",
+      "why": "Modificar formalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-76fe0e334c544580",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-280af4cc8b784cdc",
+      "example": "r-669ceefd22d94fe1",
+      "front": "peer review",
+      "back": "avaliação por pares",
+      "category": "Perfect Passive",
+      "why": "Análise por especialistas."
+    },
+    {
+      "version": 1,
+      "id": "r-1a61f79da095466f",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-66a3afc41ef44206",
+      "example": "r-9b73457f3c5c4c87",
+      "front": "finding",
+      "back": "constatação",
+      "category": "Perfect Passive",
+      "why": "Resultado de análise."
+    },
+    {
+      "version": 1,
+      "id": "r-a4aa421b1fdc41c4",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-5b0ec80c1bc047a3",
+      "example": "r-628b4a938a7640ff",
+      "front": "discrepancy",
+      "back": "divergência",
+      "category": "Perfect Passive",
+      "why": "Diferença entre dados."
+    },
+    {
+      "version": 1,
+      "id": "r-7868a00d14c94a50",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-e514abf1d404474c",
+      "example": "r-ac2f558e76164217",
+      "front": "retract",
+      "back": "retirar formalmente",
+      "category": "Perfect Passive",
+      "why": "Voltar atrás em declaração."
+    },
+    {
+      "version": 1,
+      "id": "r-9b1aa13767a24f06",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-ab1fbe9300bf4044",
+      "example": "r-df273858c8604ede",
+      "front": "endorse",
+      "back": "endossar",
+      "category": "Perfect Passive",
+      "why": "Apoiar oficialmente."
+    },
+    {
+      "version": 1,
+      "id": "r-8f2a673e3670479c",
+      "level": "B2",
+      "lesson": "b2-u06-perfect-passive",
+      "word": "r-0053827b869d45c7",
+      "example": "r-2d4fdaf8b52e426f",
+      "front": "audit",
+      "back": "auditar",
+      "category": "Perfect Passive",
+      "why": "Examinar registros."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-60ab31b451c84299",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escolha",
+      "prompt": "The figures ___ been verified.",
+      "difficulty": 3,
+      "options": [
+        "has",
+        "have",
+        "is"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0d908fcb74ee4032",
+        "value": "have",
+        "variants": [],
+        "why": "Figures plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect-passive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08a928d135e54185",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escolha",
+      "prompt": "Has the sample been ___?",
+      "difficulty": 3,
+      "options": [
+        "test",
+        "testing",
+        "tested"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fa61d7e64c3345bf",
+        "value": "tested",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect-passive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b78e5585baea4f20",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escolha",
+      "prompt": "By the time we complained, the correction ___ already been published. Choose past perfect.",
+      "difficulty": 3,
+      "options": [
+        "had",
+        "has",
+        "was"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7953aa66a5f54b6c",
+        "value": "had",
+        "variants": [],
+        "why": "Resultado anterior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect-passive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6092dfe090154826",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escolha",
+      "prompt": "Which fits a finished time?",
+      "difficulty": 3,
+      "options": [
+        "The notice has been sent yesterday.",
+        "The notice was sent yesterday.",
+        "The notice has send yesterday."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b40abd11fa704464",
+        "value": "The notice was sent yesterday.",
+        "variants": [],
+        "why": "Yesterday encerra tempo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect-passive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-323e0a437fec432c",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escolha",
+      "prompt": "By tomorrow the file will ___ been checked.",
+      "difficulty": 3,
+      "options": [
+        "has",
+        "have",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-03eb8d13b0394a42",
+        "value": "have",
+        "variants": [],
+        "why": "Base após will."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "perfect-passive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96d8e496c3cc4ab2",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Lacuna",
+      "prompt": "The names have been ___ (withhold).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c715a2bdc1cd40cc",
+        "value": "withheld",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect-passive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3c76c8d272304435",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Lacuna",
+      "prompt": "The rule has been ___ (amend).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c8efa6ef40294b00",
+        "value": "amended",
+        "variants": [],
+        "why": "Regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect-passive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-58196f51d5074b91",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Lacuna",
+      "prompt": "Have the errors ___ (be) corrected?",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2d741670a277478e",
+        "value": "been",
+        "variants": [],
+        "why": "Perfect Passive."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect-passive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74d2a71a5da44fb5",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Lacuna",
+      "prompt": "The draft has been ___ (write) twice.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7867583f6d654b74",
+        "value": "written",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "perfect-passive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f0bb764df334ad0",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escrita",
+      "prompt": "Make passive without agent — They have checked the totals.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-010f83fa61354f71",
+        "value": "The totals have been checked.",
+        "variants": [],
+        "why": "Totals pede have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect-passive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-52e96a2243f34324",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escrita",
+      "prompt": "Turn into a question — The report has been released.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e55bcdbf027b4cd9",
+        "value": "Has the report been released?",
+        "variants": [],
+        "why": "Inverta has."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect-passive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81871f96aba34bac",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Escrita",
+      "prompt": "Rewrite passively without agent — The team had found a discrepancy.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2d4e7ea6bde4681",
+        "value": "A discrepancy had been found.",
+        "variants": [],
+        "why": "Had been mais found."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "perfect-passive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-06bec5ea788342b8",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Tradução",
+      "prompt": "Traduza — The names have been withheld.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-427bee3091714a37",
+        "value": "Os nomes foram omitidos.",
+        "variants": [
+          "Os nomes não foram divulgados.",
+          "Os nomes foram mantidos em sigilo."
+        ],
+        "why": "Withheld evita identificação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect-passive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d382200747d044fb",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Tradução",
+      "prompt": "Traduza no Present Perfect Passive — Os dados foram verificados. Trate data como plural.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8313fe23b3e642d9",
+        "value": "The data have been verified.",
+        "variants": [
+          "The data have been checked."
+        ],
+        "why": "Data plural pede have."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect-passive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a22a0c88fa34448c",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-perfect-passive",
+      "kind": "Tradução",
+      "prompt": "Traduza com had been — A proposta já tinha sido aprovada.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bf794c9bf44844e4",
+        "value": "The proposal had already been approved.",
+        "variants": [],
+        "why": "Resultado anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "perfect-passive",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-1e779488a7c54d27",
+    "en": "Two figures have been corrected since publication. The original conclusions have not been withdrawn, although an appendix has been amended.",
+    "pt": "Dois números foram corrigidos desde a publicação. As conclusões originais não foram retiradas, embora um apêndice tenha sido alterado."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5c876c10f7d5426c",
+    "level": "B2",
+    "title": "Revised figures",
+    "en": "The figures had been checked internally before the report appeared. Since then, an independent team has identified a rounding error. A correction has been issued, but the report itself has not been retracted.",
+    "pt": "Os dados tinham sido conferidos internamente antes da publicação. Desde então, uma equipe independente identificou um erro de arredondamento. Uma correção foi emitida, mas o relatório não foi retirado.",
+    "question": "Has the entire report been withdrawn?",
+    "answer": {
+      "version": 1,
+      "id": "r-922b8a254b734afc",
+      "value": "No.",
+      "variants": [
+        "Não."
+      ],
+      "why": "Apenas uma correção foi publicada."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Apenas uma correção foi publicada.",
+    "minutes": 1,
+    "vocabulary": [
+      "verify",
+      "disclose",
+      "withhold",
+      "amend",
+      "peer review",
+      "finding",
+      "discrepancy",
+      "retract",
+      "endorse",
+      "audit"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-18d09daf80b246ae",
+    "level": "B2",
+    "en": "All twelve applications have been received, but only nine have been assessed. The remaining files will be read tomorrow.",
+    "pt": "As doze candidaturas foram recebidas, mas só nove foram avaliadas. As restantes serão lidas amanhã.",
+    "question": "How many remain unassessed?",
+    "answer": {
+      "version": 1,
+      "id": "r-76af745f032f4a08",
+      "value": "Three.",
+      "variants": [
+        "3"
+      ],
+      "why": "Doze menos nove."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-6e9ebf42ecad448d",
+    "level": "B2",
+    "prompt": "Give a status update covering two completed tasks and one pending task.",
+    "en": "The data have been checked and a summary has been drafted, but the charts haven't been approved.",
+    "pt": "Os dados foram verificados e um resumo foi redigido, mas os gráficos não foram aprovados.",
+    "criteria": [
+      "Use passiva perfeita",
+      "Negue uma conclusão"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "verify",
+      "disclose",
+      "withhold",
+      "amend",
+      "peer review",
+      "finding",
+      "discrepancy",
+      "retract",
+      "endorse",
+      "audit"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-855620db322a4ac6",
+    "level": "B2",
+    "context": "Publicação",
+    "objective": "Construir passiva perfeita;Ancorar resultados no tempo",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-10d11460420542d3",
+        "en": "Has the article been reviewed?",
+        "pt": "O artigo foi revisado?",
+        "speaker": "A",
+        "next": [
+          "r-d82d9fd2e9384b7b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d82d9fd2e9384b7b",
+        "en": "Yes, by two editors.",
+        "pt": "Sim, por dois editores.",
+        "speaker": "B",
+        "next": [
+          "r-46d9915ded884d39"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-46d9915ded884d39",
+        "en": "Has it been accepted?",
+        "pt": "Foi aceito?",
+        "speaker": "A",
+        "next": [
+          "r-f24a5e36dc5a42aa"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f24a5e36dc5a42aa",
+        "en": "Not yet.",
+        "pt": "Ainda não.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u06-perfect-passive-exam",
+    "level": "B2",
+    "target": "b2-u06-perfect-passive",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-c8d83de6f5774466",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The letter has been ___ (send) twice.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-57f29fe427514015",
+          "value": "sent",
+          "variants": [],
+          "why": "Particípio de send."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-010a1a17e65244b8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which verb means formally withdraw a claim with r?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c49ff8a7e39243ac",
+          "value": "retract",
+          "variants": [],
+          "why": "Retirar uma declaração."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d65f76ddb68b491a",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Five pages have been revised out of eight. How many remain?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0111c6b7043c4f3b",
+          "value": "Three.",
+          "variants": [
+            "3"
+          ],
+          "why": "Oito menos cinco."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-18b6425e03e6418e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Report a change completed before a meeting.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-73d0ab51d8174c17",
+          "value": "The policy had been amended before the meeting began.",
+          "variants": [],
+          "why": "Use had been."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4cf2e34cc59d484f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The findings have been published.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-28a77f16594c48c7",
+          "value": "Os resultados foram publicados.",
+          "variants": [
+            "As conclusões foram publicadas."
+          ],
+          "why": "Resultado atual."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ce7dbabe812d4c8c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Who checked the totals?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-33e696b71173438c",
+          "value": "Two accountants.",
+          "variants": [
+            "Accountants.",
+            "Dois contadores."
+          ],
+          "why": "By introduz agentes."
+        },
+        "source": "The totals have been checked by two accountants."
+      },
+      {
+        "version": 1,
+        "id": "r-078b1bd21538490a",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Ask whether a document has been signed.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d55c5d5268e644ad",
+          "value": "Has the agreement been signed?",
+          "variants": [],
+          "why": "Use has antes do sujeito."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u08-impossible",
+  "level": "B1",
+  "unit": "b1-u08",
+  "title": "Can't para dedução",
+  "pt": "Descartando hipóteses",
+  "objectives": [
+    "Negar possibilidades",
+    "Justificar discordância"
+  ],
+  "requires": [
+    "b1-u08-deduction"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-9ffee68ed1054195",
+      "title": "Para que serve",
+      "body": "That can't be our bus. Ours is blue. A cor contradiz a hipótese. Aqui can't mostra que o falante considera a explicação impossível, e não que o ônibus não tenha uma habilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-3fe2934ae41c46b3",
+      "title": "Como usar",
+      "body": "Use can't ou cannot mais base. That can't cost ten dollars dispensa s em cost. Para ação em andamento, diga He can't be driving now. Is that really him? permite questionar a primeira impressão."
+    },
+    {
+      "version": 1,
+      "id": "r-34d35dc694b24bd9",
+      "title": "Compare e pratique",
+      "body": "He mustn't drive pode expressar proibição. He can't be driving because his car is here descarta uma hipótese com evidência. Se você apenas duvida, experimente He might not be driving."
+    }
+  ],
+  "table": [
+    [
+      "identidade",
+      "It can't be Jo."
+    ],
+    [
+      "ação",
+      "She can't be driving."
+    ],
+    [
+      "forma plena",
+      "That cannot be right."
+    ]
+  ],
+  "summary": "Confronte uma hipótese com uma pista incompatível.",
+  "mistakes": [
+    "Não use can't to be.",
+    "Evite can't is."
+  ],
+  "expressions": [
+    "that doesn't fit",
+    "no way"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-00bd36490f8c46c2",
+      "en": "That mismatch can't be random.",
+      "pt": "Essa diferença não pode ser aleatória."
+    },
+    {
+      "version": 1,
+      "id": "r-c12d157a772948d4",
+      "en": "This can't be a duplicate.",
+      "pt": "Isto não pode ser uma cópia."
+    },
+    {
+      "version": 1,
+      "id": "r-ca961c7f8359438d",
+      "en": "It can't be genuine.",
+      "pt": "Não pode ser autêntico."
+    },
+    {
+      "version": 1,
+      "id": "r-da306ca488ee49d7",
+      "en": "That can't be his signature.",
+      "pt": "Não pode ser a assinatura dele."
+    },
+    {
+      "version": 1,
+      "id": "r-b99077a0300d4cdc",
+      "en": "The timestamp can't be correct.",
+      "pt": "O horário registrado não pode estar correto."
+    },
+    {
+      "version": 1,
+      "id": "r-021bcd15ec9a453d",
+      "en": "It can't be a reflection.",
+      "pt": "Não pode ser um reflexo."
+    },
+    {
+      "version": 1,
+      "id": "r-da2204f46f6b4a4b",
+      "en": "That can't be my shadow.",
+      "pt": "Não pode ser minha sombra."
+    },
+    {
+      "version": 1,
+      "id": "r-e2bcae5858cd4b88",
+      "en": "They can't be identical.",
+      "pt": "Não podem ser idênticos."
+    },
+    {
+      "version": 1,
+      "id": "r-bf99b078ee314103",
+      "en": "This map can't be outdated.",
+      "pt": "Este mapa não pode estar desatualizado."
+    },
+    {
+      "version": 1,
+      "id": "r-2c3c10b098e24b5c",
+      "en": "That can't be proof.",
+      "pt": "Isso não pode ser prova."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-427798c835054211",
+      "level": "B1",
+      "en": "mismatch",
+      "pt": "incompatibilidade",
+      "definition": "Dados que não combinam.",
+      "pronunciation": "mís-métch",
+      "ipa": "/ˈmɪsmætʃ/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-00bd36490f8c46c2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mismatch"
+      ],
+      "collocation": "notice a mismatch",
+      "usage": "Dados que não combinam.",
+      "error": "Não é match.",
+      "tts": "mismatch"
+    },
+    {
+      "version": 1,
+      "id": "r-5d2aa9eb10a9458d",
+      "level": "B1",
+      "en": "duplicate",
+      "pt": "cópia",
+      "definition": "Cópia igual.",
+      "pronunciation": "dú-pli-cat",
+      "ipa": "/ˈduːplɪkət/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-c12d157a772948d4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "duplicate"
+      ],
+      "collocation": "exact duplicate",
+      "usage": "Cópia igual.",
+      "error": "Como nome termina em som fraco.",
+      "tts": "duplicate"
+    },
+    {
+      "version": 1,
+      "id": "r-c2a0241569224331",
+      "level": "B1",
+      "en": "genuine",
+      "pt": "autêntico",
+      "definition": "Original e verdadeiro.",
+      "pronunciation": "djé-niu-in",
+      "ipa": "/ˈdʒɛnjuɪn/",
+      "pos": "adjetivo",
+      "category": "Can't para dedução",
+      "example": "r-ca961c7f8359438d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "genuine"
+      ],
+      "collocation": "genuine signature",
+      "usage": "Original e verdadeiro.",
+      "error": "Não traduza por genial.",
+      "tts": "genuine"
+    },
+    {
+      "version": 1,
+      "id": "r-591fdee477084d61",
+      "level": "B1",
+      "en": "signature",
+      "pt": "assinatura",
+      "definition": "Nome escrito à mão.",
+      "pronunciation": "síg-na-tcher",
+      "ipa": "/ˈsɪɡnətʃər/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-da306ca488ee49d7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signature"
+      ],
+      "collocation": "check a signature",
+      "usage": "Nome escrito à mão.",
+      "error": "Para assinatura de revista use subscription.",
+      "tts": "signature"
+    },
+    {
+      "version": 1,
+      "id": "r-e030c3220f9d4c38",
+      "level": "B1",
+      "en": "timestamp",
+      "pt": "registro de horário",
+      "definition": "Data e hora de um registro.",
+      "pronunciation": "táim-stémp",
+      "ipa": "/ˈtaɪmstæmp/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-b99077a0300d4cdc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timestamp"
+      ],
+      "collocation": "check the timestamp",
+      "usage": "Data e hora de um registro.",
+      "error": "Não é selo postal.",
+      "tts": "timestamp"
+    },
+    {
+      "version": 1,
+      "id": "r-dc4c92122a804456",
+      "level": "B1",
+      "en": "reflection",
+      "pt": "reflexo",
+      "definition": "Imagem refletida.",
+      "pronunciation": "ri-flék-chan",
+      "ipa": "/rɪˈflɛkʃən/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-021bcd15ec9a453d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reflection"
+      ],
+      "collocation": "see a reflection",
+      "usage": "Imagem refletida.",
+      "error": "Não implica reflexão mental aqui.",
+      "tts": "reflection"
+    },
+    {
+      "version": 1,
+      "id": "r-0c069387aa334d2d",
+      "level": "B1",
+      "en": "shadow",
+      "pt": "sombra",
+      "definition": "Forma de um objeto que bloqueia luz.",
+      "pronunciation": "ché-dou",
+      "ipa": "/ˈʃædoʊ/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-da2204f46f6b4a4b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shadow"
+      ],
+      "collocation": "cast a shadow",
+      "usage": "Forma de um objeto que bloqueia luz.",
+      "error": "Diferencie de shade, área protegida.",
+      "tts": "shadow"
+    },
+    {
+      "version": 1,
+      "id": "r-ff55dc23910944e0",
+      "level": "B1",
+      "en": "identical",
+      "pt": "idêntico",
+      "definition": "Exatamente igual.",
+      "pronunciation": "ai-dén-ti-cal",
+      "ipa": "/aɪˈdɛntɪkəl/",
+      "pos": "adjetivo",
+      "category": "Can't para dedução",
+      "example": "r-e2bcae5858cd4b88",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "identical"
+      ],
+      "collocation": "identical to",
+      "usage": "Exatamente igual.",
+      "error": "Use to na comparação.",
+      "tts": "identical"
+    },
+    {
+      "version": 1,
+      "id": "r-9d85eacde694418e",
+      "level": "B1",
+      "en": "outdated",
+      "pt": "desatualizado",
+      "definition": "Sem mudanças recentes.",
+      "pronunciation": "aut-dêi-tid",
+      "ipa": "/ˌaʊtˈdeɪtɪd/",
+      "pos": "adjetivo",
+      "category": "Can't para dedução",
+      "example": "r-bf99b078ee314103",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outdated"
+      ],
+      "collocation": "outdated map",
+      "usage": "Sem mudanças recentes.",
+      "error": "Não significa fora de casa.",
+      "tts": "outdated"
+    },
+    {
+      "version": 1,
+      "id": "r-3adc810a3b474018",
+      "level": "B1",
+      "en": "proof",
+      "pt": "prova",
+      "definition": "Confirmação convincente.",
+      "pronunciation": "prúf",
+      "ipa": "/pruːf/",
+      "pos": "substantivo",
+      "category": "Can't para dedução",
+      "example": "r-2c3c10b098e24b5c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "proof"
+      ],
+      "collocation": "clear proof",
+      "usage": "Confirmação convincente.",
+      "error": "Não é prova escolar.",
+      "tts": "proof"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-491058b2ee7b407d",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-427798c835054211",
+      "example": "r-00bd36490f8c46c2",
+      "front": "mismatch",
+      "back": "incompatibilidade",
+      "category": "Can't para dedução",
+      "why": "Dados que não combinam."
+    },
+    {
+      "version": 1,
+      "id": "r-d5b572e0643545c3",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-5d2aa9eb10a9458d",
+      "example": "r-c12d157a772948d4",
+      "front": "duplicate",
+      "back": "cópia",
+      "category": "Can't para dedução",
+      "why": "Cópia igual."
+    },
+    {
+      "version": 1,
+      "id": "r-040f3f30f4314f90",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-c2a0241569224331",
+      "example": "r-ca961c7f8359438d",
+      "front": "genuine",
+      "back": "autêntico",
+      "category": "Can't para dedução",
+      "why": "Original e verdadeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-da952ab1fcb649bd",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-591fdee477084d61",
+      "example": "r-da306ca488ee49d7",
+      "front": "signature",
+      "back": "assinatura",
+      "category": "Can't para dedução",
+      "why": "Nome escrito à mão."
+    },
+    {
+      "version": 1,
+      "id": "r-2267d93bed5d4a65",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-e030c3220f9d4c38",
+      "example": "r-b99077a0300d4cdc",
+      "front": "timestamp",
+      "back": "registro de horário",
+      "category": "Can't para dedução",
+      "why": "Data e hora de um registro."
+    },
+    {
+      "version": 1,
+      "id": "r-3ee430afaddb417b",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-dc4c92122a804456",
+      "example": "r-021bcd15ec9a453d",
+      "front": "reflection",
+      "back": "reflexo",
+      "category": "Can't para dedução",
+      "why": "Imagem refletida."
+    },
+    {
+      "version": 1,
+      "id": "r-4534dc787b3d4e45",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-0c069387aa334d2d",
+      "example": "r-da2204f46f6b4a4b",
+      "front": "shadow",
+      "back": "sombra",
+      "category": "Can't para dedução",
+      "why": "Forma de um objeto que bloqueia luz."
+    },
+    {
+      "version": 1,
+      "id": "r-2efc8df2607e4d89",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-ff55dc23910944e0",
+      "example": "r-e2bcae5858cd4b88",
+      "front": "identical",
+      "back": "idêntico",
+      "category": "Can't para dedução",
+      "why": "Exatamente igual."
+    },
+    {
+      "version": 1,
+      "id": "r-b4eb6eac56414198",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-9d85eacde694418e",
+      "example": "r-bf99b078ee314103",
+      "front": "outdated",
+      "back": "desatualizado",
+      "category": "Can't para dedução",
+      "why": "Sem mudanças recentes."
+    },
+    {
+      "version": 1,
+      "id": "r-654965ab828c40e6",
+      "level": "B1",
+      "lesson": "b1-u08-impossible",
+      "word": "r-3adc810a3b474018",
+      "example": "r-2c3c10b098e24b5c",
+      "front": "proof",
+      "back": "prova",
+      "category": "Can't para dedução",
+      "why": "Confirmação convincente."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-205e2aeb7dca4acf",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escolha",
+      "prompt": "The label says 1990. It ___ be a photo from 1980 if the label is correct.",
+      "difficulty": 2,
+      "options": [
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-57d20f3b9a7c462d",
+        "value": "can't",
+        "variants": [],
+        "why": "As datas são incompatíveis."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impossible",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-604ad235b9214b03",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escolha",
+      "prompt": "She can't ___ in two cities at once.",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "be",
+        "being"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4946a052a595407e",
+        "value": "be",
+        "variants": [],
+        "why": "Modal pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impossible",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-364f4c1281544380",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escolha",
+      "prompt": "Which rules out a theory?",
+      "difficulty": 2,
+      "options": [
+        "That might be true.",
+        "That can't be true.",
+        "That could be true."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aa4eb4a41d2e490b",
+        "value": "That can't be true.",
+        "variants": [],
+        "why": "Exclui a hipótese."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impossible",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e4aec1ab9c04692",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escolha",
+      "prompt": "It can't ___ that much.",
+      "difficulty": 2,
+      "options": [
+        "costs",
+        "cost",
+        "to cost"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4f22c8a671514aab",
+        "value": "cost",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impossible",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd75ed6b22594844",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escolha",
+      "prompt": "Which means a prohibition on entry?",
+      "difficulty": 2,
+      "options": [
+        "It can't be him.",
+        "You mustn't enter.",
+        "You may enter."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b4cee44cc1cd48c0",
+        "value": "You mustn't enter.",
+        "variants": [],
+        "why": "Mustn't indica proibição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "impossible",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-43bc2cd75c2d47f0",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Lacuna",
+      "prompt": "He can't be ___ (swim) in this empty pool.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-33101f19af82419d",
+        "value": "swimming",
+        "variants": [],
+        "why": "Dobre m."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impossible",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70008e3b92934178",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Lacuna",
+      "prompt": "This can't ___ (belong) to Jo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-728a2e83cc3942da",
+        "value": "belong",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impossible",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2fe3174a9c44c6f",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Lacuna",
+      "prompt": "They cannot ___ (see) through that wall.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b78dbac13a2a45c0",
+        "value": "see",
+        "variants": [],
+        "why": "Base após cannot."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impossible",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4876feff71094315",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Lacuna",
+      "prompt": "The files can't ___ (be) identical.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-64b91f3dcf504a64",
+        "value": "be",
+        "variants": [],
+        "why": "Não use are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "impossible",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de7a99a76cfd4fdb",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escrita",
+      "prompt": "Corrija That can't is his voice.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a49b6e0727a4a10",
+        "value": "That can't be his voice.",
+        "variants": [],
+        "why": "Use be."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impossible",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a845ecd2b6b94b75",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escrita",
+      "prompt": "Expanda can't em This can't be right.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d2e9c31cb14f461f",
+        "value": "This cannot be right.",
+        "variants": [],
+        "why": "Cannot forma uma palavra."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impossible",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7faf15d8bf124a5f",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Escrita",
+      "prompt": "Use can't em It's impossible that she's here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dcba5aaf5e44484f",
+        "value": "She can't be here.",
+        "variants": [],
+        "why": "Exclua presença."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "impossible",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8028d5b2e724332",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Tradução",
+      "prompt": "Traduza com can't — Este não pode ser o endereço.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-692298653b364b91",
+        "value": "This can't be the address.",
+        "variants": [],
+        "why": "Use artigo definido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impossible",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b50d1930bda4473d",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Tradução",
+      "prompt": "Traduza — They can't be asleep.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-44828cb9a87b4eeb",
+        "value": "Eles não podem estar dormindo.",
+        "variants": [
+          "Elas não podem estar dormindo.",
+          "Não podem estar dormindo."
+        ],
+        "why": "Asleep descreve estado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impossible",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bc69dd44a994f6a",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-impossible",
+      "kind": "Tradução",
+      "prompt": "Traduza com can't — Não pode ser verdade.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-69efcb551d654697",
+        "value": "It can't be true.",
+        "variants": [
+          "That can't be true."
+        ],
+        "why": "Expresse impossibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "impossible",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-cb07f2a79f094028",
+    "en": "The street in the photo has a bridge. Our village has never had one, so this can't be our village.",
+    "pt": "A rua na foto tem uma ponte. Nossa vila nunca teve uma, então esta não pode ser nossa vila."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-01e64c44dfe14357",
+    "level": "B1",
+    "title": "Wrong train",
+    "en": "Our tickets say platform four and destination Oxford. This train leaves from platform four, but the driver says it goes directly to York without stopping. It can't be ours.",
+    "pt": "Nossos bilhetes dizem plataforma quatro e destino Oxford. Este trem sai da plataforma quatro, mas o condutor diz que vai direto a York sem parar. Não pode ser o nosso.",
+    "question": "Qual destino aparece nos bilhetes?",
+    "answer": {
+      "version": 1,
+      "id": "r-184a0c4e579f4226",
+      "value": "Oxford.",
+      "variants": [],
+      "why": "O anúncio indica outro destino."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O anúncio indica outro destino.",
+    "minutes": 1,
+    "vocabulary": [
+      "mismatch",
+      "duplicate",
+      "genuine",
+      "signature",
+      "timestamp",
+      "reflection",
+      "shadow",
+      "identical",
+      "outdated",
+      "proof"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-ceb1b361c67c4c9c",
+    "level": "B1",
+    "en": "That can't be Anna's bike. Hers has a basket and this one doesn't.",
+    "pt": "Não pode ser a bicicleta de Anna. A dela tem cesta e esta não.",
+    "question": "O que falta na bicicleta?",
+    "answer": {
+      "version": 1,
+      "id": "r-3f46998ce1384b34",
+      "value": "Cesta.",
+      "variants": [
+        "Uma cesta.",
+        "A basket."
+      ],
+      "why": "Basket é a diferença."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-301d99b414444767",
+    "level": "B1",
+    "prompt": "Descarte uma identidade usando uma pista.",
+    "en": "It can't be Ben. He's abroad.",
+    "pt": "Não pode ser Ben. Ele está no exterior.",
+    "criteria": [
+      "Use can't",
+      "Dê motivo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "mismatch",
+      "duplicate",
+      "genuine",
+      "signature",
+      "timestamp",
+      "reflection",
+      "shadow",
+      "identical",
+      "outdated",
+      "proof"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-98f724eb28e6459a",
+    "level": "B1",
+    "context": "Imagem",
+    "objective": "Negar possibilidades;Justificar discordância",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-72766f19710f47bc",
+        "en": "Is that our school?",
+        "pt": "É nossa escola?",
+        "speaker": "A",
+        "next": [
+          "r-ed96bcd7de124550"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ed96bcd7de124550",
+        "en": "It can't be.",
+        "pt": "Não pode ser.",
+        "speaker": "B",
+        "next": [
+          "r-bbdbf1ca316f4c5c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bbdbf1ca316f4c5c",
+        "en": "How do you know?",
+        "pt": "Como sabe?",
+        "speaker": "A",
+        "next": [
+          "r-11c22baaf7204574"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-11c22baaf7204574",
+        "en": "Ours has three floors.",
+        "pt": "A nossa tem três andares.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u08-impossible-exam",
+    "level": "B1",
+    "target": "b1-u08-impossible",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-a1807323e7874426",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "That can't ___ (mean) yes.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c2e36e1d3cd4411f",
+          "value": "mean",
+          "variants": [],
+          "why": "Use a base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f5470f86c93341a5",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer assinatura de uma carta em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7858b2f145cc413b",
+          "value": "signature",
+          "variants": [],
+          "why": "Nome escrito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0c83fc872c86472b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "This key can't be mine. Mine is silver. Qual é a cor da minha chave?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e556043b69e54f55",
+          "value": "Prata.",
+          "variants": [
+            "Prateada.",
+            "Silver."
+          ],
+          "why": "Mine substitui my key."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7009c367f5bf4560",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Negue uma hipótese sobre uma foto.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-02c273ecb2d145b8",
+          "value": "It can't be winter. The trees are in flower.",
+          "variants": [],
+          "why": "Fundamente a inferência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-49174d4c930044cd",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — This can't be my seat.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c09ece20fef74871",
+          "value": "Este não pode ser meu lugar.",
+          "variants": [
+            "Esse não pode ser meu assento.",
+            "Este não pode ser o meu assento."
+          ],
+          "why": "My indica posse."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ab1b04e0bd7644b3",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual número era esperado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-40227ba0d5444a61",
+          "value": "12",
+          "variants": [
+            "Doze."
+          ],
+          "why": "Twelve era o esperado."
+        },
+        "source": "It can't be room twenty. We booked room twelve."
+      },
+      {
+        "version": 1,
+        "id": "r-4aa80a525c834e75",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Questione um preço incompatível.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7c9b208357d44016",
+          "value": "That can't cost a thousand dollars. Is the label correct?",
+          "variants": [],
+          "why": "Deduza e confirme."
+        }
+      }
+    ]
+  }
+}

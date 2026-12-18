@@ -1,0 +1,82 @@
+{
+  "id": "b1-text-the-other-side-of-the-desk",
+  "version": 1,
+  "level": "B1",
+  "name": "The Other Side of the Desk",
+  "theme": "Trabalho",
+  "size": "Muito curto",
+  "counts": [
+    31,
+    32
+  ],
+  "title": "The Other Side of the Desk",
+  "genre": "Depoimento",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 31,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-the-other-side-of-the-desk-dc6a61f2",
+        "version": 1,
+        "en": "I usually interview new staff, but this week I'm applying for a job myself. I'd forgotten how nervous candidates feel.",
+        "pt": "Normalmente entrevisto novos funcionários, mas esta semana eu mesma estou me candidatando a um emprego. Tinha esquecido como os candidatos ficam nervosos.",
+        "alternatives": [
+          "Normalmente entrevisto novos funcionários, mas esta semana eu mesma estou me candidatando a um emprego. Eu havia esquecido como os candidatos ficam nervosos."
+        ],
+        "english": [
+          "I usually interview new staff, but this week I'm applying for a job myself. I had forgotten how nervous candidates feel."
+        ],
+        "synonyms": [
+          [
+            "candidates",
+            "candidatos"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Usually marca a rotina. This week limita a troca de papéis ao período atual."
+      },
+      {
+        "id": "b1-text-the-other-side-of-the-desk-b527fed4",
+        "version": 1,
+        "en": "Now I explain each step to every candidate before we begin.",
+        "pt": "Agora explico cada etapa a cada candidato antes de começarmos.",
+        "alternatives": [
+          "Agora explico cada passo a cada candidato antes de começarmos."
+        ],
+        "english": [
+          "Now I explain each step to every candidate before we start."
+        ],
+        "synonyms": [
+          [
+            "each step",
+            "cada etapa"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "O presente simples descreve a nova prática habitual."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "candidates · candidatos",
+    "each step · cada etapa"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-the-other-side-of-the-desk-question",
+      "version": 1,
+      "prompt": "O que a narradora mudou nas entrevistas?",
+      "value": "Passou a explicar as etapas antes de começar.",
+      "variants": [],
+      "why": "A experiência como candidata mostrou que saber o que esperar ajuda."
+    }
+  ]
+}

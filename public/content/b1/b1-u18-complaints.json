@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u18-complaints",
+  "level": "B1",
+  "unit": "b1-u18",
+  "title": "Requests and Complaints",
+  "pt": "Produtos com defeito",
+  "objectives": [
+    "Relatar fatos",
+    "Pedir solução"
+  ],
+  "requires": [
+    "b1-u18-email"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-9274edba7d5a4e75",
+      "title": "Para que serve",
+      "body": "I ordered two lamps, but only one arrived apresenta um problema verificável. Em vez de começar com uma acusação, indique o pedido, a data e a diferença entre o esperado e o recebido."
+    },
+    {
+      "version": 1,
+      "id": "r-b906bbcd71b6472c",
+      "title": "Como usar",
+      "body": "Use Could you send the missing item? para uma ação. I'd like a refund pede devolução do dinheiro. Se quiser trocar o produto, prefira a replacement. Would it be possible to exchange it? oferece espaço para negociação."
+    },
+    {
+      "version": 1,
+      "id": "r-81de1ec90c9d49ec",
+      "title": "Compare e pratique",
+      "body": "Compare I haven't received it yet, que liga a espera ao presente, com I received it on Monday, que situa a entrega. Termine com um prazo razoável para resposta e confira se a solução pedida está clara."
+    }
+  ],
+  "table": [
+    [
+      "I ordered",
+      "pedi"
+    ],
+    [
+      "I received",
+      "recebi"
+    ],
+    [
+      "I'd like",
+      "gostaria"
+    ],
+    [
+      "could you check?",
+      "poderia conferir?"
+    ]
+  ],
+  "summary": "Explique o problema antes de pedir uma solução.",
+  "mistakes": [
+    "Não use complain como substantivo.",
+    "Não confunda refund e replacement."
+  ],
+  "expressions": [
+    "order number",
+    "proof of purchase",
+    "by Friday"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f37feef524a44b97",
+      "en": "I'd like to make a complaint.",
+      "pt": "Gostaria de fazer uma reclamação."
+    },
+    {
+      "version": 1,
+      "id": "r-e3ed946f0f5c42cc",
+      "en": "The charger is faulty.",
+      "pt": "O carregador tem defeito."
+    },
+    {
+      "version": 1,
+      "id": "r-b206cb8420e441d0",
+      "en": "The box arrived damaged.",
+      "pt": "A caixa chegou danificada."
+    },
+    {
+      "version": 1,
+      "id": "r-8bf302c8273f4af1",
+      "en": "Could you send a replacement?",
+      "pt": "Pode enviar outro no lugar?"
+    },
+    {
+      "version": 1,
+      "id": "r-3ef7883b51d54c07",
+      "en": "It's under warranty.",
+      "pt": "Está na garantia."
+    },
+    {
+      "version": 1,
+      "id": "r-fde2e8636a354516",
+      "en": "I kept the receipt.",
+      "pt": "Guardei o recibo."
+    },
+    {
+      "version": 1,
+      "id": "r-c2f39908714c463f",
+      "en": "One part is missing.",
+      "pt": "Falta uma peça."
+    },
+    {
+      "version": 1,
+      "id": "r-ee20ed50b18a4cbd",
+      "en": "Can I exchange this for a smaller one?",
+      "pt": "Posso trocar por um menor?"
+    },
+    {
+      "version": 1,
+      "id": "r-1c9ce592e4eb4636",
+      "en": "We resolved the issue.",
+      "pt": "Resolvemos a questão."
+    },
+    {
+      "version": 1,
+      "id": "r-c0044d1e497d4a7d",
+      "en": "Sorry for the inconvenience.",
+      "pt": "Desculpe pelo transtorno."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f7520e037bd34e6f",
+      "level": "B1",
+      "en": "complaint",
+      "pt": "reclamação",
+      "definition": "Registro de problema.",
+      "pronunciation": "cam-plêint",
+      "ipa": "/kəmˈpleɪnt/",
+      "pos": "substantivo",
+      "category": "Requests and Complaints",
+      "example": "r-f37feef524a44b97",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "complaint"
+      ],
+      "collocation": "make a complaint",
+      "usage": "Registro de problema.",
+      "error": "Complain é verbo.",
+      "tts": "complaint"
+    },
+    {
+      "version": 1,
+      "id": "r-626675fdca5c4423",
+      "level": "B1",
+      "en": "faulty",
+      "pt": "com defeito",
+      "definition": "Que não funciona direito.",
+      "pronunciation": "fól-ti",
+      "ipa": "/ˈfɔlti/",
+      "pos": "adjetivo",
+      "category": "Requests and Complaints",
+      "example": "r-e3ed946f0f5c42cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "faulty"
+      ],
+      "collocation": "faulty charger",
+      "usage": "Que não funciona direito.",
+      "error": "Não indica culpa pessoal.",
+      "tts": "faulty"
+    },
+    {
+      "version": 1,
+      "id": "r-69387d6547e6425e",
+      "level": "B1",
+      "en": "damaged",
+      "pt": "danificado",
+      "definition": "Com dano físico.",
+      "pronunciation": "dé-midjd",
+      "ipa": "/ˈdæmɪdʒd/",
+      "pos": "adjetivo",
+      "category": "Requests and Complaints",
+      "example": "r-b206cb8420e441d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "damaged"
+      ],
+      "collocation": "damaged box",
+      "usage": "Com dano físico.",
+      "error": "Damage também é verbo.",
+      "tts": "damaged"
+    },
+    {
+      "version": 1,
+      "id": "r-e2e43ad785bd4fd8",
+      "level": "B1",
+      "en": "replacement",
+      "pt": "substituto",
+      "definition": "Produto em substituição.",
+      "pronunciation": "ri-plêis-ment",
+      "ipa": "/rɪˈpleɪsmənt/",
+      "pos": "substantivo",
+      "category": "Requests and Complaints",
+      "example": "r-8bf302c8273f4af1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "replacement"
+      ],
+      "collocation": "send a replacement",
+      "usage": "Produto em substituição.",
+      "error": "Não é reembolso.",
+      "tts": "replacement"
+    },
+    {
+      "version": 1,
+      "id": "r-dad040be9f494cfd",
+      "level": "B1",
+      "en": "warranty",
+      "pt": "garantia",
+      "definition": "Cobertura do produto.",
+      "pronunciation": "uó-ran-ti",
+      "ipa": "/ˈwɔrənti/",
+      "pos": "substantivo",
+      "category": "Requests and Complaints",
+      "example": "r-3ef7883b51d54c07",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "warranty"
+      ],
+      "collocation": "under warranty",
+      "usage": "Cobertura do produto.",
+      "error": "Use under.",
+      "tts": "warranty"
+    },
+    {
+      "version": 1,
+      "id": "r-ff03ffd957a049f0",
+      "level": "B1",
+      "en": "receipt",
+      "pt": "recibo",
+      "definition": "Comprovante de pagamento.",
+      "pronunciation": "ri-sít",
+      "ipa": "/rɪˈsit/",
+      "pos": "substantivo",
+      "category": "Requests and Complaints",
+      "example": "r-fde2e8636a354516",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receipt"
+      ],
+      "collocation": "keep a receipt",
+      "usage": "Comprovante de pagamento.",
+      "error": "P mudo.",
+      "tts": "receipt"
+    },
+    {
+      "version": 1,
+      "id": "r-aa4fb6699ee0412b",
+      "level": "B1",
+      "en": "missing",
+      "pt": "faltando",
+      "definition": "Ausente.",
+      "pronunciation": "mí-sing",
+      "ipa": "/ˈmɪsɪŋ/",
+      "pos": "adjetivo",
+      "category": "Requests and Complaints",
+      "example": "r-c2f39908714c463f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "missing"
+      ],
+      "collocation": "missing part",
+      "usage": "Ausente.",
+      "error": "Não implica roubo.",
+      "tts": "missing"
+    },
+    {
+      "version": 1,
+      "id": "r-34970d58e4e24a7c",
+      "level": "B1",
+      "en": "exchange",
+      "pt": "trocar",
+      "definition": "Substituir por outro.",
+      "pronunciation": "iks-tchêindj",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "verbo",
+      "category": "Requests and Complaints",
+      "example": "r-ee20ed50b18a4cbd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exchange"
+      ],
+      "collocation": "exchange an item",
+      "usage": "Substituir por outro.",
+      "error": "Use for antes do novo item.",
+      "tts": "exchange"
+    },
+    {
+      "version": 1,
+      "id": "r-0c0f9e20d25e4e03",
+      "level": "B1",
+      "en": "resolve",
+      "pt": "resolver",
+      "definition": "Solucionar problema.",
+      "pronunciation": "ri-zólv",
+      "ipa": "/rɪˈzɑlv/",
+      "pos": "verbo",
+      "category": "Requests and Complaints",
+      "example": "r-1c9ce592e4eb4636",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resolve"
+      ],
+      "collocation": "resolve an issue",
+      "usage": "Solucionar problema.",
+      "error": "Não é sempre decidir.",
+      "tts": "resolve"
+    },
+    {
+      "version": 1,
+      "id": "r-077902ff884d4b44",
+      "level": "B1",
+      "en": "inconvenience",
+      "pt": "transtorno",
+      "definition": "Dificuldade causada.",
+      "pronunciation": "in-can-ví-nians",
+      "ipa": "/ˌɪnkənˈvinjəns/",
+      "pos": "substantivo",
+      "category": "Requests and Complaints",
+      "example": "r-c0044d1e497d4a7d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inconvenience"
+      ],
+      "collocation": "cause inconvenience",
+      "usage": "Dificuldade causada.",
+      "error": "Não confunda com convenience.",
+      "tts": "inconvenience"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c0bb35a8c34d4781",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-f7520e037bd34e6f",
+      "example": "r-f37feef524a44b97",
+      "front": "complaint",
+      "back": "reclamação",
+      "category": "Requests and Complaints",
+      "why": "Registro de problema."
+    },
+    {
+      "version": 1,
+      "id": "r-c4d085b053834521",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-626675fdca5c4423",
+      "example": "r-e3ed946f0f5c42cc",
+      "front": "faulty",
+      "back": "com defeito",
+      "category": "Requests and Complaints",
+      "why": "Que não funciona direito."
+    },
+    {
+      "version": 1,
+      "id": "r-88682875304749b8",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-69387d6547e6425e",
+      "example": "r-b206cb8420e441d0",
+      "front": "damaged",
+      "back": "danificado",
+      "category": "Requests and Complaints",
+      "why": "Com dano físico."
+    },
+    {
+      "version": 1,
+      "id": "r-5f1b35b867cb489a",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-e2e43ad785bd4fd8",
+      "example": "r-8bf302c8273f4af1",
+      "front": "replacement",
+      "back": "substituto",
+      "category": "Requests and Complaints",
+      "why": "Produto em substituição."
+    },
+    {
+      "version": 1,
+      "id": "r-a19859dc12f047c1",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-dad040be9f494cfd",
+      "example": "r-3ef7883b51d54c07",
+      "front": "warranty",
+      "back": "garantia",
+      "category": "Requests and Complaints",
+      "why": "Cobertura do produto."
+    },
+    {
+      "version": 1,
+      "id": "r-634d93460f35490d",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-ff03ffd957a049f0",
+      "example": "r-fde2e8636a354516",
+      "front": "receipt",
+      "back": "recibo",
+      "category": "Requests and Complaints",
+      "why": "Comprovante de pagamento."
+    },
+    {
+      "version": 1,
+      "id": "r-92b0751d456a4659",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-aa4fb6699ee0412b",
+      "example": "r-c2f39908714c463f",
+      "front": "missing",
+      "back": "faltando",
+      "category": "Requests and Complaints",
+      "why": "Ausente."
+    },
+    {
+      "version": 1,
+      "id": "r-a126917f8cff4e14",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-34970d58e4e24a7c",
+      "example": "r-ee20ed50b18a4cbd",
+      "front": "exchange",
+      "back": "trocar",
+      "category": "Requests and Complaints",
+      "why": "Substituir por outro."
+    },
+    {
+      "version": 1,
+      "id": "r-8d54856ca62b4b3c",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-0c0f9e20d25e4e03",
+      "example": "r-1c9ce592e4eb4636",
+      "front": "resolve",
+      "back": "resolver",
+      "category": "Requests and Complaints",
+      "why": "Solucionar problema."
+    },
+    {
+      "version": 1,
+      "id": "r-0b2bcbfc2b9847f7",
+      "level": "B1",
+      "lesson": "b1-u18-complaints",
+      "word": "r-077902ff884d4b44",
+      "example": "r-c0044d1e497d4a7d",
+      "front": "inconvenience",
+      "back": "transtorno",
+      "category": "Requests and Complaints",
+      "why": "Dificuldade causada."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4223f266582443ac",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escolha",
+      "prompt": "I'd like to make a ___.",
+      "difficulty": 2,
+      "options": [
+        "complain",
+        "complaint",
+        "complained"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f9cd63dce50d4fb8",
+        "value": "complaint",
+        "variants": [],
+        "why": "Nome após artigo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "complaints",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5374d741a0d04d3d",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escolha",
+      "prompt": "I want my money back. I'd like a ___.",
+      "difficulty": 2,
+      "options": [
+        "refund",
+        "replacement",
+        "receipt"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-836ffdc07025429a",
+        "value": "refund",
+        "variants": [],
+        "why": "Dinheiro devolvido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "complaints",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aeca7103923f4dd7",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escolha",
+      "prompt": "Could you ___ the order?",
+      "difficulty": 2,
+      "options": [
+        "checked",
+        "checks",
+        "check"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7f5b94fcbbef49d2",
+        "value": "check",
+        "variants": [],
+        "why": "Modal pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "complaints",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dad4b2968c8a4ac0",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escolha",
+      "prompt": "It's ___ warranty.",
+      "difficulty": 2,
+      "options": [
+        "on",
+        "under",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d03567128f9844b7",
+        "value": "under",
+        "variants": [],
+        "why": "Expressão fixa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "complaints",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a79c9753fba44762",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escolha",
+      "prompt": "Qual relata um fato específico?",
+      "difficulty": 2,
+      "options": [
+        "One cable is missing.",
+        "Terrible service!",
+        "What a mess!"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1269d33c9b034c34",
+        "value": "One cable is missing.",
+        "variants": [],
+        "why": "Identifica peça."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "complaints",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a922791ce5c34e2e",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Lacuna",
+      "prompt": "Complete a ___ charger com adjetivo de fault.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d423c8c473a46a8",
+        "value": "faulty",
+        "variants": [],
+        "why": "Acrescente y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "complaints",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9682ca84ecf84544",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Lacuna",
+      "prompt": "Use receive em I haven't ___ my order yet.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e3f9b6079dc54f14",
+        "value": "received",
+        "variants": [],
+        "why": "Particípio regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "complaints",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f502551b2c84e38",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Lacuna",
+      "prompt": "Exchange this ___ a larger one. Use preposição.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4e6e2de7b8f4feb",
+        "value": "for",
+        "variants": [],
+        "why": "Objeto novo após for."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "complaints",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2d7bf873c004506",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Lacuna",
+      "prompt": "Use arrive no passado em The parcel ___ damaged.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5b2d65ebc2ee4f14",
+        "value": "arrived",
+        "variants": [],
+        "why": "Regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "complaints",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7f3fbf339c44992",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escrita",
+      "prompt": "Corrija I'd like to make a complain.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f8cf73a729a742b9",
+        "value": "I'd like to make a complaint.",
+        "variants": [],
+        "why": "Use substantivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "complaints",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bec4b4b665d848d2",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escrita",
+      "prompt": "Comece Send a replacement com Could you.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5ef2c6cbf5ce464e",
+        "value": "Could you send a replacement?",
+        "variants": [],
+        "why": "Pedido cortês."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "complaints",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc4e743958ec45a0",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Escrita",
+      "prompt": "Negue I have received it com haven't e acrescente yet.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6d4addc51d7a4b5f",
+        "value": "I haven't received it yet.",
+        "variants": [],
+        "why": "Yet ao fim."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "complaints",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-afb781e8b65d4bfc",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Tradução",
+      "prompt": "Traduza — One part is missing.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d123cdb6af347cb",
+        "value": "Falta uma peça.",
+        "variants": [
+          "Uma peça está faltando.",
+          "Está faltando uma peça."
+        ],
+        "why": "Missing indica ausência."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "complaints",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9f8bb2a0015465a",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Tradução",
+      "prompt": "Traduza com would like — Gostaria de um reembolso.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-89c3fafd8e8246cf",
+        "value": "I would like a refund.",
+        "variants": [
+          "I'd like a refund."
+        ],
+        "why": "Refund é dinheiro."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "complaints",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fc5119165df46be",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-complaints",
+      "kind": "Tradução",
+      "prompt": "Traduza — Is it under warranty?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f018b85dd3444368",
+        "value": "Está na garantia?",
+        "variants": [
+          "Está dentro da garantia?"
+        ],
+        "why": "Under warranty."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "complaints",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-94ff2a2b9af243b2",
+    "en": "The box was damaged, but the lamp works. Could you replace only the missing cable?",
+    "pt": "A caixa estava danificada, mas a lâmpada funciona. Poderiam repor só o cabo que falta?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-36d25c284ee64bc8",
+    "level": "B1",
+    "title": "Wrong size",
+    "en": "I ordered a medium shirt for a school event. The label says medium, but the measurements match the small size on your website. Could I exchange it for a large one before next Saturday?",
+    "pt": "Pedi uma camisa média para um evento escolar. A etiqueta diz média, mas as medidas correspondem ao tamanho pequeno no site. Posso trocar por uma grande antes do próximo sábado?",
+    "question": "Qual tamanho a pessoa quer receber agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-47aa720d8eea440d",
+      "value": "Grande.",
+      "variants": [
+        "G.",
+        "Large."
+      ],
+      "why": "Large é a troca desejada."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Large é a troca desejada.",
+    "minutes": 1,
+    "vocabulary": [
+      "complaint",
+      "faulty",
+      "damaged",
+      "replacement",
+      "warranty",
+      "receipt",
+      "missing",
+      "exchange",
+      "resolve",
+      "inconvenience"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0ef28dd25ca3414a",
+    "level": "B1",
+    "en": "I don't need another charger. I'd prefer a refund.",
+    "pt": "Não preciso de outro carregador. Prefiro um reembolso.",
+    "question": "Que solução prefere?",
+    "answer": {
+      "version": 1,
+      "id": "r-aa45c448dce84bfe",
+      "value": "Reembolso.",
+      "variants": [
+        "Um reembolso."
+      ],
+      "why": "Prefer aponta a escolha."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b0aeb8ec7ac0408c",
+    "level": "B1",
+    "prompt": "Relate uma entrega incompleta e proponha solução.",
+    "en": "I ordered three cups but received two. Could you send the missing cup?",
+    "pt": "Pedi três xícaras, mas recebi duas. Poderiam enviar a que falta?",
+    "criteria": [
+      "Compare quantidades",
+      "Peça ação"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "complaint",
+      "faulty",
+      "damaged",
+      "replacement",
+      "warranty",
+      "receipt",
+      "missing",
+      "exchange",
+      "resolve",
+      "inconvenience"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d65451690c9c44f5",
+    "level": "B1",
+    "context": "Na loja",
+    "objective": "Relatar fatos;Pedir solução",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-61a20249f6774e13",
+        "en": "Do you have the receipt?",
+        "pt": "Tem o recibo?",
+        "speaker": "A",
+        "next": [
+          "r-8845190baa5b46af"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8845190baa5b46af",
+        "en": "Yes, here it is.",
+        "pt": "Sim, aqui está.",
+        "speaker": "B",
+        "next": [
+          "r-8e45e50d664c431f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8e45e50d664c431f",
+        "en": "Would you like a refund?",
+        "pt": "Quer reembolso?",
+        "speaker": "A",
+        "next": [
+          "r-702a3ce12fae4956"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-702a3ce12fae4956",
+        "en": "A replacement, please.",
+        "pt": "Outro produto, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u18-complaints-exam",
+    "level": "B1",
+    "target": "b1-u18-complaints",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-8f8623958715492f",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Could you ___ (replace) this cable?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-595c1ce75e294874",
+          "value": "replace",
+          "variants": [],
+          "why": "Use base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-afe5e1d55ec74110",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer com defeito usando fault como base?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d320c308e58d4911",
+          "value": "faulty",
+          "variants": [],
+          "why": "Adjetivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bc170bae7ef04456",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I asked for a replacement, not a refund. A pessoa quer dinheiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f5536a912808440a",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Quer outro item."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f2c7680152f34dc0",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma reclamação sobre um livro danificado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-fcbac953858f4a9e",
+          "value": "My book arrived damaged. Could you replace it?",
+          "variants": [],
+          "why": "Fato e pedido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d6b5f74c989447e0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I kept the receipt.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8cca67e83f9e445f",
+          "value": "Guardei o recibo.",
+          "variants": [
+            "Eu guardei o recibo."
+          ],
+          "why": "Kept é passado de keep."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b1727b7b79414170",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que peça falta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7b5347f5177c48c7",
+          "value": "Um parafuso.",
+          "variants": [
+            "Parafuso."
+          ],
+          "why": "Screw significa parafuso."
+        },
+        "source": "The chair arrived without a screw. Can you send one?"
+      },
+      {
+        "version": 1,
+        "id": "r-fee96fd33beb45ef",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça uma troca de tamanho.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-648a033b0c03419e",
+          "value": "Could I exchange this for a larger size?",
+          "variants": [],
+          "why": "Use exchange e for."
+        }
+      }
+    ]
+  }
+}

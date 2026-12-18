@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "b2-u05-exam",
+  "level": "B2",
+  "target": "b2-u05",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-dda6144f88624836",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Correct the passive — The parcel may have been took upstairs.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4b4352daf7ac4d2f",
+        "value": "The parcel may have been taken upstairs.",
+        "variants": [],
+        "why": "Particípio taken."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6ec97d1481fd40bc",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Give the adjective meaning possible to avoid beginning with p.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ff4cf84b85664f20",
+        "value": "preventable",
+        "variants": [],
+        "why": "Ação evitável."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3129e719c25d4cb0",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We needn't have bought tickets because admission was free. Were tickets purchased?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e495b6386de648b0",
+        "value": "Yes.",
+        "variants": [
+          "Yes, they were."
+        ],
+        "why": "A compra ocorreu sem necessidade."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-98888f31f8bc4532",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Explain an unanswered call with two possibilities and no accusation.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-59d07a2498f14589",
+        "value": "She might have been driving or her phone may have been switched off.",
+        "variants": [],
+        "why": "Use formas plausíveis e distintas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a55b2634def54766",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com can't — Ele não pode ter feito isso sozinho.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e4cd94a32b894f8b",
+        "value": "He can't have done it alone.",
+        "variants": [
+          "He can't have done that alone.",
+          "He cannot have done it alone.",
+          "He can't have done it by himself."
+        ],
+        "why": "Dedução negativa forte."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6144bebc619146ca",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "What should have been checked before departure?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4c1374dafa5148f6",
+        "value": "The departure time.",
+        "variants": [
+          "Departure time.",
+          "The time."
+        ],
+        "why": "Horário era o dado ignorado."
+      },
+      "source": "We checked the platform twice, but we should have checked the departure time as well."
+    },
+    {
+      "version": 1,
+      "id": "r-c62c47424ffa4eca",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Describe a regretted decision and an unused opportunity.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-42daa8086ca848c3",
+        "value": "I shouldn't have rushed. I could have asked a colleague for help, but I didn't.",
+        "variants": [],
+        "why": "Combine should e could com desfecho explícito."
+      }
+    }
+  ]
+}

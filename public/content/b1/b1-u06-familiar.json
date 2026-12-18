@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u06-familiar",
+  "level": "B1",
+  "unit": "b1-u06",
+  "title": "Be Used To",
+  "pt": "Novo trabalho",
+  "objectives": [
+    "Descrever familiaridade",
+    "Usar substantivos e gerúndios"
+  ],
+  "requires": [
+    "b1-u06-contrast"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1a3e29063bce4414",
+      "title": "Para que serve",
+      "body": "I'm used to the noise significa que o barulho já é familiar. A frase descreve o estado de adaptação atual. I used to work in silence descreve uma rotina antiga."
+    },
+    {
+      "version": 1,
+      "id": "r-8dfcd71b463d4494",
+      "title": "Como usar",
+      "body": "Em be used to, to é preposição. Por isso, pode ser seguido por um nome, um pronome ou um verbo em ing. Compare I'm used to shifts, I'm used to them e I'm used to working late."
+    },
+    {
+      "version": 1,
+      "id": "r-215b52cb89cd44f9",
+      "title": "Compare e pratique",
+      "body": "Mude be para indicar tempo, pergunta ou negação. She wasn't used to the noise. Are you used to working nights? Na resposta curta, use Yes, I am ou No, I'm not."
+    }
+  ],
+  "table": [
+    [
+      "I'm used to it",
+      "estou acostumado a isso"
+    ],
+    [
+      "she's used to driving",
+      "ela está acostumada a dirigir"
+    ],
+    [
+      "we weren't used to it",
+      "não estávamos acostumados a isso"
+    ]
+  ],
+  "summary": "Be used to indica familiaridade, não hábito abandonado.",
+  "mistakes": [
+    "Não use I'm used to drive para familiaridade.",
+    "Não omita be."
+  ],
+  "expressions": [
+    "used to it",
+    "used to working",
+    "not used to crowds"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2350d5e4376841fb",
+      "en": "I'm used to a heavy workload.",
+      "pt": "Estou acostumado a muito trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-b1a5f877cbfd488c",
+      "en": "She's used to the night shift.",
+      "pt": "Ela está acostumada ao turno da noite."
+    },
+    {
+      "version": 1,
+      "id": "r-4f22675f8305479a",
+      "en": "Commuters are used to delays.",
+      "pt": "Passageiros habituais estão acostumados a atrasos."
+    },
+    {
+      "version": 1,
+      "id": "r-d0c8cb8d45334498",
+      "en": "I'm used to wearing a headset.",
+      "pt": "Estou acostumado a usar fone com microfone."
+    },
+    {
+      "version": 1,
+      "id": "r-0e61865886164e7f",
+      "en": "They're used to background music.",
+      "pt": "Estão acostumados à música ambiente."
+    },
+    {
+      "version": 1,
+      "id": "r-b37bf4ccbf53458b",
+      "en": "We're used to working under pressure.",
+      "pt": "Estamos acostumados a trabalhar sob pressão."
+    },
+    {
+      "version": 1,
+      "id": "r-c8337bb312244bea",
+      "en": "He's used to tight deadlines.",
+      "pt": "Ele está acostumado a prazos apertados."
+    },
+    {
+      "version": 1,
+      "id": "r-85873900067b45ab",
+      "en": "I'm used to multitasking.",
+      "pt": "Estou acostumado a fazer várias tarefas ao mesmo tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-e84a820563b24745",
+      "en": "Are you used to interruptions?",
+      "pt": "Está acostumado a interrupções?"
+    },
+    {
+      "version": 1,
+      "id": "r-aa37a347d22441d6",
+      "en": "We're used to an open-plan office.",
+      "pt": "Estamos acostumados a um escritório sem divisórias."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-0376fdac3e8b4e2e",
+      "level": "B1",
+      "en": "workload",
+      "pt": "carga de trabalho",
+      "definition": "Volume de tarefas.",
+      "pronunciation": "uârk-loud",
+      "ipa": "/ˈwɝkloʊd/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-2350d5e4376841fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "workload"
+      ],
+      "collocation": "heavy workload",
+      "usage": "Volume de tarefas.",
+      "error": "Não indica salário.",
+      "tts": "workload"
+    },
+    {
+      "version": 1,
+      "id": "r-ea1018f0429c4c36",
+      "level": "B1",
+      "en": "night shift",
+      "pt": "turno da noite",
+      "definition": "Horário noturno de trabalho.",
+      "pronunciation": "náit chift",
+      "ipa": "/naɪt ʃɪft/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-b1a5f877cbfd488c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "night shift"
+      ],
+      "collocation": "work the night shift",
+      "usage": "Horário noturno de trabalho.",
+      "error": "Use the para turno específico.",
+      "tts": "night shift"
+    },
+    {
+      "version": 1,
+      "id": "r-c2e0071d834045cc",
+      "level": "B1",
+      "en": "commuter",
+      "pt": "passageiro habitual",
+      "definition": "Pessoa que se desloca regularmente.",
+      "pronunciation": "ca-miú-ter",
+      "ipa": "/kəˈmjutɚ/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-4f22675f8305479a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "commuter"
+      ],
+      "collocation": "daily commuter",
+      "usage": "Pessoa que se desloca regularmente.",
+      "error": "Commute é o trajeto.",
+      "tts": "commuter"
+    },
+    {
+      "version": 1,
+      "id": "r-23cf4c72588b4800",
+      "level": "B1",
+      "en": "headset",
+      "pt": "fone com microfone",
+      "definition": "Equipamento de comunicação.",
+      "pronunciation": "héd-sét",
+      "ipa": "/ˈhɛdsɛt/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-d0c8cb8d45334498",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "headset"
+      ],
+      "collocation": "wear a headset",
+      "usage": "Equipamento de comunicação.",
+      "error": "Não significa penteado.",
+      "tts": "headset"
+    },
+    {
+      "version": 1,
+      "id": "r-6abb867e64794b1a",
+      "level": "B1",
+      "en": "background music",
+      "pt": "música ambiente",
+      "definition": "Música secundária.",
+      "pronunciation": "bék-graund miú-zik",
+      "ipa": "/ˈbækɡraʊnd ˈmjuzɪk/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-0e61865886164e7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "background music"
+      ],
+      "collocation": "soft background music",
+      "usage": "Música secundária.",
+      "error": "Music não recebe s aqui.",
+      "tts": "background music"
+    },
+    {
+      "version": 1,
+      "id": "r-51c33b1294ec43cf",
+      "level": "B1",
+      "en": "pressure",
+      "pt": "pressão",
+      "definition": "Exigência intensa.",
+      "pronunciation": "pré-cher",
+      "ipa": "/ˈprɛʃɚ/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-b37bf4ccbf53458b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pressure"
+      ],
+      "collocation": "under pressure",
+      "usage": "Exigência intensa.",
+      "error": "Use under com pressão profissional.",
+      "tts": "pressure"
+    },
+    {
+      "version": 1,
+      "id": "r-9000d8d2f08446a8",
+      "level": "B1",
+      "en": "deadline",
+      "pt": "prazo final",
+      "definition": "Limite de entrega.",
+      "pronunciation": "déd-lain",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-c8337bb312244bea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deadline"
+      ],
+      "collocation": "tight deadline",
+      "usage": "Limite de entrega.",
+      "error": "Não significa horário inicial.",
+      "tts": "deadline"
+    },
+    {
+      "version": 1,
+      "id": "r-c6d3f3749fda4857",
+      "level": "B1",
+      "en": "multitask",
+      "pt": "fazer várias tarefas ao mesmo tempo",
+      "definition": "Alternar tarefas simultâneas.",
+      "pronunciation": "mâl-ti-tésk",
+      "ipa": "/ˌmʌltiˈtæsk/",
+      "pos": "verbo",
+      "category": "Be Used To",
+      "example": "r-85873900067b45ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "multitask"
+      ],
+      "collocation": "multitask at work",
+      "usage": "Alternar tarefas simultâneas.",
+      "error": "Após be used to use multitasking.",
+      "tts": "multitask"
+    },
+    {
+      "version": 1,
+      "id": "r-4ebdc4adbba14d1c",
+      "level": "B1",
+      "en": "interruptions",
+      "pt": "interrupções",
+      "definition": "Pausas causadas por interferências.",
+      "pronunciation": "in-ta-râp-chanz",
+      "ipa": "/ˌɪntəˈrʌpʃənz/",
+      "pos": "substantivo",
+      "category": "Be Used To",
+      "example": "r-e84a820563b24745",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "interruptions"
+      ],
+      "collocation": "frequent interruptions",
+      "usage": "Pausas causadas por interferências.",
+      "error": "Singular interruption.",
+      "tts": "interruptions"
+    },
+    {
+      "version": 1,
+      "id": "r-044512567098474d",
+      "level": "B1",
+      "en": "open-plan",
+      "pt": "sem divisórias",
+      "definition": "Ambiente compartilhado aberto.",
+      "pronunciation": "ôu-pen-plén",
+      "ipa": "/ˌoʊpənˈplæn/",
+      "pos": "adjetivo",
+      "category": "Be Used To",
+      "example": "r-aa37a347d22441d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "open-plan"
+      ],
+      "collocation": "open-plan office",
+      "usage": "Ambiente compartilhado aberto.",
+      "error": "Não é necessariamente ao ar livre.",
+      "tts": "open-plan"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5c9581b8b77a4b3f",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-0376fdac3e8b4e2e",
+      "example": "r-2350d5e4376841fb",
+      "front": "workload",
+      "back": "carga de trabalho",
+      "category": "Be Used To",
+      "why": "Volume de tarefas."
+    },
+    {
+      "version": 1,
+      "id": "r-8863d5ee068b4d80",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-ea1018f0429c4c36",
+      "example": "r-b1a5f877cbfd488c",
+      "front": "night shift",
+      "back": "turno da noite",
+      "category": "Be Used To",
+      "why": "Horário noturno de trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-96676525e54b4191",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-c2e0071d834045cc",
+      "example": "r-4f22675f8305479a",
+      "front": "commuter",
+      "back": "passageiro habitual",
+      "category": "Be Used To",
+      "why": "Pessoa que se desloca regularmente."
+    },
+    {
+      "version": 1,
+      "id": "r-2a6c32a4bd1d47c3",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-23cf4c72588b4800",
+      "example": "r-d0c8cb8d45334498",
+      "front": "headset",
+      "back": "fone com microfone",
+      "category": "Be Used To",
+      "why": "Equipamento de comunicação."
+    },
+    {
+      "version": 1,
+      "id": "r-6badf04cc7f84c80",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-6abb867e64794b1a",
+      "example": "r-0e61865886164e7f",
+      "front": "background music",
+      "back": "música ambiente",
+      "category": "Be Used To",
+      "why": "Música secundária."
+    },
+    {
+      "version": 1,
+      "id": "r-2a829b5c441c4f4c",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-51c33b1294ec43cf",
+      "example": "r-b37bf4ccbf53458b",
+      "front": "pressure",
+      "back": "pressão",
+      "category": "Be Used To",
+      "why": "Exigência intensa."
+    },
+    {
+      "version": 1,
+      "id": "r-a56542e14dd94e94",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-9000d8d2f08446a8",
+      "example": "r-c8337bb312244bea",
+      "front": "deadline",
+      "back": "prazo final",
+      "category": "Be Used To",
+      "why": "Limite de entrega."
+    },
+    {
+      "version": 1,
+      "id": "r-7ea438a988254177",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-c6d3f3749fda4857",
+      "example": "r-85873900067b45ab",
+      "front": "multitask",
+      "back": "fazer várias tarefas ao mesmo tempo",
+      "category": "Be Used To",
+      "why": "Alternar tarefas simultâneas."
+    },
+    {
+      "version": 1,
+      "id": "r-21a4f2e47d4f42fc",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-4ebdc4adbba14d1c",
+      "example": "r-e84a820563b24745",
+      "front": "interruptions",
+      "back": "interrupções",
+      "category": "Be Used To",
+      "why": "Pausas causadas por interferências."
+    },
+    {
+      "version": 1,
+      "id": "r-f35a89c56c3a4e29",
+      "level": "B1",
+      "lesson": "b1-u06-familiar",
+      "word": "r-044512567098474d",
+      "example": "r-aa37a347d22441d6",
+      "front": "open-plan",
+      "back": "sem divisórias",
+      "category": "Be Used To",
+      "why": "Ambiente compartilhado aberto."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-4b283bb5e9a44955",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escolha",
+      "prompt": "I'm used to ___ late.",
+      "difficulty": 2,
+      "options": [
+        "working",
+        "work",
+        "worked"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-207e6919492d4fbb",
+        "value": "working",
+        "variants": [],
+        "why": "To é preposição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "familiar",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2805410e78174b48",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escolha",
+      "prompt": "She ___ used to the noise now.",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fc56ea77a4334299",
+        "value": "is",
+        "variants": [],
+        "why": "She pede is."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "familiar",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9ec4c4c7cd2c4c78",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escolha",
+      "prompt": "___ you used to night shifts?",
+      "difficulty": 2,
+      "options": [
+        "Are",
+        "Do",
+        "Did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-236bebaeb1e14070",
+        "value": "Are",
+        "variants": [],
+        "why": "Inverta be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "familiar",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2be9aade82784c56",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escolha",
+      "prompt": "Qual indica familiaridade atual?",
+      "difficulty": 2,
+      "options": [
+        "I used to drive.",
+        "I'm used to driving.",
+        "I drove once."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9b482cde17ef432c",
+        "value": "I'm used to driving.",
+        "variants": [],
+        "why": "Be used to indica adaptação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "familiar",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbbcf4b0c03543d8",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escolha",
+      "prompt": "We weren't used to ___. Use pronome para delays.",
+      "difficulty": 2,
+      "options": [
+        "they",
+        "them",
+        "their"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e36522792cfa408b",
+        "value": "them",
+        "variants": [],
+        "why": "Preposição pede objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "familiar",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e04a183c46894496",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Lacuna",
+      "prompt": "He is used to ___ (wear) a headset.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7b2c62ad2154431",
+        "value": "wearing",
+        "variants": [],
+        "why": "Verbo após to preposição recebe ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "familiar",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8966196af7a49c6",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Lacuna",
+      "prompt": "I ___ used to it now. Use be no presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1fec11d73f1046b6",
+        "value": "am",
+        "variants": [],
+        "why": "I pede am."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "familiar",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69b500ddc78a4181",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Lacuna",
+      "prompt": "Are you used to crowds? Yes, I ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a8f82693781d43c2",
+        "value": "am",
+        "variants": [],
+        "why": "Retome be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "familiar",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fd6bab5ce814f4e",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Lacuna",
+      "prompt": "They ___ used to the noise last year. Use be no passado afirmativo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f415e0c89e3b40ad",
+        "value": "were",
+        "variants": [],
+        "why": "They pede were."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "familiar",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a42bc05f94b541d9",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escrita",
+      "prompt": "Negue I am used to pressure sem contração.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30f109e42f6349b9",
+        "value": "I am not used to pressure.",
+        "variants": [],
+        "why": "Not segue am."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "familiar",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3c21cb50613f44ba",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escrita",
+      "prompt": "Transforme She is used to working late em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c1e7f724db844b0c",
+        "value": "Is she used to working late?",
+        "variants": [],
+        "why": "Inverta is e she."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "familiar",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d3ac3b28df04d03",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Escrita",
+      "prompt": "Corrija We are used to wait.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c213c153d63048fc",
+        "value": "We are used to waiting.",
+        "variants": [],
+        "why": "Use waiting após to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "familiar",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d4e72212cb34720",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Tradução",
+      "prompt": "Traduza — I'm used to it.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a49e88ff9a54f25",
+        "value": "Estou acostumado a isso.",
+        "variants": [
+          "Estou acostumada a isso.",
+          "Já estou acostumado com isso."
+        ],
+        "why": "It representa a situação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "familiar",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a11866057b04f0a",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Tradução",
+      "prompt": "Traduza com be used to — Estamos acostumados a dirigir.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a6384e2b26a745ff",
+        "value": "We are used to driving.",
+        "variants": [
+          "We're used to driving."
+        ],
+        "why": "Use driving."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "familiar",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d8abde0fb445484f",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-familiar",
+      "kind": "Tradução",
+      "prompt": "Traduza — Are you used to the noise?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-711b140280eb4488",
+        "value": "Você está acostumado com o barulho?",
+        "variants": [
+          "Você está acostumada ao barulho?",
+          "Está acostumado ao barulho?"
+        ],
+        "why": "Noise é substantivo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "familiar",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b88e69b247754ac3",
+    "en": "I'm used to working under pressure, but I'm not used to so many interruptions.",
+    "pt": "Estou acostumado a trabalhar sob pressão, mas não estou acostumado a tantas interrupções."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-72f30c88a1f84d3d",
+    "level": "B1",
+    "title": "First week",
+    "en": "At my last job I worked alone, so I wasn't used to sharing a desk. I didn't mind the background music at the new office. What bothered me was having to move my things every afternoon.",
+    "pt": "No emprego anterior eu trabalhava sozinho, então não estava acostumado a dividir uma mesa. Não me incomodava com a música ambiente no novo escritório. O que me incomodava era ter de mudar minhas coisas de lugar toda tarde.",
+    "question": "O que precisava mudar de lugar?",
+    "answer": {
+      "version": 1,
+      "id": "r-957918f43fda43e8",
+      "value": "As coisas.",
+      "variants": [
+        "Suas coisas.",
+        "Meus pertences.",
+        "Os pertences."
+      ],
+      "why": "My things se refere aos objetos pessoais."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "My things se refere aos objetos pessoais.",
+    "minutes": 1,
+    "vocabulary": [
+      "workload",
+      "night shift",
+      "commuter",
+      "headset",
+      "background music",
+      "pressure",
+      "deadline",
+      "multitask",
+      "interruptions",
+      "open-plan"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-af7781ad4adf42f5",
+    "level": "B1",
+    "en": "I'm used to early meetings, but I'm not used to speaking in front of large groups.",
+    "pt": "Estou acostumado a reuniões cedo, mas não a falar diante de grupos grandes.",
+    "question": "A qual atividade já está acostumado?",
+    "answer": {
+      "version": 1,
+      "id": "r-20a4c93e117f4691",
+      "value": "Reuniões cedo.",
+      "variants": [
+        "A reuniões cedo."
+      ],
+      "why": "A primeira oração é afirmativa."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-848e47cb281048fe",
+    "level": "B1",
+    "prompt": "Compare duas tarefas com níveis diferentes de familiaridade.",
+    "en": "I'm used to typing, but I'm not used to taking calls.",
+    "pt": "Estou acostumado a digitar, mas não a atender ligações.",
+    "criteria": [
+      "Use be nas duas partes",
+      "Inclua dois verbos em ing"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "workload",
+      "night shift",
+      "commuter",
+      "headset",
+      "background music",
+      "pressure",
+      "deadline",
+      "multitask",
+      "interruptions",
+      "open-plan"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8881c19504d448dd",
+    "level": "B1",
+    "context": "Escritório",
+    "objective": "Descrever familiaridade;Usar substantivos e gerúndios",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9b9aa0a736fb472a",
+        "en": "Are you used to the noise?",
+        "pt": "Está acostumado ao barulho?",
+        "speaker": "A",
+        "next": [
+          "r-aba5518e04684dcc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-aba5518e04684dcc",
+        "en": "Yes, I am.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": [
+          "r-46a136aadf1f4307"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-46a136aadf1f4307",
+        "en": "What about the long hours?",
+        "pt": "E a jornada longa?",
+        "speaker": "A",
+        "next": [
+          "r-e0d998d685dc4d47"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e0d998d685dc4d47",
+        "en": "I'm not used to that yet.",
+        "pt": "Ainda não estou acostumado a isso.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u06-familiar-exam",
+    "level": "B1",
+    "target": "b1-u06-familiar",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3a040408b4674e9e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete He's used to ___ (work) nights.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fda7d565a55f4569",
+          "value": "working",
+          "variants": [],
+          "why": "To é preposição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e50360b02fc14d68",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra composta significa carga de trabalho?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-946e8a703d4a415e",
+          "value": "workload",
+          "variants": [],
+          "why": "Volume de tarefas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0e034dae8f59424d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I'm used to crowds. Multidões são novidade para mim?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-62ac1c8acd4c40b0",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "A frase indica familiaridade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7a01d85c177f4aec",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Indique familiaridade com um equipamento.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-60b82705e92d4f61",
+          "value": "I'm used to wearing a headset.",
+          "variants": [],
+          "why": "Use be used to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eaeaefa173934d3f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We weren't used to delays.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c88a2e6d31034d47",
+          "value": "Não estávamos acostumados a atrasos.",
+          "variants": [
+            "Não estávamos acostumados com atrasos."
+          ],
+          "why": "Were indica estado no passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7b1621ef5dac468e",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual turno é familiar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c866cd6333804634",
+          "value": "Noturno.",
+          "variants": [
+            "Turno da noite.",
+            "O turno da noite."
+          ],
+          "why": "Night shift é o turno noturno."
+        },
+        "source": "I'm used to the night shift, not the morning shift."
+      },
+      {
+        "version": 1,
+        "id": "r-6b976a5c99274ca5",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte se alguém está acostumado a trabalhar sob pressão.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1b12ff5243df4aba",
+          "value": "Are you used to working under pressure?",
+          "variants": [],
+          "why": "Comece com are e use working."
+        }
+      }
+    ]
+  }
+}

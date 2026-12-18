@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "b1-u19-figurative",
+  "level": "B1",
+  "unit": "b1-u19",
+  "title": "Linguagem figurada",
+  "pt": "Imagens em relatos",
+  "objectives": [
+    "Reconhecer metáforas",
+    "Comparar imagens"
+  ],
+  "requires": [
+    "b1-u19-idioms"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-399e9fc653594e4a",
+      "title": "Para que serve",
+      "body": "A metaphor describes one thing in terms of another. Em The city is a maze, a cidade parece confusa e difícil de percorrer. Uma comparação explícita, ou simile, usa like ou as em The streets are like a maze."
+    },
+    {
+      "version": 1,
+      "id": "r-c5b1410c1cdc4e8a",
+      "title": "Como usar",
+      "body": "Compare The wind whispered through the trees com My friend whispered a secret. Na primeira, um elemento natural ganha comportamento humano. Na segunda, uma pessoa fala baixo de verdade. A personificação ajuda o leitor a imaginar o som."
+    },
+    {
+      "version": 1,
+      "id": "r-a3b722c556c74b48",
+      "title": "Compare e pratique",
+      "body": "Identifique a característica compartilhada antes de traduzir. A flood of emails sugere grande volume, não água no escritório. Em textos técnicos, trocar a imagem por We received hundreds of emails pode tornar a informação verificável, se houver contagem."
+    }
+  ],
+  "table": [
+    [
+      "a maze",
+      "um labirinto"
+    ],
+    [
+      "like a maze",
+      "como um labirinto"
+    ],
+    [
+      "a flood of emails",
+      "uma enxurrada de e-mails"
+    ]
+  ],
+  "summary": "Descreva qual aspecto a imagem destaca.",
+  "mistakes": [
+    "Nem todo like indica comparação.",
+    "Não invente números a partir de metáforas."
+  ],
+  "expressions": [
+    "as quiet as",
+    "like a wave",
+    "a ray of hope"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-493b78b3f9ba421f",
+      "en": "The town is a maze.",
+      "pt": "A cidade é um labirinto."
+    },
+    {
+      "version": 1,
+      "id": "r-5ac775a0cf064ad9",
+      "en": "A flood of calls followed.",
+      "pt": "Veio uma enxurrada de ligações."
+    },
+    {
+      "version": 1,
+      "id": "r-b191aa535245450b",
+      "en": "Her reply was a ray of hope.",
+      "pt": "Sua resposta foi um raio de esperança."
+    },
+    {
+      "version": 1,
+      "id": "r-25e452c3c72043c3",
+      "en": "Debt became a burden.",
+      "pt": "A dívida virou um fardo."
+    },
+    {
+      "version": 1,
+      "id": "r-3ff79e655d054a7c",
+      "en": "The photo sparked interest.",
+      "pt": "A foto despertou interesse."
+    },
+    {
+      "version": 1,
+      "id": "r-3036f67e336a4378",
+      "en": "Their friendship blossomed.",
+      "pt": "A amizade deles floresceu."
+    },
+    {
+      "version": 1,
+      "id": "r-a415648f762d4248",
+      "en": "I froze with fear.",
+      "pt": "Fiquei paralisado de medo."
+    },
+    {
+      "version": 1,
+      "id": "r-b3efbf2a0e1c4ead",
+      "en": "The engine roared.",
+      "pt": "O motor rugiu."
+    },
+    {
+      "version": 1,
+      "id": "r-8ac66fe8d0c249c5",
+      "en": "She glowed with pride.",
+      "pt": "Ela brilhava de orgulho."
+    },
+    {
+      "version": 1,
+      "id": "r-3b2497171c834ce2",
+      "en": "We found the root of the problem.",
+      "pt": "Achamos a raiz do problema."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-ccb456c6cf054363",
+      "level": "B1",
+      "en": "maze",
+      "pt": "labirinto",
+      "definition": "Rede confusa de caminhos.",
+      "pronunciation": "mêiz",
+      "ipa": "/meɪz/",
+      "pos": "substantivo",
+      "category": "Linguagem figurada",
+      "example": "r-493b78b3f9ba421f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "maze"
+      ],
+      "collocation": "a maze of streets",
+      "usage": "Rede confusa de caminhos.",
+      "error": "Não confunda com maize.",
+      "tts": "maze"
+    },
+    {
+      "version": 1,
+      "id": "r-3a9c57aafa76419a",
+      "level": "B1",
+      "en": "flood",
+      "pt": "enxurrada",
+      "definition": "Grande volume repentino.",
+      "pronunciation": "flâd",
+      "ipa": "/flʌd/",
+      "pos": "substantivo",
+      "category": "Linguagem figurada",
+      "example": "r-5ac775a0cf064ad9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "flood"
+      ],
+      "collocation": "a flood of calls",
+      "usage": "Grande volume repentino.",
+      "error": "Use of antes do conteúdo.",
+      "tts": "flood"
+    },
+    {
+      "version": 1,
+      "id": "r-a26c177a26ce4716",
+      "level": "B1",
+      "en": "ray",
+      "pt": "raio",
+      "definition": "Pequeno sinal positivo.",
+      "pronunciation": "rêi",
+      "ipa": "/reɪ/",
+      "pos": "substantivo",
+      "category": "Linguagem figurada",
+      "example": "r-b191aa535245450b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ray"
+      ],
+      "collocation": "a ray of hope",
+      "usage": "Pequeno sinal positivo.",
+      "error": "Use a ray.",
+      "tts": "ray"
+    },
+    {
+      "version": 1,
+      "id": "r-5b37aaa3506544da",
+      "level": "B1",
+      "en": "burden",
+      "pt": "fardo",
+      "definition": "Responsabilidade pesada.",
+      "pronunciation": "bâr-dan",
+      "ipa": "/ˈbɜrdən/",
+      "pos": "substantivo",
+      "category": "Linguagem figurada",
+      "example": "r-25e452c3c72043c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "burden"
+      ],
+      "collocation": "carry a burden",
+      "usage": "Responsabilidade pesada.",
+      "error": "Não confunda com board.",
+      "tts": "burden"
+    },
+    {
+      "version": 1,
+      "id": "r-d80c310350b44c3a",
+      "level": "B1",
+      "en": "spark",
+      "pt": "despertar",
+      "definition": "Dar início a reação.",
+      "pronunciation": "spárc",
+      "ipa": "/spɑrk/",
+      "pos": "verbo",
+      "category": "Linguagem figurada",
+      "example": "r-3ff79e655d054a7c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spark"
+      ],
+      "collocation": "spark interest",
+      "usage": "Dar início a reação.",
+      "error": "Sem to antes do nome.",
+      "tts": "spark"
+    },
+    {
+      "version": 1,
+      "id": "r-f41858999f6c4b6e",
+      "level": "B1",
+      "en": "blossom",
+      "pt": "florescer",
+      "definition": "Desenvolver-se bem.",
+      "pronunciation": "bló-sam",
+      "ipa": "/ˈblɑsəm/",
+      "pos": "verbo",
+      "category": "Linguagem figurada",
+      "example": "r-3036f67e336a4378",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "blossom"
+      ],
+      "collocation": "friendship blossoms",
+      "usage": "Desenvolver-se bem.",
+      "error": "Use dois s.",
+      "tts": "blossom"
+    },
+    {
+      "version": 1,
+      "id": "r-5a21922f49274eb2",
+      "level": "B1",
+      "en": "freeze",
+      "pt": "paralisar",
+      "definition": "Ficar imóvel.",
+      "pronunciation": "fríz",
+      "ipa": "/friːz/",
+      "pos": "verbo",
+      "category": "Linguagem figurada",
+      "example": "r-a415648f762d4248",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "freeze"
+      ],
+      "collocation": "freeze with fear",
+      "usage": "Ficar imóvel.",
+      "error": "Passado froze.",
+      "tts": "freeze"
+    },
+    {
+      "version": 1,
+      "id": "r-48735454c08c4712",
+      "level": "B1",
+      "en": "roar",
+      "pt": "rugir",
+      "definition": "Produzir som forte.",
+      "pronunciation": "rór",
+      "ipa": "/rɔr/",
+      "pos": "verbo",
+      "category": "Linguagem figurada",
+      "example": "r-b3efbf2a0e1c4ead",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "roar"
+      ],
+      "collocation": "roar with laughter",
+      "usage": "Produzir som forte.",
+      "error": "Use with em roar with laughter.",
+      "tts": "roar"
+    },
+    {
+      "version": 1,
+      "id": "r-e7d501fe72d844c7",
+      "level": "B1",
+      "en": "glow",
+      "pt": "brilhar",
+      "definition": "Mostrar emoção visível.",
+      "pronunciation": "glôu",
+      "ipa": "/ɡloʊ/",
+      "pos": "verbo",
+      "category": "Linguagem figurada",
+      "example": "r-8ac66fe8d0c249c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "glow"
+      ],
+      "collocation": "glow with pride",
+      "usage": "Mostrar emoção visível.",
+      "error": "Passado glowed.",
+      "tts": "glow"
+    },
+    {
+      "version": 1,
+      "id": "r-488e91259da94c57",
+      "level": "B1",
+      "en": "root",
+      "pt": "raiz",
+      "definition": "Causa fundamental.",
+      "pronunciation": "rút",
+      "ipa": "/ruːt/",
+      "pos": "substantivo",
+      "category": "Linguagem figurada",
+      "example": "r-3b2497171c834ce2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "root"
+      ],
+      "collocation": "root of a problem",
+      "usage": "Causa fundamental.",
+      "error": "Use of.",
+      "tts": "root"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ebda54bd8a7a4a50",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-ccb456c6cf054363",
+      "example": "r-493b78b3f9ba421f",
+      "front": "maze",
+      "back": "labirinto",
+      "category": "Linguagem figurada",
+      "why": "Rede confusa de caminhos."
+    },
+    {
+      "version": 1,
+      "id": "r-edb67613940c4ee2",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-3a9c57aafa76419a",
+      "example": "r-5ac775a0cf064ad9",
+      "front": "flood",
+      "back": "enxurrada",
+      "category": "Linguagem figurada",
+      "why": "Grande volume repentino."
+    },
+    {
+      "version": 1,
+      "id": "r-30543c41dab14c63",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-a26c177a26ce4716",
+      "example": "r-b191aa535245450b",
+      "front": "ray",
+      "back": "raio",
+      "category": "Linguagem figurada",
+      "why": "Pequeno sinal positivo."
+    },
+    {
+      "version": 1,
+      "id": "r-a5af028d240d4b75",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-5b37aaa3506544da",
+      "example": "r-25e452c3c72043c3",
+      "front": "burden",
+      "back": "fardo",
+      "category": "Linguagem figurada",
+      "why": "Responsabilidade pesada."
+    },
+    {
+      "version": 1,
+      "id": "r-420a558d1f9a4cc1",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-d80c310350b44c3a",
+      "example": "r-3ff79e655d054a7c",
+      "front": "spark",
+      "back": "despertar",
+      "category": "Linguagem figurada",
+      "why": "Dar início a reação."
+    },
+    {
+      "version": 1,
+      "id": "r-b24fb71dfe154217",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-f41858999f6c4b6e",
+      "example": "r-3036f67e336a4378",
+      "front": "blossom",
+      "back": "florescer",
+      "category": "Linguagem figurada",
+      "why": "Desenvolver-se bem."
+    },
+    {
+      "version": 1,
+      "id": "r-9a6f277459bb46c5",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-5a21922f49274eb2",
+      "example": "r-a415648f762d4248",
+      "front": "freeze",
+      "back": "paralisar",
+      "category": "Linguagem figurada",
+      "why": "Ficar imóvel."
+    },
+    {
+      "version": 1,
+      "id": "r-b37909a3f8b241d3",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-48735454c08c4712",
+      "example": "r-b3efbf2a0e1c4ead",
+      "front": "roar",
+      "back": "rugir",
+      "category": "Linguagem figurada",
+      "why": "Produzir som forte."
+    },
+    {
+      "version": 1,
+      "id": "r-f6279264223c455f",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-e7d501fe72d844c7",
+      "example": "r-8ac66fe8d0c249c5",
+      "front": "glow",
+      "back": "brilhar",
+      "category": "Linguagem figurada",
+      "why": "Mostrar emoção visível."
+    },
+    {
+      "version": 1,
+      "id": "r-4b34abb754304638",
+      "level": "B1",
+      "lesson": "b1-u19-figurative",
+      "word": "r-488e91259da94c57",
+      "example": "r-3b2497171c834ce2",
+      "front": "root",
+      "back": "raiz",
+      "category": "Linguagem figurada",
+      "why": "Causa fundamental."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-825c9abe624242f7",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escolha",
+      "prompt": "Which is a simile?",
+      "difficulty": 2,
+      "options": [
+        "The lake was cold.",
+        "The lake was like glass.",
+        "The lake froze."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6efa221dc14a4c1e",
+        "value": "The lake was like glass.",
+        "variants": [],
+        "why": "Like compara."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "figurative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-768d5ab002544ecd",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escolha",
+      "prompt": "The city woke up. Which device gives it human behaviour?",
+      "difficulty": 2,
+      "options": [
+        "A date",
+        "A measurement",
+        "Personification"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-dffda59eebc44463",
+        "value": "Personification",
+        "variants": [],
+        "why": "A cidade ganha ação humana."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "figurative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e35c7f8892714f9c",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escolha",
+      "prompt": "A flood of emails suggests…",
+      "difficulty": 2,
+      "options": [
+        "many messages",
+        "one email",
+        "a broken tap"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e201203dd4f64804",
+        "value": "many messages",
+        "variants": [],
+        "why": "Grande volume."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "figurative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1171bd2481184f5a",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escolha",
+      "prompt": "Which describes literal whispering?",
+      "difficulty": 2,
+      "options": [
+        "The wind whispered.",
+        "Jo whispered my name.",
+        "The walls whispered."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0c07502bc60548d7",
+        "value": "Jo whispered my name.",
+        "variants": [],
+        "why": "Pessoa fala baixo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "figurative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0fd684b31a9f4dc6",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escolha",
+      "prompt": "His words were knives suggests…",
+      "difficulty": 2,
+      "options": [
+        "They were printed.",
+        "They hurt.",
+        "They were short."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-827618b6f0954bd4",
+        "value": "They hurt.",
+        "variants": [],
+        "why": "Imagem de corte."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "figurative",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-57c8837efd164a3f",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Lacuna",
+      "prompt": "Her smile was ___ sunshine. Use like.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8595b4bee1f54135",
+        "value": "like",
+        "variants": [],
+        "why": "Comparação explícita."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "figurative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29ed9fa13eec464f",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Lacuna",
+      "prompt": "A ray ___ hope appeared.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7fd30a567eed4017",
+        "value": "of",
+        "variants": [],
+        "why": "Ray of hope."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "figurative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce64eb11d9a84765",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Lacuna",
+      "prompt": "I ___ (freeze, passado) with fear.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d132d63cdf404a80",
+        "value": "froze",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "figurative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-59c787a8ec714af8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Lacuna",
+      "prompt": "The news ___ (spark, passado) debate.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc31157264004a83",
+        "value": "sparked",
+        "variants": [],
+        "why": "Verbo regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "figurative",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d1c5f1c644ff4611",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escrita",
+      "prompt": "Converta em comparação com like — Time is a river.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4993523ff1064f99",
+        "value": "Time is like a river.",
+        "variants": [],
+        "why": "Insira like."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "figurative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a9ac718b00a44220",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escrita",
+      "prompt": "Retire like para criar metáfora — The room was like an oven.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cec84beb3db64a28",
+        "value": "The room was an oven.",
+        "variants": [],
+        "why": "Afirmação direta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "figurative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ee825626271c40a8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Escrita",
+      "prompt": "Passe ao passado — Their friendship blossoms.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5fe21cee779a4679",
+        "value": "Their friendship blossomed.",
+        "variants": [],
+        "why": "Acrescente ed."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "figurative",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0a7e38278a9c477b",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Tradução",
+      "prompt": "Traduza — She glowed with pride.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-72563764743d422b",
+        "value": "Ela brilhava de orgulho.",
+        "variants": [
+          "Ela brilhou de orgulho."
+        ],
+        "why": "Imagem de brilho."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "figurative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e341aae2063a4e97",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Tradução",
+      "prompt": "Traduza com root — A raiz do problema.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de8306f785a14506",
+        "value": "The root of the problem.",
+        "variants": [],
+        "why": "Root indica origem."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "figurative",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8a42f4db1d3b42c8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-figurative",
+      "kind": "Tradução",
+      "prompt": "Traduza com maze — A cidade era um labirinto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6874f50e4e784c70",
+        "value": "The city was a maze.",
+        "variants": [
+          "The town was a maze."
+        ],
+        "why": "Mantenha a imagem."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "figurative",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-4d8a5a8242d74fa3",
+    "en": "After a week of silence, her short message was a ray of hope. For the first time, we expected an agreement.",
+    "pt": "Depois de uma semana de silêncio, sua mensagem curta foi um raio de esperança. Pela primeira vez, esperávamos um acordo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8c8caa8441a943d1",
+    "level": "B1",
+    "title": "Noise",
+    "en": "The traffic roared outside my window. Inside, the flat was as quiet as a library. I shut the curtains and imagined that the street was a distant sea.",
+    "pt": "O trânsito rugia fora da janela. Dentro, o apartamento era silencioso como uma biblioteca. Fechei as cortinas e imaginei que a rua era um mar distante.",
+    "question": "Com que local o apartamento foi comparado?",
+    "answer": {
+      "version": 1,
+      "id": "r-10df16ab2a4f4bde",
+      "value": "Uma biblioteca.",
+      "variants": [
+        "Biblioteca."
+      ],
+      "why": "As quiet as compara o silêncio."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "As quiet as compara o silêncio.",
+    "minutes": 1,
+    "vocabulary": [
+      "maze",
+      "flood",
+      "ray",
+      "burden",
+      "spark",
+      "blossom",
+      "freeze",
+      "roar",
+      "glow",
+      "root"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a977977d07764799",
+    "level": "B1",
+    "en": "The old house seemed to sigh whenever the wind blew through its broken windows.",
+    "pt": "A casa velha parecia suspirar sempre que o vento passava pelas janelas quebradas.",
+    "question": "Que ação humana a casa parecia realizar?",
+    "answer": {
+      "version": 1,
+      "id": "r-642201c122b14b52",
+      "value": "Suspirar.",
+      "variants": [
+        "Dar um suspiro."
+      ],
+      "why": "Sigh é suspirar."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8c624bba50584aa4",
+    "level": "B1",
+    "prompt": "Descreva uma rua com uma comparação.",
+    "en": "The street was like a river of lights.",
+    "pt": "A rua era como um rio de luzes.",
+    "criteria": [
+      "Inclua like",
+      "Destaque imagem visual"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "maze",
+      "flood",
+      "ray",
+      "burden",
+      "spark",
+      "blossom",
+      "freeze",
+      "roar",
+      "glow",
+      "root"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4983a0e03a654cf7",
+    "level": "B1",
+    "context": "Após a prova",
+    "objective": "Reconhecer metáforas;Comparar imagens",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6b1f92fdf2214955",
+        "en": "How was it?",
+        "pt": "Como foi?",
+        "speaker": "A",
+        "next": [
+          "r-e6eabe042d0548dd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e6eabe042d0548dd",
+        "en": "My mind went blank.",
+        "pt": "Deu um branco.",
+        "speaker": "B",
+        "next": [
+          "r-8dd132f1c8104d59"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8dd132f1c8104d59",
+        "en": "Did you recover?",
+        "pt": "Conseguiu se recuperar?",
+        "speaker": "A",
+        "next": [
+          "r-27a50834ec8a4647"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-27a50834ec8a4647",
+        "en": "After a minute, yes.",
+        "pt": "Depois de um minuto, sim.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u19-figurative-exam",
+    "level": "B1",
+    "target": "b1-u19-figurative",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-76cb0cb0b572404a",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete a comparação — as quiet ___ a library.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b542e0306a4048b0",
+          "value": "as",
+          "variants": [],
+          "why": "As mais adjetivo mais as."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d40eeeb758d94f3a",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga fardo em inglês com b.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-180e91497b784c03",
+          "value": "burden",
+          "variants": [],
+          "why": "Peso literal ou emocional."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8bc48be99d35469d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The office was an oven. Fazia calor ou frio?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a6269c9ed7974e08",
+          "value": "Calor.",
+          "variants": [
+            "Fazia calor."
+          ],
+          "why": "Oven sugere calor."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f2f36aad78ff42e3",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Crie uma personificação da chuva.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-39638da4078141cb",
+          "value": "The rain danced on the roof.",
+          "variants": [],
+          "why": "Use ação humana."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6d16067e1d0b4bd4",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Their friendship blossomed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1af26a483dc347b3",
+          "value": "A amizade deles floresceu.",
+          "variants": [
+            "A amizade delas floresceu."
+          ],
+          "why": "Desenvolvimento positivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3337e5609c784f32",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que som foi comparado a um rugido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-771420a535af4fa4",
+          "value": "O motor.",
+          "variants": [
+            "Motor."
+          ],
+          "why": "Engine é o sujeito."
+        },
+        "source": "The engine roared as the bus climbed the hill."
+      },
+      {
+        "version": 1,
+        "id": "r-3efa4886f8984089",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique a flood of calls sem imagem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-667bd91ba8a14f18",
+          "value": "Many people called at once.",
+          "variants": [],
+          "why": "Indique quantidade e concentração."
+        }
+      }
+    ]
+  }
+}

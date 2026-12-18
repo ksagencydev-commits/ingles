@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u04-exam",
+  "level": "B1",
+  "target": "b1-u04",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-5626a7b573d64b3c",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — By noon they had went home.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-b29debbfeaa945a3",
+        "value": "By noon they had gone home.",
+        "variants": [],
+        "why": "Use gone depois de had."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cd1ffd800b3947ce",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Diga ensaio geral em inglês.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-966a0d6c3bca4825",
+        "value": "dress rehearsal",
+        "variants": [],
+        "why": "Ensaio com figurino."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-db82351ab84a4b3a",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "When the visitors arrived, the curator had moved the statue. O que ocorreu primeiro?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f5e1f78d8f5449da",
+        "value": "A mudança da estátua.",
+        "variants": [
+          "O curador moveu a estátua.",
+          "A remoção da estátua."
+        ],
+        "why": "Had moved é anterior à chegada."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-13a50ec43e064685",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Narre um achado com cenário e uma causa anterior.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-bf0fc0f6a93d475d",
+        "value": "I was cleaning when I found a key I had lost in May.",
+        "variants": [],
+        "why": "Use os três tempos narrativos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b3eeef166af54de3",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — Had you seen this photo before?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-4db915652c284a8f",
+        "value": "Você já tinha visto esta foto antes?",
+        "variants": [
+          "Você tinha visto essa foto antes?",
+          "Já tinha visto esta foto antes?"
+        ],
+        "why": "Had abre a pergunta."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-974cb4e9d65e42cc",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Quem ainda não tinha chegado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2f450726547c4277",
+        "value": "O fotógrafo.",
+        "variants": [
+          "Fotógrafo."
+        ],
+        "why": "Hadn't arrived indica ausência até então."
+      },
+      "source": "The guide was waiting because the photographer hadn't arrived yet."
+    },
+    {
+      "version": 1,
+      "id": "r-9cae85ef89794fa8",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Relate um atraso e pergunte se o evento já tinha começado.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-abb902b699254430",
+        "value": "I arrived late. Had the concert started by then?",
+        "variants": [],
+        "why": "Use passado simples e pergunta com had."
+      }
+    }
+  ]
+}

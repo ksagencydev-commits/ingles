@@ -131,18 +131,93 @@ Unidade 3 validada com 5 aulas. Total de 15 aulas, 225 exercícios, 150 fichas e
 
 - b1-u03 · B1 unidade 3 com cinco aulas, 75 exercícios e seis avaliações.
 
+
+- b1-u04 · B1 unidade 4 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u05 · B1 unidade 5 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u06 · B1 unidade 6 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u07 · B1 unidade 7 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u08 · B1 unidade 8 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u09 · B1 unidade 9 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u10 · B1 unidade 10 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u11 · B1 unidade 11 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u12 · B1 unidade 12 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u13 · B1 unidade 13 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u14 · B1 unidade 14 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u15 · B1 unidade 15 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u16 · B1 unidade 16 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u17 · B1 unidade 17 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u18 · B1 unidade 18 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u19 · B1 unidade 19 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u20 · B1 unidade 20 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b1-u20 · B1 com 20 unidades e prova. Curso, build e teste offline aprovados. Auditoria de acervo pendente, 854 grafias de 1.800 e 6 traduções de 200. ZIP verificado.
+
+
+- b2-u01 · B2 unidade 1 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b2-u02 · B2 unidade 2 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b2-u03 · B2 unidade 3 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b2-u04 · B2 unidade 4 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b2-u05 · B2 unidade 5 com cinco aulas, 75 exercícios e seis avaliações.
+
+
+- b2-u06 · B2 unidade 6. Revisada a explicação do sujeito impessoal it.
+
+
+- b2-u07 · B2 unidade 7 com cinco aulas, 75 exercícios e seis avaliações.
+
 ## Quadro atualizado
 
-Última unidade validada — B1 · Actions Over Time
+Última unidade validada — B2 · Having Things Done
 
-Próxima unidade curricular — B1 · Before It Happened · Past Perfect afirmativo. Completar e revisar os bancos do nível atual primeiro.
+Próxima unidade curricular — B2 · Wishes and Regrets · Wish + Past Simple. Completar e revisar os bancos do nível atual primeiro.
 
-Unidades 33/120. Aulas 165/600. Exercícios 2475/9000. Fichas 1803/12300. Cartões 1803. Avaliações de aula e unidade 198.
+Unidades 57/120. Aulas 285/600. Exercícios 4275/9000. Fichas 3003/12300. Cartões 3003. Avaliações de aula e unidade 342.
 
-Grafias distintas no curso — 1490. As fichas incluem aplicações de uma mesma palavra em contextos diferentes.
+Grafias distintas no curso — 2251. As fichas incluem aplicações de uma mesma palavra em contextos diferentes.
 
-Traduções, leituras, diálogos, escutas e produções orais internos — 165 de cada, separados dos bancos.
+Traduções, leituras, diálogos, escutas e produções orais internos — 285 de cada, separados dos bancos.
 
-Bancos independentes — translations 149/1350, writing 60/1050, conversation 50/355, reading 50/950, listening 120/1890, speaking 80/1250.
+Bancos independentes — translations 155/1350, writing 60/1050, conversation 50/355, reading 50/950, listening 120/1890, speaking 80/1250.
 
 Auditoria npm run content aprovada. Seguem pendentes as metas restantes, revisão pedagógica e validação integral do nível antes da passagem ao próximo.

@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u12-tags",
+  "level": "B1",
+  "unit": "b1-u12",
+  "title": "Question Tags",
+  "pt": "Conferindo detalhes",
+  "objectives": [
+    "Pedir confirmação",
+    "Inverter a polaridade"
+  ],
+  "requires": [
+    "b1-u11-omission"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0cdadda978c84600",
+      "title": "Para que serve",
+      "body": "Em The lift is working, isn't it? a pergunta curta no fim convida o outro a confirmar a informação. A voz geralmente sobe se há dúvida real e desce quando se espera concordância."
+    },
+    {
+      "version": 1,
+      "id": "r-4c3f299bb2044ffd",
+      "title": "Como usar",
+      "body": "Retome o auxiliar com um pronome. A uma afirmação costuma seguir uma pergunta negativa. Após uma negativa, use a forma positiva. The doors aren't locked, are they? Com verbo comum no presente, recupere do ou does em Jo lives here, doesn't she?"
+    },
+    {
+      "version": 1,
+      "id": "r-940b68847ae34589",
+      "title": "Compare e pratique",
+      "body": "I'm early, aren't I? é a forma corrente apesar de am na frase principal. Na resposta a You aren't tired, are you?, diga Yes, I am se estiver cansado. Responda de acordo com a realidade, mesmo que a outra pessoa esperasse o contrário."
+    }
+  ],
+  "table": [
+    [
+      "it is",
+      "isn't it?"
+    ],
+    [
+      "they aren't",
+      "are they?"
+    ],
+    [
+      "she lives",
+      "doesn't she?"
+    ],
+    [
+      "I am",
+      "aren't I?"
+    ]
+  ],
+  "summary": "Retome o auxiliar e substitua o nome por pronome.",
+  "mistakes": [
+    "Evite isn't he após he works.",
+    "Não use amn't I no inglês padrão geral."
+  ],
+  "expressions": [
+    "isn't it",
+    "don't they",
+    "aren't I"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-49431bc534d34a84",
+      "en": "The lift is slow, isn't it?",
+      "pt": "O elevador é lento, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-655ba699a6724ad7",
+      "en": "The stairwell isn't dark, is it?",
+      "pt": "A caixa de escada não é escura, é?"
+    },
+    {
+      "version": 1,
+      "id": "r-ad36e71a7751429f",
+      "en": "Your landlord lives here, doesn't he?",
+      "pt": "Seu locador mora aqui, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-f31af9a4cadb4943",
+      "en": "The tenants agree, don't they?",
+      "pt": "Os inquilinos concordam, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-df5f6d5812f24716",
+      "en": "You're the caretaker, aren't you?",
+      "pt": "Você é o zelador, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-d9366eea42a74d18",
+      "en": "The intercom works, doesn't it?",
+      "pt": "O interfone funciona, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-c344c45322a0460e",
+      "en": "The courtyard is shared, isn't it?",
+      "pt": "O pátio é compartilhado, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-0476f8b79db74dd4",
+      "en": "It isn't vacant, is it?",
+      "pt": "Não está vago, está?"
+    },
+    {
+      "version": 1,
+      "id": "r-0dc85b0dbda94456",
+      "en": "Rent includes water, doesn't it?",
+      "pt": "O aluguel inclui água, né?"
+    },
+    {
+      "version": 1,
+      "id": "r-d6491198a2514876",
+      "en": "You live upstairs, don't you?",
+      "pt": "Você mora em cima, né?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f7cc72940a6546d8",
+      "level": "B1",
+      "en": "lift",
+      "pt": "elevador",
+      "definition": "Elevador britânico.",
+      "pronunciation": "líft",
+      "ipa": "/lɪft/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-49431bc534d34a84",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lift"
+      ],
+      "collocation": "take the lift",
+      "usage": "Elevador britânico.",
+      "error": "Elevator nos EUA.",
+      "tts": "lift"
+    },
+    {
+      "version": 1,
+      "id": "r-1efc4af08fd44148",
+      "level": "B1",
+      "en": "stairwell",
+      "pt": "caixa de escada",
+      "definition": "Espaço que abriga escadas.",
+      "pronunciation": "stér-uel",
+      "ipa": "/ˈstɛrwɛl/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-655ba699a6724ad7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stairwell"
+      ],
+      "collocation": "dark stairwell",
+      "usage": "Espaço que abriga escadas.",
+      "error": "Não é degrau.",
+      "tts": "stairwell"
+    },
+    {
+      "version": 1,
+      "id": "r-0fcdf3b477674077",
+      "level": "B1",
+      "en": "landlord",
+      "pt": "proprietário locador",
+      "definition": "Quem aluga a outra pessoa.",
+      "pronunciation": "lénd-lord",
+      "ipa": "/ˈlændlɔrd/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-ad36e71a7751429f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landlord"
+      ],
+      "collocation": "call the landlord",
+      "usage": "Quem aluga a outra pessoa.",
+      "error": "Tenant é inquilino.",
+      "tts": "landlord"
+    },
+    {
+      "version": 1,
+      "id": "r-e36a3c65507b42e8",
+      "level": "B1",
+      "en": "tenant",
+      "pt": "inquilino",
+      "definition": "Morador que paga aluguel.",
+      "pronunciation": "té-nant",
+      "ipa": "/ˈtɛnənt/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-f31af9a4cadb4943",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tenant"
+      ],
+      "collocation": "new tenant",
+      "usage": "Morador que paga aluguel.",
+      "error": "Não é proprietário.",
+      "tts": "tenant"
+    },
+    {
+      "version": 1,
+      "id": "r-7f02141c56934753",
+      "level": "B1",
+      "en": "caretaker",
+      "pt": "zelador",
+      "definition": "Quem cuida do prédio.",
+      "pronunciation": "kér-tei-ker",
+      "ipa": "/ˈkɛrteɪkɚ/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-df5f6d5812f24716",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "caretaker"
+      ],
+      "collocation": "building caretaker",
+      "usage": "Quem cuida do prédio.",
+      "error": "Não é só porteiro.",
+      "tts": "caretaker"
+    },
+    {
+      "version": 1,
+      "id": "r-656bea122cc247ca",
+      "level": "B1",
+      "en": "intercom",
+      "pt": "interfone",
+      "definition": "Comunicação interna.",
+      "pronunciation": "ín-ter-com",
+      "ipa": "/ˈɪntɚkɑm/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-d9366eea42a74d18",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "intercom"
+      ],
+      "collocation": "use the intercom",
+      "usage": "Comunicação interna.",
+      "error": "Não é internet.",
+      "tts": "intercom"
+    },
+    {
+      "version": 1,
+      "id": "r-8d030f39b34b433b",
+      "level": "B1",
+      "en": "courtyard",
+      "pt": "pátio interno",
+      "definition": "Espaço aberto cercado.",
+      "pronunciation": "córt-iard",
+      "ipa": "/ˈkɔrtjɑrd/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-c344c45322a0460e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "courtyard"
+      ],
+      "collocation": "shared courtyard",
+      "usage": "Espaço aberto cercado.",
+      "error": "Não é quadra esportiva aqui.",
+      "tts": "courtyard"
+    },
+    {
+      "version": 1,
+      "id": "r-7f9986b524d8428f",
+      "level": "B1",
+      "en": "vacant",
+      "pt": "vago",
+      "definition": "Desocupado.",
+      "pronunciation": "vêi-cant",
+      "ipa": "/ˈveɪkənt/",
+      "pos": "adjetivo",
+      "category": "Question Tags",
+      "example": "r-0476f8b79db74dd4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vacant"
+      ],
+      "collocation": "vacant flat",
+      "usage": "Desocupado.",
+      "error": "Não significa férias.",
+      "tts": "vacant"
+    },
+    {
+      "version": 1,
+      "id": "r-2ceb05288c444b28",
+      "level": "B1",
+      "en": "rent",
+      "pt": "aluguel",
+      "definition": "Pagamento por uso.",
+      "pronunciation": "rént",
+      "ipa": "/rɛnt/",
+      "pos": "substantivo",
+      "category": "Question Tags",
+      "example": "r-0dc85b0dbda94456",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rent"
+      ],
+      "collocation": "pay rent",
+      "usage": "Pagamento por uso.",
+      "error": "Também verbo alugar.",
+      "tts": "rent"
+    },
+    {
+      "version": 1,
+      "id": "r-c890aa953be8452e",
+      "level": "B1",
+      "en": "upstairs",
+      "pt": "no andar de cima",
+      "definition": "Acima do andar atual.",
+      "pronunciation": "âp-stérz",
+      "ipa": "/ˌʌpˈstɛrz/",
+      "pos": "advérbio",
+      "category": "Question Tags",
+      "example": "r-d6491198a2514876",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "upstairs"
+      ],
+      "collocation": "live upstairs",
+      "usage": "Acima do andar atual.",
+      "error": "Dispensa in.",
+      "tts": "upstairs"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-7606ceae141043ac",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-f7cc72940a6546d8",
+      "example": "r-49431bc534d34a84",
+      "front": "lift",
+      "back": "elevador",
+      "category": "Question Tags",
+      "why": "Elevador britânico."
+    },
+    {
+      "version": 1,
+      "id": "r-22ae277ea56a447a",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-1efc4af08fd44148",
+      "example": "r-655ba699a6724ad7",
+      "front": "stairwell",
+      "back": "caixa de escada",
+      "category": "Question Tags",
+      "why": "Espaço que abriga escadas."
+    },
+    {
+      "version": 1,
+      "id": "r-7a8f776b04734a14",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-0fcdf3b477674077",
+      "example": "r-ad36e71a7751429f",
+      "front": "landlord",
+      "back": "proprietário locador",
+      "category": "Question Tags",
+      "why": "Quem aluga a outra pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-2405149424be4907",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-e36a3c65507b42e8",
+      "example": "r-f31af9a4cadb4943",
+      "front": "tenant",
+      "back": "inquilino",
+      "category": "Question Tags",
+      "why": "Morador que paga aluguel."
+    },
+    {
+      "version": 1,
+      "id": "r-64229d17383144c3",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-7f02141c56934753",
+      "example": "r-df5f6d5812f24716",
+      "front": "caretaker",
+      "back": "zelador",
+      "category": "Question Tags",
+      "why": "Quem cuida do prédio."
+    },
+    {
+      "version": 1,
+      "id": "r-a0fb388f9d334dc9",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-656bea122cc247ca",
+      "example": "r-d9366eea42a74d18",
+      "front": "intercom",
+      "back": "interfone",
+      "category": "Question Tags",
+      "why": "Comunicação interna."
+    },
+    {
+      "version": 1,
+      "id": "r-16a7b850c1f04d1f",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-8d030f39b34b433b",
+      "example": "r-c344c45322a0460e",
+      "front": "courtyard",
+      "back": "pátio interno",
+      "category": "Question Tags",
+      "why": "Espaço aberto cercado."
+    },
+    {
+      "version": 1,
+      "id": "r-486e4f48703248f9",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-7f9986b524d8428f",
+      "example": "r-0476f8b79db74dd4",
+      "front": "vacant",
+      "back": "vago",
+      "category": "Question Tags",
+      "why": "Desocupado."
+    },
+    {
+      "version": 1,
+      "id": "r-f692fb3543e2436b",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-2ceb05288c444b28",
+      "example": "r-0dc85b0dbda94456",
+      "front": "rent",
+      "back": "aluguel",
+      "category": "Question Tags",
+      "why": "Pagamento por uso."
+    },
+    {
+      "version": 1,
+      "id": "r-34c5fa2c771f4960",
+      "level": "B1",
+      "lesson": "b1-u12-tags",
+      "word": "r-c890aa953be8452e",
+      "example": "r-d6491198a2514876",
+      "front": "upstairs",
+      "back": "no andar de cima",
+      "category": "Question Tags",
+      "why": "Acima do andar atual."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-fd94b9099c0d476d",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escolha",
+      "prompt": "The lift is out of order, ___?",
+      "difficulty": 2,
+      "options": [
+        "doesn't it",
+        "isn't it",
+        "is it"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-739fdf74703b4d86",
+        "value": "isn't it",
+        "variants": [],
+        "why": "Is pede isn't."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tags",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8757e93a0034469c",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escolha",
+      "prompt": "Tom lives upstairs, ___?",
+      "difficulty": 2,
+      "options": [
+        "isn't he",
+        "don't he",
+        "doesn't he"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d4664708bffa4cf4",
+        "value": "doesn't he",
+        "variants": [],
+        "why": "Lives pede does."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tags",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2b66704989ee445e",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escolha",
+      "prompt": "The keys aren't here, ___?",
+      "difficulty": 2,
+      "options": [
+        "are they",
+        "aren't they",
+        "is it"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4da38346946746aa",
+        "value": "are they",
+        "variants": [],
+        "why": "Negativa pede positiva."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tags",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ebc3297a1a5e4b7a",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escolha",
+      "prompt": "I'm next, ___?",
+      "difficulty": 2,
+      "options": [
+        "isn't I",
+        "aren't I",
+        "don't I"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fbfcf386d36341d3",
+        "value": "aren't I",
+        "variants": [],
+        "why": "Exceção com am."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tags",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-165df151497d4a8e",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escolha",
+      "prompt": "They pay rent, ___?",
+      "difficulty": 2,
+      "options": [
+        "aren't they",
+        "do they",
+        "don't they"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2f437f697f3347b3",
+        "value": "don't they",
+        "variants": [],
+        "why": "Retome pay com do."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tags",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bdcec3641da4c37",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Lacuna",
+      "prompt": "The gate isn't locked, ___ it?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e5d5fc3ef26c49ee",
+        "value": "is",
+        "variants": [],
+        "why": "Use positivo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tags",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a0822beb50e94723",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Lacuna",
+      "prompt": "She doesn't live here, ___ she?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0ceaa3a862bf4332",
+        "value": "does",
+        "variants": [],
+        "why": "Retome does."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tags",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a905714a50d84569",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Lacuna",
+      "prompt": "We are neighbours, ___ we? Contraia.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bcee246fd761479f",
+        "value": "aren't",
+        "variants": [],
+        "why": "Negue are."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tags",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da03e174e68e4460",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Lacuna",
+      "prompt": "The rooms are vacant, aren't ___?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-44b4724913014b89",
+        "value": "they",
+        "variants": [],
+        "why": "Rooms é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tags",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ade77c932ded4533",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escrita",
+      "prompt": "Acrescente tag negativa contraída a You know Ben.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2725561ed6414d80",
+        "value": "You know Ben, don't you?",
+        "variants": [],
+        "why": "Know pede do."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tags",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-05b5a82709524fb2",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escrita",
+      "prompt": "Corrija He is late, doesn't he?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6862210080644cce",
+        "value": "He is late, isn't he?",
+        "variants": [],
+        "why": "Retome is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tags",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efa69faeab304809",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Escrita",
+      "prompt": "Responda a You aren't tired, are you? confirmando que está cansado com resposta curta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f495a8e5604c4bba",
+        "value": "Yes, I am.",
+        "variants": [],
+        "why": "Yes confirma cansaço."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tags",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d5149aaf1562428f",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Tradução",
+      "prompt": "Traduza — She's your neighbour, isn't she?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b17a70a62bc43d7",
+        "value": "Ela é sua vizinha, não é?",
+        "variants": [
+          "Ela é sua vizinha, né?"
+        ],
+        "why": "Tag confirma."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tags",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-36577a711b474580",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Tradução",
+      "prompt": "Traduza com tag contraída — Você mora aqui, né?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-addfe4ef1f604d25",
+        "value": "You live here, don't you?",
+        "variants": [],
+        "why": "Use do."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tags",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33dbb43ddcb545e0",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-tags",
+      "kind": "Tradução",
+      "prompt": "Traduza — It isn't open, is it?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6d89592191c94aac",
+        "value": "Não está aberto, está?",
+        "variants": [
+          "Não está aberto, né?"
+        ],
+        "why": "Tag positiva."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tags",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-e1d60e3bf5b94fb0",
+    "en": "You're the new tenant, aren't you? The landlord gave you a key, didn't he?",
+    "pt": "Você é o novo inquilino, né? O proprietário entregou uma chave a você, não entregou?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-39f086d7bb2d4beb",
+    "level": "B1",
+    "title": "Wrong floor",
+    "en": "You're in flat six, aren't you? I asked the woman by the lift. She laughed and pointed upstairs. Apparently the numbers on our floor start at sixteen.",
+    "pt": "Você mora no apartamento seis, né? Perguntei à mulher perto do elevador. Ela riu e apontou para cima. Pelo visto os números do nosso andar começam em dezesseis.",
+    "question": "Em qual número começam os apartamentos do andar?",
+    "answer": {
+      "version": 1,
+      "id": "r-4a0058adb1fe4544",
+      "value": "Dezesseis.",
+      "variants": [
+        "16"
+      ],
+      "why": "Start at indica o primeiro."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Start at indica o primeiro.",
+    "minutes": 1,
+    "vocabulary": [
+      "lift",
+      "stairwell",
+      "landlord",
+      "tenant",
+      "caretaker",
+      "intercom",
+      "courtyard",
+      "vacant",
+      "rent",
+      "upstairs"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5f0cba211ce543e2",
+    "level": "B1",
+    "en": "The intercom doesn't work, does it? No, but the bell does.",
+    "pt": "O interfone não funciona, funciona? Não, mas a campainha sim.",
+    "question": "O que funciona?",
+    "answer": {
+      "version": 1,
+      "id": "r-b691fb55ca754513",
+      "value": "A campainha.",
+      "variants": [
+        "Campainha."
+      ],
+      "why": "Does substitui works."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-6daab6c91bcb43cd",
+    "level": "B1",
+    "prompt": "Confirme duas informações sobre um prédio.",
+    "en": "The gate is locked, isn't it? You have a key, don't you?",
+    "pt": "O portão está trancado, né? Você tem chave, né?",
+    "criteria": [
+      "Varie auxiliares",
+      "Eleve a voz para dúvida"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "lift",
+      "stairwell",
+      "landlord",
+      "tenant",
+      "caretaker",
+      "intercom",
+      "courtyard",
+      "vacant",
+      "rent",
+      "upstairs"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b15ba27e1a914ce6",
+    "level": "B1",
+    "context": "No corredor",
+    "objective": "Pedir confirmação;Inverter a polaridade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c25675db0ca147ec",
+        "en": "You're Sam, aren't you?",
+        "pt": "Você é Sam, né?",
+        "speaker": "A",
+        "next": [
+          "r-0e754ad013b94c63"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0e754ad013b94c63",
+        "en": "Yes, I am.",
+        "pt": "Sou.",
+        "speaker": "B",
+        "next": [
+          "r-2c632c9783864ce1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2c632c9783864ce1",
+        "en": "You live upstairs, don't you?",
+        "pt": "Você mora em cima, né?",
+        "speaker": "A",
+        "next": [
+          "r-36899cc2373a48eb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-36899cc2373a48eb",
+        "en": "Actually, I live downstairs.",
+        "pt": "Na verdade moro embaixo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u12-tags-exam",
+    "level": "B1",
+    "target": "b1-u12-tags",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-f7de5ef0a9d44650",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The rent is high, ___ it? Use contração.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d22ac4ed001b4aef",
+          "value": "isn't",
+          "variants": [],
+          "why": "Oposto de is."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3e8cc53cd3e24b18",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz inquilino em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f9d5cbeac49d4087",
+          "value": "tenant",
+          "variants": [],
+          "why": "Pessoa que paga aluguel."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eaf4ebb842b344a2",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "You don't own this flat, do you? Yes, I do. É proprietário?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-63fa3cbd793846aa",
+          "value": "Sim.",
+          "variants": [],
+          "why": "Yes confirma own."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0244c7f91dca45d2",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Confirme uma profissão usando tag.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c54d15fb42d841d0",
+          "value": "You're a nurse, aren't you?",
+          "variants": [],
+          "why": "Retome are."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fc5243ca4f644626",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They live here, don't they?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a4a1e82cead340a3",
+          "value": "Eles moram aqui, né?",
+          "variants": [
+            "Eles moram aqui, não é?",
+            "Elas moram aqui, né?"
+          ],
+          "why": "Live pede do."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-749f24685b144294",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem mora em cima?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f87884d050c14b31",
+          "value": "Eva",
+          "variants": [],
+          "why": "A correção identifica Eva."
+        },
+        "source": "Mia lives upstairs, doesn't she? No, Eva does."
+      },
+      {
+        "version": 1,
+        "id": "r-dfd4717a52dc4409",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Confirme se o elevador é novo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f2f0eba72d7d4c78",
+          "value": "The lift is new, isn't it?",
+          "variants": [],
+          "why": "Use it."
+        }
+      }
+    ]
+  }
+}

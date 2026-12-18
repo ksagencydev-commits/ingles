@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "b1-u20-exam",
+  "level": "B1",
+  "target": "b1-u20",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-9ac4c5f4ec51405b",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — If the volunteers will arrive early, we'll finish by noon.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8cb62c831f68499d",
+        "value": "If the volunteers arrive early, we'll finish by noon.",
+        "variants": [
+          "If the volunteers arrive early, we will finish by noon."
+        ],
+        "why": "Presente após if na condição comum."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5da6cbaea5a14475",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer lista de presença em duas palavras?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e341ce74bb7c42f4",
+        "value": "attendance list",
+        "variants": [],
+        "why": "Attendance indica presença."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4ef4294716f64ea2",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We had booked a hall before we heard about the flood. O que ocorreu primeiro?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-446019226a474661",
+        "value": "A reserva.",
+        "variants": [
+          "A reserva do salão.",
+          "Reservamos o salão.",
+          "A reserva da sala."
+        ],
+        "why": "Past Perfect indica o evento anterior."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4d4572b7fd1d4f7f",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Escreva um aviso de mudança com prazo e exceção.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d68ce90622b54525",
+        "value": "The meeting is now online. Please confirm by Friday unless you've already replied.",
+        "variants": [],
+        "why": "Indique alteração, prazo e caso dispensado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-56257d6999ee41de",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com might — Talvez precisemos de uma sala maior.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fa3cf2b087bf4610",
+        "value": "We might need a larger room.",
+        "variants": [
+          "We might need a bigger room."
+        ],
+        "why": "Might mantém dúvida."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3e76bc08277e46ff",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual despesa será reembolsada?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-51248662fed049be",
+        "value": "Transporte.",
+        "variants": [
+          "Viagem.",
+          "Passagem de ônibus.",
+          "A passagem de ônibus.",
+          "Bus fare."
+        ],
+        "why": "A passagem está incluída, comida não."
+      },
+      "source": "We'll reimburse your bus fare, but lunch is at your own expense."
+    },
+    {
+      "version": 1,
+      "id": "r-6cae4ead53d14f9a",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Defenda um plano, admita uma dificuldade e sugira solução.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-9892269b025c4f56",
+        "value": "The library is quieter. It has fewer seats, though, so we could hold two sessions.",
+        "variants": [],
+        "why": "Justifique, contraste e proponha ação."
+      }
+    }
+  ]
+}

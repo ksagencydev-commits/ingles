@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u13-bare",
+  "level": "B1",
+  "unit": "b1-u13",
+  "title": "Make, Let e Help",
+  "pt": "Ensaio de teatro",
+  "objectives": [
+    "Distinguir obrigação de permissão",
+    "Reconhecer infinitivo sem to"
+  ],
+  "requires": [
+    "b1-u13-meaning"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-23e1df5eb43a418d",
+      "title": "Para que serve",
+      "body": "The director made us repeat the scene expressa imposição. The director let us leave expressa permissão. Na voz ativa, make e let recebem objeto seguido da base verbal sem to. A mesma forma aparece depois de made no passado."
+    },
+    {
+      "version": 1,
+      "id": "r-3750e9384b0d4119",
+      "title": "Como usar",
+      "body": "Help aceita dois padrões. Leo helped me learn my lines e Leo helped me to learn my lines têm o mesmo sentido básico. O objeto identifica quem recebeu ajuda. Em Help me carry this, não use carrying depois de me."
+    },
+    {
+      "version": 1,
+      "id": "r-06f945ccd4a84d8d",
+      "title": "Compare e pratique",
+      "body": "Na passiva de make, to reaparece em We were made to repeat the scene. Para permissão na passiva, prefira We were allowed to leave. Compare ainda The joke made me laugh, em que make indica causa sem ordem deliberada."
+    }
+  ],
+  "table": [
+    [
+      "make us stay",
+      "obrigar a ficar"
+    ],
+    [
+      "let us stay",
+      "deixar ficar"
+    ],
+    [
+      "help us move",
+      "ajudar a mudar"
+    ]
+  ],
+  "summary": "Make e let ativos dispensam to após o objeto.",
+  "mistakes": [
+    "Evite made me to wait.",
+    "Na passiva use made to wait."
+  ],
+  "expressions": [
+    "let me know",
+    "make someone laugh",
+    "help out"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-7ddce5621f604fc4",
+      "en": "She made us rehearse.",
+      "pt": "Ela nos fez ensaiar."
+    },
+    {
+      "version": 1,
+      "id": "r-b31fa509ca9f4cc4",
+      "en": "They let me choose my costume.",
+      "pt": "Deixaram que escolhesse meu figurino."
+    },
+    {
+      "version": 1,
+      "id": "r-fbf153c6bade4531",
+      "en": "Help me move the props.",
+      "pt": "Ajude-me a mover os objetos de cena."
+    },
+    {
+      "version": 1,
+      "id": "r-ce145aeb965d4e04",
+      "en": "He helped me spot my cue.",
+      "pt": "Ele me ajudou a identificar minha deixa."
+    },
+    {
+      "version": 1,
+      "id": "r-1b478d1841ca45dd",
+      "en": "They let us raise the curtain.",
+      "pt": "Deixaram que levantássemos a cortina."
+    },
+    {
+      "version": 1,
+      "id": "r-7ba17a6a6ccd4703",
+      "en": "The audition made me nervous.",
+      "pt": "O teste me deixou nervoso."
+    },
+    {
+      "version": 1,
+      "id": "r-7b0f31c20bfa4d86",
+      "en": "The performer made us smile.",
+      "pt": "O artista nos fez sorrir."
+    },
+    {
+      "version": 1,
+      "id": "r-8475eb9306504908",
+      "en": "Let them applaud.",
+      "pt": "Deixe que aplaudam."
+    },
+    {
+      "version": 1,
+      "id": "r-737a31f3e5134af8",
+      "en": "He let me improvise.",
+      "pt": "Ele me deixou improvisar."
+    },
+    {
+      "version": 1,
+      "id": "r-61c9c1dee8b84806",
+      "en": "She helped us project our voices.",
+      "pt": "Ajudou a projetarmos a voz."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-025bad24bd0d48ea",
+      "level": "B1",
+      "en": "rehearse",
+      "pt": "ensaiar",
+      "definition": "Praticar apresentação.",
+      "pronunciation": "ri-hârs",
+      "ipa": "/rɪˈhɜrs/",
+      "pos": "verbo",
+      "category": "Make, Let e Help",
+      "example": "r-7ddce5621f604fc4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rehearse"
+      ],
+      "collocation": "rehearse a scene",
+      "usage": "Praticar apresentação.",
+      "error": "Rehearsal é nome.",
+      "tts": "rehearse"
+    },
+    {
+      "version": 1,
+      "id": "r-2ffcd57814f14e7a",
+      "level": "B1",
+      "en": "costume",
+      "pt": "figurino",
+      "definition": "Roupa de personagem.",
+      "pronunciation": "cós-tum",
+      "ipa": "/ˈkɑstuːm/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-b31fa509ca9f4cc4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "costume"
+      ],
+      "collocation": "wear a costume",
+      "usage": "Roupa de personagem.",
+      "error": "Não significa hábito.",
+      "tts": "costume"
+    },
+    {
+      "version": 1,
+      "id": "r-2d9ef87324e5407c",
+      "level": "B1",
+      "en": "prop",
+      "pt": "objeto de cena",
+      "definition": "Objeto usado no palco.",
+      "pronunciation": "próp",
+      "ipa": "/prɑp/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-fbf153c6bade4531",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "prop"
+      ],
+      "collocation": "stage prop",
+      "usage": "Objeto usado no palco.",
+      "error": "Plural props.",
+      "tts": "prop"
+    },
+    {
+      "version": 1,
+      "id": "r-f0caede21f1c4812",
+      "level": "B1",
+      "en": "cue",
+      "pt": "deixa",
+      "definition": "Sinal para atuar.",
+      "pronunciation": "kiú",
+      "ipa": "/kjuː/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-ce145aeb965d4e04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cue"
+      ],
+      "collocation": "miss a cue",
+      "usage": "Sinal para atuar.",
+      "error": "Não confunda com queue.",
+      "tts": "cue"
+    },
+    {
+      "version": 1,
+      "id": "r-01cdc713483f4de7",
+      "level": "B1",
+      "en": "curtain",
+      "pt": "cortina",
+      "definition": "Pano do palco.",
+      "pronunciation": "câr-tan",
+      "ipa": "/ˈkɜrtən/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-1b478d1841ca45dd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "curtain"
+      ],
+      "collocation": "raise the curtain",
+      "usage": "Pano do palco.",
+      "error": "Use raise com objeto.",
+      "tts": "curtain"
+    },
+    {
+      "version": 1,
+      "id": "r-5f0ad909a613466d",
+      "level": "B1",
+      "en": "audition",
+      "pt": "teste artístico",
+      "definition": "Seleção de artistas.",
+      "pronunciation": "ó-dí-chan",
+      "ipa": "/ɔˈdɪʃən/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-7ba17a6a6ccd4703",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "audition"
+      ],
+      "collocation": "attend an audition",
+      "usage": "Seleção de artistas.",
+      "error": "Use an audition.",
+      "tts": "audition"
+    },
+    {
+      "version": 1,
+      "id": "r-d55e19744b3b4450",
+      "level": "B1",
+      "en": "performer",
+      "pt": "artista",
+      "definition": "Quem se apresenta.",
+      "pronunciation": "per-fór-mer",
+      "ipa": "/pərˈfɔrmər/",
+      "pos": "substantivo",
+      "category": "Make, Let e Help",
+      "example": "r-7b0f31c20bfa4d86",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "performer"
+      ],
+      "collocation": "street performer",
+      "usage": "Quem se apresenta.",
+      "error": "Performance é o ato.",
+      "tts": "performer"
+    },
+    {
+      "version": 1,
+      "id": "r-a4c0173627174000",
+      "level": "B1",
+      "en": "applaud",
+      "pt": "aplaudir",
+      "definition": "Bater palmas.",
+      "pronunciation": "a-plód",
+      "ipa": "/əˈplɔd/",
+      "pos": "verbo",
+      "category": "Make, Let e Help",
+      "example": "r-8475eb9306504908",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "applaud"
+      ],
+      "collocation": "applaud the cast",
+      "usage": "Bater palmas.",
+      "error": "Sem to antes do elenco.",
+      "tts": "applaud"
+    },
+    {
+      "version": 1,
+      "id": "r-ea66cc6b0ce84ae3",
+      "level": "B1",
+      "en": "improvise",
+      "pt": "improvisar",
+      "definition": "Criar na hora.",
+      "pronunciation": "ím-pra-vaiz",
+      "ipa": "/ˈɪmprəvaɪz/",
+      "pos": "verbo",
+      "category": "Make, Let e Help",
+      "example": "r-737a31f3e5134af8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "improvise"
+      ],
+      "collocation": "improvise a line",
+      "usage": "Criar na hora.",
+      "error": "Não confunda com improve.",
+      "tts": "improvise"
+    },
+    {
+      "version": 1,
+      "id": "r-6cd9b369bee64f64",
+      "level": "B1",
+      "en": "project",
+      "pt": "projetar",
+      "definition": "Fazer a voz alcançar longe.",
+      "pronunciation": "pra-djéct",
+      "ipa": "/prəˈdʒɛkt/",
+      "pos": "verbo",
+      "category": "Make, Let e Help",
+      "example": "r-61c9c1dee8b84806",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "project"
+      ],
+      "collocation": "project your voice",
+      "usage": "Fazer a voz alcançar longe.",
+      "error": "Como verbo, acentue o fim.",
+      "tts": "project"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-200de4ac53594043",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-025bad24bd0d48ea",
+      "example": "r-7ddce5621f604fc4",
+      "front": "rehearse",
+      "back": "ensaiar",
+      "category": "Make, Let e Help",
+      "why": "Praticar apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-17b14685d4564961",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-2ffcd57814f14e7a",
+      "example": "r-b31fa509ca9f4cc4",
+      "front": "costume",
+      "back": "figurino",
+      "category": "Make, Let e Help",
+      "why": "Roupa de personagem."
+    },
+    {
+      "version": 1,
+      "id": "r-c11a52e66ff94b60",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-2d9ef87324e5407c",
+      "example": "r-fbf153c6bade4531",
+      "front": "prop",
+      "back": "objeto de cena",
+      "category": "Make, Let e Help",
+      "why": "Objeto usado no palco."
+    },
+    {
+      "version": 1,
+      "id": "r-47f99bd78d744d79",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-f0caede21f1c4812",
+      "example": "r-ce145aeb965d4e04",
+      "front": "cue",
+      "back": "deixa",
+      "category": "Make, Let e Help",
+      "why": "Sinal para atuar."
+    },
+    {
+      "version": 1,
+      "id": "r-a83a9cb2a49043b7",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-01cdc713483f4de7",
+      "example": "r-1b478d1841ca45dd",
+      "front": "curtain",
+      "back": "cortina",
+      "category": "Make, Let e Help",
+      "why": "Pano do palco."
+    },
+    {
+      "version": 1,
+      "id": "r-6578d6b3d835472b",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-5f0ad909a613466d",
+      "example": "r-7ba17a6a6ccd4703",
+      "front": "audition",
+      "back": "teste artístico",
+      "category": "Make, Let e Help",
+      "why": "Seleção de artistas."
+    },
+    {
+      "version": 1,
+      "id": "r-e5426bfa16e54369",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-d55e19744b3b4450",
+      "example": "r-7b0f31c20bfa4d86",
+      "front": "performer",
+      "back": "artista",
+      "category": "Make, Let e Help",
+      "why": "Quem se apresenta."
+    },
+    {
+      "version": 1,
+      "id": "r-10bb70fa69c9482e",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-a4c0173627174000",
+      "example": "r-8475eb9306504908",
+      "front": "applaud",
+      "back": "aplaudir",
+      "category": "Make, Let e Help",
+      "why": "Bater palmas."
+    },
+    {
+      "version": 1,
+      "id": "r-3ddbc0976f484e94",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-ea66cc6b0ce84ae3",
+      "example": "r-737a31f3e5134af8",
+      "front": "improvise",
+      "back": "improvisar",
+      "category": "Make, Let e Help",
+      "why": "Criar na hora."
+    },
+    {
+      "version": 1,
+      "id": "r-7a9bc3cdfd104bc9",
+      "level": "B1",
+      "lesson": "b1-u13-bare",
+      "word": "r-6cd9b369bee64f64",
+      "example": "r-61c9c1dee8b84806",
+      "front": "project",
+      "back": "projetar",
+      "category": "Make, Let e Help",
+      "why": "Fazer a voz alcançar longe."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8d4779abc26a43bc",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escolha",
+      "prompt": "They made me ___ twice.",
+      "difficulty": 2,
+      "options": [
+        "to repeat",
+        "repeat",
+        "repeating"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c89f7c1997614a91",
+        "value": "repeat",
+        "variants": [],
+        "why": "Base ativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "bare",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-87d22c22a6564b3a",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escolha",
+      "prompt": "Let her ___ first.",
+      "difficulty": 2,
+      "options": [
+        "speak",
+        "speaks",
+        "to speak"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-de6ff03763204893",
+        "value": "speak",
+        "variants": [],
+        "why": "Let sem to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "bare",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-50e0f7160aad4de8",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escolha",
+      "prompt": "Which pair works after helped me?",
+      "difficulty": 2,
+      "options": [
+        "reading and reads",
+        "read and to read",
+        "read and reading"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fd440cb7465e41ba",
+        "value": "read and to read",
+        "variants": [],
+        "why": "Help aceita ambos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "bare",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd9c8b531e024b29",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escolha",
+      "prompt": "We were made ___ again.",
+      "difficulty": 2,
+      "options": [
+        "rehearse",
+        "rehearsing",
+        "to rehearse"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-de3de79c08db4e30",
+        "value": "to rehearse",
+        "variants": [],
+        "why": "Passiva pede to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "bare",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61ee3d45562341c8",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escolha",
+      "prompt": "Which expresses permission?",
+      "difficulty": 2,
+      "options": [
+        "She made us leave.",
+        "She let us leave.",
+        "She watched us leave."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7f7cdb807c9b423b",
+        "value": "She let us leave.",
+        "variants": [],
+        "why": "Let permite."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "bare",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bbbd755785049e5",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Lacuna",
+      "prompt": "The joke made him ___ (laugh).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2b0352690ca4719",
+        "value": "laugh",
+        "variants": [],
+        "why": "Base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "bare",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5998d5ba68ff4ae9",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Lacuna",
+      "prompt": "Let ___ (they) choose.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3aa4681a0e234fa4",
+        "value": "them",
+        "variants": [],
+        "why": "Objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "bare",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d740c0f3ec9d4e03",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Lacuna",
+      "prompt": "She helped me ___ (learn, sem to) my lines.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-43e4d8d1db8e4224",
+        "value": "learn",
+        "variants": [],
+        "why": "Help aceita base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "bare",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cf15c0369f02481d",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Lacuna",
+      "prompt": "We were allowed ___ (go, infinitivo completo).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-76b70843543649ec",
+        "value": "to go",
+        "variants": [],
+        "why": "Allowed pede to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "bare",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4811bec4b2854efb",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escrita",
+      "prompt": "Corrija — He let me to sing.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fa5719cdfec44b70",
+        "value": "He let me sing.",
+        "variants": [],
+        "why": "Retire to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "bare",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d8292d200394a78",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escrita",
+      "prompt": "Passe para passiva sem agente — They made us wait.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-770c34c14e484617",
+        "value": "We were made to wait.",
+        "variants": [],
+        "why": "To reaparece."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "bare",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41d1bd14bfef42d5",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Escrita",
+      "prompt": "Inclua to na alternativa válida — She helped us paint.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88727978dd884fee",
+        "value": "She helped us to paint.",
+        "variants": [],
+        "why": "Help aceita ambos."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "bare",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0db08347e9eb418e",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Tradução",
+      "prompt": "Traduza com let — Deixe-me tentar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4aeffa87f9804e59",
+        "value": "Let me try.",
+        "variants": [],
+        "why": "Base após me."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "bare",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1554c544d8ee41dc",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Tradução",
+      "prompt": "Traduza — He made me laugh.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82b27777086a45f5",
+        "value": "Ele me fez rir.",
+        "variants": [
+          "Ele fez com que eu risse."
+        ],
+        "why": "Causa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "bare",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e7b1a27260ba4a88",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-bare",
+      "kind": "Tradução",
+      "prompt": "Traduza com help — Ela nos ajudou a cantar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c78c16fca3994dcb",
+        "value": "She helped us sing.",
+        "variants": [
+          "She helped us to sing."
+        ],
+        "why": "Dois padrões."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "bare",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-281db311a63849b8",
+    "en": "The director made us repeat the ending but let us improvise the opening. Our coach helped us remember the new lines.",
+    "pt": "A diretora nos fez repetir o final, mas deixou que improvisássemos a abertura. Nosso orientador nos ajudou a lembrar as novas falas."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-739f266782704b45",
+    "level": "B1",
+    "title": "A surprise",
+    "en": "The teacher let me choose my role. I chose a silent character, but the director made me sing in the final scene. My friends helped me learn the song.",
+    "pt": "A professora me deixou escolher o papel. Escolhi um personagem mudo, mas o diretor me fez cantar na cena final. Meus amigos me ajudaram a aprender a música.",
+    "question": "Quem exigiu a música?",
+    "answer": {
+      "version": 1,
+      "id": "r-6eb67373c2b94c6e",
+      "value": "O diretor.",
+      "variants": [
+        "Diretor."
+      ],
+      "why": "Made me sing indica imposição."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Made me sing indica imposição.",
+    "minutes": 1,
+    "vocabulary": [
+      "rehearse",
+      "costume",
+      "prop",
+      "cue",
+      "curtain",
+      "audition",
+      "performer",
+      "applaud",
+      "improvise",
+      "project"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-40a4b21b43fd426c",
+    "level": "B1",
+    "en": "They let us bring our own costumes but made us leave our phones outside.",
+    "pt": "Deixaram que trouxéssemos figurinos próprios, mas nos fizeram deixar os celulares fora.",
+    "question": "O que ficou fora?",
+    "answer": {
+      "version": 1,
+      "id": "r-8e630abdfa804b6c",
+      "value": "Celulares.",
+      "variants": [
+        "Os celulares."
+      ],
+      "why": "Phones acompanha leave."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-eb74c4eb91cc4b54",
+    "level": "B1",
+    "prompt": "Relate uma permissão e uma exigência.",
+    "en": "They let me sit but made me listen.",
+    "pt": "Deixaram que eu sentasse, mas exigiram que ouvisse.",
+    "criteria": [
+      "Use let e made",
+      "Sem to"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "rehearse",
+      "costume",
+      "prop",
+      "cue",
+      "curtain",
+      "audition",
+      "performer",
+      "applaud",
+      "improvise",
+      "project"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1fd10e776f9b405e",
+    "level": "B1",
+    "context": "No palco",
+    "objective": "Distinguir obrigação de permissão;Reconhecer infinitivo sem to",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-0e9b2c3a79f846d8",
+        "en": "Can I improvise?",
+        "pt": "Posso improvisar?",
+        "speaker": "A",
+        "next": [
+          "r-faf647373dcf4aa2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-faf647373dcf4aa2",
+        "en": "I'll let you try.",
+        "pt": "Vou deixar você tentar.",
+        "speaker": "B",
+        "next": [
+          "r-193d1b21e6e94d8e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-193d1b21e6e94d8e",
+        "en": "Will you help me practise?",
+        "pt": "Vai me ajudar a praticar?",
+        "speaker": "A",
+        "next": [
+          "r-fd018f3b34ef48b2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fd018f3b34ef48b2",
+        "en": "Of course.",
+        "pt": "Claro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u13-bare-exam",
+    "level": "B1",
+    "target": "b1-u13-bare",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ef04861bd6bd4ff0",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Corrija — They made him to dance.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-282aecddc58e49e5",
+          "value": "They made him dance.",
+          "variants": [],
+          "why": "Ativa sem to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6a05419e189b4296",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga objeto de cena em uma palavra inglesa.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b44253a7f4a94a86",
+          "value": "prop",
+          "variants": [],
+          "why": "Elemento usado no palco."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8803ba6ed9594404",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Jo let me leave but made Ben stay. Quem ficou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1e633c89ddd34ab2",
+          "value": "Ben.",
+          "variants": [],
+          "why": "Made Ben stay."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-54fc3b4492f44e29",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva um pedido com help e carry.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f13958f6409944a7",
+          "value": "Please help me carry this bag.",
+          "variants": [],
+          "why": "Aceita to antes de carry."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9e93425f7bc14c84",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Let them speak.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9c019f37fa664da4",
+          "value": "Deixe que falem.",
+          "variants": [
+            "Deixe-os falar.",
+            "Deixe que eles falem."
+          ],
+          "why": "Let permite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6e750f04b3d34027",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem ajudou no ensaio?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ecfa20f661884a73",
+          "value": "A irmã.",
+          "variants": [
+            "A irmã dele.",
+            "A irmã dela.",
+            "Minha irmã."
+          ],
+          "why": "Sister ajudou."
+        },
+        "source": "My sister helped me rehearse while Dad cooked."
+      },
+      {
+        "version": 1,
+        "id": "r-f7b37f7a1a79420c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva algo que faz você sorrir.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3f90e13960164ac1",
+          "value": "My dog makes me smile every morning.",
+          "variants": [],
+          "why": "Use makes e base."
+        }
+      }
+    ]
+  }
+}

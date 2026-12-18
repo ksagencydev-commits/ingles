@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u13-infinitive",
+  "level": "B1",
+  "unit": "b1-u13",
+  "title": "Infinitive",
+  "pt": "Objetivos pessoais",
+  "objectives": [
+    "Construir to mais verbo",
+    "Negar uma intenção"
+  ],
+  "requires": [
+    "b1-u13-gerund"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-33caad884ac3476e",
+      "title": "Para que serve",
+      "body": "I decided to learn sign language apresenta uma decisão seguida de seu conteúdo. Depois de decide, agree, refuse, manage, afford e hope, use to seguido do verbo básico. A pessoa e o tempo aparecem no primeiro verbo."
+    },
+    {
+      "version": 1,
+      "id": "r-d80731d407324603",
+      "title": "Como usar",
+      "body": "Compare She manages to attend e She managed to attend. Attend permanece igual. A pergunta Did she manage to attend? usa did e a base manage. Não coloque o passado nos dois verbos."
+    },
+    {
+      "version": 1,
+      "id": "r-029561dd3561484d",
+      "title": "Compare e pratique",
+      "body": "We decided not to travel é uma decisão de não viajar. We didn't decide to travel apenas nega que a decisão de viajar tenha ocorrido. Depois de modais como can, a base aparece sem to em We can travel."
+    }
+  ],
+  "table": [
+    [
+      "hope to learn",
+      "esperar aprender"
+    ],
+    [
+      "manage to finish",
+      "conseguir terminar"
+    ],
+    [
+      "decide not to go",
+      "decidir não ir"
+    ]
+  ],
+  "summary": "Escolha o padrão do primeiro verbo.",
+  "mistakes": [
+    "Evite manage finishing.",
+    "Não use can to attend."
+  ],
+  "expressions": [
+    "agree to help",
+    "refuse to pay",
+    "afford to wait"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4504f9eee7d845c5",
+      "en": "I can't afford to move.",
+      "pt": "Não tenho condições de me mudar."
+    },
+    {
+      "version": 1,
+      "id": "r-cf11a29155ad49fb",
+      "en": "She managed to finish.",
+      "pt": "Ela conseguiu terminar."
+    },
+    {
+      "version": 1,
+      "id": "r-e1ac7ca41d7a4995",
+      "en": "We refused to pay extra.",
+      "pt": "Recusamos pagar a mais."
+    },
+    {
+      "version": 1,
+      "id": "r-c9d6958b2914437d",
+      "en": "Don't hesitate to ask.",
+      "pt": "Não hesite em perguntar."
+    },
+    {
+      "version": 1,
+      "id": "r-136bf7773c944e42",
+      "en": "I intend to study abroad.",
+      "pt": "Pretendo estudar fora."
+    },
+    {
+      "version": 1,
+      "id": "r-f49ddc7d0f2e432c",
+      "en": "He pretended to sleep.",
+      "pt": "Fingiu dormir."
+    },
+    {
+      "version": 1,
+      "id": "r-bf52bea2372641bd",
+      "en": "We seek to improve access.",
+      "pt": "Buscamos melhorar o acesso."
+    },
+    {
+      "version": 1,
+      "id": "r-3ac0e89f508944b5",
+      "en": "We aim to reduce waste.",
+      "pt": "Visamos reduzir o lixo."
+    },
+    {
+      "version": 1,
+      "id": "r-a3d64aa4b63541eb",
+      "en": "I struggle to focus here.",
+      "pt": "Tenho dificuldade de me concentrar aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-33501b34155b4771",
+      "en": "Jo volunteered to cook.",
+      "pt": "Jo se ofereceu para cozinhar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7ecf746cde644d5a",
+      "level": "B1",
+      "en": "afford",
+      "pt": "ter condições de",
+      "definition": "Ter recursos suficientes.",
+      "pronunciation": "a-fórd",
+      "ipa": "/əˈfɔrd/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-4504f9eee7d845c5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "afford"
+      ],
+      "collocation": "afford to travel",
+      "usage": "Ter recursos suficientes.",
+      "error": "Comum com can.",
+      "tts": "afford"
+    },
+    {
+      "version": 1,
+      "id": "r-45648a9f4f2d498d",
+      "level": "B1",
+      "en": "manage",
+      "pt": "conseguir",
+      "definition": "Obter êxito com esforço.",
+      "pronunciation": "mé-nidj",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-cf11a29155ad49fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "manage"
+      ],
+      "collocation": "manage to finish",
+      "usage": "Obter êxito com esforço.",
+      "error": "Use to.",
+      "tts": "manage"
+    },
+    {
+      "version": 1,
+      "id": "r-ce4cedaed34a484e",
+      "level": "B1",
+      "en": "refuse",
+      "pt": "recusar",
+      "definition": "Não aceitar fazer algo.",
+      "pronunciation": "ri-fiúz",
+      "ipa": "/rɪˈfjuːz/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-e1ac7ca41d7a4995",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refuse"
+      ],
+      "collocation": "refuse to pay",
+      "usage": "Não aceitar fazer algo.",
+      "error": "Não omita to.",
+      "tts": "refuse"
+    },
+    {
+      "version": 1,
+      "id": "r-8bdd4e029dca4652",
+      "level": "B1",
+      "en": "hesitate",
+      "pt": "hesitar",
+      "definition": "Demorar por dúvida.",
+      "pronunciation": "hé-zi-teit",
+      "ipa": "/ˈhɛzɪteɪt/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-c9d6958b2914437d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hesitate"
+      ],
+      "collocation": "hesitate to ask",
+      "usage": "Demorar por dúvida.",
+      "error": "Não use in nessa fórmula.",
+      "tts": "hesitate"
+    },
+    {
+      "version": 1,
+      "id": "r-0b41f80b9583418a",
+      "level": "B1",
+      "en": "intend",
+      "pt": "pretender",
+      "definition": "Ter intenção.",
+      "pronunciation": "in-ténd",
+      "ipa": "/ɪnˈtɛnd/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-136bf7773c944e42",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "intend"
+      ],
+      "collocation": "intend to study",
+      "usage": "Ter intenção.",
+      "error": "Pretend é fingir.",
+      "tts": "intend"
+    },
+    {
+      "version": 1,
+      "id": "r-0732494a33c54ec8",
+      "level": "B1",
+      "en": "pretend",
+      "pt": "fingir",
+      "definition": "Simular uma ação.",
+      "pronunciation": "pri-ténd",
+      "ipa": "/prɪˈtɛnd/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-f49ddc7d0f2e432c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pretend"
+      ],
+      "collocation": "pretend to sleep",
+      "usage": "Simular uma ação.",
+      "error": "Não significa pretender.",
+      "tts": "pretend"
+    },
+    {
+      "version": 1,
+      "id": "r-b087b74a8a56444e",
+      "level": "B1",
+      "en": "seek",
+      "pt": "buscar",
+      "definition": "Procurar atingir algo.",
+      "pronunciation": "sík",
+      "ipa": "/siːk/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-bf52bea2372641bd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seek"
+      ],
+      "collocation": "seek to improve",
+      "usage": "Procurar atingir algo.",
+      "error": "Passado sought.",
+      "tts": "seek"
+    },
+    {
+      "version": 1,
+      "id": "r-40ca96e3738045fe",
+      "level": "B1",
+      "en": "aim",
+      "pt": "visar",
+      "definition": "Ter como meta.",
+      "pronunciation": "êim",
+      "ipa": "/eɪm/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-3ac0e89f508944b5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "aim"
+      ],
+      "collocation": "aim to reduce",
+      "usage": "Ter como meta.",
+      "error": "Com at use ing.",
+      "tts": "aim"
+    },
+    {
+      "version": 1,
+      "id": "r-3a5949b35da44c75",
+      "level": "B1",
+      "en": "struggle",
+      "pt": "ter dificuldade",
+      "definition": "Esforçar-se diante de obstáculo.",
+      "pronunciation": "strâ-gal",
+      "ipa": "/ˈstrʌɡəl/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-a3d64aa4b63541eb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "struggle"
+      ],
+      "collocation": "struggle to focus",
+      "usage": "Esforçar-se diante de obstáculo.",
+      "error": "Não omita to.",
+      "tts": "struggle"
+    },
+    {
+      "version": 1,
+      "id": "r-5dabcb151b704abd",
+      "level": "B1",
+      "en": "volunteer",
+      "pt": "oferecer-se",
+      "definition": "Dispor-se livremente.",
+      "pronunciation": "vo-lan-tír",
+      "ipa": "/ˌvɑlənˈtɪr/",
+      "pos": "verbo",
+      "category": "Infinitive",
+      "example": "r-33501b34155b4771",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "volunteer"
+      ],
+      "collocation": "volunteer to help",
+      "usage": "Dispor-se livremente.",
+      "error": "Sem pronome reflexivo.",
+      "tts": "volunteer"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ebb54ddc9d41483e",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-7ecf746cde644d5a",
+      "example": "r-4504f9eee7d845c5",
+      "front": "afford",
+      "back": "ter condições de",
+      "category": "Infinitive",
+      "why": "Ter recursos suficientes."
+    },
+    {
+      "version": 1,
+      "id": "r-d2dd00f36ecd4d00",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-45648a9f4f2d498d",
+      "example": "r-cf11a29155ad49fb",
+      "front": "manage",
+      "back": "conseguir",
+      "category": "Infinitive",
+      "why": "Obter êxito com esforço."
+    },
+    {
+      "version": 1,
+      "id": "r-d56889ff067f453b",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-ce4cedaed34a484e",
+      "example": "r-e1ac7ca41d7a4995",
+      "front": "refuse",
+      "back": "recusar",
+      "category": "Infinitive",
+      "why": "Não aceitar fazer algo."
+    },
+    {
+      "version": 1,
+      "id": "r-c72b1e42f46c4f08",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-8bdd4e029dca4652",
+      "example": "r-c9d6958b2914437d",
+      "front": "hesitate",
+      "back": "hesitar",
+      "category": "Infinitive",
+      "why": "Demorar por dúvida."
+    },
+    {
+      "version": 1,
+      "id": "r-70a8e4165dca40ff",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-0b41f80b9583418a",
+      "example": "r-136bf7773c944e42",
+      "front": "intend",
+      "back": "pretender",
+      "category": "Infinitive",
+      "why": "Ter intenção."
+    },
+    {
+      "version": 1,
+      "id": "r-ec4b2adfc1d6410c",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-0732494a33c54ec8",
+      "example": "r-f49ddc7d0f2e432c",
+      "front": "pretend",
+      "back": "fingir",
+      "category": "Infinitive",
+      "why": "Simular uma ação."
+    },
+    {
+      "version": 1,
+      "id": "r-8d37ba515bba40f1",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-b087b74a8a56444e",
+      "example": "r-bf52bea2372641bd",
+      "front": "seek",
+      "back": "buscar",
+      "category": "Infinitive",
+      "why": "Procurar atingir algo."
+    },
+    {
+      "version": 1,
+      "id": "r-dd3d56610fb444b8",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-40ca96e3738045fe",
+      "example": "r-3ac0e89f508944b5",
+      "front": "aim",
+      "back": "visar",
+      "category": "Infinitive",
+      "why": "Ter como meta."
+    },
+    {
+      "version": 1,
+      "id": "r-ecf4e52b71c0427b",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-3a5949b35da44c75",
+      "example": "r-a3d64aa4b63541eb",
+      "front": "struggle",
+      "back": "ter dificuldade",
+      "category": "Infinitive",
+      "why": "Esforçar-se diante de obstáculo."
+    },
+    {
+      "version": 1,
+      "id": "r-8e7ea1f47e4e40d4",
+      "level": "B1",
+      "lesson": "b1-u13-infinitive",
+      "word": "r-5dabcb151b704abd",
+      "example": "r-33501b34155b4771",
+      "front": "volunteer",
+      "back": "oferecer-se",
+      "category": "Infinitive",
+      "why": "Dispor-se livremente."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c47ad49baeb248a1",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escolha",
+      "prompt": "We agreed ___ early.",
+      "difficulty": 2,
+      "options": [
+        "leaving",
+        "to leave",
+        "left"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1a493fd3d72a4584",
+        "value": "to leave",
+        "variants": [],
+        "why": "Agree pede infinitivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "infinitive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b4905a1ef4394c64",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escolha",
+      "prompt": "He managed to ___ on time.",
+      "difficulty": 2,
+      "options": [
+        "arrived",
+        "arriving",
+        "arrive"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e5b1c20eaf4f45a9",
+        "value": "arrive",
+        "variants": [],
+        "why": "Base verbal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "infinitive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9baa85022f46451f",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escolha",
+      "prompt": "Which expresses a decision against moving?",
+      "difficulty": 2,
+      "options": [
+        "I decided not to move.",
+        "I didn't decide anything.",
+        "I may move."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-900f59b376bc4d94",
+        "value": "I decided not to move.",
+        "variants": [],
+        "why": "A negativa afeta move."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "infinitive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b767d568e9a844cc",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escolha",
+      "prompt": "Did she ___ to join?",
+      "difficulty": 2,
+      "options": [
+        "agreed",
+        "agree",
+        "agrees"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b6e20daf8f8e43e0",
+        "value": "agree",
+        "variants": [],
+        "why": "Did pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "infinitive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6f2d06de3ea45a2",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escolha",
+      "prompt": "I can't ___ to rent this studio.",
+      "difficulty": 2,
+      "options": [
+        "to afford",
+        "afford",
+        "affording"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5cc69262694648e6",
+        "value": "afford",
+        "variants": [],
+        "why": "Afford indica recursos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "infinitive",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a5c40267cd584cfb",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Lacuna",
+      "prompt": "I hope ___ (visit, infinitivo completo) Peru.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d04809ecdc934811",
+        "value": "to visit",
+        "variants": [],
+        "why": "Hope mais to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "infinitive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2fc8329b80064cdb",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Lacuna",
+      "prompt": "She refused to ___ (wait).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2d873164f42342fc",
+        "value": "wait",
+        "variants": [],
+        "why": "Base verbal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "infinitive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-786235893a2f404e",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Lacuna",
+      "prompt": "We decided ___ to stay. Use negação.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc3de32b5d544e9d",
+        "value": "not",
+        "variants": [],
+        "why": "Not antes de to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "infinitive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f878baa316d49bd",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Lacuna",
+      "prompt": "He ___ (manage, passado) to call.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5924418845a14693",
+        "value": "managed",
+        "variants": [],
+        "why": "Passado em manage."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "infinitive",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de05d4d106c44aca",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escrita",
+      "prompt": "Corrija — I can to drive.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1b1a06d0fa454a92",
+        "value": "I can drive.",
+        "variants": [],
+        "why": "Modal sem to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "infinitive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5bfc5f62c1de4526",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escrita",
+      "prompt": "Passe ao passado — We agree to help.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a92634cb1e23445b",
+        "value": "We agreed to help.",
+        "variants": [],
+        "why": "Mude agree."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "infinitive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d1d11db25aa461a",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Escrita",
+      "prompt": "Pergunte no passado — She managed to win.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e64d6786c2a04ae7",
+        "value": "Did she manage to win?",
+        "variants": [],
+        "why": "Did mais base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "infinitive",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-441ed9d1d92347ad",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Tradução",
+      "prompt": "Traduza com intend — Pretendo voltar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bab8662cca8942c8",
+        "value": "I intend to return.",
+        "variants": [
+          "I intend to come back."
+        ],
+        "why": "Intenção real."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "infinitive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c989650bb664c12",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Tradução",
+      "prompt": "Traduza — He pretended to read.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2691739e0c494992",
+        "value": "Ele fingiu ler.",
+        "variants": [
+          "Ele fingiu que estava lendo."
+        ],
+        "why": "Pretend indica simulação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "infinitive",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d2480c6179f4280",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-infinitive",
+      "kind": "Tradução",
+      "prompt": "Traduza com refuse — Ela se recusou a sair.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-478a11bfd49243d0",
+        "value": "She refused to leave.",
+        "variants": [
+          "She refused to go out."
+        ],
+        "why": "Refused to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "infinitive",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-87fbfbabbe4f490d",
+    "en": "Although I couldn't afford to pay for private lessons, I managed to find a free course and decided to enrol.",
+    "pt": "Embora eu não pudesse pagar aulas particulares, consegui encontrar um curso gratuito e decidi me inscrever."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-4c994f66f2f941cc",
+    "level": "B1",
+    "title": "Hidden costs",
+    "en": "I hoped to study photography but couldn't afford to buy a camera. A friend agreed to lend me hers until December. I decided not to spend my savings yet.",
+    "pt": "Esperava estudar fotografia, mas não podia comprar uma câmera. Uma amiga concordou em emprestar a dela até dezembro. Decidi não gastar minhas economias ainda.",
+    "question": "Até quando vale o empréstimo?",
+    "answer": {
+      "version": 1,
+      "id": "r-1d3870286c87426c",
+      "value": "Até dezembro.",
+      "variants": [
+        "Dezembro."
+      ],
+      "why": "Until December indica limite."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Until December indica limite.",
+    "minutes": 1,
+    "vocabulary": [
+      "afford",
+      "manage",
+      "refuse",
+      "hesitate",
+      "intend",
+      "pretend",
+      "seek",
+      "aim",
+      "struggle",
+      "volunteer"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-14cf6ca33ff34287",
+    "level": "B1",
+    "en": "We intended to start in June but only managed to find a teacher in August.",
+    "pt": "Pretendíamos começar em junho, mas só conseguimos encontrar professor em agosto.",
+    "question": "Quando encontraram professor?",
+    "answer": {
+      "version": 1,
+      "id": "r-f4166ad6dcb34011",
+      "value": "Agosto.",
+      "variants": [
+        "Em agosto."
+      ],
+      "why": "August é o resultado real."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-33fcea502b2b4171",
+    "level": "B1",
+    "prompt": "Compare uma intenção a um resultado.",
+    "en": "I hoped to run ten miles but managed to run six.",
+    "pt": "Esperava correr dez milhas, mas consegui correr seis.",
+    "criteria": [
+      "Use hoped e managed",
+      "Compare quantidades"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "afford",
+      "manage",
+      "refuse",
+      "hesitate",
+      "intend",
+      "pretend",
+      "seek",
+      "aim",
+      "struggle",
+      "volunteer"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-35dcd8efadab4b69",
+    "level": "B1",
+    "context": "Uma escolha",
+    "objective": "Construir to mais verbo;Negar uma intenção",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-c720e17852b9467d",
+        "en": "Did you agree to go?",
+        "pt": "Você concordou em ir?",
+        "speaker": "A",
+        "next": [
+          "r-aa01e6c94f524489"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-aa01e6c94f524489",
+        "en": "No, I decided to wait.",
+        "pt": "Não, decidi esperar.",
+        "speaker": "B",
+        "next": [
+          "r-eeffc439abff49b1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-eeffc439abff49b1",
+        "en": "Why?",
+        "pt": "Por quê?",
+        "speaker": "A",
+        "next": [
+          "r-930f96789c364dec"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-930f96789c364dec",
+        "en": "I can't afford to travel yet.",
+        "pt": "Ainda não posso pagar a viagem.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u13-infinitive-exam",
+    "level": "B1",
+    "target": "b1-u13-infinitive",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-184918a3b3a54499",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — They offered ___ (help, infinitivo completo).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7f34bd8a20934c58",
+          "value": "to help",
+          "variants": [],
+          "why": "Offer pede to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7e53a912b1524639",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer fingir em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f8f7ab32cf3c403c",
+          "value": "pretend",
+          "variants": [],
+          "why": "Simular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f53537c6015445ce",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I refused to sign but agreed to read. O que aceitei fazer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c8877d2841f04050",
+          "value": "Ler.",
+          "variants": [
+            "Ler o documento."
+          ],
+          "why": "Agreed indica aceitação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fb0ee5726ee345da",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Expresse uma decisão de não comprar algo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4673894f11f643f2",
+          "value": "I decided not to buy the coat.",
+          "variants": [],
+          "why": "Not antes de to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d1f345cf138441c0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We managed to escape.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0a33c05d9e1c45b6",
+          "value": "Conseguimos escapar.",
+          "variants": [
+            "Nós conseguimos escapar."
+          ],
+          "why": "Manage to indica êxito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4fb54eae3cf34990",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que ela se ofereceu para fazer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-79bcd6e676b84c1b",
+          "value": "Cozinhar.",
+          "variants": [
+            "Preparar o jantar."
+          ],
+          "why": "Volunteer to cook indica oferta."
+        },
+        "source": "I volunteered to cook while my friends offered to clean."
+      },
+      {
+        "version": 1,
+        "id": "r-d98ae5361db4428c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Fale sobre um objetivo usando aim to.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9c0012e3f3444391",
+          "value": "I aim to read a book every month.",
+          "variants": [],
+          "why": "Inclua uma meta concreta."
+        }
+      }
+    ]
+  }
+}

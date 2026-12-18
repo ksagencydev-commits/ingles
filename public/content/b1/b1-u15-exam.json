@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "id": "b1-u15-exam",
+  "level": "B1",
+  "target": "b1-u15",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-a6b7a57a9b2d4ab1",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — The group worked successful.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-be74104445de4714",
+        "value": "The group worked successfully.",
+        "variants": [],
+        "why": "Modifique worked com advérbio."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-57aa5cf4f1a14608",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer o contrário de accurate com um prefixo?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5ef1da60464947f0",
+        "value": "inaccurate",
+        "variants": [],
+        "why": "Prefixo in."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-82d8c39b38384e09",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We ordered 100 seats but needed only 60. A estimativa foi alta ou baixa?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f5537b226d974287",
+        "value": "Alta.",
+        "variants": [
+          "Muito alta."
+        ],
+        "why": "Foram encomendados lugares demais."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-3a83d0baad354682",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Descreva uma decisão com um nome e um verbo da mesma família.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-5b5b9383d6774c09",
+        "value": "We decided to stay. It was a difficult decision.",
+        "variants": [],
+        "why": "Use decide e decision."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8e320fa50981407d",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com rewrite — Eles reescreveram a carta.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e5e4af62235344f5",
+        "value": "They rewrote the letter.",
+        "variants": [],
+        "why": "Passado irregular."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0baf2c25482d4df5",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual informação estava incompleta?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fe561703e639440d",
+        "value": "O endereço.",
+        "variants": [
+          "Endereço."
+        ],
+        "why": "Incomplete descreve address."
+      },
+      "source": "The name was accurate, but the address was incomplete."
+    },
+    {
+      "version": 1,
+      "id": "r-323aeeb895274514",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Peça para alguém verificar uma lista de novo e com cuidado.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-6338889b1d714d6b",
+        "value": "Please recheck the list carefully.",
+        "variants": [],
+        "why": "Combine re e ly."
+      }
+    }
+  ]
+}

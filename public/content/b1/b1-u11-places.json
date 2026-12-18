@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u11-places",
+  "level": "B1",
+  "unit": "b1-u11",
+  "title": "Where, When e Whose",
+  "pt": "Memórias de um bairro",
+  "objectives": [
+    "Localizar acontecimentos",
+    "Indicar posse"
+  ],
+  "requires": [
+    "b1-u11-links"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-478f30ee8da34b1b",
+      "title": "Para que serve",
+      "body": "The park where we met descreve o lugar do encontro. The day when we met descreve o momento. Em ambos, we met já tem sujeito e verbo. O relativo acrescenta a circunstância."
+    },
+    {
+      "version": 1,
+      "id": "r-4e22882cb9dc4cb2",
+      "title": "Como usar",
+      "body": "Whose vem antes do nome daquilo que pertence a alguém. The artist whose studio closed moved away. Não acrescente her antes de studio. Whose também pode ligar uma coisa a uma característica, como a house whose roof leaks."
+    },
+    {
+      "version": 1,
+      "id": "r-995dc95967b64f57",
+      "title": "Compare e pratique",
+      "body": "Compare the café where I work e the café which I own. Work precisa de uma referência de lugar, enquanto own recebe café como objeto. Teste com I work there e I own it."
+    }
+  ],
+  "table": [
+    [
+      "lugar",
+      "the street where I lived"
+    ],
+    [
+      "tempo",
+      "the year when we moved"
+    ],
+    [
+      "posse",
+      "a friend whose shop closed"
+    ]
+  ],
+  "summary": "Escolha pela função dentro da oração.",
+  "mistakes": [
+    "Não confunda whose com who's.",
+    "Evite where quando falta um objeto direto."
+  ],
+  "expressions": [
+    "the day when",
+    "the place where"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f83f154462ef4ed8",
+      "en": "This is the neighbourhood where I grew up.",
+      "pt": "Este é o bairro onde cresci."
+    },
+    {
+      "version": 1,
+      "id": "r-bdc45940ca6f4cc4",
+      "en": "That's the landmark where we meet.",
+      "pt": "Aquele é o ponto onde nos encontramos."
+    },
+    {
+      "version": 1,
+      "id": "r-2e07d8c4a5924227",
+      "en": "The alley where we played is gone.",
+      "pt": "O beco onde brincávamos sumiu."
+    },
+    {
+      "version": 1,
+      "id": "r-f4f356077be147af",
+      "en": "This is the courtyard where we ate.",
+      "pt": "Este é o pátio onde comíamos."
+    },
+    {
+      "version": 1,
+      "id": "r-e3a1954502174c22",
+      "en": "A resident whose dog escaped called.",
+      "pt": "Um morador cujo cão fugiu ligou."
+    },
+    {
+      "version": 1,
+      "id": "r-062325e13f914795",
+      "en": "I remember the porch where we sat.",
+      "pt": "Lembro da varanda onde sentávamos."
+    },
+    {
+      "version": 1,
+      "id": "r-c4d106e0bcc54ade",
+      "en": "I remember the reunion when we met.",
+      "pt": "Lembro do reencontro em que nos conhecemos."
+    },
+    {
+      "version": 1,
+      "id": "r-b121a0bedd144ac2",
+      "en": "May was the month when our lease ended.",
+      "pt": "Maio foi o mês em que nosso contrato terminou."
+    },
+    {
+      "version": 1,
+      "id": "r-f32c7b871112432a",
+      "en": "The tenant whose bike disappeared called.",
+      "pt": "O inquilino cuja bicicleta sumiu ligou."
+    },
+    {
+      "version": 1,
+      "id": "r-db659c798d6946c6",
+      "en": "That's the year when renovations began.",
+      "pt": "Aquele é o ano em que as reformas começaram."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-a0760e3b3d1e4f3b",
+      "level": "B1",
+      "en": "neighbourhood",
+      "pt": "bairro",
+      "definition": "Área residencial.",
+      "pronunciation": "nêi-ber-hud",
+      "ipa": "/ˈneɪbərhʊd/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-f83f154462ef4ed8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "neighbourhood"
+      ],
+      "collocation": "old neighbourhood",
+      "usage": "Área residencial.",
+      "error": "Nos EUA neighborhood.",
+      "tts": "neighbourhood"
+    },
+    {
+      "version": 1,
+      "id": "r-0461778ad1ea4beb",
+      "level": "B1",
+      "en": "landmark",
+      "pt": "ponto de referência",
+      "definition": "Lugar reconhecível.",
+      "pronunciation": "lénd-mark",
+      "ipa": "/ˈlændmɑrk/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-bdc45940ca6f4cc4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landmark"
+      ],
+      "collocation": "local landmark",
+      "usage": "Lugar reconhecível.",
+      "error": "Não exige monumento.",
+      "tts": "landmark"
+    },
+    {
+      "version": 1,
+      "id": "r-891085670fef46ea",
+      "level": "B1",
+      "en": "alley",
+      "pt": "beco",
+      "definition": "Passagem estreita.",
+      "pronunciation": "é-li",
+      "ipa": "/ˈæli/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-2e07d8c4a5924227",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alley"
+      ],
+      "collocation": "narrow alley",
+      "usage": "Passagem estreita.",
+      "error": "Não confunda com ally.",
+      "tts": "alley"
+    },
+    {
+      "version": 1,
+      "id": "r-5d050d31a724436f",
+      "level": "B1",
+      "en": "courtyard",
+      "pt": "pátio",
+      "definition": "Área interna aberta.",
+      "pronunciation": "córt-iard",
+      "ipa": "/ˈkɔrtjɑrd/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-f4f356077be147af",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "courtyard"
+      ],
+      "collocation": "inner courtyard",
+      "usage": "Área interna aberta.",
+      "error": "Não é tribunal.",
+      "tts": "courtyard"
+    },
+    {
+      "version": 1,
+      "id": "r-b3fbe45b63824e78",
+      "level": "B1",
+      "en": "resident",
+      "pt": "morador",
+      "definition": "Pessoa que mora no local.",
+      "pronunciation": "ré-zi-dant",
+      "ipa": "/ˈrɛzɪdənt/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-e3a1954502174c22",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resident"
+      ],
+      "collocation": "local resident",
+      "usage": "Pessoa que mora no local.",
+      "error": "Não precisa ser proprietário.",
+      "tts": "resident"
+    },
+    {
+      "version": 1,
+      "id": "r-3ca02968acca46fc",
+      "level": "B1",
+      "en": "porch",
+      "pt": "varanda de entrada",
+      "definition": "Área coberta diante da porta.",
+      "pronunciation": "pórtch",
+      "ipa": "/pɔrtʃ/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-062325e13f914795",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "porch"
+      ],
+      "collocation": "front porch",
+      "usage": "Área coberta diante da porta.",
+      "error": "Diferencie de balcony.",
+      "tts": "porch"
+    },
+    {
+      "version": 1,
+      "id": "r-a94d1c1d49ea40eb",
+      "level": "B1",
+      "en": "reunion",
+      "pt": "reencontro",
+      "definition": "Encontro após separação.",
+      "pronunciation": "ri-iú-nian",
+      "ipa": "/riˈjuːnjən/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-c4d106e0bcc54ade",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reunion"
+      ],
+      "collocation": "family reunion",
+      "usage": "Encontro após separação.",
+      "error": "Não use para reunião de trabalho comum.",
+      "tts": "reunion"
+    },
+    {
+      "version": 1,
+      "id": "r-ce25ce3ef8044d1b",
+      "level": "B1",
+      "en": "lease",
+      "pt": "contrato de aluguel",
+      "definition": "Acordo de locação.",
+      "pronunciation": "lís",
+      "ipa": "/liːs/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-b121a0bedd144ac2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lease"
+      ],
+      "collocation": "sign a lease",
+      "usage": "Acordo de locação.",
+      "error": "Não é o valor do aluguel.",
+      "tts": "lease"
+    },
+    {
+      "version": 1,
+      "id": "r-c04fd33289d148e3",
+      "level": "B1",
+      "en": "tenant",
+      "pt": "inquilino",
+      "definition": "Pessoa que aluga para morar.",
+      "pronunciation": "té-nant",
+      "ipa": "/ˈtɛnənt/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-f32c7b871112432a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tenant"
+      ],
+      "collocation": "new tenant",
+      "usage": "Pessoa que aluga para morar.",
+      "error": "Não é dono.",
+      "tts": "tenant"
+    },
+    {
+      "version": 1,
+      "id": "r-4d7d8091a6cf4bbc",
+      "level": "B1",
+      "en": "renovation",
+      "pt": "reforma",
+      "definition": "Melhoria em imóvel.",
+      "pronunciation": "re-na-vêi-chan",
+      "ipa": "/ˌrɛnəˈveɪʃən/",
+      "pos": "substantivo",
+      "category": "Where, When e Whose",
+      "example": "r-db659c798d6946c6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "renovation"
+      ],
+      "collocation": "major renovation",
+      "usage": "Melhoria em imóvel.",
+      "error": "Não significa reserva.",
+      "tts": "renovation"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6b83400829f347cc",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-a0760e3b3d1e4f3b",
+      "example": "r-f83f154462ef4ed8",
+      "front": "neighbourhood",
+      "back": "bairro",
+      "category": "Where, When e Whose",
+      "why": "Área residencial."
+    },
+    {
+      "version": 1,
+      "id": "r-979a9e5ed2314239",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-0461778ad1ea4beb",
+      "example": "r-bdc45940ca6f4cc4",
+      "front": "landmark",
+      "back": "ponto de referência",
+      "category": "Where, When e Whose",
+      "why": "Lugar reconhecível."
+    },
+    {
+      "version": 1,
+      "id": "r-892e8a259dac4420",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-891085670fef46ea",
+      "example": "r-2e07d8c4a5924227",
+      "front": "alley",
+      "back": "beco",
+      "category": "Where, When e Whose",
+      "why": "Passagem estreita."
+    },
+    {
+      "version": 1,
+      "id": "r-74c84c05db9c4aa5",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-5d050d31a724436f",
+      "example": "r-f4f356077be147af",
+      "front": "courtyard",
+      "back": "pátio",
+      "category": "Where, When e Whose",
+      "why": "Área interna aberta."
+    },
+    {
+      "version": 1,
+      "id": "r-67a38fb79af24b9f",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-b3fbe45b63824e78",
+      "example": "r-e3a1954502174c22",
+      "front": "resident",
+      "back": "morador",
+      "category": "Where, When e Whose",
+      "why": "Pessoa que mora no local."
+    },
+    {
+      "version": 1,
+      "id": "r-bacb0824df294158",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-3ca02968acca46fc",
+      "example": "r-062325e13f914795",
+      "front": "porch",
+      "back": "varanda de entrada",
+      "category": "Where, When e Whose",
+      "why": "Área coberta diante da porta."
+    },
+    {
+      "version": 1,
+      "id": "r-8a67a7e0370a4fe8",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-a94d1c1d49ea40eb",
+      "example": "r-c4d106e0bcc54ade",
+      "front": "reunion",
+      "back": "reencontro",
+      "category": "Where, When e Whose",
+      "why": "Encontro após separação."
+    },
+    {
+      "version": 1,
+      "id": "r-334efbb830bd496c",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-ce25ce3ef8044d1b",
+      "example": "r-b121a0bedd144ac2",
+      "front": "lease",
+      "back": "contrato de aluguel",
+      "category": "Where, When e Whose",
+      "why": "Acordo de locação."
+    },
+    {
+      "version": 1,
+      "id": "r-28c4ed005fe64e0d",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-c04fd33289d148e3",
+      "example": "r-f32c7b871112432a",
+      "front": "tenant",
+      "back": "inquilino",
+      "category": "Where, When e Whose",
+      "why": "Pessoa que aluga para morar."
+    },
+    {
+      "version": 1,
+      "id": "r-48002fe6bd1f47ad",
+      "level": "B1",
+      "lesson": "b1-u11-places",
+      "word": "r-4d7d8091a6cf4bbc",
+      "example": "r-db659c798d6946c6",
+      "front": "renovation",
+      "back": "reforma",
+      "category": "Where, When e Whose",
+      "why": "Melhoria em imóvel."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-89ea215a670d4a0b",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escolha",
+      "prompt": "The street ___ we lived is quiet.",
+      "difficulty": 2,
+      "options": [
+        "when",
+        "where",
+        "whose"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-60bbfa2b306e4c71",
+        "value": "where",
+        "variants": [],
+        "why": "Lugar da ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "places",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-faa10aba3d9e4924",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escolha",
+      "prompt": "June was the month ___ we met.",
+      "difficulty": 2,
+      "options": [
+        "when",
+        "whose",
+        "which place"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b7b5466ec69a4b81",
+        "value": "when",
+        "variants": [],
+        "why": "Tempo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "places",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4389128a478a4d28",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escolha",
+      "prompt": "The poet ___ books I love is here.",
+      "difficulty": 2,
+      "options": [
+        "who's",
+        "whose",
+        "where"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b97efb50979b43b7",
+        "value": "whose",
+        "variants": [],
+        "why": "Posse antes de books."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "places",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ac0819d553a4403",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escolha",
+      "prompt": "The house ___ I bought is old.",
+      "difficulty": 2,
+      "options": [
+        "where",
+        "when",
+        "which"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8dc91c9d7ec941fb",
+        "value": "which",
+        "variants": [],
+        "why": "Bought pede objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "places",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-09211e5b89c94150",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escolha",
+      "prompt": "Which expands to who is?",
+      "difficulty": 2,
+      "options": [
+        "whose",
+        "who's",
+        "whom"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a1b08a8a830a4d6a",
+        "value": "who's",
+        "variants": [],
+        "why": "Contração, não posse."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "places",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e06b9225670f4e81",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Lacuna",
+      "prompt": "Use where ou whose — A room ___ we danced.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7c41670f8e6f4e9f",
+        "value": "where",
+        "variants": [],
+        "why": "Lugar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "places",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19458c5f809c4405",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Lacuna",
+      "prompt": "Use when ou whose — The day ___ we left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a658f562bf3d4807",
+        "value": "when",
+        "variants": [],
+        "why": "Tempo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "places",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-168d7c965fc64c4b",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Lacuna",
+      "prompt": "Use whose ou who's — A child ___ father teaches.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-84b38da38ef64237",
+        "value": "whose",
+        "variants": [],
+        "why": "Posse."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "places",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f436d7a17a9244fd",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Lacuna",
+      "prompt": "Use where ou which — The shop ___ I own.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-74c8985b12ff4b5e",
+        "value": "which",
+        "variants": [],
+        "why": "Objeto de own."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "places",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2b34ed9343074903",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escrita",
+      "prompt": "Una com whose — I met a girl. Her cat escaped.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f04ce2706f344580",
+        "value": "I met a girl whose cat escaped.",
+        "variants": [],
+        "why": "Retire her."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "places",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dd0db60f7a904339",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escrita",
+      "prompt": "Corrija The man who's son called is here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e7192d302c514cd3",
+        "value": "The man whose son called is here.",
+        "variants": [],
+        "why": "Posse com whose."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "places",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e71fdea0ca44868",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Escrita",
+      "prompt": "Una com where — This is the park. We play here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cab088f6f33f420e",
+        "value": "This is the park where we play.",
+        "variants": [],
+        "why": "Retire here."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "places",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-51b3082497d449b1",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Tradução",
+      "prompt": "Traduza com when — Lembro do dia em que nos conhecemos.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ca1fbf4bd6b34739",
+        "value": "I remember the day when we met.",
+        "variants": [],
+        "why": "Tempo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "places",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c6ce249bf5ce4b65",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Tradução",
+      "prompt": "Traduza — The woman whose car broke down called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f1d76c08fc7d460d",
+        "value": "A mulher cujo carro quebrou ligou.",
+        "variants": [
+          "A mulher cujo carro estragou ligou."
+        ],
+        "why": "Whose liga woman e car."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "places",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61479c0d58724429",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-places",
+      "kind": "Tradução",
+      "prompt": "Traduza com where — Esta é a escola onde estudo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ae139e59ae264ae6",
+        "value": "This is the school where I study.",
+        "variants": [],
+        "why": "Lugar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "places",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-6ffe4c3da2c9456b",
+    "en": "The tenant whose lease ended in May moved to the street where my parents live.",
+    "pt": "O inquilino cujo contrato terminou em maio se mudou para a rua onde meus pais moram."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-c20ca86a2a3b4932",
+    "level": "B1",
+    "title": "A new use",
+    "en": "The building where we studied is now a library. The teacher whose classroom faced the park still visits every May, the month when the school closed.",
+    "pt": "O prédio onde estudamos agora é uma biblioteca. A professora cuja sala dava para o parque ainda visita todo maio, mês em que a escola fechou.",
+    "question": "O que funciona no prédio agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-e85af568a85d416a",
+      "value": "Uma biblioteca.",
+      "variants": [
+        "Biblioteca.",
+        "A library."
+      ],
+      "why": "Now indica uso atual."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Now indica uso atual.",
+    "minutes": 1,
+    "vocabulary": [
+      "neighbourhood",
+      "landmark",
+      "alley",
+      "courtyard",
+      "resident",
+      "porch",
+      "reunion",
+      "lease",
+      "tenant",
+      "renovation"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-dc64e7e751e54d15",
+    "level": "B1",
+    "en": "The neighbour whose garden you liked moved away in July.",
+    "pt": "O vizinho de cujo jardim você gostou se mudou em julho.",
+    "question": "Quando ocorreu a mudança?",
+    "answer": {
+      "version": 1,
+      "id": "r-d72c2ad896ef4b5b",
+      "value": "Julho.",
+      "variants": [
+        "Em julho.",
+        "July."
+      ],
+      "why": "In July indica tempo."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-aa39ac2e067f4ece",
+    "level": "B1",
+    "prompt": "Descreva uma pessoa e um lugar ligados à infância.",
+    "en": "I knew a man whose shop stood near the park where we played.",
+    "pt": "Conheci um homem cuja loja ficava perto do parque onde brincávamos.",
+    "criteria": [
+      "Use whose",
+      "Localize com where"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "neighbourhood",
+      "landmark",
+      "alley",
+      "courtyard",
+      "resident",
+      "porch",
+      "reunion",
+      "lease",
+      "tenant",
+      "renovation"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8380b8afaecd4414",
+    "level": "B1",
+    "context": "Bairro",
+    "objective": "Localizar acontecimentos;Indicar posse",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ae01a1935eb640cc",
+        "en": "Is this where you lived?",
+        "pt": "É aqui que você morava?",
+        "speaker": "A",
+        "next": [
+          "r-f3ce80f2923f44d4"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f3ce80f2923f44d4",
+        "en": "Yes, in the house whose roof is blue.",
+        "pt": "Sim, na casa cujo telhado é azul.",
+        "speaker": "B",
+        "next": [
+          "r-f05adbb38fca461e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f05adbb38fca461e",
+        "en": "When did you leave?",
+        "pt": "Quando saiu?",
+        "speaker": "A",
+        "next": [
+          "r-a607ed44fbff40f0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a607ed44fbff40f0",
+        "en": "Last spring.",
+        "pt": "Na primavera passada.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u11-places-exam",
+    "level": "B1",
+    "target": "b1-u11-places",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-23fb53f0568d4083",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The village ___ we stayed was tiny. Use um relativo de lugar.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-09e0d85f50264ad4",
+          "value": "where",
+          "variants": [],
+          "why": "Stayed indica permanência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-86f2985bdaad4255",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz inquilino com t?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f5b53694f40f473c",
+          "value": "tenant",
+          "variants": [],
+          "why": "Morador que aluga."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-04eb88ef451c4bb9",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The woman whose dog barked waved. De quem era o cão?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a88af018304741e1",
+          "value": "Da mulher.",
+          "variants": [
+            "A mulher.",
+            "The woman."
+          ],
+          "why": "Whose indica posse."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d811d4588ae44177",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva um ano marcante com when.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c5a11bea2d7b4b7e",
+          "value": "That was the year when I moved abroad.",
+          "variants": [],
+          "why": "Associe tempo e evento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-10ed3013ec41410b",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — This is where I work.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b86f4ee763e54e35",
+          "value": "É aqui que trabalho.",
+          "variants": [
+            "Aqui é onde trabalho.",
+            "É aqui que eu trabalho."
+          ],
+          "why": "Where localiza."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6d478f2b456046ba",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual parente tinha uma loja?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-13dea37dddad4a1b",
+          "value": "Tia.",
+          "variants": [
+            "A tia.",
+            "Aunt."
+          ],
+          "why": "Whose indica posse."
+        },
+        "source": "My aunt, whose shop closed, now works at home."
+      },
+      {
+        "version": 1,
+        "id": "r-933868e78e854617",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva um vizinho pelo que possui.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c232e0930bf64d75",
+          "value": "I know a neighbour whose bike is pink.",
+          "variants": [],
+          "why": "Use whose e substantivo."
+        }
+      }
+    ]
+  }
+}

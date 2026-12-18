@@ -1,0 +1,1105 @@
+{
+  "version": 1,
+  "id": "b1-u05-appointments",
+  "level": "B1",
+  "unit": "b1-u05",
+  "title": "Present Continuous para compromissos",
+  "pt": "Organização da agenda",
+  "objectives": [
+    "Informar compromissos confirmados",
+    "Negociar mudanças"
+  ],
+  "requires": [
+    "b1-u05-will-going"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c7ccf46dc6144178",
+      "title": "Para que serve",
+      "body": "I'm meeting the architect at ten tomorrow descreve um compromisso futuro já combinado. A hora, o lugar ou a outra pessoa podem deixar claro que se trata de um acerto concreto. A mesma forma pode indicar uma atividade em andamento quando o contexto é now."
+    },
+    {
+      "version": 1,
+      "id": "r-b48fd0ce53344255",
+      "title": "Como usar",
+      "body": "Use am, is ou are e um verbo em ing. Para confirmar, pergunte Are we meeting at the office? Para alterar o plano, diga I'm not coming on Tuesday. Um marcador futuro evita confusão com o presente."
+    },
+    {
+      "version": 1,
+      "id": "r-5275678b2ceb442a",
+      "title": "Compare e pratique",
+      "body": "I'm going to see a dentist apresenta uma intenção. I'm seeing Dr Lee at three transmite a ideia de uma consulta marcada. As duas formas podem se referir ao mesmo evento. Pense no que já está combinado em sua agenda."
+    }
+  ],
+  "table": [
+    [
+      "agenda",
+      "I'm meeting Tom tomorrow."
+    ],
+    [
+      "pergunta",
+      "Are we meeting at noon?"
+    ],
+    [
+      "negativa",
+      "She isn't coming tonight."
+    ],
+    [
+      "mudança",
+      "We're meeting on Friday instead."
+    ]
+  ],
+  "summary": "Mostre o compromisso com be e verbo em ing, mais contexto futuro.",
+  "mistakes": [
+    "Não omita o auxiliar em We're leaving.",
+    "Para uma reunião marcada, prefira I'm meeting a I meet quando fala do plano pessoal."
+  ],
+  "expressions": [
+    "later this week",
+    "as agreed",
+    "on Friday instead"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-401a217518d34da5",
+      "en": "I'm making an appointment tomorrow.",
+      "pt": "Vou marcar uma consulta amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-7e62627949854b6e",
+      "en": "We're rescheduling the meeting.",
+      "pt": "Vamos remarcar a reunião."
+    },
+    {
+      "version": 1,
+      "id": "r-b850ef986f6d4afb",
+      "en": "They're postponing the visit.",
+      "pt": "Vão adiar a visita."
+    },
+    {
+      "version": 1,
+      "id": "r-2d866e21a05d4f8b",
+      "en": "We're bringing it forward to Monday.",
+      "pt": "Vamos antecipar para segunda."
+    },
+    {
+      "version": 1,
+      "id": "r-4b7586ad497145b0",
+      "en": "They've double-booked the room.",
+      "pt": "Reservaram a sala para dois grupos no mesmo horário."
+    },
+    {
+      "version": 1,
+      "id": "r-baa1dad879f24dc9",
+      "en": "I'm taking the morning slot.",
+      "pt": "Vou ficar com o horário da manhã."
+    },
+    {
+      "version": 1,
+      "id": "r-f499902f26a54d19",
+      "en": "She's confirming the booking today.",
+      "pt": "Ela vai confirmar a reserva hoje."
+    },
+    {
+      "version": 1,
+      "id": "r-3b4f55e86b554eb4",
+      "en": "I'm meeting a client at two.",
+      "pt": "Vou me reunir com um cliente às duas."
+    },
+    {
+      "version": 1,
+      "id": "r-459ff66263024618",
+      "en": "We're visiting the venue tomorrow.",
+      "pt": "Vamos visitar o local do evento amanhã."
+    },
+    {
+      "version": 1,
+      "id": "r-affa02270a2443ca",
+      "en": "I'm catching up with Jo tonight.",
+      "pt": "Vou colocar o papo em dia com Jo hoje à noite."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5a25c2b538634a43",
+      "level": "B1",
+      "en": "appointment",
+      "pt": "horário marcado",
+      "definition": "Encontro marcado com profissional.",
+      "pronunciation": "a-póint-mant",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "substantivo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-401a217518d34da5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "appointment"
+      ],
+      "collocation": "make an appointment",
+      "usage": "Encontro marcado com profissional.",
+      "error": "Use an no singular.",
+      "tts": "appointment"
+    },
+    {
+      "version": 1,
+      "id": "r-db2b77741f7c4897",
+      "level": "B1",
+      "en": "reschedule",
+      "pt": "remarcar",
+      "definition": "Transferir um compromisso para outro horário.",
+      "pronunciation": "ri-ské-djul",
+      "ipa": "/ˌriːˈskɛdʒuːl/",
+      "pos": "verbo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-7e62627949854b6e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reschedule"
+      ],
+      "collocation": "reschedule a meeting",
+      "usage": "Transferir um compromisso para outro horário.",
+      "error": "Inclua re no início.",
+      "tts": "reschedule"
+    },
+    {
+      "version": 1,
+      "id": "r-a13bc565048d4183",
+      "level": "B1",
+      "en": "postpone",
+      "pt": "adiar",
+      "definition": "Passar uma atividade para mais tarde.",
+      "pronunciation": "poust-pôun",
+      "ipa": "/poʊstˈpoʊn/",
+      "pos": "verbo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-b850ef986f6d4afb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "postpone"
+      ],
+      "collocation": "postpone a visit",
+      "usage": "Passar uma atividade para mais tarde.",
+      "error": "Não implica cancelamento definitivo.",
+      "tts": "postpone"
+    },
+    {
+      "version": 1,
+      "id": "r-5324e7dfff434b10",
+      "level": "B1",
+      "en": "bring forward",
+      "pt": "antecipar",
+      "definition": "Passar a reunião para mais cedo.",
+      "pronunciation": "bring fór-uard",
+      "ipa": "/brɪŋ ˈfɔrwərd/",
+      "pos": "expressão",
+      "category": "Present Continuous para compromissos",
+      "example": "r-2d866e21a05d4f8b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bring forward"
+      ],
+      "collocation": "bring a meeting forward",
+      "usage": "Passar a reunião para mais cedo.",
+      "error": "Use bring it forward com pronome.",
+      "tts": "bring forward"
+    },
+    {
+      "version": 1,
+      "id": "r-d49db633c72d4f05",
+      "level": "B1",
+      "en": "double-book",
+      "pt": "marcar dois compromissos no mesmo horário",
+      "definition": "Reservar o mesmo espaço duas vezes para a mesma hora.",
+      "pronunciation": "dâ-bol búk",
+      "ipa": "/ˌdʌbəl ˈbʊk/",
+      "pos": "verbo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-4b7586ad497145b0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "double-book"
+      ],
+      "collocation": "double-book a room",
+      "usage": "Reservar o mesmo espaço duas vezes para a mesma hora.",
+      "error": "Use hífen no verbo.",
+      "tts": "double-book"
+    },
+    {
+      "version": 1,
+      "id": "r-2a4da7eec5374c71",
+      "level": "B1",
+      "en": "slot",
+      "pt": "horário disponível",
+      "definition": "Intervalo reservado numa agenda.",
+      "pronunciation": "slót",
+      "ipa": "/slɑt/",
+      "pos": "substantivo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-baa1dad879f24dc9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slot"
+      ],
+      "collocation": "morning slot",
+      "usage": "Intervalo reservado numa agenda.",
+      "error": "Não confunda com slow.",
+      "tts": "slot"
+    },
+    {
+      "version": 1,
+      "id": "r-4da5cce727fa4181",
+      "level": "B1",
+      "en": "confirm",
+      "pt": "confirmar",
+      "definition": "Verificar ou garantir uma reserva.",
+      "pronunciation": "can-fârm",
+      "ipa": "/kənˈfɜrm/",
+      "pos": "verbo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-f499902f26a54d19",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "confirm"
+      ],
+      "collocation": "confirm a booking",
+      "usage": "Verificar ou garantir uma reserva.",
+      "error": "Evite confundir com conform.",
+      "tts": "confirm"
+    },
+    {
+      "version": 1,
+      "id": "r-ac49edd8c51a45ae",
+      "level": "B1",
+      "en": "client",
+      "pt": "cliente",
+      "definition": "Pessoa atendida profissionalmente.",
+      "pronunciation": "clái-ant",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "substantivo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-3b4f55e86b554eb4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "client"
+      ],
+      "collocation": "meet a client",
+      "usage": "Pessoa atendida profissionalmente.",
+      "error": "A primeira parte soa como clai.",
+      "tts": "client"
+    },
+    {
+      "version": 1,
+      "id": "r-6cf388735dc54537",
+      "level": "B1",
+      "en": "venue",
+      "pt": "local do evento",
+      "definition": "Espaço escolhido para uma atividade.",
+      "pronunciation": "vé-niu",
+      "ipa": "/ˈvɛnjuː/",
+      "pos": "substantivo",
+      "category": "Present Continuous para compromissos",
+      "example": "r-459ff66263024618",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "venue"
+      ],
+      "collocation": "book a venue",
+      "usage": "Espaço escolhido para uma atividade.",
+      "error": "A sílaba forte é a primeira.",
+      "tts": "venue"
+    },
+    {
+      "version": 1,
+      "id": "r-8080ba6a96c34989",
+      "level": "B1",
+      "en": "catch up",
+      "pt": "colocar o papo em dia",
+      "definition": "Conversar após tempo sem contato.",
+      "pronunciation": "kétch âp",
+      "ipa": "/kætʃ ʌp/",
+      "pos": "expressão",
+      "category": "Present Continuous para compromissos",
+      "example": "r-affa02270a2443ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "catch up"
+      ],
+      "collocation": "catch up with friends",
+      "usage": "Conversar após tempo sem contato.",
+      "error": "Use with antes da pessoa.",
+      "tts": "catch up"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-a435a9e306054dc3",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-5a25c2b538634a43",
+      "example": "r-401a217518d34da5",
+      "front": "appointment",
+      "back": "horário marcado",
+      "category": "Present Continuous para compromissos",
+      "why": "Encontro marcado com profissional."
+    },
+    {
+      "version": 1,
+      "id": "r-3aa9bdcb19fe42fd",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-db2b77741f7c4897",
+      "example": "r-7e62627949854b6e",
+      "front": "reschedule",
+      "back": "remarcar",
+      "category": "Present Continuous para compromissos",
+      "why": "Transferir um compromisso para outro horário."
+    },
+    {
+      "version": 1,
+      "id": "r-65def78b30764de1",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-a13bc565048d4183",
+      "example": "r-b850ef986f6d4afb",
+      "front": "postpone",
+      "back": "adiar",
+      "category": "Present Continuous para compromissos",
+      "why": "Passar uma atividade para mais tarde."
+    },
+    {
+      "version": 1,
+      "id": "r-c71c6a2d2c69473a",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-5324e7dfff434b10",
+      "example": "r-2d866e21a05d4f8b",
+      "front": "bring forward",
+      "back": "antecipar",
+      "category": "Present Continuous para compromissos",
+      "why": "Passar a reunião para mais cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-41eaa237e3ee48d2",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-d49db633c72d4f05",
+      "example": "r-4b7586ad497145b0",
+      "front": "double-book",
+      "back": "marcar dois compromissos no mesmo horário",
+      "category": "Present Continuous para compromissos",
+      "why": "Reservar o mesmo espaço duas vezes para a mesma hora."
+    },
+    {
+      "version": 1,
+      "id": "r-90a157b2aaa041a8",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-2a4da7eec5374c71",
+      "example": "r-baa1dad879f24dc9",
+      "front": "slot",
+      "back": "horário disponível",
+      "category": "Present Continuous para compromissos",
+      "why": "Intervalo reservado numa agenda."
+    },
+    {
+      "version": 1,
+      "id": "r-c429a0db914640af",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-4da5cce727fa4181",
+      "example": "r-f499902f26a54d19",
+      "front": "confirm",
+      "back": "confirmar",
+      "category": "Present Continuous para compromissos",
+      "why": "Verificar ou garantir uma reserva."
+    },
+    {
+      "version": 1,
+      "id": "r-b40c37b7fdbc49e2",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-ac49edd8c51a45ae",
+      "example": "r-3b4f55e86b554eb4",
+      "front": "client",
+      "back": "cliente",
+      "category": "Present Continuous para compromissos",
+      "why": "Pessoa atendida profissionalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-c7be36830ec64ed3",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-6cf388735dc54537",
+      "example": "r-459ff66263024618",
+      "front": "venue",
+      "back": "local do evento",
+      "category": "Present Continuous para compromissos",
+      "why": "Espaço escolhido para uma atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-cf8ca3838902451a",
+      "level": "B1",
+      "lesson": "b1-u05-appointments",
+      "word": "r-8080ba6a96c34989",
+      "example": "r-affa02270a2443ca",
+      "front": "catch up",
+      "back": "colocar o papo em dia",
+      "category": "Present Continuous para compromissos",
+      "why": "Conversar após tempo sem contato."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-1effa47e1a434394",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escolha",
+      "prompt": "I'm ___ a client tomorrow at ten.",
+      "difficulty": 2,
+      "options": [
+        "meet",
+        "meeting",
+        "met"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-361b6ad25ac84d99",
+        "value": "meeting",
+        "variants": [],
+        "why": "Am pede a forma ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "appointments",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-501d599a132042a6",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escolha",
+      "prompt": "___ we meeting at the venue later?",
+      "difficulty": 2,
+      "options": [
+        "Is",
+        "Do",
+        "Are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0b15ad298bd34db0",
+        "value": "Are",
+        "variants": [],
+        "why": "We exige are."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "appointments",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10110a6b1497495e",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escolha",
+      "prompt": "Qual aponta um compromisso futuro?",
+      "difficulty": 2,
+      "options": [
+        "I'm seeing Ana tomorrow.",
+        "I saw Ana yesterday.",
+        "I see Ana every day."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e9983cc9f2bc45d6",
+        "value": "I'm seeing Ana tomorrow.",
+        "variants": [],
+        "why": "Tomorrow orienta a leitura."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "appointments",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-827e8f3ee43841c8",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escolha",
+      "prompt": "We're ___ the visit to Friday. Use postpone.",
+      "difficulty": 2,
+      "options": [
+        "postponeing",
+        "postponing",
+        "postpone"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-91f17db055eb484b",
+        "value": "postponing",
+        "variants": [],
+        "why": "Retire o e antes de ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "appointments",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07dc2efd5d064ea9",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escolha",
+      "prompt": "A reunião passou de sexta para quarta da mesma semana. O que ocorreu?",
+      "difficulty": 2,
+      "options": [
+        "We canceled it.",
+        "We postponed it.",
+        "We brought it forward."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-610ca281cce442d4",
+        "value": "We brought it forward.",
+        "variants": [],
+        "why": "A reunião foi antecipada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "appointments",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6df2769343947b4",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Lacuna",
+      "prompt": "He ___ (be) flying to Rome next week.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3aac5d76aff64c9f",
+        "value": "is",
+        "variants": [],
+        "why": "Sujeito singular he."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "appointments",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7150b4859e942cc",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Lacuna",
+      "prompt": "We're ___ (have) dinner with Lia tonight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce0072bd97424e71",
+        "value": "having",
+        "variants": [],
+        "why": "Have perde o e."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "appointments",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9364560088244096",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Lacuna",
+      "prompt": "___ (be) your parents coming tomorrow?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c6b76f4fe8c3496b",
+        "value": "Are",
+        "variants": [],
+        "why": "Parents é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "appointments",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-098e6c586b0a4f2d",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Lacuna",
+      "prompt": "I'm ___ (não) working this Saturday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0130521735514f46",
+        "value": "not",
+        "variants": [],
+        "why": "Negue depois de am."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "appointments",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e28cb802d6124639",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escrita",
+      "prompt": "Negue We're meeting them tonight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-35220854fb98478d",
+        "value": "We aren't meeting them tonight.",
+        "variants": [
+          "We're not meeting them tonight.",
+          "We are not meeting them tonight."
+        ],
+        "why": "Not segue are."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "appointments",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e8adcda4e5249e1",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escrita",
+      "prompt": "Pergunte se a viagem está confirmada transformando She's leaving on Tuesday em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2f690e6ef89e4b95",
+        "value": "Is she leaving on Tuesday?",
+        "variants": [],
+        "why": "Inverta she e is."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "appointments",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f136a199c3bd4e50",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Escrita",
+      "prompt": "Corrija I'm meet a client at noon.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a003175d22e746f5",
+        "value": "I'm meeting a client at noon.",
+        "variants": [
+          "I am meeting a client at noon."
+        ],
+        "why": "Use meeting depois de am."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "appointments",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-063a401740c34db6",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Tradução",
+      "prompt": "Traduza no Present Continuous — Vamos jantar com Tom hoje à noite. Use have dinner.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-11380ca850494b4d",
+        "value": "We're having dinner with Tom tonight.",
+        "variants": [
+          "We are having dinner with Tom tonight."
+        ],
+        "why": "O jantar está combinado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "appointments",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f38e993e38d4162",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Tradução",
+      "prompt": "Traduza — They're postponing the visit.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7e8df7b419142aa",
+        "value": "Eles vão adiar a visita.",
+        "variants": [
+          "Elas vão adiar a visita.",
+          "Eles estão adiando a visita.",
+          "Estão adiando a visita."
+        ],
+        "why": "Postpone indica adiamento."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "appointments",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f396c11088a4627",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-appointments",
+      "kind": "Tradução",
+      "prompt": "Traduza usando meet no Present Continuous — Você vai encontrar Ana amanhã?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5935d5731a7e44de",
+        "value": "Are you meeting Ana tomorrow?",
+        "variants": [],
+        "why": "Are abre a pergunta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "appointments",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-e9a12249b8404d5b",
+    "en": "We're meeting the architect at the new venue tomorrow. After that, I'm having lunch with the owner.",
+    "pt": "Amanhã vamos nos reunir com a arquiteta no novo local do evento. Depois vou almoçar com o proprietário."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a9bc5e3a7ffa4309",
+    "level": "B1",
+    "title": "A change of plans",
+    "en": "The photographer can't come on Wednesday. We're meeting her on Friday instead. The designer is still coming on Wednesday, so please keep the morning free.",
+    "pt": "A fotógrafa não pode vir na quarta. Vamos encontrá-la na sexta. A designer ainda virá na quarta, então mantenha a manhã livre.",
+    "question": "Em que dia será o encontro com a fotógrafa?",
+    "answer": {
+      "version": 1,
+      "id": "r-a82a389337f143be",
+      "value": "Sexta-feira.",
+      "variants": [
+        "Sexta.",
+        "Na sexta-feira."
+      ],
+      "why": "Instead mostra a nova data."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Instead mostra a nova data.",
+    "minutes": 1,
+    "vocabulary": [
+      "appointment",
+      "reschedule",
+      "postpone",
+      "bring forward",
+      "double-book",
+      "slot",
+      "confirm",
+      "client",
+      "venue",
+      "catch up"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-22d88e6556d54978",
+    "level": "B1",
+    "en": "I'm seeing the dentist at eleven and meeting my sister for lunch at one. Can we talk after two?",
+    "pt": "Vou ao dentista às onze e encontrar minha irmã para almoçar à uma. Podemos conversar depois das duas?",
+    "question": "A partir de que hora a pessoa propõe conversar?",
+    "answer": {
+      "version": 1,
+      "id": "r-4b928f5f6d7a4441",
+      "value": "Depois das duas.",
+      "variants": [
+        "Duas.",
+        "2"
+      ],
+      "why": "After two indica o momento disponível."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d6c99334297a4413",
+    "level": "B1",
+    "prompt": "Diga dois compromissos já combinados para amanhã.",
+    "en": "I'm seeing a client at nine and having lunch with Rob at noon.",
+    "pt": "Vou atender um cliente às nove e almoçar com Rob ao meio-dia.",
+    "criteria": [
+      "Inclua horários",
+      "Use duas formas em ing"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "appointment",
+      "reschedule",
+      "postpone",
+      "bring forward",
+      "double-book",
+      "slot",
+      "confirm",
+      "client",
+      "venue",
+      "catch up"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1094cc4bf2664108",
+    "level": "B1",
+    "context": "Reagendamento",
+    "objective": "Informar compromissos confirmados;Negociar mudanças",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-5aad22ae7f664eaf",
+        "en": "Are we still meeting on Thursday?",
+        "pt": "Ainda vamos nos reunir na quinta?",
+        "speaker": "A",
+        "next": [
+          "r-c4a75b7e66524f7e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c4a75b7e66524f7e",
+        "en": "No, we're meeting on Friday instead.",
+        "pt": "Não, vamos nos reunir na sexta.",
+        "speaker": "B",
+        "next": [
+          "r-b3592a2063904982"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b3592a2063904982",
+        "en": "Same time?",
+        "pt": "No mesmo horário?",
+        "speaker": "A",
+        "next": [
+          "r-17e7b14578fc4215"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-17e7b14578fc4215",
+        "en": "Yes, I'm picking you up at ten.",
+        "pt": "Sim, vou buscar você às dez.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u05-appointments-exam",
+    "level": "B1",
+    "target": "b1-u05-appointments",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-f2d456343f9d43de",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — She's ___ (take) the early train tomorrow.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-05b2f30d99584ec8",
+          "value": "taking",
+          "variants": [],
+          "why": "Retire o e final."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-882165876f4f49d8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual verbo em inglês significa remarcar e começa com re?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-523c483dc5954cb1",
+          "value": "reschedule",
+          "variants": [],
+          "why": "A data ou hora muda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5d5ac6017c46487e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We're having lunch at noon and visiting the venue at two. Qual atividade vem primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f19cb0e345bf4fbb",
+          "value": "Almoçar.",
+          "variants": [
+            "Almoço.",
+            "O almoço."
+          ],
+          "why": "Noon antecede two na agenda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-283e468de25c43f8",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva um compromisso que não acontecerá neste sábado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b336c4c1bf054039",
+          "value": "I'm not visiting my aunt this Saturday.",
+          "variants": [],
+          "why": "Use am not e verbo com ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0ad5eff3b290479b",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Are we meeting here tomorrow?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-eb98206decad4d80",
+          "value": "Vamos nos encontrar aqui amanhã?",
+          "variants": [
+            "Nós vamos nos encontrar aqui amanhã?",
+            "Vamos nos reunir aqui amanhã?"
+          ],
+          "why": "Here e tomorrow localizam o compromisso."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-411ff953d2254f47",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem vai buscar a pessoa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9afcd7188aaa44ea",
+          "value": "O irmão.",
+          "variants": [
+            "Seu irmão.",
+            "O irmão dela.",
+            "Meu irmão."
+          ],
+          "why": "My brother faz a ação."
+        },
+        "source": "I'm arriving at six. My brother is picking me up."
+      },
+      {
+        "version": 1,
+        "id": "r-fea6ae74c5f744a6",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Confirme uma reunião e sugira outro horário.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f3b53e5733304281",
+          "value": "We're meeting at ten. Could we meet at eleven instead?",
+          "variants": [],
+          "why": "Declare o compromisso e pergunte pela troca."
+        }
+      }
+    ]
+  }
+}

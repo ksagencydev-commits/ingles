@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "b1-u07-exam",
+  "level": "B1",
+  "target": "b1-u07",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-6588220b9db64dc1",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete — If the studio had better lighting, we ___ (work, com would) there.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2d1ee4b118d04104",
+        "value": "would work",
+        "variants": [
+          "'d work"
+        ],
+        "why": "Hipótese remota."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-fb57823e37094166",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como se diz pomar em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9583791af77748bd",
+        "value": "orchard",
+        "variants": [],
+        "why": "Área de árvores frutíferas."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-fb86cca640b446b6",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "We'll lend you a camera unless the deposit is missing. O que garante o empréstimo?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-948482c553bf4962",
+        "value": "A caução.",
+        "variants": [
+          "Caução.",
+          "O depósito."
+        ],
+        "why": "Sem ela não há empréstimo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cf4a46917a42418b",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Explique uma regra habitual e um plano excepcional do clube.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-1e6e3bf9c57d44c0",
+        "value": "If it rains, we stay inside. If it rains tomorrow, we'll visit a museum.",
+        "variants": [],
+        "why": "Diferencie padrão e previsão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-91f524668cf24fbe",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com as long as — Eu vou se você dirigir.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-31e0d8f5a02141fa",
+        "value": "I'll go as long as you drive.",
+        "variants": [
+          "I will go as long as you drive."
+        ],
+        "why": "Dirigir é o requisito."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4cf75dfed62948f7",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Que objeto será levado se a previsão mudar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-763b843f24804ce4",
+        "value": "Um guarda-chuva.",
+        "variants": [
+          "Guarda-chuva."
+        ],
+        "why": "O mapa já está na mochila."
+      },
+      "source": "I've already packed the map. If the forecast changes, I'll add an umbrella."
+    },
+    {
+      "version": 1,
+      "id": "r-6d15e598f9504533",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Imagine um emprego distante e indique uma condição para aceitá-lo.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d0f470e432a14094",
+        "value": "I'd take the job if the company paid for travel.",
+        "variants": [],
+        "why": "Use would e passado hipotético."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1086 @@
+{
+  "version": 1,
+  "id": "b1-u09-history",
+  "level": "B1",
+  "unit": "b1-u09",
+  "title": "Past Simple Passive",
+  "pt": "História ferroviária",
+  "objectives": [
+    "Relatar obras passadas",
+    "Perguntar por datas"
+  ],
+  "requires": [
+    "b1-u09-process"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-95e9358abbff4585",
+      "title": "Para que serve",
+      "body": "The station was opened in 1906. A data situa uma inauguração concluída. O edifício é o fio da narrativa, mesmo que cada fase da obra tenha envolvido equipes diferentes."
+    },
+    {
+      "version": 1,
+      "id": "r-c68fd069a64c42ea",
+      "title": "Como usar",
+      "body": "Use was com I e terceira pessoa singular, were com you e plurais. The tracks were laid in May combina were com laid, particípio de lay. Para negar, The roof wasn't replaced. Para investigar, When was it replaced?"
+    },
+    {
+      "version": 1,
+      "id": "r-5ada538cfd7b4679",
+      "title": "Compare e pratique",
+      "body": "Compare The station opened in June e The station was opened by the mayor. A primeira descreve o início das atividades. A segunda permite identificar o responsável pela cerimônia. Não suponha que todo verbo passado precise de was."
+    }
+  ],
+  "table": [
+    [
+      "was built",
+      "foi construído"
+    ],
+    [
+      "were laid",
+      "foram instalados"
+    ],
+    [
+      "wasn't replaced",
+      "não foi substituído"
+    ]
+  ],
+  "summary": "O passado está em was ou were.",
+  "mistakes": [
+    "Evite was build.",
+    "Não combine did e was na mesma pergunta passiva."
+  ],
+  "expressions": [
+    "in those days",
+    "years later",
+    "by the mayor"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-dc682afa18114e1e",
+      "en": "The railway was built in stages.",
+      "pt": "A ferrovia foi construída em etapas."
+    },
+    {
+      "version": 1,
+      "id": "r-7102377ddad2464a",
+      "en": "New tracks were laid.",
+      "pt": "Novos trilhos foram instalados."
+    },
+    {
+      "version": 1,
+      "id": "r-d7eabe6503944ae1",
+      "en": "The tunnel was dug in 1910.",
+      "pt": "O túnel foi escavado em 1910."
+    },
+    {
+      "version": 1,
+      "id": "r-a1ff6cfb6aad4c98",
+      "en": "The line was extended.",
+      "pt": "A linha foi ampliada."
+    },
+    {
+      "version": 1,
+      "id": "r-2511c834ad8243fa",
+      "en": "The shed was demolished.",
+      "pt": "O galpão foi demolido."
+    },
+    {
+      "version": 1,
+      "id": "r-b390d1a262744af4",
+      "en": "The bridge was rebuilt.",
+      "pt": "A ponte foi reconstruída."
+    },
+    {
+      "version": 1,
+      "id": "r-3a9d4c8e6cad49c4",
+      "en": "Signals were installed.",
+      "pt": "Sinais foram instalados."
+    },
+    {
+      "version": 1,
+      "id": "r-3d27eb7e31b942b1",
+      "en": "Who was it funded by?",
+      "pt": "Quem financiou isso?"
+    },
+    {
+      "version": 1,
+      "id": "r-3c6b1f95cda94be4",
+      "en": "The depot wasn't moved.",
+      "pt": "O depósito não foi transferido."
+    },
+    {
+      "version": 1,
+      "id": "r-e2f1ede2b946442b",
+      "en": "Was it renamed in June?",
+      "pt": "Foi renomeado em junho?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f4ac2bb6252a49df",
+      "level": "B1",
+      "en": "railway",
+      "pt": "ferrovia",
+      "definition": "Linha de trens.",
+      "pronunciation": "rêil-uei",
+      "ipa": "/ˈreɪlweɪ/",
+      "pos": "substantivo",
+      "category": "Past Simple Passive",
+      "example": "r-dc682afa18114e1e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "railway"
+      ],
+      "collocation": "build a railway",
+      "usage": "Linha de trens.",
+      "error": "Railroad é variante americana.",
+      "tts": "railway"
+    },
+    {
+      "version": 1,
+      "id": "r-eeaf1baffd4f41f8",
+      "level": "B1",
+      "en": "track",
+      "pt": "trilho",
+      "definition": "Via férrea.",
+      "pronunciation": "trék",
+      "ipa": "/træk/",
+      "pos": "substantivo",
+      "category": "Past Simple Passive",
+      "example": "r-7102377ddad2464a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "track"
+      ],
+      "collocation": "lay tracks",
+      "usage": "Via férrea.",
+      "error": "Também significa faixa musical.",
+      "tts": "track"
+    },
+    {
+      "version": 1,
+      "id": "r-1b081bbf3bae4f4b",
+      "level": "B1",
+      "en": "tunnel",
+      "pt": "túnel",
+      "definition": "Passagem subterrânea.",
+      "pronunciation": "tâ-nol",
+      "ipa": "/ˈtʌnəl/",
+      "pos": "substantivo",
+      "category": "Past Simple Passive",
+      "example": "r-d7eabe6503944ae1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tunnel"
+      ],
+      "collocation": "dig a tunnel",
+      "usage": "Passagem subterrânea.",
+      "error": "Não é ponte.",
+      "tts": "tunnel"
+    },
+    {
+      "version": 1,
+      "id": "r-0cf63c5e56804d76",
+      "level": "B1",
+      "en": "extend",
+      "pt": "ampliar",
+      "definition": "Aumentar extensão.",
+      "pronunciation": "ik-sténd",
+      "ipa": "/ɪkˈstɛnd/",
+      "pos": "verbo",
+      "category": "Past Simple Passive",
+      "example": "r-a1ff6cfb6aad4c98",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "extend"
+      ],
+      "collocation": "extend a line",
+      "usage": "Aumentar extensão.",
+      "error": "Particípio extended.",
+      "tts": "extend"
+    },
+    {
+      "version": 1,
+      "id": "r-71df19f879314256",
+      "level": "B1",
+      "en": "demolish",
+      "pt": "demolir",
+      "definition": "Derrubar estrutura.",
+      "pronunciation": "di-mó-lish",
+      "ipa": "/dɪˈmɑlɪʃ/",
+      "pos": "verbo",
+      "category": "Past Simple Passive",
+      "example": "r-2511c834ad8243fa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "demolish"
+      ],
+      "collocation": "demolish a shed",
+      "usage": "Derrubar estrutura.",
+      "error": "Particípio demolished.",
+      "tts": "demolish"
+    },
+    {
+      "version": 1,
+      "id": "r-e656d87109e84fbc",
+      "level": "B1",
+      "en": "rebuild",
+      "pt": "reconstruir",
+      "definition": "Construir novamente.",
+      "pronunciation": "ri-bíld",
+      "ipa": "/riˈbɪld/",
+      "pos": "verbo",
+      "category": "Past Simple Passive",
+      "example": "r-b390d1a262744af4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rebuild"
+      ],
+      "collocation": "rebuild a bridge",
+      "usage": "Construir novamente.",
+      "error": "Passado rebuilt.",
+      "tts": "rebuild"
+    },
+    {
+      "version": 1,
+      "id": "r-6ecd515cf31c4402",
+      "level": "B1",
+      "en": "signal",
+      "pt": "sinal",
+      "definition": "Indicação ferroviária.",
+      "pronunciation": "síg-nal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "substantivo",
+      "category": "Past Simple Passive",
+      "example": "r-3a9d4c8e6cad49c4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signal"
+      ],
+      "collocation": "railway signal",
+      "usage": "Indicação ferroviária.",
+      "error": "Não é assinatura.",
+      "tts": "signal"
+    },
+    {
+      "version": 1,
+      "id": "r-2962bef85c9e4456",
+      "level": "B1",
+      "en": "fund",
+      "pt": "financiar",
+      "definition": "Fornecer recursos.",
+      "pronunciation": "fând",
+      "ipa": "/fʌnd/",
+      "pos": "verbo",
+      "category": "Past Simple Passive",
+      "example": "r-3d27eb7e31b942b1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fund"
+      ],
+      "collocation": "fund a project",
+      "usage": "Fornecer recursos.",
+      "error": "Não confunda com found.",
+      "tts": "fund"
+    },
+    {
+      "version": 1,
+      "id": "r-fd4cb80142e848eb",
+      "level": "B1",
+      "en": "depot",
+      "pt": "depósito",
+      "definition": "Local de guarda ferroviária.",
+      "pronunciation": "dí-pou",
+      "ipa": "/ˈdipoʊ/",
+      "pos": "substantivo",
+      "category": "Past Simple Passive",
+      "example": "r-3c6b1f95cda94be4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "depot"
+      ],
+      "collocation": "train depot",
+      "usage": "Local de guarda ferroviária.",
+      "error": "T final mudo.",
+      "tts": "depot"
+    },
+    {
+      "version": 1,
+      "id": "r-540504cdd5584ef2",
+      "level": "B1",
+      "en": "rename",
+      "pt": "renomear",
+      "definition": "Trocar o nome.",
+      "pronunciation": "ri-nêim",
+      "ipa": "/riˈneɪm/",
+      "pos": "verbo",
+      "category": "Past Simple Passive",
+      "example": "r-e2f1ede2b946442b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rename"
+      ],
+      "collocation": "rename a station",
+      "usage": "Trocar o nome.",
+      "error": "Não significa reformar.",
+      "tts": "rename"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-cd855ef53dc2499c",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-f4ac2bb6252a49df",
+      "example": "r-dc682afa18114e1e",
+      "front": "railway",
+      "back": "ferrovia",
+      "category": "Past Simple Passive",
+      "why": "Linha de trens."
+    },
+    {
+      "version": 1,
+      "id": "r-31e12cf683314211",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-eeaf1baffd4f41f8",
+      "example": "r-7102377ddad2464a",
+      "front": "track",
+      "back": "trilho",
+      "category": "Past Simple Passive",
+      "why": "Via férrea."
+    },
+    {
+      "version": 1,
+      "id": "r-8300d2e60f554a48",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-1b081bbf3bae4f4b",
+      "example": "r-d7eabe6503944ae1",
+      "front": "tunnel",
+      "back": "túnel",
+      "category": "Past Simple Passive",
+      "why": "Passagem subterrânea."
+    },
+    {
+      "version": 1,
+      "id": "r-6317e884b5164dd2",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-0cf63c5e56804d76",
+      "example": "r-a1ff6cfb6aad4c98",
+      "front": "extend",
+      "back": "ampliar",
+      "category": "Past Simple Passive",
+      "why": "Aumentar extensão."
+    },
+    {
+      "version": 1,
+      "id": "r-dfb498dfa9814016",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-71df19f879314256",
+      "example": "r-2511c834ad8243fa",
+      "front": "demolish",
+      "back": "demolir",
+      "category": "Past Simple Passive",
+      "why": "Derrubar estrutura."
+    },
+    {
+      "version": 1,
+      "id": "r-88aca22979e544ea",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-e656d87109e84fbc",
+      "example": "r-b390d1a262744af4",
+      "front": "rebuild",
+      "back": "reconstruir",
+      "category": "Past Simple Passive",
+      "why": "Construir novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-e05d4c0cd96a48e0",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-6ecd515cf31c4402",
+      "example": "r-3a9d4c8e6cad49c4",
+      "front": "signal",
+      "back": "sinal",
+      "category": "Past Simple Passive",
+      "why": "Indicação ferroviária."
+    },
+    {
+      "version": 1,
+      "id": "r-73fb0b762e15475a",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-2962bef85c9e4456",
+      "example": "r-3d27eb7e31b942b1",
+      "front": "fund",
+      "back": "financiar",
+      "category": "Past Simple Passive",
+      "why": "Fornecer recursos."
+    },
+    {
+      "version": 1,
+      "id": "r-cc7623a078134ac9",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-fd4cb80142e848eb",
+      "example": "r-3c6b1f95cda94be4",
+      "front": "depot",
+      "back": "depósito",
+      "category": "Past Simple Passive",
+      "why": "Local de guarda ferroviária."
+    },
+    {
+      "version": 1,
+      "id": "r-cd532371ffe64e51",
+      "level": "B1",
+      "lesson": "b1-u09-history",
+      "word": "r-540504cdd5584ef2",
+      "example": "r-e2f1ede2b946442b",
+      "front": "rename",
+      "back": "renomear",
+      "category": "Past Simple Passive",
+      "why": "Trocar o nome."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-be22ba47e86b4f68",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escolha",
+      "prompt": "The depot ___ moved in 1990.",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "was",
+        "were"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0d00d1e90b8e46d2",
+        "value": "was",
+        "variants": [],
+        "why": "Singular passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "history",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-638e83f100624fba",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escolha",
+      "prompt": "The trains ___ sold last year.",
+      "difficulty": 2,
+      "options": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-77046a0971d14851",
+        "value": "were",
+        "variants": [],
+        "why": "Plural passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "history",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-81c275ad9fda41b8",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escolha",
+      "prompt": "The tunnel was ___ in May.",
+      "difficulty": 2,
+      "options": [
+        "dig",
+        "dug",
+        "digged"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2a0405b0c3ea4cfa",
+        "value": "dug",
+        "variants": [],
+        "why": "Particípio de dig."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "history",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-426cc2685f07421f",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escolha",
+      "prompt": "When ___ the tracks laid?",
+      "difficulty": 2,
+      "options": [
+        "did",
+        "was",
+        "were"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-17468e77900e47ee",
+        "value": "were",
+        "variants": [],
+        "why": "Passado plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "history",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f43436a02cf4dc2",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escolha",
+      "prompt": "Qual menciona o responsável?",
+      "difficulty": 2,
+      "options": [
+        "It was funded in May.",
+        "It was funded by Jo.",
+        "It was funded locally."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9f9f18b7c0b54262",
+        "value": "It was funded by Jo.",
+        "variants": [],
+        "why": "By apresenta Jo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "history",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7adcc649d30e44cb",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Lacuna",
+      "prompt": "The crossing was ___ (rebuild).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-86c7b4f108884b7d",
+        "value": "rebuilt",
+        "variants": [],
+        "why": "Verbo irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "history",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7b870ae8bee45c3",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Lacuna",
+      "prompt": "New rails were ___ (lay).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8eab98aa3a004bed",
+        "value": "laid",
+        "variants": [],
+        "why": "Particípio de lay."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "history",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e1d65b6b4f4b45d7",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Lacuna",
+      "prompt": "___ the depot closed in 1960? Use be no passado.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-26cde94231984e23",
+        "value": "Was",
+        "variants": [],
+        "why": "Depot singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "history",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3ac040645954a9c",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Lacuna",
+      "prompt": "The route was ___ (extend).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-13a09aca41b04128",
+        "value": "extended",
+        "variants": [],
+        "why": "Forma regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "history",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d5ce7faf8f2457b",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escrita",
+      "prompt": "Mude para passiva sem agente — They renamed the station.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6adf46cf10d4422b",
+        "value": "The station was renamed.",
+        "variants": [],
+        "why": "Use was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "history",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-641c16b2e39042b8",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escrita",
+      "prompt": "Negue The tracks were moved sem contrair.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-43138b1d9d014894",
+        "value": "The tracks were not moved.",
+        "variants": [],
+        "why": "Not segue were."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "history",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e49a586504cc43d0",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Escrita",
+      "prompt": "Pergunte quando a ponte foi construída, usando build.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7006a56012f74e0c",
+        "value": "When was the bridge built?",
+        "variants": [],
+        "why": "Use built."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "history",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0318dec9a3b94ba2",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Tradução",
+      "prompt": "Traduza — The line was extended.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c2ce35b9efd241c5",
+        "value": "A linha foi ampliada.",
+        "variants": [
+          "A linha foi estendida."
+        ],
+        "why": "Was indica passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "history",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-53d565004410490f",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Tradução",
+      "prompt": "Traduza em passiva — O túnel foi fechado.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fe3ab8cd7e7843ed",
+        "value": "The tunnel was closed.",
+        "variants": [],
+        "why": "Closed é particípio."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "history",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ca79543a97924cdf",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-history",
+      "kind": "Tradução",
+      "prompt": "Traduza — Were the signals replaced?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a9caf775c99d4f7f",
+        "value": "Os sinais foram substituídos?",
+        "variants": [
+          "Os sinais foram trocados?"
+        ],
+        "why": "Pergunta no passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "history",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-3bbdce3e6cf74937",
+    "en": "The station was renamed after the engineer who designed the original bridge.",
+    "pt": "A estação recebeu o nome da engenheira que projetou a ponte original."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-2995a22983e64571",
+    "level": "B1",
+    "title": "Two openings",
+    "en": "The station was completed in March, but passengers had to wait until August. A storm damaged both tracks just before the opening ceremony. The repairs were paid for by a local company.",
+    "pt": "A estação ficou pronta em março, mas os passageiros tiveram de esperar até agosto. Uma tempestade danificou os dois trilhos pouco antes da inauguração. Uma empresa local pagou os reparos.",
+    "question": "Até qual mês os passageiros esperaram?",
+    "answer": {
+      "version": 1,
+      "id": "r-7c2072deaa7e4a91",
+      "value": "Agosto.",
+      "variants": [
+        "Até agosto."
+      ],
+      "why": "March marca o fim da obra inicial."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "March marca o fim da obra inicial.",
+    "minutes": 1,
+    "vocabulary": [
+      "railway",
+      "track",
+      "tunnel",
+      "extend",
+      "demolish",
+      "rebuild",
+      "signal",
+      "fund",
+      "depot",
+      "rename"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-773b2ddb362a46d6",
+    "level": "B1",
+    "en": "The old depot was demolished in April. The tunnel was kept.",
+    "pt": "O depósito antigo foi demolido em abril. O túnel foi mantido.",
+    "question": "O que foi preservado?",
+    "answer": {
+      "version": 1,
+      "id": "r-b9e81c8ad06e410a",
+      "value": "O túnel.",
+      "variants": [
+        "Túnel."
+      ],
+      "why": "Kept significa mantido."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-138f00b3fcae4d7e",
+    "level": "B1",
+    "prompt": "Conte a história de uma linha férrea em duas datas.",
+    "en": "The line was opened in 1920. It was extended in 1935.",
+    "pt": "A linha foi aberta em 1920. Foi ampliada em 1935.",
+    "criteria": [
+      "Use passado passivo",
+      "Organize as datas"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "railway",
+      "track",
+      "tunnel",
+      "extend",
+      "demolish",
+      "rebuild",
+      "signal",
+      "fund",
+      "depot",
+      "rename"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-df163b7b44b34090",
+    "level": "B1",
+    "context": "No museu",
+    "objective": "Relatar obras passadas;Perguntar por datas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-25afa7b405744623",
+        "en": "Was the clock replaced?",
+        "pt": "Trocaram o relógio?",
+        "speaker": "A",
+        "next": [
+          "r-7d42d5c44575430a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7d42d5c44575430a",
+        "en": "No, it was repaired.",
+        "pt": "Não, foi consertado.",
+        "speaker": "B",
+        "next": [
+          "r-932b0ce7725f4ec6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-932b0ce7725f4ec6",
+        "en": "When?",
+        "pt": "Quando?",
+        "speaker": "A",
+        "next": [
+          "r-8e034e624b284951"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8e034e624b284951",
+        "en": "Last spring.",
+        "pt": "Na primavera passada.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u09-history-exam",
+    "level": "B1",
+    "target": "b1-u09-history",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-6626a40be4694b80",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The tracks ___ laid in 1980.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bbcbcaf262b7477c",
+          "value": "were",
+          "variants": [],
+          "why": "Passado plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3f0d9cfe71e545d2",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual o particípio de rebuild?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-356d2ecb99924356",
+          "value": "rebuilt",
+          "variants": [],
+          "why": "Termina em t."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5c07ddc46b6a4710",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The hall was renamed but not rebuilt. Houve reconstrução?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a6c829330a274285",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Not nega rebuilt."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6e866ea5a1a14107",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Relate uma mudança num prédio antigo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6e992b8deba84717",
+          "value": "The windows were replaced in May.",
+          "variants": [],
+          "why": "Indique uma mudança e data."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7928e55fffeb4c72",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The depot was demolished.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-95da567230d1419e",
+          "value": "O depósito foi demolido.",
+          "variants": [],
+          "why": "Depósito é o sujeito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1049b548027340fa",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Em que mês abriram a linha?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3ac2d776a81f4928",
+          "value": "Maio.",
+          "variants": [
+            "Em maio."
+          ],
+          "why": "Opened indica abertura."
+        },
+        "source": "The line was built in March and opened in May."
+      },
+      {
+        "version": 1,
+        "id": "r-3d151336042044ce",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte se a ponte foi reconstruída.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2c16bf0bb1b24bd5",
+          "value": "Was the bridge rebuilt?",
+          "variants": [],
+          "why": "Inverta was."
+        }
+      }
+    ]
+  }
+}

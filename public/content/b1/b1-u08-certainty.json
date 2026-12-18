@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u08-certainty",
+  "level": "B1",
+  "unit": "b1-u08",
+  "title": "Comparação de modais",
+  "pt": "Graus de confiança",
+  "objectives": [
+    "Graduar afirmações",
+    "Reavaliar hipóteses"
+  ],
+  "requires": [
+    "b1-u08-expectation"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-32a3facb96504f03",
+      "title": "Para que serve",
+      "body": "A equipe procura uma sala. It might be upstairs mantém uma opção aberta. It should be upstairs se apoia na planta habitual. It must be upstairs se baseia em pistas fortes após verificar os outros andares."
+    },
+    {
+      "version": 1,
+      "id": "r-30d2a4f152ff4b99",
+      "title": "Como usar",
+      "body": "Use can't quando a evidência contradiz uma hipótese. It can't be downstairs because there are no offices there. Para pedir outra explicação, pergunte Could it be in the next building? A escolha reflete a qualidade das pistas."
+    },
+    {
+      "version": 1,
+      "id": "r-827a207453884179",
+      "title": "Compare e pratique",
+      "body": "O mesmo modal muda de sentido conforme a intenção. You must wear a pass é regra. That must be your pass é inferência. Explique por que escolheu cada forma e revise sua conclusão quando surgir evidência nova."
+    }
+  ],
+  "table": [
+    [
+      "possível",
+      "It might be open."
+    ],
+    [
+      "esperado",
+      "It should be open."
+    ],
+    [
+      "conclusão",
+      "It must be open."
+    ],
+    [
+      "impossível",
+      "It can't be open."
+    ]
+  ],
+  "summary": "Associe modal e evidência disponível.",
+  "mistakes": [
+    "Não use porcentagens fixas.",
+    "Não empilhe may e must."
+  ],
+  "expressions": [
+    "as far as I know",
+    "on second thought"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8b16edf945a34279",
+      "en": "Our assumption might be wrong.",
+      "pt": "Nossa suposição pode estar errada."
+    },
+    {
+      "version": 1,
+      "id": "r-ecb8880f0ca64b1c",
+      "en": "There must be some doubt.",
+      "pt": "Deve haver alguma dúvida."
+    },
+    {
+      "version": 1,
+      "id": "r-b2f0fcc27e744e09",
+      "en": "It can't be a certainty yet.",
+      "pt": "Ainda não pode ser certeza."
+    },
+    {
+      "version": 1,
+      "id": "r-d133de0cd63047b7",
+      "en": "There might be another explanation.",
+      "pt": "Pode haver outra explicação."
+    },
+    {
+      "version": 1,
+      "id": "r-3f9643ab8ddb495b",
+      "en": "The guide should be reliable.",
+      "pt": "O guia deve ser confiável."
+    },
+    {
+      "version": 1,
+      "id": "r-67da6bd899834cf0",
+      "en": "The sign could be misleading.",
+      "pt": "A placa pode induzir a erro."
+    },
+    {
+      "version": 1,
+      "id": "r-fef49b64185e4780",
+      "en": "The directory should help.",
+      "pt": "O diretório deve ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-8545be6193484c04",
+      "en": "It might be in the east wing.",
+      "pt": "Talvez fique na ala leste."
+    },
+    {
+      "version": 1,
+      "id": "r-7f0c32a3ef354d89",
+      "en": "The room must be occupied.",
+      "pt": "A sala deve estar ocupada."
+    },
+    {
+      "version": 1,
+      "id": "r-c15b85530f304010",
+      "en": "It can't be vacant.",
+      "pt": "Não pode estar vago."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d1c0ab913ce24fb6",
+      "level": "B1",
+      "en": "assumption",
+      "pt": "suposição",
+      "definition": "Ideia aceita sem prova.",
+      "pronunciation": "a-sâmp-chan",
+      "ipa": "/əˈsʌmpʃən/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-8b16edf945a34279",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assumption"
+      ],
+      "collocation": "make an assumption",
+      "usage": "Ideia aceita sem prova.",
+      "error": "Não implica certeza.",
+      "tts": "assumption"
+    },
+    {
+      "version": 1,
+      "id": "r-678db727a3594c24",
+      "level": "B1",
+      "en": "doubt",
+      "pt": "dúvida",
+      "definition": "Falta de certeza.",
+      "pronunciation": "dáut",
+      "ipa": "/daʊt/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-ecb8880f0ca64b1c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "doubt"
+      ],
+      "collocation": "have doubts",
+      "usage": "Falta de certeza.",
+      "error": "B é mudo.",
+      "tts": "doubt"
+    },
+    {
+      "version": 1,
+      "id": "r-8cbd1f4943344666",
+      "level": "B1",
+      "en": "certainty",
+      "pt": "certeza",
+      "definition": "Ausência de dúvida.",
+      "pronunciation": "sêr-tan-ti",
+      "ipa": "/ˈsɜrtənti/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-b2f0fcc27e744e09",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "certainty"
+      ],
+      "collocation": "absolute certainty",
+      "usage": "Ausência de dúvida.",
+      "error": "Não confunda com certainly.",
+      "tts": "certainty"
+    },
+    {
+      "version": 1,
+      "id": "r-1ad14970c8a948d6",
+      "level": "B1",
+      "en": "explanation",
+      "pt": "explicação",
+      "definition": "Interpretação de fatos.",
+      "pronunciation": "eks-pla-nêi-chan",
+      "ipa": "/ˌɛkspləˈneɪʃən/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-d133de0cd63047b7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "explanation"
+      ],
+      "collocation": "possible explanation",
+      "usage": "Interpretação de fatos.",
+      "error": "Não escreva explaination.",
+      "tts": "explanation"
+    },
+    {
+      "version": 1,
+      "id": "r-0036fdbb48c34153",
+      "level": "B1",
+      "en": "reliable",
+      "pt": "confiável",
+      "definition": "Em que se pode confiar.",
+      "pronunciation": "ri-lái-a-bol",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "pos": "adjetivo",
+      "category": "Comparação de modais",
+      "example": "r-3f9643ab8ddb495b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reliable"
+      ],
+      "collocation": "reliable source",
+      "usage": "Em que se pode confiar.",
+      "error": "Não significa relativo.",
+      "tts": "reliable"
+    },
+    {
+      "version": 1,
+      "id": "r-615bb2e7f3744ae0",
+      "level": "B1",
+      "en": "misleading",
+      "pt": "enganoso",
+      "definition": "Que leva a erro.",
+      "pronunciation": "mis-lí-ding",
+      "ipa": "/mɪsˈliːdɪŋ/",
+      "pos": "adjetivo",
+      "category": "Comparação de modais",
+      "example": "r-67da6bd899834cf0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "misleading"
+      ],
+      "collocation": "misleading sign",
+      "usage": "Que leva a erro.",
+      "error": "Não implica intenção.",
+      "tts": "misleading"
+    },
+    {
+      "version": 1,
+      "id": "r-04cf617008d04197",
+      "level": "B1",
+      "en": "directory",
+      "pt": "diretório",
+      "definition": "Lista de salas.",
+      "pronunciation": "di-rék-ta-ri",
+      "ipa": "/dəˈrɛktəri/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-fef49b64185e4780",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "directory"
+      ],
+      "collocation": "building directory",
+      "usage": "Lista de salas.",
+      "error": "Não significa diretoria.",
+      "tts": "directory"
+    },
+    {
+      "version": 1,
+      "id": "r-dbdbcbd8acc2444b",
+      "level": "B1",
+      "en": "wing",
+      "pt": "ala",
+      "definition": "Parte de edifício.",
+      "pronunciation": "uíng",
+      "ipa": "/wɪŋ/",
+      "pos": "substantivo",
+      "category": "Comparação de modais",
+      "example": "r-8545be6193484c04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wing"
+      ],
+      "collocation": "east wing",
+      "usage": "Parte de edifício.",
+      "error": "Não é só asa.",
+      "tts": "wing"
+    },
+    {
+      "version": 1,
+      "id": "r-052ec9cb0b7e426a",
+      "level": "B1",
+      "en": "occupied",
+      "pt": "ocupado",
+      "definition": "Em uso.",
+      "pronunciation": "ó-kiu-paid",
+      "ipa": "/ˈɑkjəpaɪd/",
+      "pos": "adjetivo",
+      "category": "Comparação de modais",
+      "example": "r-7f0c32a3ef354d89",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "occupied"
+      ],
+      "collocation": "occupied room",
+      "usage": "Em uso.",
+      "error": "Não é profissão aqui.",
+      "tts": "occupied"
+    },
+    {
+      "version": 1,
+      "id": "r-07abf2011e494384",
+      "level": "B1",
+      "en": "vacant",
+      "pt": "vago",
+      "definition": "Sem ocupantes.",
+      "pronunciation": "vêi-cant",
+      "ipa": "/ˈveɪkənt/",
+      "pos": "adjetivo",
+      "category": "Comparação de modais",
+      "example": "r-c15b85530f304010",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vacant"
+      ],
+      "collocation": "vacant office",
+      "usage": "Sem ocupantes.",
+      "error": "Não significa férias.",
+      "tts": "vacant"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3018c9219fe948ac",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-d1c0ab913ce24fb6",
+      "example": "r-8b16edf945a34279",
+      "front": "assumption",
+      "back": "suposição",
+      "category": "Comparação de modais",
+      "why": "Ideia aceita sem prova."
+    },
+    {
+      "version": 1,
+      "id": "r-61ca256da25d476e",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-678db727a3594c24",
+      "example": "r-ecb8880f0ca64b1c",
+      "front": "doubt",
+      "back": "dúvida",
+      "category": "Comparação de modais",
+      "why": "Falta de certeza."
+    },
+    {
+      "version": 1,
+      "id": "r-f178d6a05c934f64",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-8cbd1f4943344666",
+      "example": "r-b2f0fcc27e744e09",
+      "front": "certainty",
+      "back": "certeza",
+      "category": "Comparação de modais",
+      "why": "Ausência de dúvida."
+    },
+    {
+      "version": 1,
+      "id": "r-b9c900e3fb374292",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-1ad14970c8a948d6",
+      "example": "r-d133de0cd63047b7",
+      "front": "explanation",
+      "back": "explicação",
+      "category": "Comparação de modais",
+      "why": "Interpretação de fatos."
+    },
+    {
+      "version": 1,
+      "id": "r-de8f5774c4804747",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-0036fdbb48c34153",
+      "example": "r-3f9643ab8ddb495b",
+      "front": "reliable",
+      "back": "confiável",
+      "category": "Comparação de modais",
+      "why": "Em que se pode confiar."
+    },
+    {
+      "version": 1,
+      "id": "r-355390256ef7439f",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-615bb2e7f3744ae0",
+      "example": "r-67da6bd899834cf0",
+      "front": "misleading",
+      "back": "enganoso",
+      "category": "Comparação de modais",
+      "why": "Que leva a erro."
+    },
+    {
+      "version": 1,
+      "id": "r-ccac7fa60f164336",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-04cf617008d04197",
+      "example": "r-fef49b64185e4780",
+      "front": "directory",
+      "back": "diretório",
+      "category": "Comparação de modais",
+      "why": "Lista de salas."
+    },
+    {
+      "version": 1,
+      "id": "r-1a3d9d41bbdf4451",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-dbdbcbd8acc2444b",
+      "example": "r-8545be6193484c04",
+      "front": "wing",
+      "back": "ala",
+      "category": "Comparação de modais",
+      "why": "Parte de edifício."
+    },
+    {
+      "version": 1,
+      "id": "r-c4234fddb3dc4f32",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-052ec9cb0b7e426a",
+      "example": "r-7f0c32a3ef354d89",
+      "front": "occupied",
+      "back": "ocupado",
+      "category": "Comparação de modais",
+      "why": "Em uso."
+    },
+    {
+      "version": 1,
+      "id": "r-5a6f21626f8f439c",
+      "level": "B1",
+      "lesson": "b1-u08-certainty",
+      "word": "r-07abf2011e494384",
+      "example": "r-c15b85530f304010",
+      "front": "vacant",
+      "back": "vago",
+      "category": "Comparação de modais",
+      "why": "Sem ocupantes."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6f6f07d2a0254dcc",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escolha",
+      "prompt": "Which leaves a location open?",
+      "difficulty": 2,
+      "options": [
+        "It must be upstairs.",
+        "It might be upstairs.",
+        "It can't be upstairs."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3e9c58b5176e4612",
+        "value": "It might be upstairs.",
+        "variants": [],
+        "why": "Might sugere possibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "certainty",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0fec085192854bdf",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escolha",
+      "prompt": "The room is full. It ___ be vacant.",
+      "difficulty": 2,
+      "options": [
+        "can't",
+        "must",
+        "should"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-aea91d2f31f14c48",
+        "value": "can't",
+        "variants": [],
+        "why": "Os fatos se contradizem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "certainty",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4574dd7093694ea0",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escolha",
+      "prompt": "Which expresses a strong positive deduction?",
+      "difficulty": 2,
+      "options": [
+        "It might be his.",
+        "It must be his.",
+        "It can't be his."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b0161305ea63452e",
+        "value": "It must be his.",
+        "variants": [],
+        "why": "Must indica forte conclusão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "certainty",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da3cf66a302845ca",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escolha",
+      "prompt": "Which asks about an alternative?",
+      "difficulty": 2,
+      "options": [
+        "Could it be downstairs?",
+        "It must be downstairs.",
+        "It can't be downstairs."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7bc32179c3c74e43",
+        "value": "Could it be downstairs?",
+        "variants": [],
+        "why": "Could explora hipótese."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "certainty",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1a7fb23199dc43df",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escolha",
+      "prompt": "Which follows the normal schedule without a guarantee?",
+      "difficulty": 2,
+      "options": [
+        "It should open soon.",
+        "It can't open.",
+        "It definitely won't open."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c2670db0f2bd4be5",
+        "value": "It should open soon.",
+        "variants": [],
+        "why": "Should indica expectativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "certainty",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-63fd3239c84248f4",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Lacuna",
+      "prompt": "It might ___ (seem) strange.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0250ab2faed54845",
+        "value": "seem",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "certainty",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ed690ef5ab44e9f",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Lacuna",
+      "prompt": "We must be ___ (look) at the wrong map.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91c9156e3cd049f0",
+        "value": "looking",
+        "variants": [],
+        "why": "Ação em curso."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "certainty",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0925140a8daa435e",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Lacuna",
+      "prompt": "They can't ___ (occupy) both rooms now.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57dbedf376604b40",
+        "value": "occupy",
+        "variants": [],
+        "why": "Base após modal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "certainty",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6dba77a57d0744ef",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Lacuna",
+      "prompt": "The office should ___ (open) at nine.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-31b4097b20b84391",
+        "value": "open",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "certainty",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0d221070b7fd4a08",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escrita",
+      "prompt": "Reduza a certeza de It must be Jo usando might.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ca042edf3d664a15",
+        "value": "It might be Jo.",
+        "variants": [],
+        "why": "Troque o modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "certainty",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2073c33e245b4f22",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escrita",
+      "prompt": "Exclua a hipótese It could be a mistake usando can't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f251118dbd454cdb",
+        "value": "It can't be a mistake.",
+        "variants": [],
+        "why": "Negue a possibilidade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "certainty",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c463e67dbef41f7",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Escrita",
+      "prompt": "Corrija It may must be true preservando apenas may.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-19776aa6776b4064",
+        "value": "It may be true.",
+        "variants": [],
+        "why": "Não empilhe modais."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "certainty",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c6944f6547a4b6b",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Tradução",
+      "prompt": "Traduza com must — Deve haver outra explicação.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-14629a5df5ee4afe",
+        "value": "There must be another explanation.",
+        "variants": [],
+        "why": "Use there must be."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "certainty",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-decca319931c41ba",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Tradução",
+      "prompt": "Traduza — The sign might be wrong.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d8ff3e3c66f74495",
+        "value": "A placa pode estar errada.",
+        "variants": [
+          "Talvez a placa esteja errada."
+        ],
+        "why": "Might admite erro."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "certainty",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-edb43f56622347c6",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-certainty",
+      "kind": "Tradução",
+      "prompt": "Traduza com can't — A sala não pode estar vazia.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a28860e399f4cf1",
+        "value": "The room can't be empty.",
+        "variants": [
+          "The room can't be vacant."
+        ],
+        "why": "Incompatibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "certainty",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7a9ce7e9d905431f",
+    "en": "The directory says room ten, so we should be close. This can't be the right wing, though. All the numbers start at fifty.",
+    "pt": "O diretório diz sala dez, então devemos estar perto. Mas esta não pode ser a ala certa. Todos os números começam em cinquenta."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-44a2499aa0334a4e",
+    "level": "B1",
+    "title": "A better clue",
+    "en": "I thought the meeting might be in the west wing. Then I found a note saying the west wing is closed. I can hear my colleagues in the east wing, so they must be there.",
+    "pt": "Achei que a reunião talvez fosse na ala oeste. Depois encontrei um aviso de que a ala oeste está fechada. Ouço meus colegas na ala leste, então devem estar lá.",
+    "question": "Qual ala é a conclusão final?",
+    "answer": {
+      "version": 1,
+      "id": "r-5bb0b5a4c0da4e0c",
+      "value": "Leste.",
+      "variants": [
+        "Ala leste.",
+        "East wing."
+      ],
+      "why": "As vozes mudam a hipótese."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "As vozes mudam a hipótese.",
+    "minutes": 1,
+    "vocabulary": [
+      "assumption",
+      "doubt",
+      "certainty",
+      "explanation",
+      "reliable",
+      "misleading",
+      "directory",
+      "wing",
+      "occupied",
+      "vacant"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-75e338708b4646a6",
+    "level": "B1",
+    "en": "It should be quiet in the lobby. Wait, I hear a crowd. There must be an event.",
+    "pt": "O saguão deve estar tranquilo. Espere, ouço uma multidão. Deve haver um evento.",
+    "question": "O que motivou a nova conclusão?",
+    "answer": {
+      "version": 1,
+      "id": "r-bc479ee0fa7040e6",
+      "value": "Uma multidão.",
+      "variants": [
+        "A multidão.",
+        "Multidão.",
+        "A crowd."
+      ],
+      "why": "O som contradiz a previsão."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2c42ec9ebf1f4e08",
+    "level": "B1",
+    "prompt": "Reavalie uma hipótese sobre uma sala.",
+    "en": "It might be empty. No, I hear voices. It must be occupied.",
+    "pt": "Pode estar vazia. Não, ouço vozes. Deve estar ocupada.",
+    "criteria": [
+      "Use dois modais",
+      "Explique a mudança"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "assumption",
+      "doubt",
+      "certainty",
+      "explanation",
+      "reliable",
+      "misleading",
+      "directory",
+      "wing",
+      "occupied",
+      "vacant"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-24bf66e03fdd4815",
+    "level": "B1",
+    "context": "Prédio",
+    "objective": "Graduar afirmações;Reavaliar hipóteses",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-833784f6a3cf4795",
+        "en": "Could that be our room?",
+        "pt": "Aquela pode ser nossa sala?",
+        "speaker": "A",
+        "next": [
+          "r-2b11332e520947bc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2b11332e520947bc",
+        "en": "It can't be. It's locked.",
+        "pt": "Não pode ser. Está trancada.",
+        "speaker": "B",
+        "next": [
+          "r-7d768de645404dd7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7d768de645404dd7",
+        "en": "Is ours open?",
+        "pt": "A nossa está aberta?",
+        "speaker": "A",
+        "next": [
+          "r-66b420107d874f23"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-66b420107d874f23",
+        "en": "Yes, I just left it.",
+        "pt": "Sim, acabei de sair de lá.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u08-certainty-exam",
+    "level": "B1",
+    "target": "b1-u08-certainty",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-beabccf3a70c4a9a",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "It must ___ (belong) to someone.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f685bb3fffbf4506",
+          "value": "belong",
+          "variants": [],
+          "why": "Modal seguido de base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-080b383230f14b4e",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer suposição com a?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6e8e87669bad4e66",
+          "value": "assumption",
+          "variants": [],
+          "why": "Ideia não comprovada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6f855b3ca3964bdb",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It might be upstairs. Is the speaker sure?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2fb9d048fce943a0",
+          "value": "No.",
+          "variants": [
+            "Não."
+          ],
+          "why": "Might deixa dúvida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-61633792dfba4736",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Contraste uma expectativa e uma impossibilidade.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6d660f52feb64e97",
+          "value": "It should be open, but it can't be open during repairs.",
+          "variants": [],
+          "why": "Justifique o contraste."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a064c75250ba4c3a",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — There might be a delay.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cea9b0a3d0bf4b5a",
+          "value": "Pode haver um atraso.",
+          "variants": [
+            "Talvez haja um atraso."
+          ],
+          "why": "Possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d292a063b9ad4744",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual ala foi descartada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0f783908c9594ff8",
+          "value": "Oeste.",
+          "variants": [
+            "Ala oeste.",
+            "West wing."
+          ],
+          "why": "Can't exclui oeste."
+        },
+        "source": "It can't be the west wing. That wing is closed."
+      },
+      {
+        "version": 1,
+        "id": "r-60d51608f0a944a8",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Dê uma conclusão forte sobre uma sala.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-8195daea85634dba",
+          "value": "The lights are on. Someone must be inside.",
+          "variants": [],
+          "why": "Relacione pista e conclusão."
+        }
+      }
+    ]
+  }
+}

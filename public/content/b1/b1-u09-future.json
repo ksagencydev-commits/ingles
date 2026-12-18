@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b1-u09-future",
+  "level": "B1",
+  "unit": "b1-u09",
+  "title": "Passive with Will and Modals",
+  "pt": "Festival público",
+  "objectives": [
+    "Anunciar medidas",
+    "Distinguir previsão e obrigação"
+  ],
+  "requires": [
+    "b1-u09-history"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-b4bb1f8af877484a",
+      "title": "Para que serve",
+      "body": "Um aviso diz Bags will be checked. O foco é o que vai acontecer às bolsas. Já Tickets must be shown apresenta uma exigência, enquanto Photos may be taken pode conceder permissão."
+    },
+    {
+      "version": 1,
+      "id": "r-77a5917880fd4bc4",
+      "title": "Como usar",
+      "body": "Depois de will, can, may, should ou must, mantenha be na base e acrescente o particípio. One gate will be opened e Two gates will be opened têm a mesma cadeia verbal. Para perguntar, antecipe o modal em Can tickets be exchanged?"
+    },
+    {
+      "version": 1,
+      "id": "r-dd5cb26109bf4445",
+      "title": "Compare e pratique",
+      "body": "Negue o modal em Tickets cannot be exchanged. Compare Drinks mustn't be sold, uma proibição, com Drinks don't have to be sold, ausência de obrigação. Antes de traduzir uma placa, identifique a força da regra."
+    }
+  ],
+  "table": [
+    [
+      "will be checked",
+      "serão verificados"
+    ],
+    [
+      "must be shown",
+      "devem ser apresentados"
+    ],
+    [
+      "can be exchanged",
+      "podem ser trocados"
+    ]
+  ],
+  "summary": "Modal seguido de be e particípio mantém a voz passiva.",
+  "mistakes": [
+    "Evite must are.",
+    "Não omita be depois de will."
+  ],
+  "expressions": [
+    "on request",
+    "at the gate",
+    "in advance"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ae88d8d2615c4f0d",
+      "en": "Wristbands will be issued.",
+      "pt": "Pulseiras serão distribuídas."
+    },
+    {
+      "version": 1,
+      "id": "r-0563a17f6e3b47ec",
+      "en": "Passes can be issued online.",
+      "pt": "Credenciais podem ser emitidas online."
+    },
+    {
+      "version": 1,
+      "id": "r-af4f0849e7334244",
+      "en": "Fees won't be refunded.",
+      "pt": "Taxas não serão reembolsadas."
+    },
+    {
+      "version": 1,
+      "id": "r-3e45e809784a49ab",
+      "en": "Seats must be reserved.",
+      "pt": "Lugares devem ser reservados."
+    },
+    {
+      "version": 1,
+      "id": "r-f71595d99f8b4cb8",
+      "en": "Food will be served backstage.",
+      "pt": "Comida será servida nos bastidores."
+    },
+    {
+      "version": 1,
+      "id": "r-539966e29d2f480a",
+      "en": "Badges must be displayed.",
+      "pt": "Crachás devem ficar visíveis."
+    },
+    {
+      "version": 1,
+      "id": "r-c8d67aa7877545ce",
+      "en": "The show may be postponed.",
+      "pt": "O show pode ser adiado."
+    },
+    {
+      "version": 1,
+      "id": "r-4ae38188f24144ca",
+      "en": "Results will be announced.",
+      "pt": "Resultados serão anunciados."
+    },
+    {
+      "version": 1,
+      "id": "r-3f4103d2ae2b456e",
+      "en": "Can codes be scanned here?",
+      "pt": "Códigos podem ser lidos aqui?"
+    },
+    {
+      "version": 1,
+      "id": "r-0420c83a90344ef6",
+      "en": "Luggage cannot be stored.",
+      "pt": "Não se pode guardar bagagem."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-7731e53ae5a349a0",
+      "level": "B1",
+      "en": "wristband",
+      "pt": "pulseira",
+      "definition": "Faixa de identificação.",
+      "pronunciation": "ríst-bénd",
+      "ipa": "/ˈrɪstbænd/",
+      "pos": "substantivo",
+      "category": "Passive with Will and Modals",
+      "example": "r-ae88d8d2615c4f0d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wristband"
+      ],
+      "collocation": "festival wristband",
+      "usage": "Faixa de identificação.",
+      "error": "W inicial mudo.",
+      "tts": "wristband"
+    },
+    {
+      "version": 1,
+      "id": "r-5c91eaf4327d4709",
+      "level": "B1",
+      "en": "issue",
+      "pt": "emitir",
+      "definition": "Fornecer documento.",
+      "pronunciation": "í-shu",
+      "ipa": "/ˈɪʃu/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-0563a17f6e3b47ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "issue"
+      ],
+      "collocation": "issue a pass",
+      "usage": "Fornecer documento.",
+      "error": "Também significa questão.",
+      "tts": "issue"
+    },
+    {
+      "version": 1,
+      "id": "r-c89ac4a679cc4b6d",
+      "level": "B1",
+      "en": "refund",
+      "pt": "reembolsar",
+      "definition": "Devolver pagamento.",
+      "pronunciation": "ri-fând",
+      "ipa": "/rɪˈfʌnd/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-af4f0849e7334244",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refund"
+      ],
+      "collocation": "refund a fee",
+      "usage": "Devolver pagamento.",
+      "error": "Verbo com final forte.",
+      "tts": "refund"
+    },
+    {
+      "version": 1,
+      "id": "r-188208d3cbec4bef",
+      "level": "B1",
+      "en": "reserve",
+      "pt": "reservar",
+      "definition": "Guardar para uso futuro.",
+      "pronunciation": "ri-zârv",
+      "ipa": "/rɪˈzɝv/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-3e45e809784a49ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reserve"
+      ],
+      "collocation": "reserve seats",
+      "usage": "Guardar para uso futuro.",
+      "error": "Não confunda com reverse.",
+      "tts": "reserve"
+    },
+    {
+      "version": 1,
+      "id": "r-b11c14cc19e747a1",
+      "level": "B1",
+      "en": "backstage",
+      "pt": "nos bastidores",
+      "definition": "Área atrás do palco.",
+      "pronunciation": "bék-stêidj",
+      "ipa": "/bækˈsteɪdʒ/",
+      "pos": "advérbio",
+      "category": "Passive with Will and Modals",
+      "example": "r-f71595d99f8b4cb8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backstage"
+      ],
+      "collocation": "wait backstage",
+      "usage": "Área atrás do palco.",
+      "error": "Dispensa in aqui.",
+      "tts": "backstage"
+    },
+    {
+      "version": 1,
+      "id": "r-e7310e8572fc411e",
+      "level": "B1",
+      "en": "display",
+      "pt": "exibir",
+      "definition": "Mostrar visivelmente.",
+      "pronunciation": "dis-plêi",
+      "ipa": "/dɪˈspleɪ/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-539966e29d2f480a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "display"
+      ],
+      "collocation": "display a badge",
+      "usage": "Mostrar visivelmente.",
+      "error": "Particípio displayed.",
+      "tts": "display"
+    },
+    {
+      "version": 1,
+      "id": "r-a65de8ebfdc44ad7",
+      "level": "B1",
+      "en": "postpone",
+      "pt": "adiar",
+      "definition": "Transferir para depois.",
+      "pronunciation": "poust-pôun",
+      "ipa": "/poʊstˈpoʊn/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-c8d67aa7877545ce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "postpone"
+      ],
+      "collocation": "postpone a show",
+      "usage": "Transferir para depois.",
+      "error": "Não significa cancelar.",
+      "tts": "postpone"
+    },
+    {
+      "version": 1,
+      "id": "r-d13c0a371bdd4c06",
+      "level": "B1",
+      "en": "announce",
+      "pt": "anunciar",
+      "definition": "Tornar público.",
+      "pronunciation": "a-náuns",
+      "ipa": "/əˈnaʊns/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-4ae38188f24144ca",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "announce"
+      ],
+      "collocation": "announce results",
+      "usage": "Tornar público.",
+      "error": "Preserve dois n internos.",
+      "tts": "announce"
+    },
+    {
+      "version": 1,
+      "id": "r-8898cdcff4744280",
+      "level": "B1",
+      "en": "scan",
+      "pt": "escanear",
+      "definition": "Ler digitalmente.",
+      "pronunciation": "skén",
+      "ipa": "/skæn/",
+      "pos": "verbo",
+      "category": "Passive with Will and Modals",
+      "example": "r-3f4103d2ae2b456e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scan"
+      ],
+      "collocation": "scan a code",
+      "usage": "Ler digitalmente.",
+      "error": "Dobre n em scanned.",
+      "tts": "scan"
+    },
+    {
+      "version": 1,
+      "id": "r-b6399d750aac4407",
+      "level": "B1",
+      "en": "luggage",
+      "pt": "bagagem",
+      "definition": "Conjunto de malas.",
+      "pronunciation": "lâ-guidj",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pos": "substantivo",
+      "category": "Passive with Will and Modals",
+      "example": "r-0420c83a90344ef6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "luggage"
+      ],
+      "collocation": "store luggage",
+      "usage": "Conjunto de malas.",
+      "error": "Não use luggages.",
+      "tts": "luggage"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0343d68903574245",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-7731e53ae5a349a0",
+      "example": "r-ae88d8d2615c4f0d",
+      "front": "wristband",
+      "back": "pulseira",
+      "category": "Passive with Will and Modals",
+      "why": "Faixa de identificação."
+    },
+    {
+      "version": 1,
+      "id": "r-e9fca17591e246ea",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-5c91eaf4327d4709",
+      "example": "r-0563a17f6e3b47ec",
+      "front": "issue",
+      "back": "emitir",
+      "category": "Passive with Will and Modals",
+      "why": "Fornecer documento."
+    },
+    {
+      "version": 1,
+      "id": "r-02e068541d164ab5",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-c89ac4a679cc4b6d",
+      "example": "r-af4f0849e7334244",
+      "front": "refund",
+      "back": "reembolsar",
+      "category": "Passive with Will and Modals",
+      "why": "Devolver pagamento."
+    },
+    {
+      "version": 1,
+      "id": "r-0f757104c42f4ff9",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-188208d3cbec4bef",
+      "example": "r-3e45e809784a49ab",
+      "front": "reserve",
+      "back": "reservar",
+      "category": "Passive with Will and Modals",
+      "why": "Guardar para uso futuro."
+    },
+    {
+      "version": 1,
+      "id": "r-83d225b9254c49fa",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-b11c14cc19e747a1",
+      "example": "r-f71595d99f8b4cb8",
+      "front": "backstage",
+      "back": "nos bastidores",
+      "category": "Passive with Will and Modals",
+      "why": "Área atrás do palco."
+    },
+    {
+      "version": 1,
+      "id": "r-23d993db98914c78",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-e7310e8572fc411e",
+      "example": "r-539966e29d2f480a",
+      "front": "display",
+      "back": "exibir",
+      "category": "Passive with Will and Modals",
+      "why": "Mostrar visivelmente."
+    },
+    {
+      "version": 1,
+      "id": "r-08df6441ba214141",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-a65de8ebfdc44ad7",
+      "example": "r-c8d67aa7877545ce",
+      "front": "postpone",
+      "back": "adiar",
+      "category": "Passive with Will and Modals",
+      "why": "Transferir para depois."
+    },
+    {
+      "version": 1,
+      "id": "r-f247f35a9e74425d",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-d13c0a371bdd4c06",
+      "example": "r-4ae38188f24144ca",
+      "front": "announce",
+      "back": "anunciar",
+      "category": "Passive with Will and Modals",
+      "why": "Tornar público."
+    },
+    {
+      "version": 1,
+      "id": "r-7475529da5e84957",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-8898cdcff4744280",
+      "example": "r-3f4103d2ae2b456e",
+      "front": "scan",
+      "back": "escanear",
+      "category": "Passive with Will and Modals",
+      "why": "Ler digitalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-e022f5c4262e4a3f",
+      "level": "B1",
+      "lesson": "b1-u09-future",
+      "word": "r-b6399d750aac4407",
+      "example": "r-0420c83a90344ef6",
+      "front": "luggage",
+      "back": "bagagem",
+      "category": "Passive with Will and Modals",
+      "why": "Conjunto de malas."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a1fc7b337f024eee",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escolha",
+      "prompt": "Tickets must ___ shown.",
+      "difficulty": 2,
+      "options": [
+        "are",
+        "be",
+        "been"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4857ea43f3ef4d1a",
+        "value": "be",
+        "variants": [],
+        "why": "Após modal use base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "future",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d92437b273b4203",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escolha",
+      "prompt": "The show will be ___ tomorrow.",
+      "difficulty": 2,
+      "options": [
+        "announce",
+        "announcing",
+        "announced"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-58ae70da4396452c",
+        "value": "announced",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "future",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1d2ad5fb50ff4a6a",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escolha",
+      "prompt": "Qual expressa obrigação de reservar?",
+      "difficulty": 2,
+      "options": [
+        "Seats can be reserved.",
+        "Seats must be reserved.",
+        "Seats may be reserved."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d4e09aac51c84e7b",
+        "value": "Seats must be reserved.",
+        "variants": [],
+        "why": "Must exige."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "future",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1c753d8c13f1477d",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escolha",
+      "prompt": "___ codes be scanned here? Pergunte sobre possibilidade.",
+      "difficulty": 2,
+      "options": [
+        "Are",
+        "Do",
+        "Can"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2be2baa1b6f944f2",
+        "value": "Can",
+        "variants": [],
+        "why": "Can indica possibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "future",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33126a77c82c4ca4",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escolha",
+      "prompt": "The fees won't ___ refunded.",
+      "difficulty": 2,
+      "options": [
+        "be",
+        "are",
+        "been"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-43dc57174306427b",
+        "value": "be",
+        "variants": [],
+        "why": "Won't inclui will."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "future",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e65e8b3ef48844cc",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Lacuna",
+      "prompt": "Badges must be ___ (display).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-264d0938a210421a",
+        "value": "displayed",
+        "variants": [],
+        "why": "Conserve y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "future",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-99f91183c14c44b3",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Lacuna",
+      "prompt": "The pass will be ___ (scan).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a05033ad82f84560",
+        "value": "scanned",
+        "variants": [],
+        "why": "Dobre n."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "future",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aa088fbfa18145e5",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Lacuna",
+      "prompt": "___ bags be checked tomorrow? Use will.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-38be3119ebdc4caa",
+        "value": "Will",
+        "variants": [],
+        "why": "Modal inicia pergunta."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "future",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-565f75c26eac4c59",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Lacuna",
+      "prompt": "The show may ___ postponed.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1583cd9396a24eba",
+        "value": "be",
+        "variants": [],
+        "why": "Base após may."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "future",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4501d43719b943f9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escrita",
+      "prompt": "Transforme They will issue passes em passiva sem agente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-20a9a49f3ad94c31",
+        "value": "Passes will be issued.",
+        "variants": [],
+        "why": "Will be e particípio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "future",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-069fcc56e4cd4fad",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escrita",
+      "prompt": "Negue Fees will be refunded usando won't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-248886b6e29a4aea",
+        "value": "Fees won't be refunded.",
+        "variants": [],
+        "why": "Negue will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "future",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aa8dc516861f49f0",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Escrita",
+      "prompt": "Pergunte a partir de Seats can be reserved.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d5ad9d9372ae45e3",
+        "value": "Can seats be reserved?",
+        "variants": [],
+        "why": "Inverta can."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "future",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffb5628bb3ba4ca6",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Tradução",
+      "prompt": "Traduza — The show may be postponed.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c8b8f4c86d9749d7",
+        "value": "O show pode ser adiado.",
+        "variants": [
+          "O espetáculo pode ser adiado."
+        ],
+        "why": "May indica possibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "future",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5ae8ea1c3b344a9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Tradução",
+      "prompt": "Traduza com must — Os ingressos devem ser apresentados.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2ac8339485d347a9",
+        "value": "Tickets must be shown.",
+        "variants": [
+          "The tickets must be shown."
+        ],
+        "why": "Use shown."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "future",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-55cabf4c6eb74edf",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-future",
+      "kind": "Tradução",
+      "prompt": "Traduza — Bags will be checked.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5a8c271e21004ba5",
+        "value": "As bolsas serão verificadas.",
+        "variants": [
+          "Bolsas serão verificadas.",
+          "As malas serão verificadas."
+        ],
+        "why": "Will projeta ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "future",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b61d7ef1facc4e76",
+    "en": "Tickets can be exchanged until Friday, but refunds will only be given if the event is cancelled.",
+    "pt": "Ingressos podem ser trocados até sexta, mas só haverá reembolsos se o evento for cancelado."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-47156fb1bf484062",
+    "level": "B1",
+    "title": "Rain plan",
+    "en": "If it rains, the concert will be moved indoors. Only the first three rows can be reserved. All other seats will be offered at the door. No extra fee will be charged.",
+    "pt": "Se chover, o concerto será transferido para um local fechado. Só as três primeiras fileiras podem ser reservadas. Os outros lugares serão oferecidos na entrada. Não será cobrada taxa extra.",
+    "question": "Quantas fileiras aceitam reserva?",
+    "answer": {
+      "version": 1,
+      "id": "r-66938b3c051d4efe",
+      "value": "Três.",
+      "variants": [
+        "3"
+      ],
+      "why": "First three rows delimita a reserva."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "First three rows delimita a reserva.",
+    "minutes": 1,
+    "vocabulary": [
+      "wristband",
+      "issue",
+      "refund",
+      "reserve",
+      "backstage",
+      "display",
+      "postpone",
+      "announce",
+      "scan",
+      "luggage"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-dc50fad7ffd8420f",
+    "level": "B1",
+    "en": "Wristbands must be worn all day, but they can be collected the night before.",
+    "pt": "Pulseiras devem ser usadas o dia todo, mas podem ser retiradas na noite anterior.",
+    "question": "Quando é possível retirar a pulseira antecipadamente?",
+    "answer": {
+      "version": 1,
+      "id": "r-ebc9063baef3469f",
+      "value": "Na noite anterior.",
+      "variants": [
+        "Noite anterior."
+      ],
+      "why": "The night before indica a véspera."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2131c690d1604f1a",
+    "level": "B1",
+    "prompt": "Faça dois avisos para visitantes.",
+    "en": "Tickets will be scanned. Bags must be left outside.",
+    "pt": "Ingressos serão lidos. Bolsas devem ficar do lado de fora.",
+    "criteria": [
+      "Use will e must",
+      "Mantenha be"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "wristband",
+      "issue",
+      "refund",
+      "reserve",
+      "backstage",
+      "display",
+      "postpone",
+      "announce",
+      "scan",
+      "luggage"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-6b57ea2f8cbe4c8e",
+    "level": "B1",
+    "context": "Na entrada",
+    "objective": "Anunciar medidas;Distinguir previsão e obrigação",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4d3fcae25ed04e19",
+        "en": "Can tickets be printed here?",
+        "pt": "Podem imprimir ingressos aqui?",
+        "speaker": "A",
+        "next": [
+          "r-3f4496cfdde544d3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3f4496cfdde544d3",
+        "en": "No, but codes can be scanned.",
+        "pt": "Não, mas podemos ler códigos.",
+        "speaker": "B",
+        "next": [
+          "r-0a48742bf97948f6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0a48742bf97948f6",
+        "en": "Will my phone work?",
+        "pt": "Meu celular vai funcionar?",
+        "speaker": "A",
+        "next": [
+          "r-eed0e0736a9f4dad"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-eed0e0736a9f4dad",
+        "en": "Yes, it will.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u09-future-exam",
+    "level": "B1",
+    "target": "b1-u09-future",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-8beb971aa8d048bc",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Passes can ___ issued today.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6c845d1a7c1944c3",
+          "value": "be",
+          "variants": [],
+          "why": "Modal pede base."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-21acb81b82e54cb0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz adiar com um verbo iniciado por p?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8969aa74efa44be4",
+          "value": "postpone",
+          "variants": [],
+          "why": "Transferir para depois."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b3ee5331511a49b8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "No fees will be charged. Haverá cobrança?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-eb437bc5656a498a",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "No elimina a taxa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-26528f8a37d1436e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Redija um aviso sobre uma regra de acesso.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2d83352900cf4014",
+          "value": "Badges must be shown at the gate.",
+          "variants": [],
+          "why": "Indique obrigação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9a7f61aa166a4bf7",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Tickets can be exchanged.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-33fa5f4f32a844fa",
+          "value": "Ingressos podem ser trocados.",
+          "variants": [
+            "Os ingressos podem ser trocados."
+          ],
+          "why": "Can expressa possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-af70bcb55dbc4ba6",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde servirão comida?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1ff1ea7fe1b64f42",
+          "value": "Nos bastidores.",
+          "variants": [
+            "Bastidores."
+          ],
+          "why": "Backstage indica o local."
+        },
+        "source": "Drinks will be served outside and food will be served backstage."
+      },
+      {
+        "version": 1,
+        "id": "r-52d0168b7f804f7a",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte se o show será adiado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-419b2d5b1a544cd1",
+          "value": "Will the show be postponed?",
+          "variants": [],
+          "why": "Will antes do sujeito."
+        }
+      }
+    ]
+  }
+}

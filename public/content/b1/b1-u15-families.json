@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b1-u15-families",
+  "level": "B1",
+  "unit": "b1-u15",
+  "title": "Word Families",
+  "pt": "Feira de inovação",
+  "objectives": [
+    "Escolher a classe",
+    "Relacionar derivados"
+  ],
+  "requires": [
+    "b1-u15-modifiers"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-7296203e50794226",
+      "title": "Para que serve",
+      "body": "Our team created a game. The creation won a prize. A creative team can think creatively. O sentido básico reaparece nas quatro formas, mas cada posição pede uma função."
+    },
+    {
+      "version": 1,
+      "id": "r-19cd09d330bd496d",
+      "title": "Como usar",
+      "body": "Procure pistas ao redor da lacuna. Depois de can use verbo. Entre a e idea cabe adjetivo com inicial consonantal, como creative. Em Their creativity impressed us, o possessivo introduz o nome de uma qualidade. Para explicar como pensaram, use creatively."
+    },
+    {
+      "version": 1,
+      "id": "r-28cd8ac69a894350",
+      "title": "Compare e pratique",
+      "body": "Algumas famílias mudam mais. Compare succeed, success, successful e successfully. Em Did it succeed? use o verbo, não o nome. Guarde exemplos inteiros para evitar traduções palavra por palavra como have success quando um verbo simples basta."
+    }
+  ],
+  "table": [
+    [
+      "succeed",
+      "ter êxito"
+    ],
+    [
+      "success",
+      "sucesso"
+    ],
+    [
+      "successful",
+      "bem-sucedido"
+    ],
+    [
+      "successfully",
+      "com sucesso"
+    ]
+  ],
+  "summary": "Identifique a função que falta e depois escolha o derivado.",
+  "mistakes": [
+    "Evite can success.",
+    "Não escreva sucessful."
+  ],
+  "expressions": [
+    "achieve success",
+    "think creatively",
+    "work independently"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-488e98aa4e8a4f86",
+      "en": "Did the project succeed?",
+      "pt": "O projeto deu certo?"
+    },
+    {
+      "version": 1,
+      "id": "r-218b00d09d574696",
+      "en": "The fair was a success.",
+      "pt": "A feira foi um sucesso."
+    },
+    {
+      "version": 1,
+      "id": "r-ee224edcecb54b9c",
+      "en": "Our test was successful.",
+      "pt": "Nosso teste foi bem-sucedido."
+    },
+    {
+      "version": 1,
+      "id": "r-1d181018f4154ed1",
+      "en": "It ran successfully.",
+      "pt": "Funcionou com sucesso."
+    },
+    {
+      "version": 1,
+      "id": "r-e987ec21a0684e9c",
+      "en": "Creativity matters.",
+      "pt": "Criatividade importa."
+    },
+    {
+      "version": 1,
+      "id": "r-05998686229a4080",
+      "en": "We solved it creatively.",
+      "pt": "Resolvemos criativamente."
+    },
+    {
+      "version": 1,
+      "id": "r-0e4d9456958747a4",
+      "en": "Students gained independence.",
+      "pt": "Alunos ganharam autonomia."
+    },
+    {
+      "version": 1,
+      "id": "r-c9da738fa61645ae",
+      "en": "The judges were independent.",
+      "pt": "Os jurados eram independentes."
+    },
+    {
+      "version": 1,
+      "id": "r-a4ff10b171af4169",
+      "en": "Each group worked independently.",
+      "pt": "Cada grupo trabalhou de forma independente."
+    },
+    {
+      "version": 1,
+      "id": "r-75c961ae56d142f2",
+      "en": "This is my latest creation.",
+      "pt": "Esta é minha criação mais recente."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d753cc80fe7d4903",
+      "level": "B1",
+      "en": "succeed",
+      "pt": "ter êxito",
+      "definition": "Alcançar objetivo.",
+      "pronunciation": "sak-síd",
+      "ipa": "/səkˈsid/",
+      "pos": "verbo",
+      "category": "Word Families",
+      "example": "r-488e98aa4e8a4f86",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "succeed"
+      ],
+      "collocation": "succeed in doing",
+      "usage": "Alcançar objetivo.",
+      "error": "Use in antes de gerúndio.",
+      "tts": "succeed"
+    },
+    {
+      "version": 1,
+      "id": "r-21a0ea013ac5486c",
+      "level": "B1",
+      "en": "success",
+      "pt": "sucesso",
+      "definition": "Resultado favorável.",
+      "pronunciation": "sak-sés",
+      "ipa": "/səkˈsɛs/",
+      "pos": "substantivo",
+      "category": "Word Families",
+      "example": "r-218b00d09d574696",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "success"
+      ],
+      "collocation": "great success",
+      "usage": "Resultado favorável.",
+      "error": "Dois c e dois s finais.",
+      "tts": "success"
+    },
+    {
+      "version": 1,
+      "id": "r-3e04af334d924ad3",
+      "level": "B1",
+      "en": "successful",
+      "pt": "bem-sucedido",
+      "definition": "Que alcançou resultado.",
+      "pronunciation": "sak-sés-fol",
+      "ipa": "/səkˈsɛsfəl/",
+      "pos": "adjetivo",
+      "category": "Word Families",
+      "example": "r-ee224edcecb54b9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "successful"
+      ],
+      "collocation": "successful team",
+      "usage": "Que alcançou resultado.",
+      "error": "Um l final.",
+      "tts": "successful"
+    },
+    {
+      "version": 1,
+      "id": "r-0afe0003899144e6",
+      "level": "B1",
+      "en": "successfully",
+      "pt": "com sucesso",
+      "definition": "De modo bem-sucedido.",
+      "pronunciation": "sak-sés-fa-li",
+      "ipa": "/səkˈsɛsfəli/",
+      "pos": "advérbio",
+      "category": "Word Families",
+      "example": "r-1d181018f4154ed1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "successfully"
+      ],
+      "collocation": "finish successfully",
+      "usage": "De modo bem-sucedido.",
+      "error": "Dois l.",
+      "tts": "successfully"
+    },
+    {
+      "version": 1,
+      "id": "r-e648832c44254d72",
+      "level": "B1",
+      "en": "creativity",
+      "pt": "criatividade",
+      "definition": "Capacidade inventiva.",
+      "pronunciation": "cri-ei-tí-va-ti",
+      "ipa": "/ˌkrieɪˈtɪvəti/",
+      "pos": "substantivo",
+      "category": "Word Families",
+      "example": "r-e987ec21a0684e9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "creativity"
+      ],
+      "collocation": "show creativity",
+      "usage": "Capacidade inventiva.",
+      "error": "Incontável aqui.",
+      "tts": "creativity"
+    },
+    {
+      "version": 1,
+      "id": "r-cfeb3a9b82344c38",
+      "level": "B1",
+      "en": "creatively",
+      "pt": "criativamente",
+      "definition": "Com imaginação.",
+      "pronunciation": "cri-êi-tiv-li",
+      "ipa": "/kriˈeɪtɪvli/",
+      "pos": "advérbio",
+      "category": "Word Families",
+      "example": "r-05998686229a4080",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "creatively"
+      ],
+      "collocation": "think creatively",
+      "usage": "Com imaginação.",
+      "error": "Conserve e de creative.",
+      "tts": "creatively"
+    },
+    {
+      "version": 1,
+      "id": "r-924c3240669a4399",
+      "level": "B1",
+      "en": "independence",
+      "pt": "independência",
+      "definition": "Autonomia.",
+      "pronunciation": "in-di-pén-dans",
+      "ipa": "/ˌɪndɪˈpɛndəns/",
+      "pos": "substantivo",
+      "category": "Word Families",
+      "example": "r-0e4d9456958747a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "independence"
+      ],
+      "collocation": "gain independence",
+      "usage": "Autonomia.",
+      "error": "Final ence.",
+      "tts": "independence"
+    },
+    {
+      "version": 1,
+      "id": "r-3649e78ede0641d9",
+      "level": "B1",
+      "en": "independent",
+      "pt": "independente",
+      "definition": "Sem dependência.",
+      "pronunciation": "in-di-pén-dant",
+      "ipa": "/ˌɪndɪˈpɛndənt/",
+      "pos": "adjetivo",
+      "category": "Word Families",
+      "example": "r-c9da738fa61645ae",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "independent"
+      ],
+      "collocation": "independent judge",
+      "usage": "Sem dependência.",
+      "error": "Final ent.",
+      "tts": "independent"
+    },
+    {
+      "version": 1,
+      "id": "r-b87b643d788a44ef",
+      "level": "B1",
+      "en": "independently",
+      "pt": "de forma independente",
+      "definition": "Com autonomia.",
+      "pronunciation": "in-di-pén-dant-li",
+      "ipa": "/ˌɪndɪˈpɛndəntli/",
+      "pos": "advérbio",
+      "category": "Word Families",
+      "example": "r-a4ff10b171af4169",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "independently"
+      ],
+      "collocation": "work independently",
+      "usage": "Com autonomia.",
+      "error": "Use após verbo de ação.",
+      "tts": "independently"
+    },
+    {
+      "version": 1,
+      "id": "r-d75051195d634866",
+      "level": "B1",
+      "en": "creation",
+      "pt": "criação",
+      "definition": "Objeto ou ato criativo.",
+      "pronunciation": "cri-êi-shan",
+      "ipa": "/kriˈeɪʃən/",
+      "pos": "substantivo",
+      "category": "Word Families",
+      "example": "r-75c961ae56d142f2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "creation"
+      ],
+      "collocation": "original creation",
+      "usage": "Objeto ou ato criativo.",
+      "error": "Não confunda com criatividade.",
+      "tts": "creation"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f0022cc7f66c4b42",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-d753cc80fe7d4903",
+      "example": "r-488e98aa4e8a4f86",
+      "front": "succeed",
+      "back": "ter êxito",
+      "category": "Word Families",
+      "why": "Alcançar objetivo."
+    },
+    {
+      "version": 1,
+      "id": "r-40a39d0d13be4a0e",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-21a0ea013ac5486c",
+      "example": "r-218b00d09d574696",
+      "front": "success",
+      "back": "sucesso",
+      "category": "Word Families",
+      "why": "Resultado favorável."
+    },
+    {
+      "version": 1,
+      "id": "r-bedd688298a84df0",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-3e04af334d924ad3",
+      "example": "r-ee224edcecb54b9c",
+      "front": "successful",
+      "back": "bem-sucedido",
+      "category": "Word Families",
+      "why": "Que alcançou resultado."
+    },
+    {
+      "version": 1,
+      "id": "r-ca710153198b4765",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-0afe0003899144e6",
+      "example": "r-1d181018f4154ed1",
+      "front": "successfully",
+      "back": "com sucesso",
+      "category": "Word Families",
+      "why": "De modo bem-sucedido."
+    },
+    {
+      "version": 1,
+      "id": "r-262aa8080f0544dd",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-e648832c44254d72",
+      "example": "r-e987ec21a0684e9c",
+      "front": "creativity",
+      "back": "criatividade",
+      "category": "Word Families",
+      "why": "Capacidade inventiva."
+    },
+    {
+      "version": 1,
+      "id": "r-ec1919a5c3944c65",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-cfeb3a9b82344c38",
+      "example": "r-05998686229a4080",
+      "front": "creatively",
+      "back": "criativamente",
+      "category": "Word Families",
+      "why": "Com imaginação."
+    },
+    {
+      "version": 1,
+      "id": "r-7d76e18012584338",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-924c3240669a4399",
+      "example": "r-0e4d9456958747a4",
+      "front": "independence",
+      "back": "independência",
+      "category": "Word Families",
+      "why": "Autonomia."
+    },
+    {
+      "version": 1,
+      "id": "r-16181d3db2f048f2",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-3649e78ede0641d9",
+      "example": "r-c9da738fa61645ae",
+      "front": "independent",
+      "back": "independente",
+      "category": "Word Families",
+      "why": "Sem dependência."
+    },
+    {
+      "version": 1,
+      "id": "r-7aee4bb739f64a68",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-b87b643d788a44ef",
+      "example": "r-a4ff10b171af4169",
+      "front": "independently",
+      "back": "de forma independente",
+      "category": "Word Families",
+      "why": "Com autonomia."
+    },
+    {
+      "version": 1,
+      "id": "r-3d3ea45ab7b6480b",
+      "level": "B1",
+      "lesson": "b1-u15-families",
+      "word": "r-d75051195d634866",
+      "example": "r-75c961ae56d142f2",
+      "front": "creation",
+      "back": "criação",
+      "category": "Word Families",
+      "why": "Objeto ou ato criativo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a1cae05bf8b94de9",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escolha",
+      "prompt": "Our plan can ___.",
+      "difficulty": 2,
+      "options": [
+        "success",
+        "succeed",
+        "successful"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-122035528b4642f5",
+        "value": "succeed",
+        "variants": [],
+        "why": "Can pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "families",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e00d77658dc145e5",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escolha",
+      "prompt": "It was a great ___.",
+      "difficulty": 2,
+      "options": [
+        "success",
+        "succeed",
+        "successfully"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f6a58e5ae2e041ac",
+        "value": "success",
+        "variants": [],
+        "why": "Artigo e adjetivo antes de nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "families",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a351c50b8a3743bd",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escolha",
+      "prompt": "The group worked ___. Use a forma de independent.",
+      "difficulty": 2,
+      "options": [
+        "independence",
+        "independent",
+        "independently"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a1ea24a5b7384328",
+        "value": "independently",
+        "variants": [],
+        "why": "Modifica worked."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "families",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c2a5b8d31ac4180",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escolha",
+      "prompt": "Their ___ impressed the judges. Use nome de qualidade.",
+      "difficulty": 2,
+      "options": [
+        "creatively",
+        "creativity",
+        "creative"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-92119ecb528b4fb8",
+        "value": "creativity",
+        "variants": [],
+        "why": "Possessivo antes de nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "families",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6c66e66050cd4001",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escolha",
+      "prompt": "A ___ team won the prize.",
+      "difficulty": 2,
+      "options": [
+        "creative",
+        "create",
+        "creatively"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b02d6e2389044959",
+        "value": "creative",
+        "variants": [],
+        "why": "Adjetivo antes de team."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "families",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eed56c8c371042e9",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Lacuna",
+      "prompt": "Complete We finished ___ com advérbio de success.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-200902628b114a69",
+        "value": "successfully",
+        "variants": [],
+        "why": "Use ful e ly."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "families",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-50e1157a1ce04b78",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Lacuna",
+      "prompt": "Complete They gained ___ com nome de independent.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cc9610622e5c468a",
+        "value": "independence",
+        "variants": [],
+        "why": "Final ence."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "families",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df3c7648f3d54e69",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Lacuna",
+      "prompt": "Use verbo da família de success em Did they ___?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ea02ccd010984e19",
+        "value": "succeed",
+        "variants": [],
+        "why": "Did exige verbo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "families",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-115f7bad26a04836",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Lacuna",
+      "prompt": "Use advérbio de creative em Think ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c505048db52b468e",
+        "value": "creatively",
+        "variants": [],
+        "why": "Acrescente ly."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "families",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f2d0438a6be548c4",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escrita",
+      "prompt": "Corrija Our team can success.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fba3284e47a44c3c",
+        "value": "Our team can succeed.",
+        "variants": [],
+        "why": "Use verbo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "families",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e531de7700e14119",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escrita",
+      "prompt": "Reescreva It was a success começando com It was e usando adjetivo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f6b758bec2194c00",
+        "value": "It was successful.",
+        "variants": [],
+        "why": "Sem artigo antes do adjetivo isolado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "families",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1b73ff94e0d24ec7",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Escrita",
+      "prompt": "Troque They are independent workers por They work e advérbio.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8a710802778843d7",
+        "value": "They work independently.",
+        "variants": [],
+        "why": "Modifique work."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "families",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7c78ca67d304b1c",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Tradução",
+      "prompt": "Traduza — Creativity matters.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5562ba9a1e394768",
+        "value": "A criatividade importa.",
+        "variants": [
+          "Criatividade importa."
+        ],
+        "why": "Nome como sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "families",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f8d1ed7a89f4022",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Tradução",
+      "prompt": "Traduza com succeed — Eles podem ter êxito.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c6b48f7d741d42e2",
+        "value": "They can succeed.",
+        "variants": [],
+        "why": "Forma base."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "families",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cb7a9265f51d4610",
+      "level": "B1",
+      "unit": "b1-u15",
+      "lesson": "b1-u15-families",
+      "kind": "Tradução",
+      "prompt": "Traduza — Our test was successful.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d1b22c67f20f4c76",
+        "value": "Nosso teste foi bem-sucedido.",
+        "variants": [
+          "O nosso teste foi bem-sucedido.",
+          "Nosso teste deu certo."
+        ],
+        "why": "Adjetivo descreve teste."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "families",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-740d1ad407764966",
+    "en": "Although the first attempt failed, the students worked independently and successfully completed the second test.",
+    "pt": "Embora a primeira tentativa tenha falhado, os alunos trabalharam com autonomia e concluíram o segundo teste com sucesso."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8c6539cd47f541db",
+    "level": "B1",
+    "title": "Judging ideas",
+    "en": "The judges praised our creativity but asked us to test the machine again. Our first demonstration had failed. This time the machine sorted all the cards successfully without any help from our team.",
+    "pt": "Os jurados elogiaram nossa criatividade, mas pediram outro teste da máquina. A primeira demonstração falhara. Desta vez a máquina separou todos os cartões com sucesso sem ajuda da equipe.",
+    "question": "O que a máquina separou?",
+    "answer": {
+      "version": 1,
+      "id": "r-59745ab1793b4a7c",
+      "value": "Cartões.",
+      "variants": [
+        "Os cartões.",
+        "Todos os cartões."
+      ],
+      "why": "Sorted all the cards identifica os objetos."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Sorted all the cards identifica os objetos.",
+    "minutes": 1,
+    "vocabulary": [
+      "succeed",
+      "success",
+      "successful",
+      "successfully",
+      "creativity",
+      "creatively",
+      "independence",
+      "independent",
+      "independently",
+      "creation"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a3b0c5e8b55f4e67",
+    "level": "B1",
+    "en": "The judges worked independently before discussing the results together.",
+    "pt": "Os jurados trabalharam de forma independente antes de discutir os resultados juntos.",
+    "question": "Como trabalharam no início?",
+    "answer": {
+      "version": 1,
+      "id": "r-b5a7bcad4cbe4680",
+      "value": "De forma independente.",
+      "variants": [
+        "Individualmente.",
+        "Independentemente."
+      ],
+      "why": "Before ordena as etapas."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b67a02e434ca483b",
+    "level": "B1",
+    "prompt": "Relate um sucesso usando duas formas da família.",
+    "en": "Our first test was successful. We hope to succeed again.",
+    "pt": "Nosso primeiro teste deu certo. Esperamos ter êxito novamente.",
+    "criteria": [
+      "Use adjetivo e verbo",
+      "Diferencie passado e expectativa"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "succeed",
+      "success",
+      "successful",
+      "successfully",
+      "creativity",
+      "creatively",
+      "independence",
+      "independent",
+      "independently",
+      "creation"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3bd75498347647b9",
+    "level": "B1",
+    "context": "Na feira",
+    "objective": "Escolher a classe;Relacionar derivados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6885a2c1415c40a4",
+        "en": "Did it succeed?",
+        "pt": "Deu certo?",
+        "speaker": "A",
+        "next": [
+          "r-a64578b5fef0469a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a64578b5fef0469a",
+        "en": "Yes, it was a success.",
+        "pt": "Sim, foi um sucesso.",
+        "speaker": "B",
+        "next": [
+          "r-3717730a7d814d4a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3717730a7d814d4a",
+        "en": "Who created it?",
+        "pt": "Quem criou?",
+        "speaker": "A",
+        "next": [
+          "r-2ae0778552dd469e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2ae0778552dd469e",
+        "en": "Our whole class.",
+        "pt": "Nossa turma toda.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u15-families-exam",
+    "level": "B1",
+    "target": "b1-u15-families",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-bd2d4d2d769e4b97",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The experiment was ___ com adjetivo de success.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ff04b8e6e39e4a2c",
+          "value": "successful",
+          "variants": [],
+          "why": "Predicativo adjetival."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c9fd6ede75a84048",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual verbo da família de creation significa criar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-91c16b09c9c2491d",
+          "value": "create",
+          "variants": [],
+          "why": "Forma básica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-314612a5776e4d88",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "They worked independently. Trabalharam com autonomia?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ab5c0694327f4e52",
+          "value": "Sim.",
+          "variants": [],
+          "why": "Independently indica autonomia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-df068c0221ea45d7",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva sobre uma equipe criativa usando um advérbio.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c1bf95cf35ad4f54",
+          "value": "The team thinks creatively.",
+          "variants": [],
+          "why": "Modifique thinks."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a65bbcfb764041a6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We need creativity.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-db712fc482fc4cbf",
+          "value": "Precisamos de criatividade.",
+          "variants": [
+            "Nós precisamos de criatividade."
+          ],
+          "why": "Nome abstrato."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-33b793e1c3704640",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual tentativa deu certo?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb0d2cccbb894971",
+          "value": "A terceira.",
+          "variants": [
+            "Terceira.",
+            "3"
+          ],
+          "why": "Third indica a terceira."
+        },
+        "source": "Our first two attempts failed, but the third was successful."
+      },
+      {
+        "version": 1,
+        "id": "r-7e1a555895dc44cf",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Descreva uma criação e quem a criou.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-025fd25121404adb",
+          "value": "This is my creation. I created it yesterday.",
+          "variants": [],
+          "why": "Use nome e verbo."
+        }
+      }
+    ]
+  }
+}

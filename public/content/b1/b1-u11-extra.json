@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "id": "b1-u11-extra",
+  "level": "B1",
+  "unit": "b1-u11",
+  "title": "Non-defining Relative Clauses",
+  "pt": "Detalhes em perfis",
+  "objectives": [
+    "Adicionar comentários",
+    "Pontuar explicações"
+  ],
+  "requires": [
+    "b1-u11-defining"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d8e2944734a94ec2",
+      "title": "Para que serve",
+      "body": "Mia, who lives in Leeds, teaches art apresenta Mia como pessoa já identificada. A informação sobre Leeds é um comentário. Retire o trecho entre vírgulas e leia Mia teaches art para testar."
+    },
+    {
+      "version": 1,
+      "id": "r-a83ce1887ca64dd5",
+      "title": "Como usar",
+      "body": "Use who para pessoa, which para coisa e whose para posse. Não use that nem omita o relativo. No fim da frase basta uma vírgula antes do comentário. I visited Lima, which is on the coast."
+    },
+    {
+      "version": 1,
+      "id": "r-263b839cc0b6473a",
+      "title": "Compare e pratique",
+      "body": "My brothers who live abroad called restringe a afirmação aos que moram fora. My brothers, who live abroad, called apresenta todos os irmãos mencionados como moradores do exterior. Na fala, faça pausas leves no comentário."
+    }
+  ],
+  "table": [
+    [
+      "pessoa",
+      "Ada, who paints, called."
+    ],
+    [
+      "coisa",
+      "Rome, which I love, is busy."
+    ],
+    [
+      "posse",
+      "Jo, whose cat ran away, cried."
+    ]
+  ],
+  "summary": "Separe o detalhe extra com vírgulas e preserve o relativo.",
+  "mistakes": [
+    "Não use that entre vírgulas.",
+    "Feche o comentário antes do verbo principal."
+  ],
+  "expressions": [
+    "as an aside",
+    "by the way"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-08497b90324b4dbb",
+      "en": "Her biography, which sold well, won a prize.",
+      "pt": "A biografia dela, que vendeu bem, ganhou um prêmio."
+    },
+    {
+      "version": 1,
+      "id": "r-7af62a1e86064d75",
+      "en": "Jo, whose memoir I read, spoke.",
+      "pt": "Jo, cujo livro de memórias li, falou."
+    },
+    {
+      "version": 1,
+      "id": "r-b128629df7ce425e",
+      "en": "The portrait, which I painted, fell.",
+      "pt": "O retrato, que pintei, caiu."
+    },
+    {
+      "version": 1,
+      "id": "r-01267342d7494596",
+      "en": "Ali, our founder, who lives nearby, came.",
+      "pt": "Ali, nosso fundador, que mora perto, veio."
+    },
+    {
+      "version": 1,
+      "id": "r-a4e8f20533004b38",
+      "en": "Leo, who is a curator, helped.",
+      "pt": "Leo, que é curador, ajudou."
+    },
+    {
+      "version": 1,
+      "id": "r-5bf1802a6d2548c2",
+      "en": "Ana, who exhibits abroad, called.",
+      "pt": "Ana, que expõe no exterior, ligou."
+    },
+    {
+      "version": 1,
+      "id": "r-bdb3680735cc4f3a",
+      "en": "The award, which was new, surprised us.",
+      "pt": "O prêmio, que era novo, nos surpreendeu."
+    },
+    {
+      "version": 1,
+      "id": "r-c25b002de8e34d3a",
+      "en": "Ari, who retired recently, paints.",
+      "pt": "Ari, que se aposentou recentemente, pinta."
+    },
+    {
+      "version": 1,
+      "id": "r-2784494a29d14507",
+      "en": "Mia, who donated books, smiled.",
+      "pt": "Mia, que doou livros, sorriu."
+    },
+    {
+      "version": 1,
+      "id": "r-5f4cf8411cdf49f1",
+      "en": "His legacy, which inspires us, lives on.",
+      "pt": "Seu legado, que nos inspira, permanece."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4dd01dfc96cb425c",
+      "level": "B1",
+      "en": "biography",
+      "pt": "biografia",
+      "definition": "Relato de uma vida.",
+      "pronunciation": "bai-ó-gra-fi",
+      "ipa": "/baɪˈɑɡrəfi/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-08497b90324b4dbb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "biography"
+      ],
+      "collocation": "write a biography",
+      "usage": "Relato de uma vida.",
+      "error": "Acentue a segunda parte.",
+      "tts": "biography"
+    },
+    {
+      "version": 1,
+      "id": "r-b9a2d521f1fc438d",
+      "level": "B1",
+      "en": "memoir",
+      "pt": "livro de memórias",
+      "definition": "Recordações pessoais.",
+      "pronunciation": "mém-uar",
+      "ipa": "/ˈmɛmwaːr/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-7af62a1e86064d75",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "memoir"
+      ],
+      "collocation": "publish a memoir",
+      "usage": "Recordações pessoais.",
+      "error": "Não é memória de computador.",
+      "tts": "memoir"
+    },
+    {
+      "version": 1,
+      "id": "r-66bedff559824fb0",
+      "level": "B1",
+      "en": "portrait",
+      "pt": "retrato",
+      "definition": "Imagem de uma pessoa.",
+      "pronunciation": "pór-trat",
+      "ipa": "/ˈpɔrtrət/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-b128629df7ce425e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "portrait"
+      ],
+      "collocation": "paint a portrait",
+      "usage": "Imagem de uma pessoa.",
+      "error": "Não confunda com landscape.",
+      "tts": "portrait"
+    },
+    {
+      "version": 1,
+      "id": "r-0b54479555ee4b62",
+      "level": "B1",
+      "en": "founder",
+      "pt": "fundador",
+      "definition": "Quem iniciou algo.",
+      "pronunciation": "fáun-der",
+      "ipa": "/ˈfaʊndər/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-01267342d7494596",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "founder"
+      ],
+      "collocation": "company founder",
+      "usage": "Quem iniciou algo.",
+      "error": "Não é funder.",
+      "tts": "founder"
+    },
+    {
+      "version": 1,
+      "id": "r-ed4676f97afd4796",
+      "level": "B1",
+      "en": "curator",
+      "pt": "curador",
+      "definition": "Responsável pelo acervo.",
+      "pronunciation": "kiu-rêi-ter",
+      "ipa": "/kjʊˈreɪtər/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-a4e8f20533004b38",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "curator"
+      ],
+      "collocation": "museum curator",
+      "usage": "Responsável pelo acervo.",
+      "error": "Não implica cura médica.",
+      "tts": "curator"
+    },
+    {
+      "version": 1,
+      "id": "r-35f7ca992f1b4a51",
+      "level": "B1",
+      "en": "exhibit",
+      "pt": "expor",
+      "definition": "Mostrar em público.",
+      "pronunciation": "ig-zí-bit",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "pos": "verbo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-5bf1802a6d2548c2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exhibit"
+      ],
+      "collocation": "exhibit art",
+      "usage": "Mostrar em público.",
+      "error": "H não soa.",
+      "tts": "exhibit"
+    },
+    {
+      "version": 1,
+      "id": "r-0abc1821e92c404c",
+      "level": "B1",
+      "en": "award",
+      "pt": "prêmio",
+      "definition": "Reconhecimento oficial.",
+      "pronunciation": "a-uórd",
+      "ipa": "/əˈwɔrd/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-bdb3680735cc4f3a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "award"
+      ],
+      "collocation": "win an award",
+      "usage": "Reconhecimento oficial.",
+      "error": "Use an.",
+      "tts": "award"
+    },
+    {
+      "version": 1,
+      "id": "r-e9c9134b8ffb44e2",
+      "level": "B1",
+      "en": "retire",
+      "pt": "aposentar-se",
+      "definition": "Encerrar carreira.",
+      "pronunciation": "ri-tái-er",
+      "ipa": "/rɪˈtaɪər/",
+      "pos": "verbo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-c25b002de8e34d3a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "retire"
+      ],
+      "collocation": "retire early",
+      "usage": "Encerrar carreira.",
+      "error": "Não é retirar objeto.",
+      "tts": "retire"
+    },
+    {
+      "version": 1,
+      "id": "r-49cf90fd4e8a4d3e",
+      "level": "B1",
+      "en": "donate",
+      "pt": "doar",
+      "definition": "Dar como contribuição.",
+      "pronunciation": "dôu-neit",
+      "ipa": "/ˈdoʊneɪt/",
+      "pos": "verbo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-2784494a29d14507",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "donate"
+      ],
+      "collocation": "donate books",
+      "usage": "Dar como contribuição.",
+      "error": "Use to para destino.",
+      "tts": "donate"
+    },
+    {
+      "version": 1,
+      "id": "r-386fa49f09c941b6",
+      "level": "B1",
+      "en": "legacy",
+      "pt": "legado",
+      "definition": "Influência deixada.",
+      "pronunciation": "lé-ga-si",
+      "ipa": "/ˈlɛɡəsi/",
+      "pos": "substantivo",
+      "category": "Non-defining Relative Clauses",
+      "example": "r-5f4cf8411cdf49f1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "legacy"
+      ],
+      "collocation": "lasting legacy",
+      "usage": "Influência deixada.",
+      "error": "Não é legalidade.",
+      "tts": "legacy"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-57ac97285dbb4b51",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-4dd01dfc96cb425c",
+      "example": "r-08497b90324b4dbb",
+      "front": "biography",
+      "back": "biografia",
+      "category": "Non-defining Relative Clauses",
+      "why": "Relato de uma vida."
+    },
+    {
+      "version": 1,
+      "id": "r-24b36facf75e4a42",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-b9a2d521f1fc438d",
+      "example": "r-7af62a1e86064d75",
+      "front": "memoir",
+      "back": "livro de memórias",
+      "category": "Non-defining Relative Clauses",
+      "why": "Recordações pessoais."
+    },
+    {
+      "version": 1,
+      "id": "r-2176855bb2ad426c",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-66bedff559824fb0",
+      "example": "r-b128629df7ce425e",
+      "front": "portrait",
+      "back": "retrato",
+      "category": "Non-defining Relative Clauses",
+      "why": "Imagem de uma pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-3f6b4d1f80f5440a",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-0b54479555ee4b62",
+      "example": "r-01267342d7494596",
+      "front": "founder",
+      "back": "fundador",
+      "category": "Non-defining Relative Clauses",
+      "why": "Quem iniciou algo."
+    },
+    {
+      "version": 1,
+      "id": "r-d089ab32a110403a",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-ed4676f97afd4796",
+      "example": "r-a4e8f20533004b38",
+      "front": "curator",
+      "back": "curador",
+      "category": "Non-defining Relative Clauses",
+      "why": "Responsável pelo acervo."
+    },
+    {
+      "version": 1,
+      "id": "r-c7d1dfc6bea14e10",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-35f7ca992f1b4a51",
+      "example": "r-5bf1802a6d2548c2",
+      "front": "exhibit",
+      "back": "expor",
+      "category": "Non-defining Relative Clauses",
+      "why": "Mostrar em público."
+    },
+    {
+      "version": 1,
+      "id": "r-61046d40be7846af",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-0abc1821e92c404c",
+      "example": "r-bdb3680735cc4f3a",
+      "front": "award",
+      "back": "prêmio",
+      "category": "Non-defining Relative Clauses",
+      "why": "Reconhecimento oficial."
+    },
+    {
+      "version": 1,
+      "id": "r-2a29dfdc00214fc2",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-e9c9134b8ffb44e2",
+      "example": "r-c25b002de8e34d3a",
+      "front": "retire",
+      "back": "aposentar-se",
+      "category": "Non-defining Relative Clauses",
+      "why": "Encerrar carreira."
+    },
+    {
+      "version": 1,
+      "id": "r-47401a5498814b34",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-49cf90fd4e8a4d3e",
+      "example": "r-2784494a29d14507",
+      "front": "donate",
+      "back": "doar",
+      "category": "Non-defining Relative Clauses",
+      "why": "Dar como contribuição."
+    },
+    {
+      "version": 1,
+      "id": "r-09ee0551d45840dd",
+      "level": "B1",
+      "lesson": "b1-u11-extra",
+      "word": "r-386fa49f09c941b6",
+      "example": "r-5f4cf8411cdf49f1",
+      "front": "legacy",
+      "back": "legado",
+      "category": "Non-defining Relative Clauses",
+      "why": "Influência deixada."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-2e9241cdaf444821",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escolha",
+      "prompt": "Rui, ___ works here, called.",
+      "difficulty": 2,
+      "options": [
+        "that",
+        "who",
+        "what"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6657322e044947ab",
+        "value": "who",
+        "variants": [],
+        "why": "Pessoa entre vírgulas."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "extra",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2789cab74c5649c7",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escolha",
+      "prompt": "My phone, ___ I bought yesterday, broke.",
+      "difficulty": 2,
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e0b6e5811e6b44a0",
+        "value": "which",
+        "variants": [],
+        "why": "Coisa em comentário."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "extra",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffd896437a454e77",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escolha",
+      "prompt": "Eva, ___ brother sings, came.",
+      "difficulty": 2,
+      "options": [
+        "who",
+        "whose",
+        "where"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-41dd6e33315f4c46",
+        "value": "whose",
+        "variants": [],
+        "why": "Posse."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "extra",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8af3b132dbc64d9d",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escolha",
+      "prompt": "Which is correctly punctuated?",
+      "difficulty": 2,
+      "options": [
+        "Jo who, runs won.",
+        "Jo, who runs, won.",
+        "Jo, who runs won."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-85b5bb1abcac414a",
+        "value": "Jo, who runs, won.",
+        "variants": [],
+        "why": "Comentário fechado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "extra",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4fb83b28e2844e1b",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escolha",
+      "prompt": "Which cannot start a non-defining clause?",
+      "difficulty": 2,
+      "options": [
+        "who",
+        "that",
+        "which"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b64d8338334e495d",
+        "value": "that",
+        "variants": [],
+        "why": "That não serve nesse caso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "extra",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dbb26dd6fa974a80",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Lacuna",
+      "prompt": "Use who ou which — Lina, ___ sings, left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-235f2d3bc50d4609",
+        "value": "who",
+        "variants": [],
+        "why": "Pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "extra",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-866bb278f5cc4049",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Lacuna",
+      "prompt": "Use which ou that — Porto, ___ I love, is busy.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9f6967075a1e4c46",
+        "value": "which",
+        "variants": [],
+        "why": "Cidade em comentário."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "extra",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74680887b20c480c",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Lacuna",
+      "prompt": "Use whose ou who — Eli, ___ dog won, smiled.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9be7901244a34f5f",
+        "value": "whose",
+        "variants": [],
+        "why": "Posse."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "extra",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8332fb557a4140c8",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Lacuna",
+      "prompt": "Sam, who ___ (paint) birds, lives here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4dbb5befff894e12",
+        "value": "paints",
+        "variants": [],
+        "why": "Singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "extra",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7499f15cd3454a31",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escrita",
+      "prompt": "Corrija Nina, that sings, is here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9d96ac48f65547d9",
+        "value": "Nina, who sings, is here.",
+        "variants": [],
+        "why": "Use who."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "extra",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7b2226f369ef4858",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escrita",
+      "prompt": "Una como comentário — Rome is busy. I love Rome.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5aad54f52e534594",
+        "value": "Rome, which I love, is busy.",
+        "variants": [],
+        "why": "Mantenha which."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "extra",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-996c78a57bfd4e39",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Escrita",
+      "prompt": "Insira who sings como detalhe em Ana called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68a59c943c124acb",
+        "value": "Ana, who sings, called.",
+        "variants": [],
+        "why": "Duas vírgulas."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "extra",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0866c90aa9a84cfe",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Tradução",
+      "prompt": "Traduza com who — Tom, que mora aqui, dança.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9a3dcd11da07442e",
+        "value": "Tom, who lives here, dances.",
+        "variants": [],
+        "why": "Comentário pessoal."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "extra",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-601cb17210064ac4",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Tradução",
+      "prompt": "Traduza — Mia, whose son sings, called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68eca1e0314c470d",
+        "value": "Mia, cujo filho canta, ligou.",
+        "variants": [],
+        "why": "Whose indica posse."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "extra",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cb520f511e1f4efb",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-extra",
+      "kind": "Tradução",
+      "prompt": "Traduza com which — Paris, que adoro, é cara.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8355457385624835",
+        "value": "Paris, which I love, is expensive.",
+        "variants": [],
+        "why": "Use which."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "extra",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b98a8de33faf477e",
+    "en": "Our museum, which opened in May, honours Leo, who donated his entire collection.",
+    "pt": "Nosso museu, que abriu em maio, homenageia Leo, que doou toda a sua coleção."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-90a5ccbd152d4d36",
+    "level": "B1",
+    "title": "Two careers",
+    "en": "Lia, who used to teach history, now writes biographies. Her sister Eva, whose portraits hang in the hall, still teaches art.",
+    "pt": "Lia, que ensinava história, agora escreve biografias. Sua irmã Eva, cujos retratos estão no salão, ainda ensina arte.",
+    "question": "Quem escreve biografias?",
+    "answer": {
+      "version": 1,
+      "id": "r-2a19f1b5192d4257",
+      "value": "Lia.",
+      "variants": [],
+      "why": "O verbo principal de Lia é writes."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O verbo principal de Lia é writes.",
+    "minutes": 1,
+    "vocabulary": [
+      "biography",
+      "memoir",
+      "portrait",
+      "founder",
+      "curator",
+      "exhibit",
+      "award",
+      "retire",
+      "donate",
+      "legacy"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-6dc55d78edf64c21",
+    "level": "B1",
+    "en": "Our studio, which opened in April, moved in June.",
+    "pt": "Nosso estúdio, que abriu em abril, mudou em junho.",
+    "question": "Quando mudou?",
+    "answer": {
+      "version": 1,
+      "id": "r-f002c6018f98496f",
+      "value": "Junho.",
+      "variants": [
+        "Em junho.",
+        "June."
+      ],
+      "why": "Moved aponta para junho."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-9c7155f8999e4f07",
+    "level": "B1",
+    "prompt": "Apresente uma pessoa com detalhe adicional.",
+    "en": "Sam, who plays drums, runs our club.",
+    "pt": "Sam, que toca bateria, dirige nosso clube.",
+    "criteria": [
+      "Use who",
+      "Marque pausas"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "biography",
+      "memoir",
+      "portrait",
+      "founder",
+      "curator",
+      "exhibit",
+      "award",
+      "retire",
+      "donate",
+      "legacy"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3b1db6764e814e52",
+    "level": "B1",
+    "context": "Galeria",
+    "objective": "Adicionar comentários;Pontuar explicações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-fe01c949f8c14e52",
+        "en": "Who painted this?",
+        "pt": "Quem pintou isto?",
+        "speaker": "A",
+        "next": [
+          "r-177dc94b35424e4d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-177dc94b35424e4d",
+        "en": "Mia, who lives upstairs.",
+        "pt": "Mia, que mora em cima.",
+        "speaker": "B",
+        "next": [
+          "r-023a755cd266494a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-023a755cd266494a",
+        "en": "Can I meet her?",
+        "pt": "Posso conhecê-la?",
+        "speaker": "A",
+        "next": [
+          "r-69bdf5ba369a4fcf"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-69bdf5ba369a4fcf",
+        "en": "Yes, she's here.",
+        "pt": "Sim, está aqui.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u11-extra-exam",
+    "level": "B1",
+    "target": "b1-u11-extra",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-fbe50f7b387a4dad",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Nora, ___ son plays, came. Use relativo possessivo.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d6a67a7e1a9b45ab",
+          "value": "whose",
+          "variants": [],
+          "why": "Son pertence à relação familiar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d92da329888b466f",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz retrato em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-09a933e13b664a11",
+          "value": "portrait",
+          "variants": [],
+          "why": "Imagem de pessoa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8781d6d808174764",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Jo, who was born in May, moved in July. Quando nasceu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c23531ce67594e5e",
+          "value": "Maio.",
+          "variants": [
+            "Em maio.",
+            "May."
+          ],
+          "why": "Born aponta nascimento."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-450ce06f69284120",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Acrescente um detalhe sobre Londres com which.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-426d182f0afc4bb2",
+          "value": "London, which I visited twice, is huge.",
+          "variants": [],
+          "why": "Preserve which."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-951e83b7a09f49eb",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Ana, who works here, called.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ba95600929c04255",
+          "value": "Ana, que trabalha aqui, ligou.",
+          "variants": [],
+          "why": "O comentário fica isolado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2160e17d55ea4b11",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem doou os livros?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ea90c04941074430",
+          "value": "Ben.",
+          "variants": [],
+          "why": "Who donated descreve Ben."
+        },
+        "source": "Ben, who donated the books, is here."
+      },
+      {
+        "version": 1,
+        "id": "r-587769b04a5c4eb2",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Diga uma frase com nome próprio e comentário.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3da15ff4826440cd",
+          "value": "Lee, who loves music, sings well.",
+          "variants": [],
+          "why": "Faça pausas."
+        }
+      }
+    ]
+  }
+}

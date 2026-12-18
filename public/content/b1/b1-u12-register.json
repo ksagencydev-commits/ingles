@@ -1,0 +1,1086 @@
+{
+  "version": 1,
+  "id": "b1-u12-register",
+  "level": "B1",
+  "unit": "b1-u12",
+  "title": "Choosing a Formality Level",
+  "pt": "Pedidos na faculdade",
+  "objectives": [
+    "Adequar registro",
+    "Fazer pedidos claros"
+  ],
+  "requires": [
+    "b1-u12-order"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-1e7e1bc98b7a4c2c",
+      "title": "Para que serve",
+      "body": "A um colega próximo, Can I borrow your notes? costuma soar natural. Com alguém que você ainda não conhece, Excuse me, could I borrow your notes for a moment? reconhece a interrupção e delimita o pedido."
+    },
+    {
+      "version": 1,
+      "id": "r-d152167d96284648",
+      "title": "Como usar",
+      "body": "Could you send me the form? pede uma ação ao outro. Could I have a copy? pede algo para você. Em Would you mind sending it today? use ing. A resposta No, not at all indica que a pessoa não se importa em ajudar."
+    },
+    {
+      "version": 1,
+      "id": "r-fcdb25e82b2b4ec0",
+      "title": "Compare e pratique",
+      "body": "Em um e-mail formal, I would be grateful if you could confirm the date oferece contexto para um pedido. Evite acumular fórmulas longas quando uma pergunta curta basta. Dê prazo e motivo se a outra pessoa precisar se organizar."
+    }
+  ],
+  "table": [
+    [
+      "can I...?",
+      "posso...?"
+    ],
+    [
+      "could you...?",
+      "poderia...?"
+    ],
+    [
+      "would you mind...?",
+      "você se importaria...?"
+    ]
+  ],
+  "summary": "Ajuste o tom à relação e ao esforço solicitado.",
+  "mistakes": [
+    "Evite would you mind to send.",
+    "Não trate todo can como indelicado."
+  ],
+  "expressions": [
+    "excuse me",
+    "when convenient",
+    "not at all"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-97766f60ca7542fd",
+      "en": "Could you answer my enquiry?",
+      "pt": "Poderia responder à minha consulta?"
+    },
+    {
+      "version": 1,
+      "id": "r-25b0c6b912cd4239",
+      "en": "Could I request an extension?",
+      "pt": "Poderia pedir prorrogação?"
+    },
+    {
+      "version": 1,
+      "id": "r-49ad3c7d95cf43d8",
+      "en": "Can I submit my assignment tomorrow?",
+      "pt": "Posso entregar meu trabalho amanhã?"
+    },
+    {
+      "version": 1,
+      "id": "r-4c8fc7523ec04980",
+      "en": "Could I see my transcript?",
+      "pt": "Poderia ver meu histórico?"
+    },
+    {
+      "version": 1,
+      "id": "r-8f0aa03b54eb4c55",
+      "en": "Would you mind writing a reference?",
+      "pt": "Se importaria de escrever uma referência?"
+    },
+    {
+      "version": 1,
+      "id": "r-b28d14d1a3a349ea",
+      "en": "Could I speak to the lecturer?",
+      "pt": "Poderia falar com o professor?"
+    },
+    {
+      "version": 1,
+      "id": "r-b3b948e4802c4915",
+      "en": "Are you available tomorrow?",
+      "pt": "Está disponível amanhã?"
+    },
+    {
+      "version": 1,
+      "id": "r-e06ea83a79cc431f",
+      "en": "Could you confirm the date?",
+      "pt": "Poderia confirmar a data?"
+    },
+    {
+      "version": 1,
+      "id": "r-803ffde059544017",
+      "en": "Would Friday be convenient?",
+      "pt": "Sexta seria conveniente?"
+    },
+    {
+      "version": 1,
+      "id": "r-e3c30b14ec594544",
+      "en": "I'd be grateful for your advice.",
+      "pt": "Ficaria grato pelo conselho."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4de98358bfd54d64",
+      "level": "B1",
+      "en": "enquiry",
+      "pt": "consulta",
+      "definition": "Pedido de informação.",
+      "pronunciation": "in-cuái-ri",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-97766f60ca7542fd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enquiry"
+      ],
+      "collocation": "course enquiry",
+      "usage": "Pedido de informação.",
+      "error": "Inquiry também existe.",
+      "tts": "enquiry"
+    },
+    {
+      "version": 1,
+      "id": "r-72fce0b3279349da",
+      "level": "B1",
+      "en": "extension",
+      "pt": "prorrogação",
+      "definition": "Prazo adicional.",
+      "pronunciation": "ik-stén-shan",
+      "ipa": "/ɪkˈstɛnʃən/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-25b0c6b912cd4239",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "extension"
+      ],
+      "collocation": "request an extension",
+      "usage": "Prazo adicional.",
+      "error": "Não confunda com extensão física aqui.",
+      "tts": "extension"
+    },
+    {
+      "version": 1,
+      "id": "r-556301e8d65443e8",
+      "level": "B1",
+      "en": "assignment",
+      "pt": "trabalho acadêmico",
+      "definition": "Tarefa atribuída.",
+      "pronunciation": "a-sáin-ment",
+      "ipa": "/əˈsaɪnmənt/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-49ad3c7d95cf43d8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assignment"
+      ],
+      "collocation": "submit an assignment",
+      "usage": "Tarefa atribuída.",
+      "error": "G mudo.",
+      "tts": "assignment"
+    },
+    {
+      "version": 1,
+      "id": "r-047147ae86ed4083",
+      "level": "B1",
+      "en": "transcript",
+      "pt": "histórico escolar",
+      "definition": "Registro de notas.",
+      "pronunciation": "tréns-cript",
+      "ipa": "/ˈtrænskrɪpt/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-4c8fc7523ec04980",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "transcript"
+      ],
+      "collocation": "official transcript",
+      "usage": "Registro de notas.",
+      "error": "Não é diploma.",
+      "tts": "transcript"
+    },
+    {
+      "version": 1,
+      "id": "r-95fec3f76b01489a",
+      "level": "B1",
+      "en": "reference",
+      "pt": "referência",
+      "definition": "Recomendação formal.",
+      "pronunciation": "ré-fe-rans",
+      "ipa": "/ˈrɛfərəns/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-8f0aa03b54eb4c55",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reference"
+      ],
+      "collocation": "write a reference",
+      "usage": "Recomendação formal.",
+      "error": "Também fonte citada.",
+      "tts": "reference"
+    },
+    {
+      "version": 1,
+      "id": "r-0d2e950e9bc14250",
+      "level": "B1",
+      "en": "lecturer",
+      "pt": "docente universitário",
+      "definition": "Professor de ensino superior.",
+      "pronunciation": "lék-tcha-rer",
+      "ipa": "/ˈlɛktʃərɚ/",
+      "pos": "substantivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-b28d14d1a3a349ea",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lecturer"
+      ],
+      "collocation": "visiting lecturer",
+      "usage": "Professor de ensino superior.",
+      "error": "Lecture é aula expositiva.",
+      "tts": "lecturer"
+    },
+    {
+      "version": 1,
+      "id": "r-bab75b8d5daa4c21",
+      "level": "B1",
+      "en": "available",
+      "pt": "disponível",
+      "definition": "Livre para atender.",
+      "pronunciation": "a-vêi-la-bol",
+      "ipa": "/əˈveɪləbəl/",
+      "pos": "adjetivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-b3b948e4802c4915",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "available"
+      ],
+      "collocation": "available tomorrow",
+      "usage": "Livre para atender.",
+      "error": "Não use have antes.",
+      "tts": "available"
+    },
+    {
+      "version": 1,
+      "id": "r-743451ea1e564405",
+      "level": "B1",
+      "en": "confirm",
+      "pt": "confirmar",
+      "definition": "Verificar ou garantir.",
+      "pronunciation": "can-fârm",
+      "ipa": "/kənˈfɝm/",
+      "pos": "verbo",
+      "category": "Choosing a Formality Level",
+      "example": "r-e06ea83a79cc431f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "confirm"
+      ],
+      "collocation": "confirm a date",
+      "usage": "Verificar ou garantir.",
+      "error": "Após could use base.",
+      "tts": "confirm"
+    },
+    {
+      "version": 1,
+      "id": "r-fd0aa16776854121",
+      "level": "B1",
+      "en": "convenient",
+      "pt": "conveniente",
+      "definition": "Adequado à situação.",
+      "pronunciation": "can-ví-niant",
+      "ipa": "/kənˈvinjənt/",
+      "pos": "adjetivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-803ffde059544017",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "convenient"
+      ],
+      "collocation": "convenient time",
+      "usage": "Adequado à situação.",
+      "error": "Não equivale a confortável.",
+      "tts": "convenient"
+    },
+    {
+      "version": 1,
+      "id": "r-bd72ee4d4f974134",
+      "level": "B1",
+      "en": "grateful",
+      "pt": "grato",
+      "definition": "Que agradece.",
+      "pronunciation": "grêit-fol",
+      "ipa": "/ˈɡreɪtfəl/",
+      "pos": "adjetivo",
+      "category": "Choosing a Formality Level",
+      "example": "r-e3c30b14ec594544",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grateful"
+      ],
+      "collocation": "grateful for help",
+      "usage": "Que agradece.",
+      "error": "Não escreva greatful.",
+      "tts": "grateful"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-fe6eadc756e2425a",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-4de98358bfd54d64",
+      "example": "r-97766f60ca7542fd",
+      "front": "enquiry",
+      "back": "consulta",
+      "category": "Choosing a Formality Level",
+      "why": "Pedido de informação."
+    },
+    {
+      "version": 1,
+      "id": "r-fbbc2bcdbb354d0c",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-72fce0b3279349da",
+      "example": "r-25b0c6b912cd4239",
+      "front": "extension",
+      "back": "prorrogação",
+      "category": "Choosing a Formality Level",
+      "why": "Prazo adicional."
+    },
+    {
+      "version": 1,
+      "id": "r-322cf2a949a24b2d",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-556301e8d65443e8",
+      "example": "r-49ad3c7d95cf43d8",
+      "front": "assignment",
+      "back": "trabalho acadêmico",
+      "category": "Choosing a Formality Level",
+      "why": "Tarefa atribuída."
+    },
+    {
+      "version": 1,
+      "id": "r-08eafa1efd6246b6",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-047147ae86ed4083",
+      "example": "r-4c8fc7523ec04980",
+      "front": "transcript",
+      "back": "histórico escolar",
+      "category": "Choosing a Formality Level",
+      "why": "Registro de notas."
+    },
+    {
+      "version": 1,
+      "id": "r-4fa3e5a69b824c0f",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-95fec3f76b01489a",
+      "example": "r-8f0aa03b54eb4c55",
+      "front": "reference",
+      "back": "referência",
+      "category": "Choosing a Formality Level",
+      "why": "Recomendação formal."
+    },
+    {
+      "version": 1,
+      "id": "r-ca6b99ff686e441d",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-0d2e950e9bc14250",
+      "example": "r-b28d14d1a3a349ea",
+      "front": "lecturer",
+      "back": "docente universitário",
+      "category": "Choosing a Formality Level",
+      "why": "Professor de ensino superior."
+    },
+    {
+      "version": 1,
+      "id": "r-e8398309f7b4409e",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-bab75b8d5daa4c21",
+      "example": "r-b3b948e4802c4915",
+      "front": "available",
+      "back": "disponível",
+      "category": "Choosing a Formality Level",
+      "why": "Livre para atender."
+    },
+    {
+      "version": 1,
+      "id": "r-642427415b454cfa",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-743451ea1e564405",
+      "example": "r-e06ea83a79cc431f",
+      "front": "confirm",
+      "back": "confirmar",
+      "category": "Choosing a Formality Level",
+      "why": "Verificar ou garantir."
+    },
+    {
+      "version": 1,
+      "id": "r-1482a18d2dd4463a",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-fd0aa16776854121",
+      "example": "r-803ffde059544017",
+      "front": "convenient",
+      "back": "conveniente",
+      "category": "Choosing a Formality Level",
+      "why": "Adequado à situação."
+    },
+    {
+      "version": 1,
+      "id": "r-8e8f3e541ed84bd3",
+      "level": "B1",
+      "lesson": "b1-u12-register",
+      "word": "r-bd72ee4d4f974134",
+      "example": "r-e3c30b14ec594544",
+      "front": "grateful",
+      "back": "grato",
+      "category": "Choosing a Formality Level",
+      "why": "Que agradece."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-9ec8d811bc1b43e4",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escolha",
+      "prompt": "Would you mind ___ the deadline?",
+      "difficulty": 2,
+      "options": [
+        "confirm",
+        "confirming",
+        "to confirm"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9582a75882184c19",
+        "value": "confirming",
+        "variants": [],
+        "why": "Mind pede ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "register",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f480ad4731e4236",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escolha",
+      "prompt": "Could I ___ a copy?",
+      "difficulty": 2,
+      "options": [
+        "have",
+        "having",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7c8c9af0a9b944f0",
+        "value": "have",
+        "variants": [],
+        "why": "Base após could."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "register",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d61eb70df28e4d1d",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escolha",
+      "prompt": "Qual aceita Would you mind helping?",
+      "difficulty": 2,
+      "options": [
+        "Yes, I would mind.",
+        "Sorry, I'm busy.",
+        "No, not at all."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-df6f0526cf4741f0",
+        "value": "No, not at all.",
+        "variants": [],
+        "why": "Não se importa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "register",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5174c80d06d24b78",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escolha",
+      "prompt": "I'd be grateful ___ you could reply.",
+      "difficulty": 2,
+      "options": [
+        "what",
+        "if",
+        "who"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5d6db70b652e4e61",
+        "value": "if",
+        "variants": [],
+        "why": "Pedido condicional."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "register",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-040310cf9d334862",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escolha",
+      "prompt": "Qual pede permissão para a própria pessoa entrar?",
+      "difficulty": 2,
+      "options": [
+        "Could you come in?",
+        "Could I come in?",
+        "Will you leave?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-38e2aa6ef2d6450a",
+        "value": "Could I come in?",
+        "variants": [],
+        "why": "I é quem pede acesso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "register",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c7fc4ea795b4756",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Lacuna",
+      "prompt": "Would you mind ___ (check) my work?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec9e0eb6212248d4",
+        "value": "checking",
+        "variants": [],
+        "why": "Gerúndio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "register",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-56d535cd6ef3490c",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Lacuna",
+      "prompt": "Could you ___ (send) a transcript?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0c61a7e27df24a41",
+        "value": "send",
+        "variants": [],
+        "why": "Modal pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "register",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-90288e8bf126493b",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Lacuna",
+      "prompt": "I'd be grateful ___ your help. Use preposição.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5920d8ff474d4af0",
+        "value": "for",
+        "variants": [],
+        "why": "Grateful for algo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "register",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-108b3688f3e14afc",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Lacuna",
+      "prompt": "Excuse ___, could I ask a question?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e675382bad6a45b6",
+        "value": "me",
+        "variants": [],
+        "why": "Fórmula de abordagem."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "register",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4b397b663304d47",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escrita",
+      "prompt": "Comece Send me the form com Could you e mantenha as palavras seguintes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e55d9f0d608347ae",
+        "value": "Could you send me the form?",
+        "variants": [],
+        "why": "Use base."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "register",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-53fe5601ec6e4465",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escrita",
+      "prompt": "Corrija Would you mind to wait?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4591c4d0fca4be3",
+        "value": "Would you mind waiting?",
+        "variants": [],
+        "why": "Use waiting."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "register",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c4efd79730e24906",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Escrita",
+      "prompt": "Contraia I would be grateful for a reply.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-53d096f67bfd4258",
+        "value": "I'd be grateful for a reply.",
+        "variants": [],
+        "why": "I'd equivale a I would."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "register",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3b99d1d5249445bf",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could I have a copy?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7c7f65f9ed684778",
+        "value": "Poderia receber uma cópia?",
+        "variants": [
+          "Posso ter uma cópia?",
+          "Eu poderia ter uma cópia?"
+        ],
+        "why": "Pedido de algo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "register",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b82ebd9cbae4138",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Tradução",
+      "prompt": "Traduza com could — Poderia confirmar a data?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30192f3ccf914556",
+        "value": "Could you confirm the date?",
+        "variants": [],
+        "why": "Could you pede ação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "register",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bcd8faaa714a4590",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-register",
+      "kind": "Tradução",
+      "prompt": "Traduza — Are you available tomorrow?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-df594fbbf9974e1e",
+        "value": "Você está disponível amanhã?",
+        "variants": [
+          "Está disponível amanhã?"
+        ],
+        "why": "Available é disponível."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "register",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-c5df42f7ce034848",
+    "en": "I'd be grateful if you could send the form by Tuesday so I can apply before the deadline.",
+    "pt": "Ficaria grato se pudesse enviar o formulário até terça para eu me candidatar antes do prazo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-0fbbf056df6a4c40",
+    "level": "B1",
+    "title": "A short request",
+    "en": "My first email simply said Send the file today. My tutor suggested explaining why I needed it. I wrote again and asked whether a copy could be sent before my interview on Friday.",
+    "pt": "Meu primeiro e-mail só dizia Envie o arquivo hoje. Meu tutor sugeriu explicar por que precisava dele. Escrevi de novo e perguntei se poderiam enviar uma cópia antes da entrevista na sexta.",
+    "question": "Qual compromisso justifica o pedido?",
+    "answer": {
+      "version": 1,
+      "id": "r-8edb91e1deb94f0f",
+      "value": "Uma entrevista.",
+      "variants": [
+        "Entrevista.",
+        "A entrevista."
+      ],
+      "why": "Interview fornece o motivo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Interview fornece o motivo.",
+    "minutes": 1,
+    "vocabulary": [
+      "enquiry",
+      "extension",
+      "assignment",
+      "transcript",
+      "reference",
+      "lecturer",
+      "available",
+      "confirm",
+      "convenient",
+      "grateful"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fd15d235e32c4572",
+    "level": "B1",
+    "en": "Would you mind moving our appointment to Monday? No, not at all.",
+    "pt": "Você se importaria de passar nosso compromisso para segunda? Não, de jeito nenhum.",
+    "question": "A mudança foi aceita?",
+    "answer": {
+      "version": 1,
+      "id": "r-fb47894ede7048f3",
+      "value": "Sim.",
+      "variants": [],
+      "why": "Not at all aceita o pedido."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-4258f5afd0264541",
+    "level": "B1",
+    "prompt": "Peça um documento a um colega e depois a um professor.",
+    "en": "Can you send me the file? Professor, would you mind sending me the file when you have time?",
+    "pt": "Pode mandar o arquivo? Professor, se importaria de enviar o arquivo quando tiver tempo?",
+    "criteria": [
+      "Varie registro",
+      "Mantenha o objetivo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "enquiry",
+      "extension",
+      "assignment",
+      "transcript",
+      "reference",
+      "lecturer",
+      "available",
+      "confirm",
+      "convenient",
+      "grateful"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-9e8e162c83224cff",
+    "level": "B1",
+    "context": "Secretaria",
+    "objective": "Adequar registro;Fazer pedidos claros",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4283b6de4c5f4e34",
+        "en": "Could I have a copy?",
+        "pt": "Poderia receber uma cópia?",
+        "speaker": "A",
+        "next": [
+          "r-585b9c4135b1435b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-585b9c4135b1435b",
+        "en": "Of course. Is email convenient?",
+        "pt": "Claro. Por e-mail serve?",
+        "speaker": "B",
+        "next": [
+          "r-d0adcd0f815e48e1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d0adcd0f815e48e1",
+        "en": "Yes, thank you.",
+        "pt": "Sim, obrigado.",
+        "speaker": "A",
+        "next": [
+          "r-c056db1289904525"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c056db1289904525",
+        "en": "I'll send it now.",
+        "pt": "Vou enviar agora.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u12-register-exam",
+    "level": "B1",
+    "target": "b1-u12-register",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-966cb414da2c4292",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Would you mind ___ (reply) today?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e5388d6ff9794560",
+          "value": "replying",
+          "variants": [],
+          "why": "Conserve y e acrescente ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0f85826da4794d33",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer histórico escolar com uma palavra?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-220fc3ff6c39458d",
+          "value": "transcript",
+          "variants": [],
+          "why": "Registro de notas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-439318f665094a60",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Would you mind waiting? Not at all. A pessoa aceita esperar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cadfb94caa0c4e73",
+          "value": "Sim.",
+          "variants": [],
+          "why": "Não há objeção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-43f9ab4ba9704255",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Solicite educadamente mais prazo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b5bf6bc5d1224025",
+          "value": "Could I have an extension until Monday?",
+          "variants": [],
+          "why": "Use modal e limite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ee2e53227b3b41a8",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Could you wait here?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-74b11110a05849e8",
+          "value": "Poderia esperar aqui?",
+          "variants": [
+            "Você poderia esperar aqui?"
+          ],
+          "why": "Could suaviza."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-303743c0e30f4329",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual dia é conveniente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-99453ca5f6e04f3a",
+          "value": "Sexta.",
+          "variants": [
+            "Sexta-feira."
+          ],
+          "why": "Friday é aceito."
+        },
+        "source": "Is Thursday convenient? Actually, Friday would be better."
+      },
+      {
+        "version": 1,
+        "id": "r-05a7db68b8bd4839",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça para falar com o professor usando could.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9047311095194e83",
+          "value": "Could I speak to the lecturer?",
+          "variants": [],
+          "why": "Use could I."
+        }
+      }
+    ]
+  }
+}

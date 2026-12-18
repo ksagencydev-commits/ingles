@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b2-u03-forecasting",
+  "level": "B2",
+  "unit": "b2-u03",
+  "title": "Previsões e planejamento",
+  "pt": "Projetando cenários",
+  "objectives": [
+    "Distinguir certeza e hipótese",
+    "Explicar marcos"
+  ],
+  "requires": [
+    "b2-u03-retrospect"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-9c6cfde847c3422b",
+      "title": "Para que serve",
+      "body": "A useful forecast separates what is scheduled, what is likely and what depends on a condition. The centre opens on Monday cites the timetable. We expect demand to rise offers an estimate, not a promise."
+    },
+    {
+      "version": 1,
+      "id": "r-add172132ee241c5",
+      "title": "Como usar",
+      "body": "Use be likely to with a base verb, or It is likely that with a full clause. Demand is likely to rise. If demand rises, we'll add a session. Em condições futuras comuns, reserve will para a consequência."
+    },
+    {
+      "version": 1,
+      "id": "r-bcc819ddb94a4b87",
+      "title": "Compare e pratique",
+      "body": "Combine a process with an expected result. In May we'll be testing the service. By June we'll have collected enough feedback to decide. Se os dados ainda são frágeis, use may ou might em vez de anunciar certeza."
+    }
+  ],
+  "table": [
+    [
+      "schedule",
+      "The trial starts in May."
+    ],
+    [
+      "forecast",
+      "Costs are likely to rise."
+    ],
+    [
+      "condition",
+      "If costs rise, we'll review prices."
+    ]
+  ],
+  "summary": "Label the evidence behind each forecast.",
+  "mistakes": [
+    "Não use likely rise após is sem to.",
+    "Evite confundir estimativa com garantia."
+  ],
+  "expressions": [
+    "on current evidence",
+    "if demand holds"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4c9b3efb460d42b7",
+      "en": "Our projection may change.",
+      "pt": "Nossa projeção pode mudar."
+    },
+    {
+      "version": 1,
+      "id": "r-6084c206fac54dae",
+      "en": "That scenario seems unlikely.",
+      "pt": "Esse cenário parece improvável."
+    },
+    {
+      "version": 1,
+      "id": "r-6a525056ae8f442e",
+      "en": "Demand for classes may rise.",
+      "pt": "A procura por aulas pode crescer."
+    },
+    {
+      "version": 1,
+      "id": "r-888d145b3fad4a08",
+      "en": "We need a contingency plan.",
+      "pt": "Precisamos de um plano de contingência."
+    },
+    {
+      "version": 1,
+      "id": "r-086cd26f849b40f6",
+      "en": "We'll allocate funds to training.",
+      "pt": "Destinaremos verba ao treinamento."
+    },
+    {
+      "version": 1,
+      "id": "r-9342d4dfad054f39",
+      "en": "We may expand next year.",
+      "pt": "Talvez cresçamos no ano que vem."
+    },
+    {
+      "version": 1,
+      "id": "r-61b47e7e47b247e5",
+      "en": "A shortage could delay us.",
+      "pt": "A escassez poderia nos atrasar."
+    },
+    {
+      "version": 1,
+      "id": "r-137870c453c8494f",
+      "en": "The likelihood of success is high.",
+      "pt": "A probabilidade de sucesso é alta."
+    },
+    {
+      "version": 1,
+      "id": "r-590da9b177454a5f",
+      "en": "May is a tentative date.",
+      "pt": "Maio é uma data provisória."
+    },
+    {
+      "version": 1,
+      "id": "r-c2e51cb48ca84b9e",
+      "en": "The rollout begins in May.",
+      "pt": "A implantação começa em maio."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-09470352d96144d1",
+      "level": "B2",
+      "en": "projection",
+      "pt": "projeção",
+      "definition": "Estimativa de futuro.",
+      "pronunciation": "pra-djék-chan",
+      "ipa": "/prəˈdʒɛkʃən/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-4c9b3efb460d42b7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "projection"
+      ],
+      "collocation": "sales projection",
+      "usage": "Estimativa de futuro.",
+      "error": "Não é dado observado.",
+      "tts": "projection"
+    },
+    {
+      "version": 1,
+      "id": "r-984869d0a47a4b8a",
+      "level": "B2",
+      "en": "scenario",
+      "pt": "cenário",
+      "definition": "Conjunto possível de eventos.",
+      "pronunciation": "sa-né-ri-ou",
+      "ipa": "/səˈnɛrioʊ/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-6084c206fac54dae",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scenario"
+      ],
+      "collocation": "likely scenario",
+      "usage": "Conjunto possível de eventos.",
+      "error": "Não é decoração teatral aqui.",
+      "tts": "scenario"
+    },
+    {
+      "version": 1,
+      "id": "r-c72a61718a44481a",
+      "level": "B2",
+      "en": "demand",
+      "pt": "demanda",
+      "definition": "Procura por serviço.",
+      "pronunciation": "di-ménd",
+      "ipa": "/dɪˈmænd/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-6a525056ae8f442e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "demand"
+      ],
+      "collocation": "growing demand",
+      "usage": "Procura por serviço.",
+      "error": "Use for antes do serviço.",
+      "tts": "demand"
+    },
+    {
+      "version": 1,
+      "id": "r-398797cf48a047fe",
+      "level": "B2",
+      "en": "contingency",
+      "pt": "contingência",
+      "definition": "Resposta preparada para imprevisto.",
+      "pronunciation": "can-tín-djan-si",
+      "ipa": "/kənˈtɪndʒənsi/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-888d145b3fad4a08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "contingency"
+      ],
+      "collocation": "contingency plan",
+      "usage": "Resposta preparada para imprevisto.",
+      "error": "Não implica certeza de crise.",
+      "tts": "contingency"
+    },
+    {
+      "version": 1,
+      "id": "r-b3606556d59245b6",
+      "level": "B2",
+      "en": "allocate",
+      "pt": "destinar",
+      "definition": "Distribuir recursos.",
+      "pronunciation": "é-la-keit",
+      "ipa": "/ˈæləkeɪt/",
+      "pos": "verbo",
+      "category": "Previsões e planejamento",
+      "example": "r-086cd26f849b40f6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "allocate"
+      ],
+      "collocation": "allocate funds",
+      "usage": "Distribuir recursos.",
+      "error": "Use to para destino.",
+      "tts": "allocate"
+    },
+    {
+      "version": 1,
+      "id": "r-662ae5d3ef6942aa",
+      "level": "B2",
+      "en": "expand",
+      "pt": "expandir",
+      "definition": "Aumentar alcance.",
+      "pronunciation": "ik-spénd",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "verbo",
+      "category": "Previsões e planejamento",
+      "example": "r-9342d4dfad054f39",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expand"
+      ],
+      "collocation": "expand a service",
+      "usage": "Aumentar alcance.",
+      "error": "Não confunda com expend.",
+      "tts": "expand"
+    },
+    {
+      "version": 1,
+      "id": "r-4323e98672b146a8",
+      "level": "B2",
+      "en": "shortage",
+      "pt": "escassez",
+      "definition": "Quantidade insuficiente.",
+      "pronunciation": "chór-tidj",
+      "ipa": "/ˈʃɔrtɪdʒ/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-61b47e7e47b247e5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortage"
+      ],
+      "collocation": "staff shortage",
+      "usage": "Quantidade insuficiente.",
+      "error": "Não implica ausência total.",
+      "tts": "shortage"
+    },
+    {
+      "version": 1,
+      "id": "r-ee4c69f56f8c492b",
+      "level": "B2",
+      "en": "likelihood",
+      "pt": "probabilidade",
+      "definition": "Chance de ocorrer.",
+      "pronunciation": "lái-kli-hud",
+      "ipa": "/ˈlaɪklihʊd/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-137870c453c8494f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "likelihood"
+      ],
+      "collocation": "likelihood of success",
+      "usage": "Chance de ocorrer.",
+      "error": "Use of antes do nome.",
+      "tts": "likelihood"
+    },
+    {
+      "version": 1,
+      "id": "r-4c9edc02d2fa4ae1",
+      "level": "B2",
+      "en": "tentative",
+      "pt": "provisório",
+      "definition": "Sujeito a confirmação.",
+      "pronunciation": "tén-ta-tiv",
+      "ipa": "/ˈtɛntətɪv/",
+      "pos": "adjetivo",
+      "category": "Previsões e planejamento",
+      "example": "r-590da9b177454a5f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tentative"
+      ],
+      "collocation": "tentative date",
+      "usage": "Sujeito a confirmação.",
+      "error": "Não é tentativa como substantivo.",
+      "tts": "tentative"
+    },
+    {
+      "version": 1,
+      "id": "r-8aaef2e106a041c4",
+      "level": "B2",
+      "en": "rollout",
+      "pt": "implantação",
+      "definition": "Introdução de serviço.",
+      "pronunciation": "rôul-aut",
+      "ipa": "/ˈroʊlaʊt/",
+      "pos": "substantivo",
+      "category": "Previsões e planejamento",
+      "example": "r-c2e51cb48ca84b9e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rollout"
+      ],
+      "collocation": "gradual rollout",
+      "usage": "Introdução de serviço.",
+      "error": "Como verbo use roll out.",
+      "tts": "rollout"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b929657cb0244448",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-09470352d96144d1",
+      "example": "r-4c9b3efb460d42b7",
+      "front": "projection",
+      "back": "projeção",
+      "category": "Previsões e planejamento",
+      "why": "Estimativa de futuro."
+    },
+    {
+      "version": 1,
+      "id": "r-2f76cf5bbbf54833",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-984869d0a47a4b8a",
+      "example": "r-6084c206fac54dae",
+      "front": "scenario",
+      "back": "cenário",
+      "category": "Previsões e planejamento",
+      "why": "Conjunto possível de eventos."
+    },
+    {
+      "version": 1,
+      "id": "r-cf8538483adc4ba3",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-c72a61718a44481a",
+      "example": "r-6a525056ae8f442e",
+      "front": "demand",
+      "back": "demanda",
+      "category": "Previsões e planejamento",
+      "why": "Procura por serviço."
+    },
+    {
+      "version": 1,
+      "id": "r-3c9e97acf9dd483f",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-398797cf48a047fe",
+      "example": "r-888d145b3fad4a08",
+      "front": "contingency",
+      "back": "contingência",
+      "category": "Previsões e planejamento",
+      "why": "Resposta preparada para imprevisto."
+    },
+    {
+      "version": 1,
+      "id": "r-89a00cda8b12499b",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-b3606556d59245b6",
+      "example": "r-086cd26f849b40f6",
+      "front": "allocate",
+      "back": "destinar",
+      "category": "Previsões e planejamento",
+      "why": "Distribuir recursos."
+    },
+    {
+      "version": 1,
+      "id": "r-a5bac65efaa64691",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-662ae5d3ef6942aa",
+      "example": "r-9342d4dfad054f39",
+      "front": "expand",
+      "back": "expandir",
+      "category": "Previsões e planejamento",
+      "why": "Aumentar alcance."
+    },
+    {
+      "version": 1,
+      "id": "r-0fb94c07ad224e20",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-4323e98672b146a8",
+      "example": "r-61b47e7e47b247e5",
+      "front": "shortage",
+      "back": "escassez",
+      "category": "Previsões e planejamento",
+      "why": "Quantidade insuficiente."
+    },
+    {
+      "version": 1,
+      "id": "r-88cd623d4402429e",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-ee4c69f56f8c492b",
+      "example": "r-137870c453c8494f",
+      "front": "likelihood",
+      "back": "probabilidade",
+      "category": "Previsões e planejamento",
+      "why": "Chance de ocorrer."
+    },
+    {
+      "version": 1,
+      "id": "r-fc991295f23f4a8a",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-4c9edc02d2fa4ae1",
+      "example": "r-590da9b177454a5f",
+      "front": "tentative",
+      "back": "provisório",
+      "category": "Previsões e planejamento",
+      "why": "Sujeito a confirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-38420269c3b74ffa",
+      "level": "B2",
+      "lesson": "b2-u03-forecasting",
+      "word": "r-8aaef2e106a041c4",
+      "example": "r-c2e51cb48ca84b9e",
+      "front": "rollout",
+      "back": "implantação",
+      "category": "Previsões e planejamento",
+      "why": "Introdução de serviço."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8a5546bc62454895",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escolha",
+      "prompt": "Demand is likely ___ rise.",
+      "difficulty": 3,
+      "options": [
+        "to",
+        "for",
+        "that"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1888c2ab36a1491f",
+        "value": "to",
+        "variants": [],
+        "why": "Likely to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "forecasting",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f320f7fcf764af3",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escolha",
+      "prompt": "If bookings ___, we'll hire another tutor.",
+      "difficulty": 3,
+      "options": [
+        "will increase",
+        "increase",
+        "increased yesterday"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-90dc2c7cc99647c9",
+        "value": "increase",
+        "variants": [],
+        "why": "Presente na condição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "forecasting",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3826ad0cbd014320",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escolha",
+      "prompt": "Which date is provisional?",
+      "difficulty": 3,
+      "options": [
+        "A confirmed date.",
+        "A fixed date.",
+        "A tentative date."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-187858fda38b4598",
+        "value": "A tentative date.",
+        "variants": [],
+        "why": "Tentative permite mudança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "forecasting",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b503d39134e14525",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escolha",
+      "prompt": "Which describes a process during May?",
+      "difficulty": 3,
+      "options": [
+        "We'll have finished before May.",
+        "We'll be testing in May.",
+        "We tested last May."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d3c5a17eddee4bdf",
+        "value": "We'll be testing in May.",
+        "variants": [],
+        "why": "Em andamento."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "forecasting",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d181636faa6847d1",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escolha",
+      "prompt": "By launch day we'll have ___ enough data.",
+      "difficulty": 3,
+      "options": [
+        "collect",
+        "collecting",
+        "collected"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a53f41522f2b4f76",
+        "value": "collected",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "forecasting",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-779d855ca2a84676",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Lacuna",
+      "prompt": "The trial ___ (start) tomorrow according to the timetable. Use Simple Present.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3c8b4c01e14f4407",
+        "value": "starts",
+        "variants": [],
+        "why": "Agenda oficial."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "forecasting",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b7b2b17761744cf",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Lacuna",
+      "prompt": "Costs are likely ___ (rise, inclua to).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bdf024e1a4d047c9",
+        "value": "to rise",
+        "variants": [],
+        "why": "Infinitivo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "forecasting",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c872f00f2021400f",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Lacuna",
+      "prompt": "If funding ___ (fall), we'll delay expansion.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e75d25eb12eb4f1b",
+        "value": "falls",
+        "variants": [],
+        "why": "Funding singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "forecasting",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76d9f4d46257473c",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Lacuna",
+      "prompt": "By then we will have ___ (make) a decision.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-75dccba5853943dd",
+        "value": "made",
+        "variants": [],
+        "why": "Particípio de make."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "forecasting",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19d610cf5ae445c2",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escrita",
+      "prompt": "Use likely to em It is likely that prices will rise.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-32ec8e5c36dc42de",
+        "value": "Prices are likely to rise.",
+        "variants": [],
+        "why": "Prices vira sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "forecasting",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5d9e99b26c0b4605",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escrita",
+      "prompt": "Repair If demand will grow, we'll expand.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce96cc21e3bd4ea2",
+        "value": "If demand grows, we'll expand.",
+        "variants": [
+          "If demand grows, we will expand."
+        ],
+        "why": "Presente após if."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "forecasting",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2326cfd627f9410d",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Escrita",
+      "prompt": "Make less certain with might — The service will expand.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e489763bcfaf418a",
+        "value": "The service might expand.",
+        "variants": [],
+        "why": "Might reduz certeza."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "forecasting",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a28205c9f34b480d",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Tradução",
+      "prompt": "Traduza — The date is tentative.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a42a2c85e8ec4960",
+        "value": "A data é provisória.",
+        "variants": [
+          "A data é preliminar."
+        ],
+        "why": "Sem confirmação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "forecasting",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92f172e82baf49a7",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Tradução",
+      "prompt": "Traduza com likely — Os custos provavelmente vão subir.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-55382f7015e8486c",
+        "value": "Costs are likely to rise.",
+        "variants": [
+          "The costs are likely to rise.",
+          "Costs are likely to increase."
+        ],
+        "why": "Likely to expressa previsão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "forecasting",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-23dd94332d2d4388",
+      "level": "B2",
+      "unit": "b2-u03",
+      "lesson": "b2-u03-forecasting",
+      "kind": "Tradução",
+      "prompt": "Traduza com if — Se chover, adiaremos o evento.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f1e22ba1559b45d2",
+        "value": "If it rains, we'll postpone the event.",
+        "variants": [
+          "If it rains, we will postpone the event."
+        ],
+        "why": "Presente após if."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "forecasting",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-68ad98eaa5bd4da3",
+    "en": "The pilot starts in May. By September we'll have tested three sites, but expansion will depend on demand.",
+    "pt": "O projeto piloto começa em maio. Até setembro teremos testado três locais, mas a expansão dependerá da procura."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-f4b4c285969e46b1",
+    "level": "B2",
+    "title": "A flexible target",
+    "en": "The council expects demand to rise in autumn. By August it will have trained six instructors. A second centre may open in October, provided enough residents register. The October date is still tentative.",
+    "pt": "O conselho espera aumento da procura no outono. Até agosto terá treinado seis instrutores. Um segundo centro poderá abrir em outubro se moradores suficientes se inscreverem. A data de outubro ainda é provisória.",
+    "question": "Is the second opening guaranteed?",
+    "answer": {
+      "version": 1,
+      "id": "r-48bc518070714dcf",
+      "value": "No.",
+      "variants": [
+        "Não."
+      ],
+      "why": "May e tentative sinalizam incerteza."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "May e tentative sinalizam incerteza.",
+    "minutes": 1,
+    "vocabulary": [
+      "projection",
+      "scenario",
+      "demand",
+      "contingency",
+      "allocate",
+      "expand",
+      "shortage",
+      "likelihood",
+      "tentative",
+      "rollout"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0a829df31fe84979",
+    "level": "B2",
+    "en": "We expect fifty bookings. If we receive more than sixty, we'll open another room.",
+    "pt": "Esperamos cinquenta reservas. Se recebermos mais de sessenta, abriremos outra sala.",
+    "question": "Would exactly sixty trigger the change?",
+    "answer": {
+      "version": 1,
+      "id": "r-181b35b052fb411b",
+      "value": "No.",
+      "variants": [
+        "Não."
+      ],
+      "why": "More than exclui sessenta."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-45880fd060be4772",
+    "level": "B2",
+    "prompt": "Outline a timeline with an uncertain final step.",
+    "en": "We'll be testing in April. By May we'll have analysed the results. We might expand in June.",
+    "pt": "Estaremos testando em abril. Até maio teremos analisado os resultados. Talvez cresçamos em junho.",
+    "criteria": [
+      "Processo",
+      "Marco",
+      "Incerteza"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "projection",
+      "scenario",
+      "demand",
+      "contingency",
+      "allocate",
+      "expand",
+      "shortage",
+      "likelihood",
+      "tentative",
+      "rollout"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b82908fc59a741b1",
+    "level": "B2",
+    "context": "Planejamento",
+    "objective": "Distinguir certeza e hipótese;Explicar marcos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-db2ece1d831a496b",
+        "en": "Is June confirmed?",
+        "pt": "Junho está confirmado?",
+        "speaker": "A",
+        "next": [
+          "r-4572c836524546b9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4572c836524546b9",
+        "en": "It's a tentative target.",
+        "pt": "É uma meta provisória.",
+        "speaker": "B",
+        "next": [
+          "r-8012fdc9efc2478c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8012fdc9efc2478c",
+        "en": "What could delay it?",
+        "pt": "O que poderia atrasá-la?",
+        "speaker": "A",
+        "next": [
+          "r-969e727a25ad496a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-969e727a25ad496a",
+        "en": "A staff shortage.",
+        "pt": "Falta de pessoal.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u03-forecasting-exam",
+    "level": "B2",
+    "target": "b2-u03-forecasting",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-fd7f893696b340a1",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The project is likely ___ succeed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ea60f11ee13a48ce",
+          "value": "to",
+          "variants": [],
+          "why": "Likely mais infinitivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6e3c62ce46b841d9",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which noun means a lack of something beginning with sh?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d58fe507035e44c8",
+          "value": "shortage",
+          "variants": [
+            "a shortage"
+          ],
+          "why": "Escassez."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-048c6682ba17400b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "If twenty people register, we'll run the class. Only ten registered. Was the target reached?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6fd603becfaf44d0",
+          "value": "No.",
+          "variants": [
+            "Não."
+          ],
+          "why": "Dez é menor que vinte."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-435f88ff4b464e3f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Describe a plan with a condition.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3b970cce3b3944de",
+          "value": "If costs stay low, we'll expand next year.",
+          "variants": [],
+          "why": "Condição realista e consequência."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a9d422d7a35144ef",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Demand may fall.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b0e2bc5148a14567",
+          "value": "A demanda pode cair.",
+          "variants": [
+            "A procura pode cair.",
+            "Talvez a demanda caia."
+          ],
+          "why": "Possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-84be3a3ba1db4518",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Which month is confirmed?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d839174f47da4e38",
+          "value": "April.",
+          "variants": [],
+          "why": "April é fixo."
+        },
+        "source": "April is confirmed, but the June launch is only a possibility."
+      },
+      {
+        "version": 1,
+        "id": "r-ca0e25c473414cbf",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explain how a projection differs from a promise.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5331b95fdc45422a",
+          "value": "A projection estimates what may happen. A promise commits someone to an action.",
+          "variants": [],
+          "why": "Diferencie estimativa e compromisso."
+        }
+      }
+    ]
+  }
+}

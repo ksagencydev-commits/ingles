@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "id": "b1-u06-exam",
+  "level": "B1",
+  "target": "b1-u06",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-9ae416bdf2e14ed4",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija Did he used to swim here?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9f6996559e79421a",
+        "value": "Did he use to swim here?",
+        "variants": [],
+        "why": "Did já indica passado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-f4042875c9ea4231",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Qual expressão de duas palavras significa turno da noite?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-87f84811c51d4ce1",
+        "value": "night shift",
+        "variants": [],
+        "why": "Shift designa turno."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-560e4024defe4569",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I used to own a car. Now I cycle. Qual o transporte atual?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-5efd77c98ed3476f",
+        "value": "Bicicleta.",
+        "variants": [
+          "A bicicleta."
+        ],
+        "why": "Now muda o período."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d9b18784dacb4a37",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Compare uma rotina antiga com uma situação familiar hoje.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-86b3a328e4674f44",
+        "value": "I used to live alone. Now I'm used to sharing a flat.",
+        "variants": [],
+        "why": "Diferencie used to e be used to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5afd49a3feaa4c8d",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com used to — Ela morava aqui antigamente.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-ce2830fc9c944c46",
+        "value": "She used to live here.",
+        "variants": [],
+        "why": "Use live na base."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ab6b74b265b7418e",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual tarefa se tornou familiar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2604f80739884248",
+        "value": "Cozinhar.",
+        "variants": [
+          "Cozinhar sozinho."
+        ],
+        "why": "Got used to indica adaptação."
+      },
+      "source": "I got used to cooking alone, but I still hate washing dishes."
+    },
+    {
+      "version": 1,
+      "id": "r-a94b6c6d285d4b1f",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Conte duas ações repetidas na infância com would.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2c19daf2ef2f497d",
+        "value": "Every summer we'd visit my aunt and we'd pick fruit.",
+        "variants": [],
+        "why": "Dê um contexto passado antes de would."
+      }
+    }
+  ]
+}

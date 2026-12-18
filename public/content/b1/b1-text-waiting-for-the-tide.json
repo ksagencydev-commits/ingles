@@ -1,0 +1,82 @@
+{
+  "id": "b1-text-waiting-for-the-tide",
+  "version": 1,
+  "level": "B1",
+  "name": "Waiting for the Tide",
+  "theme": "Viagens",
+  "size": "Muito curto",
+  "counts": [
+    33,
+    34
+  ],
+  "title": "Waiting for the Tide",
+  "genre": "Mensagem",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 33,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-waiting-for-the-tide-b6388105",
+        "version": 1,
+        "en": "The ferry timetable says we leave at noon, but the tide is unusually low. The captain will call us as soon as the water rises.",
+        "pt": "Segundo o horário da balsa, saímos ao meio-dia, mas a maré está mais baixa que o normal. O capitão vai nos chamar assim que a água subir.",
+        "alternatives": [
+          "Segundo o horário da balsa, saímos ao meio-dia, mas a maré está mais baixa que o normal. O capitão nos chamará assim que a água subir."
+        ],
+        "english": [
+          "The ferry timetable says we leave at noon, but the tide is unusually low. The captain will contact us as soon as the water rises."
+        ],
+        "synonyms": [
+          [
+            "tide",
+            "maré"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "As soon as pede presente em rises mesmo quando o acontecimento é futuro."
+      },
+      {
+        "id": "b1-text-waiting-for-the-tide-ac4c85e7",
+        "version": 1,
+        "en": "Until then, we're having lunch by the harbour.",
+        "pt": "Até lá, vamos almoçar perto do porto.",
+        "alternatives": [
+          "Até lá, vamos almoçar junto ao porto."
+        ],
+        "english": [
+          "Until then, we're having lunch by the harbor."
+        ],
+        "synonyms": [
+          [
+            "until then",
+            "até lá"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "A forma contínua comunica um plano já definido."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "tide · maré",
+    "until then · até lá"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-waiting-for-the-tide-question",
+      "version": 1,
+      "prompt": "O que determina a hora da partida?",
+      "value": "A maré.",
+      "variants": [],
+      "why": "A saída depende de a água subir o suficiente."
+    }
+  ]
+}

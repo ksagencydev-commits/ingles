@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b2-u06-recipients",
+  "level": "B2",
+  "unit": "b2-u06",
+  "title": "Passiva com dois objetos",
+  "pt": "Destinatário e conteúdo",
+  "objectives": [
+    "Alternar foco",
+    "Preservar preposições"
+  ],
+  "requires": [
+    "b2-u06-continuous-passive"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d2dca9c9a2e14fad",
+      "title": "Para que serve",
+      "body": "The board offered Jo a grant has two objects. Jo receives something and a grant is the thing offered. Choose Jo was offered a grant to continue a profile of Jo, or A grant was offered to Jo to describe funding."
+    },
+    {
+      "version": 1,
+      "id": "r-6a2139f1572c4e40",
+      "title": "Como usar",
+      "body": "In the recipient version, change an object pronoun to a subject. They sent her a letter becomes She was sent a letter. In the item version keep the object form after to. A letter was sent to her."
+    },
+    {
+      "version": 1,
+      "id": "r-4f6c59df28614502",
+      "title": "Compare e pratique",
+      "body": "Not every verb permits both structures. We explained the rule to Jo becomes The rule was explained to Jo. Evite Jo was explained the rule. Com buy, a versão centrada no item normalmente usa for, como A ticket was bought for Jo."
+    }
+  ],
+  "table": [
+    [
+      "recipient",
+      "I was given a pass."
+    ],
+    [
+      "item",
+      "A pass was given to me."
+    ],
+    [
+      "beneficiary",
+      "A pass was bought for me."
+    ]
+  ],
+  "summary": "Choose a subject that carries the topic forward.",
+  "mistakes": [
+    "Não use Her was sent.",
+    "Não force dois objetos com explain."
+  ],
+  "expressions": [
+    "in recognition of",
+    "on behalf of"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2c62d710e45d46db",
+      "en": "Jo was awarded a grant.",
+      "pt": "Jo recebeu auxílio financeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-56bb3cd0b48e46d2",
+      "en": "I was offered a scholarship.",
+      "pt": "Ofereceram-me uma bolsa."
+    },
+    {
+      "version": 1,
+      "id": "r-48364cd49d8d4da3",
+      "en": "Each recipient was sent a letter.",
+      "pt": "Cada destinatário recebeu uma carta."
+    },
+    {
+      "version": 1,
+      "id": "r-ee8f25204cf5470c",
+      "en": "Tuition fees were explained to us.",
+      "pt": "Explicaram-nos as taxas escolares."
+    },
+    {
+      "version": 1,
+      "id": "r-2aa6a2690b374316",
+      "en": "We were paid a stipend.",
+      "pt": "Recebemos ajuda de custo."
+    },
+    {
+      "version": 1,
+      "id": "r-3d1ca4e7cef44724",
+      "en": "I was issued a pass.",
+      "pt": "Emitiram um passe para mim."
+    },
+    {
+      "version": 1,
+      "id": "r-42f4ac31fba947d5",
+      "en": "We were assigned a task.",
+      "pt": "Recebemos uma tarefa."
+    },
+    {
+      "version": 1,
+      "id": "r-57e42889c8ed4394",
+      "en": "I was lent a laptop.",
+      "pt": "Emprestaram-me um laptop."
+    },
+    {
+      "version": 1,
+      "id": "r-4d3465bb70324135",
+      "en": "They were denied entry.",
+      "pt": "Negaram-lhes a entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-4069fb85f8124d37",
+      "en": "Reimbursement was offered to all.",
+      "pt": "Ofereceram reembolso a todos."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-dfad2775074d44c3",
+      "level": "B2",
+      "en": "grant",
+      "pt": "auxílio financeiro",
+      "definition": "Verba concedida.",
+      "pronunciation": "grént",
+      "ipa": "/ɡrænt/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-2c62d710e45d46db",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "grant"
+      ],
+      "collocation": "award a grant",
+      "usage": "Verba concedida.",
+      "error": "Não é empréstimo necessariamente.",
+      "tts": "grant"
+    },
+    {
+      "version": 1,
+      "id": "r-7856d15334c24c57",
+      "level": "B2",
+      "en": "scholarship",
+      "pt": "bolsa de estudos",
+      "definition": "Apoio aos estudos.",
+      "pronunciation": "scó-lar-ship",
+      "ipa": "/ˈskɑlərʃɪp/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-56bb3cd0b48e46d2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scholarship"
+      ],
+      "collocation": "offer a scholarship",
+      "usage": "Apoio aos estudos.",
+      "error": "Não é a escola.",
+      "tts": "scholarship"
+    },
+    {
+      "version": 1,
+      "id": "r-d6c6f0e005644c4a",
+      "level": "B2",
+      "en": "recipient",
+      "pt": "destinatário",
+      "definition": "Quem recebe.",
+      "pronunciation": "ri-sí-pi-ant",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-48364cd49d8d4da3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recipient"
+      ],
+      "collocation": "named recipient",
+      "usage": "Quem recebe.",
+      "error": "Não é recipiente físico.",
+      "tts": "recipient"
+    },
+    {
+      "version": 1,
+      "id": "r-75ec728076094615",
+      "level": "B2",
+      "en": "tuition",
+      "pt": "mensalidade escolar",
+      "definition": "Custo de ensino.",
+      "pronunciation": "tu-í-chan",
+      "ipa": "/tuˈɪʃən/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-ee8f25204cf5470c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tuition"
+      ],
+      "collocation": "tuition fees",
+      "usage": "Custo de ensino.",
+      "error": "Uso comum nos EUA.",
+      "tts": "tuition"
+    },
+    {
+      "version": 1,
+      "id": "r-d46ac7b84e5542a6",
+      "level": "B2",
+      "en": "stipend",
+      "pt": "ajuda de custo",
+      "definition": "Valor periódico de apoio.",
+      "pronunciation": "stái-pend",
+      "ipa": "/ˈstaɪpɛnd/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-2aa6a2690b374316",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stipend"
+      ],
+      "collocation": "monthly stipend",
+      "usage": "Valor periódico de apoio.",
+      "error": "Não é sempre salário.",
+      "tts": "stipend"
+    },
+    {
+      "version": 1,
+      "id": "r-470de0035493471c",
+      "level": "B2",
+      "en": "issue",
+      "pt": "emitir",
+      "definition": "Fornecer formalmente.",
+      "pronunciation": "í-shu",
+      "ipa": "/ˈɪʃuː/",
+      "pos": "verbo",
+      "category": "Passiva com dois objetos",
+      "example": "r-3d1ca4e7cef44724",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "issue"
+      ],
+      "collocation": "issue a pass",
+      "usage": "Fornecer formalmente.",
+      "error": "Não é problema neste contexto.",
+      "tts": "issue"
+    },
+    {
+      "version": 1,
+      "id": "r-332748036f524d17",
+      "level": "B2",
+      "en": "assign",
+      "pt": "atribuir",
+      "definition": "Designar responsabilidade.",
+      "pronunciation": "a-sáin",
+      "ipa": "/əˈsaɪn/",
+      "pos": "verbo",
+      "category": "Passiva com dois objetos",
+      "example": "r-42f4ac31fba947d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assign"
+      ],
+      "collocation": "assign a task",
+      "usage": "Designar responsabilidade.",
+      "error": "G não soa.",
+      "tts": "assign"
+    },
+    {
+      "version": 1,
+      "id": "r-abde3a46b1374cdb",
+      "level": "B2",
+      "en": "lend",
+      "pt": "emprestar",
+      "definition": "Ceder temporariamente.",
+      "pronunciation": "lénd",
+      "ipa": "/lɛnd/",
+      "pos": "verbo",
+      "category": "Passiva com dois objetos",
+      "example": "r-57e42889c8ed4394",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lend"
+      ],
+      "collocation": "lend someone equipment",
+      "usage": "Ceder temporariamente.",
+      "error": "Borrow é receber emprestado.",
+      "tts": "lend"
+    },
+    {
+      "version": 1,
+      "id": "r-0037c34b8a4a419f",
+      "level": "B2",
+      "en": "deny",
+      "pt": "negar",
+      "definition": "Recusar algo.",
+      "pronunciation": "di-nái",
+      "ipa": "/dɪˈnaɪ/",
+      "pos": "verbo",
+      "category": "Passiva com dois objetos",
+      "example": "r-4d3465bb70324135",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deny"
+      ],
+      "collocation": "deny access",
+      "usage": "Recusar algo.",
+      "error": "Particípio denied.",
+      "tts": "deny"
+    },
+    {
+      "version": 1,
+      "id": "r-0b76f6d7e2ee4a16",
+      "level": "B2",
+      "en": "reimbursement",
+      "pt": "reembolso",
+      "definition": "Restituição de gasto.",
+      "pronunciation": "ri-im-bêrs-mant",
+      "ipa": "/ˌriːɪmˈbɜrsmənt/",
+      "pos": "substantivo",
+      "category": "Passiva com dois objetos",
+      "example": "r-4069fb85f8124d37",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reimbursement"
+      ],
+      "collocation": "travel reimbursement",
+      "usage": "Restituição de gasto.",
+      "error": "Não é prêmio.",
+      "tts": "reimbursement"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-36cc12c751bd43db",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-dfad2775074d44c3",
+      "example": "r-2c62d710e45d46db",
+      "front": "grant",
+      "back": "auxílio financeiro",
+      "category": "Passiva com dois objetos",
+      "why": "Verba concedida."
+    },
+    {
+      "version": 1,
+      "id": "r-c903a5fc4fc14ccb",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-7856d15334c24c57",
+      "example": "r-56bb3cd0b48e46d2",
+      "front": "scholarship",
+      "back": "bolsa de estudos",
+      "category": "Passiva com dois objetos",
+      "why": "Apoio aos estudos."
+    },
+    {
+      "version": 1,
+      "id": "r-ee3986c718ec40a8",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-d6c6f0e005644c4a",
+      "example": "r-48364cd49d8d4da3",
+      "front": "recipient",
+      "back": "destinatário",
+      "category": "Passiva com dois objetos",
+      "why": "Quem recebe."
+    },
+    {
+      "version": 1,
+      "id": "r-d9910160f7874449",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-75ec728076094615",
+      "example": "r-ee8f25204cf5470c",
+      "front": "tuition",
+      "back": "mensalidade escolar",
+      "category": "Passiva com dois objetos",
+      "why": "Custo de ensino."
+    },
+    {
+      "version": 1,
+      "id": "r-ad878929b77f4d8f",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-d46ac7b84e5542a6",
+      "example": "r-2aa6a2690b374316",
+      "front": "stipend",
+      "back": "ajuda de custo",
+      "category": "Passiva com dois objetos",
+      "why": "Valor periódico de apoio."
+    },
+    {
+      "version": 1,
+      "id": "r-721ff54e910840c5",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-470de0035493471c",
+      "example": "r-3d1ca4e7cef44724",
+      "front": "issue",
+      "back": "emitir",
+      "category": "Passiva com dois objetos",
+      "why": "Fornecer formalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-3f9657f51f38462f",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-332748036f524d17",
+      "example": "r-42f4ac31fba947d5",
+      "front": "assign",
+      "back": "atribuir",
+      "category": "Passiva com dois objetos",
+      "why": "Designar responsabilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-ddcce42d3b764450",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-abde3a46b1374cdb",
+      "example": "r-57e42889c8ed4394",
+      "front": "lend",
+      "back": "emprestar",
+      "category": "Passiva com dois objetos",
+      "why": "Ceder temporariamente."
+    },
+    {
+      "version": 1,
+      "id": "r-dafc10c44c1b4ab0",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-0037c34b8a4a419f",
+      "example": "r-4d3465bb70324135",
+      "front": "deny",
+      "back": "negar",
+      "category": "Passiva com dois objetos",
+      "why": "Recusar algo."
+    },
+    {
+      "version": 1,
+      "id": "r-bf30a839101d4dff",
+      "level": "B2",
+      "lesson": "b2-u06-recipients",
+      "word": "r-0b76f6d7e2ee4a16",
+      "example": "r-4069fb85f8124d37",
+      "front": "reimbursement",
+      "back": "reembolso",
+      "category": "Passiva com dois objetos",
+      "why": "Restituição de gasto."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a898eef233084265",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escolha",
+      "prompt": "They offered her a role. Focus on her.",
+      "difficulty": 3,
+      "options": [
+        "Her was offered a role.",
+        "She was offered a role.",
+        "She was offered to a role."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-37c4a1b2a4dc4899",
+        "value": "She was offered a role.",
+        "variants": [],
+        "why": "Her vira she."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "recipients",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6fe6cb1f831e4127",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escolha",
+      "prompt": "A letter was sent ___ the applicants.",
+      "difficulty": 3,
+      "options": [
+        "by to",
+        "to",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-35689ab53f424102",
+        "value": "to",
+        "variants": [],
+        "why": "Destino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "recipients",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ae97bd8a1d684264",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escolha",
+      "prompt": "A new coat was bought ___ the child.",
+      "difficulty": 3,
+      "options": [
+        "for",
+        "at",
+        "from"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5533201af03244f7",
+        "value": "for",
+        "variants": [],
+        "why": "Beneficiário."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "recipients",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-21428d21017a41aa",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escolha",
+      "prompt": "Which works with explain?",
+      "difficulty": 3,
+      "options": [
+        "I was explained the fee.",
+        "The fee was explained to me.",
+        "Me was explained the fee."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8a0cfcbfa4f14152",
+        "value": "The fee was explained to me.",
+        "variants": [],
+        "why": "Explain requer to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "recipients",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-399b8ed263db4efe",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escolha",
+      "prompt": "They lent us a van. Choose the recipient passive.",
+      "difficulty": 3,
+      "options": [
+        "Us were lent a van.",
+        "We were lent a van.",
+        "We were borrowed a van."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f76f8b39423c4424",
+        "value": "We were lent a van.",
+        "variants": [],
+        "why": "Us vira we."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "recipients",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fef5a8d9c5524584",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Lacuna",
+      "prompt": "She was ___ (give) another chance.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6015d69679f04e37",
+        "value": "given",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "recipients",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-48987e1740cb4018",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Lacuna",
+      "prompt": "The students were ___ (lend) tablets.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e97055311aac4667",
+        "value": "lent",
+        "variants": [],
+        "why": "Passado e particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "recipients",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e231c4a521d34d8d",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Lacuna",
+      "prompt": "A form was sent to ___ (she).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-59a11c9a69c1467f",
+        "value": "her",
+        "variants": [],
+        "why": "Objeto após to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "recipients",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5dab85476398451b",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Lacuna",
+      "prompt": "We were ___ (deny) access to the room.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e2d2a4ccec8b4e7d",
+        "value": "denied",
+        "variants": [],
+        "why": "Y vira ied."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "recipients",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2ec388d7e2594324",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escrita",
+      "prompt": "Focus on Liam — They awarded Liam a prize.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-648ab434090340a3",
+        "value": "Liam was awarded a prize.",
+        "variants": [],
+        "why": "Destinatário como sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "recipients",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1932f0a671c34241",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escrita",
+      "prompt": "Focus on the tickets — They sent Mia the tickets.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d10d05bfec6942d8",
+        "value": "The tickets were sent to Mia.",
+        "variants": [],
+        "why": "Use to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "recipients",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-80914338dfb1480c",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Escrita",
+      "prompt": "Correct I was explained the procedure. Start with The procedure.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-58a7406b773340c3",
+        "value": "The procedure was explained to me.",
+        "variants": [],
+        "why": "Explain to someone."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "recipients",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cba10bc302b34646",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Tradução",
+      "prompt": "Traduza com give na passiva — Deram-me uma segunda chance.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4af3714838c24a1c",
+        "value": "I was given a second chance.",
+        "variants": [],
+        "why": "Destinatário em foco."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "recipients",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-644c3fddbd5f4a6a",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Tradução",
+      "prompt": "Traduza — A grant was offered to us.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5ceaf4fa2ab14862",
+        "value": "Foi-nos oferecido um auxílio financeiro.",
+        "variants": [
+          "Ofereceram-nos uma bolsa.",
+          "Ofereceram um auxílio financeiro para nós.",
+          "Foi oferecida uma bolsa para nós."
+        ],
+        "why": "Destinatário após to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "recipients",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-322027d5db1349cd",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-recipients",
+      "kind": "Tradução",
+      "prompt": "Traduza com assign na passiva — Atribuíram-nos uma tarefa.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e3b7f74c71dc4279",
+        "value": "We were assigned a task.",
+        "variants": [],
+        "why": "We recebe a tarefa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "recipients",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-9d3585d1d28c4fe3",
+    "en": "Each student was issued a pass. The rules were explained to the group, and a locker was assigned to each participant.",
+    "pt": "Foi emitido um passe para cada estudante. As regras foram explicadas ao grupo e um armário foi atribuído a cada participante."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-4fdb860159aa4d73",
+    "level": "B2",
+    "title": "Two kinds of support",
+    "en": "All finalists were offered travel reimbursement. Only the winner was awarded a scholarship. A certificate was sent to each finalist, whether or not they attended the ceremony.",
+    "pt": "A todos os finalistas foi oferecido reembolso de viagem. Só o vencedor recebeu bolsa de estudos. Um certificado foi enviado a cada finalista, mesmo que não tivesse comparecido à cerimônia.",
+    "question": "Who received the scholarship?",
+    "answer": {
+      "version": 1,
+      "id": "r-e7f4b89e9a784918",
+      "value": "The winner.",
+      "variants": [
+        "Only the winner.",
+        "O vencedor."
+      ],
+      "why": "Only restringe bolsa ao vencedor."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Only restringe bolsa ao vencedor.",
+    "minutes": 1,
+    "vocabulary": [
+      "grant",
+      "scholarship",
+      "recipient",
+      "tuition",
+      "stipend",
+      "issue",
+      "assign",
+      "lend",
+      "deny",
+      "reimbursement"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a0de02af758045a3",
+    "level": "B2",
+    "en": "I was offered a tablet, but I chose a laptop. A charger was sent to me separately.",
+    "pt": "Ofereceram-me um tablet, mas escolhi laptop. Um carregador foi enviado separadamente.",
+    "question": "What arrived separately?",
+    "answer": {
+      "version": 1,
+      "id": "r-133474ced2ab4cdb",
+      "value": "The charger.",
+      "variants": [
+        "A charger.",
+        "Charger.",
+        "Carregador."
+      ],
+      "why": "Separately acompanha charger."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2919ae698e2c44d6",
+    "level": "B2",
+    "prompt": "Report a gift twice, changing the focus.",
+    "en": "I was given a voucher. A voucher was given to me.",
+    "pt": "Ganhei um vale. Um vale foi dado a mim.",
+    "criteria": [
+      "Troque sujeito",
+      "Use to na segunda"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "grant",
+      "scholarship",
+      "recipient",
+      "tuition",
+      "stipend",
+      "issue",
+      "assign",
+      "lend",
+      "deny",
+      "reimbursement"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-25a7b538ec1e412e",
+    "level": "B2",
+    "context": "Bolsa",
+    "objective": "Alternar foco;Preservar preposições",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4c5974a3a6374861",
+        "en": "Were you offered a grant?",
+        "pt": "Ofereceram uma bolsa?",
+        "speaker": "A",
+        "next": [
+          "r-ec7e9d91606c4d75"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ec7e9d91606c4d75",
+        "en": "Yes, and I was assigned a mentor.",
+        "pt": "Sim, e designaram um orientador para mim.",
+        "speaker": "B",
+        "next": [
+          "r-91fd07ae0842400a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-91fd07ae0842400a",
+        "en": "Were the terms explained to you?",
+        "pt": "Explicaram as condições?",
+        "speaker": "A",
+        "next": [
+          "r-585fd5321f414eba"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-585fd5321f414eba",
+        "en": "In detail.",
+        "pt": "Em detalhes.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u06-recipients-exam",
+    "level": "B2",
+    "target": "b2-u06-recipients",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-901e7a6018e84050",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Each finalist ___ (be, passado) sent a certificate.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-dad995b818474d55",
+          "value": "was",
+          "variants": [],
+          "why": "Each singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2a8f876dfbf04c84",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Who receives a payment? Use a noun beginning with r.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d2067d0d3f86452d",
+          "value": "recipient",
+          "variants": [
+            "a recipient",
+            "the recipient"
+          ],
+          "why": "Quem recebe."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b84ae619acf645c5",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "A seat was reserved for Lia. Who benefits?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ea9bb67f8ece4f03",
+          "value": "Lia.",
+          "variants": [],
+          "why": "For introduz beneficiária."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4482b3ad10f74514",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Report a decision using two objects and offer in the passive.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7c8a038f285e4d84",
+          "value": "We were offered a new contract.",
+          "variants": [],
+          "why": "Destinatário e item."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-724e88ca51574e44",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We were denied entry.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d52ef60ff77b4899",
+          "value": "Negaram-nos a entrada.",
+          "variants": [
+            "Nossa entrada foi negada.",
+            "Não nos deixaram entrar."
+          ],
+          "why": "Denial impede entrada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ddc77e12c2aa45ad",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "What was offered to everyone?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0317382b3ef9478d",
+          "value": "A meal.",
+          "variants": [
+            "Meal.",
+            "Uma refeição."
+          ],
+          "why": "Everyone se liga à refeição."
+        },
+        "source": "Everyone was offered a meal. Only guests were given rooms."
+      },
+      {
+        "version": 1,
+        "id": "r-a89aef306f8c41c9",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explain why a recipient might come first.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-48e6ce101cf84b73",
+          "value": "If the story is about Jo, saying Jo was sent a letter keeps her as the topic.",
+          "variants": [],
+          "why": "Explique foco."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b1-u20-choices",
+  "level": "B1",
+  "unit": "b1-u20",
+  "title": "Revisão de modais e vocabulário",
+  "pt": "Decisões em um evento",
+  "objectives": [
+    "Interpretar força modal",
+    "Selecionar expressões"
+  ],
+  "requires": [
+    "b1-u20-timeline"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d20b7a3a80314010",
+      "title": "Para que serve",
+      "body": "Read the speaker's intention. You must register exige inscrição. You don't have to pay dispensa pagamento. You mustn't enter proíbe entrada. Trocar a negativa pode mudar completamente a instrução."
+    },
+    {
+      "version": 1,
+      "id": "r-d44c404d2ba142c8",
+      "title": "Como usar",
+      "body": "Para inferir use contexto. The hall must be full, I can see a queue indica dedução. The hall might be full deixa dúvida. Should pode marcar expectativa em The doors should open soon."
+    },
+    {
+      "version": 1,
+      "id": "r-ac1de72ddc244be2",
+      "title": "Compare e pratique",
+      "body": "Combine modal com verbo na base, inclusive em expressões. Can you put me through? transfere uma ligação. Could you call me back? pede retorno. Evite retirar partículas ao reformular pedidos."
+    }
+  ],
+  "table": [
+    [
+      "regra",
+      "You must register."
+    ],
+    [
+      "opção",
+      "You don't have to pay."
+    ],
+    [
+      "inferência",
+      "It must be full."
+    ]
+  ],
+  "summary": "Interprete quem fala e qual decisão está em jogo.",
+  "mistakes": [
+    "Não confunda dispensa com proibição.",
+    "Não use to após must."
+  ],
+  "expressions": [
+    "if necessary",
+    "as requested"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-de9317d0aaff414c",
+      "en": "Registration may close early.",
+      "pt": "As inscrições podem encerrar cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-3687121290184e1f",
+      "en": "Training is mandatory.",
+      "pt": "O treinamento é obrigatório."
+    },
+    {
+      "version": 1,
+      "id": "r-d3ac0db4f20a489e",
+      "en": "The workshop is optional.",
+      "pt": "A oficina é opcional."
+    },
+    {
+      "version": 1,
+      "id": "r-a00a244d05564902",
+      "en": "You must wear a badge.",
+      "pt": "Deve usar crachá."
+    },
+    {
+      "version": 1,
+      "id": "r-0d9dc8bc761a451c",
+      "en": "Each attendee gets a pass.",
+      "pt": "Cada participante recebe passe."
+    },
+    {
+      "version": 1,
+      "id": "r-e6f15a4bb88b4e50",
+      "en": "We're at full capacity.",
+      "pt": "Estamos com lotação máxima."
+    },
+    {
+      "version": 1,
+      "id": "r-2a842c18c9a845a1",
+      "en": "There may be an age restriction.",
+      "pt": "Pode haver restrição de idade."
+    },
+    {
+      "version": 1,
+      "id": "r-6be2bdacfe7d4773",
+      "en": "You need access to the hall.",
+      "pt": "Você precisa de acesso ao salão."
+    },
+    {
+      "version": 1,
+      "id": "r-3bf10fcb3f8a4b76",
+      "en": "You should join the queue.",
+      "pt": "Você deveria entrar na fila."
+    },
+    {
+      "version": 1,
+      "id": "r-7339df0f0410470a",
+      "en": "You can collect your wristband.",
+      "pt": "Pode retirar sua pulseira."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-11d3ef0982af457d",
+      "level": "B1",
+      "en": "registration",
+      "pt": "inscrição",
+      "definition": "Registro de participante.",
+      "pronunciation": "re-djis-trêi-chan",
+      "ipa": "/ˌrɛdʒɪˈstreɪʃən/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-de9317d0aaff414c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "registration"
+      ],
+      "collocation": "complete registration",
+      "usage": "Registro de participante.",
+      "error": "Não é pagamento.",
+      "tts": "registration"
+    },
+    {
+      "version": 1,
+      "id": "r-a6694fa8ac4443e4",
+      "level": "B1",
+      "en": "mandatory",
+      "pt": "obrigatório",
+      "definition": "Exigido por regra.",
+      "pronunciation": "mén-da-tó-ri",
+      "ipa": "/ˈmændətɔri/",
+      "pos": "adjetivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-3687121290184e1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mandatory"
+      ],
+      "collocation": "mandatory training",
+      "usage": "Exigido por regra.",
+      "error": "Não é opcional.",
+      "tts": "mandatory"
+    },
+    {
+      "version": 1,
+      "id": "r-5ffd6476c4c14000",
+      "level": "B1",
+      "en": "optional",
+      "pt": "opcional",
+      "definition": "Que pode ser escolhido.",
+      "pronunciation": "óp-cha-nal",
+      "ipa": "/ˈɑpʃənəl/",
+      "pos": "adjetivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-d3ac0db4f20a489e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "optional"
+      ],
+      "collocation": "optional fee",
+      "usage": "Que pode ser escolhido.",
+      "error": "Não indica proibição.",
+      "tts": "optional"
+    },
+    {
+      "version": 1,
+      "id": "r-cfbb6f66dc644709",
+      "level": "B1",
+      "en": "badge",
+      "pt": "crachá",
+      "definition": "Identificação visível.",
+      "pronunciation": "bédj",
+      "ipa": "/bædʒ/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-a00a244d05564902",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "badge"
+      ],
+      "collocation": "wear a badge",
+      "usage": "Identificação visível.",
+      "error": "Não é bag.",
+      "tts": "badge"
+    },
+    {
+      "version": 1,
+      "id": "r-5834cf5fefa34ed5",
+      "level": "B1",
+      "en": "attendee",
+      "pt": "participante",
+      "definition": "Pessoa presente em evento.",
+      "pronunciation": "a-ten-dí",
+      "ipa": "/əˌtɛnˈdiː/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-0d9dc8bc761a451c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attendee"
+      ],
+      "collocation": "registered attendee",
+      "usage": "Pessoa presente em evento.",
+      "error": "Diferencie de attendant.",
+      "tts": "attendee"
+    },
+    {
+      "version": 1,
+      "id": "r-6390476be81c4e69",
+      "level": "B1",
+      "en": "capacity",
+      "pt": "lotação",
+      "definition": "Número máximo permitido.",
+      "pronunciation": "ca-pé-sa-ti",
+      "ipa": "/kəˈpæsəti/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-e6f15a4bb88b4e50",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "capacity"
+      ],
+      "collocation": "full capacity",
+      "usage": "Número máximo permitido.",
+      "error": "Não é público atual.",
+      "tts": "capacity"
+    },
+    {
+      "version": 1,
+      "id": "r-1e4df5113aaf4afe",
+      "level": "B1",
+      "en": "restriction",
+      "pt": "restrição",
+      "definition": "Limite por regra.",
+      "pronunciation": "ri-strík-chan",
+      "ipa": "/rɪˈstrɪkʃən/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-2a842c18c9a845a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "restriction"
+      ],
+      "collocation": "age restriction",
+      "usage": "Limite por regra.",
+      "error": "Nem sempre proibição total.",
+      "tts": "restriction"
+    },
+    {
+      "version": 1,
+      "id": "r-ad42e749adc24b46",
+      "level": "B1",
+      "en": "access",
+      "pt": "acesso",
+      "definition": "Possibilidade de entrada.",
+      "pronunciation": "ék-ses",
+      "ipa": "/ˈæksɛs/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-6be2bdacfe7d4773",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "access"
+      ],
+      "collocation": "access to",
+      "usage": "Possibilidade de entrada.",
+      "error": "Use to com nome.",
+      "tts": "access"
+    },
+    {
+      "version": 1,
+      "id": "r-10d5e615b88a4504",
+      "level": "B1",
+      "en": "queue",
+      "pt": "fila",
+      "definition": "Grupo aguardando.",
+      "pronunciation": "kiú",
+      "ipa": "/kjuː/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-3bf10fcb3f8a4b76",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "queue"
+      ],
+      "collocation": "join a queue",
+      "usage": "Grupo aguardando.",
+      "error": "Som igual à letra Q.",
+      "tts": "queue"
+    },
+    {
+      "version": 1,
+      "id": "r-563bae75c7844df3",
+      "level": "B1",
+      "en": "wristband",
+      "pt": "pulseira",
+      "definition": "Faixa de identificação.",
+      "pronunciation": "ríst-bénd",
+      "ipa": "/ˈrɪstbænd/",
+      "pos": "substantivo",
+      "category": "Revisão de modais e vocabulário",
+      "example": "r-7339df0f0410470a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wristband"
+      ],
+      "collocation": "wear a wristband",
+      "usage": "Faixa de identificação.",
+      "error": "W é mudo.",
+      "tts": "wristband"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c508caca0e6e41de",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-11d3ef0982af457d",
+      "example": "r-de9317d0aaff414c",
+      "front": "registration",
+      "back": "inscrição",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Registro de participante."
+    },
+    {
+      "version": 1,
+      "id": "r-f5be3bb5bb9f40fe",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-a6694fa8ac4443e4",
+      "example": "r-3687121290184e1f",
+      "front": "mandatory",
+      "back": "obrigatório",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Exigido por regra."
+    },
+    {
+      "version": 1,
+      "id": "r-97d47dcb6646435a",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-5ffd6476c4c14000",
+      "example": "r-d3ac0db4f20a489e",
+      "front": "optional",
+      "back": "opcional",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Que pode ser escolhido."
+    },
+    {
+      "version": 1,
+      "id": "r-1b65ddd6a69748c8",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-cfbb6f66dc644709",
+      "example": "r-a00a244d05564902",
+      "front": "badge",
+      "back": "crachá",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Identificação visível."
+    },
+    {
+      "version": 1,
+      "id": "r-5ed0044ece444d14",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-5834cf5fefa34ed5",
+      "example": "r-0d9dc8bc761a451c",
+      "front": "attendee",
+      "back": "participante",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Pessoa presente em evento."
+    },
+    {
+      "version": 1,
+      "id": "r-ceb5b23af11a4beb",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-6390476be81c4e69",
+      "example": "r-e6f15a4bb88b4e50",
+      "front": "capacity",
+      "back": "lotação",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Número máximo permitido."
+    },
+    {
+      "version": 1,
+      "id": "r-bce12ccd089d4f6e",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-1e4df5113aaf4afe",
+      "example": "r-2a842c18c9a845a1",
+      "front": "restriction",
+      "back": "restrição",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Limite por regra."
+    },
+    {
+      "version": 1,
+      "id": "r-7d71c211e3af42da",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-ad42e749adc24b46",
+      "example": "r-6be2bdacfe7d4773",
+      "front": "access",
+      "back": "acesso",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Possibilidade de entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-d60f7dd71e474def",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-10d5e615b88a4504",
+      "example": "r-3bf10fcb3f8a4b76",
+      "front": "queue",
+      "back": "fila",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Grupo aguardando."
+    },
+    {
+      "version": 1,
+      "id": "r-f688a5c64c0e4c6c",
+      "level": "B1",
+      "lesson": "b1-u20-choices",
+      "word": "r-563bae75c7844df3",
+      "example": "r-7339df0f0410470a",
+      "front": "wristband",
+      "back": "pulseira",
+      "category": "Revisão de modais e vocabulário",
+      "why": "Faixa de identificação."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-413921e41abd44c1",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escolha",
+      "prompt": "Payment is optional. You ___ pay.",
+      "difficulty": 2,
+      "options": [
+        "mustn't",
+        "don't have to",
+        "must"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a0044dc7e5144e71",
+        "value": "don't have to",
+        "variants": [],
+        "why": "Sem obrigação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-198406fdfc45472d",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escolha",
+      "prompt": "Photography is forbidden. You ___ take photos.",
+      "difficulty": 2,
+      "options": [
+        "should",
+        "mustn't",
+        "might"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3068c0ab343a4953",
+        "value": "mustn't",
+        "variants": [],
+        "why": "Proibição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1b2eea9bc0c24544",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escolha",
+      "prompt": "The line is huge. The hall must be full. Function?",
+      "difficulty": 2,
+      "options": [
+        "Permission",
+        "Deduction",
+        "Offer"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c0df68b5f2764178",
+        "value": "Deduction",
+        "variants": [],
+        "why": "Fila é pista."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4b4229e531b94aeb",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escolha",
+      "prompt": "Which leaves attendance uncertain?",
+      "difficulty": 2,
+      "options": [
+        "She must attend.",
+        "She attended.",
+        "She might attend."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8bab6c95af9a4e01",
+        "value": "She might attend.",
+        "variants": [],
+        "why": "Might sugere possibilidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d58d4a5e5fb74db8",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escolha",
+      "prompt": "Which requests a transfer to sales?",
+      "difficulty": 2,
+      "options": [
+        "Call me back.",
+        "Put me through to sales, please.",
+        "Hang up now."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-043cb7e92bc54967",
+        "value": "Put me through to sales, please.",
+        "variants": [],
+        "why": "Transferência."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "choices",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-64847d959be94aff",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Lacuna",
+      "prompt": "Guests must ___ (show) identification.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3fd41a3b1749490f",
+        "value": "show",
+        "variants": [],
+        "why": "Base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69d21f70dca34fd0",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Lacuna",
+      "prompt": "You don't ___ to print the ticket.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-882fd8072a61427e",
+        "value": "have",
+        "variants": [],
+        "why": "Dispensa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7df8b7e85b59474b",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Lacuna",
+      "prompt": "They might ___ (arrive) late.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d0b3adfd5cdb4a7f",
+        "value": "arrive",
+        "variants": [],
+        "why": "Base após might."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-acaf1d5a1a2a4f5e",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Lacuna",
+      "prompt": "Could you call ___ (eu, objeto) back?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2a34670ee8a84db5",
+        "value": "me",
+        "variants": [],
+        "why": "Pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "choices",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2318b39b35134538",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escrita",
+      "prompt": "Corrija You must to register online.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-283a803189484368",
+        "value": "You must register online.",
+        "variants": [],
+        "why": "Retire to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d9ebf1a111c4a2b",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escrita",
+      "prompt": "Use don't have to em It isn't necessary for you to wait.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7da3e3be840a40c4",
+        "value": "You don't have to wait.",
+        "variants": [],
+        "why": "Dispensa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5e561908ffb1492c",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Escrita",
+      "prompt": "Expanda mustn't em You mustn't park here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-af94f2f4b4d349e2",
+        "value": "You must not park here.",
+        "variants": [],
+        "why": "Must not separado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "choices",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de5a93bd6df647a8",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — A fila pode crescer.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5346da4a385c4605",
+        "value": "The queue might grow.",
+        "variants": [
+          "The line might grow."
+        ],
+        "why": "Possibilidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choices",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-63c6ee1d9371400f",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Tradução",
+      "prompt": "Traduza — Registration is mandatory.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c09db00f295e4010",
+        "value": "A inscrição é obrigatória.",
+        "variants": [
+          "O registro é obrigatório."
+        ],
+        "why": "Mandatory exige."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choices",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91255372f648493d",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-choices",
+      "kind": "Tradução",
+      "prompt": "Traduza com mustn't — Você não pode entrar aqui.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9b024ea238a84df9",
+        "value": "You mustn't enter here.",
+        "variants": [
+          "You mustn't come in here."
+        ],
+        "why": "Proibição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "choices",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-2de28689dcd14519",
+    "en": "You must collect your badge, but you don't have to print the schedule. It should appear on your phone.",
+    "pt": "Você deve retirar o crachá, mas não precisa imprimir a programação. Ela deve aparecer no celular."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-921d533ad2234ceb",
+    "level": "B1",
+    "title": "Access rules",
+    "en": "Registered guests can enter at eight. Everyone else must wait until nine. Children under ten don't have to pay, but they must wear a wristband.",
+    "pt": "Convidados inscritos podem entrar às oito. Os demais devem esperar até as nove. Menores de dez anos não precisam pagar, mas devem usar pulseira.",
+    "question": "Qual item é obrigatório para crianças?",
+    "answer": {
+      "version": 1,
+      "id": "r-a527d716d66847e0",
+      "value": "Pulseira.",
+      "variants": [
+        "Uma pulseira.",
+        "Wristband."
+      ],
+      "why": "Must wear indica exigência."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Must wear indica exigência.",
+    "minutes": 1,
+    "vocabulary": [
+      "registration",
+      "mandatory",
+      "optional",
+      "badge",
+      "attendee",
+      "capacity",
+      "restriction",
+      "access",
+      "queue",
+      "wristband"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-8ab382bdd62944dd",
+    "level": "B1",
+    "en": "The talk might move upstairs. Don't leave yet. We'll confirm the room soon.",
+    "pt": "A palestra talvez passe para o andar de cima. Não saia ainda. Confirmaremos a sala em breve.",
+    "question": "A mudança é certa?",
+    "answer": {
+      "version": 1,
+      "id": "r-cdb1fc48a9e846dc",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "Might indica dúvida."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-caf8821c84e7464b",
+    "level": "B1",
+    "prompt": "Explique uma obrigação e uma dispensa.",
+    "en": "You must register, but you don't have to pay.",
+    "pt": "Deve se inscrever, mas não precisa pagar.",
+    "criteria": [
+      "Obrigação",
+      "Dispensa"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "registration",
+      "mandatory",
+      "optional",
+      "badge",
+      "attendee",
+      "capacity",
+      "restriction",
+      "access",
+      "queue",
+      "wristband"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-9014c94e87be4827",
+    "level": "B1",
+    "context": "Acesso",
+    "objective": "Interpretar força modal;Selecionar expressões",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4a42517487784cab",
+        "en": "Can I come in?",
+        "pt": "Posso entrar?",
+        "speaker": "A",
+        "next": [
+          "r-b47ed2cb8537461b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b47ed2cb8537461b",
+        "en": "You need a badge.",
+        "pt": "Precisa de crachá.",
+        "speaker": "B",
+        "next": [
+          "r-b4830e2b80504390"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b4830e2b80504390",
+        "en": "Must I pay for it?",
+        "pt": "Preciso pagar por ele?",
+        "speaker": "A",
+        "next": [
+          "r-92c0ff15b721488a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-92c0ff15b721488a",
+        "en": "No, it's free.",
+        "pt": "Não, é grátis.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u20-choices-exam",
+    "level": "B1",
+    "target": "b1-u20-choices",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3867c54132634ccb",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "He must ___ (collect) his pass.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-05a5075c8a774053",
+          "value": "collect",
+          "variants": [],
+          "why": "Base verbal."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b6a4f705988b417c",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa opcional em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-194f8a6bd6aa4925",
+          "value": "optional",
+          "variants": [],
+          "why": "Não obrigatório."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bee837eca2bc4052",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Visitors mustn't park. Estacionar é permitido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-89944671abed4806",
+          "value": "Não.",
+          "variants": [
+            "No."
+          ],
+          "why": "Mustn't proíbe."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e2e3204f0e92454f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Sugira uma ação com should e justifique.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-db29d5c71c49469c",
+          "value": "You should arrive early because queues are long.",
+          "variants": [],
+          "why": "Conselho e causa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-819ba04984b74ed7",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — You don't have to stay.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bf9790bce5064c41",
+          "value": "Não precisa ficar.",
+          "variants": [
+            "Você não precisa ficar."
+          ],
+          "why": "Não há obrigação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0e9dabef150e4246",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que todos devem mostrar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-49e92f6928d44951",
+          "value": "Crachá.",
+          "variants": [
+            "O crachá.",
+            "Badge."
+          ],
+          "why": "Show your badge."
+        },
+        "source": "Everyone must show a badge at the door."
+      },
+      {
+        "version": 1,
+        "id": "r-213017041d814a7e",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Faça um pedido educado de retorno por telefone.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f25d37c29a4c455f",
+          "value": "Could you call me back later?",
+          "variants": [],
+          "why": "Use could e pronome."
+        }
+      }
+    ]
+  }
+}

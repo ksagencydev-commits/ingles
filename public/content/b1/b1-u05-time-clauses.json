@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u05-time-clauses",
+  "level": "B1",
+  "unit": "b1-u05",
+  "title": "Future Time Clauses",
+  "pt": "Etapas de uma entrega",
+  "objectives": [
+    "Ligar eventos futuros",
+    "Expressar limites"
+  ],
+  "requires": [
+    "b1-u05-schedule"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3c5519eff5434c58",
+      "title": "Para que serve",
+      "body": "I'll call when the parcel arrives conecta uma decisão futura a um evento que determina o momento da ligação. Em português dizemos quando chegar. Em inglês usamos presente após when nessa oração temporal."
+    },
+    {
+      "version": 1,
+      "id": "r-8eddbb22c0c1441d",
+      "title": "Como usar",
+      "body": "Combine will na ação principal com presente depois de before, after, until ou as soon as. Se começar pela oração temporal, separe com vírgula. As soon as it arrives, I'll call. Use until para marcar até quando algo continua."
+    },
+    {
+      "version": 1,
+      "id": "r-e818e831c7c64aca",
+      "title": "Compare e pratique",
+      "body": "When will it arrive? pergunta diretamente pela hora e aceita will. Compare com I'll wait until it arrives. Em I don't know when it will arrive, when introduz uma pergunta indireta e não determina quando a ação de saber acontece."
+    }
+  ],
+  "table": [
+    [
+      "momento",
+      "I'll call when I arrive."
+    ],
+    [
+      "limite",
+      "Wait until I return."
+    ],
+    [
+      "pergunta",
+      "When will you return?"
+    ]
+  ],
+  "summary": "Em orações temporais futuras use presente para o evento de referência.",
+  "mistakes": [
+    "Evite when it will arrive após I'll call.",
+    "Não confunda until com by."
+  ],
+  "expressions": [
+    "as soon as",
+    "once we arrive"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-1d1b0a9881644a0c",
+      "en": "I'll text when the parcel arrives.",
+      "pt": "Vou mandar mensagem quando a encomenda chegar."
+    },
+    {
+      "version": 1,
+      "id": "r-03313eff55124f5e",
+      "en": "We'll dispatch it after you pay.",
+      "pt": "Vamos despachar após o pagamento."
+    },
+    {
+      "version": 1,
+      "id": "r-922de1052894405f",
+      "en": "Keep the receipt until I return.",
+      "pt": "Guarde o recibo até eu voltar."
+    },
+    {
+      "version": 1,
+      "id": "r-f5fa076f85674cd6",
+      "en": "Wait until the courier calls.",
+      "pt": "Espere até o entregador ligar."
+    },
+    {
+      "version": 1,
+      "id": "r-8ab169aead134a4e",
+      "en": "Check it before you seal it.",
+      "pt": "Confira antes de lacrar."
+    },
+    {
+      "version": 1,
+      "id": "r-df89e9be0fe94dfc",
+      "en": "I'll inspect it once it arrives.",
+      "pt": "Vou inspecionar assim que chegar."
+    },
+    {
+      "version": 1,
+      "id": "r-ec29eee09ff14f6b",
+      "en": "We'll notify you when it ships.",
+      "pt": "Avisaremos quando sair."
+    },
+    {
+      "version": 1,
+      "id": "r-ca3763fd288f40bc",
+      "en": "Call before you leave the warehouse.",
+      "pt": "Ligue antes de sair do armazém."
+    },
+    {
+      "version": 1,
+      "id": "r-ac8f7173d8b5451a",
+      "en": "I'll help after you unpack.",
+      "pt": "Vou ajudar depois que desembalar."
+    },
+    {
+      "version": 1,
+      "id": "r-4f29b0aa61ba497b",
+      "en": "We'll issue a refund once we check it.",
+      "pt": "Faremos o reembolso assim que conferirmos."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-8d7d8e988bd047d6",
+      "level": "B1",
+      "en": "parcel",
+      "pt": "encomenda",
+      "definition": "Pacote enviado.",
+      "pronunciation": "pár-sol",
+      "ipa": "/ˈpɑrsəl/",
+      "pos": "substantivo",
+      "category": "Future Time Clauses",
+      "example": "r-1d1b0a9881644a0c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "parcel"
+      ],
+      "collocation": "deliver a parcel",
+      "usage": "Pacote enviado.",
+      "error": "Use an apenas antes de som vocálico.",
+      "tts": "parcel"
+    },
+    {
+      "version": 1,
+      "id": "r-335e39e60dcf4734",
+      "level": "B1",
+      "en": "dispatch",
+      "pt": "despachar",
+      "definition": "Enviar mercadorias.",
+      "pronunciation": "dis-pétch",
+      "ipa": "/dɪˈspætʃ/",
+      "pos": "verbo",
+      "category": "Future Time Clauses",
+      "example": "r-03313eff55124f5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "dispatch"
+      ],
+      "collocation": "dispatch goods",
+      "usage": "Enviar mercadorias.",
+      "error": "Não implica recebimento.",
+      "tts": "dispatch"
+    },
+    {
+      "version": 1,
+      "id": "r-827ecabb67da4729",
+      "level": "B1",
+      "en": "receipt",
+      "pt": "recibo",
+      "definition": "Prova de compra.",
+      "pronunciation": "ri-sít",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "substantivo",
+      "category": "Future Time Clauses",
+      "example": "r-922de1052894405f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receipt"
+      ],
+      "collocation": "keep a receipt",
+      "usage": "Prova de compra.",
+      "error": "O p é mudo.",
+      "tts": "receipt"
+    },
+    {
+      "version": 1,
+      "id": "r-5f274ee60e0140e6",
+      "level": "B1",
+      "en": "courier",
+      "pt": "entregador",
+      "definition": "Pessoa que transporta pacotes.",
+      "pronunciation": "cú-ri-er",
+      "ipa": "/ˈkʊriər/",
+      "pos": "substantivo",
+      "category": "Future Time Clauses",
+      "example": "r-f5fa076f85674cd6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "courier"
+      ],
+      "collocation": "bike courier",
+      "usage": "Pessoa que transporta pacotes.",
+      "error": "Evite confundir com career.",
+      "tts": "courier"
+    },
+    {
+      "version": 1,
+      "id": "r-8d8ad2c0d1fb421d",
+      "level": "B1",
+      "en": "seal",
+      "pt": "lacrar",
+      "definition": "Fechar para proteger.",
+      "pronunciation": "síl",
+      "ipa": "/siːl/",
+      "pos": "verbo",
+      "category": "Future Time Clauses",
+      "example": "r-8ab169aead134a4e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seal"
+      ],
+      "collocation": "seal a box",
+      "usage": "Fechar para proteger.",
+      "error": "Seal aqui é verbo.",
+      "tts": "seal"
+    },
+    {
+      "version": 1,
+      "id": "r-37647d02b2064242",
+      "level": "B1",
+      "en": "inspect",
+      "pt": "inspecionar",
+      "definition": "Examinar o estado.",
+      "pronunciation": "in-spékt",
+      "ipa": "/ɪnˈspɛkt/",
+      "pos": "verbo",
+      "category": "Future Time Clauses",
+      "example": "r-df89e9be0fe94dfc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inspect"
+      ],
+      "collocation": "inspect goods",
+      "usage": "Examinar o estado.",
+      "error": "Use objeto direto.",
+      "tts": "inspect"
+    },
+    {
+      "version": 1,
+      "id": "r-4cf8b3f3d0574a4f",
+      "level": "B1",
+      "en": "notify",
+      "pt": "avisar",
+      "definition": "Comunicar formalmente.",
+      "pronunciation": "nôu-ti-fai",
+      "ipa": "/ˈnoʊtɪfaɪ/",
+      "pos": "verbo",
+      "category": "Future Time Clauses",
+      "example": "r-ec29eee09ff14f6b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notify"
+      ],
+      "collocation": "notify someone",
+      "usage": "Comunicar formalmente.",
+      "error": "Não ponha to antes da pessoa.",
+      "tts": "notify"
+    },
+    {
+      "version": 1,
+      "id": "r-5d52ddb3c7784ac9",
+      "level": "B1",
+      "en": "warehouse",
+      "pt": "armazém",
+      "definition": "Local de estoque.",
+      "pronunciation": "uér-haus",
+      "ipa": "/ˈwɛrhaʊs/",
+      "pos": "substantivo",
+      "category": "Future Time Clauses",
+      "example": "r-ca3763fd288f40bc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "warehouse"
+      ],
+      "collocation": "leave the warehouse",
+      "usage": "Local de estoque.",
+      "error": "Não confunda com house isolado.",
+      "tts": "warehouse"
+    },
+    {
+      "version": 1,
+      "id": "r-61eda0d607ab4b6e",
+      "level": "B1",
+      "en": "unpack",
+      "pt": "desembalar",
+      "definition": "Retirar da embalagem.",
+      "pronunciation": "an-pék",
+      "ipa": "/ʌnˈpæk/",
+      "pos": "verbo",
+      "category": "Future Time Clauses",
+      "example": "r-ac8f7173d8b5451a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unpack"
+      ],
+      "collocation": "unpack a parcel",
+      "usage": "Retirar da embalagem.",
+      "error": "Un indica reversão.",
+      "tts": "unpack"
+    },
+    {
+      "version": 1,
+      "id": "r-b3b887a6e03747ca",
+      "level": "B1",
+      "en": "refund",
+      "pt": "reembolso",
+      "definition": "Devolução do dinheiro.",
+      "pronunciation": "rí-fand",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "substantivo",
+      "category": "Future Time Clauses",
+      "example": "r-4f29b0aa61ba497b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refund"
+      ],
+      "collocation": "issue a refund",
+      "usage": "Devolução do dinheiro.",
+      "error": "Acentue o início no substantivo.",
+      "tts": "refund"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-48863e66c3ba4b9d",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-8d7d8e988bd047d6",
+      "example": "r-1d1b0a9881644a0c",
+      "front": "parcel",
+      "back": "encomenda",
+      "category": "Future Time Clauses",
+      "why": "Pacote enviado."
+    },
+    {
+      "version": 1,
+      "id": "r-b8c06b7d5c26487e",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-335e39e60dcf4734",
+      "example": "r-03313eff55124f5e",
+      "front": "dispatch",
+      "back": "despachar",
+      "category": "Future Time Clauses",
+      "why": "Enviar mercadorias."
+    },
+    {
+      "version": 1,
+      "id": "r-495a427daad54646",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-827ecabb67da4729",
+      "example": "r-922de1052894405f",
+      "front": "receipt",
+      "back": "recibo",
+      "category": "Future Time Clauses",
+      "why": "Prova de compra."
+    },
+    {
+      "version": 1,
+      "id": "r-cb1a9a2dd68e4e63",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-5f274ee60e0140e6",
+      "example": "r-f5fa076f85674cd6",
+      "front": "courier",
+      "back": "entregador",
+      "category": "Future Time Clauses",
+      "why": "Pessoa que transporta pacotes."
+    },
+    {
+      "version": 1,
+      "id": "r-43736efac7af4beb",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-8d8ad2c0d1fb421d",
+      "example": "r-8ab169aead134a4e",
+      "front": "seal",
+      "back": "lacrar",
+      "category": "Future Time Clauses",
+      "why": "Fechar para proteger."
+    },
+    {
+      "version": 1,
+      "id": "r-6ed1d67b21cb4202",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-37647d02b2064242",
+      "example": "r-df89e9be0fe94dfc",
+      "front": "inspect",
+      "back": "inspecionar",
+      "category": "Future Time Clauses",
+      "why": "Examinar o estado."
+    },
+    {
+      "version": 1,
+      "id": "r-c3a5e1cd82d747f5",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-4cf8b3f3d0574a4f",
+      "example": "r-ec29eee09ff14f6b",
+      "front": "notify",
+      "back": "avisar",
+      "category": "Future Time Clauses",
+      "why": "Comunicar formalmente."
+    },
+    {
+      "version": 1,
+      "id": "r-ae79e4662a184377",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-5d52ddb3c7784ac9",
+      "example": "r-ca3763fd288f40bc",
+      "front": "warehouse",
+      "back": "armazém",
+      "category": "Future Time Clauses",
+      "why": "Local de estoque."
+    },
+    {
+      "version": 1,
+      "id": "r-33e5e5b1a1a64485",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-61eda0d607ab4b6e",
+      "example": "r-ac8f7173d8b5451a",
+      "front": "unpack",
+      "back": "desembalar",
+      "category": "Future Time Clauses",
+      "why": "Retirar da embalagem."
+    },
+    {
+      "version": 1,
+      "id": "r-2a17bcda136d4227",
+      "level": "B1",
+      "lesson": "b1-u05-time-clauses",
+      "word": "r-b3b887a6e03747ca",
+      "example": "r-4f29b0aa61ba497b",
+      "front": "refund",
+      "back": "reembolso",
+      "category": "Future Time Clauses",
+      "why": "Devolução do dinheiro."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-f662c0d4630a453d",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escolha",
+      "prompt": "I'll sign when the courier ___.",
+      "difficulty": 2,
+      "options": [
+        "will arrive",
+        "arrives",
+        "arriving"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-309625c6c84344eb",
+        "value": "arrives",
+        "variants": [],
+        "why": "Use presente temporal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time-clauses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5967cc1861f34dcf",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escolha",
+      "prompt": "As soon as I ___ home, I'll call.",
+      "difficulty": 2,
+      "options": [
+        "gets",
+        "get",
+        "will get"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b62dfe7ad608451a",
+        "value": "get",
+        "variants": [],
+        "why": "I pede get."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time-clauses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-45ff4169f3084a31",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escolha",
+      "prompt": "Which asks about arrival directly?",
+      "difficulty": 2,
+      "options": [
+        "When will it arrive?",
+        "When it arrives.",
+        "Until it arrives."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1250cd3e7beb4174",
+        "value": "When will it arrive?",
+        "variants": [],
+        "why": "Pergunta direta aceita will."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time-clauses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7ec27b31b374bb8",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escolha",
+      "prompt": "Don't unpack it ___ I arrive. Espere até lá.",
+      "difficulty": 2,
+      "options": [
+        "after",
+        "until",
+        "while"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9b5dda027a0d477a",
+        "value": "until",
+        "variants": [],
+        "why": "Until marca o limite."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time-clauses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f2250f69a07d44d9",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escolha",
+      "prompt": "Before she ___ the parcel, she'll weigh it.",
+      "difficulty": 2,
+      "options": [
+        "seal",
+        "seals",
+        "will seal"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4b56e6c1fc3942a6",
+        "value": "seals",
+        "variants": [],
+        "why": "She exige s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "time-clauses",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9dc7cb017554678",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Lacuna",
+      "prompt": "After he ___ (inspect) it, he'll sign.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d5db80532854286",
+        "value": "inspects",
+        "variants": [],
+        "why": "Use presente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time-clauses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-00167fb8a31146ba",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Lacuna",
+      "prompt": "Once they ___ (pay), we'll dispatch it.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a3e5fdf071a54870",
+        "value": "pay",
+        "variants": [],
+        "why": "They pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time-clauses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a66e10f5dd884cde",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Lacuna",
+      "prompt": "Wait until the light ___ (turn) green.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8803538365e24dbd",
+        "value": "turns",
+        "variants": [],
+        "why": "Light é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time-clauses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dc636e1382264991",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Lacuna",
+      "prompt": "I'll write before I ___ (leave).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6696c3a134a341ba",
+        "value": "leave",
+        "variants": [],
+        "why": "Evite will após before."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "time-clauses",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-678a8141ba3a4b22",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escrita",
+      "prompt": "Corrija I'll call when he will return.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-683195d3aa7d4ea1",
+        "value": "I'll call when he returns.",
+        "variants": [
+          "I will call when he returns."
+        ],
+        "why": "Returns na temporal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time-clauses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d5370fe13f848ca",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escrita",
+      "prompt": "Comece I'll pay after you check it com After.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c39acbaaf7f74a1e",
+        "value": "After you check it, I'll pay.",
+        "variants": [
+          "After you check it, I will pay."
+        ],
+        "why": "Mova a oração inteira."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time-clauses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-59b09ff39d974d26",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Escrita",
+      "prompt": "Faça pergunta direta de The parcel will arrive tomorrow trocando tomorrow por when.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68e4ddb50e574ed4",
+        "value": "When will the parcel arrive?",
+        "variants": [],
+        "why": "Inverta will e sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "time-clauses",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-62d4d4f1e6254514",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Tradução",
+      "prompt": "Traduza usando when — Vou ligar quando chegar em casa.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce32d7de16994c4a",
+        "value": "I'll call when I get home.",
+        "variants": [
+          "I will call when I get home."
+        ],
+        "why": "Use get home sem to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time-clauses",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4e1f79fab96c4c9a",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Tradução",
+      "prompt": "Traduza — Wait until I call.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b96bdd08237848e7",
+        "value": "Espere até eu ligar.",
+        "variants": [
+          "Aguarde até eu ligar."
+        ],
+        "why": "A ordem vale até a ligação."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time-clauses",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8d47431394d4eb5",
+      "level": "B1",
+      "unit": "b1-u05",
+      "lesson": "b1-u05-time-clauses",
+      "kind": "Tradução",
+      "prompt": "Traduza usando before — Confira antes de pagar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-01ade1449c8244ce",
+        "value": "Check before you pay.",
+        "variants": [
+          "Check it before you pay."
+        ],
+        "why": "Use presente com you."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "time-clauses",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-268a355d6c574c0b",
+    "en": "We'll inspect the parcel before we sign. If anything is missing, we'll notify the seller as soon as possible.",
+    "pt": "Vamos inspecionar a encomenda antes de assinar. Se faltar algo, avisaremos o vendedor assim que possível."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-9109bd1f9aae4a91",
+    "level": "B1",
+    "title": "Returns",
+    "en": "Keep the receipt until your refund appears in your account. We'll email you as soon as the warehouse receives your return. The money may take another week.",
+    "pt": "Guarde o recibo até o reembolso aparecer na conta. Enviaremos um e-mail assim que o armazém receber sua devolução. O dinheiro pode levar mais uma semana.",
+    "question": "O e-mail garante que o dinheiro já entrou?",
+    "answer": {
+      "version": 1,
+      "id": "r-713cc2edebfb4f8e",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "A mensagem confirma recebimento do item."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A mensagem confirma recebimento do item.",
+    "minutes": 1,
+    "vocabulary": [
+      "parcel",
+      "dispatch",
+      "receipt",
+      "courier",
+      "seal",
+      "inspect",
+      "notify",
+      "warehouse",
+      "unpack",
+      "refund"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-62c64038cc374289",
+    "level": "B1",
+    "en": "I'll text you once the courier leaves. Please stay inside until then.",
+    "pt": "Mandarei mensagem quando o entregador sair. Fique dentro até lá.",
+    "question": "Quem precisa sair primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-6a07ed3e7560423e",
+      "value": "O entregador.",
+      "variants": [
+        "Entregador.",
+        "The courier."
+      ],
+      "why": "Once introduz a saída."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-7a9c90ae4419440d",
+    "level": "B1",
+    "prompt": "Explique dois passos após receber um pacote.",
+    "en": "When it arrives, I'll open it. I'll call you after I inspect it.",
+    "pt": "Quando chegar, vou abrir. Ligarei depois de inspecionar.",
+    "criteria": [
+      "Use dois conectores",
+      "Mantenha presente nas temporais"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "parcel",
+      "dispatch",
+      "receipt",
+      "courier",
+      "seal",
+      "inspect",
+      "notify",
+      "warehouse",
+      "unpack",
+      "refund"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-e2a47cd782b24e8e",
+    "level": "B1",
+    "context": "Entrega",
+    "objective": "Ligar eventos futuros;Expressar limites",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-136f797ff8964150",
+        "en": "When will you pay?",
+        "pt": "Quando vai pagar?",
+        "speaker": "A",
+        "next": [
+          "r-52835684153840df"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-52835684153840df",
+        "en": "After I check the order.",
+        "pt": "Depois de conferir o pedido.",
+        "speaker": "B",
+        "next": [
+          "r-3d39173c93734fff"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3d39173c93734fff",
+        "en": "Will you need help?",
+        "pt": "Vai precisar de ajuda?",
+        "speaker": "A",
+        "next": [
+          "r-e7089d112c39459f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e7089d112c39459f",
+        "en": "I'll ask if I do.",
+        "pt": "Vou pedir se precisar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u05-time-clauses-exam",
+    "level": "B1",
+    "target": "b1-u05-time-clauses",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-f42de64211f64b99",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "I'll wait until the shop ___ (open).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-37fac0c341134b0b",
+          "value": "opens",
+          "variants": [],
+          "why": "Shop é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ca650358c6b6408f",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz recibo com r?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f57139400e3e44f0",
+          "value": "receipt",
+          "variants": [],
+          "why": "O p não soa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-63816b2e9414446a",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I'll call before I pay. O que vem primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-805d9f19797f4b29",
+          "value": "A ligação.",
+          "variants": [
+            "Ligação.",
+            "Ligar."
+          ],
+          "why": "Before marca a ordem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ec32c5a16b1c4ab2",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Faça uma promessa usando as soon as.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a4ea7977015741b3",
+          "value": "I'll write as soon as I arrive.",
+          "variants": [],
+          "why": "Use presente depois do conector."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-d7c675ca63a5470f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Call before you leave.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a8fe26b4960b4761",
+          "value": "Ligue antes de sair.",
+          "variants": [
+            "Ligue antes de ir embora."
+          ],
+          "why": "Before situa a ligação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a6bea30d329241b9",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que será enviado após o pagamento?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b2c7c63fa6eb4227",
+          "value": "O livro.",
+          "variants": [
+            "Livro."
+          ],
+          "why": "Book é o objeto."
+        },
+        "source": "We'll send the book after you pay."
+      },
+      {
+        "version": 1,
+        "id": "r-8fedbe4b070d4344",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça para alguém esperar até sua volta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-514cc839078d4010",
+          "value": "Please wait until I return.",
+          "variants": [],
+          "why": "Use until e presente."
+        }
+      }
+    ]
+  }
+}

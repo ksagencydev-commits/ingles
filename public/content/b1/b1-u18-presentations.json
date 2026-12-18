@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "b1-u18-presentations",
+  "level": "B1",
+  "unit": "b1-u18",
+  "title": "Presentations",
+  "pt": "Apresentação de projeto",
+  "objectives": [
+    "Sinalizar etapas",
+    "Explicar dados"
+  ],
+  "requires": [
+    "b1-u18-complaints"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-8403ab012fae440b",
+      "title": "Para que serve",
+      "body": "Today I'll show you how we reduced waiting times apresenta o benefício antes dos detalhes. Para dar um mapa da fala, use First, I'll describe the problem. Then I'll show you the results."
+    },
+    {
+      "version": 1,
+      "id": "r-6d57161f259b4080",
+      "title": "Como usar",
+      "body": "Ao mostrar dados, diga Sales rose from 20 to 30 para indicar início e fim. Sales rose by 10 expressa a diferença. Ao mudar de tema, Let's move on to costs ajuda quem escuta sem ver as anotações."
+    },
+    {
+      "version": 1,
+      "id": "r-547d17eca3644c9b",
+      "title": "Compare e pratique",
+      "body": "Em vez de ler cada número em voz alta, destaque uma comparação e explique o que ela significa. Termine com To sum up e a ideia principal. Are there any questions? convida à participação sem pressupor dúvidas."
+    }
+  ],
+  "table": [
+    [
+      "first",
+      "primeiro"
+    ],
+    [
+      "moving on to",
+      "passando para"
+    ],
+    [
+      "as you can see",
+      "como podem ver"
+    ],
+    [
+      "to sum up",
+      "resumindo"
+    ]
+  ],
+  "summary": "Anuncie objetivo, guie a comparação e feche com uma conclusão.",
+  "mistakes": [
+    "Não confunda rose by com rose to.",
+    "Não use explain you sem to antes de you."
+  ],
+  "expressions": [
+    "let's move on",
+    "the key point",
+    "any questions"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-689a78e28c784424",
+      "en": "The audience asked questions.",
+      "pt": "O público fez perguntas."
+    },
+    {
+      "version": 1,
+      "id": "r-4e3f4f96bd0b4ef8",
+      "en": "Look at the next slide.",
+      "pt": "Vejam o próximo slide."
+    },
+    {
+      "version": 1,
+      "id": "r-3479b3ecca124b8d",
+      "en": "This chart shows sales.",
+      "pt": "Este gráfico mostra vendas."
+    },
+    {
+      "version": 1,
+      "id": "r-e4c8d9c396a14ec6",
+      "en": "These figures are recent.",
+      "pt": "Estes números são recentes."
+    },
+    {
+      "version": 1,
+      "id": "r-9151e87ae27f463b",
+      "en": "Sales rose by ten units.",
+      "pt": "Vendas subiram dez unidades."
+    },
+    {
+      "version": 1,
+      "id": "r-d2ba01bbe7674d03",
+      "en": "Costs fell in June.",
+      "pt": "Custos caíram em junho."
+    },
+    {
+      "version": 1,
+      "id": "r-ddad7c71b7a44474",
+      "en": "I'd like to highlight one result.",
+      "pt": "Queria destacar um resultado."
+    },
+    {
+      "version": 1,
+      "id": "r-7207aaecfd2a46f9",
+      "en": "I'll outline our plan.",
+      "pt": "Vou apresentar nosso plano em linhas gerais."
+    },
+    {
+      "version": 1,
+      "id": "r-c5c7b104336f4e14",
+      "en": "Let me explain briefly.",
+      "pt": "Deixe-me explicar brevemente."
+    },
+    {
+      "version": 1,
+      "id": "r-f92f7e3142a24cc4",
+      "en": "What conclusion can we draw?",
+      "pt": "Que conclusão podemos tirar?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-354b66aa2bea4605",
+      "level": "B1",
+      "en": "audience",
+      "pt": "público",
+      "definition": "Quem assiste.",
+      "pronunciation": "ó-di-ans",
+      "ipa": "/ˈɔdiəns/",
+      "pos": "substantivo",
+      "category": "Presentations",
+      "example": "r-689a78e28c784424",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "audience"
+      ],
+      "collocation": "large audience",
+      "usage": "Quem assiste.",
+      "error": "Não significa só audiência judicial.",
+      "tts": "audience"
+    },
+    {
+      "version": 1,
+      "id": "r-ca65a444a88b483f",
+      "level": "B1",
+      "en": "slide",
+      "pt": "slide",
+      "definition": "Tela da apresentação.",
+      "pronunciation": "sláid",
+      "ipa": "/slaɪd/",
+      "pos": "substantivo",
+      "category": "Presentations",
+      "example": "r-4e3f4f96bd0b4ef8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slide"
+      ],
+      "collocation": "next slide",
+      "usage": "Tela da apresentação.",
+      "error": "Também escorregador.",
+      "tts": "slide"
+    },
+    {
+      "version": 1,
+      "id": "r-398ee7eb047b42d8",
+      "level": "B1",
+      "en": "chart",
+      "pt": "gráfico",
+      "definition": "Dados em imagem.",
+      "pronunciation": "tchárt",
+      "ipa": "/tʃɑrt/",
+      "pos": "substantivo",
+      "category": "Presentations",
+      "example": "r-3479b3ecca124b8d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chart"
+      ],
+      "collocation": "bar chart",
+      "usage": "Dados em imagem.",
+      "error": "Não é carta.",
+      "tts": "chart"
+    },
+    {
+      "version": 1,
+      "id": "r-8c2eb1480b3d4c7c",
+      "level": "B1",
+      "en": "figure",
+      "pt": "número",
+      "definition": "Dado numérico.",
+      "pronunciation": "fí-guer",
+      "ipa": "/ˈfɪɡjɚ/",
+      "pos": "substantivo",
+      "category": "Presentations",
+      "example": "r-e4c8d9c396a14ec6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "figure"
+      ],
+      "collocation": "latest figures",
+      "usage": "Dado numérico.",
+      "error": "Não é só figura.",
+      "tts": "figure"
+    },
+    {
+      "version": 1,
+      "id": "r-a40bd54d0d1f48d0",
+      "level": "B1",
+      "en": "rise",
+      "pt": "subir",
+      "definition": "Aumentar sem objeto.",
+      "pronunciation": "ráiz",
+      "ipa": "/raɪz/",
+      "pos": "verbo",
+      "category": "Presentations",
+      "example": "r-9151e87ae27f463b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "rise"
+      ],
+      "collocation": "prices rise",
+      "usage": "Aumentar sem objeto.",
+      "error": "Passado rose.",
+      "tts": "rise"
+    },
+    {
+      "version": 1,
+      "id": "r-cf604e80077244bf",
+      "level": "B1",
+      "en": "fall",
+      "pt": "cair",
+      "definition": "Diminuir.",
+      "pronunciation": "fól",
+      "ipa": "/fɔl/",
+      "pos": "verbo",
+      "category": "Presentations",
+      "example": "r-d2ba01bbe7674d03",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fall"
+      ],
+      "collocation": "costs fall",
+      "usage": "Diminuir.",
+      "error": "Passado fell.",
+      "tts": "fall"
+    },
+    {
+      "version": 1,
+      "id": "r-b8a2bfdef00e4651",
+      "level": "B1",
+      "en": "highlight",
+      "pt": "destacar",
+      "definition": "Chamar atenção.",
+      "pronunciation": "hái-lait",
+      "ipa": "/ˈhaɪlaɪt/",
+      "pos": "verbo",
+      "category": "Presentations",
+      "example": "r-ddad7c71b7a44474",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "highlight"
+      ],
+      "collocation": "highlight a result",
+      "usage": "Chamar atenção.",
+      "error": "Não exige cor.",
+      "tts": "highlight"
+    },
+    {
+      "version": 1,
+      "id": "r-bad5f1d8643d4ce3",
+      "level": "B1",
+      "en": "outline",
+      "pt": "apresentar em linhas gerais",
+      "definition": "Resumir estrutura.",
+      "pronunciation": "áut-lain",
+      "ipa": "/ˈaʊtlaɪn/",
+      "pos": "verbo",
+      "category": "Presentations",
+      "example": "r-7207aaecfd2a46f9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outline"
+      ],
+      "collocation": "outline a plan",
+      "usage": "Resumir estrutura.",
+      "error": "Não exige detalhes.",
+      "tts": "outline"
+    },
+    {
+      "version": 1,
+      "id": "r-8b72767614a74f22",
+      "level": "B1",
+      "en": "briefly",
+      "pt": "brevemente",
+      "definition": "Em poucas palavras.",
+      "pronunciation": "bríf-li",
+      "ipa": "/ˈbrifli/",
+      "pos": "advérbio",
+      "category": "Presentations",
+      "example": "r-c5c7b104336f4e14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "briefly"
+      ],
+      "collocation": "explain briefly",
+      "usage": "Em poucas palavras.",
+      "error": "Brief é adjetivo.",
+      "tts": "briefly"
+    },
+    {
+      "version": 1,
+      "id": "r-59b4d7f9fe88488c",
+      "level": "B1",
+      "en": "conclusion",
+      "pt": "conclusão",
+      "definition": "Resultado de raciocínio.",
+      "pronunciation": "can-clú-jan",
+      "ipa": "/kənˈkluʒən/",
+      "pos": "substantivo",
+      "category": "Presentations",
+      "example": "r-f92f7e3142a24cc4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "conclusion"
+      ],
+      "collocation": "draw a conclusion",
+      "usage": "Resultado de raciocínio.",
+      "error": "Conclude é verbo.",
+      "tts": "conclusion"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-4cee57273f49432f",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-354b66aa2bea4605",
+      "example": "r-689a78e28c784424",
+      "front": "audience",
+      "back": "público",
+      "category": "Presentations",
+      "why": "Quem assiste."
+    },
+    {
+      "version": 1,
+      "id": "r-6f0c7ce5d1474122",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-ca65a444a88b483f",
+      "example": "r-4e3f4f96bd0b4ef8",
+      "front": "slide",
+      "back": "slide",
+      "category": "Presentations",
+      "why": "Tela da apresentação."
+    },
+    {
+      "version": 1,
+      "id": "r-2e786457384c4d16",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-398ee7eb047b42d8",
+      "example": "r-3479b3ecca124b8d",
+      "front": "chart",
+      "back": "gráfico",
+      "category": "Presentations",
+      "why": "Dados em imagem."
+    },
+    {
+      "version": 1,
+      "id": "r-99c2a3180e2d4678",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-8c2eb1480b3d4c7c",
+      "example": "r-e4c8d9c396a14ec6",
+      "front": "figure",
+      "back": "número",
+      "category": "Presentations",
+      "why": "Dado numérico."
+    },
+    {
+      "version": 1,
+      "id": "r-8c877235cde249d9",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-a40bd54d0d1f48d0",
+      "example": "r-9151e87ae27f463b",
+      "front": "rise",
+      "back": "subir",
+      "category": "Presentations",
+      "why": "Aumentar sem objeto."
+    },
+    {
+      "version": 1,
+      "id": "r-ed4f2fc48b954f35",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-cf604e80077244bf",
+      "example": "r-d2ba01bbe7674d03",
+      "front": "fall",
+      "back": "cair",
+      "category": "Presentations",
+      "why": "Diminuir."
+    },
+    {
+      "version": 1,
+      "id": "r-6e814e4b426a4091",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-b8a2bfdef00e4651",
+      "example": "r-ddad7c71b7a44474",
+      "front": "highlight",
+      "back": "destacar",
+      "category": "Presentations",
+      "why": "Chamar atenção."
+    },
+    {
+      "version": 1,
+      "id": "r-f57025c578894a04",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-bad5f1d8643d4ce3",
+      "example": "r-7207aaecfd2a46f9",
+      "front": "outline",
+      "back": "apresentar em linhas gerais",
+      "category": "Presentations",
+      "why": "Resumir estrutura."
+    },
+    {
+      "version": 1,
+      "id": "r-c28ceef4924647e2",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-8b72767614a74f22",
+      "example": "r-c5c7b104336f4e14",
+      "front": "briefly",
+      "back": "brevemente",
+      "category": "Presentations",
+      "why": "Em poucas palavras."
+    },
+    {
+      "version": 1,
+      "id": "r-63a4e05729604e9f",
+      "level": "B1",
+      "lesson": "b1-u18-presentations",
+      "word": "r-59b4d7f9fe88488c",
+      "example": "r-f92f7e3142a24cc4",
+      "front": "conclusion",
+      "back": "conclusão",
+      "category": "Presentations",
+      "why": "Resultado de raciocínio."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-7eca165daca04bbb",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escolha",
+      "prompt": "Sales rose from ten ___ fifteen.",
+      "difficulty": 2,
+      "options": [
+        "by",
+        "to",
+        "for"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-280a90f4c4f143d5",
+        "value": "to",
+        "variants": [],
+        "why": "Valor final."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "presentations",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7f86d03233234732",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escolha",
+      "prompt": "Sales rose from ten to fifteen. They rose ___ five.",
+      "difficulty": 2,
+      "options": [
+        "by",
+        "to",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-914550a929384adb",
+        "value": "by",
+        "variants": [],
+        "why": "Diferença."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "presentations",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f6595215f3e9467f",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escolha",
+      "prompt": "Qual expressão anuncia fechamento?",
+      "difficulty": 2,
+      "options": [
+        "First",
+        "Moving on",
+        "To sum up"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8fe41efa0ed84442",
+        "value": "To sum up",
+        "variants": [],
+        "why": "Resumo final."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "presentations",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7b3224ac2484c2d",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escolha",
+      "prompt": "Let me ___ the plan.",
+      "difficulty": 2,
+      "options": [
+        "outlining",
+        "outline",
+        "outlined"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cd1fd11797214d43",
+        "value": "outline",
+        "variants": [],
+        "why": "Let me pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "presentations",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9fc8f8fd07cb429a",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escolha",
+      "prompt": "Qual pergunta convida o público a participar?",
+      "difficulty": 2,
+      "options": [
+        "Are there any questions?",
+        "Who am I?",
+        "Is this my slide?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-236f8b02be32471d",
+        "value": "Are there any questions?",
+        "variants": [],
+        "why": "Pergunta aberta ao grupo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "presentations",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ad821f0a24ef479c",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Lacuna",
+      "prompt": "Costs ___ (fall) last year.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-935a443189424cf5",
+        "value": "fell",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "presentations",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0198aed7a07f4c0e",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Lacuna",
+      "prompt": "Demand ___ (rise) last month.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-108b7ef4eb874c9c",
+        "value": "rose",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "presentations",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ffd90ff3b52b4fb4",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Lacuna",
+      "prompt": "Let's move ___ to results.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a219f608ddd146ec",
+        "value": "on",
+        "variants": [],
+        "why": "Move on to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "presentations",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8d10624da3334edc",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Lacuna",
+      "prompt": "Use brief como advérbio em I'll explain ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e194250aef664438",
+        "value": "briefly",
+        "variants": [],
+        "why": "Acrescente ly."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "presentations",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f545fe1d186445a6",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escrita",
+      "prompt": "Corrija I'll explain you the chart colocando you no fim.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-06987bb3ee7943f7",
+        "value": "I'll explain the chart to you.",
+        "variants": [],
+        "why": "Use to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "presentations",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a5012f6d6f5d44c7",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escrita",
+      "prompt": "Reescreva Sales rose from 30 to 38 com by e algarismo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e31303289abe42c6",
+        "value": "Sales rose by 8.",
+        "variants": [],
+        "why": "Diferença de oito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "presentations",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4704eb4441c4781",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Escrita",
+      "prompt": "Expanda I'll outline the problem.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1d4fcd4b6f2b4f39",
+        "value": "I will outline the problem.",
+        "variants": [],
+        "why": "Will indica próxima etapa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "presentations",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c15a249f46a4810",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Tradução",
+      "prompt": "Traduza — Look at the next slide.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-91462fa5515444da",
+        "value": "Veja o próximo slide.",
+        "variants": [
+          "Vejam o próximo slide.",
+          "Olhe para o próximo slide."
+        ],
+        "why": "Imperativo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "presentations",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a1ff2219189940d8",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Tradução",
+      "prompt": "Traduza com fall — Os custos caíram.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6200f6a8f68f4084",
+        "value": "Costs fell.",
+        "variants": [
+          "The costs fell."
+        ],
+        "why": "Passado irregular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "presentations",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-58d39a366d954baf",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-presentations",
+      "kind": "Tradução",
+      "prompt": "Traduza — Are there any questions?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-819f70e805bb45f0",
+        "value": "Há alguma pergunta?",
+        "variants": [
+          "Alguma pergunta?",
+          "Há perguntas?"
+        ],
+        "why": "Convite ao público."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "presentations",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5c1fff56a6f34a32",
+    "en": "As you can see, waiting times fell from twelve minutes to eight after we opened a second desk.",
+    "pt": "Como podem ver, o tempo de espera caiu de doze minutos para oito depois que abrimos um segundo balcão."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-88b2c1ee95be4422",
+    "level": "B1",
+    "title": "A shorter queue",
+    "en": "Our chart shows that daily visitors rose from fifty to seventy. At the same time, waiting times fell. We added a second desk but kept the same opening hours. Next month we'll compare costs.",
+    "pt": "Nosso gráfico mostra que os visitantes diários passaram de cinquenta a setenta. Ao mesmo tempo, a espera caiu. Acrescentamos um segundo balcão, mas mantivemos o horário. No mês que vem compararemos custos.",
+    "question": "Quantos visitantes a mais por dia?",
+    "answer": {
+      "version": 1,
+      "id": "r-95899ae3e681400d",
+      "value": "Vinte.",
+      "variants": [
+        "20"
+      ],
+      "why": "Setenta menos cinquenta."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Setenta menos cinquenta.",
+    "minutes": 1,
+    "vocabulary": [
+      "audience",
+      "slide",
+      "chart",
+      "figure",
+      "rise",
+      "fall",
+      "highlight",
+      "outline",
+      "briefly",
+      "conclusion"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5a33e257d21c44af",
+    "level": "B1",
+    "en": "Sales rose by twelve units to reach fifty in May.",
+    "pt": "As vendas subiram doze unidades e atingiram cinquenta em maio.",
+    "question": "Qual foi o valor final?",
+    "answer": {
+      "version": 1,
+      "id": "r-c7a50f5fe1b84ba2",
+      "value": "Cinquenta.",
+      "variants": [
+        "50"
+      ],
+      "why": "To reach introduz o total."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-1919a6142a824d36",
+    "level": "B1",
+    "prompt": "Apresente uma mudança e conclua.",
+    "en": "Orders rose from ten to twenty. To sum up, demand doubled.",
+    "pt": "Pedidos passaram de dez para vinte. Resumindo, a demanda dobrou.",
+    "criteria": [
+      "Dê dois valores",
+      "Interprete a diferença"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "audience",
+      "slide",
+      "chart",
+      "figure",
+      "rise",
+      "fall",
+      "highlight",
+      "outline",
+      "briefly",
+      "conclusion"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-1b7ac211c4dd45fb",
+    "level": "B1",
+    "context": "Na apresentação",
+    "objective": "Sinalizar etapas;Explicar dados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8ee5035551e54d65",
+        "en": "Can you see the chart?",
+        "pt": "Conseguem ver o gráfico?",
+        "speaker": "A",
+        "next": [
+          "r-b7c25a56c8ff4ee5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b7c25a56c8ff4ee5",
+        "en": "Yes, but what changed?",
+        "pt": "Sim, mas o que mudou?",
+        "speaker": "B",
+        "next": [
+          "r-31a6c959b6fc4261"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-31a6c959b6fc4261",
+        "en": "Costs fell by half.",
+        "pt": "Os custos caíram pela metade.",
+        "speaker": "A",
+        "next": [
+          "r-9b53737e10e04bdd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9b53737e10e04bdd",
+        "en": "That's impressive.",
+        "pt": "Impressionante.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u18-presentations-exam",
+    "level": "B1",
+    "target": "b1-u18-presentations",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-94695b3ac91649a5",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Sales fell ___ 40 to 30.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bdb8af0480014bbe",
+          "value": "from",
+          "variants": [],
+          "why": "Indica valor inicial."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2a89711e92ed4185",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual o passado simples de rise?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ebccc9a4b7a044c2",
+          "value": "rose",
+          "variants": [],
+          "why": "Verbo irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-489fb5451aed413d",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Costs rose by ten. Sabemos o valor final?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9b7206c9a1284e3d",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "By indica variação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3d05eeb49c8643ad",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma abertura que apresente um objetivo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-45e3dd69380d4d2f",
+          "value": "Today I'll explain how we saved time.",
+          "variants": [],
+          "why": "Indique o propósito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a4230810ceef4f79",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — This chart shows sales.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f19654f053aa43f7",
+          "value": "Este gráfico mostra vendas.",
+          "variants": [
+            "Esse gráfico mostra as vendas.",
+            "Este gráfico mostra as vendas."
+          ],
+          "why": "Chart representa dados."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fea6a7a9fe2b459f",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quantas unidades a menos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-813f4a4bd8664e5d",
+          "value": "Cinco.",
+          "variants": [
+            "5"
+          ],
+          "why": "Fell by indica queda."
+        },
+        "source": "Orders fell by five, from thirty to twenty-five."
+      },
+      {
+        "version": 1,
+        "id": "r-1ec07022aeda426d",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Faça uma transição oral para o tema custos.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f8eb3422ade0403c",
+          "value": "Let's move on to costs.",
+          "variants": [],
+          "why": "Use move on to."
+        }
+      }
+    ]
+  }
+}

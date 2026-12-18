@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u20-text-review",
+  "level": "B1",
+  "unit": "b1-u20",
+  "title": "Reading, Writing e Translation",
+  "pt": "Da leitura à resposta",
+  "objectives": [
+    "Preservar nuances",
+    "Sintetizar dados"
+  ],
+  "requires": [
+    "b1-u20-choices"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c32aca8e1b7344b6",
+      "title": "Para que serve",
+      "body": "Read for scope first. Some residents requested a second bus informa quem pediu algo, mas não confirma a nova linha. Ao resumir, preserve some, a ação requested e a diferença entre pedido e decisão."
+    },
+    {
+      "version": 1,
+      "id": "r-90764e3591f947c5",
+      "title": "Como usar",
+      "body": "Compare The route may change e The route will change. A primeira tradução precisa manter possibilidade. Ao escrever, identifique a fonte com According to the notice e explique a implicação com This means."
+    },
+    {
+      "version": 1,
+      "id": "r-65098ab1084e4c0f",
+      "title": "Compare e pratique",
+      "body": "Revise sua tradução ao contrário. Se Nem todos responderam virou Nobody replied, o alcance mudou. Not everyone replied preserva a ideia de que pelo menos uma pessoa não respondeu. Não invente números ausentes."
+    }
+  ],
+  "table": [
+    [
+      "limite",
+      "some residents"
+    ],
+    [
+      "possibilidade",
+      "may change"
+    ],
+    [
+      "decisão",
+      "has approved"
+    ],
+    [
+      "negação parcial",
+      "not everyone"
+    ]
+  ],
+  "summary": "Preserve quantidade, fonte, tempo e força da afirmação.",
+  "mistakes": [
+    "Não transforme pedido em aprovação.",
+    "Evite trocar not all por none."
+  ],
+  "expressions": [
+    "according to",
+    "in other words"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-dbdb2a012a51466a",
+      "en": "The study has limited scope.",
+      "pt": "O estudo tem alcance limitado."
+    },
+    {
+      "version": 1,
+      "id": "r-765cbc5e501749fc",
+      "en": "Write a brief summary.",
+      "pt": "Escreva um breve resumo."
+    },
+    {
+      "version": 1,
+      "id": "r-10f8805b40074200",
+      "en": "Check the source text again.",
+      "pt": "Confira o original de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-c75c6bac01c24bf2",
+      "en": "This is a first draft.",
+      "pt": "É um primeiro rascunho."
+    },
+    {
+      "version": 1,
+      "id": "r-7c5aa1bc3dcb4c82",
+      "en": "Revise the last line.",
+      "pt": "Revise a última linha."
+    },
+    {
+      "version": 1,
+      "id": "r-196c683582644dce",
+      "en": "Don't omit the date.",
+      "pt": "Não omita a data."
+    },
+    {
+      "version": 1,
+      "id": "r-24c74ccb30134787",
+      "en": "Is the translation accurate?",
+      "pt": "A tradução é precisa?"
+    },
+    {
+      "version": 1,
+      "id": "r-eec5e6a21873473a",
+      "en": "The wording is unclear.",
+      "pt": "A formulação é confusa."
+    },
+    {
+      "version": 1,
+      "id": "r-39de17f91eff416b",
+      "en": "We await approval.",
+      "pt": "Aguardamos aprovação."
+    },
+    {
+      "version": 1,
+      "id": "r-e388676a2dfb46b9",
+      "en": "They submitted a request.",
+      "pt": "Fizeram uma solicitação."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4195062b287543b1",
+      "level": "B1",
+      "en": "scope",
+      "pt": "alcance",
+      "definition": "Extensão da afirmação.",
+      "pronunciation": "scôup",
+      "ipa": "/skoʊp/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-dbdb2a012a51466a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scope"
+      ],
+      "collocation": "limited scope",
+      "usage": "Extensão da afirmação.",
+      "error": "Não é foco visual aqui.",
+      "tts": "scope"
+    },
+    {
+      "version": 1,
+      "id": "r-359fb7f06b554904",
+      "level": "B1",
+      "en": "summary",
+      "pt": "resumo",
+      "definition": "Síntese de ideias.",
+      "pronunciation": "sâ-ma-ri",
+      "ipa": "/ˈsʌməri/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-765cbc5e501749fc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "summary"
+      ],
+      "collocation": "brief summary",
+      "usage": "Síntese de ideias.",
+      "error": "Não é sumário de capítulos aqui.",
+      "tts": "summary"
+    },
+    {
+      "version": 1,
+      "id": "r-cfbd9d38e199411d",
+      "level": "B1",
+      "en": "source text",
+      "pt": "texto original",
+      "definition": "Material de partida.",
+      "pronunciation": "sórs tékst",
+      "ipa": "/sɔrs tɛkst/",
+      "pos": "expressão",
+      "category": "Reading, Writing e Translation",
+      "example": "r-10f8805b40074200",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "source text"
+      ],
+      "collocation": "check the source text",
+      "usage": "Material de partida.",
+      "error": "Não é tradução final.",
+      "tts": "source text"
+    },
+    {
+      "version": 1,
+      "id": "r-51d04ff2955d4400",
+      "level": "B1",
+      "en": "draft",
+      "pt": "rascunho",
+      "definition": "Versão provisória.",
+      "pronunciation": "dréft",
+      "ipa": "/dræft/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-c75c6bac01c24bf2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draft"
+      ],
+      "collocation": "first draft",
+      "usage": "Versão provisória.",
+      "error": "Não implica aprovação.",
+      "tts": "draft"
+    },
+    {
+      "version": 1,
+      "id": "r-67eaa58cdd864ef8",
+      "level": "B1",
+      "en": "revise",
+      "pt": "revisar",
+      "definition": "Aprimorar versão.",
+      "pronunciation": "ri-váiz",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verbo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-7c5aa1bc3dcb4c82",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "revise"
+      ],
+      "collocation": "revise a draft",
+      "usage": "Aprimorar versão.",
+      "error": "Não é apenas reler.",
+      "tts": "revise"
+    },
+    {
+      "version": 1,
+      "id": "r-0e84584e47ae4b0a",
+      "level": "B1",
+      "en": "omit",
+      "pt": "omitir",
+      "definition": "Deixar informação de fora.",
+      "pronunciation": "ou-mít",
+      "ipa": "/oʊˈmɪt/",
+      "pos": "verbo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-196c683582644dce",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "omit"
+      ],
+      "collocation": "omit a detail",
+      "usage": "Deixar informação de fora.",
+      "error": "Dobre t em omitted.",
+      "tts": "omit"
+    },
+    {
+      "version": 1,
+      "id": "r-47eeb14f86064fd1",
+      "level": "B1",
+      "en": "accurate",
+      "pt": "preciso",
+      "definition": "Fiel aos dados.",
+      "pronunciation": "é-kiu-rat",
+      "ipa": "/ˈækjərət/",
+      "pos": "adjetivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-24c74ccb30134787",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accurate"
+      ],
+      "collocation": "accurate version",
+      "usage": "Fiel aos dados.",
+      "error": "Não é actual.",
+      "tts": "accurate"
+    },
+    {
+      "version": 1,
+      "id": "r-800ca9e6a4194171",
+      "level": "B1",
+      "en": "wording",
+      "pt": "formulação",
+      "definition": "Escolha das palavras.",
+      "pronunciation": "uêr-ding",
+      "ipa": "/ˈwɜrdɪŋ/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-eec5e6a21873473a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wording"
+      ],
+      "collocation": "change the wording",
+      "usage": "Escolha das palavras.",
+      "error": "Não confunda com mundo.",
+      "tts": "wording"
+    },
+    {
+      "version": 1,
+      "id": "r-2a80494ee6624a20",
+      "level": "B1",
+      "en": "approval",
+      "pt": "aprovação",
+      "definition": "Aceitação formal.",
+      "pronunciation": "a-prú-val",
+      "ipa": "/əˈpruːvəl/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-39de17f91eff416b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "approval"
+      ],
+      "collocation": "await approval",
+      "usage": "Aceitação formal.",
+      "error": "Não é pedido.",
+      "tts": "approval"
+    },
+    {
+      "version": 1,
+      "id": "r-a1842e9f49194088",
+      "level": "B1",
+      "en": "request",
+      "pt": "solicitação",
+      "definition": "Pedido apresentado.",
+      "pronunciation": "ri-cuésti",
+      "ipa": "/rɪˈkwɛst/",
+      "pos": "substantivo",
+      "category": "Reading, Writing e Translation",
+      "example": "r-e388676a2dfb46b9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "request"
+      ],
+      "collocation": "submit a request",
+      "usage": "Pedido apresentado.",
+      "error": "Não garante aprovação.",
+      "tts": "request"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-77c1608f00414142",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-4195062b287543b1",
+      "example": "r-dbdb2a012a51466a",
+      "front": "scope",
+      "back": "alcance",
+      "category": "Reading, Writing e Translation",
+      "why": "Extensão da afirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-09448bfb5bb94ddc",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-359fb7f06b554904",
+      "example": "r-765cbc5e501749fc",
+      "front": "summary",
+      "back": "resumo",
+      "category": "Reading, Writing e Translation",
+      "why": "Síntese de ideias."
+    },
+    {
+      "version": 1,
+      "id": "r-07462fb42c4f4011",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-cfbd9d38e199411d",
+      "example": "r-10f8805b40074200",
+      "front": "source text",
+      "back": "texto original",
+      "category": "Reading, Writing e Translation",
+      "why": "Material de partida."
+    },
+    {
+      "version": 1,
+      "id": "r-8603277d298c4f6c",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-51d04ff2955d4400",
+      "example": "r-c75c6bac01c24bf2",
+      "front": "draft",
+      "back": "rascunho",
+      "category": "Reading, Writing e Translation",
+      "why": "Versão provisória."
+    },
+    {
+      "version": 1,
+      "id": "r-24169f524916486c",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-67eaa58cdd864ef8",
+      "example": "r-7c5aa1bc3dcb4c82",
+      "front": "revise",
+      "back": "revisar",
+      "category": "Reading, Writing e Translation",
+      "why": "Aprimorar versão."
+    },
+    {
+      "version": 1,
+      "id": "r-3b60cc98edf64937",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-0e84584e47ae4b0a",
+      "example": "r-196c683582644dce",
+      "front": "omit",
+      "back": "omitir",
+      "category": "Reading, Writing e Translation",
+      "why": "Deixar informação de fora."
+    },
+    {
+      "version": 1,
+      "id": "r-842926e2d48947fc",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-47eeb14f86064fd1",
+      "example": "r-24c74ccb30134787",
+      "front": "accurate",
+      "back": "preciso",
+      "category": "Reading, Writing e Translation",
+      "why": "Fiel aos dados."
+    },
+    {
+      "version": 1,
+      "id": "r-c3a813a0ae064fae",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-800ca9e6a4194171",
+      "example": "r-eec5e6a21873473a",
+      "front": "wording",
+      "back": "formulação",
+      "category": "Reading, Writing e Translation",
+      "why": "Escolha das palavras."
+    },
+    {
+      "version": 1,
+      "id": "r-d58ece3b931c416d",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-2a80494ee6624a20",
+      "example": "r-39de17f91eff416b",
+      "front": "approval",
+      "back": "aprovação",
+      "category": "Reading, Writing e Translation",
+      "why": "Aceitação formal."
+    },
+    {
+      "version": 1,
+      "id": "r-494c88b2f090453c",
+      "level": "B1",
+      "lesson": "b1-u20-text-review",
+      "word": "r-a1842e9f49194088",
+      "example": "r-e388676a2dfb46b9",
+      "front": "request",
+      "back": "solicitação",
+      "category": "Reading, Writing e Translation",
+      "why": "Pedido apresentado."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-cca403a71156475f",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escolha",
+      "prompt": "Some guests left. Which version preserves scope?",
+      "difficulty": 2,
+      "options": [
+        "Todos saíram.",
+        "Alguns convidados saíram.",
+        "Ninguém saiu."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0fa2c15eb9754179",
+        "value": "Alguns convidados saíram.",
+        "variants": [],
+        "why": "Some limita."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "text-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3fa3cb96e0c74908",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escolha",
+      "prompt": "The council may vote. Is a vote certain?",
+      "difficulty": 2,
+      "options": [
+        "Yes.",
+        "No.",
+        "It already happened."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ce8c3f54628b4610",
+        "value": "No.",
+        "variants": [],
+        "why": "May não garante."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "text-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f5e50657e78c4b78",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escolha",
+      "prompt": "Which introduces a source?",
+      "difficulty": 2,
+      "options": [
+        "For example",
+        "According to the report",
+        "However"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0bc50375a92a49be",
+        "value": "According to the report",
+        "variants": [],
+        "why": "Atribui informação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "text-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4a450cfd63b44f43",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escolha",
+      "prompt": "Approval is pending. What is confirmed?",
+      "difficulty": 2,
+      "options": [
+        "Approval was granted.",
+        "The idea failed.",
+        "No final decision yet."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ad925b0eefd046f9",
+        "value": "No final decision yet.",
+        "variants": [],
+        "why": "Pending indica espera."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "text-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8f98753f91ff4a4c",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escolha",
+      "prompt": "Not everyone voted. Best translation?",
+      "difficulty": 2,
+      "options": [
+        "Ninguém votou.",
+        "Nem todos votaram.",
+        "Todos votaram."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-09edbdb4afd8409c",
+        "value": "Nem todos votaram.",
+        "variants": [],
+        "why": "Negação parcial."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "text-review",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65dc1b10863d4bd8",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Lacuna",
+      "prompt": "According ___ the note, fees may rise.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6dfbef23cb0f4680",
+        "value": "to",
+        "variants": [],
+        "why": "According to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "text-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1b5873e631494824",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Lacuna",
+      "prompt": "The draft ___ (omit, passado) the amount.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7dfa19eda6047fa",
+        "value": "omitted",
+        "variants": [],
+        "why": "Dobre t."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "text-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-67cf5f5a64d6494b",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Lacuna",
+      "prompt": "The plan has been ___ (approve).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-67072e78552343b1",
+        "value": "approved",
+        "variants": [],
+        "why": "Voz passiva."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "text-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2c613d01b2d74357",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Lacuna",
+      "prompt": "Some families ___ (want) change. Use presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0c4498d122cc4381",
+        "value": "want",
+        "variants": [],
+        "why": "Plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "text-review",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fc2b982680cd4c14",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escrita",
+      "prompt": "Corrija According the report, costs fell.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6f1cfd929e76489b",
+        "value": "According to the report, costs fell.",
+        "variants": [],
+        "why": "Inclua to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "text-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1a96bb1d14db4e76",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escrita",
+      "prompt": "Troque will por may em Prices will rise.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2acf035255c24609",
+        "value": "Prices may rise.",
+        "variants": [],
+        "why": "Reduza certeza."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "text-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-63fb44de14464718",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Escrita",
+      "prompt": "Passe They approved the plan para passiva sem agente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d159594ea40b4475",
+        "value": "The plan was approved.",
+        "variants": [],
+        "why": "Simple Past passivo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "text-review",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2bd949699f994e9d",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Tradução",
+      "prompt": "Traduza — Not all residents agreed.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-603a783e30b84e7b",
+        "value": "Nem todos os moradores concordaram.",
+        "variants": [
+          "Nem todos os residentes concordaram."
+        ],
+        "why": "Preserve not all."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "text-review",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8357e55d0ee04b2f",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — A data talvez mude.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-328046a19d574039",
+        "value": "The date might change.",
+        "variants": [],
+        "why": "Mudança possível."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "text-review",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c09f348e46c4121",
+      "level": "B1",
+      "unit": "b1-u20",
+      "lesson": "b1-u20-text-review",
+      "kind": "Tradução",
+      "prompt": "Traduza — The request is under review.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-832ba7a306344535",
+        "value": "A solicitação está em análise.",
+        "variants": [
+          "O pedido está em análise.",
+          "O pedido está sendo analisado."
+        ],
+        "why": "Sem decisão final."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "text-review",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f757eabcc2c24b8f",
+    "en": "According to the notice, several residents have requested a later bus. The council has not approved the change yet.",
+    "pt": "Segundo o aviso, vários moradores solicitaram um ônibus mais tarde. O conselho ainda não aprovou a mudança."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-689f317e6d2c4734",
+    "level": "B1",
+    "title": "A headline check",
+    "en": "A headline says “New route opens soon”. The article says the council has agreed to study a route but has not chosen a starting date. Readers should distinguish a study from a decision.",
+    "pt": "A manchete diz que uma nova linha abrirá em breve. O artigo diz que o conselho concordou em estudar uma linha, mas não escolheu data de início. Leitores devem distinguir estudo e decisão.",
+    "question": "O artigo confirma data de início?",
+    "answer": {
+      "version": 1,
+      "id": "r-e83fe6d1229e4540",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "O estudo foi aceito, mas não há data."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O estudo foi aceito, mas não há data.",
+    "minutes": 1,
+    "vocabulary": [
+      "scope",
+      "summary",
+      "source text",
+      "draft",
+      "revise",
+      "omit",
+      "accurate",
+      "wording",
+      "approval",
+      "request"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-0e4618fdbf0f49eb",
+    "level": "B1",
+    "en": "The first draft mentioned fifty homes. The revised version says fifteen.",
+    "pt": "A primeira versão citava cinquenta casas. A revisada diz quinze.",
+    "question": "Número revisado de casas?",
+    "answer": {
+      "version": 1,
+      "id": "r-06a24432b18b40e1",
+      "value": "15",
+      "variants": [
+        "Quinze.",
+        "Fifteen."
+      ],
+      "why": "Fifteen substitui fifty."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fbd7a47d0885473d",
+    "level": "B1",
+    "prompt": "Resuma uma proposta ainda não aprovada.",
+    "en": "Residents want a bus. The council is still reviewing the request.",
+    "pt": "Moradores querem um ônibus. O conselho ainda analisa o pedido.",
+    "criteria": [
+      "Diferencie etapas",
+      "Não invente prazo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "scope",
+      "summary",
+      "source text",
+      "draft",
+      "revise",
+      "omit",
+      "accurate",
+      "wording",
+      "approval",
+      "request"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8d7bf329364742fe",
+    "level": "B1",
+    "context": "Revisão",
+    "objective": "Preservar nuances;Sintetizar dados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ec89e0e3c0c54c7d",
+        "en": "Can I say it will open?",
+        "pt": "Posso dizer que abrirá?",
+        "speaker": "A",
+        "next": [
+          "r-01e34b133ba6455b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-01e34b133ba6455b",
+        "en": "No, it may open.",
+        "pt": "Não, talvez abra.",
+        "speaker": "B",
+        "next": [
+          "r-44a89a140b484036"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-44a89a140b484036",
+        "en": "Is the date final?",
+        "pt": "A data é definitiva?",
+        "speaker": "A",
+        "next": [
+          "r-42aaf712b7f54857"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-42aaf712b7f54857",
+        "en": "Not yet.",
+        "pt": "Ainda não.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u20-text-review-exam",
+    "level": "B1",
+    "target": "b1-u20-text-review",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-beebc373c5d24a06",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The report ___ (mention) a possible delay. Use presente.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4675cea71a5f4a38",
+          "value": "mentions",
+          "variants": [],
+          "why": "Report singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f85f4eb6cc074675",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer rascunho com d?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-376ca08d44834025",
+          "value": "draft",
+          "variants": [],
+          "why": "Versão inicial."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c54cc581a5ce4d48",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Only four shops replied. Quantas lojas responderam?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6c3516e26b164f64",
+          "value": "4",
+          "variants": [
+            "Quatro.",
+            "Four."
+          ],
+          "why": "Only four."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b0c74c0136a845c3",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Reescreva uma afirmação como possibilidade.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e55ac38cc3c54cbe",
+          "value": "The opening might be delayed.",
+          "variants": [],
+          "why": "Use modal de possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-22836d190e0640b6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Some readers disagreed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a9c88bf9df604194",
+          "value": "Alguns leitores discordaram.",
+          "variants": [
+            "Algumas leitoras discordaram."
+          ],
+          "why": "Some limita."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-da553c53e4ae4621",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que está pendente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c0e709d324cd4142",
+          "value": "A aprovação.",
+          "variants": [
+            "Aprovação.",
+            "Approval."
+          ],
+          "why": "Pending indica espera."
+        },
+        "source": "The request is complete, but approval is pending."
+      },
+      {
+        "version": 1,
+        "id": "r-93b650ee138c4316",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique em inglês por que pedido não garante resultado.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-348647c1c8c242ac",
+          "value": "People can request a change, but the council may refuse it.",
+          "variants": [],
+          "why": "Contraste ações."
+        }
+      }
+    ]
+  }
+}

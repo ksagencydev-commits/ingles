@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u14-tasks",
+  "level": "B1",
+  "unit": "b1-u14",
+  "title": "Phrasal Verbs de trabalho e estudo",
+  "pt": "Percurso de um projeto",
+  "objectives": [
+    "Organizar tarefas",
+    "Descrever progresso"
+  ],
+  "requires": [
+    "b1-u14-contact"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-eab2a9b3bc814356",
+      "title": "Para que serve",
+      "body": "A professora pede Hand in the report by Friday. Isso marca a entrega. Antes dela, a equipe pode look up a term, pesquisar uma expressão, ou go over the figures, revisar os números."
+    },
+    {
+      "version": 1,
+      "id": "r-5e651abfcd074288",
+      "title": "Como usar",
+      "body": "Aprenda cada combinação com um objeto. Look it up aceita pronome no meio. Go over it mantém o objeto após over no sentido de revisar. Em pergunta use Did you hand it in? com hand na base."
+    },
+    {
+      "version": 1,
+      "id": "r-ab09fcc882274615",
+      "title": "Compare e pratique",
+      "body": "Catch up on reading é recuperar a leitura atrasada. Keep up with reading é acompanhar sem acumular atraso. Compare o que aconteceu antes de escolher o verbo para descrever sua rotina."
+    }
+  ],
+  "table": [
+    [
+      "pesquisa",
+      "Look it up."
+    ],
+    [
+      "revisão",
+      "Go over it."
+    ],
+    [
+      "entrega",
+      "Hand it in."
+    ]
+  ],
+  "summary": "Separe as etapas de buscar, revisar e entregar.",
+  "mistakes": [
+    "Não use hand in it.",
+    "Use with em keep up with."
+  ],
+  "expressions": [
+    "before the deadline",
+    "one step at a time"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2958fbd061504de8",
+      "en": "We handed it in early.",
+      "pt": "Entregamos cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-763e55d531e24132",
+      "en": "Look the word up.",
+      "pt": "Consulte a palavra."
+    },
+    {
+      "version": 1,
+      "id": "r-039cab63225243c7",
+      "en": "Let's go over the notes.",
+      "pt": "Vamos revisar as anotações."
+    },
+    {
+      "version": 1,
+      "id": "r-2a4618e892f24787",
+      "en": "I caught up on reading.",
+      "pt": "Coloquei a leitura em dia."
+    },
+    {
+      "version": 1,
+      "id": "r-c5b4d4037fb84797",
+      "en": "He keeps up with the group.",
+      "pt": "Ele acompanha o grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-2b4f0307af0d4330",
+      "en": "I fell behind in maths.",
+      "pt": "Fiquei para trás em matemática."
+    },
+    {
+      "version": 1,
+      "id": "r-77743fb766d64c08",
+      "en": "We carried out a survey.",
+      "pt": "Realizamos uma pesquisa."
+    },
+    {
+      "version": 1,
+      "id": "r-a333363ca59a4dc3",
+      "en": "They drew up a budget.",
+      "pt": "Elaboraram um orçamento."
+    },
+    {
+      "version": 1,
+      "id": "r-a03e5e428b594159",
+      "en": "We worked it out together.",
+      "pt": "Resolvemos juntos."
+    },
+    {
+      "version": 1,
+      "id": "r-acf7d1a7cd254055",
+      "en": "Write down the deadline.",
+      "pt": "Anote o prazo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-592ca9d8d3784bfc",
+      "level": "B1",
+      "en": "hand in",
+      "pt": "entregar",
+      "definition": "Apresentar trabalho.",
+      "pronunciation": "hénd in",
+      "ipa": "/hænd ɪn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-2958fbd061504de8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hand in"
+      ],
+      "collocation": "hand in homework",
+      "usage": "Apresentar trabalho.",
+      "error": "Pronome antes de in.",
+      "tts": "hand in"
+    },
+    {
+      "version": 1,
+      "id": "r-eb4e380156ce4a28",
+      "level": "B1",
+      "en": "look up",
+      "pt": "consultar",
+      "definition": "Buscar informação específica.",
+      "pronunciation": "luk âp",
+      "ipa": "/lʊk ʌp/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-763e55d531e24132",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "look up"
+      ],
+      "collocation": "look up a term",
+      "usage": "Buscar informação específica.",
+      "error": "Não significa procurar objeto perdido.",
+      "tts": "look up"
+    },
+    {
+      "version": 1,
+      "id": "r-49792fbf31434ed1",
+      "level": "B1",
+      "en": "go over",
+      "pt": "revisar",
+      "definition": "Reexaminar.",
+      "pronunciation": "gôu ôu-ver",
+      "ipa": "/ɡoʊ ˈoʊvər/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-039cab63225243c7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "go over"
+      ],
+      "collocation": "go over notes",
+      "usage": "Reexaminar.",
+      "error": "Use go over them.",
+      "tts": "go over"
+    },
+    {
+      "version": 1,
+      "id": "r-9ebd77208c384e43",
+      "level": "B1",
+      "en": "catch up on",
+      "pt": "colocar em dia",
+      "definition": "Recuperar atraso.",
+      "pronunciation": "kétch âp ón",
+      "ipa": "/kætʃ ʌp ɑn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-2a4618e892f24787",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "catch up on"
+      ],
+      "collocation": "catch up on work",
+      "usage": "Recuperar atraso.",
+      "error": "Inclua on.",
+      "tts": "catch up on"
+    },
+    {
+      "version": 1,
+      "id": "r-a0b7119e2c5e4a7f",
+      "level": "B1",
+      "en": "keep up with",
+      "pt": "acompanhar",
+      "definition": "Manter o ritmo.",
+      "pronunciation": "kíp âp uid",
+      "ipa": "/kiːp ʌp wɪð/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-c5b4d4037fb84797",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "keep up with"
+      ],
+      "collocation": "keep up with class",
+      "usage": "Manter o ritmo.",
+      "error": "Não omita with.",
+      "tts": "keep up with"
+    },
+    {
+      "version": 1,
+      "id": "r-7b6d31c5b2c74f6e",
+      "level": "B1",
+      "en": "fall behind",
+      "pt": "ficar para trás",
+      "definition": "Acumular atraso.",
+      "pronunciation": "fól bi-háind",
+      "ipa": "/fɔl bɪˈhaɪnd/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-2b4f0307af0d4330",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fall behind"
+      ],
+      "collocation": "fall behind in maths",
+      "usage": "Acumular atraso.",
+      "error": "Passado fell.",
+      "tts": "fall behind"
+    },
+    {
+      "version": 1,
+      "id": "r-979907b4c7ff4680",
+      "level": "B1",
+      "en": "carry out",
+      "pt": "realizar",
+      "definition": "Executar atividade.",
+      "pronunciation": "ké-ri áut",
+      "ipa": "/ˈkæri aʊt/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-77743fb766d64c08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carry out"
+      ],
+      "collocation": "carry out research",
+      "usage": "Executar atividade.",
+      "error": "Não significa transportar aqui.",
+      "tts": "carry out"
+    },
+    {
+      "version": 1,
+      "id": "r-ead3d366ddb64aa5",
+      "level": "B1",
+      "en": "draw up",
+      "pt": "elaborar",
+      "definition": "Preparar documento.",
+      "pronunciation": "dró âp",
+      "ipa": "/drɔ ʌp/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-a333363ca59a4dc3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "draw up"
+      ],
+      "collocation": "draw up a plan",
+      "usage": "Preparar documento.",
+      "error": "Passado drew.",
+      "tts": "draw up"
+    },
+    {
+      "version": 1,
+      "id": "r-ae754f8b625d4b1a",
+      "level": "B1",
+      "en": "work out",
+      "pt": "resolver",
+      "definition": "Descobrir solução.",
+      "pronunciation": "uêrk áut",
+      "ipa": "/wɜrk aʊt/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-a03e5e428b594159",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "work out"
+      ],
+      "collocation": "work out a problem",
+      "usage": "Descobrir solução.",
+      "error": "Aqui não é exercício físico.",
+      "tts": "work out"
+    },
+    {
+      "version": 1,
+      "id": "r-b0fea88d3a3d4bce",
+      "level": "B1",
+      "en": "write down",
+      "pt": "anotar",
+      "definition": "Registrar por escrito.",
+      "pronunciation": "ráit dáun",
+      "ipa": "/raɪt daʊn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "example": "r-acf7d1a7cd254055",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "write down"
+      ],
+      "collocation": "write down a date",
+      "usage": "Registrar por escrito.",
+      "error": "W inicial mudo.",
+      "tts": "write down"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-58d69113c7e9426a",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-592ca9d8d3784bfc",
+      "example": "r-2958fbd061504de8",
+      "front": "hand in",
+      "back": "entregar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Apresentar trabalho."
+    },
+    {
+      "version": 1,
+      "id": "r-d658c344c12e490b",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-eb4e380156ce4a28",
+      "example": "r-763e55d531e24132",
+      "front": "look up",
+      "back": "consultar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Buscar informação específica."
+    },
+    {
+      "version": 1,
+      "id": "r-590958164fc74909",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-49792fbf31434ed1",
+      "example": "r-039cab63225243c7",
+      "front": "go over",
+      "back": "revisar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Reexaminar."
+    },
+    {
+      "version": 1,
+      "id": "r-339d5555599f41e1",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-9ebd77208c384e43",
+      "example": "r-2a4618e892f24787",
+      "front": "catch up on",
+      "back": "colocar em dia",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Recuperar atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-86677439c26e4668",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-a0b7119e2c5e4a7f",
+      "example": "r-c5b4d4037fb84797",
+      "front": "keep up with",
+      "back": "acompanhar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Manter o ritmo."
+    },
+    {
+      "version": 1,
+      "id": "r-e57c034ef2bc4e66",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-7b6d31c5b2c74f6e",
+      "example": "r-2b4f0307af0d4330",
+      "front": "fall behind",
+      "back": "ficar para trás",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Acumular atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-8c3e0c002fcd4f46",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-979907b4c7ff4680",
+      "example": "r-77743fb766d64c08",
+      "front": "carry out",
+      "back": "realizar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Executar atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-2d1496cd1b83499e",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-ead3d366ddb64aa5",
+      "example": "r-a333363ca59a4dc3",
+      "front": "draw up",
+      "back": "elaborar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Preparar documento."
+    },
+    {
+      "version": 1,
+      "id": "r-1aa02430e4c74c16",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-ae754f8b625d4b1a",
+      "example": "r-a03e5e428b594159",
+      "front": "work out",
+      "back": "resolver",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Descobrir solução."
+    },
+    {
+      "version": 1,
+      "id": "r-71c11afaf2df4de4",
+      "level": "B1",
+      "lesson": "b1-u14-tasks",
+      "word": "r-b0fea88d3a3d4bce",
+      "example": "r-acf7d1a7cd254055",
+      "front": "write down",
+      "back": "anotar",
+      "category": "Phrasal Verbs de trabalho e estudo",
+      "why": "Registrar por escrito."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6223150634e646a9",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escolha",
+      "prompt": "Submit your paper significa o mesmo que...",
+      "difficulty": 2,
+      "options": [
+        "Look up your paper.",
+        "Hand in your paper.",
+        "Fall behind."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-41c027c2ed3e4fe6",
+        "value": "Hand in your paper.",
+        "variants": [],
+        "why": "Entrega."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tasks",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2a4c51ebf93a42c9",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escolha",
+      "prompt": "Which describes reviewing figures?",
+      "difficulty": 2,
+      "options": [
+        "Go over the figures.",
+        "Hand in the figures.",
+        "Fall behind."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b2483d953e964a13",
+        "value": "Go over the figures.",
+        "variants": [],
+        "why": "Revisar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tasks",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7e9a0f1354be42a1",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escolha",
+      "prompt": "I missed two weeks. I need to catch up ___ work.",
+      "difficulty": 2,
+      "options": [
+        "with to",
+        "on",
+        "at"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b369d77ac65345ed",
+        "value": "on",
+        "variants": [],
+        "why": "On introduz tarefa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tasks",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2575d3ef84314366",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escolha",
+      "prompt": "Choose a research action.",
+      "difficulty": 2,
+      "options": [
+        "Hang up.",
+        "Speak up.",
+        "Carry out a survey."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-feb2eab5e0da4e92",
+        "value": "Carry out a survey.",
+        "variants": [],
+        "why": "Executar pesquisa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tasks",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-919819b90a884942",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escolha",
+      "prompt": "Which means maintain the pace?",
+      "difficulty": 2,
+      "options": [
+        "Fall behind.",
+        "Keep up with the class.",
+        "Draw up a plan."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-40af120e872d46c1",
+        "value": "Keep up with the class.",
+        "variants": [],
+        "why": "Sem atraso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "tasks",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6985d72e98f64ff7",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Lacuna",
+      "prompt": "We ___ (draw, passado) up a plan.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f570001153a34a17",
+        "value": "drew",
+        "variants": [],
+        "why": "Irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tasks",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-473051a635e14d9a",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Lacuna",
+      "prompt": "I ___ (fall, passado) behind last month.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b905885242b34695",
+        "value": "fell",
+        "variants": [],
+        "why": "Irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tasks",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3465d98e22124016",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Lacuna",
+      "prompt": "Look the definition ___ in a dictionary.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-062f16db69364b58",
+        "value": "up",
+        "variants": [],
+        "why": "Lookup verbal em duas palavras."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tasks",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-90114d8f41434589",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Lacuna",
+      "prompt": "Write ___ the date so you won't forget.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6babf04ba90b44a1",
+        "value": "down",
+        "variants": [],
+        "why": "Registrar."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "tasks",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c3fa0b5aefa340ed",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escrita",
+      "prompt": "Troque the essay por it em Hand in the essay.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-371cd60f562d41fa",
+        "value": "Hand it in.",
+        "variants": [],
+        "why": "Pronome antes de in."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tasks",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-46a88cca645e4d57",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escrita",
+      "prompt": "Troque my notes por them em Go over my notes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c01eedb45c164671",
+        "value": "Go over them.",
+        "variants": [],
+        "why": "Objeto depois de over."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tasks",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d280512128a34a98",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Escrita",
+      "prompt": "Passe They carry out tests para Simple Past.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4eee500a761f4348",
+        "value": "They carried out tests.",
+        "variants": [],
+        "why": "Y vira ied."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "tasks",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c4d4508e37245b0",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Tradução",
+      "prompt": "Traduza com work out — Resolvi o problema.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-720983cde7ed468e",
+        "value": "I worked out the problem.",
+        "variants": [
+          "I worked the problem out."
+        ],
+        "why": "Solução."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tasks",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-712441275a37402d",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Tradução",
+      "prompt": "Traduza — I fell behind in class.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d4feab14fa8445b8",
+        "value": "Fiquei para trás na aula.",
+        "variants": [
+          "Eu fiquei para trás na aula.",
+          "Fiquei atrasado na aula."
+        ],
+        "why": "Atraso acadêmico."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tasks",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a24e708bd48c4816",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-tasks",
+      "kind": "Tradução",
+      "prompt": "Traduza com look up — Consulte esta palavra.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-936159032a274db5",
+        "value": "Look up this word.",
+        "variants": [
+          "Look this word up."
+        ],
+        "why": "Objeto nominal móvel."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "tasks",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-63c3cb03a46c4c3e",
+    "en": "We drew up a plan and carried out interviews. Before handing in our report, we went over every quote.",
+    "pt": "Elaboramos um plano e realizamos entrevistas. Antes de entregar o relatório, revisamos cada citação."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-4492f05d794143aa",
+    "level": "B1",
+    "title": "A study plan",
+    "en": "After missing class, Eva fell behind in history. She spent Saturday catching up on reading. On Sunday she went over her notes and handed in the essay.",
+    "pt": "Após faltar à aula, Eva ficou atrasada em história. Passou o sábado colocando a leitura em dia. No domingo revisou suas anotações e entregou a redação.",
+    "question": "Quando entregou a redação?",
+    "answer": {
+      "version": 1,
+      "id": "r-62960c52a0e740fa",
+      "value": "Domingo.",
+      "variants": [
+        "No domingo.",
+        "Sunday."
+      ],
+      "why": "Handed in ocorre no domingo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Handed in ocorre no domingo.",
+    "minutes": 1,
+    "vocabulary": [
+      "hand in",
+      "look up",
+      "go over",
+      "catch up on",
+      "keep up with",
+      "fall behind",
+      "carry out",
+      "draw up",
+      "work out",
+      "write down"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-624a4c4681ab42e8",
+    "level": "B1",
+    "en": "Write down the address now. You can look up the opening hours later.",
+    "pt": "Anote o endereço agora. Pode consultar os horários depois.",
+    "question": "O que anotar agora?",
+    "answer": {
+      "version": 1,
+      "id": "r-256f8aa8218548ed",
+      "value": "Endereço.",
+      "variants": [
+        "O endereço.",
+        "Address."
+      ],
+      "why": "Now acompanha a primeira ordem."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-97af56d516314222",
+    "level": "B1",
+    "prompt": "Conte como entregou um projeto.",
+    "en": "We drew up a plan, carried out tests and handed in a report.",
+    "pt": "Elaboramos um plano, fizemos testes e entregamos um relatório.",
+    "criteria": [
+      "Use três combinações",
+      "Marque passado"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "hand in",
+      "look up",
+      "go over",
+      "catch up on",
+      "keep up with",
+      "fall behind",
+      "carry out",
+      "draw up",
+      "work out",
+      "write down"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-5f9e6cad5cde4046",
+    "level": "B1",
+    "context": "Tarefa",
+    "objective": "Organizar tarefas;Descrever progresso",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-265885bb40fa4c34",
+        "en": "Did you work it out?",
+        "pt": "Conseguiu resolver?",
+        "speaker": "A",
+        "next": [
+          "r-158f55d594db4d5c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-158f55d594db4d5c",
+        "en": "Not yet.",
+        "pt": "Ainda não.",
+        "speaker": "B",
+        "next": [
+          "r-476cc97fa90b4d66"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-476cc97fa90b4d66",
+        "en": "Shall we go over it?",
+        "pt": "Vamos revisar?",
+        "speaker": "A",
+        "next": [
+          "r-8c14301707c5420b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8c14301707c5420b",
+        "en": "Yes, please.",
+        "pt": "Sim, por favor.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u14-tasks-exam",
+    "level": "B1",
+    "target": "b1-u14-tasks",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d147b7d5802e4b70",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "He ___ (write, passado) down the task.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-03a9426171464ae9",
+          "value": "wrote",
+          "variants": [],
+          "why": "Irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-556d7a92a923478f",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer realizar uma pesquisa usando carry e survey?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1140e1c2c17745bf",
+          "value": "carry out a survey",
+          "variants": [],
+          "why": "Use artigo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-821d359d153944f8",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I handed in the file after checking it. O que fiz primeiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ad2d88d723b046e7",
+          "value": "Conferi o arquivo.",
+          "variants": [
+            "Conferir o arquivo.",
+            "Conferi."
+          ],
+          "why": "After indica ordem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-40f77d7781744135",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Diga que precisa colocar leituras em dia.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2b3e4632602c4dd5",
+          "value": "I need to catch up on my reading.",
+          "variants": [],
+          "why": "Inclua on."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-08b52b03958244ea",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Go over your answers.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-47701c18ca6b49c9",
+          "value": "Revise suas respostas.",
+          "variants": [
+            "Revise as suas respostas."
+          ],
+          "why": "Go over indica revisão."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31f5d8d2d8734aad",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual matéria ficou atrasada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2bb084f124184fbf",
+          "value": "História.",
+          "variants": [
+            "History."
+          ],
+          "why": "History após in."
+        },
+        "source": "I'm fine in maths, but I fell behind in history."
+      },
+      {
+        "version": 1,
+        "id": "r-38d9585180f840cb",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça ajuda para resolver uma questão.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7ac3f8e653594ffb",
+          "value": "Can you help me work this out?",
+          "variants": [],
+          "why": "Use pronome no meio."
+        }
+      }
+    ]
+  }
+}

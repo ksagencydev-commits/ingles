@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u17-views",
+  "level": "B1",
+  "unit": "b1-u17",
+  "title": "Expressar opiniões",
+  "pt": "Minha perspectiva",
+  "objectives": [
+    "Apresentar uma posição",
+    "Regular a confiança"
+  ],
+  "requires": [
+    "b1-u16-dependent"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-68acab7733234985",
+      "title": "Para que serve",
+      "body": "I think the library needs longer hours apresenta uma opinião discutível. The library closes at six é um dado que pode ser conferido. Ao discutir uma proposta, explique qual parte é sua interpretação."
+    },
+    {
+      "version": 1,
+      "id": "r-5b199760abe148d6",
+      "title": "Como usar",
+      "body": "Use I think seguido de oração ou In my opinion seguido de vírgula e oração. I don't think we need more desks costuma soar menos direto que We don't need more desks. What do you think about the timetable? convida a outra pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-fb9f682ff1a04aeb",
+      "title": "Compare e pratique",
+      "body": "Compare I'm convinced that com It seems to me that. A primeira transmite confiança e a segunda deixa espaço para revisão. Evite repetir In my opinion, I think sem necessidade. Escolha uma abertura adequada ao público."
+    }
+  ],
+  "table": [
+    [
+      "posição",
+      "I think we need seats."
+    ],
+    [
+      "cautela",
+      "It seems to me that we need seats."
+    ],
+    [
+      "pergunta",
+      "What do you think?"
+    ]
+  ],
+  "summary": "Marque opiniões e separe fatos verificáveis.",
+  "mistakes": [
+    "Evite in my opinion I think.",
+    "Use in e não on my opinion."
+  ],
+  "expressions": [
+    "from my point of view",
+    "as I see it"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-e972a848149a4b52",
+      "en": "From my perspective, it helps.",
+      "pt": "Da minha perspectiva, ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-0af9ed0fe23a4324",
+      "en": "I have a different viewpoint.",
+      "pt": "Tenho outro ponto de vista."
+    },
+    {
+      "version": 1,
+      "id": "r-c7574dfbffd844f3",
+      "en": "Personally, I prefer silence.",
+      "pt": "Pessoalmente, prefiro silêncio."
+    },
+    {
+      "version": 1,
+      "id": "r-b7a60690cbea49c0",
+      "en": "I'm convinced that it works.",
+      "pt": "Estou convencido de que funciona."
+    },
+    {
+      "version": 1,
+      "id": "r-2a81ad88eb8741e2",
+      "en": "It seems fair to me.",
+      "pt": "Parece justo para mim."
+    },
+    {
+      "version": 1,
+      "id": "r-69596890be8145d6",
+      "en": "I believe we need space.",
+      "pt": "Acredito que precisamos de espaço."
+    },
+    {
+      "version": 1,
+      "id": "r-c261ca9e1fd6430d",
+      "en": "I prefer books to films.",
+      "pt": "Prefiro livros a filmes."
+    },
+    {
+      "version": 1,
+      "id": "r-92b03ee08b3e43dc",
+      "en": "It seems worthwhile.",
+      "pt": "Parece valer a pena."
+    },
+    {
+      "version": 1,
+      "id": "r-dc21a5bec20c4957",
+      "en": "I like the proposal.",
+      "pt": "Gosto da proposta."
+    },
+    {
+      "version": 1,
+      "id": "r-f16db486de0d4c06",
+      "en": "My main concern is noise.",
+      "pt": "Minha maior preocupação é o barulho."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d94c22211bb84605",
+      "level": "B1",
+      "en": "perspective",
+      "pt": "perspectiva",
+      "definition": "Modo de enxergar.",
+      "pronunciation": "per-spék-tiv",
+      "ipa": "/pərˈspɛktɪv/",
+      "pos": "substantivo",
+      "category": "Expressar opiniões",
+      "example": "r-e972a848149a4b52",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "perspective"
+      ],
+      "collocation": "from my perspective",
+      "usage": "Modo de enxergar.",
+      "error": "Use from.",
+      "tts": "perspective"
+    },
+    {
+      "version": 1,
+      "id": "r-8b5772069cdf4397",
+      "level": "B1",
+      "en": "viewpoint",
+      "pt": "ponto de vista",
+      "definition": "Posição individual.",
+      "pronunciation": "víu-point",
+      "ipa": "/ˈvjuːpɔɪnt/",
+      "pos": "substantivo",
+      "category": "Expressar opiniões",
+      "example": "r-0af9ed0fe23a4324",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "viewpoint"
+      ],
+      "collocation": "different viewpoint",
+      "usage": "Posição individual.",
+      "error": "Uma palavra.",
+      "tts": "viewpoint"
+    },
+    {
+      "version": 1,
+      "id": "r-b78c01d3bc694f02",
+      "level": "B1",
+      "en": "personally",
+      "pt": "pessoalmente",
+      "definition": "Enfatiza escolha pessoal.",
+      "pronunciation": "pêr-sa-na-li",
+      "ipa": "/ˈpɜrsənəli/",
+      "pos": "advérbio",
+      "category": "Expressar opiniões",
+      "example": "r-c7574dfbffd844f3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "personally"
+      ],
+      "collocation": "personally I prefer",
+      "usage": "Enfatiza escolha pessoal.",
+      "error": "Não precisa indicar presença física.",
+      "tts": "personally"
+    },
+    {
+      "version": 1,
+      "id": "r-808ae3f757384d7e",
+      "level": "B1",
+      "en": "convinced",
+      "pt": "convencido",
+      "definition": "Seguro de uma ideia.",
+      "pronunciation": "can-vínst",
+      "ipa": "/kənˈvɪnst/",
+      "pos": "adjetivo",
+      "category": "Expressar opiniões",
+      "example": "r-b7a60690cbea49c0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "convinced"
+      ],
+      "collocation": "convinced that",
+      "usage": "Seguro de uma ideia.",
+      "error": "Use be.",
+      "tts": "convinced"
+    },
+    {
+      "version": 1,
+      "id": "r-ba394caaee9a4d7c",
+      "level": "B1",
+      "en": "seem",
+      "pt": "parecer",
+      "definition": "Dar impressão.",
+      "pronunciation": "sím",
+      "ipa": "/siːm/",
+      "pos": "verbo",
+      "category": "Expressar opiniões",
+      "example": "r-2a81ad88eb8741e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "seem"
+      ],
+      "collocation": "seem to me",
+      "usage": "Dar impressão.",
+      "error": "Use it seems.",
+      "tts": "seem"
+    },
+    {
+      "version": 1,
+      "id": "r-14ad8b0e4ab54ff1",
+      "level": "B1",
+      "en": "believe",
+      "pt": "acreditar",
+      "definition": "Considerar verdadeiro.",
+      "pronunciation": "bi-lív",
+      "ipa": "/bɪˈliːv/",
+      "pos": "verbo",
+      "category": "Expressar opiniões",
+      "example": "r-69596890be8145d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "believe"
+      ],
+      "collocation": "believe that",
+      "usage": "Considerar verdadeiro.",
+      "error": "Evite contínuo para opinião.",
+      "tts": "believe"
+    },
+    {
+      "version": 1,
+      "id": "r-d24607b139444e7d",
+      "level": "B1",
+      "en": "prefer",
+      "pt": "preferir",
+      "definition": "Gostar mais de uma opção.",
+      "pronunciation": "pri-fêr",
+      "ipa": "/prɪˈfɜr/",
+      "pos": "verbo",
+      "category": "Expressar opiniões",
+      "example": "r-c261ca9e1fd6430d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "prefer"
+      ],
+      "collocation": "prefer A to B",
+      "usage": "Gostar mais de uma opção.",
+      "error": "Use to entre nomes.",
+      "tts": "prefer"
+    },
+    {
+      "version": 1,
+      "id": "r-546e90ffccaf488c",
+      "level": "B1",
+      "en": "worthwhile",
+      "pt": "que vale a pena",
+      "definition": "Que merece esforço.",
+      "pronunciation": "uêrth-uáil",
+      "ipa": "/ˌwɜrθˈwaɪl/",
+      "pos": "adjetivo",
+      "category": "Expressar opiniões",
+      "example": "r-92b03ee08b3e43dc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "worthwhile"
+      ],
+      "collocation": "worthwhile project",
+      "usage": "Que merece esforço.",
+      "error": "Não é worthless.",
+      "tts": "worthwhile"
+    },
+    {
+      "version": 1,
+      "id": "r-aa2d775a5b744af2",
+      "level": "B1",
+      "en": "proposal",
+      "pt": "proposta",
+      "definition": "Plano apresentado.",
+      "pronunciation": "pra-pôu-zal",
+      "ipa": "/prəˈpoʊzəl/",
+      "pos": "substantivo",
+      "category": "Expressar opiniões",
+      "example": "r-dc21a5bec20c4957",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "proposal"
+      ],
+      "collocation": "discuss a proposal",
+      "usage": "Plano apresentado.",
+      "error": "Não confunda com purpose.",
+      "tts": "proposal"
+    },
+    {
+      "version": 1,
+      "id": "r-48cd72e809394483",
+      "level": "B1",
+      "en": "concern",
+      "pt": "preocupação",
+      "definition": "Questão que preocupa.",
+      "pronunciation": "can-sêrn",
+      "ipa": "/kənˈsɜrn/",
+      "pos": "substantivo",
+      "category": "Expressar opiniões",
+      "example": "r-f16db486de0d4c06",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "concern"
+      ],
+      "collocation": "main concern",
+      "usage": "Questão que preocupa.",
+      "error": "Use about com tema.",
+      "tts": "concern"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b05f3fc54a3e49ce",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-d94c22211bb84605",
+      "example": "r-e972a848149a4b52",
+      "front": "perspective",
+      "back": "perspectiva",
+      "category": "Expressar opiniões",
+      "why": "Modo de enxergar."
+    },
+    {
+      "version": 1,
+      "id": "r-eeeaa0c9bac84faf",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-8b5772069cdf4397",
+      "example": "r-0af9ed0fe23a4324",
+      "front": "viewpoint",
+      "back": "ponto de vista",
+      "category": "Expressar opiniões",
+      "why": "Posição individual."
+    },
+    {
+      "version": 1,
+      "id": "r-ee003f64f8854ef6",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-b78c01d3bc694f02",
+      "example": "r-c7574dfbffd844f3",
+      "front": "personally",
+      "back": "pessoalmente",
+      "category": "Expressar opiniões",
+      "why": "Enfatiza escolha pessoal."
+    },
+    {
+      "version": 1,
+      "id": "r-795a07f785024af1",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-808ae3f757384d7e",
+      "example": "r-b7a60690cbea49c0",
+      "front": "convinced",
+      "back": "convencido",
+      "category": "Expressar opiniões",
+      "why": "Seguro de uma ideia."
+    },
+    {
+      "version": 1,
+      "id": "r-d21a11384a044a54",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-ba394caaee9a4d7c",
+      "example": "r-2a81ad88eb8741e2",
+      "front": "seem",
+      "back": "parecer",
+      "category": "Expressar opiniões",
+      "why": "Dar impressão."
+    },
+    {
+      "version": 1,
+      "id": "r-03000e7121aa4414",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-14ad8b0e4ab54ff1",
+      "example": "r-69596890be8145d6",
+      "front": "believe",
+      "back": "acreditar",
+      "category": "Expressar opiniões",
+      "why": "Considerar verdadeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-e2e39f521a1b4a93",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-d24607b139444e7d",
+      "example": "r-c261ca9e1fd6430d",
+      "front": "prefer",
+      "back": "preferir",
+      "category": "Expressar opiniões",
+      "why": "Gostar mais de uma opção."
+    },
+    {
+      "version": 1,
+      "id": "r-e21990eba80e4efa",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-546e90ffccaf488c",
+      "example": "r-92b03ee08b3e43dc",
+      "front": "worthwhile",
+      "back": "que vale a pena",
+      "category": "Expressar opiniões",
+      "why": "Que merece esforço."
+    },
+    {
+      "version": 1,
+      "id": "r-92ec6185d1a14d5c",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-aa2d775a5b744af2",
+      "example": "r-dc21a5bec20c4957",
+      "front": "proposal",
+      "back": "proposta",
+      "category": "Expressar opiniões",
+      "why": "Plano apresentado."
+    },
+    {
+      "version": 1,
+      "id": "r-e9b2b0175b254c55",
+      "level": "B1",
+      "lesson": "b1-u17-views",
+      "word": "r-48cd72e809394483",
+      "example": "r-f16db486de0d4c06",
+      "front": "concern",
+      "back": "preocupação",
+      "category": "Expressar opiniões",
+      "why": "Questão que preocupa."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-5a3268be6f1e47b5",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escolha",
+      "prompt": "___ my opinion, we need more time.",
+      "difficulty": 2,
+      "options": [
+        "On",
+        "In",
+        "At"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ff0fb3b42cdc40e0",
+        "value": "In",
+        "variants": [],
+        "why": "Expressão fixa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "views",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f13ea0d514fe4159",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escolha",
+      "prompt": "Which is clearly a personal judgement?",
+      "difficulty": 2,
+      "options": [
+        "There are ten seats.",
+        "I think the hall is too dark.",
+        "The door is blue."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9f54baaaaaf142f0",
+        "value": "I think the hall is too dark.",
+        "variants": [],
+        "why": "Too marca avaliação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "views",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9f4a41c97664557",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escolha",
+      "prompt": "Which sounds more certain?",
+      "difficulty": 2,
+      "options": [
+        "It might work.",
+        "Perhaps it works.",
+        "I'm convinced it works."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-081be9a8e22e47e4",
+        "value": "I'm convinced it works.",
+        "variants": [],
+        "why": "Convinced transmite segurança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "views",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d8f20a4258c4e6b",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escolha",
+      "prompt": "What do you think ___ the plan?",
+      "difficulty": 2,
+      "options": [
+        "about",
+        "at",
+        "from"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-559057c8deaf452f",
+        "value": "about",
+        "variants": [],
+        "why": "About introduz tema."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "views",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35ba2dbc1f9942fd",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escolha",
+      "prompt": "I prefer tea ___ coffee.",
+      "difficulty": 2,
+      "options": [
+        "than",
+        "to",
+        "of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-77e7f422f53541b4",
+        "value": "to",
+        "variants": [],
+        "why": "Comparação com prefer."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "views",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6100dfeb7e1b47a3",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Lacuna",
+      "prompt": "It ___ (seem) to me that prices are high.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94a992654b7347cf",
+        "value": "seems",
+        "variants": [],
+        "why": "It pede s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "views",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-943406f9a7d840a2",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Lacuna",
+      "prompt": "From my point ___ view, this helps.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b308ec6c42ce4333",
+        "value": "of",
+        "variants": [],
+        "why": "Point of view."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "views",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ec348621c2341e2",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Lacuna",
+      "prompt": "I'm convinced ___ we can improve. Use that.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8681f817452c43ed",
+        "value": "that",
+        "variants": [],
+        "why": "Introduz oração."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "views",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5be63a856bc84101",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Lacuna",
+      "prompt": "I ___ (do, negativo) think it's fair.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-844f63786436423b",
+        "value": "don't",
+        "variants": [
+          "do not"
+        ],
+        "why": "Negue think."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "views",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b9873cb9cef94df0",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escrita",
+      "prompt": "Corrija On my opinion, it's cheap.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b351a233fa4e49e0",
+        "value": "In my opinion, it's cheap.",
+        "variants": [],
+        "why": "In my opinion."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "views",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-37fc0572887e42e1",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escrita",
+      "prompt": "Negue I think we need a car usando don't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-81b2a7fe5eb04dad",
+        "value": "I don't think we need a car.",
+        "variants": [],
+        "why": "Negue o verbo de opinião."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "views",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a8d0beeaa494ef4",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Escrita",
+      "prompt": "Pergunte a opinião sobre o plano com What do you think e about.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7fd6f636260941a5",
+        "value": "What do you think about the plan?",
+        "variants": [],
+        "why": "About antes do tema."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "views",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3804be4a767f4335",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Tradução",
+      "prompt": "Traduza com personally — Pessoalmente, prefiro chá.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5117c216ef5749c4",
+        "value": "Personally, I prefer tea.",
+        "variants": [],
+        "why": "Advérbio inicial."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "views",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e80c75bfd6344451",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Tradução",
+      "prompt": "Traduza — It seems expensive to me.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c6d31de5349d4b61",
+        "value": "Parece caro para mim.",
+        "variants": [
+          "Parece-me caro.",
+          "Acho caro."
+        ],
+        "why": "Impressão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "views",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b71f068a4ece4054",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-views",
+      "kind": "Tradução",
+      "prompt": "Traduza com believe — Acredito que precisamos de ajuda.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f608d726ac9f48e1",
+        "value": "I believe we need help.",
+        "variants": [
+          "I believe that we need help."
+        ],
+        "why": "That opcional."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "views",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-4f581a9b14414579",
+    "en": "The library closes at six. In my opinion, it should stay open later because many readers work until then.",
+    "pt": "A biblioteca fecha às seis. Na minha opinião, deveria ficar aberta até mais tarde porque muitos leitores trabalham até esse horário."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e04b3d307e684b1f",
+    "level": "B1",
+    "title": "A quiet floor",
+    "en": "Our library has three floors. Personally, I think one floor should be silent. My friends prefer shared tables on every floor because they study together.",
+    "pt": "Nossa biblioteca tem três andares. Pessoalmente, acho que um deveria ser silencioso. Meus amigos preferem mesas compartilhadas em todos porque estudam juntos.",
+    "question": "Quantos andares silenciosos propõe a pessoa?",
+    "answer": {
+      "version": 1,
+      "id": "r-c255ee4e61eb4c0b",
+      "value": "Um.",
+      "variants": [
+        "1",
+        "One."
+      ],
+      "why": "One floor descreve a proposta."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "One floor descreve a proposta.",
+    "minutes": 1,
+    "vocabulary": [
+      "perspective",
+      "viewpoint",
+      "personally",
+      "convinced",
+      "seem",
+      "believe",
+      "prefer",
+      "worthwhile",
+      "proposal",
+      "concern"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-4df544c3bb7a42fa",
+    "level": "B1",
+    "en": "I like the longer hours. My main concern is the cost of extra staff.",
+    "pt": "Gosto do horário ampliado. Minha maior preocupação é o custo de pessoal extra.",
+    "question": "Qual a preocupação?",
+    "answer": {
+      "version": 1,
+      "id": "r-21f0e78bb1784400",
+      "value": "Custo.",
+      "variants": [
+        "O custo.",
+        "Custo de pessoal extra.",
+        "Cost."
+      ],
+      "why": "Concern apresenta custo."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-367d4d39fe2847e2",
+    "level": "B1",
+    "prompt": "Dê uma opinião cautelosa sobre uma biblioteca.",
+    "en": "It seems to me that we need brighter lights.",
+    "pt": "Parece-me que precisamos de luzes mais fortes.",
+    "criteria": [
+      "Marque cautela",
+      "Dê posição"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "perspective",
+      "viewpoint",
+      "personally",
+      "convinced",
+      "seem",
+      "believe",
+      "prefer",
+      "worthwhile",
+      "proposal",
+      "concern"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-66437146594d4391",
+    "level": "B1",
+    "context": "Proposta",
+    "objective": "Apresentar uma posição;Regular a confiança",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7bd6086cfd404021",
+        "en": "What do you think about it?",
+        "pt": "O que acha disso?",
+        "speaker": "A",
+        "next": [
+          "r-7fbc2ef4ba504b3d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7fbc2ef4ba504b3d",
+        "en": "I think it's worthwhile.",
+        "pt": "Acho que vale a pena.",
+        "speaker": "B",
+        "next": [
+          "r-7971b11705314478"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7971b11705314478",
+        "en": "Any concerns?",
+        "pt": "Alguma preocupação?",
+        "speaker": "A",
+        "next": [
+          "r-4a7bdf01752d4dd0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4a7bdf01752d4dd0",
+        "en": "Only the cost.",
+        "pt": "Só o custo.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u17-views-exam",
+    "level": "B1",
+    "target": "b1-u17-views",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-d74303af556846ff",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "It ___ (seem) fair to me.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9274c7e0b3d645a9",
+          "value": "seems",
+          "variants": [],
+          "why": "Sujeito it."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bbabedbc48064ee7",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual termo significa proposta com p?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bfdb6275c0c342bf",
+          "value": "proposal",
+          "variants": [],
+          "why": "Plano sugerido."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-794016f468414a8b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The room has twelve seats. I think it's small. Quantos assentos existem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1a598b176b0b4c6d",
+          "value": "12",
+          "variants": [
+            "Doze.",
+            "Twelve."
+          ],
+          "why": "Twelve é o dado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-82bac9337e1b4af3",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma opinião forte sobre transporte.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-aea456f9ef8943ef",
+          "value": "I'm convinced that we need more buses.",
+          "variants": [],
+          "why": "Use convicção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fc865e9a735a4e28",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I prefer buses to cars.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2a3c8831eb9947ef",
+          "value": "Prefiro ônibus a carros.",
+          "variants": [
+            "Eu prefiro ônibus a carros."
+          ],
+          "why": "Prefer pede to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ab99028471c541a9",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual meio a pessoa prefere?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-15c89b01cf204d22",
+          "value": "Trem.",
+          "variants": [
+            "O trem.",
+            "Train."
+          ],
+          "why": "Prefer introduz escolha."
+        },
+        "source": "Personally, I prefer the train to the bus."
+      },
+      {
+        "version": 1,
+        "id": "r-b4c34a6483514be5",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte e dê uma opinião.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-9ac5a09840344397",
+          "value": "What do you think about the pool? I think it's too small.",
+          "variants": [],
+          "why": "Pergunta e julgamento."
+        }
+      }
+    ]
+  }
+}

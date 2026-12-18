@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "b2-u06-exam",
+  "level": "B2",
+  "target": "b2-u06",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-939f112b664a4a0c",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Rewrite They have been sent the results starting with The results.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8c749aa7bde74040",
+        "value": "The results have been sent to them.",
+        "variants": [],
+        "why": "Results plural pede have."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0485cdf776954f2f",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Name a verb beginning with am meaning to change a document formally.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a410016f27c94b1c",
+        "value": "amend",
+        "variants": [],
+        "why": "Modificar documento."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-294c6227986f45e8",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "The hall is being repaired. The roof has been fixed. Which part is complete?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-eb0fba39cfae404d",
+        "value": "The roof.",
+        "variants": [
+          "Roof.",
+          "O telhado."
+        ],
+        "why": "Has been fixed apresenta resultado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7dd59aa512e74bca",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Report a past discovery with a personal passive.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-cff0d8539f064445",
+        "value": "The vase is believed to have been found in Rome.",
+        "variants": [],
+        "why": "Preserve anterioridade e passiva."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-26df1447a966469d",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com It is reported — Noticia-se que a loja fechou.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-df073fb6cd4a4475",
+        "value": "It is reported that the shop closed.",
+        "variants": [
+          "It is reported that the store closed.",
+          "It is reported that the shop has closed."
+        ],
+        "why": "Atribuição impessoal."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-0423c1ee8da041bd",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Which item was lent to the speaker?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-974a7c683ca540ae",
+        "value": "A laptop.",
+        "variants": [
+          "Laptop.",
+          "Um laptop."
+        ],
+        "why": "A impressora é compra."
+      },
+      "source": "I was lent a laptop, but I bought my own printer."
+    },
+    {
+      "version": 1,
+      "id": "r-10ddf62ba60842fe",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Describe a completed repair and an ongoing one.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-88b2b8a981a148d6",
+        "value": "The roof has been fixed. The stairs are being painted.",
+        "variants": [],
+        "why": "Contraste been e being."
+      }
+    }
+  ]
+}

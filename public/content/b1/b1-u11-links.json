@@ -1,0 +1,1087 @@
+{
+  "version": 1,
+  "id": "b1-u11-links",
+  "level": "B1",
+  "unit": "b1-u11",
+  "title": "Who, Which e That",
+  "pt": "Identificando pessoas e objetos",
+  "objectives": [
+    "Conectar descrições",
+    "Escolher relativo"
+  ],
+  "requires": [
+    "b1-u10-requests"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-0d0d796cac6f408e",
+      "title": "Para que serve",
+      "body": "I met a nurse. She works nights. Una as informações em I met a nurse who works nights. A parte iniciada por who descreve nurse e evita repetir she. Use who para pessoas e which para coisas."
+    },
+    {
+      "version": 1,
+      "id": "r-e095572f9ab0478c",
+      "title": "Como usar",
+      "body": "Em descrições necessárias para identificar, that pode substituir ambos. The machine that prints labels is broken. Para perguntar, mantenha a descrição junto ao nome. Do you know anyone who repairs clocks?"
+    },
+    {
+      "version": 1,
+      "id": "r-a614a12dbca74497",
+      "title": "Compare e pratique",
+      "body": "Observe o antecedente. A nurse who works, mas nurses who work. O verbo concorda com quem pratica a ação. Não repita o sujeito em the nurse who she works. Em comentários entre vírgulas, evite that."
+    }
+  ],
+  "table": [
+    [
+      "pessoa",
+      "a nurse who works nights"
+    ],
+    [
+      "coisa",
+      "a tool which cuts glass"
+    ],
+    [
+      "alternativa",
+      "a tool that cuts glass"
+    ]
+  ],
+  "summary": "Ligue o nome à descrição sem duplicar o sujeito.",
+  "mistakes": [
+    "Evite which para pessoas.",
+    "Confira singular e plural."
+  ],
+  "expressions": [
+    "someone who",
+    "something that"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-df6a2b0348614f56",
+      "en": "I know a craftsperson who makes bowls.",
+      "pt": "Conheço um artesão que faz tigelas."
+    },
+    {
+      "version": 1,
+      "id": "r-12bbb4baf28c4571",
+      "en": "The watchmaker who helped me retired.",
+      "pt": "O relojoeiro que me ajudou se aposentou."
+    },
+    {
+      "version": 1,
+      "id": "r-418c0c1704fd4c17",
+      "en": "I need pliers that grip well.",
+      "pt": "Preciso de um alicate que segure bem."
+    },
+    {
+      "version": 1,
+      "id": "r-21ddf45e8f15438d",
+      "en": "The blade which broke was new.",
+      "pt": "A lâmina que quebrou era nova."
+    },
+    {
+      "version": 1,
+      "id": "r-22211fdfcc5d4c1f",
+      "en": "Fix the stitch that came loose.",
+      "pt": "Corrija o ponto que se soltou."
+    },
+    {
+      "version": 1,
+      "id": "r-c157946382474364",
+      "en": "We need someone who polishes wood.",
+      "pt": "Precisamos de alguém que faça polimento de madeira."
+    },
+    {
+      "version": 1,
+      "id": "r-77a9191654054af0",
+      "en": "He owns a tool that engraves metal.",
+      "pt": "Ele tem uma ferramenta que grava metal."
+    },
+    {
+      "version": 1,
+      "id": "r-35bdb0e516e44b42",
+      "en": "The handle that cracked was wooden.",
+      "pt": "O cabo que rachou era de madeira."
+    },
+    {
+      "version": 1,
+      "id": "r-ca7d4e7eec1241ec",
+      "en": "I know people who weave baskets.",
+      "pt": "Conheço pessoas que tecem cestas."
+    },
+    {
+      "version": 1,
+      "id": "r-75cabad8d49544c3",
+      "en": "The workbench that folds is mine.",
+      "pt": "A bancada dobrável é minha."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-58b51f9db717417d",
+      "level": "B1",
+      "en": "craftsperson",
+      "pt": "artesão",
+      "definition": "Pessoa que produz à mão.",
+      "pronunciation": "kréfts-per-san",
+      "ipa": "/ˈkræftspɜrsən/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-df6a2b0348614f56",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "craftsperson"
+      ],
+      "collocation": "skilled craftsperson",
+      "usage": "Pessoa que produz à mão.",
+      "error": "Use para qualquer gênero.",
+      "tts": "craftsperson"
+    },
+    {
+      "version": 1,
+      "id": "r-51dc70d1ba044559",
+      "level": "B1",
+      "en": "watchmaker",
+      "pt": "relojoeiro",
+      "definition": "Especialista em relógios.",
+      "pronunciation": "uótch-mei-ker",
+      "ipa": "/ˈwɑtʃmeɪkər/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-12bbb4baf28c4571",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watchmaker"
+      ],
+      "collocation": "local watchmaker",
+      "usage": "Especialista em relógios.",
+      "error": "Watch é relógio aqui.",
+      "tts": "watchmaker"
+    },
+    {
+      "version": 1,
+      "id": "r-82b59331fbcd4050",
+      "level": "B1",
+      "en": "pliers",
+      "pt": "alicate",
+      "definition": "Ferramenta de aperto.",
+      "pronunciation": "plái-erz",
+      "ipa": "/ˈplaɪərz/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-418c0c1704fd4c17",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pliers"
+      ],
+      "collocation": "a pair of pliers",
+      "usage": "Ferramenta de aperto.",
+      "error": "Concordância plural.",
+      "tts": "pliers"
+    },
+    {
+      "version": 1,
+      "id": "r-9e8bad13a2d04b29",
+      "level": "B1",
+      "en": "blade",
+      "pt": "lâmina",
+      "definition": "Parte que corta.",
+      "pronunciation": "blêid",
+      "ipa": "/bleɪd/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-21ddf45e8f15438d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "blade"
+      ],
+      "collocation": "sharp blade",
+      "usage": "Parte que corta.",
+      "error": "Não é o cabo.",
+      "tts": "blade"
+    },
+    {
+      "version": 1,
+      "id": "r-7c9f2eb2ec19484f",
+      "level": "B1",
+      "en": "stitch",
+      "pt": "ponto de costura",
+      "definition": "Laçada em tecido.",
+      "pronunciation": "stítch",
+      "ipa": "/stɪtʃ/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-22211fdfcc5d4c1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "stitch"
+      ],
+      "collocation": "loose stitch",
+      "usage": "Laçada em tecido.",
+      "error": "Plural stitches.",
+      "tts": "stitch"
+    },
+    {
+      "version": 1,
+      "id": "r-439b9a2afc2d4f92",
+      "level": "B1",
+      "en": "polish",
+      "pt": "polir",
+      "definition": "Dar brilho.",
+      "pronunciation": "pó-lish",
+      "ipa": "/ˈpɑlɪʃ/",
+      "pos": "verbo",
+      "category": "Who, Which e That",
+      "example": "r-c157946382474364",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "polish"
+      ],
+      "collocation": "polish wood",
+      "usage": "Dar brilho.",
+      "error": "Minúscula no verbo.",
+      "tts": "polish"
+    },
+    {
+      "version": 1,
+      "id": "r-8dca692a8d9c41f1",
+      "level": "B1",
+      "en": "engrave",
+      "pt": "gravar",
+      "definition": "Marcar superfície.",
+      "pronunciation": "in-grêiv",
+      "ipa": "/ɪnˈɡreɪv/",
+      "pos": "verbo",
+      "category": "Who, Which e That",
+      "example": "r-77a9191654054af0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "engrave"
+      ],
+      "collocation": "engrave metal",
+      "usage": "Marcar superfície.",
+      "error": "Não é gravação de áudio.",
+      "tts": "engrave"
+    },
+    {
+      "version": 1,
+      "id": "r-54602deff0f142b4",
+      "level": "B1",
+      "en": "handle",
+      "pt": "cabo",
+      "definition": "Parte para segurar.",
+      "pronunciation": "hén-dol",
+      "ipa": "/ˈhændəl/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-35bdb0e516e44b42",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "handle"
+      ],
+      "collocation": "wooden handle",
+      "usage": "Parte para segurar.",
+      "error": "Aqui é substantivo.",
+      "tts": "handle"
+    },
+    {
+      "version": 1,
+      "id": "r-7bb63a1fc41d4af3",
+      "level": "B1",
+      "en": "weave",
+      "pt": "tecer",
+      "definition": "Entrelaçar fibras.",
+      "pronunciation": "uív",
+      "ipa": "/wiːv/",
+      "pos": "verbo",
+      "category": "Who, Which e That",
+      "example": "r-ca7d4e7eec1241ec",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "weave"
+      ],
+      "collocation": "weave baskets",
+      "usage": "Entrelaçar fibras.",
+      "error": "Evite wave.",
+      "tts": "weave"
+    },
+    {
+      "version": 1,
+      "id": "r-52fedaf00e0a40e9",
+      "level": "B1",
+      "en": "workbench",
+      "pt": "bancada",
+      "definition": "Mesa de trabalho manual.",
+      "pronunciation": "uêrk-bentch",
+      "ipa": "/ˈwɜrkbɛntʃ/",
+      "pos": "substantivo",
+      "category": "Who, Which e That",
+      "example": "r-75cabad8d49544c3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "workbench"
+      ],
+      "collocation": "wooden workbench",
+      "usage": "Mesa de trabalho manual.",
+      "error": "Não é apenas banco de praça.",
+      "tts": "workbench"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-97214d6eafdb428d",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-58b51f9db717417d",
+      "example": "r-df6a2b0348614f56",
+      "front": "craftsperson",
+      "back": "artesão",
+      "category": "Who, Which e That",
+      "why": "Pessoa que produz à mão."
+    },
+    {
+      "version": 1,
+      "id": "r-692d6800c80945a0",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-51dc70d1ba044559",
+      "example": "r-12bbb4baf28c4571",
+      "front": "watchmaker",
+      "back": "relojoeiro",
+      "category": "Who, Which e That",
+      "why": "Especialista em relógios."
+    },
+    {
+      "version": 1,
+      "id": "r-c55c0c94d37a4b92",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-82b59331fbcd4050",
+      "example": "r-418c0c1704fd4c17",
+      "front": "pliers",
+      "back": "alicate",
+      "category": "Who, Which e That",
+      "why": "Ferramenta de aperto."
+    },
+    {
+      "version": 1,
+      "id": "r-9dabe9c799654e62",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-9e8bad13a2d04b29",
+      "example": "r-21ddf45e8f15438d",
+      "front": "blade",
+      "back": "lâmina",
+      "category": "Who, Which e That",
+      "why": "Parte que corta."
+    },
+    {
+      "version": 1,
+      "id": "r-debdfb0d475443c9",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-7c9f2eb2ec19484f",
+      "example": "r-22211fdfcc5d4c1f",
+      "front": "stitch",
+      "back": "ponto de costura",
+      "category": "Who, Which e That",
+      "why": "Laçada em tecido."
+    },
+    {
+      "version": 1,
+      "id": "r-7600f5e24f3a4bcc",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-439b9a2afc2d4f92",
+      "example": "r-c157946382474364",
+      "front": "polish",
+      "back": "polir",
+      "category": "Who, Which e That",
+      "why": "Dar brilho."
+    },
+    {
+      "version": 1,
+      "id": "r-ffbfd73105be4a03",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-8dca692a8d9c41f1",
+      "example": "r-77a9191654054af0",
+      "front": "engrave",
+      "back": "gravar",
+      "category": "Who, Which e That",
+      "why": "Marcar superfície."
+    },
+    {
+      "version": 1,
+      "id": "r-16817cca00034a86",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-54602deff0f142b4",
+      "example": "r-35bdb0e516e44b42",
+      "front": "handle",
+      "back": "cabo",
+      "category": "Who, Which e That",
+      "why": "Parte para segurar."
+    },
+    {
+      "version": 1,
+      "id": "r-ef86dfec23274f4f",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-7bb63a1fc41d4af3",
+      "example": "r-ca7d4e7eec1241ec",
+      "front": "weave",
+      "back": "tecer",
+      "category": "Who, Which e That",
+      "why": "Entrelaçar fibras."
+    },
+    {
+      "version": 1,
+      "id": "r-60b3fd7fe0ed4bbc",
+      "level": "B1",
+      "lesson": "b1-u11-links",
+      "word": "r-52fedaf00e0a40e9",
+      "example": "r-75cabad8d49544c3",
+      "front": "workbench",
+      "back": "bancada",
+      "category": "Who, Which e That",
+      "why": "Mesa de trabalho manual."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-98899785c1c64109",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escolha",
+      "prompt": "A painter ___ works here lives nearby.",
+      "difficulty": 2,
+      "options": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9de0c406d3864142",
+        "value": "who",
+        "variants": [],
+        "why": "Pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "links",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f30c7cf28c94649",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escolha",
+      "prompt": "The device ___ cuts glass is expensive.",
+      "difficulty": 2,
+      "options": [
+        "who",
+        "which",
+        "when"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-93b82a5d9d944e30",
+        "value": "which",
+        "variants": [],
+        "why": "Objeto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "links",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0de3f42f7041417f",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escolha",
+      "prompt": "I need people who ___ bikes.",
+      "difficulty": 2,
+      "options": [
+        "repairs",
+        "repair",
+        "repairing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3990a4d90b4c4e20",
+        "value": "repair",
+        "variants": [],
+        "why": "People é plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "links",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d58d6565f5ee4075",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escolha",
+      "prompt": "Which avoids a repeated subject?",
+      "difficulty": 2,
+      "options": [
+        "A man who he sings.",
+        "A man who sings.",
+        "A man which he sings."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0ed52d423f544598",
+        "value": "A man who sings.",
+        "variants": [],
+        "why": "Who já é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "links",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-69f702824dc747cc",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escolha",
+      "prompt": "Which can describe both people and things in identifying clauses?",
+      "difficulty": 2,
+      "options": [
+        "who",
+        "when",
+        "that"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b4db299baede4948",
+        "value": "that",
+        "variants": [],
+        "why": "That aceita ambos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "links",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60bc8fe7245f4365",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Lacuna",
+      "prompt": "The worker who ___ (fix) clocks is away.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e8b6309a62d94a0e",
+        "value": "fixes",
+        "variants": [],
+        "why": "Singular com es."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "links",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6acc428415654fca",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Lacuna",
+      "prompt": "Tools that ___ (cut) metal cost more.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f7b037de160748ae",
+        "value": "cut",
+        "variants": [],
+        "why": "Tools é plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "links",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8c474582031a41af",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Lacuna",
+      "prompt": "Use who ou which — A blade ___ lasts.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6d2264f863f746e3",
+        "value": "which",
+        "variants": [],
+        "why": "Blade é coisa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "links",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-600d58f764df4871",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Lacuna",
+      "prompt": "Use who ou which — Nurses ___ work nights.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3b93b8c7c7624753",
+        "value": "who",
+        "variants": [],
+        "why": "Nurses são pessoas."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "links",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1645d5223ef5475a",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escrita",
+      "prompt": "Una com who — I know a man. He weaves baskets.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7e7cdae96bb443c",
+        "value": "I know a man who weaves baskets.",
+        "variants": [],
+        "why": "Retire he."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "links",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b1cfbd3960204f75",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escrita",
+      "prompt": "Corrija The tool that it broke was mine.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1031852bbf1941b1",
+        "value": "The tool that broke was mine.",
+        "variants": [],
+        "why": "Retire it."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "links",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b41ebcafe204702",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Escrita",
+      "prompt": "Use that no lugar de which em The box which fell is empty.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c873a13b5fa544d8",
+        "value": "The box that fell is empty.",
+        "variants": [],
+        "why": "Descrição identificadora."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "links",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-50a06fc77cd84fbb",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Tradução",
+      "prompt": "Traduza com who — Conheço alguém que canta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-201819d69d4843b7",
+        "value": "I know someone who sings.",
+        "variants": [
+          "I know somebody who sings."
+        ],
+        "why": "Someone pede singular."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "links",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-20b65c0eb43f4464",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Tradução",
+      "prompt": "Traduza — The blade that broke was new.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8f5a8a923c124f7a",
+        "value": "A lâmina que quebrou era nova.",
+        "variants": [],
+        "why": "That introduz descrição."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "links",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dd9aced3ee034541",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-links",
+      "kind": "Tradução",
+      "prompt": "Traduza com which — Quero uma mesa que dobre.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5302111098b345c5",
+        "value": "I want a table which folds.",
+        "variants": [],
+        "why": "Table pede folds."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "links",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-c86802ecee364dae",
+    "en": "The woman who taught me to sew gave me a machine that still works today.",
+    "pt": "A mulher que me ensinou a costurar me deu uma máquina que ainda funciona hoje."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-551d2c2010bd4db8",
+    "level": "B1",
+    "title": "Two repairs",
+    "en": "The man who repaired my clock works upstairs. The woman who replaced the handle on my bag works near the entrance. Both accept cards.",
+    "pt": "O homem que consertou meu relógio trabalha no andar de cima. A mulher que trocou a alça da minha bolsa trabalha perto da entrada. Ambos aceitam cartões.",
+    "question": "Quem consertou o relógio?",
+    "answer": {
+      "version": 1,
+      "id": "r-9eaaff58e42745b2",
+      "value": "O homem.",
+      "variants": [
+        "Homem.",
+        "The man."
+      ],
+      "why": "Who repaired my clock descreve man."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Who repaired my clock descreve man.",
+    "minutes": 1,
+    "vocabulary": [
+      "craftsperson",
+      "watchmaker",
+      "pliers",
+      "blade",
+      "stitch",
+      "polish",
+      "engrave",
+      "handle",
+      "weave",
+      "workbench"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-873740294eba4102",
+    "level": "B1",
+    "en": "I need the pliers that have blue handles, not the red ones.",
+    "pt": "Preciso do alicate que tem cabos azuis, não do vermelho.",
+    "question": "Qual cor procurar?",
+    "answer": {
+      "version": 1,
+      "id": "r-2a21f8e8d8674a35",
+      "value": "Azul.",
+      "variants": [
+        "Blue."
+      ],
+      "why": "Blue descreve os cabos."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-0d5badaca3094f07",
+    "level": "B1",
+    "prompt": "Descreva um profissional e sua ferramenta.",
+    "en": "A tailor is someone who uses a machine that sews fabric.",
+    "pt": "Um alfaiate é alguém que usa uma máquina que costura tecido.",
+    "criteria": [
+      "Use who",
+      "Use that"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "craftsperson",
+      "watchmaker",
+      "pliers",
+      "blade",
+      "stitch",
+      "polish",
+      "engrave",
+      "handle",
+      "weave",
+      "workbench"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-196a0286dd0d48e7",
+    "level": "B1",
+    "context": "Na oficina",
+    "objective": "Conectar descrições;Escolher relativo",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-65e760f04f7944a2",
+        "en": "Who can help me?",
+        "pt": "Quem pode me ajudar?",
+        "speaker": "A",
+        "next": [
+          "r-a6be40233baf4b3b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a6be40233baf4b3b",
+        "en": "The woman who makes lamps.",
+        "pt": "A mulher que faz luminárias.",
+        "speaker": "B",
+        "next": [
+          "r-fced7bf78c474468"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-fced7bf78c474468",
+        "en": "Near the window?",
+        "pt": "Perto da janela?",
+        "speaker": "A",
+        "next": [
+          "r-5c8bae7d9003419d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5c8bae7d9003419d",
+        "en": "Yes, that's her.",
+        "pt": "Sim, é ela.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u11-links-exam",
+    "level": "B1",
+    "target": "b1-u11-links",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-3b46fb5ac9754a98",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The man who ___ (teach) art is here.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7ff87cf94cdc4c31",
+          "value": "teaches",
+          "variants": [],
+          "why": "Terceira pessoa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2d67f487e6044795",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa bancada de trabalho?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-05366604f4934b4f",
+          "value": "workbench",
+          "variants": [],
+          "why": "Work mais bench."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dc931f4efaa54a54",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I bought a tool which cuts glass. Que material ela corta?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9f9d5fed08ad41d1",
+          "value": "Vidro.",
+          "variants": [
+            "Glass."
+          ],
+          "why": "Glass após cuts."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5915c4d8b8064127",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma definição de professor com who.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0b44add232574742",
+          "value": "A teacher is someone who helps students learn.",
+          "variants": [],
+          "why": "Defina pelo trabalho."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-5c8888fdc0ac44c4",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I want a chair that folds.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1dfc5541279b478b",
+          "value": "Quero uma cadeira que dobre.",
+          "variants": [
+            "Eu quero uma cadeira dobrável."
+          ],
+          "why": "Folds descreve chair."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8eeb2ac1a9774b61",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem vende flores?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fdb376967b904fc5",
+          "value": "A mulher.",
+          "variants": [
+            "Mulher.",
+            "The woman."
+          ],
+          "why": "Who detalha a pessoa."
+        },
+        "source": "Ask the woman who sells flowers."
+      },
+      {
+        "version": 1,
+        "id": "r-dfdf6366d4eb4de1",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique o uso de uma tesoura com that.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2b5d1846b9764dbb",
+          "value": "Scissors are tools that cut paper.",
+          "variants": [],
+          "why": "Use plural com scissors."
+        }
+      }
+    ]
+  }
+}

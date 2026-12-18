@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u08-possibility",
+  "level": "B1",
+  "unit": "b1-u08",
+  "title": "May, Might e Could",
+  "pt": "Possibilidades no festival",
+  "objectives": [
+    "Apresentar hipóteses",
+    "Evitar certezas indevidas"
+  ],
+  "requires": [
+    "b1-u07-precaution"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-98624c2295884625",
+      "title": "Para que serve",
+      "body": "The festival may move indoors deixa aberta a possibilidade de mudança. Might também admite incerteza, enquanto could é útil para propor uma possibilidade entre várias. Não atribua porcentagens fixas aos modais."
+    },
+    {
+      "version": 1,
+      "id": "r-45ffe894a3df4bd7",
+      "title": "Como usar",
+      "body": "Use sujeito, modal e verbo básico. The speakers might arrive late. A pergunta Could the rain affect attendance? explora uma hipótese. Para dizer talvez não, use may not ou might not."
+    },
+    {
+      "version": 1,
+      "id": "r-89a4bd1ff041433d",
+      "title": "Compare e pratique",
+      "body": "Compare She might not come com She can't come. No primeiro caso a presença é incerta. No segundo há impossibilidade ou impedimento. Para dar opções à equipe, explore duas soluções com could."
+    }
+  ],
+  "table": [
+    [
+      "hipótese",
+      "It may rain."
+    ],
+    [
+      "alternativa",
+      "We could move indoors."
+    ],
+    [
+      "incerteza negativa",
+      "They might not come."
+    ]
+  ],
+  "summary": "Use modal e base sem to.",
+  "mistakes": [
+    "Evite might rains.",
+    "Não use couldn't automaticamente para talvez não."
+  ],
+  "expressions": [
+    "one possibility",
+    "perhaps later"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ec82c27750c54e5a",
+      "en": "Attendance may drop.",
+      "pt": "O comparecimento pode cair."
+    },
+    {
+      "version": 1,
+      "id": "r-3fdac5db916a47fb",
+      "en": "A downpour could delay us.",
+      "pt": "Uma chuva forte poderia nos atrasar."
+    },
+    {
+      "version": 1,
+      "id": "r-bcd4ab652fb8469d",
+      "en": "We might need shelter.",
+      "pt": "Talvez precisemos de abrigo."
+    },
+    {
+      "version": 1,
+      "id": "r-74a297f895634bd7",
+      "en": "The canopy may tear.",
+      "pt": "A cobertura pode rasgar."
+    },
+    {
+      "version": 1,
+      "id": "r-fdd6df67d67644e3",
+      "en": "She might wait backstage.",
+      "pt": "Talvez espere nos bastidores."
+    },
+    {
+      "version": 1,
+      "id": "r-14a296140f1a4daa",
+      "en": "A performer may cancel.",
+      "pt": "Um artista pode cancelar."
+    },
+    {
+      "version": 1,
+      "id": "r-7910950971a54735",
+      "en": "We could play outdoors.",
+      "pt": "Poderíamos tocar ao ar livre."
+    },
+    {
+      "version": 1,
+      "id": "r-73586b8b04e54361",
+      "en": "We may need a backup.",
+      "pt": "Podemos precisar de uma reserva."
+    },
+    {
+      "version": 1,
+      "id": "r-e02eaba4515c4019",
+      "en": "The forecast could change.",
+      "pt": "A previsão pode mudar."
+    },
+    {
+      "version": 1,
+      "id": "r-442748c84bf248c7",
+      "en": "The refund policy may vary.",
+      "pt": "As regras de reembolso podem variar."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-e19b12e83394416f",
+      "level": "B1",
+      "en": "attendance",
+      "pt": "comparecimento",
+      "definition": "Presença do público.",
+      "pronunciation": "a-tén-dans",
+      "ipa": "/əˈtɛndəns/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-ec82c27750c54e5a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attendance"
+      ],
+      "collocation": "low attendance",
+      "usage": "Presença do público.",
+      "error": "Não significa atendimento.",
+      "tts": "attendance"
+    },
+    {
+      "version": 1,
+      "id": "r-aa271459d45f4a83",
+      "level": "B1",
+      "en": "downpour",
+      "pt": "chuva forte",
+      "definition": "Chuva intensa repentina.",
+      "pronunciation": "dáun-por",
+      "ipa": "/ˈdaʊnpɔr/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-3fdac5db916a47fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "downpour"
+      ],
+      "collocation": "sudden downpour",
+      "usage": "Chuva intensa repentina.",
+      "error": "Use a no singular.",
+      "tts": "downpour"
+    },
+    {
+      "version": 1,
+      "id": "r-426fac00b3f94abe",
+      "level": "B1",
+      "en": "shelter",
+      "pt": "abrigo",
+      "definition": "Proteção contra chuva.",
+      "pronunciation": "chél-ter",
+      "ipa": "/ˈʃɛltər/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-bcd4ab652fb8469d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shelter"
+      ],
+      "collocation": "seek shelter",
+      "usage": "Proteção contra chuva.",
+      "error": "Sem artigo em seek shelter.",
+      "tts": "shelter"
+    },
+    {
+      "version": 1,
+      "id": "r-f2e2970c2d9d48ba",
+      "level": "B1",
+      "en": "canopy",
+      "pt": "cobertura",
+      "definition": "Teto leve.",
+      "pronunciation": "ké-na-pi",
+      "ipa": "/ˈkænəpi/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-74a297f895634bd7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "canopy"
+      ],
+      "collocation": "fabric canopy",
+      "usage": "Teto leve.",
+      "error": "Não confunda com carpet.",
+      "tts": "canopy"
+    },
+    {
+      "version": 1,
+      "id": "r-26768377497e4cb7",
+      "level": "B1",
+      "en": "backstage",
+      "pt": "nos bastidores",
+      "definition": "Área fora da vista.",
+      "pronunciation": "bék-stêidj",
+      "ipa": "/ˌbækˈsteɪdʒ/",
+      "pos": "advérbio",
+      "category": "May, Might e Could",
+      "example": "r-fdd6df67d67644e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backstage"
+      ],
+      "collocation": "wait backstage",
+      "usage": "Área fora da vista.",
+      "error": "Dispensa in.",
+      "tts": "backstage"
+    },
+    {
+      "version": 1,
+      "id": "r-df64fbdc2f504f1d",
+      "level": "B1",
+      "en": "performer",
+      "pt": "artista",
+      "definition": "Pessoa que se apresenta.",
+      "pronunciation": "per-fór-mer",
+      "ipa": "/pərˈfɔrmər/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-14a296140f1a4daa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "performer"
+      ],
+      "collocation": "street performer",
+      "usage": "Pessoa que se apresenta.",
+      "error": "Não confunda com performance.",
+      "tts": "performer"
+    },
+    {
+      "version": 1,
+      "id": "r-cbee1f556cd14c3e",
+      "level": "B1",
+      "en": "outdoors",
+      "pt": "ao ar livre",
+      "definition": "Em espaço aberto.",
+      "pronunciation": "aut-dórz",
+      "ipa": "/ˌaʊtˈdɔrz/",
+      "pos": "advérbio",
+      "category": "May, Might e Could",
+      "example": "r-7910950971a54735",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outdoors"
+      ],
+      "collocation": "play outdoors",
+      "usage": "Em espaço aberto.",
+      "error": "Mantenha s no advérbio.",
+      "tts": "outdoors"
+    },
+    {
+      "version": 1,
+      "id": "r-c1ae21b95ab34bb0",
+      "level": "B1",
+      "en": "backup",
+      "pt": "reserva",
+      "definition": "Alternativa disponível.",
+      "pronunciation": "bék-âp",
+      "ipa": "/ˈbækʌp/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-73586b8b04e54361",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backup"
+      ],
+      "collocation": "backup plan",
+      "usage": "Alternativa disponível.",
+      "error": "Back up separado é verbo.",
+      "tts": "backup"
+    },
+    {
+      "version": 1,
+      "id": "r-8a6b0753d27a41d1",
+      "level": "B1",
+      "en": "forecast",
+      "pt": "previsão",
+      "definition": "Estimativa do tempo.",
+      "pronunciation": "fór-kést",
+      "ipa": "/ˈfɔrkæst/",
+      "pos": "substantivo",
+      "category": "May, Might e Could",
+      "example": "r-e02eaba4515c4019",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forecast"
+      ],
+      "collocation": "weather forecast",
+      "usage": "Estimativa do tempo.",
+      "error": "Não garante resultado.",
+      "tts": "forecast"
+    },
+    {
+      "version": 1,
+      "id": "r-b488237bb2b344bd",
+      "level": "B1",
+      "en": "refund policy",
+      "pt": "política de reembolso",
+      "definition": "Regras de devolução.",
+      "pronunciation": "rí-fand pó-la-si",
+      "ipa": "/ˈriːfʌnd ˈpɑləsi/",
+      "pos": "expressão",
+      "category": "May, Might e Could",
+      "example": "r-442748c84bf248c7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "refund policy"
+      ],
+      "collocation": "check the refund policy",
+      "usage": "Regras de devolução.",
+      "error": "Policy não é polícia.",
+      "tts": "refund policy"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-d70da35f2e7b4482",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-e19b12e83394416f",
+      "example": "r-ec82c27750c54e5a",
+      "front": "attendance",
+      "back": "comparecimento",
+      "category": "May, Might e Could",
+      "why": "Presença do público."
+    },
+    {
+      "version": 1,
+      "id": "r-ba8359d3ec314814",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-aa271459d45f4a83",
+      "example": "r-3fdac5db916a47fb",
+      "front": "downpour",
+      "back": "chuva forte",
+      "category": "May, Might e Could",
+      "why": "Chuva intensa repentina."
+    },
+    {
+      "version": 1,
+      "id": "r-e19428dcc07b4cc5",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-426fac00b3f94abe",
+      "example": "r-bcd4ab652fb8469d",
+      "front": "shelter",
+      "back": "abrigo",
+      "category": "May, Might e Could",
+      "why": "Proteção contra chuva."
+    },
+    {
+      "version": 1,
+      "id": "r-af3550d2ed8348f3",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-f2e2970c2d9d48ba",
+      "example": "r-74a297f895634bd7",
+      "front": "canopy",
+      "back": "cobertura",
+      "category": "May, Might e Could",
+      "why": "Teto leve."
+    },
+    {
+      "version": 1,
+      "id": "r-058426aff01a4624",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-26768377497e4cb7",
+      "example": "r-fdd6df67d67644e3",
+      "front": "backstage",
+      "back": "nos bastidores",
+      "category": "May, Might e Could",
+      "why": "Área fora da vista."
+    },
+    {
+      "version": 1,
+      "id": "r-60b4d3b50e11492e",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-df64fbdc2f504f1d",
+      "example": "r-14a296140f1a4daa",
+      "front": "performer",
+      "back": "artista",
+      "category": "May, Might e Could",
+      "why": "Pessoa que se apresenta."
+    },
+    {
+      "version": 1,
+      "id": "r-17c1730e30014fed",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-cbee1f556cd14c3e",
+      "example": "r-7910950971a54735",
+      "front": "outdoors",
+      "back": "ao ar livre",
+      "category": "May, Might e Could",
+      "why": "Em espaço aberto."
+    },
+    {
+      "version": 1,
+      "id": "r-70a9745f326e4664",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-c1ae21b95ab34bb0",
+      "example": "r-73586b8b04e54361",
+      "front": "backup",
+      "back": "reserva",
+      "category": "May, Might e Could",
+      "why": "Alternativa disponível."
+    },
+    {
+      "version": 1,
+      "id": "r-4059da82b4ac41df",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-8a6b0753d27a41d1",
+      "example": "r-e02eaba4515c4019",
+      "front": "forecast",
+      "back": "previsão",
+      "category": "May, Might e Could",
+      "why": "Estimativa do tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-2d8f1204e7ae406d",
+      "level": "B1",
+      "lesson": "b1-u08-possibility",
+      "word": "r-b488237bb2b344bd",
+      "example": "r-442748c84bf248c7",
+      "front": "refund policy",
+      "back": "política de reembolso",
+      "category": "May, Might e Could",
+      "why": "Regras de devolução."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-2cfb4dd44b3f48d4",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Rain might ___ attendance.",
+      "difficulty": 2,
+      "options": [
+        "affect",
+        "affects",
+        "to affect"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-886245a4a2304f02",
+        "value": "affect",
+        "variants": [],
+        "why": "Base após modal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d9de950c4c994453",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Which means talvez não chova?",
+      "difficulty": 2,
+      "options": [
+        "It can't rain.",
+        "It may not rain.",
+        "It must rain."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eeea0bdfd42e4f3e",
+        "value": "It may not rain.",
+        "variants": [],
+        "why": "May not indica possibilidade negativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d4a399d22caf4258",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "___ the wind damage the canopy? Use possibilidade.",
+      "difficulty": 2,
+      "options": [
+        "Does to",
+        "Could",
+        "Might to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9d034339ef0945ff",
+        "value": "Could",
+        "variants": [],
+        "why": "Modal inicia pergunta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eed0a8a25b614eb0",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "We could ___ the show indoors.",
+      "difficulty": 2,
+      "options": [
+        "moving",
+        "move",
+        "moves"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1e9712164d7c40b1",
+        "value": "move",
+        "variants": [],
+        "why": "Use base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3bd875c027784f5c",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escolha",
+      "prompt": "Which keeps both options open?",
+      "difficulty": 2,
+      "options": [
+        "She is here.",
+        "She cannot come.",
+        "She might come."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c28c0e7b97924cc7",
+        "value": "She might come.",
+        "variants": [],
+        "why": "Presença incerta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "possibility",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f04b7cbe7c24760",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "The band may ___ (cancel) tonight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b58755f78bb74ce3",
+        "value": "cancel",
+        "variants": [],
+        "why": "Sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1e982a318e7b48f9",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "He might ___ (be) backstage.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-68afdcd9833545a1",
+        "value": "be",
+        "variants": [],
+        "why": "Base de be."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-74bc613b9611473c",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "It could ___ (get) colder later.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f0dac2362b084b71",
+        "value": "get",
+        "variants": [],
+        "why": "Sem to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-880dcbc1e30844c8",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Lacuna",
+      "prompt": "We might ___ (não) need tickets.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0c2ca16d5b7c4081",
+        "value": "not",
+        "variants": [],
+        "why": "Após modal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "possibility",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ead050e9ee014de8",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Corrija She might sings tonight.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0869d625ff85416e",
+        "value": "She might sing tonight.",
+        "variants": [],
+        "why": "Base após might."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-be986f5974904ee0",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Transforme The wind could change em pergunta.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1ef4092df0db4add",
+        "value": "Could the wind change?",
+        "variants": [],
+        "why": "Anteponha could."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-25246beb33d44b3d",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Escrita",
+      "prompt": "Use may para reformular Perhaps they need shelter.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dc90e569d31b4b13",
+        "value": "They may need shelter.",
+        "variants": [],
+        "why": "May substitui perhaps."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "possibility",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73c47c159d68442a",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — Talvez ele não venha.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b552802fcbcc421b",
+        "value": "He might not come.",
+        "variants": [],
+        "why": "Negue após might."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-122a78973cbf48a1",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza — We could stay indoors.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-73eaf23d0bef48d2",
+        "value": "Poderíamos ficar dentro de casa.",
+        "variants": [
+          "Poderíamos ficar em um local fechado.",
+          "Poderíamos ficar lá dentro."
+        ],
+        "why": "Could apresenta opção."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a90470d720054960",
+      "level": "B1",
+      "unit": "b1-u08",
+      "lesson": "b1-u08-possibility",
+      "kind": "Tradução",
+      "prompt": "Traduza com may — O show pode começar tarde.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cfc3cfb2af1f4493",
+        "value": "The show may start late.",
+        "variants": [
+          "The concert may start late."
+        ],
+        "why": "Start na base."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "possibility",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7ba3b32d3c7442a4",
+    "en": "A downpour might reduce attendance. We could move the performers inside and leave the food stalls outdoors.",
+    "pt": "Uma chuva forte talvez reduza o comparecimento. Poderíamos levar os artistas para dentro e deixar as barracas de comida ao ar livre."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b97d6ca920d4470d",
+    "level": "B1",
+    "title": "A second stage",
+    "en": "We may use the school hall if the park gets too wet. The school hasn't confirmed yet, so please keep both addresses on the website.",
+    "pt": "Talvez usemos o salão da escola se o parque ficar muito molhado. A escola ainda não confirmou, então mantenha os dois endereços no site.",
+    "question": "A mudança está confirmada?",
+    "answer": {
+      "version": 1,
+      "id": "r-da0f73718924466a",
+      "value": "Não.",
+      "variants": [
+        "No."
+      ],
+      "why": "May e hasn't confirmed mantêm a dúvida."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "May e hasn't confirmed mantêm a dúvida.",
+    "minutes": 1,
+    "vocabulary": [
+      "attendance",
+      "downpour",
+      "shelter",
+      "canopy",
+      "backstage",
+      "performer",
+      "outdoors",
+      "backup",
+      "forecast",
+      "refund policy"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a3e87081f08847f9",
+    "level": "B1",
+    "en": "The dancers may arrive late. The singers are already backstage.",
+    "pt": "Os dançarinos podem chegar tarde. Os cantores já estão nos bastidores.",
+    "question": "Quem pode atrasar?",
+    "answer": {
+      "version": 1,
+      "id": "r-68ae8c3ee4f146d7",
+      "value": "Dançarinos.",
+      "variants": [
+        "Os dançarinos.",
+        "Dancers."
+      ],
+      "why": "May se refere aos dançarinos."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-ef7b63db85de4886",
+    "level": "B1",
+    "prompt": "Apresente duas soluções possíveis para chuva.",
+    "en": "We could rent a tent. We might also use the hall.",
+    "pt": "Poderíamos alugar uma barraca. Talvez também usemos o salão.",
+    "criteria": [
+      "Dê duas alternativas",
+      "Use bases verbais"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "attendance",
+      "downpour",
+      "shelter",
+      "canopy",
+      "backstage",
+      "performer",
+      "outdoors",
+      "backup",
+      "forecast",
+      "refund policy"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-c4e68b16dee94d32",
+    "level": "B1",
+    "context": "Ingressos",
+    "objective": "Apresentar hipóteses;Evitar certezas indevidas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-28a7523f0fb84e90",
+        "en": "Could the event sell out?",
+        "pt": "O evento pode esgotar?",
+        "speaker": "A",
+        "next": [
+          "r-8fbf76c14b2c41ab"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8fbf76c14b2c41ab",
+        "en": "It might.",
+        "pt": "Talvez.",
+        "speaker": "B",
+        "next": [
+          "r-41233701d12f444c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-41233701d12f444c",
+        "en": "Should we book now?",
+        "pt": "Devemos reservar agora?",
+        "speaker": "A",
+        "next": [
+          "r-dd857d3d28834ffc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dd857d3d28834ffc",
+        "en": "That could help.",
+        "pt": "Isso poderia ajudar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u08-possibility-exam",
+    "level": "B1",
+    "target": "b1-u08-possibility",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-09d48611028d4ba6",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "She may ___ (perform) tomorrow.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-43c40da0a530497a",
+          "value": "perform",
+          "variants": [],
+          "why": "Infinitivo sem to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b04d50dcd00c42b8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra indica chuva forte com d?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a05cdf601d3e4ff5",
+          "value": "downpour",
+          "variants": [],
+          "why": "Refere-se a pancada intensa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0e87b6a9fd374043",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We might not open the gates. A abertura é garantida?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-9247747bca194434",
+          "value": "Não.",
+          "variants": [
+            "No."
+          ],
+          "why": "Might not admite que não abram."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9b893296451a4ecb",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Expresse dúvida sobre um show usando may.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6ec85c89a7564f7b",
+          "value": "The show may end early.",
+          "variants": [],
+          "why": "Use verbo básico."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-931f481bedfa4658",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It might snow.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3bef40b0c92f4cf4",
+          "value": "Talvez neve.",
+          "variants": [
+            "Pode nevar."
+          ],
+          "why": "Possibilidade meteorológica."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cd8eb31fba6f4963",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual local é uma alternativa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6859a45a29474a2e",
+          "value": "A escola.",
+          "variants": [
+            "Escola.",
+            "School."
+          ],
+          "why": "Could indica opção."
+        },
+        "source": "We could use the school instead."
+      },
+      {
+        "version": 1,
+        "id": "r-79663dec49484431",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Sugira uma alternativa com could.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-f50864f8b4b8404f",
+          "value": "We could change the date.",
+          "variants": [],
+          "why": "Dê uma opção viável."
+        }
+      }
+    ]
+  }
+}

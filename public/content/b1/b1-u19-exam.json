@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u19-exam",
+  "level": "B1",
+  "target": "b1-u19",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-4581a19e3cf743ba",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete — We inferred the meaning ___ her tone.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1e062409797b4334",
+        "value": "from",
+        "variants": [],
+        "why": "Infer from indica origem."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-14f9d11d19c24f22",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Diga por fim usando uma palavra iniciada com e.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d4801741b3a14b38",
+        "value": "eventually",
+        "variants": [],
+        "why": "Após algum tempo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-174b123fd1c94768",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "After the third power cut, Mia said “Excellent service!” É provável que esteja satisfeita?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-02c0df68f5e14364",
+        "value": "Não.",
+        "variants": [
+          "Não está."
+        ],
+        "why": "O contexto indica ironia."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cb1e71b1d7984754",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Reescreva The task was a piece of cake em inglês neutro.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-7b61b84a25ba499c",
+        "value": "The task was very easy.",
+        "variants": [],
+        "why": "Preserve facilidade sem expressão informal."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-62c8047be2274396",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — She actually works at a library.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e6e09ecd9d284579",
+        "value": "Na verdade, ela trabalha numa biblioteca.",
+        "variants": [
+          "Ela na verdade trabalha em uma biblioteca.",
+          "Na verdade, ela trabalha em uma biblioteca."
+        ],
+        "why": "Actually corrige e library é biblioteca."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7eec3374f96e4ba4",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Que segredo foi revelado?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-7f4630e6d4f24b4a",
+        "value": "Uma festa surpresa.",
+        "variants": [
+          "A festa surpresa.",
+          "Festa surpresa."
+        ],
+        "why": "Surprise party identifica a revelação."
+      },
+      "source": "Ben spilled the beans about the surprise party before dinner."
+    },
+    {
+      "version": 1,
+      "id": "r-f2ead9ab73a34683",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Crie uma comparação e explique a imagem.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-f17cddcbeabe4af0",
+        "value": "The room was like a freezer. It was extremely cold.",
+        "variants": [],
+        "why": "Use like e explicite a característica."
+      }
+    }
+  ]
+}

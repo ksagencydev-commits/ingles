@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "b2-u07-exam",
+  "level": "B2",
+  "target": "b2-u07",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-24eb84f110fd4240",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Correct We got our assistant check the figures.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d7b88c3092b5438e",
+        "value": "We got our assistant to check the figures.",
+        "variants": [],
+        "why": "Get e executor exigem to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-411d76f08f2c497d",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Which verb means to cut a name into a metal surface?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8d982dbf002c4436",
+        "value": "engrave",
+        "variants": [
+          "to engrave"
+        ],
+        "why": "Gravar por incisão."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7ce28fb304574b5b",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "I had the curtains cleaned and washed the sheets myself. What did I wash personally?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c22cc0e8f1f64aa6",
+        "value": "The sheets.",
+        "variants": [
+          "Sheets."
+        ],
+        "why": "Myself identifica ação própria."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-b8bae95181f54389",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Report a delegated task and a service with have.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-222a02cb306e47b7",
+        "value": "I had Mia book the hall and had the chairs delivered.",
+        "variants": [],
+        "why": "Use base após pessoa e particípio após objeto afetado."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9c7fb0d0e5a148bd",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Translate using made — Fomos obrigados a ficar.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-423cea775a7a47cb",
+        "value": "We were made to stay.",
+        "variants": [],
+        "why": "A passiva exige to."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-973961402ce24b20",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "What did the speaker get replaced?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-16fba715cc8443da",
+        "value": "The battery.",
+        "variants": [
+          "Battery."
+        ],
+        "why": "Replaced identifica a peça trocada."
+      },
+      "source": "I got the battery replaced but kept the original screen."
+    },
+    {
+      "version": 1,
+      "id": "r-f29669a9be8f47c9",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Explain how you secured cooperation without forcing anyone.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-325b27ae2b9645b1",
+        "value": "I got them to stay by offering a lift. Nobody made them stay.",
+        "variants": [],
+        "why": "Diferencie esforço e imposição."
+      }
+    }
+  ]
+}

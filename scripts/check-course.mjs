@@ -18,7 +18,15 @@ function inspect(content) {
   const leak = visible.match(/.{0,25}(?:[ɐ-ʿːˈˌθðæ]|&#x20;).{0,25}/);
   assert(!leak, content.id + " · " + leak?.[0]);
 }
-for (const unit of level.units) {
+const published = level.units.filter((unit) => unit.lessons.length);
+assert(published.length > 0, code);
+assert.deepEqual(published, level.units.slice(0, published.length));
+const complete = published.length === level.units.length;
+assert(
+  complete || process.argv.includes("--partial"),
+  "Há unidades pendentes em " + code,
+);
+for (const unit of published) {
   assert.equal(unit.lessons.length, 5, unit.title);
   for (const id of unit.lessons) {
     const lesson = read(code + "/" + id);
@@ -42,7 +50,7 @@ for (const unit of level.units) {
   }
   exams.push(read(code + "/" + unit.id + "-exam"));
 }
-exams.push(read(code + "/" + code + "-exam"));
+if (complete) exams.push(read(code + "/" + code + "-exam"));
 for (const paper of exams) {
   inspect(paper);
   assert.equal(
@@ -56,7 +64,8 @@ for (const paper of exams) {
 }
 console.log({
   level: level.level,
-  units: level.units.length,
+  units: published.length,
+  pendingUnits: level.units.length - published.length,
   lessons: level.units.flatMap((u) => u.lessons).length,
   exercises: exercises.size,
   cards,

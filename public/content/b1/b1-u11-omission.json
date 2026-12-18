@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b1-u11-omission",
+  "level": "B1",
+  "unit": "b1-u11",
+  "title": "Omissão de pronomes relativos",
+  "pt": "Descrições mais naturais",
+  "objectives": [
+    "Reconhecer o objeto",
+    "Omitir relativos permitidos"
+  ],
+  "requires": [
+    "b1-u11-extra"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-5e5c06abd7d6496e",
+      "title": "Para que serve",
+      "body": "The film that we saw e The film we saw têm o mesmo sentido. We é sujeito de saw e film é o objeto recuperado. Em descrições restritivas, o relativo objeto pode desaparecer."
+    },
+    {
+      "version": 1,
+      "id": "r-9cce2ffd7907410c",
+      "title": "Como usar",
+      "body": "Em The film that won, o filme pratica a ação de ganhar. Não retire that. Teste montando uma frase independente. We saw it revela objeto, enquanto It won revela sujeito."
+    },
+    {
+      "version": 1,
+      "id": "r-69d92060ab484aa1",
+      "title": "Compare e pratique",
+      "body": "The person I spoke to mantém to no fim. No registro formal, the person to whom I spoke exige whom após a preposição. Em comentários entre vírgulas preserve o relativo mesmo quando é objeto."
+    }
+  ],
+  "table": [
+    [
+      "objeto",
+      "the song I heard"
+    ],
+    [
+      "sujeito",
+      "the song that won"
+    ],
+    [
+      "preposição",
+      "the friend I wrote to"
+    ]
+  ],
+  "summary": "Omita apenas objeto em oração restritiva neste padrão.",
+  "mistakes": [
+    "Não repita it depois de saw.",
+    "Não omita o sujeito relativo."
+  ],
+  "expressions": [
+    "the one I chose",
+    "the person I met"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-45cbdbea387d43f4",
+      "en": "The plot I described is simple.",
+      "pt": "O enredo que descrevi é simples."
+    },
+    {
+      "version": 1,
+      "id": "r-46736f62e7af4a50",
+      "en": "The cast we met was friendly.",
+      "pt": "O elenco que conhecemos era simpático."
+    },
+    {
+      "version": 1,
+      "id": "r-43a5371283a547b5",
+      "en": "The sequel I watched was funny.",
+      "pt": "A continuação que assisti era engraçada."
+    },
+    {
+      "version": 1,
+      "id": "r-5a257f7978c44586",
+      "en": "The soundtrack I bought is beautiful.",
+      "pt": "A trilha sonora que comprei é linda."
+    },
+    {
+      "version": 1,
+      "id": "r-3fd1220916fd4178",
+      "en": "The scene I remember was short.",
+      "pt": "A cena de que lembro era curta."
+    },
+    {
+      "version": 1,
+      "id": "r-4292737090c5438e",
+      "en": "The screenplay she wrote won.",
+      "pt": "O roteiro que ela escreveu ganhou."
+    },
+    {
+      "version": 1,
+      "id": "r-88a9e89f2e2b4f33",
+      "en": "The critic I follow liked it.",
+      "pt": "O crítico que sigo gostou."
+    },
+    {
+      "version": 1,
+      "id": "r-ff67f653352443ae",
+      "en": "The subtitles we used were clear.",
+      "pt": "As legendas que usamos eram claras."
+    },
+    {
+      "version": 1,
+      "id": "r-f1691ae09f574d18",
+      "en": "The preview I saw was brief.",
+      "pt": "A prévia que vi era breve."
+    },
+    {
+      "version": 1,
+      "id": "r-986ea8bef5014df2",
+      "en": "The viewer I interviewed laughed.",
+      "pt": "O espectador que entrevistei riu."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-c65121d086ce4b0b",
+      "level": "B1",
+      "en": "plot",
+      "pt": "enredo",
+      "definition": "Sequência narrativa.",
+      "pronunciation": "plót",
+      "ipa": "/plɑt/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-45cbdbea387d43f4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "plot"
+      ],
+      "collocation": "follow the plot",
+      "usage": "Sequência narrativa.",
+      "error": "Não é só lote de terra.",
+      "tts": "plot"
+    },
+    {
+      "version": 1,
+      "id": "r-6e3cd6fe2ce94601",
+      "level": "B1",
+      "en": "cast",
+      "pt": "elenco",
+      "definition": "Grupo de atores.",
+      "pronunciation": "kést",
+      "ipa": "/kæst/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-46736f62e7af4a50",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cast"
+      ],
+      "collocation": "meet the cast",
+      "usage": "Grupo de atores.",
+      "error": "Não é apenas protagonista.",
+      "tts": "cast"
+    },
+    {
+      "version": 1,
+      "id": "r-3d816945ce214a28",
+      "level": "B1",
+      "en": "sequel",
+      "pt": "continuação",
+      "definition": "Obra que continua outra.",
+      "pronunciation": "sí-cual",
+      "ipa": "/ˈsiːkwəl/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-43a5371283a547b5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sequel"
+      ],
+      "collocation": "watch a sequel",
+      "usage": "Obra que continua outra.",
+      "error": "Não confunda com sequência interna.",
+      "tts": "sequel"
+    },
+    {
+      "version": 1,
+      "id": "r-8b9fff93ac0a469b",
+      "level": "B1",
+      "en": "soundtrack",
+      "pt": "trilha sonora",
+      "definition": "Música do filme.",
+      "pronunciation": "sáund-trék",
+      "ipa": "/ˈsaʊndtræk/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-5a257f7978c44586",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "soundtrack"
+      ],
+      "collocation": "film soundtrack",
+      "usage": "Música do filme.",
+      "error": "Uma palavra.",
+      "tts": "soundtrack"
+    },
+    {
+      "version": 1,
+      "id": "r-feb961c7aa4c4694",
+      "level": "B1",
+      "en": "scene",
+      "pt": "cena",
+      "definition": "Trecho de filme.",
+      "pronunciation": "sín",
+      "ipa": "/siːn/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-3fd1220916fd4178",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "scene"
+      ],
+      "collocation": "opening scene",
+      "usage": "Trecho de filme.",
+      "error": "Não confunda com scenery.",
+      "tts": "scene"
+    },
+    {
+      "version": 1,
+      "id": "r-1817390af52f4f79",
+      "level": "B1",
+      "en": "screenplay",
+      "pt": "roteiro",
+      "definition": "Texto para filme.",
+      "pronunciation": "scrín-plei",
+      "ipa": "/ˈskriːnpleɪ/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-4292737090c5438e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "screenplay"
+      ],
+      "collocation": "write a screenplay",
+      "usage": "Texto para filme.",
+      "error": "Não é tela física.",
+      "tts": "screenplay"
+    },
+    {
+      "version": 1,
+      "id": "r-fd6208e5796d4cae",
+      "level": "B1",
+      "en": "critic",
+      "pt": "crítico",
+      "definition": "Pessoa que avalia.",
+      "pronunciation": "crí-tic",
+      "ipa": "/ˈkrɪtɪk/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-88a9e89f2e2b4f33",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "critic"
+      ],
+      "collocation": "film critic",
+      "usage": "Pessoa que avalia.",
+      "error": "Não é o texto crítico.",
+      "tts": "critic"
+    },
+    {
+      "version": 1,
+      "id": "r-13e40a7d2b134473",
+      "level": "B1",
+      "en": "subtitle",
+      "pt": "legenda",
+      "definition": "Texto de diálogo.",
+      "pronunciation": "sâb-tai-tol",
+      "ipa": "/ˈsʌbtaɪtəl/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-ff67f653352443ae",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "subtitle"
+      ],
+      "collocation": "read subtitles",
+      "usage": "Texto de diálogo.",
+      "error": "Geralmente plural.",
+      "tts": "subtitle"
+    },
+    {
+      "version": 1,
+      "id": "r-4b5c0773277f4cf3",
+      "level": "B1",
+      "en": "preview",
+      "pt": "prévia",
+      "definition": "Exibição antecipada.",
+      "pronunciation": "prí-viu",
+      "ipa": "/ˈpriːvjuː/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-f1691ae09f574d18",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "preview"
+      ],
+      "collocation": "watch a preview",
+      "usage": "Exibição antecipada.",
+      "error": "Não é review.",
+      "tts": "preview"
+    },
+    {
+      "version": 1,
+      "id": "r-2a919aec6e4c4027",
+      "level": "B1",
+      "en": "viewer",
+      "pt": "espectador",
+      "definition": "Pessoa que assiste.",
+      "pronunciation": "víu-er",
+      "ipa": "/ˈvjuːər/",
+      "pos": "substantivo",
+      "category": "Omissão de pronomes relativos",
+      "example": "r-986ea8bef5014df2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "viewer"
+      ],
+      "collocation": "regular viewer",
+      "usage": "Pessoa que assiste.",
+      "error": "Não é quem produz.",
+      "tts": "viewer"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-0fcfa7fbcd2a42c1",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-c65121d086ce4b0b",
+      "example": "r-45cbdbea387d43f4",
+      "front": "plot",
+      "back": "enredo",
+      "category": "Omissão de pronomes relativos",
+      "why": "Sequência narrativa."
+    },
+    {
+      "version": 1,
+      "id": "r-08240265424c4cc7",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-6e3cd6fe2ce94601",
+      "example": "r-46736f62e7af4a50",
+      "front": "cast",
+      "back": "elenco",
+      "category": "Omissão de pronomes relativos",
+      "why": "Grupo de atores."
+    },
+    {
+      "version": 1,
+      "id": "r-0bdbf9795c234063",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-3d816945ce214a28",
+      "example": "r-43a5371283a547b5",
+      "front": "sequel",
+      "back": "continuação",
+      "category": "Omissão de pronomes relativos",
+      "why": "Obra que continua outra."
+    },
+    {
+      "version": 1,
+      "id": "r-c20d6e55bd00452c",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-8b9fff93ac0a469b",
+      "example": "r-5a257f7978c44586",
+      "front": "soundtrack",
+      "back": "trilha sonora",
+      "category": "Omissão de pronomes relativos",
+      "why": "Música do filme."
+    },
+    {
+      "version": 1,
+      "id": "r-de0bebe565284298",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-feb961c7aa4c4694",
+      "example": "r-3fd1220916fd4178",
+      "front": "scene",
+      "back": "cena",
+      "category": "Omissão de pronomes relativos",
+      "why": "Trecho de filme."
+    },
+    {
+      "version": 1,
+      "id": "r-bcee19045e724254",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-1817390af52f4f79",
+      "example": "r-4292737090c5438e",
+      "front": "screenplay",
+      "back": "roteiro",
+      "category": "Omissão de pronomes relativos",
+      "why": "Texto para filme."
+    },
+    {
+      "version": 1,
+      "id": "r-d9fe00889e2f49c5",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-fd6208e5796d4cae",
+      "example": "r-88a9e89f2e2b4f33",
+      "front": "critic",
+      "back": "crítico",
+      "category": "Omissão de pronomes relativos",
+      "why": "Pessoa que avalia."
+    },
+    {
+      "version": 1,
+      "id": "r-5bd36338e0a54f97",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-13e40a7d2b134473",
+      "example": "r-ff67f653352443ae",
+      "front": "subtitle",
+      "back": "legenda",
+      "category": "Omissão de pronomes relativos",
+      "why": "Texto de diálogo."
+    },
+    {
+      "version": 1,
+      "id": "r-dce604e8b16848c7",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-4b5c0773277f4cf3",
+      "example": "r-f1691ae09f574d18",
+      "front": "preview",
+      "back": "prévia",
+      "category": "Omissão de pronomes relativos",
+      "why": "Exibição antecipada."
+    },
+    {
+      "version": 1,
+      "id": "r-3dc0c6f674a844d2",
+      "level": "B1",
+      "lesson": "b1-u11-omission",
+      "word": "r-2a919aec6e4c4027",
+      "example": "r-986ea8bef5014df2",
+      "front": "viewer",
+      "back": "espectador",
+      "category": "Omissão de pronomes relativos",
+      "why": "Pessoa que assiste."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-cfa47473fd704b77",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escolha",
+      "prompt": "Which allows omission of that?",
+      "difficulty": 2,
+      "options": [
+        "the film that won",
+        "the film that I saw",
+        "the film that ended"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e060c4fbc7f2492b",
+        "value": "the film that I saw",
+        "variants": [],
+        "why": "I é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "omission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b814bc07a51b49f3",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escolha",
+      "prompt": "Which needs a relative subject?",
+      "difficulty": 2,
+      "options": [
+        "the actor I saw",
+        "the actor who smiled",
+        "the actor we met"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-44b70ff491ba462f",
+        "value": "the actor who smiled",
+        "variants": [],
+        "why": "Não há outro sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "omission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fc7e502f57da4940",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escolha",
+      "prompt": "Choose the natural phrase.",
+      "difficulty": 2,
+      "options": [
+        "the song I heard it",
+        "the song I heard",
+        "the song heard I"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b1a98bf5c6594a16",
+        "value": "the song I heard",
+        "variants": [],
+        "why": "Sem objeto repetido."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "omission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17964975f6714a77",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escolha",
+      "prompt": "The friend I spoke ___ called.",
+      "difficulty": 2,
+      "options": [
+        "to",
+        "at to",
+        "by to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-278ce18bd7e042b1",
+        "value": "to",
+        "variants": [],
+        "why": "Spoke to mantém to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "omission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f64edec68d844a58",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escolha",
+      "prompt": "Can which disappear in Rome, which I love, is busy?",
+      "difficulty": 2,
+      "options": [
+        "Yes.",
+        "No.",
+        "Only after Rome."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cf471267fff147d3",
+        "value": "No.",
+        "variants": [],
+        "why": "Comentário exige relativo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "omission",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1822f2e4dedf4154",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Lacuna",
+      "prompt": "The book I ___ (buy, passado) is here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a6c748590c2e4560",
+        "value": "bought",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "omission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ccb76885dc584ac4",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Lacuna",
+      "prompt": "The actor who ___ (play, presente) Max is young.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7e5b7c036fc34b07",
+        "value": "plays",
+        "variants": [],
+        "why": "Who é sujeito singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "omission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce6af15a6e6f4981",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Lacuna",
+      "prompt": "Complete com to — the person I wrote ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-18baa7938791400c",
+        "value": "to",
+        "variants": [],
+        "why": "Regência de write to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "omission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-10230ae3717e46a6",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Lacuna",
+      "prompt": "The films we ___ (see, passado) were long.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88c9085e0fa244ae",
+        "value": "saw",
+        "variants": [],
+        "why": "We é sujeito."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "omission",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d974d69479894e41",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escrita",
+      "prompt": "Omita o relativo de The song that I love is old.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1f957486f2b44021",
+        "value": "The song I love is old.",
+        "variants": [],
+        "why": "I pratica love."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "omission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-faf316aac9cc4e00",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escrita",
+      "prompt": "Corrija The film I saw it was long.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5fedf3b3081d4f04",
+        "value": "The film I saw was long.",
+        "variants": [],
+        "why": "Retire it."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "omission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-07b1ee4eb1ee4649",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Escrita",
+      "prompt": "Insira who em The actor won smiled para dizer que o vencedor sorriu.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2b2f06468af5486b",
+        "value": "The actor who won smiled.",
+        "variants": [],
+        "why": "Who é sujeito de won."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "omission",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ba66ae40b5e341c6",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Tradução",
+      "prompt": "Traduza sem relativo explícito — O livro que li era curto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f3c99ef5b114d36",
+        "value": "The book I read was short.",
+        "variants": [],
+        "why": "Objeto omitido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "omission",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-86bd384f23a346b2",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Tradução",
+      "prompt": "Traduza — The man we met called.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4fada4b52b8448ca",
+        "value": "O homem que conhecemos ligou.",
+        "variants": [
+          "O homem que encontramos ligou."
+        ],
+        "why": "We é sujeito de met."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "omission",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2a4cc3ae954a47f0",
+      "level": "B1",
+      "unit": "b1-u11",
+      "lesson": "b1-u11-omission",
+      "kind": "Tradução",
+      "prompt": "Traduza sem relativo explícito — A música que ouvi era linda.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-169499cc35f046aa",
+        "value": "The song I heard was beautiful.",
+        "variants": [
+          "The music I heard was beautiful."
+        ],
+        "why": "Song é objeto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "omission",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b5c3a13ea91f4123",
+    "en": "The critic I follow disliked the sequel we saw. The actor who played the lead was excellent, though.",
+    "pt": "O crítico que sigo não gostou da continuação que vimos. O ator que interpretou o protagonista foi excelente, porém."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a24cbbd7705647b5",
+    "level": "B1",
+    "title": "A second opinion",
+    "en": "The film my friend recommended was slow. The film that won the festival was much shorter. I preferred the one my friend recommended because the ending surprised me.",
+    "pt": "O filme que meu amigo recomendou era lento. O filme que ganhou o festival era bem mais curto. Preferi o que meu amigo recomendou porque o final me surpreendeu.",
+    "question": "Qual era mais curto?",
+    "answer": {
+      "version": 1,
+      "id": "r-358f145f826a4f36",
+      "value": "O vencedor.",
+      "variants": [
+        "O que ganhou o festival.",
+        "O filme que ganhou o festival."
+      ],
+      "why": "That won identifica o mais curto."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "That won identifica o mais curto.",
+    "minutes": 1,
+    "vocabulary": [
+      "plot",
+      "cast",
+      "sequel",
+      "soundtrack",
+      "scene",
+      "screenplay",
+      "critic",
+      "subtitle",
+      "preview",
+      "viewer"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-62d93fd6ee4d411f",
+    "level": "B1",
+    "en": "The actress I interviewed wrote the screenplay, but her brother directed the film.",
+    "pt": "A atriz que entrevistei escreveu o roteiro, mas o irmão dela dirigiu o filme.",
+    "question": "Quem escreveu o roteiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-2678f65562574b4f",
+      "value": "A atriz.",
+      "variants": [
+        "Atriz.",
+        "The actress."
+      ],
+      "why": "I interviewed descreve actress."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-45492c3e34d546ee",
+    "level": "B1",
+    "prompt": "Compare dois filmes omitindo um relativo.",
+    "en": "The film I saw was longer than the one you chose.",
+    "pt": "O filme que vi era mais longo que o que você escolheu.",
+    "criteria": [
+      "Identifique sujeitos",
+      "Evite it duplicado"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "plot",
+      "cast",
+      "sequel",
+      "soundtrack",
+      "scene",
+      "screenplay",
+      "critic",
+      "subtitle",
+      "preview",
+      "viewer"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f0ce5c6376ff41c8",
+    "level": "B1",
+    "context": "Cinema",
+    "objective": "Reconhecer o objeto;Omitir relativos permitidos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4960cbeab60c4a44",
+        "en": "Is that the actor you met?",
+        "pt": "Aquele é o ator que conheceu?",
+        "speaker": "A",
+        "next": [
+          "r-4b521f1f365444a5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4b521f1f365444a5",
+        "en": "Yes, the one who played Max.",
+        "pt": "Sim, o que interpretou Max.",
+        "speaker": "B",
+        "next": [
+          "r-884cf9099cce475e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-884cf9099cce475e",
+        "en": "Did he sign the book?",
+        "pt": "Ele assinou o livro?",
+        "speaker": "A",
+        "next": [
+          "r-e4c94d43776c4189"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e4c94d43776c4189",
+        "en": "He did.",
+        "pt": "Sim.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u11-omission-exam",
+    "level": "B1",
+    "target": "b1-u11-omission",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5745fc4e8eb544bd",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Omita that em The coat that I bought fits.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4bc584d44e9845ff",
+          "value": "The coat I bought fits.",
+          "variants": [],
+          "why": "That é objeto."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2206c5a3d6644a17",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa trilha sonora?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d414aa87ca7e4788",
+          "value": "soundtrack",
+          "variants": [],
+          "why": "Música de filme."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b8f21e7172d14e1b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The writer I met won a prize. Quem ganhou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5ce29d067e9d438f",
+          "value": "O escritor.",
+          "variants": [
+            "Escritor.",
+            "The writer."
+          ],
+          "why": "I met descreve writer."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f1fd756392e048aa",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva uma descrição com relativo objeto omitido.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-cffce0bbcedc4525",
+          "value": "The café I visited was small.",
+          "variants": [],
+          "why": "Use sujeito explícito após o nome."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-407f8b082d0f4a47",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The chair I chose broke.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7ab865f176d0442a",
+          "value": "A cadeira que escolhi quebrou.",
+          "variants": [
+            "A cadeira que eu escolhi quebrou."
+          ],
+          "why": "Chose é passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a579e60a620a49d5",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem recomendou a música?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5cdcf450ef61477a",
+          "value": "Irmã.",
+          "variants": [
+            "A irmã.",
+            "Minha irmã."
+          ],
+          "why": "My sister é sujeito de recommended."
+        },
+        "source": "The song my sister recommended won a prize."
+      },
+      {
+        "version": 1,
+        "id": "r-b539ea76df504cda",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Dê exemplo em que who é indispensável.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-6da85a3366a64db2",
+          "value": "The woman who called left a message.",
+          "variants": [],
+          "why": "Who pratica called."
+        }
+      }
+    ]
+  }
+}

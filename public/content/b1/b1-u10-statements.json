@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "id": "b1-u10-statements",
+  "level": "B1",
+  "unit": "b1-u10",
+  "title": "Reported Statements",
+  "pt": "Notícias de uma equipe",
+  "objectives": [
+    "Relatar declarações",
+    "Ajustar referências"
+  ],
+  "requires": [
+    "b1-u10-direct"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-557f181e50c34b5b",
+      "title": "Para que serve",
+      "body": "Ao resumir uma reunião, apresente a mensagem sem aspas. Dan says, “I need time” vira Dan says that he needs time. That conecta as orações e pode ser omitido na conversa. Com says no presente, o tempo da fala pode ser mantido."
+    },
+    {
+      "version": 1,
+      "id": "r-eefd82b82dc842cb",
+      "title": "Como usar",
+      "body": "Use say com a mensagem e tell com a pessoa seguida da mensagem. Dan tells us he needs time equivale a Dan says to us that he needs time. Repare que needs concorda com he, mesmo que na frase original apareça need."
+    },
+    {
+      "version": 1,
+      "id": "r-56d6e5b711554496",
+      "title": "Compare e pratique",
+      "body": "Antes de trocar pronomes, identifique quem falou e quem ouviu. Se Jo me diz “Your plan works”, relato Jo says my plan works. Se a fala é sobre o plano dela, “My plan works” vira Jo says her plan works. Não troque you sempre por he."
+    }
+  ],
+  "table": [
+    [
+      "I agree.",
+      "He says he agrees."
+    ],
+    [
+      "We need time.",
+      "They tell us they need time."
+    ],
+    [
+      "Your plan works.",
+      "She says my plan works."
+    ]
+  ],
+  "summary": "Reconstrua a perspectiva de quem relata.",
+  "mistakes": [
+    "Evite tells that sem ouvinte.",
+    "Não conserve aspas ao resumir."
+  ],
+  "expressions": [
+    "according to",
+    "as far as I know",
+    "the main point"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-7793e83312574061",
+      "en": "Jo says she has an update.",
+      "pt": "Jo diz que tem uma atualização."
+    },
+    {
+      "version": 1,
+      "id": "r-b0ed1cbee4354802",
+      "en": "He says the briefing starts now.",
+      "pt": "Ele diz que a reunião começa agora."
+    },
+    {
+      "version": 1,
+      "id": "r-fc0a933dffd04afc",
+      "en": "They confirm that Friday works.",
+      "pt": "Confirmam que sexta serve."
+    },
+    {
+      "version": 1,
+      "id": "r-41f59c9077e54faa",
+      "en": "He claims he knows her.",
+      "pt": "Ele alega conhecê-la."
+    },
+    {
+      "version": 1,
+      "id": "r-da6e6cda29cd424b",
+      "en": "She denies that she is late.",
+      "pt": "Ela nega estar atrasada."
+    },
+    {
+      "version": 1,
+      "id": "r-b01662cdd3194ad0",
+      "en": "I admit that I need help.",
+      "pt": "Admito que preciso de ajuda."
+    },
+    {
+      "version": 1,
+      "id": "r-29bcc71fddf346d9",
+      "en": "Jo mentions that costs vary.",
+      "pt": "Jo menciona que os custos variam."
+    },
+    {
+      "version": 1,
+      "id": "r-a31d68b844e04aad",
+      "en": "He says the deadline is close.",
+      "pt": "Ele diz que o prazo está próximo."
+    },
+    {
+      "version": 1,
+      "id": "r-45e43833e1c54f53",
+      "en": "My teammate says we can start.",
+      "pt": "Meu colega diz que podemos começar."
+    },
+    {
+      "version": 1,
+      "id": "r-0231e3f587fc43d4",
+      "en": "They say the summary is clear.",
+      "pt": "Dizem que o resumo está claro."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-00049be227764728",
+      "level": "B1",
+      "en": "update",
+      "pt": "atualização",
+      "definition": "Notícia recente.",
+      "pronunciation": "âp-deit",
+      "ipa": "/ˈʌpdeɪt/",
+      "pos": "substantivo",
+      "category": "Reported Statements",
+      "example": "r-7793e83312574061",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "update"
+      ],
+      "collocation": "give an update",
+      "usage": "Notícia recente.",
+      "error": "Use an update.",
+      "tts": "update"
+    },
+    {
+      "version": 1,
+      "id": "r-62034a93772c4d4d",
+      "level": "B1",
+      "en": "briefing",
+      "pt": "reunião informativa",
+      "definition": "Encontro de orientação.",
+      "pronunciation": "brí-fing",
+      "ipa": "/ˈbriːfɪŋ/",
+      "pos": "substantivo",
+      "category": "Reported Statements",
+      "example": "r-b0ed1cbee4354802",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "briefing"
+      ],
+      "collocation": "morning briefing",
+      "usage": "Encontro de orientação.",
+      "error": "Não é apenas resumo escrito.",
+      "tts": "briefing"
+    },
+    {
+      "version": 1,
+      "id": "r-e99f53028cf54b0e",
+      "level": "B1",
+      "en": "confirm",
+      "pt": "confirmar",
+      "definition": "Verificar informação.",
+      "pronunciation": "can-fârm",
+      "ipa": "/kənˈfɜrm/",
+      "pos": "verbo",
+      "category": "Reported Statements",
+      "example": "r-fc0a933dffd04afc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "confirm"
+      ],
+      "collocation": "confirm a date",
+      "usage": "Verificar informação.",
+      "error": "Sem about antes do fato.",
+      "tts": "confirm"
+    },
+    {
+      "version": 1,
+      "id": "r-f17a0e95ace64d31",
+      "level": "B1",
+      "en": "claim",
+      "pt": "alegar",
+      "definition": "Afirmar algo sem prova apresentada.",
+      "pronunciation": "clêim",
+      "ipa": "/kleɪm/",
+      "pos": "verbo",
+      "category": "Reported Statements",
+      "example": "r-41f59c9077e54faa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "claim"
+      ],
+      "collocation": "claim that",
+      "usage": "Afirmar algo sem prova apresentada.",
+      "error": "Não implica mentira.",
+      "tts": "claim"
+    },
+    {
+      "version": 1,
+      "id": "r-6cdcf22003de4a4e",
+      "level": "B1",
+      "en": "deny",
+      "pt": "negar",
+      "definition": "Contestar afirmação.",
+      "pronunciation": "di-nái",
+      "ipa": "/dɪˈnaɪ/",
+      "pos": "verbo",
+      "category": "Reported Statements",
+      "example": "r-da6e6cda29cd424b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deny"
+      ],
+      "collocation": "deny a claim",
+      "usage": "Contestar afirmação.",
+      "error": "Terceira pessoa denies.",
+      "tts": "deny"
+    },
+    {
+      "version": 1,
+      "id": "r-d9890bd36df147a0",
+      "level": "B1",
+      "en": "admit",
+      "pt": "admitir",
+      "definition": "Reconhecer algo.",
+      "pronunciation": "ad-mít",
+      "ipa": "/ədˈmɪt/",
+      "pos": "verbo",
+      "category": "Reported Statements",
+      "example": "r-b01662cdd3194ad0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "admit"
+      ],
+      "collocation": "admit a mistake",
+      "usage": "Reconhecer algo.",
+      "error": "Dobre t em admitted.",
+      "tts": "admit"
+    },
+    {
+      "version": 1,
+      "id": "r-52c48d4e42674122",
+      "level": "B1",
+      "en": "mention",
+      "pt": "mencionar",
+      "definition": "Citar brevemente.",
+      "pronunciation": "mén-chan",
+      "ipa": "/ˈmɛnʃən/",
+      "pos": "verbo",
+      "category": "Reported Statements",
+      "example": "r-29bcc71fddf346d9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mention"
+      ],
+      "collocation": "mention a problem",
+      "usage": "Citar brevemente.",
+      "error": "Sem about após mention.",
+      "tts": "mention"
+    },
+    {
+      "version": 1,
+      "id": "r-07294d48d7544f74",
+      "level": "B1",
+      "en": "deadline",
+      "pt": "prazo final",
+      "definition": "Limite de entrega.",
+      "pronunciation": "déd-lain",
+      "ipa": "/ˈdɛdlaɪn/",
+      "pos": "substantivo",
+      "category": "Reported Statements",
+      "example": "r-a31d68b844e04aad",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deadline"
+      ],
+      "collocation": "meet a deadline",
+      "usage": "Limite de entrega.",
+      "error": "Meet significa cumprir.",
+      "tts": "deadline"
+    },
+    {
+      "version": 1,
+      "id": "r-f2bbc3194516458c",
+      "level": "B1",
+      "en": "teammate",
+      "pt": "colega de equipe",
+      "definition": "Integrante do grupo.",
+      "pronunciation": "tím-meit",
+      "ipa": "/ˈtiːmmeɪt/",
+      "pos": "substantivo",
+      "category": "Reported Statements",
+      "example": "r-45e43833e1c54f53",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "teammate"
+      ],
+      "collocation": "support a teammate",
+      "usage": "Integrante do grupo.",
+      "error": "Uma palavra.",
+      "tts": "teammate"
+    },
+    {
+      "version": 1,
+      "id": "r-e9924918b9004311",
+      "level": "B1",
+      "en": "summary",
+      "pt": "resumo",
+      "definition": "Síntese dos pontos centrais.",
+      "pronunciation": "sâ-ma-ri",
+      "ipa": "/ˈsʌməri/",
+      "pos": "substantivo",
+      "category": "Reported Statements",
+      "example": "r-0231e3f587fc43d4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "summary"
+      ],
+      "collocation": "write a summary",
+      "usage": "Síntese dos pontos centrais.",
+      "error": "Plural summaries.",
+      "tts": "summary"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6117b50ec1e64109",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-00049be227764728",
+      "example": "r-7793e83312574061",
+      "front": "update",
+      "back": "atualização",
+      "category": "Reported Statements",
+      "why": "Notícia recente."
+    },
+    {
+      "version": 1,
+      "id": "r-218b315a7a4d49ae",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-62034a93772c4d4d",
+      "example": "r-b0ed1cbee4354802",
+      "front": "briefing",
+      "back": "reunião informativa",
+      "category": "Reported Statements",
+      "why": "Encontro de orientação."
+    },
+    {
+      "version": 1,
+      "id": "r-6afbcc396c4241f7",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-e99f53028cf54b0e",
+      "example": "r-fc0a933dffd04afc",
+      "front": "confirm",
+      "back": "confirmar",
+      "category": "Reported Statements",
+      "why": "Verificar informação."
+    },
+    {
+      "version": 1,
+      "id": "r-224e3117163443a7",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-f17a0e95ace64d31",
+      "example": "r-41f59c9077e54faa",
+      "front": "claim",
+      "back": "alegar",
+      "category": "Reported Statements",
+      "why": "Afirmar algo sem prova apresentada."
+    },
+    {
+      "version": 1,
+      "id": "r-52837f4af6154bca",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-6cdcf22003de4a4e",
+      "example": "r-da6e6cda29cd424b",
+      "front": "deny",
+      "back": "negar",
+      "category": "Reported Statements",
+      "why": "Contestar afirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-c29f8e7ee9584ac2",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-d9890bd36df147a0",
+      "example": "r-b01662cdd3194ad0",
+      "front": "admit",
+      "back": "admitir",
+      "category": "Reported Statements",
+      "why": "Reconhecer algo."
+    },
+    {
+      "version": 1,
+      "id": "r-cb4ec3c4b91b435e",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-52c48d4e42674122",
+      "example": "r-29bcc71fddf346d9",
+      "front": "mention",
+      "back": "mencionar",
+      "category": "Reported Statements",
+      "why": "Citar brevemente."
+    },
+    {
+      "version": 1,
+      "id": "r-af040fad74304004",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-07294d48d7544f74",
+      "example": "r-a31d68b844e04aad",
+      "front": "deadline",
+      "back": "prazo final",
+      "category": "Reported Statements",
+      "why": "Limite de entrega."
+    },
+    {
+      "version": 1,
+      "id": "r-0d6551b0d06b42ed",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-f2bbc3194516458c",
+      "example": "r-45e43833e1c54f53",
+      "front": "teammate",
+      "back": "colega de equipe",
+      "category": "Reported Statements",
+      "why": "Integrante do grupo."
+    },
+    {
+      "version": 1,
+      "id": "r-5567ff739d7140ae",
+      "level": "B1",
+      "lesson": "b1-u10-statements",
+      "word": "r-e9924918b9004311",
+      "example": "r-0231e3f587fc43d4",
+      "front": "summary",
+      "back": "resumo",
+      "category": "Reported Statements",
+      "why": "Síntese dos pontos centrais."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8df31e671b274bf9",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escolha",
+      "prompt": "He ___ us that the room is ready.",
+      "difficulty": 2,
+      "options": [
+        "says",
+        "tells",
+        "say"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-3ac8e36f8d304fa1",
+        "value": "tells",
+        "variants": [],
+        "why": "Há ouvinte direto."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "statements",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-933855c5a4324dba",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escolha",
+      "prompt": "She ___ that the plan works.",
+      "difficulty": 2,
+      "options": [
+        "says",
+        "tells",
+        "tell"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bafa853a29c242c6",
+        "value": "says",
+        "variants": [],
+        "why": "Não há ouvinte expresso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "statements",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c5dc24280ceb47b4",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escolha",
+      "prompt": "Max says, “I run.” Choose the report.",
+      "difficulty": 2,
+      "options": [
+        "Max says he run.",
+        "Max says I runs.",
+        "Max says he runs."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-98465584dd8a473e",
+        "value": "Max says he runs.",
+        "variants": [],
+        "why": "Ajuste de pessoa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "statements",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41a526e45b274495",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escolha",
+      "prompt": "Ana tells me, “Your desk is free.” Whose desk?",
+      "difficulty": 2,
+      "options": [
+        "Hers",
+        "Mine",
+        "His"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7ea6f844eaea4cab",
+        "value": "Mine",
+        "variants": [],
+        "why": "Your aponta para mim."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "statements",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1079c38cba32443f",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escolha",
+      "prompt": "What can we omit in She says that she agrees?",
+      "difficulty": 2,
+      "options": [
+        "she após that",
+        "agrees",
+        "that"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-70e1a55551624379",
+        "value": "that",
+        "variants": [],
+        "why": "Conector opcional."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "statements",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8ff452da912454f",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Lacuna",
+      "prompt": "Lia says she ___ (need) help.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aba531a840ca4f6a",
+        "value": "needs",
+        "variants": [],
+        "why": "Lia é singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "statements",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7da40c43f15841f3",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Lacuna",
+      "prompt": "He says ___ us that it works. Use preposição.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3ed72dbaeb274010",
+        "value": "to",
+        "variants": [],
+        "why": "Say to someone."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "statements",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-284fd21846764617",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Lacuna",
+      "prompt": "They ___ (tell, presente) me the price is fair.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-77c5035e28ca4777",
+        "value": "tell",
+        "variants": [],
+        "why": "They sem s."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "statements",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-45cb8e691daa4083",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Lacuna",
+      "prompt": "Ben says his sister ___ (have) a key.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e478d4317ba544f1",
+        "value": "has",
+        "variants": [],
+        "why": "Sister pede has."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "statements",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-139387332dbb474f",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escrita",
+      "prompt": "Relate sem that — Kim says, “I cook.” Use she.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8856642d20b44dd4",
+        "value": "Kim says she cooks.",
+        "variants": [],
+        "why": "Mude a pessoa."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "statements",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01fb86a4d8434845",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escrita",
+      "prompt": "Use tells us — Eva says to us that she agrees.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-410b388320c24b95",
+        "value": "Eva tells us that she agrees.",
+        "variants": [
+          "Eva tells us she agrees."
+        ],
+        "why": "Tell recebe us."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "statements",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f5b211c5488458f",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Escrita",
+      "prompt": "Retire that — Luis says that he is busy.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-09c29b7492b143fa",
+        "value": "Luis says he is busy.",
+        "variants": [
+          "Luis says he's busy."
+        ],
+        "why": "Conector opcional."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "statements",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7e738671ecaf406d",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Tradução",
+      "prompt": "Traduza — She tells me she needs time.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e198369d75494efd",
+        "value": "Ela me diz que precisa de tempo.",
+        "variants": [
+          "Ela me conta que precisa de tempo."
+        ],
+        "why": "Me indica destinatário."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "statements",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d207579755a04700",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Tradução",
+      "prompt": "Traduza usando says — Ele diz que ela trabalha aqui.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b35bcb33f224dfc",
+        "value": "He says she works here.",
+        "variants": [
+          "He says that she works here."
+        ],
+        "why": "Works concorda com she."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "statements",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-183e05c1f3784d39",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-statements",
+      "kind": "Tradução",
+      "prompt": "Traduza com tell — Eles nos dizem que está pronto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9833ac36be954fb8",
+        "value": "They tell us it's ready.",
+        "variants": [
+          "They tell us that it is ready.",
+          "They tell us it is ready."
+        ],
+        "why": "Use us."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "statements",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f5a7d50c5e4249d5",
+    "en": "Our designer says that her team needs another day, but the client tells us the launch date cannot change.",
+    "pt": "Nossa designer diz que a equipe dela precisa de mais um dia, mas o cliente nos diz que a data de lançamento não pode mudar."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5d95f7aac8a44a43",
+    "level": "B1",
+    "title": "Different owners",
+    "en": "Rita tells me, “Your draft is clear, but my examples are too long.” I tell our manager that Rita likes my draft and wants to shorten her examples.",
+    "pt": "Rita me diz “Seu rascunho está claro, mas meus exemplos são longos demais”. Digo ao gerente que Rita gosta do meu rascunho e quer encurtar os exemplos dela.",
+    "question": "Quem escreveu os exemplos?",
+    "answer": {
+      "version": 1,
+      "id": "r-03a8b371862541cf",
+      "value": "Rita.",
+      "variants": [
+        "A Rita."
+      ],
+      "why": "My na fala de Rita vira her."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "My na fala de Rita vira her.",
+    "minutes": 1,
+    "vocabulary": [
+      "update",
+      "briefing",
+      "confirm",
+      "claim",
+      "deny",
+      "admit",
+      "mention",
+      "deadline",
+      "teammate",
+      "summary"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-8d06bf05ca0f40e1",
+    "level": "B1",
+    "en": "Ben says his team can finish today, but Ana tells me she needs until Thursday.",
+    "pt": "Ben diz que sua equipe pode terminar hoje, mas Ana me diz que precisa até quinta.",
+    "question": "Quem precisa de mais tempo?",
+    "answer": {
+      "version": 1,
+      "id": "r-a2573e6c5d184d52",
+      "value": "Ana.",
+      "variants": [
+        "A Ana."
+      ],
+      "why": "Ana pede até quinta."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-96070051f08b488c",
+    "level": "B1",
+    "prompt": "Resuma duas opiniões de colegas.",
+    "en": "Leo says the plan is clear. Ana tells me she disagrees.",
+    "pt": "Leo diz que o plano é claro. Ana me diz que discorda.",
+    "criteria": [
+      "Use says",
+      "Use tells com ouvinte"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "update",
+      "briefing",
+      "confirm",
+      "claim",
+      "deny",
+      "admit",
+      "mention",
+      "deadline",
+      "teammate",
+      "summary"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-91399b65ead84b2d",
+    "level": "B1",
+    "context": "Na reunião",
+    "objective": "Relatar declarações;Ajustar referências",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7503110b6bbd4490",
+        "en": "What does Pat say?",
+        "pt": "O que Pat diz?",
+        "speaker": "A",
+        "next": [
+          "r-e14b7650841243b9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e14b7650841243b9",
+        "en": "She says her team is ready.",
+        "pt": "Ela diz que a equipe dela está pronta.",
+        "speaker": "B",
+        "next": [
+          "r-0fe0f98379ff46fd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0fe0f98379ff46fd",
+        "en": "Does Ben agree?",
+        "pt": "Ben concorda?",
+        "speaker": "A",
+        "next": [
+          "r-76142206a9b74dcf"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-76142206a9b74dcf",
+        "en": "He tells me he does.",
+        "pt": "Ele me diz que sim.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u10-statements-exam",
+    "level": "B1",
+    "target": "b1-u10-statements",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-4d4c2521e52a4c16",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — Jo ___ (tell) them she is busy every Friday.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d8a08642516d4da6",
+          "value": "tells",
+          "variants": [],
+          "why": "Terceira pessoa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c8a24da58fdb4b67",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como se diz prazo final com uma palavra?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5f8a19f9fb5a475c",
+          "value": "deadline",
+          "variants": [],
+          "why": "Limite para entrega."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ea14edb6fa0c41a6",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Max says his boss knows. Quem sabe segundo Max?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1aabf5abf326436d",
+          "value": "O chefe dele.",
+          "variants": [
+            "O chefe de Max.",
+            "O chefe."
+          ],
+          "why": "His boss é sujeito de knows."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-be1f93fa03224f9a",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Relate I work alone começando com He says.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c1c161b4edd24826",
+          "value": "He says he works alone.",
+          "variants": [],
+          "why": "Ajuste I e work."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e59caf5426fa4464",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Ana says she is ready.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-796c79bbe7984681",
+          "value": "Ana diz que está pronta.",
+          "variants": [
+            "A Ana diz que está pronta."
+          ],
+          "why": "She retoma Ana."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-48569648fc1e42b1",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem confirmou o horário?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bae6fe3fa50c4a0c",
+          "value": "Davi.",
+          "variants": [
+            "O Davi."
+          ],
+          "why": "Confirms identifica a fonte."
+        },
+        "source": "Mia isn't sure, but Davi confirms that we start at noon."
+      },
+      {
+        "version": 1,
+        "id": "r-50b5cacd19e4433b",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Conte o que dois amigos dizem sobre um filme.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7b5c6461312b43ac",
+          "value": "Jo says it's funny, but Leo says it's too long.",
+          "variants": [],
+          "why": "Atribua cada opinião corretamente."
+        }
+      }
+    ]
+  }
+}

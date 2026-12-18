@@ -1,0 +1,1101 @@
+{
+  "version": 1,
+  "id": "b1-u10-backshift",
+  "level": "B1",
+  "unit": "b1-u10",
+  "title": "Backshift",
+  "pt": "Relatos posteriores",
+  "objectives": [
+    "Recuar tempos",
+    "Atualizar marcadores"
+  ],
+  "requires": [
+    "b1-u10-statements"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-9570d33cc3d344cf",
+      "title": "Para que serve",
+      "body": "Na sexta você ouve “I'm working today”. No sábado relata She said she was working the day before. O verbo introdutor no passado permite deslocar o tempo da fala para o ponto de vista de quem narra depois."
+    },
+    {
+      "version": 1,
+      "id": "r-26f218661a764c11",
+      "title": "Como usar",
+      "body": "No recuo usual, work vira worked, am working vira was working, have finished vira had finished e will vira would. Can pode virar could. Had finished já está no passado perfeito e permanece assim. A referência temporal precisa acompanhar o contexto."
+    },
+    {
+      "version": 1,
+      "id": "r-f6ea4ad699a643a5",
+      "title": "Compare e pratique",
+      "body": "Se a informação continua verdadeira, o presente pode ser mantido. Our guide said the museum opens at nine enfatiza o horário vigente. Não troque today por that day se o relato ainda ocorre no mesmo dia. Pergunte se mudou o momento, o lugar ou ambos."
+    }
+  ],
+  "table": [
+    [
+      "I am busy.",
+      "He said he was busy."
+    ],
+    [
+      "I have left.",
+      "He said he had left."
+    ],
+    [
+      "I will call.",
+      "He said he would call."
+    ]
+  ],
+  "summary": "A distância temporal orienta o recuo.",
+  "mistakes": [
+    "Não use would to call.",
+    "Não recue had seen outra vez."
+  ],
+  "expressions": [
+    "the day before",
+    "the following week",
+    "at that point"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-b3b8f0e09aa54596",
+      "en": "He said he'd arrived earlier.",
+      "pt": "Ele disse que chegara mais cedo."
+    },
+    {
+      "version": 1,
+      "id": "r-12bb3e13efe5450f",
+      "en": "She had called the previous day.",
+      "pt": "Ela havia ligado no dia anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-c6a20d25223f4cf1",
+      "en": "He would leave the following morning.",
+      "pt": "Ele partiria na manhã seguinte."
+    },
+    {
+      "version": 1,
+      "id": "r-d2e8acbb2b1e47d5",
+      "en": "Meanwhile, Jo was waiting.",
+      "pt": "Enquanto isso, Jo esperava."
+    },
+    {
+      "version": 1,
+      "id": "r-d125f3f8c7a3470d",
+      "en": "She said she'd moved recently.",
+      "pt": "Ela disse que se mudara recentemente."
+    },
+    {
+      "version": 1,
+      "id": "r-d94a226c389e4386",
+      "en": "The forecast said it would snow.",
+      "pt": "A previsão dizia que nevaria."
+    },
+    {
+      "version": 1,
+      "id": "r-9ed000c9d52c40ab",
+      "en": "They announced that fares would rise.",
+      "pt": "Anunciaram que as tarifas subiriam."
+    },
+    {
+      "version": 1,
+      "id": "r-329ad19896c34b7b",
+      "en": "He promised he would write.",
+      "pt": "Ele prometeu que escreveria."
+    },
+    {
+      "version": 1,
+      "id": "r-fb54fa86bfe044bb",
+      "en": "I recalled that she had left.",
+      "pt": "Lembrei que ela havia partido."
+    },
+    {
+      "version": 1,
+      "id": "r-7ff95b07ed0941df",
+      "en": "They said they'd postponed the visit.",
+      "pt": "Disseram que haviam adiado a visita."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-b464f90eb73c44a0",
+      "level": "B1",
+      "en": "earlier",
+      "pt": "mais cedo",
+      "definition": "Antes do momento citado.",
+      "pronunciation": "âr-li-er",
+      "ipa": "/ˈɜrliər/",
+      "pos": "advérbio",
+      "category": "Backshift",
+      "example": "r-b3b8f0e09aa54596",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "earlier"
+      ],
+      "collocation": "earlier that day",
+      "usage": "Antes do momento citado.",
+      "error": "Compare com early.",
+      "tts": "earlier"
+    },
+    {
+      "version": 1,
+      "id": "r-fddfad1cba4643cc",
+      "level": "B1",
+      "en": "previous",
+      "pt": "anterior",
+      "definition": "Que veio antes.",
+      "pronunciation": "prí-vi-as",
+      "ipa": "/ˈpriːviəs/",
+      "pos": "adjetivo",
+      "category": "Backshift",
+      "example": "r-12bb3e13efe5450f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "previous"
+      ],
+      "collocation": "previous day",
+      "usage": "Que veio antes.",
+      "error": "Use the previous day.",
+      "tts": "previous"
+    },
+    {
+      "version": 1,
+      "id": "r-755a4d1976554dc8",
+      "level": "B1",
+      "en": "following",
+      "pt": "seguinte",
+      "definition": "Que vem depois.",
+      "pronunciation": "fó-lou-ing",
+      "ipa": "/ˈfɑloʊɪŋ/",
+      "pos": "adjetivo",
+      "category": "Backshift",
+      "example": "r-c6a20d25223f4cf1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "following"
+      ],
+      "collocation": "following morning",
+      "usage": "Que vem depois.",
+      "error": "Use the following morning.",
+      "tts": "following"
+    },
+    {
+      "version": 1,
+      "id": "r-9e97a1be3ab04f6a",
+      "level": "B1",
+      "en": "meanwhile",
+      "pt": "enquanto isso",
+      "definition": "Ação paralela.",
+      "pronunciation": "mín-uail",
+      "ipa": "/ˈmiːnwaɪl/",
+      "pos": "advérbio",
+      "category": "Backshift",
+      "example": "r-d2e8acbb2b1e47d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "meanwhile"
+      ],
+      "collocation": "meanwhile at home",
+      "usage": "Ação paralela.",
+      "error": "While liga orações.",
+      "tts": "meanwhile"
+    },
+    {
+      "version": 1,
+      "id": "r-51a6ef12145a4d7b",
+      "level": "B1",
+      "en": "recently",
+      "pt": "recentemente",
+      "definition": "Pouco tempo antes.",
+      "pronunciation": "rí-sant-li",
+      "ipa": "/ˈriːsəntli/",
+      "pos": "advérbio",
+      "category": "Backshift",
+      "example": "r-d125f3f8c7a3470d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recently"
+      ],
+      "collocation": "recently moved",
+      "usage": "Pouco tempo antes.",
+      "error": "Não use recent sozinho como advérbio.",
+      "tts": "recently"
+    },
+    {
+      "version": 1,
+      "id": "r-2385daff47f94a5b",
+      "level": "B1",
+      "en": "forecast",
+      "pt": "previsão",
+      "definition": "Estimativa sobre o futuro.",
+      "pronunciation": "fór-cést",
+      "ipa": "/ˈfɔrkæst/",
+      "pos": "substantivo",
+      "category": "Backshift",
+      "example": "r-d94a226c389e4386",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forecast"
+      ],
+      "collocation": "weather forecast",
+      "usage": "Estimativa sobre o futuro.",
+      "error": "Não é promessa.",
+      "tts": "forecast"
+    },
+    {
+      "version": 1,
+      "id": "r-0575df9b2d844d19",
+      "level": "B1",
+      "en": "announce",
+      "pt": "anunciar",
+      "definition": "Informar publicamente.",
+      "pronunciation": "a-náuns",
+      "ipa": "/əˈnaʊns/",
+      "pos": "verbo",
+      "category": "Backshift",
+      "example": "r-9ed000c9d52c40ab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "announce"
+      ],
+      "collocation": "announce a change",
+      "usage": "Informar publicamente.",
+      "error": "Use dois n iniciais após a.",
+      "tts": "announce"
+    },
+    {
+      "version": 1,
+      "id": "r-36de735ceb3a42ff",
+      "level": "B1",
+      "en": "promise",
+      "pt": "prometer",
+      "definition": "Assumir compromisso.",
+      "pronunciation": "pró-mis",
+      "ipa": "/ˈprɑmɪs/",
+      "pos": "verbo",
+      "category": "Backshift",
+      "example": "r-329ad19896c34b7b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "promise"
+      ],
+      "collocation": "promise to help",
+      "usage": "Assumir compromisso.",
+      "error": "Use to antes da ação.",
+      "tts": "promise"
+    },
+    {
+      "version": 1,
+      "id": "r-55a8f4b4a828447f",
+      "level": "B1",
+      "en": "recall",
+      "pt": "recordar",
+      "definition": "Trazer à memória.",
+      "pronunciation": "ri-cól",
+      "ipa": "/rɪˈkɔl/",
+      "pos": "verbo",
+      "category": "Backshift",
+      "example": "r-fb54fa86bfe044bb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recall"
+      ],
+      "collocation": "recall a detail",
+      "usage": "Trazer à memória.",
+      "error": "Sem of antes do objeto.",
+      "tts": "recall"
+    },
+    {
+      "version": 1,
+      "id": "r-b2773a3617554876",
+      "level": "B1",
+      "en": "postpone",
+      "pt": "adiar",
+      "definition": "Transferir para depois.",
+      "pronunciation": "poust-pôun",
+      "ipa": "/poʊstˈpoʊn/",
+      "pos": "verbo",
+      "category": "Backshift",
+      "example": "r-7ff95b07ed0941df",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "postpone"
+      ],
+      "collocation": "postpone a visit",
+      "usage": "Transferir para depois.",
+      "error": "Use ing após postpone.",
+      "tts": "postpone"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-88198d81531747f9",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-b464f90eb73c44a0",
+      "example": "r-b3b8f0e09aa54596",
+      "front": "earlier",
+      "back": "mais cedo",
+      "category": "Backshift",
+      "why": "Antes do momento citado."
+    },
+    {
+      "version": 1,
+      "id": "r-254a014b73734808",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-fddfad1cba4643cc",
+      "example": "r-12bb3e13efe5450f",
+      "front": "previous",
+      "back": "anterior",
+      "category": "Backshift",
+      "why": "Que veio antes."
+    },
+    {
+      "version": 1,
+      "id": "r-c7e2edd820d74e41",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-755a4d1976554dc8",
+      "example": "r-c6a20d25223f4cf1",
+      "front": "following",
+      "back": "seguinte",
+      "category": "Backshift",
+      "why": "Que vem depois."
+    },
+    {
+      "version": 1,
+      "id": "r-333f7f2c0c934a42",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-9e97a1be3ab04f6a",
+      "example": "r-d2e8acbb2b1e47d5",
+      "front": "meanwhile",
+      "back": "enquanto isso",
+      "category": "Backshift",
+      "why": "Ação paralela."
+    },
+    {
+      "version": 1,
+      "id": "r-9a1aab11c2bc489a",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-51a6ef12145a4d7b",
+      "example": "r-d125f3f8c7a3470d",
+      "front": "recently",
+      "back": "recentemente",
+      "category": "Backshift",
+      "why": "Pouco tempo antes."
+    },
+    {
+      "version": 1,
+      "id": "r-8d01e8d8ee324554",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-2385daff47f94a5b",
+      "example": "r-d94a226c389e4386",
+      "front": "forecast",
+      "back": "previsão",
+      "category": "Backshift",
+      "why": "Estimativa sobre o futuro."
+    },
+    {
+      "version": 1,
+      "id": "r-1a1a81c97e9e431e",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-0575df9b2d844d19",
+      "example": "r-9ed000c9d52c40ab",
+      "front": "announce",
+      "back": "anunciar",
+      "category": "Backshift",
+      "why": "Informar publicamente."
+    },
+    {
+      "version": 1,
+      "id": "r-a54e158b17644db5",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-36de735ceb3a42ff",
+      "example": "r-329ad19896c34b7b",
+      "front": "promise",
+      "back": "prometer",
+      "category": "Backshift",
+      "why": "Assumir compromisso."
+    },
+    {
+      "version": 1,
+      "id": "r-2e609fdb6dc945db",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-55a8f4b4a828447f",
+      "example": "r-fb54fa86bfe044bb",
+      "front": "recall",
+      "back": "recordar",
+      "category": "Backshift",
+      "why": "Trazer à memória."
+    },
+    {
+      "version": 1,
+      "id": "r-6f6d9d177c0d4db2",
+      "level": "B1",
+      "lesson": "b1-u10-backshift",
+      "word": "r-b2773a3617554876",
+      "example": "r-7ff95b07ed0941df",
+      "front": "postpone",
+      "back": "adiar",
+      "category": "Backshift",
+      "why": "Transferir para depois."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-82d90fed9ce64a51",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escolha",
+      "prompt": "Recuo de I am busy — She said she ___ busy.",
+      "difficulty": 2,
+      "options": [
+        "was",
+        "has",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-525efc2cea8940a6",
+        "value": "was",
+        "variants": [],
+        "why": "Am vira was."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "backshift",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3cd10d893482490d",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escolha",
+      "prompt": "Recuo de I will wait — He said he ___ wait.",
+      "difficulty": 2,
+      "options": [
+        "would",
+        "will to",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6f11d08f04674d1b",
+        "value": "would",
+        "variants": [],
+        "why": "Will vira would."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "backshift",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d9dbee256ace45ce",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escolha",
+      "prompt": "Which form normally stays unchanged?",
+      "difficulty": 2,
+      "options": [
+        "is",
+        "will",
+        "had left"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-158db64d1dd94f1e",
+        "value": "had left",
+        "variants": [],
+        "why": "Já é passado perfeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "backshift",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-98ffb3b942a843ab",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escolha",
+      "prompt": "Reported a month later, tomorrow can become…",
+      "difficulty": 2,
+      "options": [
+        "yesterday",
+        "the following day",
+        "last month"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bf5580ee5b1c4e6c",
+        "value": "the following day",
+        "variants": [],
+        "why": "O dia seguinte à fala."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "backshift",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-de4ce449399749d3",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escolha",
+      "prompt": "Recuo de We can swim — They said they ___ swim.",
+      "difficulty": 2,
+      "options": [
+        "had",
+        "were",
+        "could"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-64863401757c40c1",
+        "value": "could",
+        "variants": [],
+        "why": "Can vira could."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "backshift",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-49ae5bdb67d84e51",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Lacuna",
+      "prompt": "Recue have finished — I said I ___ finished.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88b5540a39924f71",
+        "value": "had",
+        "variants": [],
+        "why": "Present Perfect vira Past Perfect."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "backshift",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-19c9622243bc4ae7",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Lacuna",
+      "prompt": "Recue is sleeping — Ana said Max ___ sleeping.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1a2d926d3abf4202",
+        "value": "was",
+        "variants": [],
+        "why": "Preserve ing."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "backshift",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-291ffdfb8909472b",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Lacuna",
+      "prompt": "Recue are ready — They said they ___ ready.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8495dfe6a9ed49b3",
+        "value": "were",
+        "variants": [],
+        "why": "Plural passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "backshift",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0b2be5cbcbd44029",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Lacuna",
+      "prompt": "Complete yesterday em relato posterior — the day ___.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c1c107f1997845ec",
+        "value": "before",
+        "variants": [],
+        "why": "Dia anterior."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "backshift",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ad66fe159924bd8",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escrita",
+      "prompt": "Recue — He says he will call. Comece He said.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ba6225d8a2e04c64",
+        "value": "He said he would call.",
+        "variants": [
+          "He said he'd call."
+        ],
+        "why": "Would substitui will."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "backshift",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-464ce710d0f14f7f",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escrita",
+      "prompt": "Relate com recuo — Jo said, “I'm tired.” Use she.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dd93b735589f46d6",
+        "value": "Jo said she was tired.",
+        "variants": [
+          "Jo said that she was tired."
+        ],
+        "why": "Am vira was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "backshift",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54ee0c753e5a4c7a",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Escrita",
+      "prompt": "Troque tomorrow por the following day — He would leave tomorrow.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-97dff1c544164015",
+        "value": "He would leave the following day.",
+        "variants": [],
+        "why": "Mude só a referência."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "backshift",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-53211360c1be4817",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Tradução",
+      "prompt": "Traduza — She said she could wait.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-779fb197463d423d",
+        "value": "Ela disse que podia esperar.",
+        "variants": [
+          "Ela disse que poderia esperar."
+        ],
+        "why": "Could relata capacidade."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "backshift",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-33a036ba18bd4853",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Tradução",
+      "prompt": "Traduza com would — Ele disse que voltaria.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e98105b3812f4c4c",
+        "value": "He said he would return.",
+        "variants": [
+          "He said he'd return.",
+          "He said he would come back.",
+          "He said that he would return."
+        ],
+        "why": "Futuro visto do passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "backshift",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-450b892fad9b47b9",
+      "level": "B1",
+      "unit": "b1-u10",
+      "lesson": "b1-u10-backshift",
+      "kind": "Tradução",
+      "prompt": "Traduza — They said they had paid.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3691751573f64719",
+        "value": "Eles disseram que tinham pago.",
+        "variants": [
+          "Disseram que já tinham pago.",
+          "Elas disseram que haviam pago.",
+          "Eles disseram que haviam pago."
+        ],
+        "why": "Pagamento anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "backshift",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-feb161de3ec544b5",
+    "en": "On Monday, Sam said he was staying with his aunt and would look for a room the following week.",
+    "pt": "Na segunda, Sam disse que estava hospedado com a tia e procuraria um quarto na semana seguinte."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e75bb8ef8d8f40ce",
+    "level": "B1",
+    "title": "A dated note",
+    "en": "On Tuesday the guide said, “We'll reopen tomorrow.” I wrote my report on Friday and explained that the guide had expected the museum to reopen on Wednesday. I hadn't checked whether it actually did.",
+    "pt": "Na terça o guia disse “Reabriremos amanhã”. Escrevi o relato na sexta e expliquei que o guia esperava que o museu reabrisse na quarta. Não tinha verificado se isso aconteceu.",
+    "question": "Para que dia estava prevista a reabertura?",
+    "answer": {
+      "version": 1,
+      "id": "r-5083cf49716f4c89",
+      "value": "Quarta-feira.",
+      "variants": [
+        "Quarta.",
+        "Na quarta-feira."
+      ],
+      "why": "Tomorrow na terça aponta para quarta."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Tomorrow na terça aponta para quarta.",
+    "minutes": 1,
+    "vocabulary": [
+      "earlier",
+      "previous",
+      "following",
+      "meanwhile",
+      "recently",
+      "forecast",
+      "announce",
+      "promise",
+      "recall",
+      "postpone"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-81b59e8b3bdd4538",
+    "level": "B1",
+    "en": "On Friday, Jo said she had sent the parcel the day before and would call on Monday.",
+    "pt": "Na sexta, Jo disse que enviara o pacote no dia anterior e ligaria na segunda.",
+    "question": "Em que dia enviou o pacote?",
+    "answer": {
+      "version": 1,
+      "id": "r-47f533844ee8441f",
+      "value": "Quinta-feira.",
+      "variants": [
+        "Quinta."
+      ],
+      "why": "Dia anterior à sexta."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-07d432a77c7e4fa2",
+    "level": "B1",
+    "prompt": "Relate depois a frase I'll start tomorrow de Leo.",
+    "en": "Leo said he would start the next day.",
+    "pt": "Leo disse que começaria no dia seguinte.",
+    "criteria": [
+      "Recue will",
+      "Atualize tomorrow"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "earlier",
+      "previous",
+      "following",
+      "meanwhile",
+      "recently",
+      "forecast",
+      "announce",
+      "promise",
+      "recall",
+      "postpone"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ddf44ac851ba4261",
+    "level": "B1",
+    "context": "No arquivo",
+    "objective": "Recuar tempos;Atualizar marcadores",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-56eab82939784328",
+        "en": "When did she call?",
+        "pt": "Quando ela ligou?",
+        "speaker": "A",
+        "next": [
+          "r-2ff87b7074634383"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2ff87b7074634383",
+        "en": "She said she'd called on Tuesday.",
+        "pt": "Disse que tinha ligado na terça.",
+        "speaker": "B",
+        "next": [
+          "r-330c64a84c864c66"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-330c64a84c864c66",
+        "en": "And the reply?",
+        "pt": "E a resposta?",
+        "speaker": "A",
+        "next": [
+          "r-9fe2ffb19b7842ad"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9fe2ffb19b7842ad",
+        "en": "She said nobody had replied.",
+        "pt": "Disse que ninguém tinha respondido.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u10-backshift-exam",
+    "level": "B1",
+    "target": "b1-u10-backshift",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-f6478885db0c41bc",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Recue can em He said he ___ drive.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-52288f540f8546af",
+          "value": "could",
+          "variants": [],
+          "why": "Capacidade relatada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3f1292e0231040f1",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga dia anterior usando previous.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-14130cdfddea4048",
+          "value": "the previous day",
+          "variants": [
+            "previous day"
+          ],
+          "why": "Previous modifica day."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b633e4c265c74a23",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "On Sunday he said he'd arrived the day before. Em que dia chegou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2b538f4095244656",
+          "value": "Sábado.",
+          "variants": [
+            "No sábado."
+          ],
+          "why": "Antes de domingo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-00a35fd419f746f9",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Relate I am reading começando por She said e recue.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d02e5ecbe5ef4c3a",
+          "value": "She said she was reading.",
+          "variants": [],
+          "why": "Mantenha a ação em processo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a723139ceb564d10",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — He said he was lost.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7096c9b4aaa84818",
+          "value": "Ele disse que estava perdido.",
+          "variants": [
+            "Disse que estava perdido."
+          ],
+          "why": "Was descreve o estado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-22903db276c741c4",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quando fariam a entrega segundo a loja?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c3e5a40380ee43ed",
+          "value": "Na semana seguinte.",
+          "variants": [
+            "Semana seguinte."
+          ],
+          "why": "Following week é a semana seguinte."
+        },
+        "source": "The shop said they would deliver the following week."
+      },
+      {
+        "version": 1,
+        "id": "r-f159bff9b2644f7d",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Reconstrua uma promessa feita ontem.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d7be0a89093247f0",
+          "value": "Yesterday she promised she would help today.",
+          "variants": [],
+          "why": "Use verbo passado e would."
+        }
+      }
+    ]
+  }
+}

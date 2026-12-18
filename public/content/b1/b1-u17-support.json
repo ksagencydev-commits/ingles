@@ -1,0 +1,1088 @@
+{
+  "version": 1,
+  "id": "b1-u17-support",
+  "level": "B1",
+  "unit": "b1-u17",
+  "title": "Razões e exemplos",
+  "pt": "Sustentando uma ideia",
+  "objectives": [
+    "Distinguir motivo e exemplo",
+    "Evitar generalizações"
+  ],
+  "requires": [
+    "b1-u17-agreement"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-f744ad5318df4f37",
+      "title": "Para que serve",
+      "body": "A reason explains why. An example shows what you mean. I support evening classes because many adults work during the day apresenta uma razão. For example, my sister finishes at six ilustra essa razão."
+    },
+    {
+      "version": 1,
+      "id": "r-a7aa692665274394",
+      "title": "Como usar",
+      "body": "Depois de because use sujeito e verbo. Depois de because of use grupo nominal. Introduza casos com for example seguido de vírgula ou use such as dentro da frase antes de itens específicos."
+    },
+    {
+      "version": 1,
+      "id": "r-c35fef8440bc46fd",
+      "title": "Compare e pratique",
+      "body": "Um caso não representa todo o grupo. My sister studies at night não prova que todos preferem estudar à noite. Prefira some adults quando só há exemplos limitados. What makes you say that? pede fundamentação."
+    }
+  ],
+  "table": [
+    [
+      "motivo",
+      "because people work"
+    ],
+    [
+      "causa nominal",
+      "because of work"
+    ],
+    [
+      "exemplo",
+      "subjects such as art"
+    ]
+  ],
+  "summary": "Apresente uma razão e mostre como funciona num caso real.",
+  "mistakes": [
+    "Não use because of they work.",
+    "Evite concluir all a partir de um caso."
+  ],
+  "expressions": [
+    "for instance",
+    "one reason is that"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-6f3893e3fccb4584",
+      "en": "Give a reason for your choice.",
+      "pt": "Dê uma razão para sua escolha."
+    },
+    {
+      "version": 1,
+      "id": "r-b82ed0dda9b14a02",
+      "en": "Take Jo, for instance.",
+      "pt": "Considere Jo, por exemplo."
+    },
+    {
+      "version": 1,
+      "id": "r-32f3b0459b9a4f5d",
+      "en": "This story illustrates my point.",
+      "pt": "Esta história ilustra meu argumento."
+    },
+    {
+      "version": 1,
+      "id": "r-1dc0f159cd184ebe",
+      "en": "Can you justify the cost?",
+      "pt": "Pode justificar o custo?"
+    },
+    {
+      "version": 1,
+      "id": "r-7d7a57f449da46ad",
+      "en": "That claim needs support.",
+      "pt": "A afirmação precisa de apoio."
+    },
+    {
+      "version": 1,
+      "id": "r-7cddf7f8548c4d5a",
+      "en": "The sample was small.",
+      "pt": "A amostra era pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-7b9e0ec197a74ca8",
+      "en": "Our survey included parents.",
+      "pt": "A pesquisa incluiu pais."
+    },
+    {
+      "version": 1,
+      "id": "r-0acb9eb35a3b4486",
+      "en": "One respondent disagreed.",
+      "pt": "Um entrevistado discordou."
+    },
+    {
+      "version": 1,
+      "id": "r-e0c20cf8a95246e8",
+      "en": "Is this a typical case?",
+      "pt": "Este é um caso típico?"
+    },
+    {
+      "version": 1,
+      "id": "r-a04d7a2037424f8d",
+      "en": "Jo is an exception.",
+      "pt": "Jo é uma exceção."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-15d5afe30cf34251",
+      "level": "B1",
+      "en": "reason",
+      "pt": "razão",
+      "definition": "Explicação de uma posição.",
+      "pronunciation": "rí-zan",
+      "ipa": "/ˈriːzən/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-6f3893e3fccb4584",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reason"
+      ],
+      "collocation": "give a reason",
+      "usage": "Explicação de uma posição.",
+      "error": "Use for antes do tema.",
+      "tts": "reason"
+    },
+    {
+      "version": 1,
+      "id": "r-447acf62ba2f481f",
+      "level": "B1",
+      "en": "instance",
+      "pt": "exemplo",
+      "definition": "Caso ilustrativo.",
+      "pronunciation": "íns-tans",
+      "ipa": "/ˈɪnstəns/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-b82ed0dda9b14a02",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "instance"
+      ],
+      "collocation": "for instance",
+      "usage": "Caso ilustrativo.",
+      "error": "Não é instant.",
+      "tts": "instance"
+    },
+    {
+      "version": 1,
+      "id": "r-71503216b6404737",
+      "level": "B1",
+      "en": "illustrate",
+      "pt": "ilustrar",
+      "definition": "Mostrar com caso concreto.",
+      "pronunciation": "í-las-treit",
+      "ipa": "/ˈɪləstreɪt/",
+      "pos": "verbo",
+      "category": "Razões e exemplos",
+      "example": "r-32f3b0459b9a4f5d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "illustrate"
+      ],
+      "collocation": "illustrate a point",
+      "usage": "Mostrar com caso concreto.",
+      "error": "Não exige desenho.",
+      "tts": "illustrate"
+    },
+    {
+      "version": 1,
+      "id": "r-c183be05ae9542b5",
+      "level": "B1",
+      "en": "justify",
+      "pt": "justificar",
+      "definition": "Dar razões.",
+      "pronunciation": "djâs-ti-fai",
+      "ipa": "/ˈdʒʌstɪfaɪ/",
+      "pos": "verbo",
+      "category": "Razões e exemplos",
+      "example": "r-1dc0f159cd184ebe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "justify"
+      ],
+      "collocation": "justify a decision",
+      "usage": "Dar razões.",
+      "error": "Sem for antes do objeto.",
+      "tts": "justify"
+    },
+    {
+      "version": 1,
+      "id": "r-3e845a4e9f1445ed",
+      "level": "B1",
+      "en": "claim",
+      "pt": "afirmação",
+      "definition": "Ideia a demonstrar.",
+      "pronunciation": "clêim",
+      "ipa": "/kleɪm/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-7d7a57f449da46ad",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "claim"
+      ],
+      "collocation": "support a claim",
+      "usage": "Ideia a demonstrar.",
+      "error": "Não garante verdade.",
+      "tts": "claim"
+    },
+    {
+      "version": 1,
+      "id": "r-b3853642ebef46db",
+      "level": "B1",
+      "en": "sample",
+      "pt": "amostra",
+      "definition": "Parte observada.",
+      "pronunciation": "sém-pol",
+      "ipa": "/ˈsæmpəl/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-7cddf7f8548c4d5a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sample"
+      ],
+      "collocation": "small sample",
+      "usage": "Parte observada.",
+      "error": "Não representa tudo necessariamente.",
+      "tts": "sample"
+    },
+    {
+      "version": 1,
+      "id": "r-01d7c8ed97a04e8c",
+      "level": "B1",
+      "en": "survey",
+      "pt": "pesquisa",
+      "definition": "Coleta de respostas.",
+      "pronunciation": "sêr-vei",
+      "ipa": "/ˈsɜrveɪ/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-7b9e0ec197a74ca8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "survey"
+      ],
+      "collocation": "conduct a survey",
+      "usage": "Coleta de respostas.",
+      "error": "Não é resultado isolado.",
+      "tts": "survey"
+    },
+    {
+      "version": 1,
+      "id": "r-b36e23fe38d940a2",
+      "level": "B1",
+      "en": "respondent",
+      "pt": "entrevistado",
+      "definition": "Pessoa que responde.",
+      "pronunciation": "ri-spón-dant",
+      "ipa": "/rɪˈspɑndənt/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-0acb9eb35a3b4486",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "respondent"
+      ],
+      "collocation": "survey respondent",
+      "usage": "Pessoa que responde.",
+      "error": "Não confunda com pesquisador.",
+      "tts": "respondent"
+    },
+    {
+      "version": 1,
+      "id": "r-8df2818870e54e12",
+      "level": "B1",
+      "en": "typical",
+      "pt": "típico",
+      "definition": "Caso comum.",
+      "pronunciation": "tí-pi-cal",
+      "ipa": "/ˈtɪpɪkəl/",
+      "pos": "adjetivo",
+      "category": "Razões e exemplos",
+      "example": "r-e0c20cf8a95246e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "typical"
+      ],
+      "collocation": "typical example",
+      "usage": "Caso comum.",
+      "error": "Não quer dizer universal.",
+      "tts": "typical"
+    },
+    {
+      "version": 1,
+      "id": "r-38c5b00c54f0453f",
+      "level": "B1",
+      "en": "exception",
+      "pt": "exceção",
+      "definition": "Caso fora do padrão.",
+      "pronunciation": "ik-sép-chan",
+      "ipa": "/ɪkˈsɛpʃən/",
+      "pos": "substantivo",
+      "category": "Razões e exemplos",
+      "example": "r-a04d7a2037424f8d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exception"
+      ],
+      "collocation": "an exception to",
+      "usage": "Caso fora do padrão.",
+      "error": "Use to.",
+      "tts": "exception"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-667684b0eff44747",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-15d5afe30cf34251",
+      "example": "r-6f3893e3fccb4584",
+      "front": "reason",
+      "back": "razão",
+      "category": "Razões e exemplos",
+      "why": "Explicação de uma posição."
+    },
+    {
+      "version": 1,
+      "id": "r-85d6af425130409d",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-447acf62ba2f481f",
+      "example": "r-b82ed0dda9b14a02",
+      "front": "instance",
+      "back": "exemplo",
+      "category": "Razões e exemplos",
+      "why": "Caso ilustrativo."
+    },
+    {
+      "version": 1,
+      "id": "r-c39655cd77ca4f1e",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-71503216b6404737",
+      "example": "r-32f3b0459b9a4f5d",
+      "front": "illustrate",
+      "back": "ilustrar",
+      "category": "Razões e exemplos",
+      "why": "Mostrar com caso concreto."
+    },
+    {
+      "version": 1,
+      "id": "r-3d68799451a0483a",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-c183be05ae9542b5",
+      "example": "r-1dc0f159cd184ebe",
+      "front": "justify",
+      "back": "justificar",
+      "category": "Razões e exemplos",
+      "why": "Dar razões."
+    },
+    {
+      "version": 1,
+      "id": "r-cf2c52521ec64a3d",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-3e845a4e9f1445ed",
+      "example": "r-7d7a57f449da46ad",
+      "front": "claim",
+      "back": "afirmação",
+      "category": "Razões e exemplos",
+      "why": "Ideia a demonstrar."
+    },
+    {
+      "version": 1,
+      "id": "r-0d384f71d65a4633",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-b3853642ebef46db",
+      "example": "r-7cddf7f8548c4d5a",
+      "front": "sample",
+      "back": "amostra",
+      "category": "Razões e exemplos",
+      "why": "Parte observada."
+    },
+    {
+      "version": 1,
+      "id": "r-b6f21efd454e4fd1",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-01d7c8ed97a04e8c",
+      "example": "r-7b9e0ec197a74ca8",
+      "front": "survey",
+      "back": "pesquisa",
+      "category": "Razões e exemplos",
+      "why": "Coleta de respostas."
+    },
+    {
+      "version": 1,
+      "id": "r-54e2547a8fd946fe",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-b36e23fe38d940a2",
+      "example": "r-0acb9eb35a3b4486",
+      "front": "respondent",
+      "back": "entrevistado",
+      "category": "Razões e exemplos",
+      "why": "Pessoa que responde."
+    },
+    {
+      "version": 1,
+      "id": "r-fc057965003a47ca",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-8df2818870e54e12",
+      "example": "r-e0c20cf8a95246e8",
+      "front": "typical",
+      "back": "típico",
+      "category": "Razões e exemplos",
+      "why": "Caso comum."
+    },
+    {
+      "version": 1,
+      "id": "r-93ec105a831c44b5",
+      "level": "B1",
+      "lesson": "b1-u17-support",
+      "word": "r-38c5b00c54f0453f",
+      "example": "r-a04d7a2037424f8d",
+      "front": "exception",
+      "back": "exceção",
+      "category": "Razões e exemplos",
+      "why": "Caso fora do padrão."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-585c7a14c99343f0",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escolha",
+      "prompt": "We stayed home ___ it rained.",
+      "difficulty": 2,
+      "options": [
+        "because of",
+        "because",
+        "such as"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0ff99197428e4b93",
+        "value": "because",
+        "variants": [],
+        "why": "Segue oração."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "support",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-34a3b29ff4e34624",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escolha",
+      "prompt": "We cancelled ___ the storm.",
+      "difficulty": 2,
+      "options": [
+        "because",
+        "because of",
+        "for instance"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2a1248458b4b4096",
+        "value": "because of",
+        "variants": [],
+        "why": "Segue nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "support",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d1274c60d8b45e1",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escolha",
+      "prompt": "I enjoy activities ___ swimming.",
+      "difficulty": 2,
+      "options": [
+        "such as",
+        "because",
+        "due"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bb20aef81f234a6f",
+        "value": "such as",
+        "variants": [],
+        "why": "Exemplo nominal."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "support",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d5ec35949f9d4a52",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escolha",
+      "prompt": "Which asks for a reason?",
+      "difficulty": 2,
+      "options": [
+        "When is lunch?",
+        "What makes you say that?",
+        "Who arrived?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9da72aaf7fcf4037",
+        "value": "What makes you say that?",
+        "variants": [],
+        "why": "Solicita justificativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "support",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0111f364de5245f7",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escolha",
+      "prompt": "Only two students replied. Which is safest?",
+      "difficulty": 2,
+      "options": [
+        "Everyone agreed.",
+        "Nobody replied.",
+        "Two students replied."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2d5474bd58ad4b83",
+        "value": "Two students replied.",
+        "variants": [],
+        "why": "Evite generalizar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "support",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-686495d6c7b64c55",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Lacuna",
+      "prompt": "For ___, Ana cycles every day. Use instance.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88c23b78c8e04c8d",
+        "value": "instance",
+        "variants": [],
+        "why": "Expressão ilustrativa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "support",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-29402ceb719d40bf",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Lacuna",
+      "prompt": "One reason ___ (be) that it's cheap.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e6bb5c8cbe364151",
+        "value": "is",
+        "variants": [],
+        "why": "One reason singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "support",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-70b87cc43aa34aae",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Lacuna",
+      "prompt": "This example ___ (show) the problem.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ffd8f899a7964766",
+        "value": "shows",
+        "variants": [],
+        "why": "Example singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "support",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7c3ad48f53494d0d",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Lacuna",
+      "prompt": "Give a reason ___ your answer.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-747f9ff6d0494008",
+        "value": "for",
+        "variants": [],
+        "why": "Reason for."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "support",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7522ab7fc23f46e5",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escrita",
+      "prompt": "Troque because of rain por because it rained em We stayed inside because of rain.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-30dbb5c408bd4517",
+        "value": "We stayed inside because it rained.",
+        "variants": [],
+        "why": "Use oração."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "support",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-429770f5912f48b7",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escrita",
+      "prompt": "Corrija We left because of it was late.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ed16fb6ea4a34372",
+        "value": "We left because it was late.",
+        "variants": [],
+        "why": "Retire of."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "support",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c65036a04e1d4f19",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Escrita",
+      "prompt": "Introduza Jo works nights com For example.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-924a060db40c4da7",
+        "value": "For example, Jo works nights.",
+        "variants": [],
+        "why": "Vírgula após conector."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "support",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94054ce02ab94d5e",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Tradução",
+      "prompt": "Traduza com because — Estudo porque gosto de aprender.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-88026999e12b4dd5",
+        "value": "I study because I like learning.",
+        "variants": [
+          "I study because I like to learn."
+        ],
+        "why": "Razão completa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "support",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb3eda5d55e5415b",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Tradução",
+      "prompt": "Traduza — The sample was small.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2dc8492423b64a13",
+        "value": "A amostra era pequena.",
+        "variants": [
+          "A amostra foi pequena."
+        ],
+        "why": "Sample é amostra."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "support",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-bec85ac497db4e71",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-support",
+      "kind": "Tradução",
+      "prompt": "Traduza usando such as — Gosto de esportes como tênis.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-62742da8a361494d",
+        "value": "I like sports such as tennis.",
+        "variants": [],
+        "why": "Exemplo específico."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "support",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-28457f9180f64b49",
+    "en": "Some workers need flexible classes. For instance, my neighbour works different shifts every week.",
+    "pt": "Alguns trabalhadores precisam de aulas flexíveis. Por exemplo, meu vizinho trabalha em turnos diferentes toda semana."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-a461c4c571fe434d",
+    "level": "B1",
+    "title": "A limited survey",
+    "en": "We asked five cyclists about the new path. Four liked it, but we didn't interview drivers or pedestrians. We can't claim that the whole town supports the change.",
+    "pt": "Perguntamos a cinco ciclistas sobre a nova pista. Quatro gostaram, mas não entrevistamos motoristas nem pedestres. Não podemos afirmar que a cidade inteira apoia a mudança.",
+    "question": "Quantos ciclistas gostaram?",
+    "answer": {
+      "version": 1,
+      "id": "r-f3cefbec861847c4",
+      "value": "4",
+      "variants": [
+        "Quatro.",
+        "Four."
+      ],
+      "why": "Four liked it indica apoio."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Four liked it indica apoio.",
+    "minutes": 1,
+    "vocabulary": [
+      "reason",
+      "instance",
+      "illustrate",
+      "justify",
+      "claim",
+      "sample",
+      "survey",
+      "respondent",
+      "typical",
+      "exception"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-70111cc64f3543fa",
+    "level": "B1",
+    "en": "I use the bus because parking costs too much. Yesterday I saved eight pounds.",
+    "pt": "Uso ônibus porque estacionar custa caro demais. Ontem economizei oito libras.",
+    "question": "Quanto economizou em libras?",
+    "answer": {
+      "version": 1,
+      "id": "r-cb5dbb50a5e8408a",
+      "value": "8",
+      "variants": [
+        "Oito.",
+        "Eight."
+      ],
+      "why": "Eight pounds quantifica exemplo."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-d2437734f3a34c6d",
+    "level": "B1",
+    "prompt": "Justifique uma escolha e ilustre.",
+    "en": "I walk because it's cheap. Yesterday I saved a bus fare.",
+    "pt": "Caminho porque é barato. Ontem economizei uma passagem.",
+    "criteria": [
+      "Dê razão",
+      "Inclua exemplo"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "reason",
+      "instance",
+      "illustrate",
+      "justify",
+      "claim",
+      "sample",
+      "survey",
+      "respondent",
+      "typical",
+      "exception"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-2a7db5b8c4374673",
+    "level": "B1",
+    "context": "Dados",
+    "objective": "Distinguir motivo e exemplo;Evitar generalizações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-cd977d94169645f0",
+        "en": "Why do you want a trial?",
+        "pt": "Por que quer um teste?",
+        "speaker": "A",
+        "next": [
+          "r-984a32359d174b67"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-984a32359d174b67",
+        "en": "Because our sample is small.",
+        "pt": "Porque nossa amostra é pequena.",
+        "speaker": "B",
+        "next": [
+          "r-4c5e924de34e438d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4c5e924de34e438d",
+        "en": "How small?",
+        "pt": "Quão pequena?",
+        "speaker": "A",
+        "next": [
+          "r-0a730298a96648cc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-0a730298a96648cc",
+        "en": "Only six people.",
+        "pt": "Só seis pessoas.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u17-support-exam",
+    "level": "B1",
+    "target": "b1-u17-support",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5bacb55c6fcd46ac",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The survey ___ (include) ten people. Use presente.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6e3be159dc794fe5",
+          "value": "includes",
+          "variants": [],
+          "why": "Survey é singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-864d224abe3546c5",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga entrevistado de uma pesquisa com r.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-709c3038ebe14869",
+          "value": "respondent",
+          "variants": [],
+          "why": "Pessoa que responde."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4ceaad6456054506",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Only staff answered. Did customers answer?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-18fec50be21e4813",
+          "value": "No.",
+          "variants": [
+            "Não."
+          ],
+          "why": "Only limita a equipe."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2df9a2bf91f94337",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Sustente uma ideia com um caso específico.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e201125385734570",
+          "value": "Long breaks help me. For example, I solved a problem after a walk.",
+          "variants": [],
+          "why": "Relacione o exemplo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ace9e2bdb4424543",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Give an example.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-17c823b216554eeb",
+          "value": "Dê um exemplo.",
+          "variants": [],
+          "why": "Imperativo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-58e018df124d4cb3",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem respondeu à pesquisa?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2cb27d374fc74796",
+          "value": "Professores.",
+          "variants": [
+            "Os professores.",
+            "Teachers."
+          ],
+          "why": "Teachers é sujeito."
+        },
+        "source": "Only teachers answered our survey."
+      },
+      {
+        "version": 1,
+        "id": "r-79e990d1b7df42ea",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça uma justificativa de custo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5ac4fbdd457f47d8",
+          "value": "Can you justify the cost?",
+          "variants": [],
+          "why": "Use justify."
+        }
+      }
+    ]
+  }
+}

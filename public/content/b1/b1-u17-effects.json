@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u17-effects",
+  "level": "B1",
+  "unit": "b1-u17",
+  "title": "Contraste e consequência",
+  "pt": "Conectando conclusões",
+  "objectives": [
+    "Sinalizar oposição",
+    "Indicar resultado"
+  ],
+  "requires": [
+    "b1-u17-support"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c2707f8c44354864",
+      "title": "Para que serve",
+      "body": "The tickets were cheap, but few people came apresenta resultado inesperado. The tickets were cheap, so many people came sugere consequência. O mesmo início permite relações diferentes."
+    },
+    {
+      "version": 1,
+      "id": "r-8facceb533f041d7",
+      "title": "Como usar",
+      "body": "Una duas orações com but ou so. Para abrir nova frase, use However, ou As a result, com vírgula. The room was small. However, everyone fitted inside. Evite unir duas frases completas apenas com vírgula e however."
+    },
+    {
+      "version": 1,
+      "id": "r-73d33304f7984b4c",
+      "title": "Compare e pratique",
+      "body": "Although the room was small, everyone fitted inside expressa concessão. Não acrescente but depois de although para repetir a relação. Compare o que seria esperado com o que de fato ocorreu."
+    }
+  ],
+  "table": [
+    [
+      "contraste",
+      "It was cold, but we stayed."
+    ],
+    [
+      "resultado",
+      "It was cold, so we left."
+    ],
+    [
+      "concessão",
+      "Although it was cold, we stayed."
+    ]
+  ],
+  "summary": "Escolha o conector pelo sentido entre as ideias.",
+  "mistakes": [
+    "Evite although e but no mesmo par.",
+    "Separe frases com however."
+  ],
+  "expressions": [
+    "as a result",
+    "even so"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4fa1fcdf84064c9c",
+      "en": "However, we stayed.",
+      "pt": "Contudo, ficamos."
+    },
+    {
+      "version": 1,
+      "id": "r-bd49c5847e3d4daa",
+      "en": "Therefore, we need space.",
+      "pt": "Portanto, precisamos de espaço."
+    },
+    {
+      "version": 1,
+      "id": "r-a72e1691c3d54b25",
+      "en": "Nevertheless, we continued.",
+      "pt": "Mesmo assim, continuamos."
+    },
+    {
+      "version": 1,
+      "id": "r-fce3013f349843b2",
+      "en": "That was a consequence.",
+      "pt": "Isso foi uma consequência."
+    },
+    {
+      "version": 1,
+      "id": "r-77885a1cbb9b4c05",
+      "en": "The outcome surprised us.",
+      "pt": "O resultado nos surpreendeu."
+    },
+    {
+      "version": 1,
+      "id": "r-0b795972614140d0",
+      "en": "Despite delays, we finished.",
+      "pt": "Apesar dos atrasos, terminamos."
+    },
+    {
+      "version": 1,
+      "id": "r-07ed568c105d49f9",
+      "en": "I walk, whereas Jo drives.",
+      "pt": "Eu ando, enquanto Jo dirige."
+    },
+    {
+      "version": 1,
+      "id": "r-c6fdd63301a84597",
+      "en": "Hurry. Otherwise, we'll miss it.",
+      "pt": "Depressa. Caso contrário, vamos perder."
+    },
+    {
+      "version": 1,
+      "id": "r-bab7f343c121466c",
+      "en": "Delays lead to complaints.",
+      "pt": "Atrasos geram reclamações."
+    },
+    {
+      "version": 1,
+      "id": "r-49e40221e9a24fd6",
+      "en": "In contrast, Jo agreed.",
+      "pt": "Em contraste, Jo concordou."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-2cfc7efbe6cb462d",
+      "level": "B1",
+      "en": "however",
+      "pt": "contudo",
+      "definition": "Introduz contraste.",
+      "pronunciation": "hau-é-ver",
+      "ipa": "/haʊˈɛvər/",
+      "pos": "advérbio",
+      "category": "Contraste e consequência",
+      "example": "r-4fa1fcdf84064c9c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "however"
+      ],
+      "collocation": "however we decided",
+      "usage": "Introduz contraste.",
+      "error": "Use vírgula como conector inicial.",
+      "tts": "however"
+    },
+    {
+      "version": 1,
+      "id": "r-52b8fe38242c4ec3",
+      "level": "B1",
+      "en": "therefore",
+      "pt": "portanto",
+      "definition": "Indica conclusão.",
+      "pronunciation": "dér-for",
+      "ipa": "/ˈðɛrfɔr/",
+      "pos": "advérbio",
+      "category": "Contraste e consequência",
+      "example": "r-bd49c5847e3d4daa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "therefore"
+      ],
+      "collocation": "therefore we need",
+      "usage": "Indica conclusão.",
+      "error": "Não indica oposição.",
+      "tts": "therefore"
+    },
+    {
+      "version": 1,
+      "id": "r-4c81a7680ead49ac",
+      "level": "B1",
+      "en": "nevertheless",
+      "pt": "mesmo assim",
+      "definition": "Introduz contraste formal.",
+      "pronunciation": "né-ver-da-lés",
+      "ipa": "/ˌnɛvərðəˈlɛs/",
+      "pos": "advérbio",
+      "category": "Contraste e consequência",
+      "example": "r-a72e1691c3d54b25",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "nevertheless"
+      ],
+      "collocation": "nevertheless we continued",
+      "usage": "Introduz contraste formal.",
+      "error": "Uma palavra.",
+      "tts": "nevertheless"
+    },
+    {
+      "version": 1,
+      "id": "r-139e413ad01e45d3",
+      "level": "B1",
+      "en": "consequence",
+      "pt": "consequência",
+      "definition": "Efeito de ação.",
+      "pronunciation": "cón-sa-cuens",
+      "ipa": "/ˈkɑnsəkwɛns/",
+      "pos": "substantivo",
+      "category": "Contraste e consequência",
+      "example": "r-fce3013f349843b2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "consequence"
+      ],
+      "collocation": "direct consequence",
+      "usage": "Efeito de ação.",
+      "error": "Não indica só efeito ruim.",
+      "tts": "consequence"
+    },
+    {
+      "version": 1,
+      "id": "r-e15b703cf80d43cb",
+      "level": "B1",
+      "en": "outcome",
+      "pt": "resultado",
+      "definition": "Resultado de processo.",
+      "pronunciation": "áut-cam",
+      "ipa": "/ˈaʊtkʌm/",
+      "pos": "substantivo",
+      "category": "Contraste e consequência",
+      "example": "r-77885a1cbb9b4c05",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "outcome"
+      ],
+      "collocation": "final outcome",
+      "usage": "Resultado de processo.",
+      "error": "Não confunda com income.",
+      "tts": "outcome"
+    },
+    {
+      "version": 1,
+      "id": "r-44292f7bd71c4e6c",
+      "level": "B1",
+      "en": "despite",
+      "pt": "apesar de",
+      "definition": "Contraste com nome.",
+      "pronunciation": "di-spáit",
+      "ipa": "/dɪˈspaɪt/",
+      "pos": "preposição",
+      "category": "Contraste e consequência",
+      "example": "r-0b795972614140d0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "despite"
+      ],
+      "collocation": "despite delays",
+      "usage": "Contraste com nome.",
+      "error": "Sem of.",
+      "tts": "despite"
+    },
+    {
+      "version": 1,
+      "id": "r-68c3516f56c74173",
+      "level": "B1",
+      "en": "whereas",
+      "pt": "enquanto",
+      "definition": "Contrasta grupos.",
+      "pronunciation": "uér-éz",
+      "ipa": "/wɛrˈæz/",
+      "pos": "conjunção",
+      "category": "Contraste e consequência",
+      "example": "r-07ed568c105d49f9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "whereas"
+      ],
+      "collocation": "whereas others",
+      "usage": "Contrasta grupos.",
+      "error": "Não indica simultaneidade aqui.",
+      "tts": "whereas"
+    },
+    {
+      "version": 1,
+      "id": "r-9c3abe2e680046fc",
+      "level": "B1",
+      "en": "otherwise",
+      "pt": "caso contrário",
+      "definition": "Consequência alternativa.",
+      "pronunciation": "â-der-uaiz",
+      "ipa": "/ˈʌðərwaɪz/",
+      "pos": "advérbio",
+      "category": "Contraste e consequência",
+      "example": "r-c6fdd63301a84597",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "otherwise"
+      ],
+      "collocation": "otherwise we'll miss",
+      "usage": "Consequência alternativa.",
+      "error": "Uma palavra.",
+      "tts": "otherwise"
+    },
+    {
+      "version": 1,
+      "id": "r-f5954fab97554d98",
+      "level": "B1",
+      "en": "lead to",
+      "pt": "levar a",
+      "definition": "Produzir efeito.",
+      "pronunciation": "líd tú",
+      "ipa": "/liːd tuː/",
+      "pos": "expressão",
+      "category": "Contraste e consequência",
+      "example": "r-bab7f343c121466c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lead to"
+      ],
+      "collocation": "lead to change",
+      "usage": "Produzir efeito.",
+      "error": "Use nome após to.",
+      "tts": "lead to"
+    },
+    {
+      "version": 1,
+      "id": "r-5a97a391987a47d4",
+      "level": "B1",
+      "en": "in contrast",
+      "pt": "em contraste",
+      "definition": "Destacar diferença.",
+      "pronunciation": "in cón-trést",
+      "ipa": "/ɪn ˈkɑntræst/",
+      "pos": "expressão",
+      "category": "Contraste e consequência",
+      "example": "r-49e40221e9a24fd6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "in contrast"
+      ],
+      "collocation": "in contrast to",
+      "usage": "Destacar diferença.",
+      "error": "Inclua in.",
+      "tts": "in contrast"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ac9ed8953d8f4538",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-2cfc7efbe6cb462d",
+      "example": "r-4fa1fcdf84064c9c",
+      "front": "however",
+      "back": "contudo",
+      "category": "Contraste e consequência",
+      "why": "Introduz contraste."
+    },
+    {
+      "version": 1,
+      "id": "r-8e9b36e4642f43de",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-52b8fe38242c4ec3",
+      "example": "r-bd49c5847e3d4daa",
+      "front": "therefore",
+      "back": "portanto",
+      "category": "Contraste e consequência",
+      "why": "Indica conclusão."
+    },
+    {
+      "version": 1,
+      "id": "r-72dd61e0ffb14d3c",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-4c81a7680ead49ac",
+      "example": "r-a72e1691c3d54b25",
+      "front": "nevertheless",
+      "back": "mesmo assim",
+      "category": "Contraste e consequência",
+      "why": "Introduz contraste formal."
+    },
+    {
+      "version": 1,
+      "id": "r-080f17f27c9a42c7",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-139e413ad01e45d3",
+      "example": "r-fce3013f349843b2",
+      "front": "consequence",
+      "back": "consequência",
+      "category": "Contraste e consequência",
+      "why": "Efeito de ação."
+    },
+    {
+      "version": 1,
+      "id": "r-f9326572d1f84a05",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-e15b703cf80d43cb",
+      "example": "r-77885a1cbb9b4c05",
+      "front": "outcome",
+      "back": "resultado",
+      "category": "Contraste e consequência",
+      "why": "Resultado de processo."
+    },
+    {
+      "version": 1,
+      "id": "r-3b9e52958d974f2f",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-44292f7bd71c4e6c",
+      "example": "r-0b795972614140d0",
+      "front": "despite",
+      "back": "apesar de",
+      "category": "Contraste e consequência",
+      "why": "Contraste com nome."
+    },
+    {
+      "version": 1,
+      "id": "r-b52029a0012c4998",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-68c3516f56c74173",
+      "example": "r-07ed568c105d49f9",
+      "front": "whereas",
+      "back": "enquanto",
+      "category": "Contraste e consequência",
+      "why": "Contrasta grupos."
+    },
+    {
+      "version": 1,
+      "id": "r-2e0669b3675343e8",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-9c3abe2e680046fc",
+      "example": "r-c6fdd63301a84597",
+      "front": "otherwise",
+      "back": "caso contrário",
+      "category": "Contraste e consequência",
+      "why": "Consequência alternativa."
+    },
+    {
+      "version": 1,
+      "id": "r-83c4449babd94e87",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-f5954fab97554d98",
+      "example": "r-bab7f343c121466c",
+      "front": "lead to",
+      "back": "levar a",
+      "category": "Contraste e consequência",
+      "why": "Produzir efeito."
+    },
+    {
+      "version": 1,
+      "id": "r-fc378bf661184432",
+      "level": "B1",
+      "lesson": "b1-u17-effects",
+      "word": "r-5a97a391987a47d4",
+      "example": "r-49e40221e9a24fd6",
+      "front": "in contrast",
+      "back": "em contraste",
+      "category": "Contraste e consequência",
+      "why": "Destacar diferença."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-90674e264306497b",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escolha",
+      "prompt": "It was late, ___ we went home. Indique consequência.",
+      "difficulty": 2,
+      "options": [
+        "but",
+        "so",
+        "although"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-323f314c05a74f7a",
+        "value": "so",
+        "variants": [],
+        "why": "Resultado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "effects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cf5b430fae6649a3",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escolha",
+      "prompt": "The room was tiny. ___, everyone fitted inside.",
+      "difficulty": 2,
+      "options": [
+        "Therefore",
+        "However",
+        "Because of"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-774559f2836e4210",
+        "value": "However",
+        "variants": [],
+        "why": "Surpresa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "effects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11b983e6e7a34ad6",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escolha",
+      "prompt": "___ the heat, we ran.",
+      "difficulty": 2,
+      "options": [
+        "Although",
+        "Despite of",
+        "Despite"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f617c74680fa4f45",
+        "value": "Despite",
+        "variants": [],
+        "why": "Nome após despite."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "effects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-085c553aba184393",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escolha",
+      "prompt": "Although it rained, ___ stayed.",
+      "difficulty": 2,
+      "options": [
+        "but we",
+        "we",
+        "although we"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f08a3e0591084abb",
+        "value": "we",
+        "variants": [],
+        "why": "Não repita contraste."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "effects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-325d6cb8b7794fab",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escolha",
+      "prompt": "Which signals a result?",
+      "difficulty": 2,
+      "options": [
+        "However",
+        "Nevertheless",
+        "Therefore"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5798b2739c3e4ff4",
+        "value": "Therefore",
+        "variants": [],
+        "why": "Conclusão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "effects",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-73d081ff644c45c5",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Lacuna",
+      "prompt": "As a ___, sales fell. Use result.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8b88850e09ff4a8a",
+        "value": "result",
+        "variants": [],
+        "why": "Consequência."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "effects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-61ee39e33ee24883",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Lacuna",
+      "prompt": "Delays lead ___ complaints.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-85ba0544b37d4fbb",
+        "value": "to",
+        "variants": [],
+        "why": "Lead to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "effects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2def6b3c782c4a0a",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Lacuna",
+      "prompt": "___ (embora, com a) we tried, we lost.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-64d7ca6039dd42c0",
+        "value": "Although",
+        "variants": [],
+        "why": "Seguido de oração."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "effects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c92fe29dea354de9",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Lacuna",
+      "prompt": "In contrast ___ Jo, I walk.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8ae3b98a60c54bee",
+        "value": "to",
+        "variants": [],
+        "why": "Comparação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "effects",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b13b79608638410b",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escrita",
+      "prompt": "Corrija Despite of the rain, we played.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-04643aa34f214aef",
+        "value": "Despite the rain, we played.",
+        "variants": [],
+        "why": "Retire of."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "effects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9d4fd3fa2fb4219",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escrita",
+      "prompt": "Remova but em Although it was late, but we stayed.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-46f79db93533446c",
+        "value": "Although it was late, we stayed.",
+        "variants": [],
+        "why": "Um contraste basta."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "effects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-081c698582ec43af",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Escrita",
+      "prompt": "Una com so — We were tired. We rested.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c2e90ebda9e74da0",
+        "value": "We were tired, so we rested.",
+        "variants": [],
+        "why": "Pausa como consequência."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "effects",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7c689ea1b6614816",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Tradução",
+      "prompt": "Traduza com but — Estava frio, mas saímos.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-38b44e8d122a479b",
+        "value": "It was cold, but we went out.",
+        "variants": [
+          "It was cold, but we left."
+        ],
+        "why": "Contraste."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "effects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7a3ce47fb2ca4e80",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Tradução",
+      "prompt": "Traduza — As a result, costs fell.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7d442c9ffd55465c",
+        "value": "Como resultado, os custos caíram.",
+        "variants": [
+          "Como resultado, os custos diminuíram."
+        ],
+        "why": "Fell é queda."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "effects",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8fbddd6c51ca47e3",
+      "level": "B1",
+      "unit": "b1-u17",
+      "lesson": "b1-u17-effects",
+      "kind": "Tradução",
+      "prompt": "Traduza com despite — Apesar do atraso, chegamos.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-97b8d703d0ff4e00",
+        "value": "Despite the delay, we arrived.",
+        "variants": [],
+        "why": "Nome após despite."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "effects",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7f850c72c6a74f6b",
+    "en": "The room was cheap. However, it had no chairs. As a result, we spent extra money on furniture.",
+    "pt": "A sala era barata. Contudo, não tinha cadeiras. Como resultado, gastamos dinheiro extra com móveis."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5df6e8ac5f37456b",
+    "level": "B1",
+    "title": "A smaller crowd",
+    "en": "Although the concert was free, attendance fell because the last bus left early. As a result, the organizers moved the next concert to the afternoon.",
+    "pt": "Embora o show fosse gratuito, o público diminuiu porque o último ônibus saiu cedo. Por isso, os organizadores passaram o próximo show para a tarde.",
+    "question": "Para qual período mudou o próximo show?",
+    "answer": {
+      "version": 1,
+      "id": "r-fd337f6a508d43f1",
+      "value": "Tarde.",
+      "variants": [
+        "A tarde.",
+        "Para a tarde.",
+        "Afternoon."
+      ],
+      "why": "As a result introduz a mudança."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "As a result introduz a mudança.",
+    "minutes": 1,
+    "vocabulary": [
+      "however",
+      "therefore",
+      "nevertheless",
+      "consequence",
+      "outcome",
+      "despite",
+      "whereas",
+      "otherwise",
+      "lead to",
+      "in contrast"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-11195ba350224b45",
+    "level": "B1",
+    "en": "It snowed, so the road closed. However, the railway stayed open.",
+    "pt": "Nevou, então a estrada fechou. Porém a ferrovia ficou aberta.",
+    "question": "O que ficou aberto?",
+    "answer": {
+      "version": 1,
+      "id": "r-8ce7e9fb1950407c",
+      "value": "Ferrovia.",
+      "variants": [
+        "A ferrovia.",
+        "Railway."
+      ],
+      "why": "However contrasta a ferrovia."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-ac044e9c69dc4572",
+    "level": "B1",
+    "prompt": "Descreva um resultado e uma surpresa.",
+    "en": "It rained, so we stayed inside. However, we had fun.",
+    "pt": "Choveu, então ficamos dentro. Mesmo assim, nos divertimos.",
+    "criteria": [
+      "Use so",
+      "Inclua contraste"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "however",
+      "therefore",
+      "nevertheless",
+      "consequence",
+      "outcome",
+      "despite",
+      "whereas",
+      "otherwise",
+      "lead to",
+      "in contrast"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-8cec01b4cd104c3a",
+    "level": "B1",
+    "context": "Efeito",
+    "objective": "Sinalizar oposição;Indicar resultado",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-40dc3d8bbc1d4d0f",
+        "en": "Was the trip cheap?",
+        "pt": "A viagem foi barata?",
+        "speaker": "A",
+        "next": [
+          "r-1040f0aabe79447e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1040f0aabe79447e",
+        "en": "Yes, but it took hours.",
+        "pt": "Sim, mas demorou horas.",
+        "speaker": "B",
+        "next": [
+          "r-8015bfe69cc84651"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8015bfe69cc84651",
+        "en": "What happened?",
+        "pt": "O que aconteceu?",
+        "speaker": "A",
+        "next": [
+          "r-75ef274c38b64ced"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-75ef274c38b64ced",
+        "en": "We missed dinner as a result.",
+        "pt": "Por isso perdemos o jantar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u17-effects-exam",
+    "level": "B1",
+    "target": "b1-u17-effects",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-1d5648f0fa634b18",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Despite ___ (be) tired, we stayed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1e397ab6d21e405b",
+          "value": "being",
+          "variants": [],
+          "why": "Após despite use ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-607baf451d404233",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa resultado com o?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0a3b16b78ad84ebb",
+          "value": "outcome",
+          "variants": [],
+          "why": "Resultado de processo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-87e30dff46654611",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It was hot, so we swam. O que fizemos?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b18e4180cff246d1",
+          "value": "Nadamos.",
+          "variants": [
+            "Fomos nadar.",
+            "We swam."
+          ],
+          "why": "So introduz ação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a877266473474b0a",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva contraste usando whereas.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3e08fb3f97794498",
+          "value": "Jo cycles, whereas I walk.",
+          "variants": [],
+          "why": "Compare hábitos."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c3121d7482f44bef",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — However, they refused.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b7ea5c49a2f54f5b",
+          "value": "Contudo, eles recusaram.",
+          "variants": [
+            "Porém, eles recusaram.",
+            "No entanto, recusaram."
+          ],
+          "why": "Contraste."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ab26d0f2bb774a21",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Por que a estrada fechou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3bad130a5d8b4ca6",
+          "value": "Neve.",
+          "variants": [
+            "Por causa da neve.",
+            "Snow."
+          ],
+          "why": "Snow indica motivo."
+        },
+        "source": "The road closed because of snow, so we waited."
+      },
+      {
+        "version": 1,
+        "id": "r-a01d1d4d9a574b09",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Dê uma consequência com therefore.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e829953209494c2e",
+          "value": "The room is full. Therefore, we need another one.",
+          "variants": [],
+          "why": "Ligue causa e conclusão."
+        }
+      }
+    ]
+  }
+}

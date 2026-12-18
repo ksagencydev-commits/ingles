@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "id": "b2-u01-application",
+  "level": "B2",
+  "unit": "b2-u01",
+  "title": "Tenses in Context",
+  "pt": "Boletim de transporte",
+  "objectives": [
+    "Construir linha temporal",
+    "Preservar coerência"
+  ],
+  "requires": [
+    "b2-u01-contrast"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-94bdb4cf18cb4b74",
+      "title": "Para que serve",
+      "body": "A useful bulletin answers three questions. What happened? What is happening now? What should passengers expect? A signal failed at dawn. Engineers are investigating. The next service will leave at noon."
+    },
+    {
+      "version": 1,
+      "id": "r-39e7fcf5a82c4297",
+      "title": "Como usar",
+      "body": "The same bulletin can look back further. Staff had reported a fault before the first train left. It can also count consequences up to now. Six services have been cancelled so far. As mudanças de tempo fazem sentido porque cada frase tem uma referência diferente."
+    },
+    {
+      "version": 1,
+      "id": "r-161fc09c34b84948",
+      "title": "Compare e pratique",
+      "body": "Don't change tense just because the previous sentence used a different one. Check whether the time frame has changed. Compare Is the line open? and Has the line reopened? A primeira pergunta verifica o estado atual, enquanto a segunda investiga uma mudança."
+    }
+  ],
+  "table": [
+    [
+      "failed at dawn",
+      "falhou ao amanhecer"
+    ],
+    [
+      "are investigating",
+      "estão investigando"
+    ],
+    [
+      "have cancelled",
+      "cancelaram até agora"
+    ],
+    [
+      "will resume",
+      "será retomado"
+    ]
+  ],
+  "summary": "Organize fatos, efeitos e previsões em torno de referências claras.",
+  "mistakes": [
+    "Evite has failed yesterday.",
+    "Não confunda previsão com resultado confirmado."
+  ],
+  "expressions": [
+    "as of now",
+    "earlier today",
+    "until further notice"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4270a5c8348341fc",
+      "en": "The storm caused disruption.",
+      "pt": "A tempestade causou transtornos."
+    },
+    {
+      "version": 1,
+      "id": "r-851877d2d0e84f08",
+      "en": "We've identified a fault.",
+      "pt": "Identificamos uma falha."
+    },
+    {
+      "version": 1,
+      "id": "r-ec07a0e761434d35",
+      "en": "Services will resume soon.",
+      "pt": "Serviços serão retomados em breve."
+    },
+    {
+      "version": 1,
+      "id": "r-db2d047a09e347d4",
+      "en": "They diverted traffic.",
+      "pt": "Desviaram o tráfego."
+    },
+    {
+      "version": 1,
+      "id": "r-beff18db4d864ef7",
+      "en": "We've suspended operations.",
+      "pt": "Suspendemos as operações."
+    },
+    {
+      "version": 1,
+      "id": "r-2439e931a66d4b7f",
+      "en": "Engineers are inspecting the bridge.",
+      "pt": "Engenheiros inspecionam a ponte."
+    },
+    {
+      "version": 1,
+      "id": "r-d31629d782f44034",
+      "en": "We've found an alternative route.",
+      "pt": "Encontramos uma rota alternativa."
+    },
+    {
+      "version": 1,
+      "id": "r-45818444320e44bd",
+      "en": "We're clearing the backlog.",
+      "pt": "Estamos resolvendo as pendências."
+    },
+    {
+      "version": 1,
+      "id": "r-c9807234a1924b9a",
+      "en": "We expect a gradual return.",
+      "pt": "Esperamos retorno gradual."
+    },
+    {
+      "version": 1,
+      "id": "r-7561ffd3eb7b4f51",
+      "en": "We'll issue an update.",
+      "pt": "Daremos uma atualização."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-229541a186cd428e",
+      "level": "B2",
+      "en": "disruption",
+      "pt": "interrupção",
+      "definition": "Perturbação de serviço.",
+      "pronunciation": "dis-râp-shan",
+      "ipa": "/dɪsˈrʌpʃən/",
+      "pos": "substantivo",
+      "category": "Tenses in Context",
+      "example": "r-4270a5c8348341fc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "disruption"
+      ],
+      "collocation": "major disruption",
+      "usage": "Perturbação de serviço.",
+      "error": "Não exige parada total.",
+      "tts": "disruption"
+    },
+    {
+      "version": 1,
+      "id": "r-40372dae840944d9",
+      "level": "B2",
+      "en": "fault",
+      "pt": "falha",
+      "definition": "Defeito de funcionamento.",
+      "pronunciation": "fólt",
+      "ipa": "/fɔlt/",
+      "pos": "substantivo",
+      "category": "Tenses in Context",
+      "example": "r-851877d2d0e84f08",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fault"
+      ],
+      "collocation": "technical fault",
+      "usage": "Defeito de funcionamento.",
+      "error": "Não é sempre culpa.",
+      "tts": "fault"
+    },
+    {
+      "version": 1,
+      "id": "r-4d3768957dad4599",
+      "level": "B2",
+      "en": "resume",
+      "pt": "retomar",
+      "definition": "Voltar à atividade.",
+      "pronunciation": "ri-zúm",
+      "ipa": "/rɪˈzum/",
+      "pos": "verbo",
+      "category": "Tenses in Context",
+      "example": "r-ec07a0e761434d35",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resume"
+      ],
+      "collocation": "resume service",
+      "usage": "Voltar à atividade.",
+      "error": "Como verbo não é currículo.",
+      "tts": "resume"
+    },
+    {
+      "version": 1,
+      "id": "r-1fcdd09fa57047b8",
+      "level": "B2",
+      "en": "divert",
+      "pt": "desviar",
+      "definition": "Redirecionar fluxo.",
+      "pronunciation": "dai-vârt",
+      "ipa": "/daɪˈvɝt/",
+      "pos": "verbo",
+      "category": "Tenses in Context",
+      "example": "r-db2d047a09e347d4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "divert"
+      ],
+      "collocation": "divert traffic",
+      "usage": "Redirecionar fluxo.",
+      "error": "Não significa divertir aqui.",
+      "tts": "divert"
+    },
+    {
+      "version": 1,
+      "id": "r-1d08838e453840f0",
+      "level": "B2",
+      "en": "suspend",
+      "pt": "suspender",
+      "definition": "Interromper temporariamente.",
+      "pronunciation": "sa-spénd",
+      "ipa": "/səˈspɛnd/",
+      "pos": "verbo",
+      "category": "Tenses in Context",
+      "example": "r-beff18db4d864ef7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "suspend"
+      ],
+      "collocation": "suspend operations",
+      "usage": "Interromper temporariamente.",
+      "error": "Não implica cancelamento definitivo.",
+      "tts": "suspend"
+    },
+    {
+      "version": 1,
+      "id": "r-ea009bfc564844cf",
+      "level": "B2",
+      "en": "inspect",
+      "pt": "inspecionar",
+      "definition": "Examinar condições.",
+      "pronunciation": "in-spékt",
+      "ipa": "/ɪnˈspɛkt/",
+      "pos": "verbo",
+      "category": "Tenses in Context",
+      "example": "r-2439e931a66d4b7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inspect"
+      ],
+      "collocation": "inspect a bridge",
+      "usage": "Examinar condições.",
+      "error": "Não é expect.",
+      "tts": "inspect"
+    },
+    {
+      "version": 1,
+      "id": "r-e9eacff108044c7d",
+      "level": "B2",
+      "en": "alternative",
+      "pt": "alternativo",
+      "definition": "Outra opção disponível.",
+      "pronunciation": "ol-târ-na-tiv",
+      "ipa": "/ɔlˈtɝnətɪv/",
+      "pos": "adjetivo",
+      "category": "Tenses in Context",
+      "example": "r-d31629d782f44034",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "alternative"
+      ],
+      "collocation": "alternative route",
+      "usage": "Outra opção disponível.",
+      "error": "Use an.",
+      "tts": "alternative"
+    },
+    {
+      "version": 1,
+      "id": "r-14986d23d941491b",
+      "level": "B2",
+      "en": "backlog",
+      "pt": "acúmulo de pendências",
+      "definition": "Trabalho atrasado acumulado.",
+      "pronunciation": "bék-log",
+      "ipa": "/ˈbæklɑɡ/",
+      "pos": "substantivo",
+      "category": "Tenses in Context",
+      "example": "r-45818444320e44bd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backlog"
+      ],
+      "collocation": "clear a backlog",
+      "usage": "Trabalho atrasado acumulado.",
+      "error": "Não é cópia de segurança.",
+      "tts": "backlog"
+    },
+    {
+      "version": 1,
+      "id": "r-fd5abb4aeea74e3d",
+      "level": "B2",
+      "en": "gradual",
+      "pt": "gradual",
+      "definition": "Que ocorre por etapas.",
+      "pronunciation": "gré-dju-al",
+      "ipa": "/ˈɡrædʒuəl/",
+      "pos": "adjetivo",
+      "category": "Tenses in Context",
+      "example": "r-c9807234a1924b9a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gradual"
+      ],
+      "collocation": "gradual return",
+      "usage": "Que ocorre por etapas.",
+      "error": "Gradually modifica ação.",
+      "tts": "gradual"
+    },
+    {
+      "version": 1,
+      "id": "r-ca3d73e2ef3142b2",
+      "level": "B2",
+      "en": "update",
+      "pt": "atualização",
+      "definition": "Nova informação.",
+      "pronunciation": "âp-deit",
+      "ipa": "/ˈʌpdeɪt/",
+      "pos": "substantivo",
+      "category": "Tenses in Context",
+      "example": "r-7561ffd3eb7b4f51",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "update"
+      ],
+      "collocation": "issue an update",
+      "usage": "Nova informação.",
+      "error": "Use an.",
+      "tts": "update"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6d8c8287fc924434",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-229541a186cd428e",
+      "example": "r-4270a5c8348341fc",
+      "front": "disruption",
+      "back": "interrupção",
+      "category": "Tenses in Context",
+      "why": "Perturbação de serviço."
+    },
+    {
+      "version": 1,
+      "id": "r-32eb6ffd896f45d1",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-40372dae840944d9",
+      "example": "r-851877d2d0e84f08",
+      "front": "fault",
+      "back": "falha",
+      "category": "Tenses in Context",
+      "why": "Defeito de funcionamento."
+    },
+    {
+      "version": 1,
+      "id": "r-e0f0281017ba4102",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-4d3768957dad4599",
+      "example": "r-ec07a0e761434d35",
+      "front": "resume",
+      "back": "retomar",
+      "category": "Tenses in Context",
+      "why": "Voltar à atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-3228799e80f2426f",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-1fcdd09fa57047b8",
+      "example": "r-db2d047a09e347d4",
+      "front": "divert",
+      "back": "desviar",
+      "category": "Tenses in Context",
+      "why": "Redirecionar fluxo."
+    },
+    {
+      "version": 1,
+      "id": "r-6948d630bf514d94",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-1d08838e453840f0",
+      "example": "r-beff18db4d864ef7",
+      "front": "suspend",
+      "back": "suspender",
+      "category": "Tenses in Context",
+      "why": "Interromper temporariamente."
+    },
+    {
+      "version": 1,
+      "id": "r-242f5f2238bc44af",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-ea009bfc564844cf",
+      "example": "r-2439e931a66d4b7f",
+      "front": "inspect",
+      "back": "inspecionar",
+      "category": "Tenses in Context",
+      "why": "Examinar condições."
+    },
+    {
+      "version": 1,
+      "id": "r-5aba05efd70b4ae6",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-e9eacff108044c7d",
+      "example": "r-d31629d782f44034",
+      "front": "alternative",
+      "back": "alternativo",
+      "category": "Tenses in Context",
+      "why": "Outra opção disponível."
+    },
+    {
+      "version": 1,
+      "id": "r-48d9f6968a5a4f9f",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-14986d23d941491b",
+      "example": "r-45818444320e44bd",
+      "front": "backlog",
+      "back": "acúmulo de pendências",
+      "category": "Tenses in Context",
+      "why": "Trabalho atrasado acumulado."
+    },
+    {
+      "version": 1,
+      "id": "r-67eabc105aeb4fe5",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-fd5abb4aeea74e3d",
+      "example": "r-c9807234a1924b9a",
+      "front": "gradual",
+      "back": "gradual",
+      "category": "Tenses in Context",
+      "why": "Que ocorre por etapas."
+    },
+    {
+      "version": 1,
+      "id": "r-102ceb3bda7348c5",
+      "level": "B2",
+      "lesson": "b2-u01-application",
+      "word": "r-ca3d73e2ef3142b2",
+      "example": "r-7561ffd3eb7b4f51",
+      "front": "update",
+      "back": "atualização",
+      "category": "Tenses in Context",
+      "why": "Nova informação."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a302c5b492584298",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escolha",
+      "prompt": "At dawn yesterday a signal ___ (fail).",
+      "difficulty": 3,
+      "options": [
+        "fails",
+        "failed",
+        "has failed"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-23a4359930a14591",
+        "value": "failed",
+        "variants": [],
+        "why": "Tempo passado delimitado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "application",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b23f9b6bdc36455b",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escolha",
+      "prompt": "Engineers ___ the bridge right now. Choose continuous.",
+      "difficulty": 3,
+      "options": [
+        "are inspecting",
+        "inspected",
+        "will inspect"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-151f321371ad40da",
+        "value": "are inspecting",
+        "variants": [],
+        "why": "Atividade atual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "application",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dcb6b67783764ee5",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escolha",
+      "prompt": "Before service resumed, staff ___ already checked the line.",
+      "difficulty": 3,
+      "options": [
+        "will",
+        "have",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-430029f016374268",
+        "value": "had",
+        "variants": [],
+        "why": "Anterioridade passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "application",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7b8d36149c284d1a",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escolha",
+      "prompt": "Which confirms an actual change?",
+      "difficulty": 3,
+      "options": [
+        "The line may reopen.",
+        "The line has reopened.",
+        "The line should reopen."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-47675c3fa5bf4267",
+        "value": "The line has reopened.",
+        "variants": [],
+        "why": "Resultado atual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "application",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d0810db84f54306",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escolha",
+      "prompt": "By next Friday we will have ___ the backlog.",
+      "difficulty": 3,
+      "options": [
+        "cleared",
+        "clearing",
+        "clear"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-99047bd466d04ec3",
+        "value": "cleared",
+        "variants": [],
+        "why": "Particípio após have."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "application",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-64c38ebfe337487c",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Lacuna",
+      "prompt": "Staff ___ (divert) traffic last night.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-822eca32e6a74046",
+        "value": "diverted",
+        "variants": [],
+        "why": "Passado regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "application",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4d41d2d465d54243",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Lacuna",
+      "prompt": "The team is ___ (inspect) the line.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6fcc877658744275",
+        "value": "inspecting",
+        "variants": [],
+        "why": "Contínuo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "application",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-169f812b057841c5",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Lacuna",
+      "prompt": "Two services have ___ (resume) so far.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e73ce2a0ff8e4241",
+        "value": "resumed",
+        "variants": [],
+        "why": "Resultado até agora."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "application",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-30faa8ecf42a4c07",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Lacuna",
+      "prompt": "When I arrived, staff ___ already left. Use past perfect.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7e3688166f9e48b9",
+        "value": "had",
+        "variants": [],
+        "why": "A saída veio antes."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "application",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-85923b12efb14e86",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escrita",
+      "prompt": "Correct The signal has failed yesterday.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3c4e08b78253418f",
+        "value": "The signal failed yesterday.",
+        "variants": [],
+        "why": "Yesterday encerra o período."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "application",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-35dabe249c334087",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escrita",
+      "prompt": "Make a question from The line has reopened.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2335c7fa6a9946cf",
+        "value": "Has the line reopened?",
+        "variants": [],
+        "why": "Have antes do sujeito."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "application",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3ce09aed1ebe47cf",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Escrita",
+      "prompt": "Rewrite They are inspecting the bridge with yesterday instead of the present. Use simple past.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ab574d567bc44ab",
+        "value": "They inspected the bridge yesterday.",
+        "variants": [],
+        "why": "Data passada pede passado simples."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "application",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9d89b1e750a74d9a",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Tradução",
+      "prompt": "Traduza — Traffic was diverted at dawn.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94cf82cd712d44bf",
+        "value": "O trânsito foi desviado ao amanhecer.",
+        "variants": [
+          "O tráfego foi desviado ao amanhecer."
+        ],
+        "why": "Passiva passada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "application",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e22ddc3d5ad942dd",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Tradução",
+      "prompt": "Translate with resume — Os serviços serão retomados amanhã.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5c49321742b3498d",
+        "value": "Services will resume tomorrow.",
+        "variants": [
+          "The services will resume tomorrow.",
+          "Services will be resumed tomorrow.",
+          "The services will be resumed tomorrow."
+        ],
+        "why": "Resume também é intransitivo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "application",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f51235132bb54b80",
+      "level": "B2",
+      "unit": "b2-u01",
+      "lesson": "b2-u01-application",
+      "kind": "Tradução",
+      "prompt": "Traduza — Has the line reopened?",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fab4709cc68d43e0",
+        "value": "A linha reabriu?",
+        "variants": [
+          "A linha já reabriu?",
+          "A linha foi reaberta?"
+        ],
+        "why": "Mudança relevante agora."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "application",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-42b097983a584632",
+    "en": "Although two trains have already left, staff are still inspecting the platform that was damaged last night.",
+    "pt": "Embora dois trens já tenham partido, a equipe ainda está inspecionando a plataforma danificada ontem à noite."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d88dcbd8c9344cbd",
+    "level": "B2",
+    "title": "A changing timetable",
+    "en": "The ferry normally runs every hour. Yesterday inspectors found a fault just before departure. Since then, a smaller boat has carried passengers across the bay. It cannot carry cars. The operator expects the regular ferry to return tomorrow, provided the repair is successful.",
+    "pt": "A balsa costuma sair de hora em hora. Ontem inspetores encontraram uma falha pouco antes da partida. Desde então um barco menor transporta passageiros pela baía. Ele não transporta carros. A empresa espera que a balsa normal volte amanhã se o reparo der certo.",
+    "question": "What cannot travel on the temporary boat?",
+    "answer": {
+      "version": 1,
+      "id": "r-b4230fb6a66d4b34",
+      "value": "Cars.",
+      "variants": [
+        "Passenger cars."
+      ],
+      "why": "It cannot carry cars limita o serviço."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "It cannot carry cars limita o serviço.",
+    "minutes": 1,
+    "vocabulary": [
+      "disruption",
+      "fault",
+      "resume",
+      "divert",
+      "suspend",
+      "inspect",
+      "alternative",
+      "backlog",
+      "gradual",
+      "update"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-db73e8dfcb974ae1",
+    "level": "B2",
+    "en": "The line reopened at eight, but trains are still running late. We'll issue an update at ten.",
+    "pt": "A linha reabriu às oito, mas os trens ainda estão atrasados. Daremos uma atualização às dez.",
+    "question": "When is the next update?",
+    "answer": {
+      "version": 1,
+      "id": "r-4c33f0ea72264d66",
+      "value": "At ten.",
+      "variants": [
+        "Ten.",
+        "10"
+      ],
+      "why": "Will issue aponta o anúncio futuro."
+    },
+    "seconds": 11,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-fbb6cc54b94d4bee",
+    "level": "B2",
+    "prompt": "Give a short bulletin covering past, present and future.",
+    "en": "A storm damaged the roof. Workers are repairing it. We'll reopen tomorrow if the work is complete.",
+    "pt": "Uma tempestade danificou o telhado. Funcionários estão consertando. Reabriremos amanhã se o trabalho terminar.",
+    "criteria": [
+      "Sequence three time frames",
+      "Separate prediction from fact"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "disruption",
+      "fault",
+      "resume",
+      "divert",
+      "suspend",
+      "inspect",
+      "alternative",
+      "backlog",
+      "gradual",
+      "update"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f5dadf69010b4237",
+    "level": "B2",
+    "context": "At the terminal",
+    "objective": "Construir linha temporal;Preservar coerência",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-8d82c8a32d6b413c",
+        "en": "Has the ferry left?",
+        "pt": "A balsa saiu?",
+        "speaker": "A",
+        "next": [
+          "r-b20a93737a194725"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b20a93737a194725",
+        "en": "No, they're checking the engine.",
+        "pt": "Não, estão conferindo o motor.",
+        "speaker": "B",
+        "next": [
+          "r-082ac36929654cd5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-082ac36929654cd5",
+        "en": "When will we know more?",
+        "pt": "Quando saberemos mais?",
+        "speaker": "A",
+        "next": [
+          "r-c65012b025b74db1"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c65012b025b74db1",
+        "en": "They'll update us at noon.",
+        "pt": "Vão nos informar ao meio-dia.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u01-application-exam",
+    "level": "B2",
+    "target": "b2-u01-application",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-794f08f940bf46ec",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete They have ___ (find) a fault.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d1919635f0ab4b16",
+          "value": "found",
+          "variants": [],
+          "why": "Find é irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-46dbb631d4c841d0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which verb beginning with r means start again after a pause?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d1dc1a685b544b0f",
+          "value": "resume",
+          "variants": [],
+          "why": "Retomar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-695998100e874c7f",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Service may resume tomorrow. Is the return certain?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2dcb09c29d7d4900",
+          "value": "No.",
+          "variants": [
+            "No, it isn't."
+          ],
+          "why": "May expressa possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-51dde8f94e224acd",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Write a bulletin with a dated event and its present effect.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-3f901ff352434f5f",
+          "value": "A pipe burst yesterday. The hall is still closed.",
+          "variants": [],
+          "why": "Separe acontecimento e efeito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4de1b30b10024116",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The ferry has left.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-598574c9713b42ee",
+          "value": "A balsa saiu.",
+          "variants": [
+            "A balsa já saiu.",
+            "A balsa partiu."
+          ],
+          "why": "Resultado atual."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-849d22b563d7457b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "When did the breakdown happen?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-8091af0334f34e37",
+          "value": "At six.",
+          "variants": [
+            "Six.",
+            "6"
+          ],
+          "why": "Broke down marca a falha."
+        },
+        "source": "The bus broke down at six. Another one arrived at seven."
+      },
+      {
+        "version": 1,
+        "id": "r-cb28b668ad8640da",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Ask about a current delay and a future departure.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-69a55d3fe5a54eb2",
+          "value": "Why are we waiting? When will the bus leave?",
+          "variants": [],
+          "why": "Use contínuo e futuro."
+        }
+      }
+    ]
+  }
+}

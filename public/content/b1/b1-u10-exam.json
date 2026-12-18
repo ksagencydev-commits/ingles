@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u10-exam",
+  "level": "B1",
+  "target": "b1-u10",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-3fc91e3a6c6a423d",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Relate com recuo — “Where are you going?” Jo asked me.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2dbef79e93464a7e",
+        "value": "Jo asked me where I was going.",
+        "variants": [],
+        "why": "Ordem afirmativa após where."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-8335fd1df4694246",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Qual verbo inglês significa sussurrar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-040691baeb13417a",
+        "value": "whisper",
+        "variants": [],
+        "why": "Voz baixa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-db3473e4c44e49ac",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Leo told Nina to wait and asked Max to leave. Quem deveria sair?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-6ab4644536e449f3",
+        "value": "Max.",
+        "variants": [
+          "O Max."
+        ],
+        "why": "Max é objeto de asked."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-522b425dff8e41de",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Relate uma fala direta sobre trabalho e converta em indireta.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-07409ada02a04f8d",
+        "value": "“I work here,” Eva said. Eva said she worked there.",
+        "variants": [],
+        "why": "Ajuste pessoa, lugar e tempo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7612063daa5b43e4",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — He asked us not to interrupt.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-136a1f08014a4093",
+        "value": "Ele pediu que não interrompêssemos.",
+        "variants": [
+          "Ele nos pediu para não interromper.",
+          "Ele pediu para não interrompermos."
+        ],
+        "why": "Not to indica pedido negativo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-83bf9337f598462e",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Que dia a pessoa prometeu telefonar?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-c724c2d1e73542f0",
+        "value": "Sexta-feira.",
+        "variants": [
+          "Sexta.",
+          "Na sexta-feira."
+        ],
+        "why": "Friday é o dia da ligação."
+      },
+      "source": "On Wednesday, she promised she would call on Friday."
+    },
+    {
+      "version": 1,
+      "id": "r-9f89db8e7d5b47aa",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Narre duas instruções recebidas numa entrevista.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-35a9b496545e4a1f",
+        "value": "They asked me to sit down and told me not to open the envelope.",
+        "variants": [],
+        "why": "Diferencie pedido e proibição."
+      }
+    }
+  ]
+}

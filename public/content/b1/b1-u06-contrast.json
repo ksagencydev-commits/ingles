@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u06-contrast",
+  "level": "B1",
+  "unit": "b1-u06",
+  "title": "Used To, Would e Simple Past",
+  "pt": "Uma viagem diferente",
+  "objectives": [
+    "Separar rotina de episódio",
+    "Reconhecer estados"
+  ],
+  "requires": [
+    "b1-u06-would"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-6b3bec03d4b04967",
+      "title": "Para que serve",
+      "body": "O Simple Past serve tanto para ações únicas quanto para hábitos com marcadores de frequência. Compare I traveled once in 2019 e I traveled every summer as a child."
+    },
+    {
+      "version": 1,
+      "id": "r-35165348a628425f",
+      "title": "Como usar",
+      "body": "Para realçar que uma rotina mudou, use used to. Para dar sequência a uma lembrança já situada no passado, use would. We used to travel by train. Dad would buy a newspaper before each trip."
+    },
+    {
+      "version": 1,
+      "id": "r-af5f2093e751445f",
+      "title": "Compare e pratique",
+      "body": "Quando uma ocorrência interrompe a rotina, passe ao Simple Past. One day, we missed the train. Se quiser descrever um estado antigo, diga I used to be afraid of flying ou I was afraid of flying."
+    }
+  ],
+  "table": [
+    [
+      "we used to travel",
+      "viajávamos antes"
+    ],
+    [
+      "we'd buy snacks",
+      "comprávamos lanches"
+    ],
+    [
+      "one day we missed the train",
+      "um dia perdemos o trem"
+    ]
+  ],
+  "summary": "Escolha entre contexto antigo, ação repetida e episódio único.",
+  "mistakes": [
+    "Evite used to para um evento único datado.",
+    "Would habitual exige contexto."
+  ],
+  "expressions": [
+    "one day",
+    "every time",
+    "on that occasion"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-61428cca06bc4bd0",
+      "en": "The journey used to take hours.",
+      "pt": "A viagem levava horas."
+    },
+    {
+      "version": 1,
+      "id": "r-edeaf3e3ea404699",
+      "en": "We'd sit in the first carriage.",
+      "pt": "Sentávamos no primeiro vagão."
+    },
+    {
+      "version": 1,
+      "id": "r-34698911926146a7",
+      "en": "The conductor checked our tickets.",
+      "pt": "O cobrador conferiu nossos bilhetes."
+    },
+    {
+      "version": 1,
+      "id": "r-a614c751194a4d91",
+      "en": "We'd check the timetable.",
+      "pt": "Consultávamos os horários."
+    },
+    {
+      "version": 1,
+      "id": "r-72b6708cbeea45f1",
+      "en": "The railway closed in May.",
+      "pt": "A ferrovia fechou em maio."
+    },
+    {
+      "version": 1,
+      "id": "r-71203b3d7ac24a23",
+      "en": "We'd count the tunnels.",
+      "pt": "Contávamos os túneis."
+    },
+    {
+      "version": 1,
+      "id": "r-7530e023920b450a",
+      "en": "We waited on the platform.",
+      "pt": "Esperamos na plataforma."
+    },
+    {
+      "version": 1,
+      "id": "r-66b81be15dd643ba",
+      "en": "We traveled overnight once.",
+      "pt": "Viajamos à noite uma vez."
+    },
+    {
+      "version": 1,
+      "id": "r-b4a31f85fce94160",
+      "en": "The train used to be punctual.",
+      "pt": "O trem costumava ser pontual."
+    },
+    {
+      "version": 1,
+      "id": "r-ee1d301ac0ec445e",
+      "en": "The train stopped unexpectedly.",
+      "pt": "O trem parou inesperadamente."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-81f736a907374ede",
+      "level": "B1",
+      "en": "journey",
+      "pt": "viagem",
+      "definition": "Deslocamento entre lugares.",
+      "pronunciation": "djâr-ni",
+      "ipa": "/ˈdʒɝni/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-61428cca06bc4bd0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "journey"
+      ],
+      "collocation": "long journey",
+      "usage": "Deslocamento entre lugares.",
+      "error": "Não confunda com jornada de trabalho.",
+      "tts": "journey"
+    },
+    {
+      "version": 1,
+      "id": "r-895bdcb86419440c",
+      "level": "B1",
+      "en": "carriage",
+      "pt": "vagão",
+      "definition": "Parte do trem para passageiros.",
+      "pronunciation": "ké-ridj",
+      "ipa": "/ˈkærɪdʒ/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-edeaf3e3ea404699",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carriage"
+      ],
+      "collocation": "train carriage",
+      "usage": "Parte do trem para passageiros.",
+      "error": "Em inglês americano também se usa car.",
+      "tts": "carriage"
+    },
+    {
+      "version": 1,
+      "id": "r-cac86e560a1143fc",
+      "level": "B1",
+      "en": "conductor",
+      "pt": "cobrador do trem",
+      "definition": "Funcionário que confere bilhetes.",
+      "pronunciation": "can-dâk-ter",
+      "ipa": "/kənˈdʌktɚ/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-34698911926146a7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "conductor"
+      ],
+      "collocation": "train conductor",
+      "usage": "Funcionário que confere bilhetes.",
+      "error": "Não é necessariamente o maquinista.",
+      "tts": "conductor"
+    },
+    {
+      "version": 1,
+      "id": "r-b7732d46b2e642ba",
+      "level": "B1",
+      "en": "timetable",
+      "pt": "quadro de horários",
+      "definition": "Lista de partidas.",
+      "pronunciation": "táim-têi-bol",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-a614c751194a4d91",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timetable"
+      ],
+      "collocation": "check the timetable",
+      "usage": "Lista de partidas.",
+      "error": "Não significa cronômetro.",
+      "tts": "timetable"
+    },
+    {
+      "version": 1,
+      "id": "r-8a79a4ac427c4c87",
+      "level": "B1",
+      "en": "railway",
+      "pt": "ferrovia",
+      "definition": "Via para trens.",
+      "pronunciation": "rêil-uêi",
+      "ipa": "/ˈreɪlweɪ/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-72b6708cbeea45f1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "railway"
+      ],
+      "collocation": "railway line",
+      "usage": "Via para trens.",
+      "error": "Não é rodovia.",
+      "tts": "railway"
+    },
+    {
+      "version": 1,
+      "id": "r-93496859b13141d5",
+      "level": "B1",
+      "en": "tunnel",
+      "pt": "túnel",
+      "definition": "Passagem subterrânea.",
+      "pronunciation": "tâ-nal",
+      "ipa": "/ˈtʌnəl/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-71203b3d7ac24a23",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tunnel"
+      ],
+      "collocation": "through a tunnel",
+      "usage": "Passagem subterrânea.",
+      "error": "Escreva dois n.",
+      "tts": "tunnel"
+    },
+    {
+      "version": 1,
+      "id": "r-80ac90b35af642db",
+      "level": "B1",
+      "en": "platform",
+      "pt": "plataforma",
+      "definition": "Área de embarque.",
+      "pronunciation": "plét-form",
+      "ipa": "/ˈplætfɔrm/",
+      "pos": "substantivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-7530e023920b450a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "platform"
+      ],
+      "collocation": "station platform",
+      "usage": "Área de embarque.",
+      "error": "Use on antes de platform.",
+      "tts": "platform"
+    },
+    {
+      "version": 1,
+      "id": "r-26007044e72f48fa",
+      "level": "B1",
+      "en": "overnight",
+      "pt": "durante a noite",
+      "definition": "Ao longo da noite.",
+      "pronunciation": "ôu-ver-náit",
+      "ipa": "/ˌoʊvɚˈnaɪt/",
+      "pos": "advérbio",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-66b81be15dd643ba",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overnight"
+      ],
+      "collocation": "travel overnight",
+      "usage": "Ao longo da noite.",
+      "error": "Nem sempre significa noite inteira acordado.",
+      "tts": "overnight"
+    },
+    {
+      "version": 1,
+      "id": "r-b6c538bc784e44ed",
+      "level": "B1",
+      "en": "punctual",
+      "pt": "pontual",
+      "definition": "Que respeita o horário.",
+      "pronunciation": "pânk-tchu-al",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "pos": "adjetivo",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-b4a31f85fce94160",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "punctual"
+      ],
+      "collocation": "punctual service",
+      "usage": "Que respeita o horário.",
+      "error": "Não use para ponto geográfico.",
+      "tts": "punctual"
+    },
+    {
+      "version": 1,
+      "id": "r-bd86cafbacd340cd",
+      "level": "B1",
+      "en": "unexpectedly",
+      "pt": "inesperadamente",
+      "definition": "De forma imprevista.",
+      "pronunciation": "ân-ik-spék-tid-li",
+      "ipa": "/ˌʌnɪkˈspɛktɪdli/",
+      "pos": "advérbio",
+      "category": "Used To, Would e Simple Past",
+      "example": "r-ee1d301ac0ec445e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unexpectedly"
+      ],
+      "collocation": "stop unexpectedly",
+      "usage": "De forma imprevista.",
+      "error": "Não confunda com expected.",
+      "tts": "unexpectedly"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6e85ca59c2444bdd",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-81f736a907374ede",
+      "example": "r-61428cca06bc4bd0",
+      "front": "journey",
+      "back": "viagem",
+      "category": "Used To, Would e Simple Past",
+      "why": "Deslocamento entre lugares."
+    },
+    {
+      "version": 1,
+      "id": "r-6516da9ef91d4c60",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-895bdcb86419440c",
+      "example": "r-edeaf3e3ea404699",
+      "front": "carriage",
+      "back": "vagão",
+      "category": "Used To, Would e Simple Past",
+      "why": "Parte do trem para passageiros."
+    },
+    {
+      "version": 1,
+      "id": "r-3a33d7293dfa4a5a",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-cac86e560a1143fc",
+      "example": "r-34698911926146a7",
+      "front": "conductor",
+      "back": "cobrador do trem",
+      "category": "Used To, Would e Simple Past",
+      "why": "Funcionário que confere bilhetes."
+    },
+    {
+      "version": 1,
+      "id": "r-b6f235ac9e844577",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-b7732d46b2e642ba",
+      "example": "r-a614c751194a4d91",
+      "front": "timetable",
+      "back": "quadro de horários",
+      "category": "Used To, Would e Simple Past",
+      "why": "Lista de partidas."
+    },
+    {
+      "version": 1,
+      "id": "r-8a8f669bd304448e",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-8a79a4ac427c4c87",
+      "example": "r-72b6708cbeea45f1",
+      "front": "railway",
+      "back": "ferrovia",
+      "category": "Used To, Would e Simple Past",
+      "why": "Via para trens."
+    },
+    {
+      "version": 1,
+      "id": "r-b7d8fbb9d2164154",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-93496859b13141d5",
+      "example": "r-71203b3d7ac24a23",
+      "front": "tunnel",
+      "back": "túnel",
+      "category": "Used To, Would e Simple Past",
+      "why": "Passagem subterrânea."
+    },
+    {
+      "version": 1,
+      "id": "r-b64721f61ec644e0",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-80ac90b35af642db",
+      "example": "r-7530e023920b450a",
+      "front": "platform",
+      "back": "plataforma",
+      "category": "Used To, Would e Simple Past",
+      "why": "Área de embarque."
+    },
+    {
+      "version": 1,
+      "id": "r-8c996a6f7e824a83",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-26007044e72f48fa",
+      "example": "r-66b81be15dd643ba",
+      "front": "overnight",
+      "back": "durante a noite",
+      "category": "Used To, Would e Simple Past",
+      "why": "Ao longo da noite."
+    },
+    {
+      "version": 1,
+      "id": "r-1e5693dbd3ed441f",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-b6c538bc784e44ed",
+      "example": "r-b4a31f85fce94160",
+      "front": "punctual",
+      "back": "pontual",
+      "category": "Used To, Would e Simple Past",
+      "why": "Que respeita o horário."
+    },
+    {
+      "version": 1,
+      "id": "r-aa6648fa0eb44c8d",
+      "level": "B1",
+      "lesson": "b1-u06-contrast",
+      "word": "r-bd86cafbacd340cd",
+      "example": "r-ee1d301ac0ec445e",
+      "front": "unexpectedly",
+      "back": "inesperadamente",
+      "category": "Used To, Would e Simple Past",
+      "why": "De forma imprevista."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-a723ec43ede149a7",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escolha",
+      "prompt": "One day we ___ the train. Use miss para episódio único.",
+      "difficulty": 2,
+      "options": [
+        "missed",
+        "used to miss",
+        "would miss every week"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-1606405b13c24aa5",
+        "value": "missed",
+        "variants": [],
+        "why": "One day introduz um caso."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7730e0aae96b4d12",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escolha",
+      "prompt": "We used to ___ afraid of tunnels.",
+      "difficulty": 2,
+      "options": [
+        "be",
+        "were",
+        "been"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-45e80dffb9c84b35",
+        "value": "be",
+        "variants": [],
+        "why": "Estado antigo com be."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8bc07f8324de4149",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escolha",
+      "prompt": "On every trip Dad would ___ a paper.",
+      "difficulty": 2,
+      "options": [
+        "buy",
+        "bought",
+        "buying"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9fa8d4ecab4048cb",
+        "value": "buy",
+        "variants": [],
+        "why": "Would pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-747394d8c52a4e82",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escolha",
+      "prompt": "Qual é evento único datado?",
+      "difficulty": 2,
+      "options": [
+        "We traveled once in 2018.",
+        "We used to travel.",
+        "We'd travel every July."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-01b00cd8ae694d78",
+        "value": "We traveled once in 2018.",
+        "variants": [],
+        "why": "Once marca ocorrência única."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-afaab07e5d3d42a6",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escolha",
+      "prompt": "Qual indica hábito no Simple Past?",
+      "difficulty": 2,
+      "options": [
+        "We traveled every summer.",
+        "We traveled once.",
+        "We travel every summer."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a2881f1029774d08",
+        "value": "We traveled every summer.",
+        "variants": [],
+        "why": "Every summer marca repetição."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contrast",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f4db06260ef410a",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Lacuna",
+      "prompt": "Yesterday the conductor ___ (check) my ticket.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e7c5235e236453e",
+        "value": "checked",
+        "variants": [],
+        "why": "Yesterday pede passado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-85099e066d1c467f",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Lacuna",
+      "prompt": "We would ___ (count) the tunnels as children.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8d524aad69244d81",
+        "value": "count",
+        "variants": [],
+        "why": "Use base após would."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-17688965b12d446e",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Lacuna",
+      "prompt": "The railway ___ (close) in 1995.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-50024670373a42c6",
+        "value": "closed",
+        "variants": [],
+        "why": "Data concluída."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f9dee7e973e49a4",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Lacuna",
+      "prompt": "I used ___ hate long journeys.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fb7adf67e0d24075",
+        "value": "to",
+        "variants": [],
+        "why": "To antecede hate."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contrast",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0cc4a5d88f064994",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escrita",
+      "prompt": "Troque used to por would em As kids, we used to count trains.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9989e48145a425f",
+        "value": "As kids, we would count trains.",
+        "variants": [
+          "As kids, we'd count trains."
+        ],
+        "why": "Contexto passado permite would."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f481425fc664b6e",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escrita",
+      "prompt": "Passe We buy tickets ao passado com yesterday no fim.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-870a5600b578429f",
+        "value": "We bought tickets yesterday.",
+        "variants": [],
+        "why": "Buy vira bought."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b94e72c714374d51",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Escrita",
+      "prompt": "Corrija One day I used to lose my ticket para relatar um caso isolado.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-471904f291494f51",
+        "value": "One day I lost my ticket.",
+        "variants": [],
+        "why": "Use Simple Past."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contrast",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8ee79927d7e142a3",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza — We traveled overnight once.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f92fdba566294c5d",
+        "value": "Viajamos uma vez durante a noite.",
+        "variants": [
+          "Viajamos à noite uma vez."
+        ],
+        "why": "Once é uma vez."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f18f42e37ed44a6",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza com used to — Eu tinha medo de trens.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e9515fd963464e79",
+        "value": "I used to be afraid of trains.",
+        "variants": [],
+        "why": "Be afraid indica estado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b48596eea169408c",
+      "level": "B1",
+      "unit": "b1-u06",
+      "lesson": "b1-u06-contrast",
+      "kind": "Tradução",
+      "prompt": "Traduza — One day the train stopped.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d16c9b2c442448c4",
+        "value": "Um dia o trem parou.",
+        "variants": [
+          "Um dia, o trem parou."
+        ],
+        "why": "Evento único."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contrast",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-5bc59ec2bd5f4177",
+    "en": "We used to arrive early, but one morning we got stuck in traffic and missed the train.",
+    "pt": "Costumávamos chegar cedo, mas numa manhã ficamos presos no trânsito e perdemos o trem."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-83e7ec527fd24f8d",
+    "level": "B1",
+    "title": "A special journey",
+    "en": "We used to visit our aunt by train. She'd meet us on the platform every time. One December she broke her ankle, so our uncle came instead. It was the first time we'd seen him in years.",
+    "pt": "Visitávamos nossa tia de trem. Ela nos encontrava na plataforma toda vez. Em um mês de dezembro ela quebrou o tornozelo, então nosso tio veio no lugar dela. Fazia anos que não o víamos.",
+    "question": "Quem substituiu a tia na plataforma?",
+    "answer": {
+      "version": 1,
+      "id": "r-9f673805b64840f6",
+      "value": "O tio.",
+      "variants": [
+        "Tio.",
+        "Nosso tio."
+      ],
+      "why": "Instead mostra substituição."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Instead mostra substituição.",
+    "minutes": 1,
+    "vocabulary": [
+      "journey",
+      "carriage",
+      "conductor",
+      "timetable",
+      "railway",
+      "tunnel",
+      "platform",
+      "overnight",
+      "punctual",
+      "unexpectedly"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-a5c1e2331890431f",
+    "level": "B1",
+    "en": "We would usually sit together, but last Friday I traveled alone.",
+    "pt": "Normalmente sentávamos juntos, mas na sexta passada viajei sozinho.",
+    "question": "Quando viajou sem companhia?",
+    "answer": {
+      "version": 1,
+      "id": "r-af37cdc03f974faa",
+      "value": "Sexta passada.",
+      "variants": [
+        "Na sexta-feira passada.",
+        "Na sexta passada."
+      ],
+      "why": "Last Friday marca exceção."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-c77ebc507a3646d9",
+    "level": "B1",
+    "prompt": "Relate um hábito e uma exceção usando one day.",
+    "en": "I used to walk. One day I took a taxi.",
+    "pt": "Costumava caminhar. Um dia peguei um táxi.",
+    "criteria": [
+      "Use used to",
+      "Mude para passado simples"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "journey",
+      "carriage",
+      "conductor",
+      "timetable",
+      "railway",
+      "tunnel",
+      "platform",
+      "overnight",
+      "punctual",
+      "unexpectedly"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-0150abddcf8340ce",
+    "level": "B1",
+    "context": "Trajeto",
+    "objective": "Separar rotina de episódio;Reconhecer estados",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-6d488f1324804886",
+        "en": "Did you always go by train?",
+        "pt": "Sempre ia de trem?",
+        "speaker": "A",
+        "next": [
+          "r-7cd3fa24ec0646ff"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-7cd3fa24ec0646ff",
+        "en": "Usually, yes.",
+        "pt": "Normalmente, sim.",
+        "speaker": "B",
+        "next": [
+          "r-69cf0b7d0ee94137"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-69cf0b7d0ee94137",
+        "en": "What happened last week?",
+        "pt": "O que aconteceu semana passada?",
+        "speaker": "A",
+        "next": [
+          "r-94313872d48c4efc"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-94313872d48c4efc",
+        "en": "I took a bus instead.",
+        "pt": "Peguei um ônibus no lugar.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u06-contrast-exam",
+    "level": "B1",
+    "target": "b1-u06-contrast",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-5f773ef9ef6a45a8",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Use passado simples de buy em I ___ a ticket yesterday.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fff3fe3c4d834395",
+          "value": "bought",
+          "variants": [],
+          "why": "Buy é irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c432889b65434938",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer túnel em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b4c30b7dc6af453a",
+          "value": "tunnel",
+          "variants": [],
+          "why": "Passagem subterrânea."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bcd64389537640ba",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Dad would always drive, but yesterday Mum drove. Quem dirigiu ontem?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4a027bd056b6472d",
+          "value": "A mãe.",
+          "variants": [
+            "Mãe."
+          ],
+          "why": "Yesterday introduz exceção."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-54e6397da7dc40f5",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Conte um episódio único começando com One morning.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c017b1f9c3ad4d5d",
+          "value": "One morning I missed my train.",
+          "variants": [],
+          "why": "Use Simple Past para o episódio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2864433fe2fb410b",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I used to hate tunnels.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0e98456420aa43a4",
+          "value": "Eu odiava túneis.",
+          "variants": [
+            "Eu costumava odiar túneis.",
+            "Odiava túneis."
+          ],
+          "why": "Estado antigo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bb6bb57391144702",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual meio de transporte era habitual?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-72804e3ad1444944",
+          "value": "Trem.",
+          "variants": [
+            "De trem."
+          ],
+          "why": "Used to mostra o hábito."
+        },
+        "source": "We used to travel by train, but yesterday we flew."
+      },
+      {
+        "version": 1,
+        "id": "r-d9df9435525d4838",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Fale de um hábito antigo e uma mudança específica.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-c75972469bd84c4d",
+          "value": "We used to take the train. Last May we bought a car.",
+          "variants": [],
+          "why": "Diferencie frequência e evento."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "id": "b1-u12-embedded",
+  "level": "B1",
+  "unit": "b1-u12",
+  "title": "Indirect Questions",
+  "pt": "Centro de informações",
+  "objectives": [
+    "Introduzir perguntas",
+    "Usar if e whether"
+  ],
+  "requires": [
+    "b1-u12-time-tags"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-558dc8edf7974b30",
+      "title": "Para que serve",
+      "body": "Where is the terminal? pede uma localização diretamente. Could you tell me where the terminal is? coloca a dúvida dentro de um pedido, útil ao abordar alguém desconhecido."
+    },
+    {
+      "version": 1,
+      "id": "r-acd901de8ef64cc8",
+      "title": "Como usar",
+      "body": "Se a pergunta já tem where, when, why ou how, conserve essa palavra e coloque sujeito antes do verbo. Para uma resposta sim ou não, introduza if ou whether. Is the terminal open? vira Do you know if the terminal is open?"
+    },
+    {
+      "version": 1,
+      "id": "r-0bde17b03bb04c95",
+      "title": "Compare e pratique",
+      "body": "Compare Can you tell me when it opens? e I wonder when it opens. A primeira tem uma pergunta externa e leva interrogação. A segunda expressa curiosidade em forma de declaração. Não acrescente if quando where já introduz a dúvida."
+    }
+  ],
+  "table": [
+    [
+      "where is it?",
+      "where it is"
+    ],
+    [
+      "is it open?",
+      "if it is open"
+    ],
+    [
+      "when does it close?",
+      "when it closes"
+    ]
+  ],
+  "summary": "Escolha a ligação conforme a resposta esperada.",
+  "mistakes": [
+    "Evite if where.",
+    "Use tell me com destinatário."
+  ],
+  "expressions": [
+    "do you know",
+    "could you tell me",
+    "I wonder"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-95d2a496b3de4c38",
+      "en": "Do you know where the terminal is?",
+      "pt": "Sabe onde fica o terminal?"
+    },
+    {
+      "version": 1,
+      "id": "r-39365a6b81074853",
+      "en": "I wonder if there's a shuttle.",
+      "pt": "Será que há um transporte de conexão?"
+    },
+    {
+      "version": 1,
+      "id": "r-37badb204e1f4196",
+      "en": "Do you know how much a locker costs?",
+      "pt": "Sabe quanto custa um armário?"
+    },
+    {
+      "version": 1,
+      "id": "r-2c84415b8fcf4d14",
+      "en": "Can you tell me what the fare is?",
+      "pt": "Pode informar a tarifa?"
+    },
+    {
+      "version": 1,
+      "id": "r-72c19a23274c488e",
+      "en": "I wonder which platform we need.",
+      "pt": "Qual será nossa plataforma?"
+    },
+    {
+      "version": 1,
+      "id": "r-22d40fdca6a6401c",
+      "en": "Do you know if the transfer is free?",
+      "pt": "Sabe se a baldeação é gratuita?"
+    },
+    {
+      "version": 1,
+      "id": "r-15a6e464806d4b5c",
+      "en": "Can you tell me where I can borrow a wheelchair?",
+      "pt": "Pode dizer onde consigo uma cadeira de rodas emprestada?"
+    },
+    {
+      "version": 1,
+      "id": "r-8a15b517704f47d5",
+      "en": "I wonder whether it's accessible.",
+      "pt": "Será que é acessível?"
+    },
+    {
+      "version": 1,
+      "id": "r-82c4f2be83ca4f1f",
+      "en": "Do you know when the next departure is?",
+      "pt": "Sabe quando é a próxima partida?"
+    },
+    {
+      "version": 1,
+      "id": "r-99fbdfb051074fa0",
+      "en": "Could you tell me where the trolleys are?",
+      "pt": "Poderia dizer onde estão os carrinhos?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-158e13da9d2543fc",
+      "level": "B1",
+      "en": "terminal",
+      "pt": "terminal",
+      "definition": "Estação final ou central.",
+      "pronunciation": "târ-mi-nal",
+      "ipa": "/ˈtɝmənəl/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-95d2a496b3de4c38",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "terminal"
+      ],
+      "collocation": "bus terminal",
+      "usage": "Estação final ou central.",
+      "error": "Acento inicial.",
+      "tts": "terminal"
+    },
+    {
+      "version": 1,
+      "id": "r-ceee3adad8a24807",
+      "level": "B1",
+      "en": "shuttle",
+      "pt": "transporte de conexão",
+      "definition": "Veículo entre pontos fixos.",
+      "pronunciation": "châ-tol",
+      "ipa": "/ˈʃʌtəl/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-39365a6b81074853",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shuttle"
+      ],
+      "collocation": "airport shuttle",
+      "usage": "Veículo entre pontos fixos.",
+      "error": "Não é sempre gratuito.",
+      "tts": "shuttle"
+    },
+    {
+      "version": 1,
+      "id": "r-62c9ffebfa554fb8",
+      "level": "B1",
+      "en": "locker",
+      "pt": "armário com chave",
+      "definition": "Compartimento individual.",
+      "pronunciation": "ló-ker",
+      "ipa": "/ˈlɑkɚ/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-37badb204e1f4196",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "locker"
+      ],
+      "collocation": "rent a locker",
+      "usage": "Compartimento individual.",
+      "error": "Lock é fechadura.",
+      "tts": "locker"
+    },
+    {
+      "version": 1,
+      "id": "r-f87c96a4c0784b9a",
+      "level": "B1",
+      "en": "fare",
+      "pt": "tarifa",
+      "definition": "Preço da viagem.",
+      "pronunciation": "fér",
+      "ipa": "/fɛr/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-2c84415b8fcf4d14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fare"
+      ],
+      "collocation": "bus fare",
+      "usage": "Preço da viagem.",
+      "error": "Fair é outro termo.",
+      "tts": "fare"
+    },
+    {
+      "version": 1,
+      "id": "r-b3fd9e005f3c4e4b",
+      "level": "B1",
+      "en": "platform",
+      "pt": "plataforma",
+      "definition": "Local de embarque.",
+      "pronunciation": "plét-form",
+      "ipa": "/ˈplætfɔrm/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-72c19a23274c488e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "platform"
+      ],
+      "collocation": "departure platform",
+      "usage": "Local de embarque.",
+      "error": "Não é sempre digital.",
+      "tts": "platform"
+    },
+    {
+      "version": 1,
+      "id": "r-0f97e6fe834d4138",
+      "level": "B1",
+      "en": "transfer",
+      "pt": "baldeação",
+      "definition": "Troca de transporte.",
+      "pronunciation": "tréns-fer",
+      "ipa": "/ˈtrænsfɚ/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-22d40fdca6a6401c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "transfer"
+      ],
+      "collocation": "free transfer",
+      "usage": "Troca de transporte.",
+      "error": "Também transferência.",
+      "tts": "transfer"
+    },
+    {
+      "version": 1,
+      "id": "r-dd29bc73dffd4e45",
+      "level": "B1",
+      "en": "wheelchair",
+      "pt": "cadeira de rodas",
+      "definition": "Cadeira com rodas.",
+      "pronunciation": "uíl-tchér",
+      "ipa": "/ˈwiltʃɛr/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-15a6e464806d4b5c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "wheelchair"
+      ],
+      "collocation": "borrow a wheelchair",
+      "usage": "Cadeira com rodas.",
+      "error": "Escreva junto.",
+      "tts": "wheelchair"
+    },
+    {
+      "version": 1,
+      "id": "r-ae0074b903a54005",
+      "level": "B1",
+      "en": "accessible",
+      "pt": "acessível",
+      "definition": "Que permite acesso.",
+      "pronunciation": "ak-sé-sa-bol",
+      "ipa": "/əkˈsɛsəbəl/",
+      "pos": "adjetivo",
+      "category": "Indirect Questions",
+      "example": "r-8a15b517704f47d5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accessible"
+      ],
+      "collocation": "accessible entrance",
+      "usage": "Que permite acesso.",
+      "error": "Não implica preço baixo.",
+      "tts": "accessible"
+    },
+    {
+      "version": 1,
+      "id": "r-8e9c72e16ef04922",
+      "level": "B1",
+      "en": "departure",
+      "pt": "partida",
+      "definition": "Saída programada.",
+      "pronunciation": "di-pár-tcher",
+      "ipa": "/dɪˈpɑrtʃɚ/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-82c4f2be83ca4f1f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "departure"
+      ],
+      "collocation": "next departure",
+      "usage": "Saída programada.",
+      "error": "Arrival é chegada.",
+      "tts": "departure"
+    },
+    {
+      "version": 1,
+      "id": "r-ce2cacb4056945ac",
+      "level": "B1",
+      "en": "trolley",
+      "pt": "carrinho",
+      "definition": "Carrinho para malas.",
+      "pronunciation": "tró-li",
+      "ipa": "/ˈtrɑli/",
+      "pos": "substantivo",
+      "category": "Indirect Questions",
+      "example": "r-99fbdfb051074fa0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trolley"
+      ],
+      "collocation": "luggage trolley",
+      "usage": "Carrinho para malas.",
+      "error": "Plural trolleys.",
+      "tts": "trolley"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-7d955a107fe2451b",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-158e13da9d2543fc",
+      "example": "r-95d2a496b3de4c38",
+      "front": "terminal",
+      "back": "terminal",
+      "category": "Indirect Questions",
+      "why": "Estação final ou central."
+    },
+    {
+      "version": 1,
+      "id": "r-fd08dabf73a049c5",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-ceee3adad8a24807",
+      "example": "r-39365a6b81074853",
+      "front": "shuttle",
+      "back": "transporte de conexão",
+      "category": "Indirect Questions",
+      "why": "Veículo entre pontos fixos."
+    },
+    {
+      "version": 1,
+      "id": "r-b9b112e8c92045a4",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-62c9ffebfa554fb8",
+      "example": "r-37badb204e1f4196",
+      "front": "locker",
+      "back": "armário com chave",
+      "category": "Indirect Questions",
+      "why": "Compartimento individual."
+    },
+    {
+      "version": 1,
+      "id": "r-89db3f1c667c4a0c",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-f87c96a4c0784b9a",
+      "example": "r-2c84415b8fcf4d14",
+      "front": "fare",
+      "back": "tarifa",
+      "category": "Indirect Questions",
+      "why": "Preço da viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-8ba44485771b44d2",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-b3fd9e005f3c4e4b",
+      "example": "r-72c19a23274c488e",
+      "front": "platform",
+      "back": "plataforma",
+      "category": "Indirect Questions",
+      "why": "Local de embarque."
+    },
+    {
+      "version": 1,
+      "id": "r-cf75998fb09f401e",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-0f97e6fe834d4138",
+      "example": "r-22d40fdca6a6401c",
+      "front": "transfer",
+      "back": "baldeação",
+      "category": "Indirect Questions",
+      "why": "Troca de transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-8a3ee4dd21924fde",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-dd29bc73dffd4e45",
+      "example": "r-15a6e464806d4b5c",
+      "front": "wheelchair",
+      "back": "cadeira de rodas",
+      "category": "Indirect Questions",
+      "why": "Cadeira com rodas."
+    },
+    {
+      "version": 1,
+      "id": "r-35f55be51ebc42d9",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-ae0074b903a54005",
+      "example": "r-8a15b517704f47d5",
+      "front": "accessible",
+      "back": "acessível",
+      "category": "Indirect Questions",
+      "why": "Que permite acesso."
+    },
+    {
+      "version": 1,
+      "id": "r-7e17fe661a5f415e",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-8e9c72e16ef04922",
+      "example": "r-82c4f2be83ca4f1f",
+      "front": "departure",
+      "back": "partida",
+      "category": "Indirect Questions",
+      "why": "Saída programada."
+    },
+    {
+      "version": 1,
+      "id": "r-6253b08b3c0e4caf",
+      "level": "B1",
+      "lesson": "b1-u12-embedded",
+      "word": "r-ce2cacb4056945ac",
+      "example": "r-99fbdfb051074fa0",
+      "front": "trolley",
+      "back": "carrinho",
+      "category": "Indirect Questions",
+      "why": "Carrinho para malas."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-bdb781a850a0495c",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escolha",
+      "prompt": "Do you know where ___?",
+      "difficulty": 2,
+      "options": [
+        "is the gate",
+        "the gate is",
+        "does the gate"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-5c9a5d4ccdd2425c",
+        "value": "the gate is",
+        "variants": [],
+        "why": "Ordem declarativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "embedded",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-85e7e19c20834deb",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escolha",
+      "prompt": "Can you tell me ___ the transfer is free? Pergunta sim ou não.",
+      "difficulty": 2,
+      "options": [
+        "where",
+        "when",
+        "if"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6c19499f63e749c5",
+        "value": "if",
+        "variants": [],
+        "why": "Introduz alternativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "embedded",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8091236739d24453",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escolha",
+      "prompt": "I wonder ___ the fare is. Pergunte pelo valor com what.",
+      "difficulty": 2,
+      "options": [
+        "what",
+        "if",
+        "whether"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-32adeca412cf49dc",
+        "value": "what",
+        "variants": [],
+        "why": "Conserve what."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "embedded",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3954b475d9054578",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escolha",
+      "prompt": "Qual declaração expressa curiosidade?",
+      "difficulty": 2,
+      "options": [
+        "When does it leave?",
+        "I wonder when it leaves.",
+        "It leaves now."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e02ffafcca364a02",
+        "value": "I wonder when it leaves.",
+        "variants": [],
+        "why": "I wonder apresenta dúvida."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "embedded",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6080e0d3d8394933",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escolha",
+      "prompt": "Do you know how much ___?",
+      "difficulty": 2,
+      "options": [
+        "does it cost",
+        "it costs",
+        "costs it"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c01d89416ac643b4",
+        "value": "it costs",
+        "variants": [],
+        "why": "Sujeito e verbo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "embedded",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38d005d6bbe447d0",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Lacuna",
+      "prompt": "I wonder ___ it is open or not. Use whether.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-05cd44b695854d69",
+        "value": "whether",
+        "variants": [],
+        "why": "Introduz alternativas."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "embedded",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6e157d495ae14538",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Lacuna",
+      "prompt": "Could you tell me ___ the lockers are? Pergunte pelo lugar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-34dc518c9f574005",
+        "value": "where",
+        "variants": [],
+        "why": "Localização."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "embedded",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2621732bad7b4dc7",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Lacuna",
+      "prompt": "Do you know when it ___ (leave)? Presente simples.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b0a6813b55984f74",
+        "value": "leaves",
+        "variants": [],
+        "why": "Terceira pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "embedded",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-06610332a9c94ddb",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Lacuna",
+      "prompt": "I wonder if the platform ___ accessible. Use be presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1c009c0417b44052",
+        "value": "is",
+        "variants": [],
+        "why": "Platform singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "embedded",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b119c76187384a5d",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escrita",
+      "prompt": "Inicie Where is the lift? com Do you know.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-536947fde2274928",
+        "value": "Do you know where the lift is?",
+        "variants": [],
+        "why": "Mova is ao fim."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "embedded",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e780814a35a04209",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escrita",
+      "prompt": "Comece Is it free? com I wonder if.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2e86e671bd9741c2",
+        "value": "I wonder if it is free.",
+        "variants": [
+          "I wonder if it's free."
+        ],
+        "why": "Sem inversão."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "embedded",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01f358b2c08546cb",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Escrita",
+      "prompt": "Corrija Can you tell me if where the stop is?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9bb504af95c64d13",
+        "value": "Can you tell me where the stop is?",
+        "variants": [],
+        "why": "Remova if."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "embedded",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-201c5be5f2434947",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Tradução",
+      "prompt": "Traduza — Do you know if it's open?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e9344c254ca14136",
+        "value": "Sabe se está aberto?",
+        "variants": [
+          "Você sabe se está aberto?"
+        ],
+        "why": "If equivale a se."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "embedded",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e4513aa7b21b4381",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Tradução",
+      "prompt": "Traduza com I wonder — Será que há um ônibus?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f6c9108bb2d94241",
+        "value": "I wonder if there's a bus.",
+        "variants": [
+          "I wonder whether there is a bus.",
+          "I wonder if there is a bus."
+        ],
+        "why": "Use there is."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "embedded",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-efbf2889df794c75",
+      "level": "B1",
+      "unit": "b1-u12",
+      "lesson": "b1-u12-embedded",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you tell me where the exit is?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-369254843fe7480c",
+        "value": "Poderia me dizer onde fica a saída?",
+        "variants": [
+          "Você poderia me dizer onde é a saída?"
+        ],
+        "why": "Where indica lugar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "embedded",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-03c295773ddb4bcc",
+    "en": "Could you tell me whether the fare includes a transfer or if I need another ticket?",
+    "pt": "Poderia me dizer se a tarifa inclui uma baldeação ou se preciso de outra passagem?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-27512261545f441c",
+    "level": "B1",
+    "title": "Two tickets",
+    "en": "I asked the clerk if my ticket covered the shuttle. She explained that the shuttle was free for everyone. The ticket was only needed for the train that continued into town.",
+    "pt": "Perguntei à atendente se minha passagem cobria o transporte de conexão. Ela explicou que ele era gratuito para todos. A passagem só era necessária para o trem que seguia até a cidade.",
+    "question": "Que transporte exigia passagem?",
+    "answer": {
+      "version": 1,
+      "id": "r-43a37c3e096e49e1",
+      "value": "O trem.",
+      "variants": [
+        "Trem."
+      ],
+      "why": "Only needed restringe o uso."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Only needed restringe o uso.",
+    "minutes": 1,
+    "vocabulary": [
+      "terminal",
+      "shuttle",
+      "locker",
+      "fare",
+      "platform",
+      "transfer",
+      "wheelchair",
+      "accessible",
+      "departure",
+      "trolley"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-e8fb9b7fad2742b6",
+    "level": "B1",
+    "en": "Do you know where the lockers are? They're next to the lift.",
+    "pt": "Sabe onde estão os armários? Ficam ao lado do elevador.",
+    "question": "Ao lado de quê ficam os armários?",
+    "answer": {
+      "version": 1,
+      "id": "r-ddd1b274fcea458f",
+      "value": "Do elevador.",
+      "variants": [
+        "Elevador.",
+        "O elevador."
+      ],
+      "why": "Next to indica proximidade."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8f7294ff0ba94166",
+    "level": "B1",
+    "prompt": "Pergunte por uma localização e por uma condição de acesso.",
+    "en": "Could you tell me where the entrance is? Do you know if it's accessible?",
+    "pt": "Poderia dizer onde fica a entrada? Sabe se é acessível?",
+    "criteria": [
+      "Use where e if",
+      "Evite inversão interna"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "terminal",
+      "shuttle",
+      "locker",
+      "fare",
+      "platform",
+      "transfer",
+      "wheelchair",
+      "accessible",
+      "departure",
+      "trolley"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d375b77032884f1f",
+    "level": "B1",
+    "context": "No balcão",
+    "objective": "Introduzir perguntas;Usar if e whether",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-7ed6de78fa434c9d",
+        "en": "Do you know if the bus stops here?",
+        "pt": "Sabe se o ônibus para aqui?",
+        "speaker": "A",
+        "next": [
+          "r-d3c184fff5cd47d7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d3c184fff5cd47d7",
+        "en": "Only on Sundays.",
+        "pt": "Só aos domingos.",
+        "speaker": "B",
+        "next": [
+          "r-45f65f398f674fac"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-45f65f398f674fac",
+        "en": "Can you tell me where it stops today?",
+        "pt": "Pode dizer onde para hoje?",
+        "speaker": "A",
+        "next": [
+          "r-2494ffb702d54f3f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2494ffb702d54f3f",
+        "en": "Outside the bank.",
+        "pt": "Em frente ao banco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u12-embedded-exam",
+    "level": "B1",
+    "target": "b1-u12-embedded",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-eea0ee4e7d1f4ebe",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Do you know where the buses ___? Use be presente.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bc8a39b234bf40f7",
+          "value": "are",
+          "variants": [],
+          "why": "Buses plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c5b4bd497f334684",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer tarifa de transporte com quatro letras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-54dafa34e9434f33",
+          "value": "fare",
+          "variants": [],
+          "why": "Preço da viagem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8adeebf67edc47cb",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I wonder if it runs on Sundays. O serviço dominical foi confirmado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c246835d13d0461b",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Ainda há dúvida."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-519d6691bab744c1",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Solicite o horário da próxima partida indiretamente.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-830a335ad57c40ce",
+          "value": "Could you tell me when the next bus leaves?",
+          "variants": [],
+          "why": "Use when e ordem afirmativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-350ff789bd8446cb",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Do you know where she is?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-69cc93cf0ce84f2d",
+          "value": "Você sabe onde ela está?",
+          "variants": [
+            "Sabe onde ela está?"
+          ],
+          "why": "She antes de is."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0785d249be62437a",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual objeto está sendo procurado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-64efe331442743a0",
+          "value": "Um carrinho.",
+          "variants": [
+            "Carrinho.",
+            "Carrinho de bagagem."
+          ],
+          "why": "Trolley transporta malas."
+        },
+        "source": "Could you tell me where I can find a luggage trolley?"
+      },
+      {
+        "version": 1,
+        "id": "r-f7b737dd5da24f64",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte indiretamente se há um elevador.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b33b04f3170b49bd",
+          "value": "Do you know if there's a lift?",
+          "variants": [],
+          "why": "Use if e there is."
+        }
+      }
+    ]
+  }
+}

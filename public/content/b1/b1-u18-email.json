@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "b1-u18-email",
+  "level": "B1",
+  "unit": "b1-u18",
+  "title": "Professional Emails",
+  "pt": "Entrega de documentação",
+  "objectives": [
+    "Organizar mensagens",
+    "Identificar anexos"
+  ],
+  "requires": [
+    "b1-u18-tone"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-10a0a35522c5422d",
+      "title": "Para que serve",
+      "body": "O assunto Revised schedule for Monday permite localizar a mensagem sem abri-la. Na primeira frase, explique por que escreve. I'm writing to confirm Monday's training session já orienta a leitura."
+    },
+    {
+      "version": 1,
+      "id": "r-3a14c16bbde143b1",
+      "title": "Como usar",
+      "body": "Use I've attached the schedule para anunciar o arquivo. Depois especifique o retorno esperado, como Please confirm your attendance by Friday. Se não precisar de resposta, diga No reply is needed."
+    },
+    {
+      "version": 1,
+      "id": "r-b36a5f100aa94972",
+      "title": "Compare e pratique",
+      "body": "Compare Reply to me com Reply to everyone. Antes de enviar, verifique destinatários e anexos. Em inglês, não traduza segue em anexo como follows attached. Prefira I've attached ou Please find attached seguido do nome."
+    }
+  ],
+  "table": [
+    [
+      "Subject",
+      "assunto"
+    ],
+    [
+      "Dear Alex",
+      "Prezado Alex"
+    ],
+    [
+      "I've attached",
+      "anexei"
+    ],
+    [
+      "Best wishes",
+      "cordialmente"
+    ]
+  ],
+  "summary": "Assunto, objetivo, ação e despedida guiam a leitura.",
+  "mistakes": [
+    "Evite escrever apenas Important no assunto.",
+    "Não use an information."
+  ],
+  "expressions": [
+    "I'm writing to",
+    "please confirm",
+    "best wishes"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-42aec315f5a54e90",
+      "en": "Check the subject line.",
+      "pt": "Confira a linha de assunto."
+    },
+    {
+      "version": 1,
+      "id": "r-093e5766445b4bf4",
+      "en": "Check every recipient.",
+      "pt": "Confira cada destinatário."
+    },
+    {
+      "version": 1,
+      "id": "r-4a7c2b5d5a5b4155",
+      "en": "Who was the sender?",
+      "pt": "Quem era o remetente?"
+    },
+    {
+      "version": 1,
+      "id": "r-9085851281a24809",
+      "en": "Please forward this to Leo.",
+      "pt": "Encaminhe isto ao Leo."
+    },
+    {
+      "version": 1,
+      "id": "r-8cf9659d03eb446b",
+      "en": "I've attached the form.",
+      "pt": "Anexei o formulário."
+    },
+    {
+      "version": 1,
+      "id": "r-b795d1e49da44b4b",
+      "en": "Check your inbox.",
+      "pt": "Confira sua caixa de entrada."
+    },
+    {
+      "version": 1,
+      "id": "r-cab4a3286b4b4c77",
+      "en": "Please confirm attendance.",
+      "pt": "Confirme presença."
+    },
+    {
+      "version": 1,
+      "id": "r-e09e41b1651b4332",
+      "en": "I sent a reminder.",
+      "pt": "Enviei um lembrete."
+    },
+    {
+      "version": 1,
+      "id": "r-75ea4067760641fb",
+      "en": "We enclosed a receipt.",
+      "pt": "Incluímos um recibo."
+    },
+    {
+      "version": 1,
+      "id": "r-b1d570042d284bcb",
+      "en": "I'll send a follow-up.",
+      "pt": "Enviarei outra mensagem de acompanhamento."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d1ef7e30bc2c42b0",
+      "level": "B1",
+      "en": "subject line",
+      "pt": "linha de assunto",
+      "definition": "Título do e-mail.",
+      "pronunciation": "sâb-djikt láin",
+      "ipa": "/ˈsʌbdʒɪkt laɪn/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-42aec315f5a54e90",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "subject line"
+      ],
+      "collocation": "clear subject line",
+      "usage": "Título do e-mail.",
+      "error": "Não é assinatura.",
+      "tts": "subject line"
+    },
+    {
+      "version": 1,
+      "id": "r-f81feedcd8d54205",
+      "level": "B1",
+      "en": "recipient",
+      "pt": "destinatário",
+      "definition": "Quem recebe.",
+      "pronunciation": "ri-sí-pi-ant",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-093e5766445b4bf4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recipient"
+      ],
+      "collocation": "main recipient",
+      "usage": "Quem recebe.",
+      "error": "Sender envia.",
+      "tts": "recipient"
+    },
+    {
+      "version": 1,
+      "id": "r-67edc5d554c8498d",
+      "level": "B1",
+      "en": "sender",
+      "pt": "remetente",
+      "definition": "Quem enviou.",
+      "pronunciation": "sén-der",
+      "ipa": "/ˈsɛndɚ/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-4a7c2b5d5a5b4155",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sender"
+      ],
+      "collocation": "original sender",
+      "usage": "Quem enviou.",
+      "error": "Não confunda com recipient.",
+      "tts": "sender"
+    },
+    {
+      "version": 1,
+      "id": "r-9641ab54735449d1",
+      "level": "B1",
+      "en": "forward",
+      "pt": "encaminhar",
+      "definition": "Enviar mensagem recebida.",
+      "pronunciation": "fór-uard",
+      "ipa": "/ˈfɔrwɚd/",
+      "pos": "verbo",
+      "category": "Professional Emails",
+      "example": "r-9085851281a24809",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "forward"
+      ],
+      "collocation": "forward an email",
+      "usage": "Enviar mensagem recebida.",
+      "error": "Use to para destinatário.",
+      "tts": "forward"
+    },
+    {
+      "version": 1,
+      "id": "r-fc6f5459b9b542d6",
+      "level": "B1",
+      "en": "attach",
+      "pt": "anexar",
+      "definition": "Incluir arquivo.",
+      "pronunciation": "a-tétch",
+      "ipa": "/əˈtætʃ/",
+      "pos": "verbo",
+      "category": "Professional Emails",
+      "example": "r-8cf9659d03eb446b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attach"
+      ],
+      "collocation": "attach a file",
+      "usage": "Incluir arquivo.",
+      "error": "Use to para a mensagem.",
+      "tts": "attach"
+    },
+    {
+      "version": 1,
+      "id": "r-2208055039b34ac9",
+      "level": "B1",
+      "en": "inbox",
+      "pt": "caixa de entrada",
+      "definition": "Pasta de recebidas.",
+      "pronunciation": "ín-boks",
+      "ipa": "/ˈɪnbɑks/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-b795d1e49da44b4b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "inbox"
+      ],
+      "collocation": "check your inbox",
+      "usage": "Pasta de recebidas.",
+      "error": "Não é caixa de saída.",
+      "tts": "inbox"
+    },
+    {
+      "version": 1,
+      "id": "r-09020782ac6f4027",
+      "level": "B1",
+      "en": "attendance",
+      "pt": "presença",
+      "definition": "Comparecimento.",
+      "pronunciation": "a-tén-dans",
+      "ipa": "/əˈtɛndəns/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-cab4a3286b4b4c77",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attendance"
+      ],
+      "collocation": "confirm attendance",
+      "usage": "Comparecimento.",
+      "error": "Não é atendimento.",
+      "tts": "attendance"
+    },
+    {
+      "version": 1,
+      "id": "r-46cc26431c7c491a",
+      "level": "B1",
+      "en": "reminder",
+      "pt": "lembrete",
+      "definition": "Mensagem para lembrar.",
+      "pronunciation": "ri-máin-der",
+      "ipa": "/rɪˈmaɪndɚ/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-e09e41b1651b4332",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reminder"
+      ],
+      "collocation": "send a reminder",
+      "usage": "Mensagem para lembrar.",
+      "error": "Remember é lembrar.",
+      "tts": "reminder"
+    },
+    {
+      "version": 1,
+      "id": "r-63a00e1f854f4ed0",
+      "level": "B1",
+      "en": "enclose",
+      "pt": "incluir junto",
+      "definition": "Colocar em envelope.",
+      "pronunciation": "in-clôuz",
+      "ipa": "/ɪnˈkloʊz/",
+      "pos": "verbo",
+      "category": "Professional Emails",
+      "example": "r-75ea4067760641fb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enclose"
+      ],
+      "collocation": "enclose a letter",
+      "usage": "Colocar em envelope.",
+      "error": "Attach é mais comum em e-mail.",
+      "tts": "enclose"
+    },
+    {
+      "version": 1,
+      "id": "r-c03a646d22d04946",
+      "level": "B1",
+      "en": "follow-up",
+      "pt": "acompanhamento",
+      "definition": "Contato posterior.",
+      "pronunciation": "fó-lou âp",
+      "ipa": "/ˈfɑloʊ ʌp/",
+      "pos": "substantivo",
+      "category": "Professional Emails",
+      "example": "r-b1d570042d284bcb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "follow-up"
+      ],
+      "collocation": "send a follow-up",
+      "usage": "Contato posterior.",
+      "error": "Como verbo use follow up.",
+      "tts": "follow-up"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-53d3c0c5a8b140c0",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-d1ef7e30bc2c42b0",
+      "example": "r-42aec315f5a54e90",
+      "front": "subject line",
+      "back": "linha de assunto",
+      "category": "Professional Emails",
+      "why": "Título do e-mail."
+    },
+    {
+      "version": 1,
+      "id": "r-710e027eaaf845e9",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-f81feedcd8d54205",
+      "example": "r-093e5766445b4bf4",
+      "front": "recipient",
+      "back": "destinatário",
+      "category": "Professional Emails",
+      "why": "Quem recebe."
+    },
+    {
+      "version": 1,
+      "id": "r-dcd80f8267714b21",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-67edc5d554c8498d",
+      "example": "r-4a7c2b5d5a5b4155",
+      "front": "sender",
+      "back": "remetente",
+      "category": "Professional Emails",
+      "why": "Quem enviou."
+    },
+    {
+      "version": 1,
+      "id": "r-39120b324a744d6d",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-9641ab54735449d1",
+      "example": "r-9085851281a24809",
+      "front": "forward",
+      "back": "encaminhar",
+      "category": "Professional Emails",
+      "why": "Enviar mensagem recebida."
+    },
+    {
+      "version": 1,
+      "id": "r-5035d53c409a4108",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-fc6f5459b9b542d6",
+      "example": "r-8cf9659d03eb446b",
+      "front": "attach",
+      "back": "anexar",
+      "category": "Professional Emails",
+      "why": "Incluir arquivo."
+    },
+    {
+      "version": 1,
+      "id": "r-c0f1b4551e7549db",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-2208055039b34ac9",
+      "example": "r-b795d1e49da44b4b",
+      "front": "inbox",
+      "back": "caixa de entrada",
+      "category": "Professional Emails",
+      "why": "Pasta de recebidas."
+    },
+    {
+      "version": 1,
+      "id": "r-ef417f9388f447c8",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-09020782ac6f4027",
+      "example": "r-cab4a3286b4b4c77",
+      "front": "attendance",
+      "back": "presença",
+      "category": "Professional Emails",
+      "why": "Comparecimento."
+    },
+    {
+      "version": 1,
+      "id": "r-9f02ac1e64f74eee",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-46cc26431c7c491a",
+      "example": "r-e09e41b1651b4332",
+      "front": "reminder",
+      "back": "lembrete",
+      "category": "Professional Emails",
+      "why": "Mensagem para lembrar."
+    },
+    {
+      "version": 1,
+      "id": "r-a7f70419d573480c",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-63a00e1f854f4ed0",
+      "example": "r-75ea4067760641fb",
+      "front": "enclose",
+      "back": "incluir junto",
+      "category": "Professional Emails",
+      "why": "Colocar em envelope."
+    },
+    {
+      "version": 1,
+      "id": "r-4c3212e070054efb",
+      "level": "B1",
+      "lesson": "b1-u18-email",
+      "word": "r-c03a646d22d04946",
+      "example": "r-b1d570042d284bcb",
+      "front": "follow-up",
+      "back": "acompanhamento",
+      "category": "Professional Emails",
+      "why": "Contato posterior."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-e052eeaf50f445e0",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escolha",
+      "prompt": "Qual assunto identifica tema e dia?",
+      "difficulty": 2,
+      "options": [
+        "Update",
+        "Training schedule for Tuesday",
+        "Hello"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6387e54afcaa4fbb",
+        "value": "Training schedule for Tuesday",
+        "variants": [],
+        "why": "Especifica ambos."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "email",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b7f31f18c85b4ad1",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escolha",
+      "prompt": "I've ___ the form.",
+      "difficulty": 2,
+      "options": [
+        "attached",
+        "attach",
+        "attaching"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-61992277131a456c",
+        "value": "attached",
+        "variants": [],
+        "why": "Particípio após have."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "email",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aade2b1f17e040f0",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escolha",
+      "prompt": "Please forward it ___ Eva.",
+      "difficulty": 2,
+      "options": [
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-813932d2427b4501",
+        "value": "to",
+        "variants": [],
+        "why": "Indica destino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "email",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4fe3b0948eec4b81",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escolha",
+      "prompt": "Quem recebe a mensagem?",
+      "difficulty": 2,
+      "options": [
+        "sender",
+        "recipient",
+        "subject"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d91b97e5f89c4672",
+        "value": "recipient",
+        "variants": [],
+        "why": "Recebe o envio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "email",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8554a48b97134038",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escolha",
+      "prompt": "Qual dispensa retorno?",
+      "difficulty": 2,
+      "options": [
+        "No reply is needed.",
+        "Please reply.",
+        "Confirm today."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-60f4094c0e6845cd",
+        "value": "No reply is needed.",
+        "variants": [],
+        "why": "No nega necessidade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "email",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08bca368da434308",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Lacuna",
+      "prompt": "I'm writing ___ confirm the date.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-14524260c6924704",
+        "value": "to",
+        "variants": [],
+        "why": "Finalidade."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "email",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-91ab368f8f824b50",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Lacuna",
+      "prompt": "Use attach no particípio em We've ___ the agenda.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-06f16e3f76e9427d",
+        "value": "attached",
+        "variants": [],
+        "why": "Regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "email",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-df141108132e4eed",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Lacuna",
+      "prompt": "Please confirm your ___ com substantivo de attend.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ab52a3a2a5304fc2",
+        "value": "attendance",
+        "variants": [],
+        "why": "Comparecimento."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "email",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e3d4635e6df942d9",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Lacuna",
+      "prompt": "Reply ___ this email. Use preposição.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b03fda3f9b144f2d",
+        "value": "to",
+        "variants": [],
+        "why": "Reply to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "email",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cbc49fd51ea41c0",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escrita",
+      "prompt": "Expanda I've attached the agenda.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1dd9e1c4d33546e6",
+        "value": "I have attached the agenda.",
+        "variants": [],
+        "why": "I've equivale a I have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "email",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e8cbc8a3980b49a2",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escrita",
+      "prompt": "Corrija Please forward this for Kim trocando for pela preposição de destino.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2627388737cd4614",
+        "value": "Please forward this to Kim.",
+        "variants": [],
+        "why": "Use to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "email",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0cb957fb15224b58",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Escrita",
+      "prompt": "Passe I send a reminder ao passado simples.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d2f9733c2c5a4531",
+        "value": "I sent a reminder.",
+        "variants": [],
+        "why": "Send vira sent."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "email",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-637c8df797f04edd",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Tradução",
+      "prompt": "Traduza — Check your inbox.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8d8d81470b6f4645",
+        "value": "Confira sua caixa de entrada.",
+        "variants": [
+          "Verifique sua caixa de entrada."
+        ],
+        "why": "Inbox recebe mensagens."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "email",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-36d1549a6e274bdb",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Tradução",
+      "prompt": "Traduza com attach no presente perfeito — Anexei o formulário.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d6e8fb949b2a4e15",
+        "value": "I've attached the form.",
+        "variants": [
+          "I have attached the form."
+        ],
+        "why": "Resultado atual."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "email",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-78a9812a6bd74f8e",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-email",
+      "kind": "Tradução",
+      "prompt": "Traduza — No reply is needed.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-aa139d1529184012",
+        "value": "Não é necessário responder.",
+        "variants": [
+          "Não é necessária resposta.",
+          "Não precisa responder."
+        ],
+        "why": "Sem retorno."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "email",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-f9e320eb4f3642d4",
+    "en": "I've attached the revised agenda. Please reply only if you cannot attend the morning session.",
+    "pt": "Anexei a pauta revisada. Responda apenas se não puder comparecer à sessão da manhã."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-3e51ee66f9024213",
+    "level": "B1",
+    "title": "Friday workshop",
+    "en": "Dear team, Friday's workshop will start at ten instead of nine. I've attached a map of the new building. Please let me know by Wednesday if you need a parking space. Best wishes, Ali.",
+    "pt": "Prezada equipe, a oficina de sexta começará às dez em vez de nove. Anexei um mapa do novo prédio. Avisem até quarta caso precisem de vaga. Cordialmente, Ali.",
+    "question": "Qual o prazo para solicitar vaga?",
+    "answer": {
+      "version": 1,
+      "id": "r-5e29e316d7a548c3",
+      "value": "Quarta-feira.",
+      "variants": [
+        "Quarta.",
+        "Até quarta."
+      ],
+      "why": "By Wednesday fixa o prazo."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "By Wednesday fixa o prazo.",
+    "minutes": 1,
+    "vocabulary": [
+      "subject line",
+      "recipient",
+      "sender",
+      "forward",
+      "attach",
+      "inbox",
+      "attendance",
+      "reminder",
+      "enclose",
+      "follow-up"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-028a96caec6a4d09",
+    "level": "B1",
+    "en": "I've attached the form but not the receipt. I'll send that tomorrow.",
+    "pt": "Anexei o formulário, mas não o recibo. Enviarei esse amanhã.",
+    "question": "O que será enviado amanhã?",
+    "answer": {
+      "version": 1,
+      "id": "r-e2f0b857f1f044d6",
+      "value": "O recibo.",
+      "variants": [
+        "Recibo."
+      ],
+      "why": "That retoma receipt."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2664e490f1324252",
+    "level": "B1",
+    "prompt": "Dite um e-mail curto anunciando um anexo.",
+    "en": "Dear Jo, I've attached the plan. Please confirm the date. Best wishes, Sam.",
+    "pt": "Prezado Jo, anexei o plano. Confirme a data. Cordialmente, Sam.",
+    "criteria": [
+      "Saúde o destinatário",
+      "Indique retorno"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "subject line",
+      "recipient",
+      "sender",
+      "forward",
+      "attach",
+      "inbox",
+      "attendance",
+      "reminder",
+      "enclose",
+      "follow-up"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-85e0b3d846f14e51",
+    "level": "B1",
+    "context": "Mensagem",
+    "objective": "Organizar mensagens;Identificar anexos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-d3b8f3adf1b0497d",
+        "en": "Did you attach the map?",
+        "pt": "Anexou o mapa?",
+        "speaker": "A",
+        "next": [
+          "r-9c17166c9c694891"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-9c17166c9c694891",
+        "en": "Yes, check your inbox.",
+        "pt": "Sim, confira a caixa de entrada.",
+        "speaker": "B",
+        "next": [
+          "r-f3129e87d8da41cd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-f3129e87d8da41cd",
+        "en": "Can I forward it?",
+        "pt": "Posso encaminhar?",
+        "speaker": "A",
+        "next": [
+          "r-5fa406cde5e145a7"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5fa406cde5e145a7",
+        "en": "Of course.",
+        "pt": "Claro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u18-email-exam",
+    "level": "B1",
+    "target": "b1-u18-email",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2091c375fe244917",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete Please reply ___ my message.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-56e7e27eadd146ce",
+          "value": "to",
+          "variants": [],
+          "why": "Reply pede to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-49915f1a2e2940e0",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer remetente em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ae1aa84c2d6c4e90",
+          "value": "sender",
+          "variants": [],
+          "why": "Quem envia."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8b4bd82d706e4856",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Reply only if you're late. Quem chegou cedo precisa responder?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cee95bd620204f1f",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Only if limita a resposta."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f39c709400c045d2",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Crie um assunto de mensagem para uma reunião na segunda.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bbf77548236a4cfc",
+          "value": "Monday meeting agenda",
+          "variants": [],
+          "why": "Indique tema e data."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fbad1a64de754071",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I've attached a map.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7aa3f0224bee4f50",
+          "value": "Anexei um mapa.",
+          "variants": [
+            "Eu anexei um mapa."
+          ],
+          "why": "Attach é anexar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a3207aab91014fe8",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual documento está anexado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-328cd4ac28174c1c",
+          "value": "A pauta.",
+          "variants": [
+            "Pauta.",
+            "Agenda."
+          ],
+          "why": "Agenda indica pauta."
+        },
+        "source": "The agenda is attached. The report will follow."
+      },
+      {
+        "version": 1,
+        "id": "r-0e7ed65fa8994678",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça para encaminhar a mensagem à equipe.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-63280edca2d34161",
+          "value": "Could you forward this to the team?",
+          "variants": [],
+          "why": "Use to."
+        }
+      }
+    ]
+  }
+}

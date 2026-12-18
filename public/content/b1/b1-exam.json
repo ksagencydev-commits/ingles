@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "id": "b1-exam",
+  "level": "B1",
+  "target": "b1",
+  "scope": "level",
+  "questions": [
+    {
+      "id": "b1-exam-q1",
+      "version": 1,
+      "skill": "Grammar",
+      "weight": 7.5,
+      "prompt": "By the time we got to the harbour, the last boat ___ . Choose the form that places its departure before our arrival.",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q1-answer",
+        "version": 1,
+        "value": "had left",
+        "variants": [],
+        "why": "Had left marca um fato anterior ao momento passado indicado por got."
+      },
+      "options": [
+        "has left",
+        "had left",
+        "was leaving",
+        "leaves"
+      ]
+    },
+    {
+      "id": "b1-exam-q2",
+      "version": 1,
+      "skill": "Grammar",
+      "weight": 7.5,
+      "prompt": "Choose the correct report of Alex's question “Where do you keep the spare key?”",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q2-answer",
+        "version": 1,
+        "value": "Alex asked me where I kept the spare key.",
+        "variants": [],
+        "why": "Na pergunta relatada, o sujeito vem antes do verbo. Com asked, keep pode recuar para kept."
+      },
+      "options": [
+        "Alex asked me where did I keep the spare key.",
+        "Alex asked me where kept I the spare key.",
+        "Alex asked me where I kept the spare key."
+      ]
+    },
+    {
+      "id": "b1-exam-q3",
+      "version": 1,
+      "skill": "Vocabulary",
+      "weight": 5,
+      "prompt": "Our team had to ___ a solution before the shop opened. Which phrase means think of a new idea?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q3-answer",
+        "version": 1,
+        "value": "come up with",
+        "variants": [],
+        "why": "Come up with descreve a criação de uma proposta. Run out of indica que algo acabou."
+      },
+      "options": [
+        "run out of",
+        "look down on",
+        "come up with",
+        "get away with"
+      ]
+    },
+    {
+      "id": "b1-exam-q4",
+      "version": 1,
+      "skill": "Vocabulary",
+      "weight": 5,
+      "prompt": "The signs were confusing, so the guide gave us a hand. What did the guide do?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q4-answer",
+        "version": 1,
+        "value": "Helped us",
+        "variants": [],
+        "why": "Give someone a hand aqui é oferecer ajuda, sem referência a aplausos."
+      },
+      "options": [
+        "Helped us",
+        "Clapped for us",
+        "Left us alone"
+      ]
+    },
+    {
+      "id": "b1-exam-q5",
+      "version": 1,
+      "skill": "Reading",
+      "weight": 7.5,
+      "prompt": "A council note reads “The new cycle lane will open in May. The town has also agreed to study a second route, although no funds have been set aside for construction.” Which claim is supported?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q5-answer",
+        "version": 1,
+        "value": "Only the first route has an opening date.",
+        "variants": [],
+        "why": "Estudar a segunda rota não garante verba nem data para sua construção."
+      },
+      "options": [
+        "Both routes will open in May.",
+        "Only the first route has an opening date.",
+        "The second route has been cancelled."
+      ]
+    },
+    {
+      "id": "b1-exam-q6",
+      "version": 1,
+      "skill": "Reading",
+      "weight": 7.5,
+      "prompt": "Marta's review says “The author spends half the book setting the scene. I nearly gave up on page fifty. By the final chapter, however, I was checking whether she'd written a sequel.” What changed?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q6-answer",
+        "version": 1,
+        "value": "Marta became interested in continuing the story.",
+        "variants": [],
+        "why": "However anuncia a mudança. A busca pela continuação mostra interesse renovado."
+      },
+      "options": [
+        "Marta decided to write her own ending.",
+        "Marta stopped reading on page fifty.",
+        "Marta became interested in continuing the story."
+      ]
+    },
+    {
+      "id": "b1-exam-q7",
+      "version": 1,
+      "skill": "Writing",
+      "weight": 7.5,
+      "prompt": "Write a short email reporting a delayed delivery. Mention the original agreement, explain its impact and request a specific solution.",
+      "mode": "self",
+      "answer": {
+        "id": "b1-exam-q7-answer",
+        "version": 1,
+        "value": "Dear Jo, we agreed that the chairs would arrive by Thursday, but we are still waiting. Our workshop starts tomorrow, and twelve guests have nowhere to sit. Could you deliver the chairs by nine or arrange a loan from another branch? Best wishes, Noor",
+        "variants": [],
+        "why": "Confira se indicou o prazo anterior, explicou a consequência atual e fez um pedido educado com uma solução viável."
+      }
+    },
+    {
+      "id": "b1-exam-q8",
+      "version": 1,
+      "skill": "Writing",
+      "weight": 7.5,
+      "prompt": "In four or five sentences, describe a skill you used to find difficult. Explain what helped and what you would do differently now.",
+      "mode": "self",
+      "answer": {
+        "id": "b1-exam-q8-answer",
+        "version": 1,
+        "value": "I used to avoid giving presentations because I spoke too quickly. A classmate suggested recording my talks. When I listened back, I noticed that I never paused. If I started again, I would practise with a partner from the first day.",
+        "variants": [],
+        "why": "Procure um hábito passado, um exemplo concreto da mudança e uma hipótese com would. Verifique se as ideias estão ligadas."
+      }
+    },
+    {
+      "id": "b1-exam-q9",
+      "version": 1,
+      "skill": "Translation",
+      "weight": 7.5,
+      "prompt": "Traduza para inglês usando since e o Present Perfect Continuous. Estamos esperando uma resposta desde sexta-feira.",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q9-answer",
+        "version": 1,
+        "value": "We've been waiting for a reply since Friday.",
+        "variants": [
+          "We have been waiting for a reply since Friday.",
+          "We've been waiting for an answer since Friday.",
+          "We have been waiting for an answer since Friday.",
+          "We've been waiting for a response since Friday.",
+          "We have been waiting for a response since Friday."
+        ],
+        "why": "Since introduz o ponto de partida. Have been waiting destaca a espera em curso."
+      }
+    },
+    {
+      "id": "b1-exam-q10",
+      "version": 1,
+      "skill": "Translation",
+      "weight": 7.5,
+      "prompt": "Choose the most accurate translation of “Eu costumava trabalhar em casa, mas agora estou acostumada a pegar o trem.”",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q10-answer",
+        "version": 1,
+        "value": "I used to work from home, but now I'm used to taking the train.",
+        "variants": [],
+        "why": "Used to antes do infinitivo descreve um hábito passado. Após be used to, a ação aparece com ing."
+      },
+      "options": [
+        "I was used to working from home, but now I used to take the train.",
+        "I used to work from home, but now I'm used to taking the train.",
+        "I usually work from home, but now I'm taking the train."
+      ]
+    },
+    {
+      "id": "b1-exam-q11",
+      "version": 1,
+      "skill": "Listening",
+      "weight": 7.5,
+      "prompt": "Listen to the coordinator. Which visitors need to contact the office?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q11-answer",
+        "version": 1,
+        "value": "Those arriving after six",
+        "variants": [],
+        "why": "O limite das seis determina quem precisa telefonar. A reserva anterior dispensa o envio de outro formulário."
+      },
+      "source": "If you've already booked a room, please don't send another form. The front desk closes at six. Anyone arriving later should phone the office for a door code, even if they've paid in advance.",
+      "options": [
+        "Those who have paid in advance only",
+        "Everyone who has booked a room",
+        "Those arriving after six"
+      ]
+    },
+    {
+      "id": "b1-exam-q12",
+      "version": 1,
+      "skill": "Listening",
+      "weight": 7.5,
+      "prompt": "Listen to the interview. Why did the speaker take a different job?",
+      "mode": "auto",
+      "answer": {
+        "id": "b1-exam-q12-answer",
+        "version": 1,
+        "value": "To spend less time travelling",
+        "variants": [],
+        "why": "A pessoa aceita ganhar menos em troca de recuperar tempo no deslocamento."
+      },
+      "source": "I expected to miss my old team, and I do. The new job pays a bit less, but I used to spend three hours a day on buses. Now I can walk to work in ten minutes. That's why I changed jobs.",
+      "options": [
+        "To spend less time travelling",
+        "To earn a higher salary",
+        "To work with old colleagues"
+      ]
+    },
+    {
+      "id": "b1-exam-q13",
+      "version": 1,
+      "skill": "Speaking",
+      "weight": 7.5,
+      "prompt": "Speak for about a minute. A friend has never travelled alone. Describe a past trip, explain one problem and offer two practical suggestions.",
+      "mode": "self",
+      "answer": {
+        "id": "b1-exam-q13-answer",
+        "version": 1,
+        "value": "I travelled alone to a coastal town last April. I'd booked a room near the station, but the last train was cancelled. A passenger showed me where to catch a bus. If I were you, I'd check a second route before leaving. I'd also write down the address in case my phone stopped working.",
+        "variants": [],
+        "why": "Verifique a ordem dos acontecimentos, o problema, duas sugestões distintas e a clareza da fala. O modelo é uma referência de estrutura."
+      }
+    },
+    {
+      "id": "b1-exam-q14",
+      "version": 1,
+      "skill": "Speaking",
+      "weight": 7.5,
+      "prompt": "Pretend you are chairing a club meeting. Compare two possible venues, invite an opinion and suggest a compromise.",
+      "mode": "self",
+      "answer": {
+        "id": "b1-exam-q14-answer",
+        "version": 1,
+        "value": "The library is quieter than the café, but it closes before some members finish work. The café stays open until nine, although it gets noisy. What do you think about meeting in the library on Saturdays and using the café for our evening sessions? That way everyone could attend at least once a month.",
+        "variants": [],
+        "why": "Confira se comparou os locais por critérios claros, pediu a opinião do grupo e apresentou uma proposta que considera as duas necessidades."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1086 @@
+{
+  "version": 1,
+  "id": "b1-u13-object",
+  "level": "B1",
+  "unit": "b1-u13",
+  "title": "Object + Infinitive",
+  "pt": "Delegação",
+  "objectives": [
+    "Identificar o agente",
+    "Fazer pedidos"
+  ],
+  "requires": [
+    "b1-u13-infinitive"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-fa8b892ffd61458b",
+      "title": "Para que serve",
+      "body": "I want to speak apresenta uma só pessoa. I want you to speak contém dois papéis. Eu tenho o desejo, você realiza a ação. Coloque a pessoa entre want e o infinitivo com to."
+    },
+    {
+      "version": 1,
+      "id": "r-126591bd541a4c43",
+      "title": "Como usar",
+      "body": "Use me, him, her, us ou them nessa posição. She expects us to arrive early. Verbos como invite, encourage, persuade e allow também admitem esse padrão. Compare I asked to leave e I asked him to leave para descobrir quem sai."
+    },
+    {
+      "version": 1,
+      "id": "r-8f6e6f2d234f46cb",
+      "title": "Compare e pratique",
+      "body": "I want them not to worry é possível, mas I don't want them to worry é mais natural no uso cotidiano. Em We asked them not to shout, a negativa antes de to preserva a instrução de evitar barulho. Não transfira o padrão para suggest. Diga I suggest that he wait."
+    }
+  ],
+  "table": [
+    [
+      "want to help",
+      "querer ajudar"
+    ],
+    [
+      "want her to help",
+      "querer que ela ajude"
+    ],
+    [
+      "ask him not to leave",
+      "pedir que ele não saia"
+    ]
+  ],
+  "summary": "Nomeie quem deve agir antes do infinitivo.",
+  "mistakes": [
+    "Evite want that she helps.",
+    "Não use they após asked como objeto."
+  ],
+  "expressions": [
+    "expect someone to",
+    "invite someone to",
+    "encourage a friend to"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-0e1b0f4cd4724398",
+      "en": "She encouraged me to speak.",
+      "pt": "Ela me incentivou a falar."
+    },
+    {
+      "version": 1,
+      "id": "r-e14ea890cf9249ff",
+      "en": "We persuaded Leo to stay.",
+      "pt": "Convencemos Leo a ficar."
+    },
+    {
+      "version": 1,
+      "id": "r-96d204a2fd4844e3",
+      "en": "This enables us to vote.",
+      "pt": "Isso nos permite votar."
+    },
+    {
+      "version": 1,
+      "id": "r-6dcfda708a014512",
+      "en": "They require us to sign.",
+      "pt": "Exigem que assinemos."
+    },
+    {
+      "version": 1,
+      "id": "r-2749c010840d4e14",
+      "en": "Jo coached us to speak clearly.",
+      "pt": "Jo nos treinou para falar com clareza."
+    },
+    {
+      "version": 1,
+      "id": "r-7709de4072e04f04",
+      "en": "She authorized him to sign.",
+      "pt": "Autorizou que ele assinasse."
+    },
+    {
+      "version": 1,
+      "id": "r-6d6ebf6591aa4527",
+      "en": "They assigned me to check names.",
+      "pt": "Encarregaram-me de conferir nomes."
+    },
+    {
+      "version": 1,
+      "id": "r-75a83b1b4e154af7",
+      "en": "I expect her to reply.",
+      "pt": "Espero que ela responda."
+    },
+    {
+      "version": 1,
+      "id": "r-166047afb54c46a2",
+      "en": "He challenged me to race.",
+      "pt": "Ele me desafiou a correr."
+    },
+    {
+      "version": 1,
+      "id": "r-cdc81ebfc65f4657",
+      "en": "They advised us to rest.",
+      "pt": "Aconselharam que descansássemos."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-1875e582e2774db4",
+      "level": "B1",
+      "en": "encourage",
+      "pt": "incentivar",
+      "definition": "Dar apoio a uma ação.",
+      "pronunciation": "in-câ-ridj",
+      "ipa": "/ɪnˈkɜrɪdʒ/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-0e1b0f4cd4724398",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "encourage"
+      ],
+      "collocation": "encourage participation",
+      "usage": "Dar apoio a uma ação.",
+      "error": "Use objeto antes de to.",
+      "tts": "encourage"
+    },
+    {
+      "version": 1,
+      "id": "r-9a4392a3f22f4e34",
+      "level": "B1",
+      "en": "persuade",
+      "pt": "convencer",
+      "definition": "Levar alguém a aceitar.",
+      "pronunciation": "per-suêid",
+      "ipa": "/pərˈsweɪd/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-e14ea890cf9249ff",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "persuade"
+      ],
+      "collocation": "persuade a friend",
+      "usage": "Levar alguém a aceitar.",
+      "error": "Use to antes da ação.",
+      "tts": "persuade"
+    },
+    {
+      "version": 1,
+      "id": "r-296b9e5b2c6b463a",
+      "level": "B1",
+      "en": "enable",
+      "pt": "possibilitar",
+      "definition": "Criar condições.",
+      "pronunciation": "i-nêi-bal",
+      "ipa": "/ɪˈneɪbəl/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-96d204a2fd4844e3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "enable"
+      ],
+      "collocation": "enable access",
+      "usage": "Criar condições.",
+      "error": "Use objeto antes de to.",
+      "tts": "enable"
+    },
+    {
+      "version": 1,
+      "id": "r-b57b03c952b749b8",
+      "level": "B1",
+      "en": "require",
+      "pt": "exigir",
+      "definition": "Tornar obrigatório.",
+      "pronunciation": "ri-cuái-er",
+      "ipa": "/rɪˈkwaɪər/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-6dcfda708a014512",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "require"
+      ],
+      "collocation": "require payment",
+      "usage": "Tornar obrigatório.",
+      "error": "Não confunda com request.",
+      "tts": "require"
+    },
+    {
+      "version": 1,
+      "id": "r-14893ef8bee84840",
+      "level": "B1",
+      "en": "coach",
+      "pt": "orientar",
+      "definition": "Treinar com orientação.",
+      "pronunciation": "côutch",
+      "ipa": "/koʊtʃ/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-2749c010840d4e14",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "coach"
+      ],
+      "collocation": "coach a team",
+      "usage": "Treinar com orientação.",
+      "error": "Aqui é verbo.",
+      "tts": "coach"
+    },
+    {
+      "version": 1,
+      "id": "r-2196df21922f4586",
+      "level": "B1",
+      "en": "authorize",
+      "pt": "autorizar",
+      "definition": "Dar permissão formal.",
+      "pronunciation": "ó-tha-raiz",
+      "ipa": "/ˈɔθəraɪz/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-7709de4072e04f04",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "authorize"
+      ],
+      "collocation": "authorize payment",
+      "usage": "Dar permissão formal.",
+      "error": "Authorise também ocorre.",
+      "tts": "authorize"
+    },
+    {
+      "version": 1,
+      "id": "r-17a8d161bf524365",
+      "level": "B1",
+      "en": "assign",
+      "pt": "atribuir",
+      "definition": "Distribuir tarefa.",
+      "pronunciation": "a-sáin",
+      "ipa": "/əˈsaɪn/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-6d6ebf6591aa4527",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assign"
+      ],
+      "collocation": "assign a task",
+      "usage": "Distribuir tarefa.",
+      "error": "G não soa.",
+      "tts": "assign"
+    },
+    {
+      "version": 1,
+      "id": "r-e9c484f6f16b4f59",
+      "level": "B1",
+      "en": "expect",
+      "pt": "esperar",
+      "definition": "Considerar provável ou exigível.",
+      "pronunciation": "ik-spéct",
+      "ipa": "/ɪkˈspɛkt/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-75a83b1b4e154af7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "expect"
+      ],
+      "collocation": "expect results",
+      "usage": "Considerar provável ou exigível.",
+      "error": "Não significa aguardar fisicamente.",
+      "tts": "expect"
+    },
+    {
+      "version": 1,
+      "id": "r-eb8b8873c60f40da",
+      "level": "B1",
+      "en": "challenge",
+      "pt": "desafiar",
+      "definition": "Propor desafio.",
+      "pronunciation": "tché-lindj",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-166047afb54c46a2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "challenge"
+      ],
+      "collocation": "challenge a rival",
+      "usage": "Propor desafio.",
+      "error": "Use to para o verbo seguinte.",
+      "tts": "challenge"
+    },
+    {
+      "version": 1,
+      "id": "r-904a03bf8199485a",
+      "level": "B1",
+      "en": "advise",
+      "pt": "aconselhar",
+      "definition": "Recomendar ação.",
+      "pronunciation": "ad-váiz",
+      "ipa": "/ədˈvaɪz/",
+      "pos": "verbo",
+      "category": "Object + Infinitive",
+      "example": "r-cdc81ebfc65f4657",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "advise"
+      ],
+      "collocation": "advise caution",
+      "usage": "Recomendar ação.",
+      "error": "Advice é substantivo.",
+      "tts": "advise"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-6631ce0624c54c05",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-1875e582e2774db4",
+      "example": "r-0e1b0f4cd4724398",
+      "front": "encourage",
+      "back": "incentivar",
+      "category": "Object + Infinitive",
+      "why": "Dar apoio a uma ação."
+    },
+    {
+      "version": 1,
+      "id": "r-532741412c844cc3",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-9a4392a3f22f4e34",
+      "example": "r-e14ea890cf9249ff",
+      "front": "persuade",
+      "back": "convencer",
+      "category": "Object + Infinitive",
+      "why": "Levar alguém a aceitar."
+    },
+    {
+      "version": 1,
+      "id": "r-b95b3ae3f8a64c0c",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-296b9e5b2c6b463a",
+      "example": "r-96d204a2fd4844e3",
+      "front": "enable",
+      "back": "possibilitar",
+      "category": "Object + Infinitive",
+      "why": "Criar condições."
+    },
+    {
+      "version": 1,
+      "id": "r-201695614a1b4e75",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-b57b03c952b749b8",
+      "example": "r-6dcfda708a014512",
+      "front": "require",
+      "back": "exigir",
+      "category": "Object + Infinitive",
+      "why": "Tornar obrigatório."
+    },
+    {
+      "version": 1,
+      "id": "r-68be783941d940bb",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-14893ef8bee84840",
+      "example": "r-2749c010840d4e14",
+      "front": "coach",
+      "back": "orientar",
+      "category": "Object + Infinitive",
+      "why": "Treinar com orientação."
+    },
+    {
+      "version": 1,
+      "id": "r-0df35bcb5ba3435a",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-2196df21922f4586",
+      "example": "r-7709de4072e04f04",
+      "front": "authorize",
+      "back": "autorizar",
+      "category": "Object + Infinitive",
+      "why": "Dar permissão formal."
+    },
+    {
+      "version": 1,
+      "id": "r-537fcce95ee24133",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-17a8d161bf524365",
+      "example": "r-6d6ebf6591aa4527",
+      "front": "assign",
+      "back": "atribuir",
+      "category": "Object + Infinitive",
+      "why": "Distribuir tarefa."
+    },
+    {
+      "version": 1,
+      "id": "r-35b6b24c85ca4e35",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-e9c484f6f16b4f59",
+      "example": "r-75a83b1b4e154af7",
+      "front": "expect",
+      "back": "esperar",
+      "category": "Object + Infinitive",
+      "why": "Considerar provável ou exigível."
+    },
+    {
+      "version": 1,
+      "id": "r-a7e0d8fba7784386",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-eb8b8873c60f40da",
+      "example": "r-166047afb54c46a2",
+      "front": "challenge",
+      "back": "desafiar",
+      "category": "Object + Infinitive",
+      "why": "Propor desafio."
+    },
+    {
+      "version": 1,
+      "id": "r-30a3d8f4936f4bd5",
+      "level": "B1",
+      "lesson": "b1-u13-object",
+      "word": "r-904a03bf8199485a",
+      "example": "r-cdc81ebfc65f4657",
+      "front": "advise",
+      "back": "aconselhar",
+      "category": "Object + Infinitive",
+      "why": "Recomendar ação."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-d224a7fc46a045b0",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escolha",
+      "prompt": "I want ___ to speak.",
+      "difficulty": 2,
+      "options": [
+        "she",
+        "her",
+        "hers"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-56954983fa2b47b4",
+        "value": "her",
+        "variants": [],
+        "why": "Objeto feminino."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "object",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-dde4349253454ee7",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escolha",
+      "prompt": "She encouraged us ___ again.",
+      "difficulty": 2,
+      "options": [
+        "try",
+        "trying",
+        "to try"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e927abef4c78453f",
+        "value": "to try",
+        "variants": [],
+        "why": "Encourage mais objeto e to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "object",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2f4df18b176b4ab2",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escolha",
+      "prompt": "I asked Leo to wait. Who waits?",
+      "difficulty": 2,
+      "options": [
+        "Leo",
+        "I",
+        "Nobody"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-731ca3bb2f934775",
+        "value": "Leo",
+        "variants": [],
+        "why": "Objeto realiza ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "object",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b6523ac8e4274432",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escolha",
+      "prompt": "We expect them to ___.",
+      "difficulty": 2,
+      "options": [
+        "listened",
+        "listens",
+        "listen"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-56519cf31bdf4198",
+        "value": "listen",
+        "variants": [],
+        "why": "Base após to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "object",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4f4ff203ece34cf9",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escolha",
+      "prompt": "Which asks someone else to leave?",
+      "difficulty": 2,
+      "options": [
+        "I asked to leave.",
+        "I asked him to leave.",
+        "I left."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-bc8b4951a6de483f",
+        "value": "I asked him to leave.",
+        "variants": [],
+        "why": "Him é agente de leave."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "object",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f422ed017281499f",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Lacuna",
+      "prompt": "They want ___ (we) to lead.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f4dff2483f7f4fb9",
+        "value": "us",
+        "variants": [],
+        "why": "Objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "object",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f649ff7cdd954d2d",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Lacuna",
+      "prompt": "We expect ___ (he) to agree.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-49b54de90f1a4578",
+        "value": "him",
+        "variants": [],
+        "why": "Pronome objeto."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "object",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18c7fd17c5954440",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Lacuna",
+      "prompt": "She invited them ___ join. Use infinitivo.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-de1302371b994205",
+        "value": "to",
+        "variants": [],
+        "why": "Invite pede to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "object",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6a6d5f67ca24acd",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Lacuna",
+      "prompt": "They asked me ___ to interrupt. Use negação.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3a77a15b771a4989",
+        "value": "not",
+        "variants": [],
+        "why": "Negue a ação."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "object",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-40ea5a33ffe74b0f",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escrita",
+      "prompt": "Substitua Alice por pronome — I need Alice to call.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b01d406986fd446c",
+        "value": "I need her to call.",
+        "variants": [],
+        "why": "Objeto feminino."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "object",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-96200b7c17cf4c6b",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escrita",
+      "prompt": "Inclua Ben como agente de help — I want to help.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2816d202f7534e2e",
+        "value": "I want Ben to help.",
+        "variants": [],
+        "why": "Ben antes de to."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "object",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b80a393fca994080",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Escrita",
+      "prompt": "Corrija — She wants they to stay.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c45e6f3ee6734af0",
+        "value": "She wants them to stay.",
+        "variants": [],
+        "why": "Use objeto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "object",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc1774a35ca64971",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Tradução",
+      "prompt": "Traduza com expect — Espero que você vença.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b7ae9d8c4ac24d39",
+        "value": "I expect you to win.",
+        "variants": [],
+        "why": "You antes de to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "object",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4ecf6bb645a748ed",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Tradução",
+      "prompt": "Traduza — We invited her to speak.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f310ca0daf504801",
+        "value": "Nós a convidamos para falar.",
+        "variants": [
+          "Convidamos ela para falar.",
+          "Convidamo-la para falar."
+        ],
+        "why": "Her é convidada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "object",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82754ea753034830",
+      "level": "B1",
+      "unit": "b1-u13",
+      "lesson": "b1-u13-object",
+      "kind": "Tradução",
+      "prompt": "Traduza com ask — Pedi que ele esperasse.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bdc820a639014388",
+        "value": "I asked him to wait.",
+        "variants": [],
+        "why": "Objeto him."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "object",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-95590124781443f1",
+    "en": "The coordinator encouraged us to share our ideas but asked the visitors not to interrupt the discussion.",
+    "pt": "A coordenadora nos incentivou a compartilhar ideias, mas pediu aos visitantes que não interrompessem a discussão."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-41c73c714f1547a4",
+    "level": "B1",
+    "title": "Two tasks",
+    "en": "The director asked me to contact the speakers and wanted Luis to prepare the hall. Luis persuaded his sister to help him, so they finished before I made my last call.",
+    "pt": "A diretora me pediu que contatasse os palestrantes e queria que Luis preparasse o salão. Luis convenceu a irmã a ajudar, então terminaram antes da minha última ligação.",
+    "question": "Quem ajudou Luis?",
+    "answer": {
+      "version": 1,
+      "id": "r-3468e080996a4f51",
+      "value": "A irmã dele.",
+      "variants": [
+        "A irmã de Luis.",
+        "A irmã."
+      ],
+      "why": "His sister é objeto de persuaded."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "His sister é objeto de persuaded.",
+    "minutes": 1,
+    "vocabulary": [
+      "encourage",
+      "persuade",
+      "enable",
+      "require",
+      "coach",
+      "authorize",
+      "assign",
+      "expect",
+      "challenge",
+      "advise"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-38944db82bd4433a",
+    "level": "B1",
+    "en": "Maya expects Theo to bring the chairs and wants us to arrange the tables.",
+    "pt": "Maya espera que Theo traga as cadeiras e quer que organizemos as mesas.",
+    "question": "Quem deve trazer as cadeiras?",
+    "answer": {
+      "version": 1,
+      "id": "r-907fcf80e0ed41c4",
+      "value": "Theo.",
+      "variants": [],
+      "why": "Theo precede to bring."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a892b5110e66402b",
+    "level": "B1",
+    "prompt": "Delegue duas tarefas a pessoas diferentes.",
+    "en": "I need Jo to cook and Ben to serve.",
+    "pt": "Preciso que Jo cozinhe e Ben sirva.",
+    "criteria": [
+      "Nomeie agentes",
+      "Use to"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "encourage",
+      "persuade",
+      "enable",
+      "require",
+      "coach",
+      "authorize",
+      "assign",
+      "expect",
+      "challenge",
+      "advise"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-b7cc8e1b9d5f4b89",
+    "level": "B1",
+    "context": "Ensaio",
+    "objective": "Identificar o agente;Fazer pedidos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-39bcd9a4aaec4567",
+        "en": "What do you want me to do?",
+        "pt": "O que quer que eu faça?",
+        "speaker": "A",
+        "next": [
+          "r-e84336e4eae74bd0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e84336e4eae74bd0",
+        "en": "I want you to read first.",
+        "pt": "Quero que leia primeiro.",
+        "speaker": "B",
+        "next": [
+          "r-6f7980ab649f4fd6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6f7980ab649f4fd6",
+        "en": "And Eva?",
+        "pt": "E Eva?",
+        "speaker": "A",
+        "next": [
+          "r-00ca3350640744d2"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-00ca3350640744d2",
+        "en": "I'd like her to listen.",
+        "pt": "Quero que ela escute.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u13-object-exam",
+    "level": "B1",
+    "target": "b1-u13-object",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-c6bef0d4db7a42ea",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — I expect ___ (they) to finish.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ac7404df25ab4239",
+          "value": "them",
+          "variants": [],
+          "why": "Objeto plural."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a3b151d6ce1e42a9",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer incentivar com e?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-496a8b403de04722",
+          "value": "encourage",
+          "variants": [],
+          "why": "Dar apoio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8885df3666cc4dd3",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "He asked us to call Mia. Quem deve ligar?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c11c4fb3b855448e",
+          "value": "Nós.",
+          "variants": [
+            "A gente."
+          ],
+          "why": "Us realiza call."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fdd6cc77555444a2",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Peça que Sara cuide das entradas com want.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-14971cd677294932",
+          "value": "I want Sara to handle the tickets.",
+          "variants": [],
+          "why": "Sara antes de to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a4880b2a1e7f4a8e",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They need me to stay.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c4e1ae3fadfe4d0f",
+          "value": "Precisam que eu fique.",
+          "variants": [
+            "Eles precisam que eu fique."
+          ],
+          "why": "Me realiza stay."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e2c638c571684683",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem deve preparar café?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-46a06346bff84542",
+          "value": "Nina.",
+          "variants": [
+            "A Nina."
+          ],
+          "why": "Nina precede to make."
+        },
+        "source": "I want Tom to serve lunch and Nina to make coffee."
+      },
+      {
+        "version": 1,
+        "id": "r-3f640a4fe6874e49",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Conte quem incentivou você a estudar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-5baf830716b3408b",
+          "value": "My aunt encouraged me to study.",
+          "variants": [],
+          "why": "Use objeto e infinitivo."
+        }
+      }
+    ]
+  }
+}

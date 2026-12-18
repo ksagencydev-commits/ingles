@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b2-u06-personal",
+  "level": "B2",
+  "unit": "b2-u06",
+  "title": "Personal Passive",
+  "pt": "Quem aparece no relato",
+  "objectives": [
+    "Destacar o tema relatado",
+    "Distinguir simultaneidade de anterioridade"
+  ],
+  "requires": [
+    "b2-u06-impersonal"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d1710a8d7d044185",
+      "title": "Para que serve",
+      "body": "It is believed that Jo lives abroad can become Jo is believed to live abroad. The person becomes the grammatical subject of the report. Em português, acredita-se que Jo more no exterior costuma soar mais natural."
+    },
+    {
+      "version": 1,
+      "id": "r-1f4f2c406d044033",
+      "title": "Como usar",
+      "body": "Choose the infinitive by comparing event time with reporting time. Jo is said to be working refers to an ongoing process. Jo is said to have resigned places the resignation before the current report. Em The doors are expected to open, o evento ainda pode estar no futuro."
+    },
+    {
+      "version": 1,
+      "id": "r-eee2f2df67d84e8d",
+      "title": "Compare e pratique",
+      "body": "If the reported action itself is passive, combine the forms carefully. The painting is believed to have been stolen. Acredita-se que o quadro tenha sido roubado. Evite acrescentar that depois de is believed quando o nome já é sujeito dessa estrutura."
+    }
+  ],
+  "table": [
+    [
+      "state",
+      "He is thought to live here."
+    ],
+    [
+      "ongoing",
+      "He is said to be working."
+    ],
+    [
+      "earlier",
+      "He is said to have left."
+    ]
+  ],
+  "summary": "Use the infinitive to locate the reported event relative to the report.",
+  "mistakes": [
+    "Evite He is said that.",
+    "Use have left para partida anterior."
+  ],
+  "expressions": [
+    "is thought to",
+    "are expected to"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-290147adb9f64b23",
+      "en": "The two events are suspected to be linked.",
+      "pt": "Suspeita-se de ligação entre os eventos."
+    },
+    {
+      "version": 1,
+      "id": "r-ea315713144542a9",
+      "en": "The key is presumed to be lost.",
+      "pt": "Presume-se que a chave esteja perdida."
+    },
+    {
+      "version": 1,
+      "id": "r-0b2e238c25ee4415",
+      "en": "The source is considered reliable.",
+      "pt": "A fonte é considerada confiável."
+    },
+    {
+      "version": 1,
+      "id": "r-9f350ea8a98542ee",
+      "en": "The archive is said to have survived.",
+      "pt": "Dizem que o arquivo sobreviveu."
+    },
+    {
+      "version": 1,
+      "id": "r-654ef3ef161342f0",
+      "en": "The diary is thought to have vanished.",
+      "pt": "Acredita-se que o diário sumiu."
+    },
+    {
+      "version": 1,
+      "id": "r-0addc291f01d4bab",
+      "en": "The custom is believed to originate in Wales.",
+      "pt": "Acredita-se que o costume venha do País de Gales."
+    },
+    {
+      "version": 1,
+      "id": "r-0aaca1968a574fab",
+      "en": "The artifact is thought to be ancient.",
+      "pt": "Acredita-se que o artefato seja antigo."
+    },
+    {
+      "version": 1,
+      "id": "r-d327b528f9eb4bb3",
+      "en": "The manuscript is said to be missing.",
+      "pt": "Dizem que o manuscrito desapareceu."
+    },
+    {
+      "version": 1,
+      "id": "r-f43ddd325572428b",
+      "en": "Ownership is expected to change.",
+      "pt": "Espera-se mudança de proprietário."
+    },
+    {
+      "version": 1,
+      "id": "r-081dd49bd7cf4897",
+      "en": "Its authenticity is believed to be uncertain.",
+      "pt": "Acredita-se que sua autenticidade seja incerta."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-f058e3ef14674f6c",
+      "level": "B2",
+      "en": "suspect",
+      "pt": "suspeitar",
+      "definition": "Considerar hipótese.",
+      "pronunciation": "sa-spéct",
+      "ipa": "/səˈspɛkt/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-290147adb9f64b23",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "suspect"
+      ],
+      "collocation": "suspect a link",
+      "usage": "Considerar hipótese.",
+      "error": "Como verbo acento final.",
+      "tts": "suspect"
+    },
+    {
+      "version": 1,
+      "id": "r-0d2879c7e870466e",
+      "level": "B2",
+      "en": "presume",
+      "pt": "presumir",
+      "definition": "Aceitar provisoriamente.",
+      "pronunciation": "pri-zúm",
+      "ipa": "/prɪˈzuːm/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-ea315713144542a9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "presume"
+      ],
+      "collocation": "presume something",
+      "usage": "Aceitar provisoriamente.",
+      "error": "Não indica prova.",
+      "tts": "presume"
+    },
+    {
+      "version": 1,
+      "id": "r-313c6bed3b124b2b",
+      "level": "B2",
+      "en": "consider",
+      "pt": "considerar",
+      "definition": "Avaliar sob certo aspecto.",
+      "pronunciation": "can-sí-der",
+      "ipa": "/kənˈsɪdər/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-0b2e238c25ee4415",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "consider"
+      ],
+      "collocation": "consider reliable",
+      "usage": "Avaliar sob certo aspecto.",
+      "error": "Não use consider as automaticamente.",
+      "tts": "consider"
+    },
+    {
+      "version": 1,
+      "id": "r-35de0ff2c0c34156",
+      "level": "B2",
+      "en": "survive",
+      "pt": "sobreviver",
+      "definition": "Continuar existindo.",
+      "pronunciation": "ser-váiv",
+      "ipa": "/sərˈvaɪv/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-9f350ea8a98542ee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "survive"
+      ],
+      "collocation": "survive a fire",
+      "usage": "Continuar existindo.",
+      "error": "Sem to antes do objeto.",
+      "tts": "survive"
+    },
+    {
+      "version": 1,
+      "id": "r-f8e52552c4db4d7c",
+      "level": "B2",
+      "en": "vanish",
+      "pt": "desaparecer",
+      "definition": "Sumir de vista.",
+      "pronunciation": "vé-nish",
+      "ipa": "/ˈvænɪʃ/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-654ef3ef161342f0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "vanish"
+      ],
+      "collocation": "vanish overnight",
+      "usage": "Sumir de vista.",
+      "error": "Não pede objeto.",
+      "tts": "vanish"
+    },
+    {
+      "version": 1,
+      "id": "r-0c4e9b4f69754c85",
+      "level": "B2",
+      "en": "originate",
+      "pt": "originar-se",
+      "definition": "Ter origem.",
+      "pronunciation": "a-rí-dja-neit",
+      "ipa": "/əˈrɪdʒəneɪt/",
+      "pos": "verbo",
+      "category": "Personal Passive",
+      "example": "r-0addc291f01d4bab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "originate"
+      ],
+      "collocation": "originate in",
+      "usage": "Ter origem.",
+      "error": "Use in com local.",
+      "tts": "originate"
+    },
+    {
+      "version": 1,
+      "id": "r-41987618dc8f4d42",
+      "level": "B2",
+      "en": "artifact",
+      "pt": "artefato",
+      "definition": "Objeto produzido por pessoas.",
+      "pronunciation": "ár-ta-féct",
+      "ipa": "/ˈɑrtəfækt/",
+      "pos": "substantivo",
+      "category": "Personal Passive",
+      "example": "r-0aaca1968a574fab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "artifact"
+      ],
+      "collocation": "ancient artifact",
+      "usage": "Objeto produzido por pessoas.",
+      "error": "No Reino Unido também artefact.",
+      "tts": "artifact"
+    },
+    {
+      "version": 1,
+      "id": "r-25dee2f6bc184f85",
+      "level": "B2",
+      "en": "manuscript",
+      "pt": "manuscrito",
+      "definition": "Texto original.",
+      "pronunciation": "mén-iu-script",
+      "ipa": "/ˈmænjəskrɪpt/",
+      "pos": "substantivo",
+      "category": "Personal Passive",
+      "example": "r-d327b528f9eb4bb3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "manuscript"
+      ],
+      "collocation": "rare manuscript",
+      "usage": "Texto original.",
+      "error": "Não é necessariamente impresso.",
+      "tts": "manuscript"
+    },
+    {
+      "version": 1,
+      "id": "r-c4646b7428694fb3",
+      "level": "B2",
+      "en": "ownership",
+      "pt": "propriedade",
+      "definition": "Condição de ser dono.",
+      "pronunciation": "ôu-ner-ship",
+      "ipa": "/ˈoʊnərʃɪp/",
+      "pos": "substantivo",
+      "category": "Personal Passive",
+      "example": "r-f43ddd325572428b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ownership"
+      ],
+      "collocation": "change of ownership",
+      "usage": "Condição de ser dono.",
+      "error": "Não confunda com objeto físico.",
+      "tts": "ownership"
+    },
+    {
+      "version": 1,
+      "id": "r-93b09f00983e4d39",
+      "level": "B2",
+      "en": "authenticity",
+      "pt": "autenticidade",
+      "definition": "Qualidade de ser autêntico.",
+      "pronunciation": "o-ten-tí-sa-ti",
+      "ipa": "/ˌɔθɛnˈtɪsəti/",
+      "pos": "substantivo",
+      "category": "Personal Passive",
+      "example": "r-081dd49bd7cf4897",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "authenticity"
+      ],
+      "collocation": "confirm authenticity",
+      "usage": "Qualidade de ser autêntico.",
+      "error": "Não é autoridade.",
+      "tts": "authenticity"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-81a422957d7b4317",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-f058e3ef14674f6c",
+      "example": "r-290147adb9f64b23",
+      "front": "suspect",
+      "back": "suspeitar",
+      "category": "Personal Passive",
+      "why": "Considerar hipótese."
+    },
+    {
+      "version": 1,
+      "id": "r-acd3bdcec7434a98",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-0d2879c7e870466e",
+      "example": "r-ea315713144542a9",
+      "front": "presume",
+      "back": "presumir",
+      "category": "Personal Passive",
+      "why": "Aceitar provisoriamente."
+    },
+    {
+      "version": 1,
+      "id": "r-6280406dd11f47fb",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-313c6bed3b124b2b",
+      "example": "r-0b2e238c25ee4415",
+      "front": "consider",
+      "back": "considerar",
+      "category": "Personal Passive",
+      "why": "Avaliar sob certo aspecto."
+    },
+    {
+      "version": 1,
+      "id": "r-f28400da8e964e4d",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-35de0ff2c0c34156",
+      "example": "r-9f350ea8a98542ee",
+      "front": "survive",
+      "back": "sobreviver",
+      "category": "Personal Passive",
+      "why": "Continuar existindo."
+    },
+    {
+      "version": 1,
+      "id": "r-53d9545e918d4663",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-f8e52552c4db4d7c",
+      "example": "r-654ef3ef161342f0",
+      "front": "vanish",
+      "back": "desaparecer",
+      "category": "Personal Passive",
+      "why": "Sumir de vista."
+    },
+    {
+      "version": 1,
+      "id": "r-2a78f1b9c83d458f",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-0c4e9b4f69754c85",
+      "example": "r-0addc291f01d4bab",
+      "front": "originate",
+      "back": "originar-se",
+      "category": "Personal Passive",
+      "why": "Ter origem."
+    },
+    {
+      "version": 1,
+      "id": "r-925852038c2545df",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-41987618dc8f4d42",
+      "example": "r-0aaca1968a574fab",
+      "front": "artifact",
+      "back": "artefato",
+      "category": "Personal Passive",
+      "why": "Objeto produzido por pessoas."
+    },
+    {
+      "version": 1,
+      "id": "r-67039faed632475c",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-25dee2f6bc184f85",
+      "example": "r-d327b528f9eb4bb3",
+      "front": "manuscript",
+      "back": "manuscrito",
+      "category": "Personal Passive",
+      "why": "Texto original."
+    },
+    {
+      "version": 1,
+      "id": "r-621574fdee6b46f3",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-c4646b7428694fb3",
+      "example": "r-f43ddd325572428b",
+      "front": "ownership",
+      "back": "propriedade",
+      "category": "Personal Passive",
+      "why": "Condição de ser dono."
+    },
+    {
+      "version": 1,
+      "id": "r-1e046bc69fbe4d2b",
+      "level": "B2",
+      "lesson": "b2-u06-personal",
+      "word": "r-93b09f00983e4d39",
+      "example": "r-081dd49bd7cf4897",
+      "front": "authenticity",
+      "back": "autenticidade",
+      "category": "Personal Passive",
+      "why": "Qualidade de ser autêntico."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-3ba9be77b7624992",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escolha",
+      "prompt": "The author is said ___ abroad.",
+      "difficulty": 3,
+      "options": [
+        "that lives",
+        "to live",
+        "lives"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ded1dd64463f4799",
+        "value": "to live",
+        "variants": [],
+        "why": "Infinitivo simples."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "personal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-89ea518c2f3940db",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escolha",
+      "prompt": "They left last year. They are believed ___ last year.",
+      "difficulty": 3,
+      "options": [
+        "to leave",
+        "to have left",
+        "to be leaving"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b01510b005a143f0",
+        "value": "to have left",
+        "variants": [],
+        "why": "Partida anterior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "personal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-47fdef26c5544e9d",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escolha",
+      "prompt": "The team is reported ___ right now.",
+      "difficulty": 3,
+      "options": [
+        "to be travelling",
+        "that travel",
+        "to have travelled yesterday"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-7822ce9e03574794",
+        "value": "to be travelling",
+        "variants": [],
+        "why": "Processo atual."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "personal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26bc3e52089c4eda",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escolha",
+      "prompt": "The painting is believed ___ in 1900. Use passive theft.",
+      "difficulty": 3,
+      "options": [
+        "to have stolen",
+        "to steal",
+        "to have been stolen"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b7465fff1f394899",
+        "value": "to have been stolen",
+        "variants": [],
+        "why": "Evento anterior passivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "personal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b784421a81604cb5",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escolha",
+      "prompt": "The doors ___ expected to open soon.",
+      "difficulty": 3,
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-82616e86bd53444a",
+        "value": "are",
+        "variants": [],
+        "why": "Plural."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "personal",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5c2a218d10f84011",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Lacuna",
+      "prompt": "She is said to have ___ (win) twice.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-19e4384b54714f34",
+        "value": "won",
+        "variants": [],
+        "why": "Particípio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "personal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3763101575264698",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Lacuna",
+      "prompt": "The books are thought ___ (be, inclua to) rare.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-48cb427b1b7e4509",
+        "value": "to be",
+        "variants": [],
+        "why": "Estado."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "personal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-af70c19751b244d4",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Lacuna",
+      "prompt": "He is reported to be ___ (study) abroad.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-02b098ed42064399",
+        "value": "studying",
+        "variants": [],
+        "why": "Processo simultâneo."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "personal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-47816b2465ae4380",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Lacuna",
+      "prompt": "The vase is believed to have been ___ (break).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f839c8c75e60482b",
+        "value": "broken",
+        "variants": [],
+        "why": "Passiva anterior."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "personal",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-925761b8679044cd",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escrita",
+      "prompt": "Begin with Jo — It is said that Jo lives in Rome.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7201a2bfd2504706",
+        "value": "Jo is said to live in Rome.",
+        "variants": [],
+        "why": "Estado simultâneo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "personal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-60bb2e3cc905479f",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escrita",
+      "prompt": "Begin with The team — It is believed that the team left yesterday.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7644ad95f5774bde",
+        "value": "The team is believed to have left yesterday.",
+        "variants": [],
+        "why": "Anterioridade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "personal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9db853e250a941dd",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Escrita",
+      "prompt": "Begin with It — Mia is thought to be ill.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-53e6cb325847421a",
+        "value": "It is thought that Mia is ill.",
+        "variants": [],
+        "why": "Volte à impessoal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "personal",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8dae27acf424806",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Tradução",
+      "prompt": "Traduza com Personal Passive — Dizem que ela trabalha aqui.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fc4f6e58639e48c7",
+        "value": "She is said to work here.",
+        "variants": [],
+        "why": "Infinitivo simples."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "personal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0c8e206dfbb04ab3",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Tradução",
+      "prompt": "Traduza — He is believed to have resigned.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5c778319917740cc",
+        "value": "Acredita-se que ele tenha renunciado.",
+        "variants": [
+          "Acredita-se que ele renunciou.",
+          "Acredita-se que ele tenha pedido demissão."
+        ],
+        "why": "Ação anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "personal",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f73fd0a2cfac4216",
+      "level": "B2",
+      "unit": "b2-u06",
+      "lesson": "b2-u06-personal",
+      "kind": "Tradução",
+      "prompt": "Traduza com expected — Espera-se que os preços caiam.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a0cbcf4e75f64375",
+        "value": "Prices are expected to fall.",
+        "variants": [
+          "Prices are expected to drop."
+        ],
+        "why": "Infinitivo para previsão."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "personal",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b1134b66842d44e6",
+    "en": "The manuscript is thought to have been copied in Spain. Its author is believed to have lived in Portugal at the time.",
+    "pt": "Acredita-se que o manuscrito tenha sido copiado na Espanha. Acredita-se que seu autor morasse em Portugal na época."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-8f139a98c45d44df",
+    "level": "B2",
+    "title": "A lost painting",
+    "en": "The portrait is believed to have disappeared in 1940. A recently discovered copy is now being examined. The original is thought to be in a private collection, but no owner has come forward.",
+    "pt": "Acredita-se que o retrato desapareceu em 1940. Uma cópia descoberta recentemente está sendo examinada. Acredita-se que o original esteja num acervo particular, mas nenhum dono se apresentou.",
+    "question": "What is being examined?",
+    "answer": {
+      "version": 1,
+      "id": "r-7b3374258d6c4257",
+      "value": "A copy.",
+      "variants": [
+        "The copy.",
+        "Copy.",
+        "Uma cópia."
+      ],
+      "why": "O original continua sem localização confirmada."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "O original continua sem localização confirmada.",
+    "minutes": 1,
+    "vocabulary": [
+      "suspect",
+      "presume",
+      "consider",
+      "survive",
+      "vanish",
+      "originate",
+      "artifact",
+      "manuscript",
+      "ownership",
+      "authenticity"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-3e29d66b10b24b17",
+    "level": "B2",
+    "en": "The artist is said to have moved to Paris in May and is now believed to be working in Lyon.",
+    "pt": "Dizem que o artista se mudou para Paris em maio e agora acreditam que trabalhe em Lyon.",
+    "question": "Where is the artist thought to be working now?",
+    "answer": {
+      "version": 1,
+      "id": "r-f2ea5381c73848a2",
+      "value": "Lyon.",
+      "variants": [
+        "In Lyon."
+      ],
+      "why": "O processo atual está ligado a Lyon."
+    },
+    "seconds": 13,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2c1feeecb6e947be",
+    "level": "B2",
+    "prompt": "Report a past event and a current state without naming the source.",
+    "en": "The author is said to have retired and is believed to live abroad.",
+    "pt": "Dizem que a autora se aposentou e acreditam que more fora.",
+    "criteria": [
+      "Infinitivo perfeito",
+      "Estado presente"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "suspect",
+      "presume",
+      "consider",
+      "survive",
+      "vanish",
+      "originate",
+      "artifact",
+      "manuscript",
+      "ownership",
+      "authenticity"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-80c7ee37fdec4974",
+    "level": "B2",
+    "context": "Arquivo",
+    "objective": "Destacar o tema relatado;Distinguir simultaneidade de anterioridade",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-10e5e0889ec8414a",
+        "en": "Is the letter genuine?",
+        "pt": "A carta é autêntica?",
+        "speaker": "A",
+        "next": [
+          "r-4f0e9acb1de347c0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4f0e9acb1de347c0",
+        "en": "It's believed to be a copy.",
+        "pt": "Acredita-se que seja uma cópia.",
+        "speaker": "B",
+        "next": [
+          "r-d44a27309a9942fd"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d44a27309a9942fd",
+        "en": "Where's the original?",
+        "pt": "Onde está o original?",
+        "speaker": "A",
+        "next": [
+          "r-6a612af0546e4591"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6a612af0546e4591",
+        "en": "It's thought to have been lost.",
+        "pt": "Acredita-se que tenha se perdido.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u06-personal-exam",
+    "level": "B2",
+    "target": "b2-u06-personal",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-15b21565bb424466",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "The ring is thought to have been ___ (steal).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-68493d71a4a4466c",
+          "value": "stolen",
+          "variants": [],
+          "why": "Particípio passivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-73afbf79f06c4320",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "What noun means the state of owning something?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-226ce0f697404da7",
+          "value": "ownership",
+          "variants": [],
+          "why": "Condição de proprietário."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-31b13005cf7b4225",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Jo is said to have left. Did the reported departure precede the report?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f8411f2fe4f44524",
+          "value": "Yes.",
+          "variants": [
+            "Sim."
+          ],
+          "why": "Infinitivo perfeito marca anterioridade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8ae93821cff64753",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Report an ongoing activity using is believed.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bc52b7c1a9364391",
+          "value": "The actor is believed to be filming abroad.",
+          "variants": [],
+          "why": "Use to be e ing."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-eacdab833c8b4f0f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — They are expected to return.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-be5d8f2de14d4549",
+          "value": "Espera-se que voltem.",
+          "variants": [
+            "Espera-se que eles retornem.",
+            "Espera-se que eles voltem."
+          ],
+          "why": "Expectativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0fda3b1a60774677",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Where is the writer believed to live?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4d80fdce5aa64fc9",
+          "value": "Dublin.",
+          "variants": [
+            "In Dublin."
+          ],
+          "why": "Live indica estado atual."
+        },
+        "source": "She is said to have studied in London but is believed to live in Dublin."
+      },
+      {
+        "version": 1,
+        "id": "r-164726db03324fb9",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explain the difference between to leave and to have left after is expected or is believed.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-62c091ced97742d2",
+          "value": "She is expected to leave points ahead. She is believed to have left reports an earlier event.",
+          "variants": [],
+          "why": "Compare momentos e intenção."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "b1-u18-exam",
+  "level": "B1",
+  "target": "b1-u18",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-6223eda6e88844d2",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija We recommend to check the figures.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-bd7cda95b5a44c6d",
+        "value": "We recommend checking the figures.",
+        "variants": [],
+        "why": "Use ing."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ddab9b5e994e40d5",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer destinatário em inglês?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-6a5ad98e59454334",
+        "value": "recipient",
+        "variants": [],
+        "why": "Quem recebe."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5e00b55157f4446a",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Please confirm by Tuesday. The meeting is Friday. Qual o prazo de confirmação?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-02ddb9beff584b4d",
+        "value": "Terça.",
+        "variants": [
+          "Terça-feira.",
+          "Até terça."
+        ],
+        "why": "By aponta o prazo."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-22b8fb5102744146",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Redija um e-mail sobre uma entrega errada.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2158c02f66bd4288",
+        "value": "Dear team, I ordered a red bag but received a blue one. Could you send a replacement? Kind regards, Mia",
+        "variants": [],
+        "why": "Indique erro e solução."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-c0b5c9ffa0924b14",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza usando rise — As vendas subiram de dez para vinte.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-674e3b17261a4d5f",
+        "value": "Sales rose from ten to twenty.",
+        "variants": [
+          "Sales rose from 10 to 20."
+        ],
+        "why": "From e to indicam extremos."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-667b0fbc6df348eb",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Qual anexo ainda falta?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8fa6edf6bd7947d4",
+        "value": "O relatório.",
+        "variants": [
+          "Relatório."
+        ],
+        "why": "Report virá depois."
+      },
+      "source": "I've attached the chart. I'll send the report later."
+    },
+    {
+      "version": 1,
+      "id": "r-3bb7240e4c274a5d",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Abra uma apresentação e anuncie duas etapas.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d0f24a1b86bc49a3",
+        "value": "Today I'll discuss costs. First I'll show the figures. Then I'll suggest changes.",
+        "variants": [],
+        "why": "Dê tema e sequência."
+      }
+    }
+  ]
+}

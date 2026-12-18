@@ -1,0 +1,82 @@
+{
+  "id": "b1-text-the-unfinished-portrait",
+  "version": 1,
+  "level": "B1",
+  "name": "The Unfinished Portrait",
+  "theme": "Arte",
+  "size": "Muito curto",
+  "counts": [
+    35,
+    36
+  ],
+  "title": "The Unfinished Portrait",
+  "genre": "Crônica",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 35,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-the-unfinished-portrait-60f44da8",
+        "version": 1,
+        "en": "I've been painting my brother's portrait for a month. I've finished the eyes and the mouth, but the hair is still a problem.",
+        "pt": "Estou pintando o retrato do meu irmão há um mês. Já terminei os olhos e a boca, mas o cabelo continua sendo um problema.",
+        "alternatives": [
+          "Estou pintando o retrato do meu irmão há um mês. Já terminei os olhos e a boca, mas o cabelo ainda é um problema."
+        ],
+        "english": [
+          "I have been painting my brother's portrait for a month. I've finished the eyes and the mouth, but the hair is still a problem."
+        ],
+        "synonyms": [
+          [
+            "portrait",
+            "retrato"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "A forma contínua destaca o trabalho em curso. I've finished apresenta resultados parciais."
+      },
+      {
+        "id": "b1-text-the-unfinished-portrait-2f07f6db",
+        "version": 1,
+        "en": "Every time I pick up my brush, he has a different hairstyle.",
+        "pt": "Toda vez que pego o pincel, ele está com um penteado diferente.",
+        "alternatives": [
+          "Sempre que pego o pincel, ele está com um penteado diferente."
+        ],
+        "english": [
+          "Each time I pick up my brush, he has a different hairstyle."
+        ],
+        "synonyms": [
+          [
+            "brush",
+            "pincel"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Pick up descreve a ação de pegar o pincel para retomar o trabalho."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "portrait · retrato",
+    "brush · pincel"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-the-unfinished-portrait-question",
+      "version": 1,
+      "prompt": "Por que o retrato ainda não está pronto?",
+      "value": "O irmão continua mudando o penteado.",
+      "variants": [],
+      "why": "A aparência muda antes que a artista termine o cabelo."
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "id": "b1-u14-contact",
+  "level": "B1",
+  "unit": "b1-u14",
+  "title": "Phrasal Verbs de comunicação",
+  "pt": "Telefonemas e conversas",
+  "objectives": [
+    "Solicitar clareza",
+    "Retomar contato"
+  ],
+  "requires": [
+    "b1-u13-bare"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-3ce00683b24745ac",
+      "title": "Para que serve",
+      "body": "Could you speak up? pede mais volume. Could you slow down? pede menos velocidade. Em ambos, a partícula muda o sentido do verbo e ajuda a resolver um problema específico da conversa."
+    },
+    {
+      "version": 1,
+      "id": "r-e49885008de543c1",
+      "title": "Como usar",
+      "body": "Use call back para retornar uma ligação. I'll call Mia back e I'll call back Mia podem ocorrer, mas com pronome prefira I'll call her back. Se a conexão falhar, diga We got cut off."
+    },
+    {
+      "version": 1,
+      "id": "r-560ddd95a5e448fa",
+      "title": "Compare e pratique",
+      "body": "Hang up descreve encerrar a chamada. Get cut off pode indicar uma interrupção involuntária. Compare I didn't hang up. We got cut off. Pergunte Can you hear me now? ao retomar."
+    }
+  ],
+  "table": [
+    [
+      "volume",
+      "Please speak up."
+    ],
+    [
+      "retorno",
+      "Call me back."
+    ],
+    [
+      "falha",
+      "We got cut off."
+    ]
+  ],
+  "summary": "Identifique o problema antes de pedir uma mudança.",
+  "mistakes": [
+    "Não diga call back me.",
+    "Não confunda falar alto e falar devagar."
+  ],
+  "expressions": [
+    "sorry about that",
+    "can you hear me"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ef324eae72434082",
+      "en": "Could you speak up a little?",
+      "pt": "Poderia falar um pouco mais alto?"
+    },
+    {
+      "version": 1,
+      "id": "r-798151fb4cf842ac",
+      "en": "Please slow down a bit.",
+      "pt": "Fale um pouco mais devagar."
+    },
+    {
+      "version": 1,
+      "id": "r-a6e4816d450948e8",
+      "en": "I'll call you back.",
+      "pt": "Vou te ligar de volta."
+    },
+    {
+      "version": 1,
+      "id": "r-90445c44c3924d9a",
+      "en": "He hung up too soon.",
+      "pt": "Ele desligou cedo demais."
+    },
+    {
+      "version": 1,
+      "id": "r-ec3569bce0434b2d",
+      "en": "We got cut off twice.",
+      "pt": "A ligação caiu duas vezes."
+    },
+    {
+      "version": 1,
+      "id": "r-fb4f4245a03f4753",
+      "en": "You're breaking up again.",
+      "pt": "Sua voz está falhando de novo."
+    },
+    {
+      "version": 1,
+      "id": "r-fa17da72502f48b6",
+      "en": "I couldn't get through to Jo.",
+      "pt": "Não consegui falar com Jo."
+    },
+    {
+      "version": 1,
+      "id": "r-6654eab588484aaa",
+      "en": "Hold on while I check.",
+      "pt": "Aguarde enquanto verifico."
+    },
+    {
+      "version": 1,
+      "id": "r-09115ce624a549a9",
+      "en": "Put me through to sales, please.",
+      "pt": "Passe para vendas, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-262bbfc2edbf4e4c",
+      "en": "Can you pass it on?",
+      "pt": "Pode repassar?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-97c325077d004b97",
+      "level": "B1",
+      "en": "speak up",
+      "pt": "falar mais alto",
+      "definition": "Aumentar volume.",
+      "pronunciation": "spík âp",
+      "ipa": "/spiːk ʌp/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-ef324eae72434082",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "speak up"
+      ],
+      "collocation": "please speak up",
+      "usage": "Aumentar volume.",
+      "error": "Também pode indicar manifestar opinião.",
+      "tts": "speak up"
+    },
+    {
+      "version": 1,
+      "id": "r-cb33420bc8434183",
+      "level": "B1",
+      "en": "slow down",
+      "pt": "desacelerar",
+      "definition": "Diminuir ritmo.",
+      "pronunciation": "slôu dáun",
+      "ipa": "/sloʊ daʊn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-798151fb4cf842ac",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "slow down"
+      ],
+      "collocation": "slow down a bit",
+      "usage": "Diminuir ritmo.",
+      "error": "Não significa baixar volume.",
+      "tts": "slow down"
+    },
+    {
+      "version": 1,
+      "id": "r-35d8e3d8e772408f",
+      "level": "B1",
+      "en": "call back",
+      "pt": "retornar a ligação",
+      "definition": "Ligar novamente.",
+      "pronunciation": "cól bék",
+      "ipa": "/kɔl bæk/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-a6e4816d450948e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "call back"
+      ],
+      "collocation": "call her back",
+      "usage": "Ligar novamente.",
+      "error": "Pronome no meio.",
+      "tts": "call back"
+    },
+    {
+      "version": 1,
+      "id": "r-9e13ca5931974616",
+      "level": "B1",
+      "en": "hang up",
+      "pt": "desligar",
+      "definition": "Encerrar chamada.",
+      "pronunciation": "héng âp",
+      "ipa": "/hæŋ ʌp/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-90445c44c3924d9a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hang up"
+      ],
+      "collocation": "hang up the phone",
+      "usage": "Encerrar chamada.",
+      "error": "Passado hung up.",
+      "tts": "hang up"
+    },
+    {
+      "version": 1,
+      "id": "r-d1e8a33c804e4483",
+      "level": "B1",
+      "en": "cut off",
+      "pt": "interromper",
+      "definition": "Perder conexão.",
+      "pronunciation": "cât óf",
+      "ipa": "/kʌt ɔf/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-ec3569bce0434b2d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "cut off"
+      ],
+      "collocation": "get cut off",
+      "usage": "Perder conexão.",
+      "error": "Passado continua cut.",
+      "tts": "cut off"
+    },
+    {
+      "version": 1,
+      "id": "r-e94834d062644e7e",
+      "level": "B1",
+      "en": "break up",
+      "pt": "falhar",
+      "definition": "Som chegar em fragmentos.",
+      "pronunciation": "brêik âp",
+      "ipa": "/breɪk ʌp/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-fb4f4245a03f4753",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "break up"
+      ],
+      "collocation": "you're breaking up",
+      "usage": "Som chegar em fragmentos.",
+      "error": "Observe contexto telefônico.",
+      "tts": "break up"
+    },
+    {
+      "version": 1,
+      "id": "r-936a51c169d44770",
+      "level": "B1",
+      "en": "get through",
+      "pt": "conseguir contato",
+      "definition": "Conseguir falar com alguém.",
+      "pronunciation": "guét trú",
+      "ipa": "/ɡɛt θruː/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-fa17da72502f48b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get through"
+      ],
+      "collocation": "get through to someone",
+      "usage": "Conseguir falar com alguém.",
+      "error": "Inclua to antes do destino.",
+      "tts": "get through"
+    },
+    {
+      "version": 1,
+      "id": "r-d652b15dbcf14310",
+      "level": "B1",
+      "en": "hold on",
+      "pt": "aguardar",
+      "definition": "Esperar na linha.",
+      "pronunciation": "hôuld ón",
+      "ipa": "/hoʊld ɑn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-6654eab588484aaa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hold on"
+      ],
+      "collocation": "hold on briefly",
+      "usage": "Esperar na linha.",
+      "error": "Não traduza literalmente.",
+      "tts": "hold on"
+    },
+    {
+      "version": 1,
+      "id": "r-cb654ac5910a4567",
+      "level": "B1",
+      "en": "put through",
+      "pt": "transferir ligação",
+      "definition": "Conectar a outro setor.",
+      "pronunciation": "put trú",
+      "ipa": "/pʊt θruː/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-09115ce624a549a9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "put through"
+      ],
+      "collocation": "put me through to",
+      "usage": "Conectar a outro setor.",
+      "error": "Use to para setor.",
+      "tts": "put through"
+    },
+    {
+      "version": 1,
+      "id": "r-2f2d572e62604a11",
+      "level": "B1",
+      "en": "pass on",
+      "pt": "transmitir",
+      "definition": "Repassar informação.",
+      "pronunciation": "pés ón",
+      "ipa": "/pæs ɑn/",
+      "pos": "expressão",
+      "category": "Phrasal Verbs de comunicação",
+      "example": "r-262bbfc2edbf4e4c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pass on"
+      ],
+      "collocation": "pass on a message",
+      "usage": "Repassar informação.",
+      "error": "Não confunda com passar fisicamente.",
+      "tts": "pass on"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-35dff3b2e9ee48d8",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-97c325077d004b97",
+      "example": "r-ef324eae72434082",
+      "front": "speak up",
+      "back": "falar mais alto",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Aumentar volume."
+    },
+    {
+      "version": 1,
+      "id": "r-0db8fc471f1943b1",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-cb33420bc8434183",
+      "example": "r-798151fb4cf842ac",
+      "front": "slow down",
+      "back": "desacelerar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Diminuir ritmo."
+    },
+    {
+      "version": 1,
+      "id": "r-bbc41288f9934a14",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-35d8e3d8e772408f",
+      "example": "r-a6e4816d450948e8",
+      "front": "call back",
+      "back": "retornar a ligação",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Ligar novamente."
+    },
+    {
+      "version": 1,
+      "id": "r-07253abd41db42ea",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-9e13ca5931974616",
+      "example": "r-90445c44c3924d9a",
+      "front": "hang up",
+      "back": "desligar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Encerrar chamada."
+    },
+    {
+      "version": 1,
+      "id": "r-5f82ae9c7507459e",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-d1e8a33c804e4483",
+      "example": "r-ec3569bce0434b2d",
+      "front": "cut off",
+      "back": "interromper",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Perder conexão."
+    },
+    {
+      "version": 1,
+      "id": "r-34d9c2524d5446c7",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-e94834d062644e7e",
+      "example": "r-fb4f4245a03f4753",
+      "front": "break up",
+      "back": "falhar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Som chegar em fragmentos."
+    },
+    {
+      "version": 1,
+      "id": "r-f455c2d1f1c64215",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-936a51c169d44770",
+      "example": "r-fa17da72502f48b6",
+      "front": "get through",
+      "back": "conseguir contato",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Conseguir falar com alguém."
+    },
+    {
+      "version": 1,
+      "id": "r-2979c65113344c1d",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-d652b15dbcf14310",
+      "example": "r-6654eab588484aaa",
+      "front": "hold on",
+      "back": "aguardar",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Esperar na linha."
+    },
+    {
+      "version": 1,
+      "id": "r-c24787befac44859",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-cb654ac5910a4567",
+      "example": "r-09115ce624a549a9",
+      "front": "put through",
+      "back": "transferir ligação",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Conectar a outro setor."
+    },
+    {
+      "version": 1,
+      "id": "r-b7e28babdda24840",
+      "level": "B1",
+      "lesson": "b1-u14-contact",
+      "word": "r-2f2d572e62604a11",
+      "example": "r-262bbfc2edbf4e4c",
+      "front": "pass on",
+      "back": "transmitir",
+      "category": "Phrasal Verbs de comunicação",
+      "why": "Repassar informação."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-489e591e3cff4607",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escolha",
+      "prompt": "The voice is too quiet. Ask for more volume.",
+      "difficulty": 2,
+      "options": [
+        "Please slow down.",
+        "Please speak up.",
+        "Please hang up."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f4974ab82c044d4e",
+        "value": "Please speak up.",
+        "variants": [],
+        "why": "Up aumenta volume."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contact",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-969221ac8a6645a3",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escolha",
+      "prompt": "Which requests a return call?",
+      "difficulty": 2,
+      "options": [
+        "Call me back.",
+        "Call back me.",
+        "Hang up."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-60917e4762434109",
+        "value": "Call me back.",
+        "variants": [],
+        "why": "Pronome no meio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contact",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-914797b487574c60",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escolha",
+      "prompt": "The connection failed. We got ___.",
+      "difficulty": 2,
+      "options": [
+        "spoken up",
+        "cut off",
+        "held on"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-193ed9f6a5f84f5a",
+        "value": "cut off",
+        "variants": [],
+        "why": "Interrupção técnica."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contact",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e9d337a55c8b47bc",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escolha",
+      "prompt": "Which asks a caller to wait?",
+      "difficulty": 2,
+      "options": [
+        "Hang up.",
+        "Break up.",
+        "Hold on."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-09271030c4224e28",
+        "value": "Hold on.",
+        "variants": [],
+        "why": "Aguardar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contact",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce7aac306162499a",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escolha",
+      "prompt": "Could you put me through ___ sales?",
+      "difficulty": 2,
+      "options": [
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f752c643c2fa48e5",
+        "value": "to",
+        "variants": [],
+        "why": "Destino após to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "contact",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b60e703766e944dc",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Lacuna",
+      "prompt": "Please speak ___ so I can hear you.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-67757299573a4a74",
+        "value": "up",
+        "variants": [],
+        "why": "Mais volume."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contact",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-52912c0ec9b241b1",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Lacuna",
+      "prompt": "I'll call you ___ in five minutes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c64020212ae84a1a",
+        "value": "back",
+        "variants": [],
+        "why": "Retorno."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contact",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d663112ae2a94eff",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Lacuna",
+      "prompt": "She ___ (hang, passado) up suddenly.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e06a6251fc124567",
+        "value": "hung",
+        "variants": [],
+        "why": "Hang up tem passado hung up."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contact",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c9a47faa4f944a67",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Lacuna",
+      "prompt": "You're breaking ___. The signal is weak.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dbedafa677934ddc",
+        "value": "up",
+        "variants": [],
+        "why": "Voz fragmentada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "contact",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7d18dd1ba2024592",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escrita",
+      "prompt": "Troque Tom por him em Call Tom back.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d1058220d6f540ca",
+        "value": "Call him back.",
+        "variants": [],
+        "why": "Pronome no meio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contact",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-83fec866dc3e4160",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escrita",
+      "prompt": "Negue I hung up usando didn't.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8eec8f1d84494366",
+        "value": "I didn't hang up.",
+        "variants": [],
+        "why": "Forma base após didn't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contact",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-65bcb9826de14eae",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Escrita",
+      "prompt": "Passe We get cut off para passado simples.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4e54549a3cba4270",
+        "value": "We got cut off.",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "contact",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-04afd51ad4dc4b6e",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Tradução",
+      "prompt": "Traduza com hold on — Aguarde um minuto.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-841a9590e2e94276",
+        "value": "Hold on a minute.",
+        "variants": [
+          "Hold on for a minute."
+        ],
+        "why": "Pedido de espera."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contact",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-337804e6d59541c4",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Tradução",
+      "prompt": "Traduza — Could you slow down?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6f81bffdfacd47fc",
+        "value": "Poderia falar mais devagar?",
+        "variants": [
+          "Você poderia falar mais devagar?",
+          "Poderia desacelerar?"
+        ],
+        "why": "Reduzir ritmo."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contact",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aaca1a1e3d174621",
+      "level": "B1",
+      "unit": "b1-u14",
+      "lesson": "b1-u14-contact",
+      "kind": "Tradução",
+      "prompt": "Traduza com pass on — Repassarei a mensagem.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f3a54c21cd8e4c14",
+        "value": "I'll pass on the message.",
+        "variants": [
+          "I will pass on the message.",
+          "I'll pass the message on."
+        ],
+        "why": "Partícula pode vir após o nome."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "contact",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-6e526efb9bc44132",
+    "en": "I couldn't get through to the office. When Jo called me back, her voice kept breaking up.",
+    "pt": "Não consegui falar com o escritório. Quando Jo retornou, a voz dela ficou falhando."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5470b03871314e4d",
+    "level": "B1",
+    "title": "A broken connection",
+    "en": "Sam thought I had hung up because I was angry. Actually, we got cut off in a tunnel. I called him back as soon as the train stopped.",
+    "pt": "Sam achou que eu tinha desligado por raiva. Na verdade, a ligação caiu num túnel. Liguei de volta assim que o trem parou.",
+    "question": "Onde caiu a ligação?",
+    "answer": {
+      "version": 1,
+      "id": "r-d5e117dbc0074377",
+      "value": "Num túnel.",
+      "variants": [
+        "Túnel.",
+        "No túnel.",
+        "In a tunnel."
+      ],
+      "why": "Actually corrige a impressão inicial."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Actually corrige a impressão inicial.",
+    "minutes": 1,
+    "vocabulary": [
+      "speak up",
+      "slow down",
+      "call back",
+      "hang up",
+      "cut off",
+      "break up",
+      "get through",
+      "hold on",
+      "put through",
+      "pass on"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-efa885664f514e0f",
+    "level": "B1",
+    "en": "Please hold on. I'll put you through to accounts, not sales.",
+    "pt": "Aguarde. Vou transferir para o financeiro, não para vendas.",
+    "question": "Qual setor receberá a ligação?",
+    "answer": {
+      "version": 1,
+      "id": "r-a3acfe8f0a904a3a",
+      "value": "Financeiro.",
+      "variants": [
+        "O financeiro.",
+        "Accounts."
+      ],
+      "why": "Accounts indica o financeiro."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-782c3a504faa4c88",
+    "level": "B1",
+    "prompt": "Resolva dois problemas de áudio por telefone.",
+    "en": "Could you speak up? You're breaking up as well.",
+    "pt": "Poderia falar mais alto? Sua voz também está falhando.",
+    "criteria": [
+      "Peça mais volume",
+      "Descreva a falha"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "speak up",
+      "slow down",
+      "call back",
+      "hang up",
+      "cut off",
+      "break up",
+      "get through",
+      "hold on",
+      "put through",
+      "pass on"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-185bad19e3d24f6e",
+    "level": "B1",
+    "context": "Telefonema",
+    "objective": "Solicitar clareza;Retomar contato",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-52c8378378a9489b",
+        "en": "Can I speak to Lee?",
+        "pt": "Posso falar com Lee?",
+        "speaker": "A",
+        "next": [
+          "r-2b4e01a4a7ba47b0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2b4e01a4a7ba47b0",
+        "en": "Hold on, please.",
+        "pt": "Aguarde, por favor.",
+        "speaker": "B",
+        "next": [
+          "r-b4dbed61276e4f0b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b4dbed61276e4f0b",
+        "en": "Is he busy?",
+        "pt": "Ele está ocupado?",
+        "speaker": "A",
+        "next": [
+          "r-ddc716ffbb90474f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ddc716ffbb90474f",
+        "en": "Yes, he'll call you back.",
+        "pt": "Sim, ele vai ligar de volta.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u14-contact-exam",
+    "level": "B1",
+    "target": "b1-u14-contact",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-26fe09a1cf81430e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "She ___ (call, passado) me back yesterday.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a76e89bf5f134acd",
+          "value": "called",
+          "variants": [],
+          "why": "Regular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9891b04268124179",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como pedir para falar mais alto com duas palavras?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-30b68dee813c4994",
+          "value": "Speak up.",
+          "variants": [],
+          "why": "Up aumenta volume."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e1a8b0b88d7f4b7e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "We got cut off, so I called again. Foi interrupção voluntária?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f50bfbf686f545b1",
+          "value": "Não.",
+          "variants": [
+            "No."
+          ],
+          "why": "Got cut off indica falha."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0a64299b91834354",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Peça transferência para vendas.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-1d76efcb22e34eae",
+          "value": "Could you put me through to sales?",
+          "variants": [],
+          "why": "Inclua to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-79bf8b8d4033439f",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Don't hang up.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1e64f1c05e2a4b69",
+          "value": "Não desligue.",
+          "variants": [],
+          "why": "Imperativo negativo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-28bd0b59631b4af3",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem vai retornar a ligação?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4b2c5130609243b5",
+          "value": "Mia.",
+          "variants": [],
+          "why": "Mia é sujeito."
+        },
+        "source": "Mia will call you back after lunch."
+      },
+      {
+        "version": 1,
+        "id": "r-71163399eec540bb",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Peça para a pessoa aguardar e explique.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b2446dccb8e540d1",
+          "value": "Please hold on while I find the number.",
+          "variants": [],
+          "why": "Pedido e motivo."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "b1-u19-false-friends",
+  "level": "B1",
+  "unit": "b1-u19",
+  "title": "Falsos cognatos",
+  "pt": "Armadilhas da tradução",
+  "objectives": [
+    "Reconhecer semelhanças enganosas",
+    "Verificar sentido no contexto"
+  ],
+  "requires": [
+    "b1-u19-inference"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-f4b5afbb560945c7",
+      "title": "Para que serve",
+      "body": "False friends look familiar but can lead to the wrong meaning. Actually, I work at a library significa Na verdade, trabalho numa biblioteca. Para dizer atualmente, prefira currently. Uma livraria que vende livros é a bookshop ou bookstore."
+    },
+    {
+      "version": 1,
+      "id": "r-5c00b150498a45bc",
+      "title": "Como usar",
+      "body": "Leia a ação ao redor da palavra. Borrow a book from the library aponta para empréstimo. Buy a book at a bookshop aponta para compra. Alguns pares têm sentidos parcialmente coincidentes. College pode ser instituição de ensino superior e seu uso varia por país."
+    },
+    {
+      "version": 1,
+      "id": "r-2a29a36317504f2e",
+      "title": "Compare e pratique",
+      "body": "Em I intend to attend the meeting, intend significa pretender e attend significa comparecer. Pretend indica fingir. Para perguntar sobre presença, diga Did you attend? Evite trocar attend por answer em contexto de reunião."
+    }
+  ],
+  "table": [
+    [
+      "actually",
+      "na verdade"
+    ],
+    [
+      "currently",
+      "atualmente"
+    ],
+    [
+      "library",
+      "biblioteca"
+    ],
+    [
+      "bookshop",
+      "livraria"
+    ]
+  ],
+  "summary": "Use o contexto para testar a tradução intuitiva.",
+  "mistakes": [
+    "Não confunda parents com parentes.",
+    "Não traduza push como puxar."
+  ],
+  "expressions": [
+    "attend a meeting",
+    "realize a mistake",
+    "eventually agree"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-5c2296d426eb47c0",
+      "en": "Actually, I live alone.",
+      "pt": "Na verdade, moro só."
+    },
+    {
+      "version": 1,
+      "id": "r-f75fb1ed1bee479e",
+      "en": "I'm currently looking for work.",
+      "pt": "Atualmente procuro emprego."
+    },
+    {
+      "version": 1,
+      "id": "r-6fb80f812b554f30",
+      "en": "Will you attend the lecture?",
+      "pt": "Assistirá à palestra?"
+    },
+    {
+      "version": 1,
+      "id": "r-8e8bfd0a091f4008",
+      "en": "The lecture lasted an hour.",
+      "pt": "A palestra durou uma hora."
+    },
+    {
+      "version": 1,
+      "id": "r-1994a277226c4948",
+      "en": "We eventually agreed.",
+      "pt": "Por fim concordamos."
+    },
+    {
+      "version": 1,
+      "id": "r-ace86f2216c84a7b",
+      "en": "I realized I was late.",
+      "pt": "Percebi que estava atrasado."
+    },
+    {
+      "version": 1,
+      "id": "r-54bdaf0fac704d09",
+      "en": "That's a sensible choice.",
+      "pt": "É uma escolha sensata."
+    },
+    {
+      "version": 1,
+      "id": "r-2ec6d5a35b7c4572",
+      "en": "I'm sensitive to noise.",
+      "pt": "Sou sensível ao barulho."
+    },
+    {
+      "version": 1,
+      "id": "r-1fd8fdb9cc0b4b4c",
+      "en": "This fabric feels soft.",
+      "pt": "Este tecido é macio."
+    },
+    {
+      "version": 1,
+      "id": "r-7809c110763a4bb2",
+      "en": "We visited relatives abroad.",
+      "pt": "Visitamos parentes no exterior."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-38f907eec8b54890",
+      "level": "B1",
+      "en": "actually",
+      "pt": "na verdade",
+      "definition": "Corrigir expectativa.",
+      "pronunciation": "éc-tchu-a-li",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "advérbio",
+      "category": "Falsos cognatos",
+      "example": "r-5c2296d426eb47c0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "actually"
+      ],
+      "collocation": "actually believe",
+      "usage": "Corrigir expectativa.",
+      "error": "Não significa atualmente.",
+      "tts": "actually"
+    },
+    {
+      "version": 1,
+      "id": "r-9590e7b54426487c",
+      "level": "B1",
+      "en": "currently",
+      "pt": "atualmente",
+      "definition": "No momento presente.",
+      "pronunciation": "câ-rant-li",
+      "ipa": "/ˈkɜrəntli/",
+      "pos": "advérbio",
+      "category": "Falsos cognatos",
+      "example": "r-f75fb1ed1bee479e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "currently"
+      ],
+      "collocation": "currently working",
+      "usage": "No momento presente.",
+      "error": "Não use actually nesse sentido.",
+      "tts": "currently"
+    },
+    {
+      "version": 1,
+      "id": "r-8d38443e5f244e93",
+      "level": "B1",
+      "en": "attend",
+      "pt": "comparecer",
+      "definition": "Estar presente.",
+      "pronunciation": "a-ténd",
+      "ipa": "/əˈtɛnd/",
+      "pos": "verbo",
+      "category": "Falsos cognatos",
+      "example": "r-6fb80f812b554f30",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "attend"
+      ],
+      "collocation": "attend a meeting",
+      "usage": "Estar presente.",
+      "error": "Sem to antes do evento.",
+      "tts": "attend"
+    },
+    {
+      "version": 1,
+      "id": "r-07eb7fad69a54ff7",
+      "level": "B1",
+      "en": "lecture",
+      "pt": "palestra",
+      "definition": "Exposição oral.",
+      "pronunciation": "léc-tcher",
+      "ipa": "/ˈlɛktʃər/",
+      "pos": "substantivo",
+      "category": "Falsos cognatos",
+      "example": "r-8e8bfd0a091f4008",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lecture"
+      ],
+      "collocation": "give a lecture",
+      "usage": "Exposição oral.",
+      "error": "Não significa leitura.",
+      "tts": "lecture"
+    },
+    {
+      "version": 1,
+      "id": "r-b7dd1927b45143ef",
+      "level": "B1",
+      "en": "eventually",
+      "pt": "por fim",
+      "definition": "Após algum tempo.",
+      "pronunciation": "i-vén-tchu-a-li",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "pos": "advérbio",
+      "category": "Falsos cognatos",
+      "example": "r-1994a277226c4948",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "eventually"
+      ],
+      "collocation": "eventually succeed",
+      "usage": "Após algum tempo.",
+      "error": "Não é ocasionalmente.",
+      "tts": "eventually"
+    },
+    {
+      "version": 1,
+      "id": "r-4189c4d819d8476f",
+      "level": "B1",
+      "en": "realize",
+      "pt": "perceber",
+      "definition": "Tomar consciência.",
+      "pronunciation": "rí-a-laiz",
+      "ipa": "/ˈriːəlaɪz/",
+      "pos": "verbo",
+      "category": "Falsos cognatos",
+      "example": "r-ace86f2216c84a7b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "realize"
+      ],
+      "collocation": "realize a mistake",
+      "usage": "Tomar consciência.",
+      "error": "Para realizar evento use hold.",
+      "tts": "realize"
+    },
+    {
+      "version": 1,
+      "id": "r-50236944198645a5",
+      "level": "B1",
+      "en": "sensible",
+      "pt": "sensato",
+      "definition": "Razoável e prudente.",
+      "pronunciation": "sén-sa-bal",
+      "ipa": "/ˈsɛnsəbəl/",
+      "pos": "adjetivo",
+      "category": "Falsos cognatos",
+      "example": "r-54bdaf0fac704d09",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sensible"
+      ],
+      "collocation": "sensible choice",
+      "usage": "Razoável e prudente.",
+      "error": "Sensitive significa sensível.",
+      "tts": "sensible"
+    },
+    {
+      "version": 1,
+      "id": "r-e696ccf642a2468d",
+      "level": "B1",
+      "en": "sensitive",
+      "pt": "sensível",
+      "definition": "Afetado facilmente.",
+      "pronunciation": "sén-sa-tiv",
+      "ipa": "/ˈsɛnsətɪv/",
+      "pos": "adjetivo",
+      "category": "Falsos cognatos",
+      "example": "r-2ec6d5a35b7c4572",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sensitive"
+      ],
+      "collocation": "sensitive to noise",
+      "usage": "Afetado facilmente.",
+      "error": "Use to para o estímulo.",
+      "tts": "sensitive"
+    },
+    {
+      "version": 1,
+      "id": "r-cdf078fa67db4682",
+      "level": "B1",
+      "en": "fabric",
+      "pt": "tecido",
+      "definition": "Material têxtil.",
+      "pronunciation": "fé-bric",
+      "ipa": "/ˈfæbrɪk/",
+      "pos": "substantivo",
+      "category": "Falsos cognatos",
+      "example": "r-1fd8fdb9cc0b4b4c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fabric"
+      ],
+      "collocation": "cotton fabric",
+      "usage": "Material têxtil.",
+      "error": "Factory é fábrica.",
+      "tts": "fabric"
+    },
+    {
+      "version": 1,
+      "id": "r-8e99e35231d54304",
+      "level": "B1",
+      "en": "relatives",
+      "pt": "parentes",
+      "definition": "Familiares.",
+      "pronunciation": "ré-la-tivz",
+      "ipa": "/ˈrɛlətɪvz/",
+      "pos": "substantivo",
+      "category": "Falsos cognatos",
+      "example": "r-7809c110763a4bb2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "relatives"
+      ],
+      "collocation": "visit relatives",
+      "usage": "Familiares.",
+      "error": "Parents são pais.",
+      "tts": "relatives"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-f2eb66708cb446f5",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-38f907eec8b54890",
+      "example": "r-5c2296d426eb47c0",
+      "front": "actually",
+      "back": "na verdade",
+      "category": "Falsos cognatos",
+      "why": "Corrigir expectativa."
+    },
+    {
+      "version": 1,
+      "id": "r-63b17a695e3f4624",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-9590e7b54426487c",
+      "example": "r-f75fb1ed1bee479e",
+      "front": "currently",
+      "back": "atualmente",
+      "category": "Falsos cognatos",
+      "why": "No momento presente."
+    },
+    {
+      "version": 1,
+      "id": "r-67f1faae7c354a3f",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-8d38443e5f244e93",
+      "example": "r-6fb80f812b554f30",
+      "front": "attend",
+      "back": "comparecer",
+      "category": "Falsos cognatos",
+      "why": "Estar presente."
+    },
+    {
+      "version": 1,
+      "id": "r-8e4b27085046451b",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-07eb7fad69a54ff7",
+      "example": "r-8e8bfd0a091f4008",
+      "front": "lecture",
+      "back": "palestra",
+      "category": "Falsos cognatos",
+      "why": "Exposição oral."
+    },
+    {
+      "version": 1,
+      "id": "r-5c4dfcaba5394457",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-b7dd1927b45143ef",
+      "example": "r-1994a277226c4948",
+      "front": "eventually",
+      "back": "por fim",
+      "category": "Falsos cognatos",
+      "why": "Após algum tempo."
+    },
+    {
+      "version": 1,
+      "id": "r-ad47ec54087c4ff4",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-4189c4d819d8476f",
+      "example": "r-ace86f2216c84a7b",
+      "front": "realize",
+      "back": "perceber",
+      "category": "Falsos cognatos",
+      "why": "Tomar consciência."
+    },
+    {
+      "version": 1,
+      "id": "r-0d2f5a6777194363",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-50236944198645a5",
+      "example": "r-54bdaf0fac704d09",
+      "front": "sensible",
+      "back": "sensato",
+      "category": "Falsos cognatos",
+      "why": "Razoável e prudente."
+    },
+    {
+      "version": 1,
+      "id": "r-6ea853eded874feb",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-e696ccf642a2468d",
+      "example": "r-2ec6d5a35b7c4572",
+      "front": "sensitive",
+      "back": "sensível",
+      "category": "Falsos cognatos",
+      "why": "Afetado facilmente."
+    },
+    {
+      "version": 1,
+      "id": "r-78ca44203e7f4837",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-cdf078fa67db4682",
+      "example": "r-1fd8fdb9cc0b4b4c",
+      "front": "fabric",
+      "back": "tecido",
+      "category": "Falsos cognatos",
+      "why": "Material têxtil."
+    },
+    {
+      "version": 1,
+      "id": "r-c9911283ac0b42c7",
+      "level": "B1",
+      "lesson": "b1-u19-false-friends",
+      "word": "r-8e99e35231d54304",
+      "example": "r-7809c110763a4bb2",
+      "front": "relatives",
+      "back": "parentes",
+      "category": "Falsos cognatos",
+      "why": "Familiares."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-479c089859ad4594",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escolha",
+      "prompt": "Actually, I'm from Recife. Which meaning?",
+      "difficulty": 2,
+      "options": [
+        "Atualmente",
+        "Na verdade",
+        "Às vezes"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d7cd11ed00ea4e5f",
+        "value": "Na verdade",
+        "variants": [],
+        "why": "Corrige uma impressão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "false-friends",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8790fe4de50b439a",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escolha",
+      "prompt": "Where can you normally borrow books?",
+      "difficulty": 2,
+      "options": [
+        "A library",
+        "A fabric",
+        "A factory"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6de58d3ae79149d0",
+        "value": "A library",
+        "variants": [],
+        "why": "Biblioteca empresta."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "false-friends",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c125cac10f6d4e15",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escolha",
+      "prompt": "She attended a lecture. O que ela fez?",
+      "difficulty": 2,
+      "options": [
+        "Leu um livro.",
+        "Atendeu uma ligação.",
+        "Assistiu a uma palestra."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-48ecd9a2b7d8458a",
+        "value": "Assistiu a uma palestra.",
+        "variants": [],
+        "why": "Attend indica presença."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "false-friends",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cf36c84befdd48dd",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escolha",
+      "prompt": "Which means sensato?",
+      "difficulty": 2,
+      "options": [
+        "sensitive",
+        "sensible",
+        "sensory"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0f288c2fa4a4437f",
+        "value": "sensible",
+        "variants": [],
+        "why": "Sensitive é sensível."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "false-friends",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-828c742f507a4fa9",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escolha",
+      "prompt": "They eventually arrived means…",
+      "difficulty": 2,
+      "options": [
+        "Chegaram por fim.",
+        "Chegam às vezes.",
+        "Nunca chegaram."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-feb30b024bc248b0",
+        "value": "Chegaram por fim.",
+        "variants": [],
+        "why": "Fim de espera."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "false-friends",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-52cc18ba245b45b7",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Lacuna",
+      "prompt": "Use currently para atualmente — I'm ___ abroad.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-06baa776784641da",
+        "value": "currently",
+        "variants": [],
+        "why": "Momento presente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "false-friends",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5b74676105ac4c61",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Lacuna",
+      "prompt": "My cousins are my ___. Use parentes.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-65d8aafb3a834ab0",
+        "value": "relatives",
+        "variants": [],
+        "why": "Parents significa pais."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "false-friends",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ef8b802ded14db5",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Lacuna",
+      "prompt": "I ___ (realize, passado) my mistake.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-82c574236a8446b5",
+        "value": "realized",
+        "variants": [
+          "realised"
+        ],
+        "why": "Percepção passada."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "false-friends",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-567b5cc6a8b541e0",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Lacuna",
+      "prompt": "She's sensitive ___ light.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-54c54ca7f6f0492d",
+        "value": "to",
+        "variants": [],
+        "why": "Sensitive to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "false-friends",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c1f57387ca8c4c4b",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escrita",
+      "prompt": "Troque actually por currently para indicar agora — I actually work here.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-cf168901699043fa",
+        "value": "I currently work here.",
+        "variants": [],
+        "why": "Currently indica presente."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "false-friends",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b0f5a291ec864f97",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escrita",
+      "prompt": "Corrija — She attended to the lecture. Sentido de presença.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ba3c536451df47cb",
+        "value": "She attended the lecture.",
+        "variants": [],
+        "why": "Objeto direto."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "false-friends",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e0827d48cff044fe",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Escrita",
+      "prompt": "Substitua parents por relatives — My parents live abroad.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2c83794990f0494b",
+        "value": "My relatives live abroad.",
+        "variants": [],
+        "why": "Amplia grupo familiar."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "false-friends",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ea69ef52e98044b5",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Tradução",
+      "prompt": "Traduza — I realized my mistake.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a859d80b976a4a11",
+        "value": "Percebi meu erro.",
+        "variants": [
+          "Percebi o meu erro.",
+          "Eu percebi meu erro."
+        ],
+        "why": "Realize é perceber."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "false-friends",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-448b533f45ca4ee4",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Tradução",
+      "prompt": "Traduza com attend — Ela compareceu à reunião.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-65e46b6ef194403f",
+        "value": "She attended the meeting.",
+        "variants": [],
+        "why": "Sem to."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "false-friends",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a7de70bad7bf4f6b",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-false-friends",
+      "kind": "Tradução",
+      "prompt": "Traduza — This fabric is soft.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-bebe6dfdfef542b8",
+        "value": "Este tecido é macio.",
+        "variants": [
+          "Esse tecido é macio."
+        ],
+        "why": "Fabric é tecido."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "false-friends",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-978f5edee0984416",
+    "en": "I currently work at a bookshop, but I actually spend most of my free time at the public library.",
+    "pt": "Atualmente trabalho numa livraria, mas na verdade passo a maior parte do tempo livre na biblioteca pública."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e51010dd980a4f47",
+    "level": "B1",
+    "title": "Wrong building",
+    "en": "I asked a visitor to meet me at the library. He went to a bookshop across the street instead. We eventually found each other when he called to ask which book to buy.",
+    "pt": "Pedi que um visitante me encontrasse na biblioteca. Ele foi à livraria em frente. Por fim nos encontramos quando ligou perguntando que livro comprar.",
+    "question": "Aonde o visitante foi por engano?",
+    "answer": {
+      "version": 1,
+      "id": "r-e23591af4c3d411b",
+      "value": "À livraria.",
+      "variants": [
+        "Livraria.",
+        "Na livraria."
+      ],
+      "why": "Bookshop vende livros."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Bookshop vende livros.",
+    "minutes": 1,
+    "vocabulary": [
+      "actually",
+      "currently",
+      "attend",
+      "lecture",
+      "eventually",
+      "realize",
+      "sensible",
+      "sensitive",
+      "fabric",
+      "relatives"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-17ddf255bd1247b7",
+    "level": "B1",
+    "en": "My parents couldn't attend the lecture, but several other relatives came.",
+    "pt": "Meus pais não puderam assistir à palestra, mas vários outros parentes vieram.",
+    "question": "Quem não pôde comparecer?",
+    "answer": {
+      "version": 1,
+      "id": "r-073869c6df314cf0",
+      "value": "Os pais.",
+      "variants": [
+        "Meus pais."
+      ],
+      "why": "Parents identifica pai e mãe."
+    },
+    "seconds": 7,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-920cac647482409b",
+    "level": "B1",
+    "prompt": "Diferencie atualmente e na verdade em duas frases.",
+    "en": "I currently live in Lima. Actually, I was born in Recife.",
+    "pt": "Atualmente moro em Lima. Na verdade, nasci em Recife.",
+    "criteria": [
+      "Use currently e actually",
+      "Esclareça uma impressão"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "actually",
+      "currently",
+      "attend",
+      "lecture",
+      "eventually",
+      "realize",
+      "sensible",
+      "sensitive",
+      "fabric",
+      "relatives"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-9a6c86875b4e4a35",
+    "level": "B1",
+    "context": "Compra",
+    "objective": "Reconhecer semelhanças enganosas;Verificar sentido no contexto",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-9eafed21d0bc42a2",
+        "en": "Is this a factory?",
+        "pt": "Isto é uma fábrica?",
+        "speaker": "A",
+        "next": [
+          "r-ed63afcb3b4147f8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ed63afcb3b4147f8",
+        "en": "No, we sell fabric.",
+        "pt": "Não, vendemos tecido.",
+        "speaker": "B",
+        "next": [
+          "r-2fb7401083924a01"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-2fb7401083924a01",
+        "en": "Cotton too?",
+        "pt": "Algodão também?",
+        "speaker": "A",
+        "next": [
+          "r-46222a8e655049da"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-46222a8e655049da",
+        "en": "Yes, of course.",
+        "pt": "Sim, claro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u19-false-friends-exam",
+    "level": "B1",
+    "target": "b1-u19-false-friends",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-9f42dc354af44b0d",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete com palestra — The professor gave a ___.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-28e9d39859954614",
+          "value": "lecture",
+          "variants": [],
+          "why": "Fala expositiva."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2db5825b1640461b",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga sensível ao barulho em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bcd285ba5f4b4669",
+          "value": "sensitive to noise",
+          "variants": [],
+          "why": "Use sensitive to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ac9c81fae26f4b2b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "He pretended to sleep. Ele dormiu de fato ou fingiu?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0d4b39c5c7cb486b",
+          "value": "Fingiu.",
+          "variants": [
+            "Ele fingiu."
+          ],
+          "why": "Pretend indica simulação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-daf03426119e423a",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Diga que você pretende estudar usando intend.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-52c54dae63684211",
+          "value": "I intend to study.",
+          "variants": [],
+          "why": "Intend indica plano."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f820ded3737a4900",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We eventually arrived.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b5c631f927374d98",
+          "value": "Finalmente chegamos.",
+          "variants": [
+            "Por fim chegamos.",
+            "Acabamos chegando."
+          ],
+          "why": "Conclusão após demora."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b3570be064e4446d",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde a pessoa trabalha atualmente?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-13b866ed36e74a4e",
+          "value": "Numa fábrica.",
+          "variants": [
+            "Em uma fábrica.",
+            "Fábrica."
+          ],
+          "why": "Factory é fábrica."
+        },
+        "source": "I used to sell fabric, but I currently work in a factory."
+      },
+      {
+        "version": 1,
+        "id": "r-14e11c8924e345b4",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique library e bookshop em inglês.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-82bd3730b4b64eca",
+          "value": "You can borrow books at a library and buy them at a bookshop.",
+          "variants": [],
+          "why": "Diferencie empréstimo e compra."
+        }
+      }
+    ]
+  }
+}

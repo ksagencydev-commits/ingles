@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "id": "b1-u16-actions",
+  "level": "B1",
+  "unit": "b1-u16",
+  "title": "Take, Have e Get",
+  "pt": "Um dia movimentado",
+  "objectives": [
+    "Escolher verbos de apoio",
+    "Reconhecer alternativas"
+  ],
+  "requires": [
+    "b1-u16-make-do"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-6a88124bbc3e4bdf",
+      "title": "Para que serve",
+      "body": "Em take notes, have lunch e get ready, o sentido surge do conjunto. Take frequentemente indica uma ação deliberada. Have pode indicar experiência ou refeição. Get pode marcar mudança de estado. Compare I'm ready com I'm getting ready."
+    },
+    {
+      "version": 1,
+      "id": "r-a65101752645484b",
+      "title": "Como usar",
+      "body": "Há sobreposição entre verbos. Take a break e have a break são naturais. Diga take a photo para registrar a imagem e get a photo para conseguir uma cópia. O contexto muda a escolha, mesmo com o mesmo nome."
+    },
+    {
+      "version": 1,
+      "id": "r-33776fd078ff414c",
+      "title": "Compare e pratique",
+      "body": "Pratique o passado em I took notes, had lunch and got tired. Em perguntas, retome a base em Did you take notes? Com get mais adjetivo, escolha tired para quem sente cansaço e tiring para o que causa cansaço."
+    }
+  ],
+  "table": [
+    [
+      "take notes",
+      "anotar"
+    ],
+    [
+      "have a chat",
+      "conversar"
+    ],
+    [
+      "get tired",
+      "ficar cansado"
+    ]
+  ],
+  "summary": "Aprenda um bloco com seu contexto.",
+  "mistakes": [
+    "Evite take lunch como padrão para almoçar.",
+    "Não use get to ready."
+  ],
+  "expressions": [
+    "take a seat",
+    "have a look",
+    "get lost"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-4ae1f3b55c174aab",
+      "en": "I took notes during class.",
+      "pt": "Anotei durante a aula."
+    },
+    {
+      "version": 1,
+      "id": "r-857b41eed7b34d57",
+      "en": "We had a chat outside.",
+      "pt": "Conversamos lá fora."
+    },
+    {
+      "version": 1,
+      "id": "r-cefbc2c9af444838",
+      "en": "Get ready for work.",
+      "pt": "Prepare-se para trabalhar."
+    },
+    {
+      "version": 1,
+      "id": "r-7a105937977c4413",
+      "en": "Please take a seat here.",
+      "pt": "Sente-se aqui, por favor."
+    },
+    {
+      "version": 1,
+      "id": "r-f67362b7f00440d8",
+      "en": "Have a look at this.",
+      "pt": "Dê uma olhada nisto."
+    },
+    {
+      "version": 1,
+      "id": "r-7d313cb568c645aa",
+      "en": "We got lost downtown.",
+      "pt": "Nos perdemos no centro."
+    },
+    {
+      "version": 1,
+      "id": "r-1a37e3c7ce8a4baf",
+      "en": "They took action quickly.",
+      "pt": "Agiram depressa."
+    },
+    {
+      "version": 1,
+      "id": "r-f053656d8c7f4cdc",
+      "en": "Did you have fun?",
+      "pt": "Você se divertiu?"
+    },
+    {
+      "version": 1,
+      "id": "r-c37a88a5f48f413e",
+      "en": "I got stuck in traffic.",
+      "pt": "Fiquei preso no trânsito."
+    },
+    {
+      "version": 1,
+      "id": "r-2f2b2e8e4a8f4c80",
+      "en": "We took turns driving.",
+      "pt": "Revezamos na direção."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-70f5ef44fc7f40eb",
+      "level": "B1",
+      "en": "take notes",
+      "pt": "anotar",
+      "definition": "Registrar pontos importantes.",
+      "pronunciation": "têik nôuts",
+      "ipa": "/teɪk noʊts/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-4ae1f3b55c174aab",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take notes"
+      ],
+      "collocation": "take notes during class",
+      "usage": "Registrar pontos importantes.",
+      "error": "Notes no plural.",
+      "tts": "take notes"
+    },
+    {
+      "version": 1,
+      "id": "r-ef7cac30daf94424",
+      "level": "B1",
+      "en": "have a chat",
+      "pt": "conversar",
+      "definition": "Bater papo.",
+      "pronunciation": "hév a tchét",
+      "ipa": "/hæv ə tʃæt/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-857b41eed7b34d57",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "have a chat"
+      ],
+      "collocation": "have a chat with",
+      "usage": "Bater papo.",
+      "error": "Use a.",
+      "tts": "have a chat"
+    },
+    {
+      "version": 1,
+      "id": "r-21458ec6f8024271",
+      "level": "B1",
+      "en": "get ready",
+      "pt": "preparar-se",
+      "definition": "Ficar pronto.",
+      "pronunciation": "guét ré-di",
+      "ipa": "/ɡɛt ˈrɛdi/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-cefbc2c9af444838",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get ready"
+      ],
+      "collocation": "get ready for work",
+      "usage": "Ficar pronto.",
+      "error": "Sem to antes de ready.",
+      "tts": "get ready"
+    },
+    {
+      "version": 1,
+      "id": "r-2dd883f3098944b9",
+      "level": "B1",
+      "en": "take a seat",
+      "pt": "sentar-se",
+      "definition": "Convite para sentar.",
+      "pronunciation": "têik a sít",
+      "ipa": "/teɪk ə siːt/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-7a105937977c4413",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take a seat"
+      ],
+      "collocation": "please take a seat",
+      "usage": "Convite para sentar.",
+      "error": "Seat é nome.",
+      "tts": "take a seat"
+    },
+    {
+      "version": 1,
+      "id": "r-a07ac0b302d94741",
+      "level": "B1",
+      "en": "have a look",
+      "pt": "dar uma olhada",
+      "definition": "Examinar brevemente.",
+      "pronunciation": "hév a luk",
+      "ipa": "/hæv ə lʊk/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-f67362b7f00440d8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "have a look"
+      ],
+      "collocation": "have a look at",
+      "usage": "Examinar brevemente.",
+      "error": "Use at antes do alvo.",
+      "tts": "have a look"
+    },
+    {
+      "version": 1,
+      "id": "r-165c08e89af04e43",
+      "level": "B1",
+      "en": "get lost",
+      "pt": "perder-se",
+      "definition": "Perder orientação.",
+      "pronunciation": "guét lóst",
+      "ipa": "/ɡɛt lɔst/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-7d313cb568c645aa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get lost"
+      ],
+      "collocation": "get lost downtown",
+      "usage": "Perder orientação.",
+      "error": "Como ordem pode soar rude.",
+      "tts": "get lost"
+    },
+    {
+      "version": 1,
+      "id": "r-488ff8ecce114f61",
+      "level": "B1",
+      "en": "take action",
+      "pt": "agir",
+      "definition": "Tomar providência.",
+      "pronunciation": "têik éc-chan",
+      "ipa": "/teɪk ˈækʃən/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-1a37e3c7ce8a4baf",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take action"
+      ],
+      "collocation": "take immediate action",
+      "usage": "Tomar providência.",
+      "error": "Sem artigo nesse sentido.",
+      "tts": "take action"
+    },
+    {
+      "version": 1,
+      "id": "r-5e8b1ed22613453d",
+      "level": "B1",
+      "en": "have fun",
+      "pt": "divertir-se",
+      "definition": "Aproveitar atividade.",
+      "pronunciation": "hév fân",
+      "ipa": "/hæv fʌn/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-f053656d8c7f4cdc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "have fun"
+      ],
+      "collocation": "have fun together",
+      "usage": "Aproveitar atividade.",
+      "error": "Sem a.",
+      "tts": "have fun"
+    },
+    {
+      "version": 1,
+      "id": "r-32512900a1db449c",
+      "level": "B1",
+      "en": "get stuck",
+      "pt": "ficar preso",
+      "definition": "Não conseguir avançar.",
+      "pronunciation": "guét stâk",
+      "ipa": "/ɡɛt stʌk/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-c37a88a5f48f413e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "get stuck"
+      ],
+      "collocation": "get stuck in traffic",
+      "usage": "Não conseguir avançar.",
+      "error": "Stuck não recebe ed.",
+      "tts": "get stuck"
+    },
+    {
+      "version": 1,
+      "id": "r-073fec9b1f0a4574",
+      "level": "B1",
+      "en": "take turns",
+      "pt": "revezar-se",
+      "definition": "Alternar funções.",
+      "pronunciation": "têik târnz",
+      "ipa": "/teɪk tɜrnz/",
+      "pos": "expressão",
+      "category": "Take, Have e Get",
+      "example": "r-2f2b2e8e4a8f4c80",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "take turns"
+      ],
+      "collocation": "take turns driving",
+      "usage": "Alternar funções.",
+      "error": "Turns no plural.",
+      "tts": "take turns"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-2d05f415b1ca4f76",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-70f5ef44fc7f40eb",
+      "example": "r-4ae1f3b55c174aab",
+      "front": "take notes",
+      "back": "anotar",
+      "category": "Take, Have e Get",
+      "why": "Registrar pontos importantes."
+    },
+    {
+      "version": 1,
+      "id": "r-c40d2443e6b244dd",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-ef7cac30daf94424",
+      "example": "r-857b41eed7b34d57",
+      "front": "have a chat",
+      "back": "conversar",
+      "category": "Take, Have e Get",
+      "why": "Bater papo."
+    },
+    {
+      "version": 1,
+      "id": "r-4214addbd000416e",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-21458ec6f8024271",
+      "example": "r-cefbc2c9af444838",
+      "front": "get ready",
+      "back": "preparar-se",
+      "category": "Take, Have e Get",
+      "why": "Ficar pronto."
+    },
+    {
+      "version": 1,
+      "id": "r-4687ba7e30584ba1",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-2dd883f3098944b9",
+      "example": "r-7a105937977c4413",
+      "front": "take a seat",
+      "back": "sentar-se",
+      "category": "Take, Have e Get",
+      "why": "Convite para sentar."
+    },
+    {
+      "version": 1,
+      "id": "r-18c3d24c2a524bc1",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-a07ac0b302d94741",
+      "example": "r-f67362b7f00440d8",
+      "front": "have a look",
+      "back": "dar uma olhada",
+      "category": "Take, Have e Get",
+      "why": "Examinar brevemente."
+    },
+    {
+      "version": 1,
+      "id": "r-608679d7c89e4005",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-165c08e89af04e43",
+      "example": "r-7d313cb568c645aa",
+      "front": "get lost",
+      "back": "perder-se",
+      "category": "Take, Have e Get",
+      "why": "Perder orientação."
+    },
+    {
+      "version": 1,
+      "id": "r-90d700484bd1467b",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-488ff8ecce114f61",
+      "example": "r-1a37e3c7ce8a4baf",
+      "front": "take action",
+      "back": "agir",
+      "category": "Take, Have e Get",
+      "why": "Tomar providência."
+    },
+    {
+      "version": 1,
+      "id": "r-6f74a0e0cd8f4102",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-5e8b1ed22613453d",
+      "example": "r-f053656d8c7f4cdc",
+      "front": "have fun",
+      "back": "divertir-se",
+      "category": "Take, Have e Get",
+      "why": "Aproveitar atividade."
+    },
+    {
+      "version": 1,
+      "id": "r-8f8f83b340114005",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-32512900a1db449c",
+      "example": "r-c37a88a5f48f413e",
+      "front": "get stuck",
+      "back": "ficar preso",
+      "category": "Take, Have e Get",
+      "why": "Não conseguir avançar."
+    },
+    {
+      "version": 1,
+      "id": "r-a21de3b79bb845ed",
+      "level": "B1",
+      "lesson": "b1-u16-actions",
+      "word": "r-073fec9b1f0a4574",
+      "example": "r-2f2b2e8e4a8f4c80",
+      "front": "take turns",
+      "back": "revezar-se",
+      "category": "Take, Have e Get",
+      "why": "Alternar funções."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-5fb4665c35b947c6",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escolha",
+      "prompt": "Please ___ a seat.",
+      "difficulty": 2,
+      "options": [
+        "take",
+        "do",
+        "make"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-73c526f3a8c04c93",
+        "value": "take",
+        "variants": [],
+        "why": "Convite comum."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "actions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6f86866adc0c4cad",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escolha",
+      "prompt": "Did you ___ fun?",
+      "difficulty": 2,
+      "options": [
+        "make",
+        "have",
+        "take"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4d1e0e600fcd4f02",
+        "value": "have",
+        "variants": [],
+        "why": "Have fun sem artigo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "actions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-951f2e4d93f24545",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escolha",
+      "prompt": "We ___ lost yesterday.",
+      "difficulty": 2,
+      "options": [
+        "took",
+        "get",
+        "got"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-4fc3bbbda75e4dfe",
+        "value": "got",
+        "variants": [],
+        "why": "Mudança passada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "actions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-adadb23c93284ac4",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escolha",
+      "prompt": "Let's have a look ___ the menu.",
+      "difficulty": 2,
+      "options": [
+        "on",
+        "at",
+        "by"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b1e6dcb318554c35",
+        "value": "at",
+        "variants": [],
+        "why": "Look at."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "actions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-592735acfc0d4e3a",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escolha",
+      "prompt": "Which means becoming prepared?",
+      "difficulty": 2,
+      "options": [
+        "being ready",
+        "getting ready",
+        "staying ready"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a426254f6f1f4131",
+        "value": "getting ready",
+        "variants": [],
+        "why": "Mudança em processo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "actions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-edd04ec84c5546ae",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Lacuna",
+      "prompt": "I ___ (take, passado) a photo of the view.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-2f6addf615e041c2",
+        "value": "took",
+        "variants": [],
+        "why": "Passado irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "actions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1cd48b9283d14667",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Lacuna",
+      "prompt": "They ___ (have, passado) lunch at one.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4aea9cd7275f4ec4",
+        "value": "had",
+        "variants": [],
+        "why": "Have vira had."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "actions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2e0ddd66c5de4c56",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Lacuna",
+      "prompt": "We ___ (get, passado) stuck near home.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6bb2896855734108",
+        "value": "got",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "actions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce554d3723ad4d18",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Lacuna",
+      "prompt": "Did she ___ (take) notes in class?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-03beeeacb64349df",
+        "value": "take",
+        "variants": [],
+        "why": "Base após did."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "actions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c946e3d747254a6a",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escrita",
+      "prompt": "Corrija — We had a fun.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fa8f409241644445",
+        "value": "We had fun.",
+        "variants": [],
+        "why": "Sem artigo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "actions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e6be80e02d0b4050",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escrita",
+      "prompt": "Passe ao passado — I get tired easily.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3126fd421f0a4e92",
+        "value": "I got tired easily.",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "actions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5ddf706f66ab45fb",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Escrita",
+      "prompt": "Pergunte — They had a chat.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9ee571627b154f24",
+        "value": "Did they have a chat?",
+        "variants": [],
+        "why": "Use did e have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "actions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a1e488140ac04fa3",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Tradução",
+      "prompt": "Traduza com take — Nós nos revezamos na direção ontem.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0214fbb472cf40b3",
+        "value": "We took turns driving yesterday.",
+        "variants": [],
+        "why": "Turns e ing."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "actions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3784879dbf6f4084",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Tradução",
+      "prompt": "Traduza — Have a look at this.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ba9ebdfa30cf429a",
+        "value": "Dê uma olhada nisto.",
+        "variants": [
+          "Dê uma olhada nisso.",
+          "Olhe isto."
+        ],
+        "why": "Pedido informal."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "actions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f638039f3b3f445d",
+      "level": "B1",
+      "unit": "b1-u16",
+      "lesson": "b1-u16-actions",
+      "kind": "Tradução",
+      "prompt": "Traduza com get — Ficamos presos no trânsito.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c55a0b18ba674c4e",
+        "value": "We got stuck in traffic.",
+        "variants": [],
+        "why": "Got stuck."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "actions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b5da7a4e55fb492d",
+    "en": "We took turns taking notes so that everyone could have a chance to speak and get involved in the meeting.",
+    "pt": "Revezamos nas anotações para que todos tivessem a chance de falar e participar da reunião."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-2c45e5a644604005",
+    "level": "B1",
+    "title": "Wrong exit",
+    "en": "I got lost on my way to the interview. A shopkeeper had a look at my map and showed me a shortcut. I arrived early enough to have a coffee.",
+    "pt": "Perdi-me a caminho da entrevista. Um lojista olhou meu mapa e mostrou um atalho. Cheguei cedo o bastante para tomar café.",
+    "question": "Quem mostrou o atalho?",
+    "answer": {
+      "version": 1,
+      "id": "r-6686dbce5a2149d9",
+      "value": "Um lojista.",
+      "variants": [
+        "O lojista.",
+        "Um comerciante."
+      ],
+      "why": "Shopkeeper identifica a pessoa."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Shopkeeper identifica a pessoa.",
+    "minutes": 1,
+    "vocabulary": [
+      "take notes",
+      "have a chat",
+      "get ready",
+      "take a seat",
+      "have a look",
+      "get lost",
+      "take action",
+      "have fun",
+      "get stuck",
+      "take turns"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-de19d9958db84420",
+    "level": "B1",
+    "en": "We had lunch before taking photos because the children were getting hungry.",
+    "pt": "Almoçamos antes de tirar fotos porque as crianças estavam ficando com fome.",
+    "question": "O que fizeram primeiro?",
+    "answer": {
+      "version": 1,
+      "id": "r-5593467c80c14205",
+      "value": "Almoçaram.",
+      "variants": [
+        "Almoço.",
+        "Almoçar."
+      ],
+      "why": "Before organiza a sequência."
+    },
+    "seconds": 8,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-befc1c6c7ce64936",
+    "level": "B1",
+    "prompt": "Narre três ações com take, have e get.",
+    "en": "I took a taxi, had lunch and got ready.",
+    "pt": "Peguei um táxi, almocei e me preparei.",
+    "criteria": [
+      "Use os três verbos",
+      "Marque o passado"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "take notes",
+      "have a chat",
+      "get ready",
+      "take a seat",
+      "have a look",
+      "get lost",
+      "take action",
+      "have fun",
+      "get stuck",
+      "take turns"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4235be9701524bba",
+    "level": "B1",
+    "context": "No curso",
+    "objective": "Escolher verbos de apoio;Reconhecer alternativas",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-93e4dc95d97444e7",
+        "en": "Did you take notes?",
+        "pt": "Você anotou?",
+        "speaker": "A",
+        "next": [
+          "r-dc7eaffaa48d476a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dc7eaffaa48d476a",
+        "en": "Yes, have a look.",
+        "pt": "Sim, dê uma olhada.",
+        "speaker": "B",
+        "next": [
+          "r-bc67539ba7c049ad"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bc67539ba7c049ad",
+        "en": "Can we take turns tomorrow?",
+        "pt": "Podemos revezar amanhã?",
+        "speaker": "A",
+        "next": [
+          "r-3cfaef4d67aa4074"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-3cfaef4d67aa4074",
+        "en": "Good idea.",
+        "pt": "Boa ideia.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u16-actions-exam",
+    "level": "B1",
+    "target": "b1-u16-actions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-68278953915b4bf1",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — They ___ (take, passado) turns reading.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1f653ac5bfb94d1a",
+          "value": "took",
+          "variants": [],
+          "why": "Passado irregular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-931a214c43a34e91",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga ficar preso com get.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4f697c263e6e4aff",
+          "value": "get stuck",
+          "variants": [],
+          "why": "Stuck indica bloqueio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-7d20fb7a1ab347ad",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I had a chat with my tutor. Com quem conversei?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-464d56b70b104b41",
+          "value": "Com meu tutor.",
+          "variants": [
+            "Meu tutor.",
+            "Com meu orientador."
+          ],
+          "why": "Tutor é o interlocutor."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-67a396e1c9ff4469",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Convide alguém a sentar com take.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-92647165027f476a",
+          "value": "Please take a seat.",
+          "variants": [],
+          "why": "Use a seat."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-b87fb7ddda264fc7",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I got lost.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6640800b6c094e2f",
+          "value": "Eu me perdi.",
+          "variants": [
+            "Me perdi.",
+            "Perdi-me."
+          ],
+          "why": "Get lost."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2cb900a1d4474fee",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Onde almoçaram?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ec9d8f60f18f4c1b",
+          "value": "No parque.",
+          "variants": [
+            "Parque."
+          ],
+          "why": "Park indica local."
+        },
+        "source": "We had lunch in the park before taking the bus."
+      },
+      {
+        "version": 1,
+        "id": "r-0dcdb70d74b543be",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Relate um contratempo com get.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b833e39bb24e44d5",
+          "value": "I got stuck at the station.",
+          "variants": [],
+          "why": "Inclua situação e local."
+        }
+      }
+    ]
+  }
+}

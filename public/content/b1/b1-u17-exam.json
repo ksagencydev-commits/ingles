@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "b1-u17-exam",
+  "level": "B1",
+  "target": "b1-u17",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-adaeb3502ae44bf2",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Complete — I agree ___ the goal but disagree with the method. Use on.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-d5114874576f465b",
+        "value": "on",
+        "variants": [],
+        "why": "On introduz assunto."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-4cd7cc52112b43a0",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Como dizer ponto de vista com três palavras?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-eee86948ad524b68",
+        "value": "point of view",
+        "variants": [],
+        "why": "Expressão de perspectiva."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-9fe37169536941d6",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "Although six people liked the plan, only two offered help. Quantos ofereceram ajuda?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-bdb45cf0593c4658",
+        "value": "Dois.",
+        "variants": [
+          "Duas.",
+          "2",
+          "Two."
+        ],
+        "why": "Only two restringe."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-7bbce2aec65c4ae2",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Reconheça um benefício e proponha limite.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-de1b64e00e214658",
+        "value": "The service saves time, but let's test it for a week first.",
+        "variants": [],
+        "why": "Equilibre benefício e cautela."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-31ef5d496e96426f",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com because of — Cancelamos por causa do custo.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-f37297395a2f4054",
+        "value": "We cancelled because of the cost.",
+        "variants": [
+          "We canceled because of the cost."
+        ],
+        "why": "Use grupo nominal."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-cc4d62e385164021",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Que solução foi combinada?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-107238d937054504",
+        "value": "Uma semana.",
+        "variants": [
+          "Uma semana de teste.",
+          "A week.",
+          "One week."
+        ],
+        "why": "A semana é o compromisso."
+      },
+      "source": "Jo wanted a month. We agreed on a one-week trial."
+    },
+    {
+      "version": 1,
+      "id": "r-4b2bb9c0c90f442d",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Apresente opinião, exemplo e conclusão.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-620dedc8467c459e",
+        "value": "I think we need more bins. Yesterday I saw litter by the gate. Let's put a bin there.",
+        "variants": [],
+        "why": "Conecte observação e ação."
+      }
+    }
+  ]
+}

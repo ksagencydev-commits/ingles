@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "id": "b1-u04-sequence",
+  "level": "B1",
+  "unit": "b1-u04",
+  "title": "Comparação com Simple Past",
+  "pt": "Um trem perdido",
+  "objectives": [
+    "Ordenar fatos pela forma verbal",
+    "Evitar recuos desnecessários"
+  ],
+  "requires": [
+    "b1-u04-questions"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-e0d1e8ddee2c4d1a",
+      "title": "Para que serve",
+      "body": "When I reached the station, the train left sugere que a partida ocorreu na chegada ou logo depois. When I reached the station, the train had left indica que o trem já tinha partido. A diferença muda o que o viajante presenciou."
+    },
+    {
+      "version": 1,
+      "id": "r-e983bf6ba3784df5",
+      "title": "Como usar",
+      "body": "O Simple Past faz a história avançar em I bought a ticket and boarded the train. Use o Past Perfect para recuperar uma etapa anterior, como em I boarded with the ticket I had bought online."
+    },
+    {
+      "version": 1,
+      "id": "r-45d60ff483fc48e8",
+      "title": "Compare e pratique",
+      "body": "Before e after já ajudam a estabelecer ordem. Em After I bought the ticket, I boarded, o passado simples é suficiente. After I had bought the ticket também é possível para destacar a conclusão da compra. Evite transformar toda sequência em uma série de had."
+    }
+  ],
+  "table": [
+    [
+      "the train left",
+      "o trem partiu"
+    ],
+    [
+      "the train had left",
+      "o trem já tinha partido"
+    ],
+    [
+      "then I called",
+      "então liguei"
+    ]
+  ],
+  "summary": "O passado simples avança e o perfeito recupera o anterior.",
+  "mistakes": [
+    "Não use had em todo evento passado.",
+    "Observe a ordem indicada por before."
+  ],
+  "expressions": [
+    "a few minutes earlier",
+    "soon afterwards",
+    "by then"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f7d837082cf14def",
+      "en": "The train had departed on time.",
+      "pt": "O trem tinha partido na hora."
+    },
+    {
+      "version": 1,
+      "id": "r-27f12e0845904b38",
+      "en": "I boarded the next train.",
+      "pt": "Embarquei no trem seguinte."
+    },
+    {
+      "version": 1,
+      "id": "r-52ed45fb8f6a420d",
+      "en": "We missed our connection.",
+      "pt": "Perdemos nossa conexão."
+    },
+    {
+      "version": 1,
+      "id": "r-fdc023f2e2884196",
+      "en": "The timetable had changed.",
+      "pt": "A tabela de horários tinha mudado."
+    },
+    {
+      "version": 1,
+      "id": "r-c0af2842a39646df",
+      "en": "I paid the full fare.",
+      "pt": "Paguei a tarifa inteira."
+    },
+    {
+      "version": 1,
+      "id": "r-a012029810c141a1",
+      "en": "The ticket counter had closed.",
+      "pt": "O guichê tinha fechado."
+    },
+    {
+      "version": 1,
+      "id": "r-12e9e6adaf944f5e",
+      "en": "I bought a one-way ticket.",
+      "pt": "Comprei uma passagem só de ida."
+    },
+    {
+      "version": 1,
+      "id": "r-74b89fb644084eb4",
+      "en": "They had rerouted our train.",
+      "pt": "Eles tinham mudado a rota do nosso trem."
+    },
+    {
+      "version": 1,
+      "id": "r-750e7463b8bd4805",
+      "en": "We stayed overnight.",
+      "pt": "Passamos a noite lá."
+    },
+    {
+      "version": 1,
+      "id": "r-5bc25bc9bd714ee2",
+      "en": "I called shortly afterwards.",
+      "pt": "Liguei pouco depois."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-677869720db0490c",
+      "level": "B1",
+      "en": "depart",
+      "pt": "partir",
+      "definition": "Iniciar uma viagem.",
+      "pronunciation": "di-párt",
+      "ipa": "/dɪˈpɑrt/",
+      "pos": "verbo",
+      "category": "Comparação com Simple Past",
+      "example": "r-f7d837082cf14def",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "depart"
+      ],
+      "collocation": "depart on time",
+      "usage": "Iniciar uma viagem.",
+      "error": "Use from para origem.",
+      "tts": "depart"
+    },
+    {
+      "version": 1,
+      "id": "r-372a42975b524bd3",
+      "level": "B1",
+      "en": "board",
+      "pt": "embarcar",
+      "definition": "Entrar em transporte.",
+      "pronunciation": "bórd",
+      "ipa": "/bɔrd/",
+      "pos": "verbo",
+      "category": "Comparação com Simple Past",
+      "example": "r-27f12e0845904b38",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "board"
+      ],
+      "collocation": "board a train",
+      "usage": "Entrar em transporte.",
+      "error": "Dispensa on antes do objeto.",
+      "tts": "board"
+    },
+    {
+      "version": 1,
+      "id": "r-8153ffd2597546ec",
+      "level": "B1",
+      "en": "connection",
+      "pt": "conexão",
+      "definition": "Ligação entre viagens.",
+      "pronunciation": "ca-nék-shan",
+      "ipa": "/kəˈnɛkʃən/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-52ed45fb8f6a420d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "connection"
+      ],
+      "collocation": "miss a connection",
+      "usage": "Ligação entre viagens.",
+      "error": "Dois n.",
+      "tts": "connection"
+    },
+    {
+      "version": 1,
+      "id": "r-e9ee33a106b54b62",
+      "level": "B1",
+      "en": "timetable",
+      "pt": "tabela de horários",
+      "definition": "Lista de partidas.",
+      "pronunciation": "táim-têi-bol",
+      "ipa": "/ˈtaɪmteɪbəl/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-fdc023f2e2884196",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timetable"
+      ],
+      "collocation": "read a timetable",
+      "usage": "Lista de partidas.",
+      "error": "Uma palavra.",
+      "tts": "timetable"
+    },
+    {
+      "version": 1,
+      "id": "r-70af9ea61b9247f5",
+      "level": "B1",
+      "en": "fare",
+      "pt": "tarifa",
+      "definition": "Preço da viagem.",
+      "pronunciation": "fér",
+      "ipa": "/fɛr/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-c0af2842a39646df",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "fare"
+      ],
+      "collocation": "pay a fare",
+      "usage": "Preço da viagem.",
+      "error": "Fair significa justo.",
+      "tts": "fare"
+    },
+    {
+      "version": 1,
+      "id": "r-fe49a8bda93c47ab",
+      "level": "B1",
+      "en": "ticket counter",
+      "pt": "guichê de passagens",
+      "definition": "Balcão para comprar passagens.",
+      "pronunciation": "tí-kit cáun-ter",
+      "ipa": "/ˈtɪkɪt ˈkaʊntər/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-a012029810c141a1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "ticket counter"
+      ],
+      "collocation": "visit the ticket counter",
+      "usage": "Balcão para comprar passagens.",
+      "error": "Use at para localização.",
+      "tts": "ticket counter"
+    },
+    {
+      "version": 1,
+      "id": "r-313e11e01e5e4b82",
+      "level": "B1",
+      "en": "one-way ticket",
+      "pt": "passagem só de ida",
+      "definition": "Passagem sem retorno.",
+      "pronunciation": "uân uêi tí-kit",
+      "ipa": "/wʌn weɪ ˈtɪkɪt/",
+      "pos": "substantivo",
+      "category": "Comparação com Simple Past",
+      "example": "r-12e9e6adaf944f5e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "one-way ticket"
+      ],
+      "collocation": "buy a one-way ticket",
+      "usage": "Passagem sem retorno.",
+      "error": "Use a antes de one.",
+      "tts": "one-way ticket"
+    },
+    {
+      "version": 1,
+      "id": "r-4bb3c2cdb7444458",
+      "level": "B1",
+      "en": "reroute",
+      "pt": "mudar a rota",
+      "definition": "Desviar de um caminho.",
+      "pronunciation": "ri-rút",
+      "ipa": "/ˌriːˈruːt/",
+      "pos": "verbo",
+      "category": "Comparação com Simple Past",
+      "example": "r-74b89fb644084eb4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "reroute"
+      ],
+      "collocation": "reroute a train",
+      "usage": "Desviar de um caminho.",
+      "error": "Retire e em rerouting.",
+      "tts": "reroute"
+    },
+    {
+      "version": 1,
+      "id": "r-ed5ce74d99eb41b7",
+      "level": "B1",
+      "en": "overnight",
+      "pt": "durante a noite",
+      "definition": "Passar a noite.",
+      "pronunciation": "ôu-ver-náit",
+      "ipa": "/ˌoʊvərˈnaɪt/",
+      "pos": "advérbio",
+      "category": "Comparação com Simple Past",
+      "example": "r-750e7463b8bd4805",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overnight"
+      ],
+      "collocation": "stay overnight",
+      "usage": "Passar a noite.",
+      "error": "Escreva junto.",
+      "tts": "overnight"
+    },
+    {
+      "version": 1,
+      "id": "r-6e11ca563b264e6a",
+      "level": "B1",
+      "en": "afterwards",
+      "pt": "depois",
+      "definition": "Algum tempo depois.",
+      "pronunciation": "éf-ter-uardz",
+      "ipa": "/ˈæftərwərdz/",
+      "pos": "advérbio",
+      "category": "Comparação com Simple Past",
+      "example": "r-5bc25bc9bd714ee2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "afterwards"
+      ],
+      "collocation": "shortly afterwards",
+      "usage": "Algum tempo depois.",
+      "error": "Não exige complemento.",
+      "tts": "afterwards"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-b475918406e14fd4",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-677869720db0490c",
+      "example": "r-f7d837082cf14def",
+      "front": "depart",
+      "back": "partir",
+      "category": "Comparação com Simple Past",
+      "why": "Iniciar uma viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-d91f1d46e825408a",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-372a42975b524bd3",
+      "example": "r-27f12e0845904b38",
+      "front": "board",
+      "back": "embarcar",
+      "category": "Comparação com Simple Past",
+      "why": "Entrar em transporte."
+    },
+    {
+      "version": 1,
+      "id": "r-1b2fa3cdc71f477c",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-8153ffd2597546ec",
+      "example": "r-52ed45fb8f6a420d",
+      "front": "connection",
+      "back": "conexão",
+      "category": "Comparação com Simple Past",
+      "why": "Ligação entre viagens."
+    },
+    {
+      "version": 1,
+      "id": "r-2d4595a3a3344200",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-e9ee33a106b54b62",
+      "example": "r-fdc023f2e2884196",
+      "front": "timetable",
+      "back": "tabela de horários",
+      "category": "Comparação com Simple Past",
+      "why": "Lista de partidas."
+    },
+    {
+      "version": 1,
+      "id": "r-2707e5325a0243f0",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-70af9ea61b9247f5",
+      "example": "r-c0af2842a39646df",
+      "front": "fare",
+      "back": "tarifa",
+      "category": "Comparação com Simple Past",
+      "why": "Preço da viagem."
+    },
+    {
+      "version": 1,
+      "id": "r-c08e4995a7164ef0",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-fe49a8bda93c47ab",
+      "example": "r-a012029810c141a1",
+      "front": "ticket counter",
+      "back": "guichê de passagens",
+      "category": "Comparação com Simple Past",
+      "why": "Balcão para comprar passagens."
+    },
+    {
+      "version": 1,
+      "id": "r-5295afbe7b154034",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-313e11e01e5e4b82",
+      "example": "r-12e9e6adaf944f5e",
+      "front": "one-way ticket",
+      "back": "passagem só de ida",
+      "category": "Comparação com Simple Past",
+      "why": "Passagem sem retorno."
+    },
+    {
+      "version": 1,
+      "id": "r-a3ec252c57914614",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-4bb3c2cdb7444458",
+      "example": "r-74b89fb644084eb4",
+      "front": "reroute",
+      "back": "mudar a rota",
+      "category": "Comparação com Simple Past",
+      "why": "Desviar de um caminho."
+    },
+    {
+      "version": 1,
+      "id": "r-e030403ae4304a63",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-ed5ce74d99eb41b7",
+      "example": "r-750e7463b8bd4805",
+      "front": "overnight",
+      "back": "durante a noite",
+      "category": "Comparação com Simple Past",
+      "why": "Passar a noite."
+    },
+    {
+      "version": 1,
+      "id": "r-2151f732794f43e0",
+      "level": "B1",
+      "lesson": "b1-u04-sequence",
+      "word": "r-6e11ca563b264e6a",
+      "example": "r-5bc25bc9bd714ee2",
+      "front": "afterwards",
+      "back": "depois",
+      "category": "Comparação com Simple Past",
+      "why": "Algum tempo depois."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-dc3ef75d1a5f4a5c",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escolha",
+      "prompt": "Quando cheguei, o trem já tinha partido. Qual forma usar para partir?",
+      "difficulty": 2,
+      "options": [
+        "left next",
+        "had left",
+        "leaves"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-80aa2056609b4425",
+        "value": "had left",
+        "variants": [],
+        "why": "Partida anterior à chegada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sequence",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9f99c68ed06941c9",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escolha",
+      "prompt": "I bought a ticket and then ___ the train. (sequência)",
+      "difficulty": 2,
+      "options": [
+        "boarded",
+        "had board",
+        "boarding"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6385074b2bbb452e",
+        "value": "boarded",
+        "variants": [],
+        "why": "Passado simples avança."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sequence",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-971c583c5f57446f",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escolha",
+      "prompt": "Qual expressão recua no tempo?",
+      "difficulty": 2,
+      "options": [
+        "soon afterwards",
+        "two hours earlier",
+        "then"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ab4e26d1aaf848c7",
+        "value": "two hours earlier",
+        "variants": [],
+        "why": "Earlier indica antes."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sequence",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-39944a1f932f4e03",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escolha",
+      "prompt": "We missed the bus because it had ___.",
+      "difficulty": 2,
+      "options": [
+        "departed",
+        "depart",
+        "departs"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9a40fec6944e4e73",
+        "value": "departed",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sequence",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5aaa1328c97a4969",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escolha",
+      "prompt": "After I paid, I entered. Qual foi a primeira ação?",
+      "difficulty": 2,
+      "options": [
+        "Entrar.",
+        "Pagar.",
+        "Esperar."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-34862b5441694533",
+        "value": "Pagar.",
+        "variants": [],
+        "why": "After organiza a ordem."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "sequence",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-64668dd240e74919",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Lacuna",
+      "prompt": "By the time I called, Jo had ___ (go).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-058026e613a04275",
+        "value": "gone",
+        "variants": [],
+        "why": "Go vira gone."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sequence",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2147fa848dcb4433",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Lacuna",
+      "prompt": "I ___ (buy, Simple Past) a pass and left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3dc82740458c478d",
+        "value": "bought",
+        "variants": [],
+        "why": "Evento principal."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sequence",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-859369ccaa1e409d",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Lacuna",
+      "prompt": "She had ___ (lose) her ticket before boarding.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-206d2a7b3d204100",
+        "value": "lost",
+        "variants": [],
+        "why": "Lose vira lost."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sequence",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-59b170e2c5ce4dee",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Lacuna",
+      "prompt": "The driver ___ (stop, Simple Past) and opened the door.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-843e4a5252734eb2",
+        "value": "stopped",
+        "variants": [],
+        "why": "Dobre p."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "sequence",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-51ac25ca19114706",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escrita",
+      "prompt": "Coloque a partida antes da chegada com had — When I arrived, he left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47473a9a344a4072",
+        "value": "When I arrived, he had left.",
+        "variants": [
+          "When I arrived, he'd left."
+        ],
+        "why": "Had left marca anterioridade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sequence",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-92ae33ad4a7d4773",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escrita",
+      "prompt": "Reescreva I had paid no passado simples.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-499d43a414c2417d",
+        "value": "I paid.",
+        "variants": [],
+        "why": "Retire had."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sequence",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f797b05f4f6f4512",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Escrita",
+      "prompt": "Una usando after no início e Simple Past — I ate. I left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6013c9ad9cce4654",
+        "value": "After I ate, I left.",
+        "variants": [],
+        "why": "After marca a ordem."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "sequence",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a6a115da2011417a",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Tradução",
+      "prompt": "Traduza — The bus had already gone.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-503d7bb2e4c34567",
+        "value": "O ônibus já tinha ido embora.",
+        "variants": [
+          "O ônibus já tinha partido.",
+          "O ônibus já havia saído."
+        ],
+        "why": "Gone indica partida anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sequence",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cbfe42a185344812",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Tradução",
+      "prompt": "Traduza com then — Paguei e depois embarquei.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1a12450fb4e74df0",
+        "value": "I paid and then boarded.",
+        "variants": [
+          "I paid, then I boarded.",
+          "I paid and then I boarded."
+        ],
+        "why": "Ordem direta."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sequence",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b4951c2d9a9a4946",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-sequence",
+      "kind": "Tradução",
+      "prompt": "Traduza com change — O horário tinha mudado.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-60023204dd894156",
+        "value": "The schedule had changed.",
+        "variants": [
+          "The timetable had changed.",
+          "The time had changed."
+        ],
+        "why": "Had changed indica mudança anterior."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "sequence",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-2757920b6a334dc1",
+    "en": "I went to the wrong platform because the station staff had changed the departure board.",
+    "pt": "Fui à plataforma errada porque a equipe da estação tinha alterado o painel de partidas."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-e60da2e9b6f9414a",
+    "level": "B1",
+    "title": "Five minutes",
+    "en": "The coach left at six. I reached the stop at six oh five because my watch had stopped. I called the hotel and booked another night.",
+    "pt": "O ônibus saiu às seis. Cheguei ao ponto às seis e cinco porque meu relógio tinha parado. Liguei para o hotel e reservei mais uma noite.",
+    "question": "Quantos minutos depois da partida cheguei?",
+    "answer": {
+      "version": 1,
+      "id": "r-0e24c1f776b14d97",
+      "value": "Cinco.",
+      "variants": [
+        "5",
+        "Cinco minutos."
+      ],
+      "why": "A chegada foi às seis e cinco."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A chegada foi às seis e cinco.",
+    "minutes": 1,
+    "vocabulary": [
+      "depart",
+      "board",
+      "connection",
+      "timetable",
+      "fare",
+      "ticket counter",
+      "one-way ticket",
+      "reroute",
+      "overnight",
+      "afterwards"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-9acff49d9f734806",
+    "level": "B1",
+    "en": "We boarded at noon. My sister had bought our tickets online the night before.",
+    "pt": "Embarcamos ao meio-dia. Minha irmã tinha comprado nossas passagens pela internet na noite anterior.",
+    "question": "Quando as passagens foram compradas?",
+    "answer": {
+      "version": 1,
+      "id": "r-4fd8a14be2064d47",
+      "value": "Na noite anterior.",
+      "variants": [
+        "Na véspera.",
+        "Na noite da véspera."
+      ],
+      "why": "The night before indica o recuo."
+    },
+    "seconds": 9,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-8204cba8bbec43c4",
+    "level": "B1",
+    "prompt": "Relate uma perda de conexão e sua causa.",
+    "en": "We missed our connection because our train had arrived late.",
+    "pt": "Perdemos a conexão porque nosso trem tinha chegado tarde.",
+    "criteria": [
+      "Comece pelo resultado",
+      "Recue com had"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "depart",
+      "board",
+      "connection",
+      "timetable",
+      "fare",
+      "ticket counter",
+      "one-way ticket",
+      "reroute",
+      "overnight",
+      "afterwards"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3235c121243c4969",
+    "level": "B1",
+    "context": "Sem passagem",
+    "objective": "Ordenar fatos pela forma verbal;Evitar recuos desnecessários",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-323105e78da64844",
+        "en": "Why did you buy another ticket?",
+        "pt": "Por que comprou outra passagem?",
+        "speaker": "A",
+        "next": [
+          "r-ec745db4fd264ae0"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ec745db4fd264ae0",
+        "en": "I'd lost the first one.",
+        "pt": "Tinha perdido a primeira.",
+        "speaker": "B",
+        "next": [
+          "r-c9727c90720847bb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c9727c90720847bb",
+        "en": "Where did you find it?",
+        "pt": "Onde a encontrou?",
+        "speaker": "A",
+        "next": [
+          "r-bfcca02330204db6"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bfcca02330204db6",
+        "en": "In my coat pocket.",
+        "pt": "No bolso do casaco.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u04-sequence-exam",
+    "level": "B1",
+    "target": "b1-u04-sequence",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-82fe63ad0e0e4c99",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — I saw the door had ___ (close).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-15e1da88bf73446e",
+          "value": "closed",
+          "variants": [],
+          "why": "Particípio regular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ead91a1d5f454f17",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer tarifa de transporte?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-23f33d33b5074d79",
+          "value": "fare",
+          "variants": [],
+          "why": "Custo da viagem."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-96558361a5104c98",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "When we arrived, Jo had paid. O pagamento veio antes ou depois da chegada?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-0319283706314011",
+          "value": "Antes.",
+          "variants": [
+            "Antes da chegada."
+          ],
+          "why": "Had paid recupera o fato anterior."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f0cba33dadd44d60",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Escreva duas ações sucessivas com then.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-13e0b82412b94c18",
+          "value": "I paid, then I boarded.",
+          "variants": [],
+          "why": "Use passado simples."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2d51ac8f0b6a48b6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We'd missed our connection.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ab4f0e2801c949c5",
+          "value": "Tínhamos perdido nossa conexão.",
+          "variants": [
+            "Havíamos perdido nossa conexão."
+          ],
+          "why": "Missed indica perda."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c5adaa2a321b4833",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que tinha parado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-e4fe644d56094287",
+          "value": "O relógio.",
+          "variants": [
+            "Relógio."
+          ],
+          "why": "Watch é o objeto que parou."
+        },
+        "source": "I arrived late because my watch had stopped."
+      },
+      {
+        "version": 1,
+        "id": "r-81f2f7e1469d4547",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Fale de uma compra feita antes de viajar.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-2e0a365ae19046a7",
+          "value": "I traveled with a pass I had bought online.",
+          "variants": [],
+          "why": "Use o passado perfeito na compra."
+        }
+      }
+    ]
+  }
+}

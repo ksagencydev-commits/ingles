@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b1-u16-exam",
+  "level": "B1",
+  "target": "b1-u16",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-533b69d385144225",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Corrija — He is interested in to learn French.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-e5116f55548e4719",
+        "value": "He is interested in learning French.",
+        "variants": [],
+        "why": "Após in use ing."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-d20fbd6446654038",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Diga tomar uma decisão com make.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-fc997ebb2d934edf",
+        "value": "make a decision",
+        "variants": [],
+        "why": "Inclua a."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-6cf53b200c074f5f",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "A rough estimate suggests high demand. Há certeza sobre os números?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1b5144b7871b44dc",
+        "value": "Não.",
+        "variants": [
+          "Não há."
+        ],
+        "why": "Rough indica aproximação."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-bca50985791a4f05",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Resuma um evento usando make e do.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-f563bda1751b4df8",
+        "value": "We did the shopping and made a small profit.",
+        "variants": [],
+        "why": "Use dois pares adequados."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-67f2b4862e8e4ddc",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza — I rely on my team.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-edcdaaf3f4c7490a",
+        "value": "Conto com minha equipe.",
+        "variants": [
+          "Eu conto com a minha equipe.",
+          "Confio na minha equipe."
+        ],
+        "why": "Rely on expressa confiança."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-a1f3d4f95d3141af",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "Por que perdeu o trem?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-1753ed13eb1a4520",
+        "value": "Chuva forte.",
+        "variants": [
+          "Por causa da chuva forte.",
+          "Por causa da chuva."
+        ],
+        "why": "Heavy rain causou o atraso."
+      },
+      "source": "Heavy rain delayed the bus and I missed my train."
+    },
+    {
+      "version": 1,
+      "id": "r-70d1719dd9d24230",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Explique uma tarefa e como poupa tempo.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-2cb831aaa9864451",
+        "value": "I'm responsible for bookings. I save time by using a checklist.",
+        "variants": [],
+        "why": "Use responsible for e save time."
+      }
+    }
+  ]
+}

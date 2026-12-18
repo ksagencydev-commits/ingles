@@ -1,0 +1,1094 @@
+{
+  "version": 1,
+  "id": "b1-u07-precaution",
+  "level": "B1",
+  "unit": "b1-u07",
+  "title": "In Case e possibilidades",
+  "pt": "Preparação para um passeio",
+  "objectives": [
+    "Distinguir precaução e reação",
+    "Expressar incerteza"
+  ],
+  "requires": [
+    "b1-u07-limits"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-64afa2863da8422c",
+      "title": "Para que serve",
+      "body": "I'll take a map in case we get lost significa que levo o mapa antes de saber se haverá problema. I'll ask for directions if we get lost indica uma reação apenas se o problema ocorrer. Pergunte qual ação acontece primeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-0995af5e3c81490e",
+      "title": "Como usar",
+      "body": "Depois de in case use sujeito e presente para uma possibilidade futura. Take water in case the shop is closed. Antes de um nome use in case of, como em In case of delay, contact us. Nesse aviso a ação ocorre se houver atraso."
+    },
+    {
+      "version": 1,
+      "id": "r-aeac584dcd1e4512",
+      "title": "Compare e pratique",
+      "body": "Com might, o resultado continua incerto. If it rains, we might turn back. Compare com We'll turn back, uma decisão mais firme. Em I packed food in case we got hungry, o passado acompanha a precaução já tomada."
+    }
+  ],
+  "table": [
+    [
+      "in case it rains",
+      "caso chova"
+    ],
+    [
+      "if it rains",
+      "se chover"
+    ],
+    [
+      "in case of rain",
+      "em caso de chuva"
+    ]
+  ],
+  "summary": "Decida entre preparar antes e reagir depois.",
+  "mistakes": [
+    "Evite in case of it rains.",
+    "Não use might to go."
+  ],
+  "expressions": [
+    "just in case",
+    "turn back",
+    "pack ahead"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-2ecb0fc9253e4bcd",
+      "en": "We might take a detour.",
+      "pt": "Talvez façamos um desvio."
+    },
+    {
+      "version": 1,
+      "id": "r-af3fd0623bfd4ee6",
+      "en": "Note a landmark in case you get lost.",
+      "pt": "Observe um ponto de referência caso se perca."
+    },
+    {
+      "version": 1,
+      "id": "r-18d6ab23b0054223",
+      "en": "Bring a waterproof bag.",
+      "pt": "Traga uma bolsa impermeável."
+    },
+    {
+      "version": 1,
+      "id": "r-87ed6c5801684f8c",
+      "en": "I packed spare socks.",
+      "pt": "Levei meias extras."
+    },
+    {
+      "version": 1,
+      "id": "r-7188d499c4eb4b7a",
+      "en": "Can you read a compass?",
+      "pt": "Você sabe usar uma bússola?"
+    },
+    {
+      "version": 1,
+      "id": "r-be8ccb39a4cd40c9",
+      "en": "A downpour might delay us.",
+      "pt": "Uma chuva forte pode nos atrasar."
+    },
+    {
+      "version": 1,
+      "id": "r-c5db1c7da0fd40d6",
+      "en": "The footpath might close.",
+      "pt": "A trilha talvez feche."
+    },
+    {
+      "version": 1,
+      "id": "r-445555fc8aa34bc3",
+      "en": "Keep coins in a pouch.",
+      "pt": "Guarde moedas numa bolsinha."
+    },
+    {
+      "version": 1,
+      "id": "r-3da512f6f02344f3",
+      "en": "We may lose signal.",
+      "pt": "Podemos perder o sinal."
+    },
+    {
+      "version": 1,
+      "id": "r-bd79b2097b654ff6",
+      "en": "Take this as a backup.",
+      "pt": "Leve isto como reserva."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-948659f624a447ae",
+      "level": "B1",
+      "en": "detour",
+      "pt": "desvio",
+      "definition": "Rota alternativa.",
+      "pronunciation": "dí-tur",
+      "ipa": "/ˈdiːtʊr/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-2ecb0fc9253e4bcd",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "detour"
+      ],
+      "collocation": "take a detour",
+      "usage": "Rota alternativa.",
+      "error": "Use take.",
+      "tts": "detour"
+    },
+    {
+      "version": 1,
+      "id": "r-d98066cfa0b84488",
+      "level": "B1",
+      "en": "landmark",
+      "pt": "ponto de referência",
+      "definition": "Local reconhecível.",
+      "pronunciation": "lénd-marc",
+      "ipa": "/ˈlændmɑrk/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-af3fd0623bfd4ee6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "landmark"
+      ],
+      "collocation": "spot a landmark",
+      "usage": "Local reconhecível.",
+      "error": "Uma palavra.",
+      "tts": "landmark"
+    },
+    {
+      "version": 1,
+      "id": "r-f1186fe4d18049bc",
+      "level": "B1",
+      "en": "waterproof",
+      "pt": "impermeável",
+      "definition": "Que impede entrada de água.",
+      "pronunciation": "uó-ter-pruf",
+      "ipa": "/ˈwɔtərpruːf/",
+      "pos": "adjetivo",
+      "category": "In Case e possibilidades",
+      "example": "r-18d6ab23b0054223",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "waterproof"
+      ],
+      "collocation": "waterproof bag",
+      "usage": "Que impede entrada de água.",
+      "error": "Sem hífen.",
+      "tts": "waterproof"
+    },
+    {
+      "version": 1,
+      "id": "r-935e786a2ede4304",
+      "level": "B1",
+      "en": "spare",
+      "pt": "reserva",
+      "definition": "Disponível para substituição.",
+      "pronunciation": "spér",
+      "ipa": "/spɛr/",
+      "pos": "adjetivo",
+      "category": "In Case e possibilidades",
+      "example": "r-87ed6c5801684f8c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spare"
+      ],
+      "collocation": "spare pair",
+      "usage": "Disponível para substituição.",
+      "error": "Antes do nome.",
+      "tts": "spare"
+    },
+    {
+      "version": 1,
+      "id": "r-7486f7f2dc664457",
+      "level": "B1",
+      "en": "compass",
+      "pt": "bússola",
+      "definition": "Instrumento de orientação.",
+      "pronunciation": "câm-pas",
+      "ipa": "/ˈkʌmpəs/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-7188d499c4eb4b7a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "compass"
+      ],
+      "collocation": "read a compass",
+      "usage": "Instrumento de orientação.",
+      "error": "Não é compasso aqui.",
+      "tts": "compass"
+    },
+    {
+      "version": 1,
+      "id": "r-7411e9b4083446d7",
+      "level": "B1",
+      "en": "downpour",
+      "pt": "chuva forte",
+      "definition": "Pancada de chuva.",
+      "pronunciation": "dáun-por",
+      "ipa": "/ˈdaʊnpɔr/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-be8ccb39a4cd40c9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "downpour"
+      ],
+      "collocation": "sudden downpour",
+      "usage": "Pancada de chuva.",
+      "error": "Contável.",
+      "tts": "downpour"
+    },
+    {
+      "version": 1,
+      "id": "r-96db32e972f94e02",
+      "level": "B1",
+      "en": "footpath",
+      "pt": "trilha a pé",
+      "definition": "Via para pedestres.",
+      "pronunciation": "fút-péth",
+      "ipa": "/ˈfʊtpæθ/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-c5db1c7da0fd40d6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footpath"
+      ],
+      "collocation": "public footpath",
+      "usage": "Via para pedestres.",
+      "error": "Uma palavra.",
+      "tts": "footpath"
+    },
+    {
+      "version": 1,
+      "id": "r-f0bcf21a651d438e",
+      "level": "B1",
+      "en": "pouch",
+      "pt": "bolsa pequena",
+      "definition": "Bolsa para objetos pequenos.",
+      "pronunciation": "páutch",
+      "ipa": "/paʊtʃ/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-445555fc8aa34bc3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pouch"
+      ],
+      "collocation": "belt pouch",
+      "usage": "Bolsa para objetos pequenos.",
+      "error": "Plural pouches.",
+      "tts": "pouch"
+    },
+    {
+      "version": 1,
+      "id": "r-85f1e0cf886c426c",
+      "level": "B1",
+      "en": "signal",
+      "pt": "sinal",
+      "definition": "Recepção de rede.",
+      "pronunciation": "síg-nal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-3da512f6f02344f3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "signal"
+      ],
+      "collocation": "lose signal",
+      "usage": "Recepção de rede.",
+      "error": "Use lose para perder.",
+      "tts": "signal"
+    },
+    {
+      "version": 1,
+      "id": "r-8a05609cceb74deb",
+      "level": "B1",
+      "en": "backup",
+      "pt": "reserva de apoio",
+      "definition": "Alternativa disponível.",
+      "pronunciation": "béc-ap",
+      "ipa": "/ˈbækʌp/",
+      "pos": "substantivo",
+      "category": "In Case e possibilidades",
+      "example": "r-bd79b2097b654ff6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "backup"
+      ],
+      "collocation": "as a backup",
+      "usage": "Alternativa disponível.",
+      "error": "Verbo back up separado.",
+      "tts": "backup"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5b0eb15901214752",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-948659f624a447ae",
+      "example": "r-2ecb0fc9253e4bcd",
+      "front": "detour",
+      "back": "desvio",
+      "category": "In Case e possibilidades",
+      "why": "Rota alternativa."
+    },
+    {
+      "version": 1,
+      "id": "r-1d7fda7fbf384755",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-d98066cfa0b84488",
+      "example": "r-af3fd0623bfd4ee6",
+      "front": "landmark",
+      "back": "ponto de referência",
+      "category": "In Case e possibilidades",
+      "why": "Local reconhecível."
+    },
+    {
+      "version": 1,
+      "id": "r-7bd37e757f6546af",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-f1186fe4d18049bc",
+      "example": "r-18d6ab23b0054223",
+      "front": "waterproof",
+      "back": "impermeável",
+      "category": "In Case e possibilidades",
+      "why": "Que impede entrada de água."
+    },
+    {
+      "version": 1,
+      "id": "r-f34d3be7dd5a4322",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-935e786a2ede4304",
+      "example": "r-87ed6c5801684f8c",
+      "front": "spare",
+      "back": "reserva",
+      "category": "In Case e possibilidades",
+      "why": "Disponível para substituição."
+    },
+    {
+      "version": 1,
+      "id": "r-10af30c8ef8f48a4",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-7486f7f2dc664457",
+      "example": "r-7188d499c4eb4b7a",
+      "front": "compass",
+      "back": "bússola",
+      "category": "In Case e possibilidades",
+      "why": "Instrumento de orientação."
+    },
+    {
+      "version": 1,
+      "id": "r-cbc4b3cd9dca4561",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-7411e9b4083446d7",
+      "example": "r-be8ccb39a4cd40c9",
+      "front": "downpour",
+      "back": "chuva forte",
+      "category": "In Case e possibilidades",
+      "why": "Pancada de chuva."
+    },
+    {
+      "version": 1,
+      "id": "r-8e67711ff70c4ec6",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-96db32e972f94e02",
+      "example": "r-c5db1c7da0fd40d6",
+      "front": "footpath",
+      "back": "trilha a pé",
+      "category": "In Case e possibilidades",
+      "why": "Via para pedestres."
+    },
+    {
+      "version": 1,
+      "id": "r-cc7fa4267b5b4a9c",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-f0bcf21a651d438e",
+      "example": "r-445555fc8aa34bc3",
+      "front": "pouch",
+      "back": "bolsa pequena",
+      "category": "In Case e possibilidades",
+      "why": "Bolsa para objetos pequenos."
+    },
+    {
+      "version": 1,
+      "id": "r-1d2624c2aad542e7",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-85f1e0cf886c426c",
+      "example": "r-3da512f6f02344f3",
+      "front": "signal",
+      "back": "sinal",
+      "category": "In Case e possibilidades",
+      "why": "Recepção de rede."
+    },
+    {
+      "version": 1,
+      "id": "r-e14103359ab54a4c",
+      "level": "B1",
+      "lesson": "b1-u07-precaution",
+      "word": "r-8a05609cceb74deb",
+      "example": "r-bd79b2097b654ff6",
+      "front": "backup",
+      "back": "reserva de apoio",
+      "category": "In Case e possibilidades",
+      "why": "Alternativa disponível."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-46d5f5b726c540db",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escolha",
+      "prompt": "Pack now ___ it gets cold later.",
+      "difficulty": 2,
+      "options": [
+        "in case of",
+        "in case",
+        "despite"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9bf8317a02534e9a",
+        "value": "in case",
+        "variants": [],
+        "why": "Ação antecipada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "precaution",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c75f7697276a4397",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escolha",
+      "prompt": "In case ___ delay, text me.",
+      "difficulty": 2,
+      "options": [
+        "of",
+        "to",
+        "for"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-267a37f185034251",
+        "value": "of",
+        "variants": [],
+        "why": "Segue nome."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "precaution",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-90abbe32ffb449d4",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escolha",
+      "prompt": "If the road closes, we might ___ back.",
+      "difficulty": 2,
+      "options": [
+        "turning",
+        "to turn",
+        "turn"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-8d95e948956f4ef3",
+        "value": "turn",
+        "variants": [],
+        "why": "Base após might."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "precaution",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ac7376820b14bb3",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escolha",
+      "prompt": "Which is a precaution?",
+      "difficulty": 2,
+      "options": [
+        "I'll ask if lost.",
+        "I'll save the map in case we lose signal.",
+        "I forgot my map."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-0735e75a49ec4db7",
+        "value": "I'll save the map in case we lose signal.",
+        "variants": [],
+        "why": "Salva antes."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "precaution",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4e788e1302244f1f",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escolha",
+      "prompt": "Take cash in case the machine ___ broken.",
+      "difficulty": 2,
+      "options": [
+        "will be",
+        "is",
+        "be"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-9d07ce499a624dcc",
+        "value": "is",
+        "variants": [],
+        "why": "Presente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "precaution",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7c9e68d8806f4f97",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Lacuna",
+      "prompt": "Bring a coat in ___ it snows.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4117d2dba51844d5",
+        "value": "case",
+        "variants": [],
+        "why": "In case antecipa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "precaution",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2de01d92a7ed4d78",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Lacuna",
+      "prompt": "In case of ___ (delay, substantivo), call.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4b7c7935b2cc446c",
+        "value": "delay",
+        "variants": [],
+        "why": "Of pede nome."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "precaution",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-aeb58c0247044f44",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Lacuna",
+      "prompt": "We'll stop if Ben ___ (feel) tired.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-42635562d6c14c50",
+        "value": "feels",
+        "variants": [],
+        "why": "Presente singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "precaution",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3d49e798101a45f6",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Lacuna",
+      "prompt": "I took snacks in case we ___ (get, passado) hungry.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0080311360a1428a",
+        "value": "got",
+        "variants": [],
+        "why": "Get vira got."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "precaution",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d10995c52ec740af",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escrita",
+      "prompt": "Una com in case — Take water. The shop may close.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6cece2f042894c29",
+        "value": "Take water in case the shop closes.",
+        "variants": [],
+        "why": "Presente simples."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "precaution",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c123e7fcfd4e4f7e",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escrita",
+      "prompt": "Troque rain por it rains — In case of rain, bring boots.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b03f82aa27744a30",
+        "value": "In case it rains, bring boots.",
+        "variants": [],
+        "why": "Retire of."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "precaution",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fe6cb65ec0f746a0",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Escrita",
+      "prompt": "Substitua will por might — We will need help.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-63c608d6ad214d1b",
+        "value": "We might need help.",
+        "variants": [],
+        "why": "Reduza a certeza."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "precaution",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b57898e29a84a72",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Tradução",
+      "prompt": "Traduza — Take a pen just in case.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d26ed693464d4dcc",
+        "value": "Leve uma caneta por precaução.",
+        "variants": [
+          "Leve uma caneta só por precaução."
+        ],
+        "why": "Just in case pode encerrar."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "precaution",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5f2206bd83574fba",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Tradução",
+      "prompt": "Traduza com if — Voltaremos se escurecer.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c4d26c70067c42b8",
+        "value": "We'll return if it gets dark.",
+        "variants": [
+          "We will return if it gets dark.",
+          "We'll go back if it gets dark."
+        ],
+        "why": "Ação reativa."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "precaution",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-08e20eb188d84ff0",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-precaution",
+      "kind": "Tradução",
+      "prompt": "Traduza com in case — Leve dinheiro caso precise.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e91534fd03264771",
+        "value": "Take money in case you need it.",
+        "variants": [
+          "Take cash in case you need it."
+        ],
+        "why": "It retoma dinheiro."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "precaution",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-03e8c7a8598e44d0",
+    "en": "I've downloaded the route in case we lose signal. If the path is closed, we might follow the river instead.",
+    "pt": "Baixei o percurso caso percamos o sinal. Se a trilha estiver fechada, talvez sigamos o rio."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-7391030937a447b5",
+    "level": "B1",
+    "title": "A paper copy",
+    "en": "Before boarding, Ina printed her ticket in case her battery died. Her phone worked perfectly, but another passenger needed help. Ina lent him her charger.",
+    "pt": "Antes de embarcar, Ina imprimiu a passagem caso a bateria acabasse. O celular funcionou perfeitamente, mas outro passageiro precisou de ajuda. Ina emprestou o carregador.",
+    "question": "O que Ina emprestou?",
+    "answer": {
+      "version": 1,
+      "id": "r-bd761ec742824297",
+      "value": "O carregador.",
+      "variants": [
+        "Carregador.",
+        "Seu carregador."
+      ],
+      "why": "Charger foi emprestado."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Charger foi emprestado.",
+    "minutes": 1,
+    "vocabulary": [
+      "detour",
+      "landmark",
+      "waterproof",
+      "spare",
+      "compass",
+      "downpour",
+      "footpath",
+      "pouch",
+      "signal",
+      "backup"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-46ae0827c7f040b3",
+    "level": "B1",
+    "en": "I've brought a blanket in case it gets cold. If the wind gets stronger, we'll leave.",
+    "pt": "Trouxe uma manta caso esfrie. Se o vento aumentar, iremos embora.",
+    "question": "O que faria o grupo ir embora?",
+    "answer": {
+      "version": 1,
+      "id": "r-4a415b0327e74d37",
+      "value": "Vento mais forte.",
+      "variants": [
+        "O vento aumentar.",
+        "Vento forte."
+      ],
+      "why": "If liga a saída ao vento."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-93ea756ff11f478e",
+    "level": "B1",
+    "prompt": "Proponha uma precaução e uma reação.",
+    "en": "I'll pack boots in case it rains. If it pours, I'll wait.",
+    "pt": "Levarei botas caso chova. Se chover forte, esperarei.",
+    "criteria": [
+      "Diferencie momentos",
+      "Use presente após in case"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "detour",
+      "landmark",
+      "waterproof",
+      "spare",
+      "compass",
+      "downpour",
+      "footpath",
+      "pouch",
+      "signal",
+      "backup"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-f3671bc6451d4a62",
+    "level": "B1",
+    "context": "Na saída",
+    "objective": "Distinguir precaução e reação;Expressar incerteza",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-69d0dd898d2e492b",
+        "en": "Why two maps?",
+        "pt": "Por que dois mapas?",
+        "speaker": "A",
+        "next": [
+          "r-be06247e01b74788"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-be06247e01b74788",
+        "en": "In case one gets wet.",
+        "pt": "Caso um molhe.",
+        "speaker": "B",
+        "next": [
+          "r-dd223a01339a490e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-dd223a01339a490e",
+        "en": "What if both do?",
+        "pt": "E se os dois molharem?",
+        "speaker": "A",
+        "next": [
+          "r-d93ec50d75364e4e"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-d93ec50d75364e4e",
+        "en": "We might ask a ranger.",
+        "pt": "Talvez peçamos ajuda a um guarda.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u07-precaution-exam",
+    "level": "B1",
+    "target": "b1-u07-precaution",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-ee0f1add11bc452d",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — Save my number in case your phone ___ (fail).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-5d610850570c4e06",
+          "value": "fails",
+          "variants": [],
+          "why": "Presente singular."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9188d315ae524fc8",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual termo inglês indica desvio de rota?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-15b2170fdbfb477b",
+          "value": "detour",
+          "variants": [],
+          "why": "Caminho alternativo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-622b286d1e51407e",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I packed lunch in case the café was closed. O que levei?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bdad943b7f2f4709",
+          "value": "Almoço.",
+          "variants": [
+            "O almoço."
+          ],
+          "why": "Lunch é a refeição."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f0b10d9ce5d147ea",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Dê uma instrução com in case of.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-eed56e69964142e5",
+          "value": "In case of delay, email us.",
+          "variants": [],
+          "why": "Após of use um nome."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-9a44b1c565794349",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We might turn back.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a32051ad321d46ba",
+          "value": "Talvez voltemos.",
+          "variants": [
+            "Podemos voltar.",
+            "Talvez a gente volte."
+          ],
+          "why": "Might indica possibilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cd0b9a8a61fe4ace",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "O que foi guardado por precaução?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-2f48994de7554815",
+          "value": "Moedas.",
+          "variants": [
+            "Algumas moedas."
+          ],
+          "why": "Coins indica moedas."
+        },
+        "source": "I kept a few coins in case the meter didn't take cards."
+      },
+      {
+        "version": 1,
+        "id": "r-284e716dcdbe4384",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Diga por que levaria uma segunda bateria.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-754fe382b19041a0",
+          "value": "I'd carry a spare battery in case the first one ran out.",
+          "variants": [],
+          "why": "Use hipótese e precaução."
+        }
+      }
+    ]
+  }
+}

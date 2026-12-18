@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u19-inference",
+  "level": "B1",
+  "unit": "b1-u19",
+  "title": "Inferência contextual",
+  "pt": "Pistas em pequenas histórias",
+  "objectives": [
+    "Distinguir pistas e conclusões",
+    "Expressar incerteza"
+  ],
+  "requires": [
+    "b1-u19-figurative"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-48b088ae35754edc",
+      "title": "Para que serve",
+      "body": "An inference combines clues with what you already know. Em Leo put away his sunglasses and opened an umbrella, a mudança de tempo é provável. A frase não informa com certeza que choveu. Ele pode ter aberto o guarda-chuva para se proteger do sol."
+    },
+    {
+      "version": 1,
+      "id": "r-479e34eb68a340ce",
+      "title": "Como usar",
+      "body": "Procure pistas próximas como wet pavement, a dry coat ou outros detalhes que apoiem ou enfraqueçam sua leitura. A palavra but costuma mostrar contraste. Em Despite the noise, Eva slept, não conclua que o barulho a manteve acordada."
+    },
+    {
+      "version": 1,
+      "id": "r-59a1331450874486",
+      "title": "Compare e pratique",
+      "body": "Separe fato e hipótese ao responder. The text says he left early introduz informação explícita. He might have been tired propõe uma causa possível. Pergunte What makes you think so? e indique uma pista concreta sem inventar intenções."
+    }
+  ],
+  "table": [
+    [
+      "the text says",
+      "o texto diz"
+    ],
+    [
+      "this suggests",
+      "isso sugere"
+    ],
+    [
+      "perhaps",
+      "talvez"
+    ]
+  ],
+  "summary": "Apoie a hipótese em evidência textual.",
+  "mistakes": [
+    "Evite certeza sem pista.",
+    "Não confunda sequência com causa."
+  ],
+  "expressions": [
+    "based on",
+    "it seems likely",
+    "we cannot tell"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-d52a140c72524713",
+      "en": "The wet coat was a clue.",
+      "pt": "O casaco molhado era uma pista."
+    },
+    {
+      "version": 1,
+      "id": "r-1174a9e29a934494",
+      "en": "What can we infer?",
+      "pt": "O que podemos inferir?"
+    },
+    {
+      "version": 1,
+      "id": "r-5dc050734c4641f3",
+      "en": "What does the note imply?",
+      "pt": "O que o bilhete sugere?"
+    },
+    {
+      "version": 1,
+      "id": "r-91fb86e8c63f4f67",
+      "en": "Don't assume he's angry.",
+      "pt": "Não suponha que esteja bravo."
+    },
+    {
+      "version": 1,
+      "id": "r-a2be46d045e14ed3",
+      "en": "That's a likely explanation.",
+      "pt": "É uma explicação provável."
+    },
+    {
+      "version": 1,
+      "id": "r-4bfe57756cf94eee",
+      "en": "Rain seems unlikely.",
+      "pt": "Chuva parece improvável."
+    },
+    {
+      "version": 1,
+      "id": "r-b1d9c0a9feb9491a",
+      "en": "The pavement was wet.",
+      "pt": "A calçada estava molhada."
+    },
+    {
+      "version": 1,
+      "id": "r-3e39f1b48c5b4b16",
+      "en": "There was a trace of mud.",
+      "pt": "Havia um vestígio de lama."
+    },
+    {
+      "version": 1,
+      "id": "r-39c2b82f655546b7",
+      "en": "I noticed her hesitation.",
+      "pt": "Percebi sua hesitação."
+    },
+    {
+      "version": 1,
+      "id": "r-5d2dab69a01f41a7",
+      "en": "We need more evidence.",
+      "pt": "Precisamos de mais evidências."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-addc7c1798844a0c",
+      "level": "B1",
+      "en": "clue",
+      "pt": "pista",
+      "definition": "Indício para interpretar.",
+      "pronunciation": "clú",
+      "ipa": "/kluː/",
+      "pos": "substantivo",
+      "category": "Inferência contextual",
+      "example": "r-d52a140c72524713",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clue"
+      ],
+      "collocation": "look for clues",
+      "usage": "Indício para interpretar.",
+      "error": "Não confunda com glue.",
+      "tts": "clue"
+    },
+    {
+      "version": 1,
+      "id": "r-7acc2b0c379b4114",
+      "level": "B1",
+      "en": "infer",
+      "pt": "inferir",
+      "definition": "Concluir a partir de pistas.",
+      "pronunciation": "in-fâr",
+      "ipa": "/ɪnˈfɜr/",
+      "pos": "verbo",
+      "category": "Inferência contextual",
+      "example": "r-1174a9e29a934494",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "infer"
+      ],
+      "collocation": "infer from context",
+      "usage": "Concluir a partir de pistas.",
+      "error": "Dobre r em inferred.",
+      "tts": "infer"
+    },
+    {
+      "version": 1,
+      "id": "r-1f7fe7e686574792",
+      "level": "B1",
+      "en": "imply",
+      "pt": "dar a entender",
+      "definition": "Sugerir indiretamente.",
+      "pronunciation": "im-plái",
+      "ipa": "/ɪmˈplaɪ/",
+      "pos": "verbo",
+      "category": "Inferência contextual",
+      "example": "r-5dc050734c4641f3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "imply"
+      ],
+      "collocation": "imply a meaning",
+      "usage": "Sugerir indiretamente.",
+      "error": "O autor implica, o leitor infere.",
+      "tts": "imply"
+    },
+    {
+      "version": 1,
+      "id": "r-4ad280475a8c4de4",
+      "level": "B1",
+      "en": "assume",
+      "pt": "supor",
+      "definition": "Aceitar sem plena confirmação.",
+      "pronunciation": "a-súm",
+      "ipa": "/əˈsuːm/",
+      "pos": "verbo",
+      "category": "Inferência contextual",
+      "example": "r-91fb86e8c63f4f67",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "assume"
+      ],
+      "collocation": "assume that",
+      "usage": "Aceitar sem plena confirmação.",
+      "error": "Nem sempre significa assumir responsabilidade.",
+      "tts": "assume"
+    },
+    {
+      "version": 1,
+      "id": "r-324a62ae1e41460d",
+      "level": "B1",
+      "en": "likely",
+      "pt": "provável",
+      "definition": "Com boa possibilidade.",
+      "pronunciation": "lái-cli",
+      "ipa": "/ˈlaɪkli/",
+      "pos": "adjetivo",
+      "category": "Inferência contextual",
+      "example": "r-a2be46d045e14ed3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "likely"
+      ],
+      "collocation": "likely explanation",
+      "usage": "Com boa possibilidade.",
+      "error": "Não significa certo.",
+      "tts": "likely"
+    },
+    {
+      "version": 1,
+      "id": "r-db0a1b2d924349a9",
+      "level": "B1",
+      "en": "unlikely",
+      "pt": "improvável",
+      "definition": "Pouco provável.",
+      "pronunciation": "an-lái-cli",
+      "ipa": "/ʌnˈlaɪkli/",
+      "pos": "adjetivo",
+      "category": "Inferência contextual",
+      "example": "r-4bfe57756cf94eee",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "unlikely"
+      ],
+      "collocation": "unlikely outcome",
+      "usage": "Pouco provável.",
+      "error": "Não significa impossível.",
+      "tts": "unlikely"
+    },
+    {
+      "version": 1,
+      "id": "r-ec47fb8b00514ad9",
+      "level": "B1",
+      "en": "pavement",
+      "pt": "calçada",
+      "definition": "Via para pedestres no inglês britânico.",
+      "pronunciation": "pêiv-mant",
+      "ipa": "/ˈpeɪvmənt/",
+      "pos": "substantivo",
+      "category": "Inferência contextual",
+      "example": "r-b1d9c0a9feb9491a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "pavement"
+      ],
+      "collocation": "wet pavement",
+      "usage": "Via para pedestres no inglês britânico.",
+      "error": "Sentido varia por região.",
+      "tts": "pavement"
+    },
+    {
+      "version": 1,
+      "id": "r-07a799cd75a64812",
+      "level": "B1",
+      "en": "trace",
+      "pt": "vestígio",
+      "definition": "Pequena marca restante.",
+      "pronunciation": "trêis",
+      "ipa": "/treɪs/",
+      "pos": "substantivo",
+      "category": "Inferência contextual",
+      "example": "r-3e39f1b48c5b4b16",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "trace"
+      ],
+      "collocation": "trace of mud",
+      "usage": "Pequena marca restante.",
+      "error": "Use of.",
+      "tts": "trace"
+    },
+    {
+      "version": 1,
+      "id": "r-1e3c4a8fbc424425",
+      "level": "B1",
+      "en": "hesitation",
+      "pt": "hesitação",
+      "definition": "Pausa por dúvida.",
+      "pronunciation": "hé-zi-têi-chan",
+      "ipa": "/ˌhɛzɪˈteɪʃən/",
+      "pos": "substantivo",
+      "category": "Inferência contextual",
+      "example": "r-39c2b82f655546b7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "hesitation"
+      ],
+      "collocation": "brief hesitation",
+      "usage": "Pausa por dúvida.",
+      "error": "Hesitate é verbo.",
+      "tts": "hesitation"
+    },
+    {
+      "version": 1,
+      "id": "r-24e66227e1e74131",
+      "level": "B1",
+      "en": "evidence",
+      "pt": "evidência",
+      "definition": "Informação que sustenta conclusão.",
+      "pronunciation": "é-vi-dans",
+      "ipa": "/ˈɛvɪdəns/",
+      "pos": "substantivo",
+      "category": "Inferência contextual",
+      "example": "r-5d2dab69a01f41a7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "evidence"
+      ],
+      "collocation": "find evidence",
+      "usage": "Informação que sustenta conclusão.",
+      "error": "Normalmente incontável.",
+      "tts": "evidence"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c2c7b0f0c9da4ec6",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-addc7c1798844a0c",
+      "example": "r-d52a140c72524713",
+      "front": "clue",
+      "back": "pista",
+      "category": "Inferência contextual",
+      "why": "Indício para interpretar."
+    },
+    {
+      "version": 1,
+      "id": "r-2fecbe6926ce40f0",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-7acc2b0c379b4114",
+      "example": "r-1174a9e29a934494",
+      "front": "infer",
+      "back": "inferir",
+      "category": "Inferência contextual",
+      "why": "Concluir a partir de pistas."
+    },
+    {
+      "version": 1,
+      "id": "r-0c839dc88fd242e3",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-1f7fe7e686574792",
+      "example": "r-5dc050734c4641f3",
+      "front": "imply",
+      "back": "dar a entender",
+      "category": "Inferência contextual",
+      "why": "Sugerir indiretamente."
+    },
+    {
+      "version": 1,
+      "id": "r-6ced96c4d3764abc",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-4ad280475a8c4de4",
+      "example": "r-91fb86e8c63f4f67",
+      "front": "assume",
+      "back": "supor",
+      "category": "Inferência contextual",
+      "why": "Aceitar sem plena confirmação."
+    },
+    {
+      "version": 1,
+      "id": "r-cd38b5b35f0b4ad5",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-324a62ae1e41460d",
+      "example": "r-a2be46d045e14ed3",
+      "front": "likely",
+      "back": "provável",
+      "category": "Inferência contextual",
+      "why": "Com boa possibilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-52419ae2599f48d9",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-db0a1b2d924349a9",
+      "example": "r-4bfe57756cf94eee",
+      "front": "unlikely",
+      "back": "improvável",
+      "category": "Inferência contextual",
+      "why": "Pouco provável."
+    },
+    {
+      "version": 1,
+      "id": "r-3bcd7b8d7eef4236",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-ec47fb8b00514ad9",
+      "example": "r-b1d9c0a9feb9491a",
+      "front": "pavement",
+      "back": "calçada",
+      "category": "Inferência contextual",
+      "why": "Via para pedestres no inglês britânico."
+    },
+    {
+      "version": 1,
+      "id": "r-921310bd828f4b6a",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-07a799cd75a64812",
+      "example": "r-3e39f1b48c5b4b16",
+      "front": "trace",
+      "back": "vestígio",
+      "category": "Inferência contextual",
+      "why": "Pequena marca restante."
+    },
+    {
+      "version": 1,
+      "id": "r-1b7ef196de0442a9",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-1e3c4a8fbc424425",
+      "example": "r-39c2b82f655546b7",
+      "front": "hesitation",
+      "back": "hesitação",
+      "category": "Inferência contextual",
+      "why": "Pausa por dúvida."
+    },
+    {
+      "version": 1,
+      "id": "r-3d87aa0062bb4576",
+      "level": "B1",
+      "lesson": "b1-u19-inference",
+      "word": "r-24e66227e1e74131",
+      "example": "r-5d2dab69a01f41a7",
+      "front": "evidence",
+      "back": "evidência",
+      "category": "Inferência contextual",
+      "why": "Informação que sustenta conclusão."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-118d437d136a45c8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escolha",
+      "prompt": "A closed shop has a sign “Back in ten minutes.” What is likely?",
+      "difficulty": 2,
+      "options": [
+        "It closed forever.",
+        "Someone plans to return.",
+        "It moved abroad."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-48d6cbb8eae340f6",
+        "value": "Someone plans to return.",
+        "variants": [],
+        "why": "Back indica retorno."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "inference",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-01e30fa6804a4f34",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escolha",
+      "prompt": "Which signals uncertainty?",
+      "difficulty": 2,
+      "options": [
+        "He definitely forgot.",
+        "I saw him forget.",
+        "Perhaps he forgot."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-b86669d4d7d24f3c",
+        "value": "Perhaps he forgot.",
+        "variants": [],
+        "why": "Perhaps abre hipótese."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "inference",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-581c01f69db64be0",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escolha",
+      "prompt": "The cup is warm. What is directly stated?",
+      "difficulty": 2,
+      "options": [
+        "Its owner",
+        "Its temperature",
+        "Its price"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-338c4894ac464dba",
+        "value": "Its temperature",
+        "variants": [],
+        "why": "Warm descreve temperatura."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "inference",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ae0e6ece0994cb5",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escolha",
+      "prompt": "She packed a swimsuit. What might she do?",
+      "difficulty": 2,
+      "options": [
+        "Go swimming",
+        "Buy a house",
+        "Sell her car"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c22b86a1485e46b5",
+        "value": "Go swimming",
+        "variants": [],
+        "why": "Roupa sugere atividade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "inference",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f868af57201a466d",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escolha",
+      "prompt": "Which asks for evidence?",
+      "difficulty": 2,
+      "options": [
+        "What time is it?",
+        "What makes you think so?",
+        "Where are you from?"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e79d9d8ee67a46db",
+        "value": "What makes you think so?",
+        "variants": [],
+        "why": "Busca razão."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "inference",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-830f532def5f4483",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Lacuna",
+      "prompt": "We inferred it ___ the context.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f875858270b34fff",
+        "value": "from",
+        "variants": [],
+        "why": "Infer from."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "inference",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9bbd9b8373cc4339",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Lacuna",
+      "prompt": "It ___ (seem) likely that she left.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-934689033d9f4b58",
+        "value": "seems",
+        "variants": [],
+        "why": "It singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "inference",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2cb640be291f4dc7",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Lacuna",
+      "prompt": "The letter ___ (imply, presente) a delay.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-11dcfd8f76224b5b",
+        "value": "implies",
+        "variants": [],
+        "why": "Y vira ies."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "inference",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e663fa02fc214b4f",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Lacuna",
+      "prompt": "We need more ___ (evidence).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-41e97d0510794772",
+        "value": "evidence",
+        "variants": [],
+        "why": "Incontável."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "inference",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c65eb953645c4eec",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escrita",
+      "prompt": "Atenue com perhaps no início — She missed the bus.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-85301cf6a5dd4cf1",
+        "value": "Perhaps she missed the bus.",
+        "variants": [],
+        "why": "Marque hipótese."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "inference",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b189b0693c6a49e8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escrita",
+      "prompt": "Substitua will por might — He will return.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ce64197c46704dba",
+        "value": "He might return.",
+        "variants": [],
+        "why": "Possibilidade."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "inference",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a99a2ae1f92648c8",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Escrita",
+      "prompt": "Pergunte com can — We can infer the reason.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c737a207d11c48db",
+        "value": "Can we infer the reason?",
+        "variants": [],
+        "why": "Inversão modal."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "inference",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b15808ae01e743d9",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Tradução",
+      "prompt": "Traduza — We need more clues.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9fc7d005e4d5481e",
+        "value": "Precisamos de mais pistas.",
+        "variants": [
+          "Nós precisamos de mais pistas."
+        ],
+        "why": "Clues no plural."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "inference",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-abf03f7b318e4ae4",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Tradução",
+      "prompt": "Traduza com likely — Parece provável.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4fec254229b64136",
+        "value": "It seems likely.",
+        "variants": [],
+        "why": "It funciona como sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "inference",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f4553b1785424545",
+      "level": "B1",
+      "unit": "b1-u19",
+      "lesson": "b1-u19-inference",
+      "kind": "Tradução",
+      "prompt": "Traduza — Don't assume she's upset.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-47f17443cd594959",
+        "value": "Não suponha que ela esteja chateada.",
+        "variants": [
+          "Não presuma que ela esteja chateada."
+        ],
+        "why": "Evite conclusão precipitada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "inference",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-c5dc5ca6dc8b4344",
+    "en": "The lights were still on and a half-finished meal was on the table. Someone might have left in a hurry.",
+    "pt": "As luzes ainda estavam acesas e havia uma refeição pela metade na mesa. Alguém talvez tenha saído com pressa."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-5b96b60cf4174933",
+    "level": "B1",
+    "title": "Empty seats",
+    "en": "Five minutes before the performance, the hall was nearly empty. Then Jo noticed a notice on the door saying that the show had moved upstairs. She heard applause above her.",
+    "pt": "Cinco minutos antes da apresentação, o salão estava quase vazio. Então Jo viu um aviso na porta dizendo que o espetáculo mudara para o andar de cima. Ouviu aplausos acima.",
+    "question": "Onde provavelmente estava o público?",
+    "answer": {
+      "version": 1,
+      "id": "r-9fbeb68846f14d4a",
+      "value": "No andar de cima.",
+      "variants": [
+        "Em cima.",
+        "Andar de cima."
+      ],
+      "why": "Aviso e aplausos sustentam a leitura."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Aviso e aplausos sustentam a leitura.",
+    "minutes": 1,
+    "vocabulary": [
+      "clue",
+      "infer",
+      "imply",
+      "assume",
+      "likely",
+      "unlikely",
+      "pavement",
+      "trace",
+      "hesitation",
+      "evidence"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-942f1b361bcb478a",
+    "level": "B1",
+    "en": "The suitcase was beside the door and a taxi was waiting outside, but nobody had said where they were going.",
+    "pt": "A mala estava junto à porta e um táxi esperava lá fora, mas ninguém dissera aonde iam.",
+    "question": "É possível saber o destino?",
+    "answer": {
+      "version": 1,
+      "id": "r-758212ff5c8e4422",
+      "value": "Não.",
+      "variants": [
+        "Não é possível."
+      ],
+      "why": "O destino não foi mencionado."
+    },
+    "seconds": 13,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-c485440b81a74bd3",
+    "level": "B1",
+    "prompt": "Dê uma pista e uma hipótese sobre uma viagem.",
+    "en": "I see a suitcase. Someone might be leaving.",
+    "pt": "Vejo uma mala. Alguém pode estar saindo.",
+    "criteria": [
+      "Separe fato e hipótese",
+      "Use might"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "clue",
+      "infer",
+      "imply",
+      "assume",
+      "likely",
+      "unlikely",
+      "pavement",
+      "trace",
+      "hesitation",
+      "evidence"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-0b7e5977c0234f4d",
+    "level": "B1",
+    "context": "No corredor",
+    "objective": "Distinguir pistas e conclusões;Expressar incerteza",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-e5efa1736ecb4af7",
+        "en": "Is Mia home?",
+        "pt": "Mia está em casa?",
+        "speaker": "A",
+        "next": [
+          "r-6377a77a984849e8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6377a77a984849e8",
+        "en": "Her bike is here.",
+        "pt": "A bicicleta dela está aqui.",
+        "speaker": "B",
+        "next": [
+          "r-ebf487348fe74ca5"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ebf487348fe74ca5",
+        "en": "So she's inside?",
+        "pt": "Então está dentro?",
+        "speaker": "A",
+        "next": [
+          "r-ff37b5285c3b49bb"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ff37b5285c3b49bb",
+        "en": "Maybe. She could be walking.",
+        "pt": "Talvez. Pode estar caminhando.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u19-inference-exam",
+    "level": "B1",
+    "target": "b1-u19-inference",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-2405df8e60a44300",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete — What can we infer ___ this note?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bcccd52f1c8e4235",
+          "value": "from",
+          "variants": [],
+          "why": "Origem das pistas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8befbe06702e4827",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual verbo inglês significa dar a entender?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-cdb2b9f50abd43ee",
+          "value": "imply",
+          "variants": [],
+          "why": "Autor sugere."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-58b61dc76c36459b",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The door was locked. Podemos saber quem trancou?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-a9a5ae6dfbc04ce7",
+          "value": "Não.",
+          "variants": [
+            "Não podemos."
+          ],
+          "why": "O agente está ausente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-3e95fa753a10414f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Crie uma hipótese sobre uma janela aberta.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-767a6803bad04680",
+          "value": "Someone might be feeling hot.",
+          "variants": [],
+          "why": "Inclua marcador de incerteza."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-0e06f703787645e0",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — That seems unlikely.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c07afeebf0e64e3e",
+          "value": "Isso parece improvável.",
+          "variants": [
+            "Aquilo parece improvável."
+          ],
+          "why": "Unlikely reduz probabilidade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-804ac027c069432b",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Que objeto sugere chuva?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fc81402c10154840",
+          "value": "Um guarda-chuva.",
+          "variants": [
+            "Guarda-chuva."
+          ],
+          "why": "O objeto molhado é a pista."
+        },
+        "source": "He left a wet umbrella by the stairs."
+      },
+      {
+        "version": 1,
+        "id": "r-3e4be8695434457e",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Apresente duas explicações para o silêncio.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b3404cd0b12a4907",
+          "value": "She might be asleep or she might be away.",
+          "variants": [],
+          "why": "Duas leituras possíveis."
+        }
+      }
+    ]
+  }
+}

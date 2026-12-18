@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b2-u07-have",
+  "level": "B2",
+  "unit": "b2-u07",
+  "title": "Causative Have",
+  "pt": "Serviços profissionais",
+  "objectives": [
+    "Solicitar um serviço",
+    "Distinguir executor e cliente"
+  ],
+  "requires": [
+    "b2-u06-personal"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-13a819b85ca34c83",
+      "title": "Para que serve",
+      "body": "I repaired the clock claims that I did the work. I had the clock repaired normally means that I arranged for somebody else to do it. O relógio recebe a ação e o prestador pode ficar implícito."
+    },
+    {
+      "version": 1,
+      "id": "r-576d909660b14359",
+      "title": "Como usar",
+      "body": "Choose the tense of have, then add the object and the past participle. We have our windows cleaned monthly describes a routine. We're having them cleaned tomorrow describes an arrangement. Did you have the lock changed? uses did because have is the main verb."
+    },
+    {
+      "version": 1,
+      "id": "r-7c16d912f14f4ced",
+      "title": "Compare e pratique",
+      "body": "Context also matters. I had my bag stolen describes an unwanted experience, not a service I ordered. Compare that with I had a spare key made, where a deliberate arrangement is likely. Não traduza toda ocorrência de had como tinha."
+    }
+  ],
+  "table": [
+    [
+      "I fixed it",
+      "eu consertei"
+    ],
+    [
+      "I had it fixed",
+      "mandei consertar"
+    ],
+    [
+      "I had it stolen",
+      "isso foi roubado de mim"
+    ]
+  ],
+  "summary": "Flexione have e mantenha o objeto antes do particípio.",
+  "mistakes": [
+    "Evite have the car repair.",
+    "Não confunda had it repaired com had repaired it."
+  ],
+  "expressions": [
+    "have it done",
+    "by a specialist",
+    "once a year"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-f312d9157d574242",
+      "en": "I had it checked by a watchmaker.",
+      "pt": "Mandei um relojoeiro verificar."
+    },
+    {
+      "version": 1,
+      "id": "r-7f4b47aac7fc4cc6",
+      "en": "I had the strap replaced.",
+      "pt": "Mandei trocar a pulseira."
+    },
+    {
+      "version": 1,
+      "id": "r-e630edbd097c4ffb",
+      "en": "We had the silver polished.",
+      "pt": "Mandamos polir a prata."
+    },
+    {
+      "version": 1,
+      "id": "r-54bb8179ecd54e7f",
+      "en": "She had her name engraved.",
+      "pt": "Ela mandou gravar o nome."
+    },
+    {
+      "version": 1,
+      "id": "r-aa5a06281592489e",
+      "en": "He had a ring resized.",
+      "pt": "Ele mandou ajustar um anel."
+    },
+    {
+      "version": 1,
+      "id": "r-c07c2d24c6ee4059",
+      "en": "We had it valued by a jeweller.",
+      "pt": "Pedimos uma avaliação ao joalheiro."
+    },
+    {
+      "version": 1,
+      "id": "r-83760849b4f145a4",
+      "en": "I had my coins valued.",
+      "pt": "Mandei avaliar minhas moedas."
+    },
+    {
+      "version": 1,
+      "id": "r-1db9a9a63a0c4186",
+      "en": "Did you have the clasp fixed?",
+      "pt": "Mandou consertar o fecho?"
+    },
+    {
+      "version": 1,
+      "id": "r-739243203b7b4314",
+      "en": "I had the chain shortened.",
+      "pt": "Mandei encurtar a corrente."
+    },
+    {
+      "version": 1,
+      "id": "r-c35288c81f9d49cc",
+      "en": "Have a spare key made.",
+      "pt": "Mande fazer uma chave reserva."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-8a07e98f0b284bd3",
+      "level": "B2",
+      "en": "watchmaker",
+      "pt": "relojoeiro",
+      "definition": "Especialista em relógios.",
+      "pronunciation": "uótch-mei-ker",
+      "ipa": "/ˈwɑtʃmeɪkɚ/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-f312d9157d574242",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "watchmaker"
+      ],
+      "collocation": "local watchmaker",
+      "usage": "Especialista em relógios.",
+      "error": "Não confunda com relógio.",
+      "tts": "watchmaker"
+    },
+    {
+      "version": 1,
+      "id": "r-3ac5a6bdf6704e3b",
+      "level": "B2",
+      "en": "strap",
+      "pt": "pulseira de relógio",
+      "definition": "Tira de fixação.",
+      "pronunciation": "strép",
+      "ipa": "/stræp/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-7f4b47aac7fc4cc6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strap"
+      ],
+      "collocation": "leather strap",
+      "usage": "Tira de fixação.",
+      "error": "Não é corrente necessariamente.",
+      "tts": "strap"
+    },
+    {
+      "version": 1,
+      "id": "r-308b8bea7f074735",
+      "level": "B2",
+      "en": "polish",
+      "pt": "polir",
+      "definition": "Dar brilho.",
+      "pronunciation": "pó-lish",
+      "ipa": "/ˈpɑlɪʃ/",
+      "pos": "verbo",
+      "category": "Causative Have",
+      "example": "r-e630edbd097c4ffb",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "polish"
+      ],
+      "collocation": "polish silver",
+      "usage": "Dar brilho.",
+      "error": "Polish com maiúscula pode indicar polonês.",
+      "tts": "polish"
+    },
+    {
+      "version": 1,
+      "id": "r-140152ac5600405b",
+      "level": "B2",
+      "en": "engrave",
+      "pt": "gravar em superfície",
+      "definition": "Marcar por incisão.",
+      "pronunciation": "in-grêiv",
+      "ipa": "/ɪnˈɡreɪv/",
+      "pos": "verbo",
+      "category": "Causative Have",
+      "example": "r-54bb8179ecd54e7f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "engrave"
+      ],
+      "collocation": "engrave a name",
+      "usage": "Marcar por incisão.",
+      "error": "Não é gravar áudio.",
+      "tts": "engrave"
+    },
+    {
+      "version": 1,
+      "id": "r-68096a6404eb4d13",
+      "level": "B2",
+      "en": "resize",
+      "pt": "ajustar tamanho",
+      "definition": "Mudar dimensões.",
+      "pronunciation": "ri-sáiz",
+      "ipa": "/riˈsaɪz/",
+      "pos": "verbo",
+      "category": "Causative Have",
+      "example": "r-aa5a06281592489e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "resize"
+      ],
+      "collocation": "resize a ring",
+      "usage": "Mudar dimensões.",
+      "error": "Não significa sempre reduzir.",
+      "tts": "resize"
+    },
+    {
+      "version": 1,
+      "id": "r-478c5cdf49e24a8f",
+      "level": "B2",
+      "en": "jeweller",
+      "pt": "joalheiro",
+      "definition": "Profissional de joias.",
+      "pronunciation": "djú-a-ler",
+      "ipa": "/ˈdʒuəlɚ/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-c07c2d24c6ee4059",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "jeweller"
+      ],
+      "collocation": "visit a jeweller",
+      "usage": "Profissional de joias.",
+      "error": "Jeweler nos EUA.",
+      "tts": "jeweller"
+    },
+    {
+      "version": 1,
+      "id": "r-24f5b5390c9a413d",
+      "level": "B2",
+      "en": "value",
+      "pt": "avaliar em dinheiro",
+      "definition": "Estimar preço.",
+      "pronunciation": "vé-liu",
+      "ipa": "/ˈvælju/",
+      "pos": "verbo",
+      "category": "Causative Have",
+      "example": "r-83760849b4f145a4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "value"
+      ],
+      "collocation": "value a collection",
+      "usage": "Estimar preço.",
+      "error": "Não significa só valorizar.",
+      "tts": "value"
+    },
+    {
+      "version": 1,
+      "id": "r-4efef3e811f248ce",
+      "level": "B2",
+      "en": "clasp",
+      "pt": "fecho",
+      "definition": "Mecanismo de fechamento.",
+      "pronunciation": "clésp",
+      "ipa": "/klæsp/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-1db9a9a63a0c4186",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clasp"
+      ],
+      "collocation": "broken clasp",
+      "usage": "Mecanismo de fechamento.",
+      "error": "Não confunda com clap.",
+      "tts": "clasp"
+    },
+    {
+      "version": 1,
+      "id": "r-cd91f153b9e54c19",
+      "level": "B2",
+      "en": "chain",
+      "pt": "corrente",
+      "definition": "Série de elos.",
+      "pronunciation": "tchêin",
+      "ipa": "/tʃeɪn/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-739243203b7b4314",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "chain"
+      ],
+      "collocation": "silver chain",
+      "usage": "Série de elos.",
+      "error": "Também cadeia comercial.",
+      "tts": "chain"
+    },
+    {
+      "version": 1,
+      "id": "r-7ad698ce444d4053",
+      "level": "B2",
+      "en": "spare key",
+      "pt": "chave reserva",
+      "definition": "Cópia extra de chave.",
+      "pronunciation": "spér kí",
+      "ipa": "/spɛr ki/",
+      "pos": "substantivo",
+      "category": "Causative Have",
+      "example": "r-c35288c81f9d49cc",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "spare key"
+      ],
+      "collocation": "make a spare key",
+      "usage": "Cópia extra de chave.",
+      "error": "Spare antes do nome.",
+      "tts": "spare key"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-5e00f0e1b2f7458b",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-8a07e98f0b284bd3",
+      "example": "r-f312d9157d574242",
+      "front": "watchmaker",
+      "back": "relojoeiro",
+      "category": "Causative Have",
+      "why": "Especialista em relógios."
+    },
+    {
+      "version": 1,
+      "id": "r-c9fb946d8b98481c",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-3ac5a6bdf6704e3b",
+      "example": "r-7f4b47aac7fc4cc6",
+      "front": "strap",
+      "back": "pulseira de relógio",
+      "category": "Causative Have",
+      "why": "Tira de fixação."
+    },
+    {
+      "version": 1,
+      "id": "r-3e8d5ddac6e847b9",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-308b8bea7f074735",
+      "example": "r-e630edbd097c4ffb",
+      "front": "polish",
+      "back": "polir",
+      "category": "Causative Have",
+      "why": "Dar brilho."
+    },
+    {
+      "version": 1,
+      "id": "r-5b88007dd0e84b26",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-140152ac5600405b",
+      "example": "r-54bb8179ecd54e7f",
+      "front": "engrave",
+      "back": "gravar em superfície",
+      "category": "Causative Have",
+      "why": "Marcar por incisão."
+    },
+    {
+      "version": 1,
+      "id": "r-4ee53641d58944b9",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-68096a6404eb4d13",
+      "example": "r-aa5a06281592489e",
+      "front": "resize",
+      "back": "ajustar tamanho",
+      "category": "Causative Have",
+      "why": "Mudar dimensões."
+    },
+    {
+      "version": 1,
+      "id": "r-037cb58c0d1b49a2",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-478c5cdf49e24a8f",
+      "example": "r-c07c2d24c6ee4059",
+      "front": "jeweller",
+      "back": "joalheiro",
+      "category": "Causative Have",
+      "why": "Profissional de joias."
+    },
+    {
+      "version": 1,
+      "id": "r-21e060d8bd5047cf",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-24f5b5390c9a413d",
+      "example": "r-83760849b4f145a4",
+      "front": "value",
+      "back": "avaliar em dinheiro",
+      "category": "Causative Have",
+      "why": "Estimar preço."
+    },
+    {
+      "version": 1,
+      "id": "r-d0a9da7361dc4b6d",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-4efef3e811f248ce",
+      "example": "r-1db9a9a63a0c4186",
+      "front": "clasp",
+      "back": "fecho",
+      "category": "Causative Have",
+      "why": "Mecanismo de fechamento."
+    },
+    {
+      "version": 1,
+      "id": "r-892b5f5184804925",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-cd91f153b9e54c19",
+      "example": "r-739243203b7b4314",
+      "front": "chain",
+      "back": "corrente",
+      "category": "Causative Have",
+      "why": "Série de elos."
+    },
+    {
+      "version": 1,
+      "id": "r-491a0c8234624039",
+      "level": "B2",
+      "lesson": "b2-u07-have",
+      "word": "r-7ad698ce444d4053",
+      "example": "r-c35288c81f9d49cc",
+      "front": "spare key",
+      "back": "chave reserva",
+      "category": "Causative Have",
+      "why": "Cópia extra de chave."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-35d4dffb560e459f",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escolha",
+      "prompt": "I had the strap ___ yesterday.",
+      "difficulty": 3,
+      "options": [
+        "replace",
+        "replaced",
+        "replacing"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-99f437a87bb34ea5",
+        "value": "replaced",
+        "variants": [],
+        "why": "Objeto recebe a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "have",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fd2e8382aa5445bc",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escolha",
+      "prompt": "Which suggests an arranged service?",
+      "difficulty": 3,
+      "options": [
+        "I had my ring resized.",
+        "I resized my ring myself.",
+        "I resize rings for a living."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-df1aa091c7964cbb",
+        "value": "I had my ring resized.",
+        "variants": [],
+        "why": "Cliente organiza serviço."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "have",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11ebd5e9af474087",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escolha",
+      "prompt": "Did you ___ the clock repaired?",
+      "difficulty": 3,
+      "options": [
+        "had",
+        "having",
+        "have"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-79d8b1c17331440f",
+        "value": "have",
+        "variants": [],
+        "why": "Did pede base."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "have",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d55a9d85b100408c",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escolha",
+      "prompt": "Which naturally describes an unwanted event?",
+      "difficulty": 3,
+      "options": [
+        "She had a key made.",
+        "She had her purse stolen.",
+        "She had a portrait painted."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-e8277529117a4cbd",
+        "value": "She had her purse stolen.",
+        "variants": [],
+        "why": "Stolen indica perda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "have",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d322ea4206941d7",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escolha",
+      "prompt": "We're ___ our windows cleaned tomorrow.",
+      "difficulty": 3,
+      "options": [
+        "having",
+        "have",
+        "had"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-04e6fed246704904",
+        "value": "having",
+        "variants": [],
+        "why": "Compromisso com contínuo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "have",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4999defdcfa1402f",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Lacuna",
+      "prompt": "They had a spare key ___ (make).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-44fc15b9cbe3458b",
+        "value": "made",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "have",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d78f51b63c7e42e0",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Lacuna",
+      "prompt": "She has her watch ___ (check) annually.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-a8dee16f10b7426c",
+        "value": "checked",
+        "variants": [],
+        "why": "Particípio regular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "have",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0ad24b5413b94431",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Lacuna",
+      "prompt": "I ___ my coins valued last week. Use have no passado.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-063a5f665e6145f2",
+        "value": "had",
+        "variants": [],
+        "why": "Passado de have."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "have",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3e8b4dace8fd4471",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Lacuna",
+      "prompt": "We will ___ the chain shortened. Use have.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57c5b374626e46ef",
+        "value": "have",
+        "variants": [],
+        "why": "Will pede base."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "have",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-26bfac56fdb94567",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escrita",
+      "prompt": "Change I have my watch cleaned to a past statement.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8f1a88a42da34726",
+        "value": "I had my watch cleaned.",
+        "variants": [],
+        "why": "Mude have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "have",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-308fc61dc77d4eda",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escrita",
+      "prompt": "Ask a question from They had the door painted.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-62d051eaf31b452d",
+        "value": "Did they have the door painted?",
+        "variants": [],
+        "why": "Use did e have."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "have",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-da9adcc2d590434a",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Escrita",
+      "prompt": "Correct I had my name engrave.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-417a9f9c0fce460b",
+        "value": "I had my name engraved.",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "have",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9c26a036e5514fdb",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Tradução",
+      "prompt": "Traduza — I had the clock repaired.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-02fa8fc68ec34e96",
+        "value": "Mandei consertar o relógio.",
+        "variants": [
+          "Eu mandei consertar o relógio."
+        ],
+        "why": "Serviço contratado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "have",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ae4a950aceac400d",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Tradução",
+      "prompt": "Translate with had — Mandei fazer uma chave reserva.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ea48ab410e7b4f65",
+        "value": "I had a spare key made.",
+        "variants": [],
+        "why": "Key antes de made."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "have",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-032cadfb855d4df9",
+      "level": "B2",
+      "unit": "b2-u07",
+      "lesson": "b2-u07-have",
+      "kind": "Tradução",
+      "prompt": "Traduza — She had her bag stolen.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d226a21b136b4bc4",
+        "value": "Roubaram a bolsa dela.",
+        "variants": [
+          "Ela teve a bolsa roubada."
+        ],
+        "why": "Evento adverso."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "have",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-6f2089012ec94489",
+    "en": "I had the ring resized before the ceremony, but I cleaned the silver chain myself.",
+    "pt": "Mandei ajustar o anel antes da cerimônia, mas eu mesmo limpei a corrente de prata."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-7e48368b519f4abc",
+    "level": "B2",
+    "title": "An old watch",
+    "en": "I normally replace watch straps myself. This time the clasp was damaged too, so I had the whole strap replaced by a watchmaker. While I was there, I also had my grandfather's initials engraved on the back.",
+    "pt": "Geralmente troco pulseiras de relógio sozinho. Desta vez o fecho também estava danificado, então mandei um relojoeiro trocar a pulseira inteira. Aproveitei e mandei gravar as iniciais do meu avô no verso.",
+    "question": "What was engraved on the back?",
+    "answer": {
+      "version": 1,
+      "id": "r-fba23afd1c3a4812",
+      "value": "His grandfather's initials.",
+      "variants": [
+        "The grandfather's initials.",
+        "Initials.",
+        "My grandfather's initials."
+      ],
+      "why": "Initials é o objeto de had engraved."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Initials é o objeto de had engraved.",
+    "minutes": 1,
+    "vocabulary": [
+      "watchmaker",
+      "strap",
+      "polish",
+      "engrave",
+      "resize",
+      "jeweller",
+      "value",
+      "clasp",
+      "chain",
+      "spare key"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fa76121eb973408e",
+    "level": "B2",
+    "en": "I polished the chain myself but had the clasp replaced.",
+    "pt": "Eu mesmo poli a corrente, mas mandei trocar o fecho.",
+    "question": "What did the speaker polish personally?",
+    "answer": {
+      "version": 1,
+      "id": "r-d211e8e4a6804da0",
+      "value": "The chain.",
+      "variants": [
+        "Chain."
+      ],
+      "why": "Myself indica autoria."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-b3ab3f776f914e7f",
+    "level": "B2",
+    "prompt": "Contrast a task you do yourself with a service you pay for.",
+    "en": "I wash the car myself, but I have it serviced twice a year.",
+    "pt": "Eu mesmo lavo o carro, mas mando fazer revisão duas vezes por ano.",
+    "criteria": [
+      "Contrast agency",
+      "Use a frequency"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "watchmaker",
+      "strap",
+      "polish",
+      "engrave",
+      "resize",
+      "jeweller",
+      "value",
+      "clasp",
+      "chain",
+      "spare key"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-4545f013bc3649a4",
+    "level": "B2",
+    "context": "At the shop",
+    "objective": "Solicitar um serviço;Distinguir executor e cliente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4301f4866edc4541",
+        "en": "Did you fix the clock?",
+        "pt": "Consertou o relógio?",
+        "speaker": "A",
+        "next": [
+          "r-ed94876e20c54f19"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-ed94876e20c54f19",
+        "en": "I had it fixed.",
+        "pt": "Mandei consertar.",
+        "speaker": "B",
+        "next": [
+          "r-1505113607d4422a"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-1505113607d4422a",
+        "en": "Who did the work?",
+        "pt": "Quem fez o serviço?",
+        "speaker": "A",
+        "next": [
+          "r-93a3018e358549ab"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-93a3018e358549ab",
+        "en": "A local watchmaker.",
+        "pt": "Um relojoeiro local.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u07-have-exam",
+    "level": "B2",
+    "target": "b2-u07-have",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-b89dcc2b2b9741d3",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete We had the keys ___ (copy).",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-03fecf93596e4ffb",
+          "value": "copied",
+          "variants": [],
+          "why": "Y vira i."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4a477509bdfe4cbd",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which professional makes and repairs watches?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f7864cc97ae14a18",
+          "value": "watchmaker",
+          "variants": [
+            "A watchmaker."
+          ],
+          "why": "Especialista em relógios."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f4e10991d69844e5",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "I had my coat cleaned. Did I necessarily clean it myself?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3924495a15a247a6",
+          "value": "No.",
+          "variants": [
+            "No, you didn't."
+          ],
+          "why": "A construção sugere serviço."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f8f4df1d1f674539",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Describe an annual service with have.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-065cc615e5f143b4",
+          "value": "We have the lift inspected annually.",
+          "variants": [],
+          "why": "Use have e particípio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4bc2b6c25ecd4bf5",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — I had the lock changed.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-034818d88d2b46a7",
+          "value": "Mandei trocar a fechadura.",
+          "variants": [
+            "Eu mandei trocar a fechadura."
+          ],
+          "why": "Outra pessoa fez a troca."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-c7ad64e73eea4299",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Who valued the ring?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3f81551ffdaa4822",
+          "value": "A jeweller.",
+          "variants": [
+            "A jeweler.",
+            "The jeweller."
+          ],
+          "why": "By introduz o avaliador."
+        },
+        "source": "I had the ring valued by a jeweller and cleaned it myself."
+      },
+      {
+        "version": 1,
+        "id": "r-467d7402e8834c06",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Ask whether someone arranged to have a portrait painted.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-e8b96a949e564571",
+          "value": "Did you have your portrait painted?",
+          "variants": [],
+          "why": "Use did e have."
+        }
+      }
+    ]
+  }
+}

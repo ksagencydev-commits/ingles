@@ -1,0 +1,1093 @@
+{
+  "version": 1,
+  "id": "b1-u18-summary",
+  "level": "B1",
+  "unit": "b1-u18",
+  "title": "Reports and Summaries",
+  "pt": "Síntese de pesquisa",
+  "objectives": [
+    "Selecionar evidências",
+    "Separar dados e recomendações"
+  ],
+  "requires": [
+    "b1-u18-presentations"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-23e9102d5e64436b",
+      "title": "Para que serve",
+      "body": "Um relatório descreve o que foi investigado, como e com que resultado. Um resumo preserva as ideias essenciais. We surveyed thirty students identifica o grupo. Twenty preferred evening classes apresenta um resultado verificável."
+    },
+    {
+      "version": 1,
+      "id": "r-37af94c447c64987",
+      "title": "Como usar",
+      "body": "Use o passado para descrever o procedimento concluído. The results suggest that evening classes may help workers apresenta uma interpretação atual com cautela. Para propor uma ação, use We recommend testing a later start."
+    },
+    {
+      "version": 1,
+      "id": "r-25c9b79841e54874",
+      "title": "Compare e pratique",
+      "body": "Não transforme preferência em certeza. Se só trinta pessoas participaram, escreva most respondents em vez de all students. Ao resumir, retire detalhes secundários e mantenha números que mudam a interpretação, incluindo o total consultado."
+    }
+  ],
+  "table": [
+    [
+      "aim",
+      "objetivo"
+    ],
+    [
+      "method",
+      "método"
+    ],
+    [
+      "findings",
+      "resultados"
+    ],
+    [
+      "recommendation",
+      "recomendação"
+    ]
+  ],
+  "summary": "Mantenha o alcance dos dados ao resumir.",
+  "mistakes": [
+    "Evite all quando só há maioria.",
+    "Não use recommend to test sem objeto."
+  ],
+  "expressions": [
+    "according to the survey",
+    "the results suggest",
+    "we recommend"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-7bb2fa6332a24183",
+      "en": "We conducted a survey.",
+      "pt": "Fizemos uma pesquisa."
+    },
+    {
+      "version": 1,
+      "id": "r-2165bb6358544b11",
+      "en": "Each respondent chose a time.",
+      "pt": "Cada entrevistado escolheu um horário."
+    },
+    {
+      "version": 1,
+      "id": "r-3d2a5a4611464820",
+      "en": "Our sample was small.",
+      "pt": "Nossa amostra era pequena."
+    },
+    {
+      "version": 1,
+      "id": "r-2912f85e20ee4514",
+      "en": "Our findings were clear.",
+      "pt": "Nossos resultados foram claros."
+    },
+    {
+      "version": 1,
+      "id": "r-a2050f10b3ea4166",
+      "en": "We need more evidence.",
+      "pt": "Precisamos de mais evidências."
+    },
+    {
+      "version": 1,
+      "id": "r-32ce4171c3e4493e",
+      "en": "The data suggest a change.",
+      "pt": "Os dados sugerem uma mudança."
+    },
+    {
+      "version": 1,
+      "id": "r-51ca573713884c9d",
+      "en": "We recommend waiting.",
+      "pt": "Recomendamos esperar."
+    },
+    {
+      "version": 1,
+      "id": "r-9341b36377314e7c",
+      "en": "A majority preferred Friday.",
+      "pt": "Uma maioria preferiu sexta."
+    },
+    {
+      "version": 1,
+      "id": "r-f3c81876125545aa",
+      "en": "Read the summary first.",
+      "pt": "Leia o resumo primeiro."
+    },
+    {
+      "version": 1,
+      "id": "r-d6e9d61f9fc7464b",
+      "en": "Time was a limitation.",
+      "pt": "Tempo foi uma limitação."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-4568072993144f67",
+      "level": "B1",
+      "en": "survey",
+      "pt": "pesquisa",
+      "definition": "Levantamento por perguntas.",
+      "pronunciation": "sâr-vei",
+      "ipa": "/ˈsɝveɪ/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-7bb2fa6332a24183",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "survey"
+      ],
+      "collocation": "conduct a survey",
+      "usage": "Levantamento por perguntas.",
+      "error": "Survey também é verbo.",
+      "tts": "survey"
+    },
+    {
+      "version": 1,
+      "id": "r-d9c091fa8b934f2b",
+      "level": "B1",
+      "en": "respondent",
+      "pt": "entrevistado",
+      "definition": "Pessoa que respondeu.",
+      "pronunciation": "ri-spón-dant",
+      "ipa": "/rɪˈspɑndənt/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-2165bb6358544b11",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "respondent"
+      ],
+      "collocation": "survey respondent",
+      "usage": "Pessoa que respondeu.",
+      "error": "Não é entrevistador.",
+      "tts": "respondent"
+    },
+    {
+      "version": 1,
+      "id": "r-9c57d18135b14ffc",
+      "level": "B1",
+      "en": "sample",
+      "pt": "amostra",
+      "definition": "Parte estudada.",
+      "pronunciation": "sém-pol",
+      "ipa": "/ˈsæmpəl/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-3d2a5a4611464820",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sample"
+      ],
+      "collocation": "small sample",
+      "usage": "Parte estudada.",
+      "error": "Não é toda a população.",
+      "tts": "sample"
+    },
+    {
+      "version": 1,
+      "id": "r-25c504d31f744884",
+      "level": "B1",
+      "en": "finding",
+      "pt": "resultado de pesquisa",
+      "definition": "Conclusão observada.",
+      "pronunciation": "fáin-ding",
+      "ipa": "/ˈfaɪndɪŋ/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-2912f85e20ee4514",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "finding"
+      ],
+      "collocation": "main finding",
+      "usage": "Conclusão observada.",
+      "error": "Frequentemente no plural.",
+      "tts": "finding"
+    },
+    {
+      "version": 1,
+      "id": "r-6bf0007856024f26",
+      "level": "B1",
+      "en": "evidence",
+      "pt": "evidência",
+      "definition": "Informação que sustenta ideia.",
+      "pronunciation": "é-vi-dans",
+      "ipa": "/ˈɛvɪdəns/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-a2050f10b3ea4166",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "evidence"
+      ],
+      "collocation": "strong evidence",
+      "usage": "Informação que sustenta ideia.",
+      "error": "Incontável.",
+      "tts": "evidence"
+    },
+    {
+      "version": 1,
+      "id": "r-afe0a01140cb4b8d",
+      "level": "B1",
+      "en": "suggest",
+      "pt": "sugerir",
+      "definition": "Apontar possibilidade.",
+      "pronunciation": "sag-djést",
+      "ipa": "/səɡˈdʒɛst/",
+      "pos": "verbo",
+      "category": "Reports and Summaries",
+      "example": "r-32ce4171c3e4493e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "suggest"
+      ],
+      "collocation": "results suggest",
+      "usage": "Apontar possibilidade.",
+      "error": "Não implica prova.",
+      "tts": "suggest"
+    },
+    {
+      "version": 1,
+      "id": "r-ae8d6e55defc451f",
+      "level": "B1",
+      "en": "recommend",
+      "pt": "recomendar",
+      "definition": "Propor ação.",
+      "pronunciation": "ré-ca-ménd",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "pos": "verbo",
+      "category": "Reports and Summaries",
+      "example": "r-51ca573713884c9d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "recommend"
+      ],
+      "collocation": "recommend testing",
+      "usage": "Propor ação.",
+      "error": "Use ing para ação direta.",
+      "tts": "recommend"
+    },
+    {
+      "version": 1,
+      "id": "r-227a0ba06f5a4411",
+      "level": "B1",
+      "en": "majority",
+      "pt": "maioria",
+      "definition": "Mais da metade.",
+      "pronunciation": "ma-djó-ra-ti",
+      "ipa": "/məˈdʒɔrəti/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-9341b36377314e7c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "majority"
+      ],
+      "collocation": "a clear majority",
+      "usage": "Mais da metade.",
+      "error": "Não significa todos.",
+      "tts": "majority"
+    },
+    {
+      "version": 1,
+      "id": "r-28a7a3fb6fc4453e",
+      "level": "B1",
+      "en": "summary",
+      "pt": "resumo",
+      "definition": "Versão condensada.",
+      "pronunciation": "sâ-ma-ri",
+      "ipa": "/ˈsʌməri/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-f3c81876125545aa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "summary"
+      ],
+      "collocation": "brief summary",
+      "usage": "Versão condensada.",
+      "error": "Summer é verão.",
+      "tts": "summary"
+    },
+    {
+      "version": 1,
+      "id": "r-bfcaddda270a479f",
+      "level": "B1",
+      "en": "limitation",
+      "pt": "limitação",
+      "definition": "Restrição do estudo.",
+      "pronunciation": "li-ma-têi-shan",
+      "ipa": "/ˌlɪməˈteɪʃən/",
+      "pos": "substantivo",
+      "category": "Reports and Summaries",
+      "example": "r-d6e9d61f9fc7464b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "limitation"
+      ],
+      "collocation": "main limitation",
+      "usage": "Restrição do estudo.",
+      "error": "Não é conclusão.",
+      "tts": "limitation"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-aa33609573c9402d",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-4568072993144f67",
+      "example": "r-7bb2fa6332a24183",
+      "front": "survey",
+      "back": "pesquisa",
+      "category": "Reports and Summaries",
+      "why": "Levantamento por perguntas."
+    },
+    {
+      "version": 1,
+      "id": "r-472d107b794d4caf",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-d9c091fa8b934f2b",
+      "example": "r-2165bb6358544b11",
+      "front": "respondent",
+      "back": "entrevistado",
+      "category": "Reports and Summaries",
+      "why": "Pessoa que respondeu."
+    },
+    {
+      "version": 1,
+      "id": "r-bbb7d6c588b84af3",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-9c57d18135b14ffc",
+      "example": "r-3d2a5a4611464820",
+      "front": "sample",
+      "back": "amostra",
+      "category": "Reports and Summaries",
+      "why": "Parte estudada."
+    },
+    {
+      "version": 1,
+      "id": "r-b0c65a6b61a24443",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-25c504d31f744884",
+      "example": "r-2912f85e20ee4514",
+      "front": "finding",
+      "back": "resultado de pesquisa",
+      "category": "Reports and Summaries",
+      "why": "Conclusão observada."
+    },
+    {
+      "version": 1,
+      "id": "r-809d27e637d740a6",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-6bf0007856024f26",
+      "example": "r-a2050f10b3ea4166",
+      "front": "evidence",
+      "back": "evidência",
+      "category": "Reports and Summaries",
+      "why": "Informação que sustenta ideia."
+    },
+    {
+      "version": 1,
+      "id": "r-11a0f534e4ec43c0",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-afe0a01140cb4b8d",
+      "example": "r-32ce4171c3e4493e",
+      "front": "suggest",
+      "back": "sugerir",
+      "category": "Reports and Summaries",
+      "why": "Apontar possibilidade."
+    },
+    {
+      "version": 1,
+      "id": "r-259fdd861b504f06",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-ae8d6e55defc451f",
+      "example": "r-51ca573713884c9d",
+      "front": "recommend",
+      "back": "recomendar",
+      "category": "Reports and Summaries",
+      "why": "Propor ação."
+    },
+    {
+      "version": 1,
+      "id": "r-b2b8660c66d34ad3",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-227a0ba06f5a4411",
+      "example": "r-9341b36377314e7c",
+      "front": "majority",
+      "back": "maioria",
+      "category": "Reports and Summaries",
+      "why": "Mais da metade."
+    },
+    {
+      "version": 1,
+      "id": "r-3219e8910a3a4882",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-28a7a3fb6fc4453e",
+      "example": "r-f3c81876125545aa",
+      "front": "summary",
+      "back": "resumo",
+      "category": "Reports and Summaries",
+      "why": "Versão condensada."
+    },
+    {
+      "version": 1,
+      "id": "r-1c34c1a5520f471b",
+      "level": "B1",
+      "lesson": "b1-u18-summary",
+      "word": "r-bfcaddda270a479f",
+      "example": "r-d6e9d61f9fc7464b",
+      "front": "limitation",
+      "back": "limitação",
+      "category": "Reports and Summaries",
+      "why": "Restrição do estudo."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-078fbe35afaa40ea",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escolha",
+      "prompt": "We recommend ___ a later start.",
+      "difficulty": 2,
+      "options": [
+        "to test",
+        "testing",
+        "test"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-59bb13b0e0af4a73",
+        "value": "testing",
+        "variants": [],
+        "why": "Recommend seguido de gerúndio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "summary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-18fdf38e13a5492d",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escolha",
+      "prompt": "Which sentence reports a finding?",
+      "difficulty": 2,
+      "options": [
+        "Six people chose Monday.",
+        "We should move.",
+        "Try Monday."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2d72a323800e4736",
+        "value": "Six people chose Monday.",
+        "variants": [],
+        "why": "Dado registrado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "summary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d333df3678f64841",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escolha",
+      "prompt": "Qual indica cautela?",
+      "difficulty": 2,
+      "options": [
+        "It proves everything.",
+        "It must work.",
+        "The figures suggest a change."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cecd093f33104a8b",
+        "value": "The figures suggest a change.",
+        "variants": [],
+        "why": "Suggest evita certeza."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "summary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f7012f0baa31427d",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escolha",
+      "prompt": "We need more ___. Use evidência.",
+      "difficulty": 2,
+      "options": [
+        "evidences",
+        "evidence",
+        "an evidence"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-291f37a2acbc4b70",
+        "value": "evidence",
+        "variants": [],
+        "why": "Incontável."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "summary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f5adc1fd2867463b",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escolha",
+      "prompt": "18 of 30 chose Friday. Qual descrição cabe?",
+      "difficulty": 2,
+      "options": [
+        "A majority",
+        "Everyone",
+        "Nobody"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-85df9e3c21104ce7",
+        "value": "A majority",
+        "variants": [],
+        "why": "Mais da metade."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "summary",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ce736800b1dd4faf",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Lacuna",
+      "prompt": "We ___ (survey) ten people yesterday.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d6e70df53bc745fe",
+        "value": "surveyed",
+        "variants": [],
+        "why": "Conserve y."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "summary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5969995c3e2b45c5",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Lacuna",
+      "prompt": "Complete According ___ the survey, costs fell.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0f455aae29174a65",
+        "value": "to",
+        "variants": [],
+        "why": "According to."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "summary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-39e361ec913d4c69",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Lacuna",
+      "prompt": "Use recommend com verbo em We recommend ___ (wait).",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f5f81c2c0b22421b",
+        "value": "waiting",
+        "variants": [],
+        "why": "Gerúndio."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "summary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d7a8ca74ed104f2e",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Lacuna",
+      "prompt": "Complete The results ___ (suggest) a problem no presente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1f34195939c04f77",
+        "value": "suggest",
+        "variants": [],
+        "why": "Sujeito plural."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "summary",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4779a67c14424135",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escrita",
+      "prompt": "Corrija We need more evidences.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-94ab228f2ebc4596",
+        "value": "We need more evidence.",
+        "variants": [],
+        "why": "Incontável."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "summary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2cd43ef7faa34b7f",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escrita",
+      "prompt": "Transforme We surveyed students em passiva sem agente.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4a62f485767448bd",
+        "value": "Students were surveyed.",
+        "variants": [],
+        "why": "Plural no passado."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "summary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ee3132a6a219446b",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Escrita",
+      "prompt": "Troque We recommend to wait pela construção com ing.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-acb34d2d02044cd4",
+        "value": "We recommend waiting.",
+        "variants": [],
+        "why": "Use gerúndio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "summary",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b36a0682a9494e6d",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Tradução",
+      "prompt": "Traduza — Our sample was small.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d2ff9807a4d2432f",
+        "value": "Nossa amostra era pequena.",
+        "variants": [
+          "A nossa amostra foi pequena.",
+          "Nossa amostra foi pequena."
+        ],
+        "why": "Sample indica grupo estudado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "summary",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-474828c08cc34af7",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Tradução",
+      "prompt": "Traduza com recommend — Recomendamos esperar.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-57a90703c1ce4ceb",
+        "value": "We recommend waiting.",
+        "variants": [],
+        "why": "Waiting após recommend."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "summary",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1846bd719487408a",
+      "level": "B1",
+      "unit": "b1-u18",
+      "lesson": "b1-u18-summary",
+      "kind": "Tradução",
+      "prompt": "Traduza — Read the summary first.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4d533bd579e14097",
+        "value": "Leia o resumo primeiro.",
+        "variants": [
+          "Primeiro leia o resumo."
+        ],
+        "why": "First indica ordem."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "summary",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-8e2868826cb54aab",
+    "en": "Most respondents preferred evening classes, but the sample was too small to represent the whole school.",
+    "pt": "A maioria dos entrevistados preferiu aulas à noite, mas a amostra era pequena demais para representar a escola inteira."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-96c6723e3080415d",
+    "level": "B1",
+    "title": "A reading room",
+    "en": "We interviewed twenty visitors on Saturday morning. Fifteen wanted longer weekend hours. Since we didn't speak to weekday visitors, we recommend running a second survey before changing the timetable.",
+    "pt": "Entrevistamos vinte visitantes no sábado de manhã. Quinze queriam horários mais longos no fim de semana. Como não falamos com visitantes de dias úteis, recomendamos outra pesquisa antes de mudar os horários.",
+    "question": "Quantos queriam ampliação?",
+    "answer": {
+      "version": 1,
+      "id": "r-a25b489dd0794ec2",
+      "value": "Quinze.",
+      "variants": [
+        "15"
+      ],
+      "why": "Fifteen indica o grupo favorável."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Fifteen indica o grupo favorável.",
+    "minutes": 1,
+    "vocabulary": [
+      "survey",
+      "respondent",
+      "sample",
+      "finding",
+      "evidence",
+      "suggest",
+      "recommend",
+      "majority",
+      "summary",
+      "limitation"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-b843c4f4e4044d3e",
+    "level": "B1",
+    "en": "We invited forty people, but only twenty replied.",
+    "pt": "Convidamos quarenta pessoas, mas só vinte responderam.",
+    "question": "Quantas pessoas responderam?",
+    "answer": {
+      "version": 1,
+      "id": "r-2fc719d99acb4d6d",
+      "value": "Vinte.",
+      "variants": [
+        "20"
+      ],
+      "why": "Replied indica respostas."
+    },
+    "seconds": 5,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-c4a9828967194728",
+    "level": "B1",
+    "prompt": "Resuma dados e recomende um passo.",
+    "en": "Eight of ten readers wanted more seats. We recommend adding two chairs.",
+    "pt": "Oito de dez leitores queriam mais lugares. Recomendamos acrescentar duas cadeiras.",
+    "criteria": [
+      "Indique o total",
+      "Separe recomendação"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "survey",
+      "respondent",
+      "sample",
+      "finding",
+      "evidence",
+      "suggest",
+      "recommend",
+      "majority",
+      "summary",
+      "limitation"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-ad1d7682ab67420b",
+    "level": "B1",
+    "context": "Após a pesquisa",
+    "objective": "Selecionar evidências;Separar dados e recomendações",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-4137af548fb5470f",
+        "en": "Did everyone agree?",
+        "pt": "Todos concordaram?",
+        "speaker": "A",
+        "next": [
+          "r-c320bf54e28d4f9b"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-c320bf54e28d4f9b",
+        "en": "No, just a majority.",
+        "pt": "Não, só a maioria.",
+        "speaker": "B",
+        "next": [
+          "r-36c6636153484402"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-36c6636153484402",
+        "en": "What do you recommend?",
+        "pt": "O que recomenda?",
+        "speaker": "A",
+        "next": [
+          "r-e4a4aae7159949c8"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-e4a4aae7159949c8",
+        "en": "Testing the idea first.",
+        "pt": "Testar a ideia primeiro.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u18-summary-exam",
+    "level": "B1",
+    "target": "b1-u18-summary",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-631a9b5a59f4481e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete We suggest ___ (ask) more people.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-fb3e5f67b8034c26",
+          "value": "asking",
+          "variants": [],
+          "why": "Suggest aceita gerúndio."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-555c90dcb5284b00",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer amostra em inglês?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d8b68f77dbb74d7e",
+          "value": "sample",
+          "variants": [],
+          "why": "Parte estudada."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a311c262285041a0",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Seven of ten agreed. Houve unanimidade?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-70df59c4ebd74999",
+          "value": "Não.",
+          "variants": [
+            "Nao."
+          ],
+          "why": "Três não concordaram."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-80f080c6ff07422f",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Indique uma limitação da pesquisa.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-753dab83ccf048c5",
+          "value": "We only interviewed morning visitors.",
+          "variants": [],
+          "why": "Delimite a amostra."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ccc130f1d2cf43d6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We need more evidence.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-acbd26de33f3406b",
+          "value": "Precisamos de mais evidências.",
+          "variants": [
+            "Nós precisamos de mais evidências."
+          ],
+          "why": "Evidence é incontável."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2d67d461ef914c0e",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Qual dia foi preferido?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-64266c8af82d42c4",
+          "value": "Domingo.",
+          "variants": [
+            "Sunday"
+          ],
+          "why": "Preferred indica preferência."
+        },
+        "source": "Most respondents preferred Sunday to Saturday."
+      },
+      {
+        "version": 1,
+        "id": "r-c0db4024633c466f",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Apresente um resultado com cautela.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4c111f555af44b8e",
+          "value": "The survey suggests that demand may rise.",
+          "variants": [],
+          "why": "Use suggest ou may."
+        }
+      }
+    ]
+  }
+}

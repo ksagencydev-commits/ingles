@@ -1,0 +1,1092 @@
+{
+  "version": 1,
+  "id": "b2-u05-modal-perfect",
+  "level": "B2",
+  "unit": "b2-u05",
+  "title": "Modal Perfect",
+  "pt": "Análise de um incidente",
+  "objectives": [
+    "Match modal to intention",
+    "Control passive and continuous forms"
+  ],
+  "requires": [
+    "b2-u05-necessity"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-d97ffe0cb4fe452e",
+      "title": "Para que serve",
+      "body": "Start with the speaker's purpose. The file must have disappeared expresses a strong deduction. It might have disappeared leaves room for alternatives. We should have saved a copy evaluates a decision. The shared pattern is modal + have + past participle."
+    },
+    {
+      "version": 1,
+      "id": "r-63843bd6ac2145c6",
+      "title": "Como usar",
+      "body": "To focus on the affected object, use modal + have been + past participle. The file may have been deleted. To describe an ongoing activity, use modal + have been + ing. Jo might have been editing it. A diferença entre deleted e editing mostra voz passiva ou processo."
+    },
+    {
+      "version": 1,
+      "id": "r-a44adf4554cf4a78",
+      "title": "Compare e pratique",
+      "body": "Compare We could have prevented the delay, but we did nothing with A fault could have caused the delay. One refers to a missed opportunity, the other to a possible cause. Use continuation and evidence to justify your interpretation. Evite prometer certeza quando faltam dados."
+    }
+  ],
+  "table": [
+    [
+      "may have been moved",
+      "talvez tenha sido movido"
+    ],
+    [
+      "must have been raining",
+      "devia estar chovendo"
+    ],
+    [
+      "should have acted",
+      "deveria ter agido"
+    ]
+  ],
+  "summary": "Identify intention, then choose active, passive or ongoing form.",
+  "mistakes": [
+    "Evite could have be deleted.",
+    "Não confunda been checking com been checked."
+  ],
+  "expressions": [
+    "with hindsight",
+    "the available evidence",
+    "another possibility"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-ce03f30d3c4848e8",
+      "en": "The incident should have been reported.",
+      "pt": "O incidente deveria ter sido comunicado."
+    },
+    {
+      "version": 1,
+      "id": "r-e88b58976e6b4445",
+      "en": "The log may have been incomplete.",
+      "pt": "O registro talvez estivesse incompleto."
+    },
+    {
+      "version": 1,
+      "id": "r-c010fd1684c6435e",
+      "en": "The timestamp must have changed.",
+      "pt": "A marca de tempo deve ter mudado."
+    },
+    {
+      "version": 1,
+      "id": "r-307bff1014734472",
+      "en": "I might have sent an earlier version.",
+      "pt": "Talvez tenha enviado uma versão anterior."
+    },
+    {
+      "version": 1,
+      "id": "r-59aaf2affb764f24",
+      "en": "We could have restored the draft.",
+      "pt": "Poderíamos ter restaurado o rascunho."
+    },
+    {
+      "version": 1,
+      "id": "r-8dc587c6d99a439b",
+      "en": "It may have been overwritten.",
+      "pt": "Talvez tenha sido sobrescrito."
+    },
+    {
+      "version": 1,
+      "id": "r-e955cf684dc442e1",
+      "en": "I might have deleted it accidentally.",
+      "pt": "Talvez eu o tenha apagado por acidente."
+    },
+    {
+      "version": 1,
+      "id": "r-ea2bcb267914414d",
+      "en": "The error may have been preventable.",
+      "pt": "Talvez o erro fosse evitável."
+    },
+    {
+      "version": 1,
+      "id": "r-082e23aea6704a97",
+      "en": "The report wasn't conclusive.",
+      "pt": "O relatório não foi conclusivo."
+    },
+    {
+      "version": 1,
+      "id": "r-1e22b1e5467d4347",
+      "en": "The update could account for the delay.",
+      "pt": "A atualização poderia explicar o atraso."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-a484ef4134374148",
+      "level": "B2",
+      "en": "incident",
+      "pt": "incidente",
+      "definition": "Unexpected event.",
+      "pronunciation": "ín-si-dant",
+      "ipa": "/ˈɪnsɪdənt/",
+      "pos": "substantivo",
+      "category": "Modal Perfect",
+      "example": "r-ce03f30d3c4848e8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "incident"
+      ],
+      "collocation": "report an incident",
+      "usage": "Unexpected event.",
+      "error": "Não confunda com accident necessariamente.",
+      "tts": "incident"
+    },
+    {
+      "version": 1,
+      "id": "r-d2b9bdc65d3d49cb",
+      "level": "B2",
+      "en": "log",
+      "pt": "registro de eventos",
+      "definition": "Record of activity.",
+      "pronunciation": "lóg",
+      "ipa": "/lɔɡ/",
+      "pos": "substantivo",
+      "category": "Modal Perfect",
+      "example": "r-e88b58976e6b4445",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "log"
+      ],
+      "collocation": "check the log",
+      "usage": "Record of activity.",
+      "error": "Não é login.",
+      "tts": "log"
+    },
+    {
+      "version": 1,
+      "id": "r-b433daaa04c94995",
+      "level": "B2",
+      "en": "timestamp",
+      "pt": "marca de tempo",
+      "definition": "Recorded date and time.",
+      "pronunciation": "táim-stémp",
+      "ipa": "/ˈtaɪmstæmp/",
+      "pos": "substantivo",
+      "category": "Modal Perfect",
+      "example": "r-c010fd1684c6435e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "timestamp"
+      ],
+      "collocation": "check a timestamp",
+      "usage": "Recorded date and time.",
+      "error": "Uma palavra nessa grafia.",
+      "tts": "timestamp"
+    },
+    {
+      "version": 1,
+      "id": "r-cd62c91441f8443a",
+      "level": "B2",
+      "en": "version",
+      "pt": "versão",
+      "definition": "One form of a document.",
+      "pronunciation": "vâr-jan",
+      "ipa": "/ˈvɜrʒən/",
+      "pos": "substantivo",
+      "category": "Modal Perfect",
+      "example": "r-307bff1014734472",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "version"
+      ],
+      "collocation": "earlier version",
+      "usage": "One form of a document.",
+      "error": "Use an antes de earlier.",
+      "tts": "version"
+    },
+    {
+      "version": 1,
+      "id": "r-36717b52265f47cf",
+      "level": "B2",
+      "en": "restore",
+      "pt": "restaurar",
+      "definition": "Bring back an earlier state.",
+      "pronunciation": "ri-stór",
+      "ipa": "/rɪˈstɔr/",
+      "pos": "verbo",
+      "category": "Modal Perfect",
+      "example": "r-59aaf2affb764f24",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "restore"
+      ],
+      "collocation": "restore a document",
+      "usage": "Bring back an earlier state.",
+      "error": "Não confunda com store.",
+      "tts": "restore"
+    },
+    {
+      "version": 1,
+      "id": "r-762bfc4bfa7d457d",
+      "level": "B2",
+      "en": "overwrite",
+      "pt": "sobrescrever",
+      "definition": "Replace existing content.",
+      "pronunciation": "ou-ver-ráit",
+      "ipa": "/ˌoʊvərˈraɪt/",
+      "pos": "verbo",
+      "category": "Modal Perfect",
+      "example": "r-8dc587c6d99a439b",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overwrite"
+      ],
+      "collocation": "overwrite a file",
+      "usage": "Replace existing content.",
+      "error": "Particípio overwritten.",
+      "tts": "overwrite"
+    },
+    {
+      "version": 1,
+      "id": "r-f95b81f4c60942cf",
+      "level": "B2",
+      "en": "accidentally",
+      "pt": "por acidente",
+      "definition": "Without intention.",
+      "pronunciation": "éc-si-dén-ta-li",
+      "ipa": "/ˌæksɪˈdɛntəli/",
+      "pos": "advérbio",
+      "category": "Modal Perfect",
+      "example": "r-e955cf684dc442e1",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "accidentally"
+      ],
+      "collocation": "accidentally delete",
+      "usage": "Without intention.",
+      "error": "Accident é nome.",
+      "tts": "accidentally"
+    },
+    {
+      "version": 1,
+      "id": "r-a338f26a1c45483b",
+      "level": "B2",
+      "en": "preventable",
+      "pt": "evitável",
+      "definition": "Possible to avoid.",
+      "pronunciation": "pri-vén-ta-bal",
+      "ipa": "/prɪˈvɛntəbəl/",
+      "pos": "adjetivo",
+      "category": "Modal Perfect",
+      "example": "r-ea2bcb267914414d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "preventable"
+      ],
+      "collocation": "preventable mistake",
+      "usage": "Possible to avoid.",
+      "error": "Prevent é verbo.",
+      "tts": "preventable"
+    },
+    {
+      "version": 1,
+      "id": "r-c03b2204445c411e",
+      "level": "B2",
+      "en": "conclusive",
+      "pt": "conclusivo",
+      "definition": "Enough to settle a question.",
+      "pronunciation": "can-clú-siv",
+      "ipa": "/kənˈkluːsɪv/",
+      "pos": "adjetivo",
+      "category": "Modal Perfect",
+      "example": "r-082e23aea6704a97",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "conclusive"
+      ],
+      "collocation": "conclusive proof",
+      "usage": "Enough to settle a question.",
+      "error": "Não confunda com final no tempo.",
+      "tts": "conclusive"
+    },
+    {
+      "version": 1,
+      "id": "r-e66e255d30f544ea",
+      "level": "B2",
+      "en": "account for",
+      "pt": "explicar",
+      "definition": "Provide a reason.",
+      "pronunciation": "a-cáunt for",
+      "ipa": "/əˈkaʊnt fɔr/",
+      "pos": "expressão",
+      "category": "Modal Perfect",
+      "example": "r-1e22b1e5467d4347",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "account for"
+      ],
+      "collocation": "account for a delay",
+      "usage": "Provide a reason.",
+      "error": "Mantenha for.",
+      "tts": "account for"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-c133a08b3f5e4b10",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-a484ef4134374148",
+      "example": "r-ce03f30d3c4848e8",
+      "front": "incident",
+      "back": "incidente",
+      "category": "Modal Perfect",
+      "why": "Unexpected event."
+    },
+    {
+      "version": 1,
+      "id": "r-0895f97ad07e4754",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-d2b9bdc65d3d49cb",
+      "example": "r-e88b58976e6b4445",
+      "front": "log",
+      "back": "registro de eventos",
+      "category": "Modal Perfect",
+      "why": "Record of activity."
+    },
+    {
+      "version": 1,
+      "id": "r-d73b6bfe83904302",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-b433daaa04c94995",
+      "example": "r-c010fd1684c6435e",
+      "front": "timestamp",
+      "back": "marca de tempo",
+      "category": "Modal Perfect",
+      "why": "Recorded date and time."
+    },
+    {
+      "version": 1,
+      "id": "r-6d76b25fade44777",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-cd62c91441f8443a",
+      "example": "r-307bff1014734472",
+      "front": "version",
+      "back": "versão",
+      "category": "Modal Perfect",
+      "why": "One form of a document."
+    },
+    {
+      "version": 1,
+      "id": "r-cd657f146df04ae0",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-36717b52265f47cf",
+      "example": "r-59aaf2affb764f24",
+      "front": "restore",
+      "back": "restaurar",
+      "category": "Modal Perfect",
+      "why": "Bring back an earlier state."
+    },
+    {
+      "version": 1,
+      "id": "r-80a9199878724fa3",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-762bfc4bfa7d457d",
+      "example": "r-8dc587c6d99a439b",
+      "front": "overwrite",
+      "back": "sobrescrever",
+      "category": "Modal Perfect",
+      "why": "Replace existing content."
+    },
+    {
+      "version": 1,
+      "id": "r-9956472d73454e55",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-f95b81f4c60942cf",
+      "example": "r-e955cf684dc442e1",
+      "front": "accidentally",
+      "back": "por acidente",
+      "category": "Modal Perfect",
+      "why": "Without intention."
+    },
+    {
+      "version": 1,
+      "id": "r-1266f52b666a47fc",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-a338f26a1c45483b",
+      "example": "r-ea2bcb267914414d",
+      "front": "preventable",
+      "back": "evitável",
+      "category": "Modal Perfect",
+      "why": "Possible to avoid."
+    },
+    {
+      "version": 1,
+      "id": "r-161e321a17a74f6e",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-c03b2204445c411e",
+      "example": "r-082e23aea6704a97",
+      "front": "conclusive",
+      "back": "conclusivo",
+      "category": "Modal Perfect",
+      "why": "Enough to settle a question."
+    },
+    {
+      "version": 1,
+      "id": "r-7b64c71d5cd24934",
+      "level": "B2",
+      "lesson": "b2-u05-modal-perfect",
+      "word": "r-e66e255d30f544ea",
+      "example": "r-1e22b1e5467d4347",
+      "front": "account for",
+      "back": "explicar",
+      "category": "Modal Perfect",
+      "why": "Provide a reason."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-8b4a14bebcc44a78",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escolha",
+      "prompt": "The report may have been ___ by mistake.",
+      "difficulty": 3,
+      "options": [
+        "delete",
+        "deleted",
+        "deleting it"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-87b80cfe8da448a0",
+        "value": "deleted",
+        "variants": [],
+        "why": "Passiva com particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-900db045ab8e48c6",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escolha",
+      "prompt": "What expresses ongoing activity?",
+      "difficulty": 3,
+      "options": [
+        "Jo might have been typing.",
+        "The text might have been typed.",
+        "The text was complete."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6671b4489a064ccc",
+        "value": "Jo might have been typing.",
+        "variants": [],
+        "why": "Been mais ing."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-fa698e08028c49b5",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escolha",
+      "prompt": "We had a copy but ignored it. We ___ have restored the page. Express unused opportunity.",
+      "difficulty": 3,
+      "options": [
+        "could",
+        "are",
+        "ought"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-abc0dbdc0a304b3b",
+        "value": "could",
+        "variants": [],
+        "why": "Alternativa não usada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-38adabce1d554a62",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escolha",
+      "prompt": "Which evaluates a missed duty?",
+      "difficulty": 3,
+      "options": [
+        "We may have checked.",
+        "We should have checked.",
+        "We can't have checked."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d19393f4c5954d24",
+        "value": "We should have checked.",
+        "variants": [],
+        "why": "Should avalia."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-b8f3805520e44938",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escolha",
+      "prompt": "A second cause is still possible. Which avoids overstatement?",
+      "difficulty": 3,
+      "options": [
+        "The update definitely failed.",
+        "No other cause exists.",
+        "The update may have failed."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-ed44423b09334216",
+        "value": "The update may have failed.",
+        "variants": [],
+        "why": "May preserva hipótese."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "modal-perfect",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7a9af47ee30b4dc8",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Lacuna",
+      "prompt": "The draft could have been ___ (overwrite).",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e3cf8f091c6f425d",
+        "value": "overwritten",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f006b5a2d6f0404f",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Lacuna",
+      "prompt": "Jo must have been ___ (edit) the file then.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6ae77e18ac6d4b5c",
+        "value": "editing",
+        "variants": [],
+        "why": "Processo em andamento."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5732aaad4c244fad",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Lacuna",
+      "prompt": "We should ___ saved a copy.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-23c00bf3b6ad4c0b",
+        "value": "have",
+        "variants": [],
+        "why": "Modal perfect."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-43eba04987134ded",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Lacuna",
+      "prompt": "A delay could account ___ the difference.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d001e4b48282409b",
+        "value": "for",
+        "variants": [],
+        "why": "Preposição do bloco."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "modal-perfect",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-82c00d8ce35a4c74",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escrita",
+      "prompt": "Make passive without the agent — Someone may have moved the folder.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-283fae8ff8d94c90",
+        "value": "The folder may have been moved.",
+        "variants": [],
+        "why": "Have been mais particípio."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-87494114b7bc43b8",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escrita",
+      "prompt": "Use might have been plus ing — Perhaps she was reading.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-1f9d78fc37cd42cf",
+        "value": "She might have been reading.",
+        "variants": [],
+        "why": "Hipótese de processo."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a82a3715e48417f",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Escrita",
+      "prompt": "Correct — It must have be sent.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-da9056a696d247d7",
+        "value": "It must have been sent.",
+        "variants": [],
+        "why": "Particípio de be."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "modal-perfect",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-11d7e9f0c22e4344",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza com should — O erro deveria ter sido comunicado.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5927b939ebcf4f77",
+        "value": "The error should have been reported.",
+        "variants": [
+          "The mistake should have been reported."
+        ],
+        "why": "Passiva."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-perfect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-708d184baebf4d96",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza — The file may have been moved.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c567ef0dcfc04978",
+        "value": "O arquivo pode ter sido movido.",
+        "variants": [
+          "Talvez o arquivo tenha sido movido."
+        ],
+        "why": "Hipótese passiva."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-perfect",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a3e8538e6461438f",
+      "level": "B2",
+      "unit": "b2-u05",
+      "lesson": "b2-u05-modal-perfect",
+      "kind": "Tradução",
+      "prompt": "Traduza com might — Ele talvez estivesse trabalhando.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0b0545821f8b4ef3",
+        "value": "He might have been working.",
+        "variants": [],
+        "why": "Processo passado."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "modal-perfect",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-c9796413d44944b6",
+    "en": "The final version may have been overwritten while two people were editing the document. We should have agreed on a single editor.",
+    "pt": "A versão final pode ter sido sobrescrita enquanto duas pessoas editavam o documento. Deveríamos ter escolhido um único editor de comum acordo."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-b9b84ec0ae354c3d",
+    "level": "B2",
+    "title": "A careful conclusion",
+    "en": "The file disappeared at four. Kim was teaching then, so she can't have moved it manually from the office computer. An automatic process may have archived it, but the log is incomplete. The team should have kept a longer record.",
+    "pt": "O arquivo desapareceu às quatro. Kim dava aula, portanto não pode tê-lo movido manualmente no computador do escritório. Um processo automático talvez o tenha arquivado, mas o registro está incompleto. A equipe deveria ter mantido um histórico mais longo.",
+    "question": "What prevents confirmation of the automatic process?",
+    "answer": {
+      "version": 1,
+      "id": "r-4dd15169338546f8",
+      "value": "An incomplete log.",
+      "variants": [
+        "The incomplete log.",
+        "The log is incomplete."
+      ],
+      "why": "A lacuna impede conclusão definitiva."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A lacuna impede conclusão definitiva.",
+    "minutes": 1,
+    "vocabulary": [
+      "incident",
+      "log",
+      "timestamp",
+      "version",
+      "restore",
+      "overwrite",
+      "accidentally",
+      "preventable",
+      "conclusive",
+      "account for"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-fbe6ff94c748416b",
+    "level": "B2",
+    "en": "I may have been reading an earlier version. The final report should have included a chart, but my copy had none.",
+    "pt": "Talvez eu estivesse lendo uma versão anterior. O relatório final deveria incluir um gráfico, mas minha cópia não tinha nenhum.",
+    "question": "What was missing from the speaker's copy?",
+    "answer": {
+      "version": 1,
+      "id": "r-d00da47f01e642d7",
+      "value": "A chart.",
+      "variants": [
+        "The chart.",
+        "Chart."
+      ],
+      "why": "Chart é o componente ausente."
+    },
+    "seconds": 14,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-64c231d14cff4350",
+    "level": "B2",
+    "prompt": "Summarise a mistake, a possible cause and a better choice.",
+    "en": "The file was lost. It may have been overwritten. We should have kept a copy.",
+    "pt": "O arquivo foi perdido. Pode ter sido sobrescrito. Deveríamos ter guardado uma cópia.",
+    "criteria": [
+      "Separate fact and hypothesis",
+      "Evaluate the decision"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "incident",
+      "log",
+      "timestamp",
+      "version",
+      "restore",
+      "overwrite",
+      "accidentally",
+      "preventable",
+      "conclusive",
+      "account for"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-37544755927147f5",
+    "level": "B2",
+    "context": "A missing page",
+    "objective": "Match modal to intention;Control passive and continuous forms",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-ac524ed5fd7645d2",
+        "en": "Could it have been deleted?",
+        "pt": "Pode ter sido apagada?",
+        "speaker": "A",
+        "next": [
+          "r-8f1de3d8a5644472"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-8f1de3d8a5644472",
+        "en": "Possibly, but it may have been moved.",
+        "pt": "Talvez, mas pode ter sido movida.",
+        "speaker": "B",
+        "next": [
+          "r-b3ab044efa404169"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-b3ab044efa404169",
+        "en": "Should we have kept a copy?",
+        "pt": "Devíamos ter guardado uma cópia?",
+        "speaker": "A",
+        "next": [
+          "r-a522c0fe1a2647de"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a522c0fe1a2647de",
+        "en": "Definitely.",
+        "pt": "Com certeza.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u05-modal-perfect-exam",
+    "level": "B2",
+    "target": "b2-u05-modal-perfect",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-910a49ad45c646f8",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Correct — The note might have been wrote earlier.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d19176158433442f",
+          "value": "The note might have been written earlier.",
+          "variants": [],
+          "why": "Use written."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-cc24243a3ddc48b7",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Which verb means replace a file's content and begins with over?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ba9e165698d349fc",
+          "value": "overwrite",
+          "variants": [],
+          "why": "Sobrescrever."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-4dc0edf41e584457",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "It might have been archived. Is archiving certain?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-59e9f847c1644976",
+          "value": "No.",
+          "variants": [
+            "No, it isn't."
+          ],
+          "why": "Might indica incerteza."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-88e30db1ba724811",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Express a missed opportunity to save a copy.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-bbf2151ea54346f9",
+          "value": "We could have saved a copy, but we didn't.",
+          "variants": [],
+          "why": "Explicite a escolha real."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-47670d8e277749d3",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — It should have been checked.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-924465969ac747c4",
+          "value": "Deveria ter sido verificado.",
+          "variants": [
+            "Devia ter sido conferido.",
+            "Deveria ter sido conferido."
+          ],
+          "why": "Passiva de avaliação."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-58e616e268cc4401",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "What might have caused the delay?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-f791653a3dd04d0e",
+          "value": "An update.",
+          "variants": [
+            "The update.",
+            "A software update."
+          ],
+          "why": "Update é hipótese."
+        },
+        "source": "An update might have caused the delay, but the evidence isn't conclusive."
+      },
+      {
+        "version": 1,
+        "id": "r-e78c078a59094569",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Give a strong and a tentative deduction about a lost document.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-46b3ec4ab9904063",
+          "value": "Someone must have opened the envelope. They might have moved the document elsewhere.",
+          "variants": [],
+          "why": "Vary certainty and support your reading."
+        }
+      }
+    ]
+  }
+}

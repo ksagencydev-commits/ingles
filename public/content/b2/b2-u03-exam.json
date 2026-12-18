@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "b2-u03-exam",
+  "level": "B2",
+  "target": "b2-u03",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-4d0ed447a2664d82",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "By the time the hall opens, we will have ___ (install) the lights.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-8a599dda72a34b89",
+        "value": "installed",
+        "variants": [],
+        "why": "Resultado até marco futuro."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-5ef2fd42dab748fb",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "What expression with ahead means earlier than planned?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-a86b45f2392542fd",
+        "value": "ahead of schedule",
+        "variants": [],
+        "why": "Conclusão antecipada."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-491350273eee4bb6",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "At ten we'll be interviewing candidates. By noon we'll have interviewed four. How many by noon?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-b72c3c38c4a64bd5",
+        "value": "Four.",
+        "variants": [
+          "4"
+        ],
+        "why": "By noon marca total."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-26d714f5a8e545d7",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Write an abandoned intention and its actual outcome.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-1aa92677c3dd4cc6",
+        "value": "We were going to hire a hall, but we held the meeting online instead.",
+        "variants": [],
+        "why": "Intenção, contraste e fato."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-e387060c30af40f6",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com Future Perfect — Até amanhã teremos recebido os resultados.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-9e1a6a47bc8e4f40",
+        "value": "By tomorrow we'll have received the results.",
+        "variants": [
+          "By tomorrow we will have received the results.",
+          "We'll have received the results by tomorrow."
+        ],
+        "why": "Use received após have."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-415736b3d51a43a4",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "How many hours of waiting will have passed by three?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-653ae0bf08774744",
+        "value": "Five.",
+        "variants": [
+          "5",
+          "Five hours."
+        ],
+        "why": "Das dez às três."
+      },
+      "source": "We joined the queue at ten this morning. The doors open at three this afternoon."
+    },
+    {
+      "version": 1,
+      "id": "r-c4f1cc74930d41f0",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Compare a forecast and a fixed arrangement for next month.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-d022604a565b4c2f",
+        "value": "Sales may rise, and we're meeting the supplier on Monday to discuss capacity.",
+        "variants": [],
+        "why": "Diferencie incerteza e acordo."
+      }
+    }
+  ]
+}

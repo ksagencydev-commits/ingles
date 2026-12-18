@@ -1,0 +1,82 @@
+{
+  "id": "b1-text-the-house-on-the-ticket",
+  "version": 1,
+  "level": "B1",
+  "name": "The House on the Ticket",
+  "theme": "Mistério",
+  "size": "Muito curto",
+  "counts": [
+    33,
+    31
+  ],
+  "title": "The House on the Ticket",
+  "genre": "Miniconto",
+  "direction": "EN ↔ PT",
+  "difficulty": "B1",
+  "words": 33,
+  "paragraphs": [
+    [
+      {
+        "id": "b1-text-the-house-on-the-ticket-c8fb10ef",
+        "version": 1,
+        "en": "When I reached the address on my ticket, I found an empty field. A neighbour showed me a photograph of a wooden house.",
+        "pt": "Quando cheguei ao endereço indicado no ingresso, encontrei um terreno vazio. Um vizinho me mostrou uma fotografia de uma casa de madeira.",
+        "alternatives": [
+          "Quando cheguei ao endereço indicado no ingresso, encontrei um terreno vazio. Um vizinho me mostrou uma foto de uma casa de madeira."
+        ],
+        "english": [
+          "When I reached the address on my ticket, I found an empty field. A neighbor showed me a photograph of a wooden house."
+        ],
+        "synonyms": [
+          [
+            "empty field",
+            "terreno vazio"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "Reach recebe o destino diretamente, sem a preposição to."
+      },
+      {
+        "id": "b1-text-the-house-on-the-ticket-4aeef75b",
+        "version": 1,
+        "en": "They had pulled it down years before I was born.",
+        "pt": "Tinham demolido a casa anos antes de eu nascer.",
+        "alternatives": [
+          "Haviam demolido a casa anos antes de eu nascer."
+        ],
+        "english": [
+          "They had demolished it years before I was born."
+        ],
+        "synonyms": [
+          [
+            "pulled it down",
+            "demoliram a casa"
+          ]
+        ],
+        "required": [],
+        "negative": false,
+        "numbers": [],
+        "weight": 50,
+        "why": "O passado perfeito situa a demolição antes do nascimento. It retoma a casa."
+      }
+    ]
+  ],
+  "vocabulary": [
+    "empty field · terreno vazio",
+    "pulled it down · demoliram a casa"
+  ],
+  "idioms": [],
+  "questions": [
+    {
+      "id": "b1-text-the-house-on-the-ticket-question",
+      "version": 1,
+      "prompt": "Quando a casa foi demolida?",
+      "value": "Antes do nascimento da narradora.",
+      "variants": [],
+      "why": "A última frase situa a demolição antes de outro evento passado."
+    }
+  ]
+}

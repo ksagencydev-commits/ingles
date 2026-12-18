@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "id": "b1-u04-questions",
+  "level": "B1",
+  "unit": "b1-u04",
+  "title": "Past Perfect interrogativo",
+  "pt": "Uma investigação no museu",
+  "objectives": [
+    "Perguntar sobre o passado anterior",
+    "Responder com auxiliar"
+  ],
+  "requires": [
+    "b1-u04-negative"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-c0ea2639cbf9487a",
+      "title": "Para que serve",
+      "body": "Uma pintura foi movida antes da abertura. Had anyone seen it before the doors opened? procura pistas em um período anterior ao momento conhecido. Use o passado simples para o fato que serve como referência."
+    },
+    {
+      "version": 1,
+      "id": "r-8f708ec36ac84a00",
+      "title": "Como usar",
+      "body": "Para perguntas fechadas, coloque had antes do sujeito e mantenha o particípio. Had they checked the room? Yes, they had. Para pedir detalhes, acrescente where, why ou what no início. Where had they put the key?"
+    },
+    {
+      "version": 1,
+      "id": "r-391aa73c092049c1",
+      "title": "Compare e pratique",
+      "body": "Em Who had moved the painting?, who ocupa o lugar do sujeito. Em Who had Lea called?, Lea é o sujeito e who representa a pessoa chamada. Crie uma pergunta para descobrir o responsável e outra para descobrir o objeto movido."
+    }
+  ],
+  "table": [
+    [
+      "Had you seen it?",
+      "Você tinha visto isso?"
+    ],
+    [
+      "Where had it gone?",
+      "Para onde tinha ido?"
+    ],
+    [
+      "Who had called?",
+      "Quem tinha ligado?"
+    ]
+  ],
+  "summary": "Had precede o sujeito nas perguntas fechadas.",
+  "mistakes": [
+    "Evite Did you had seen.",
+    "Não troque seen por saw."
+  ],
+  "expressions": [
+    "before opening",
+    "by then",
+    "how long"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-972f03fa34b045e2",
+      "en": "Had anyone moved the exhibit?",
+      "pt": "Alguém tinha movido a peça?"
+    },
+    {
+      "version": 1,
+      "id": "r-e00ac1d7f75f45f5",
+      "en": "Who had entered the gallery?",
+      "pt": "Quem tinha entrado na galeria?"
+    },
+    {
+      "version": 1,
+      "id": "r-e080a604b7234bc9",
+      "en": "Had she opened the display case?",
+      "pt": "Ela tinha aberto a vitrine?"
+    },
+    {
+      "version": 1,
+      "id": "r-94082dc1b65845b9",
+      "en": "What had the curator decided?",
+      "pt": "O que o curador tinha decidido?"
+    },
+    {
+      "version": 1,
+      "id": "r-0f93a1a9992249b4",
+      "en": "What had the witness seen?",
+      "pt": "O que a testemunha tinha visto?"
+    },
+    {
+      "version": 1,
+      "id": "r-1748e5f16195442c",
+      "en": "Had they found a clue?",
+      "pt": "Tinham encontrado uma pista?"
+    },
+    {
+      "version": 1,
+      "id": "r-76f62b7390764e9d",
+      "en": "Who had left those footprints?",
+      "pt": "Quem tinha deixado aquelas pegadas?"
+    },
+    {
+      "version": 1,
+      "id": "r-c9109e9d66794846",
+      "en": "Had the visitors signed in?",
+      "pt": "Os visitantes tinham registrado a entrada?"
+    },
+    {
+      "version": 1,
+      "id": "r-52b1e8678bb8478a",
+      "en": "Had you noticed the change?",
+      "pt": "Você tinha percebido a mudança?"
+    },
+    {
+      "version": 1,
+      "id": "r-70cd9247538d4597",
+      "en": "Had he misplaced his key?",
+      "pt": "Ele tinha guardado a chave no lugar errado?"
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d96261f4bccf4a34",
+      "level": "B1",
+      "en": "exhibit",
+      "pt": "peça em exposição",
+      "definition": "Objeto mostrado ao público.",
+      "pronunciation": "ig-zí-bit",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-972f03fa34b045e2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "exhibit"
+      ],
+      "collocation": "museum exhibit",
+      "usage": "Objeto mostrado ao público.",
+      "error": "Use an.",
+      "tts": "exhibit"
+    },
+    {
+      "version": 1,
+      "id": "r-1fd78de3af364417",
+      "level": "B1",
+      "en": "gallery",
+      "pt": "galeria",
+      "definition": "Sala de exposição.",
+      "pronunciation": "gué-la-ri",
+      "ipa": "/ˈɡæləri/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-e00ac1d7f75f45f5",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "gallery"
+      ],
+      "collocation": "enter a gallery",
+      "usage": "Sala de exposição.",
+      "error": "Dobre l.",
+      "tts": "gallery"
+    },
+    {
+      "version": 1,
+      "id": "r-cbfe9d6fe5334831",
+      "level": "B1",
+      "en": "display case",
+      "pt": "vitrine",
+      "definition": "Caixa de exposição.",
+      "pronunciation": "di-splêi kêis",
+      "ipa": "/dɪˈspleɪ keɪs/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-e080a604b7234bc9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "display case"
+      ],
+      "collocation": "open a display case",
+      "usage": "Caixa de exposição.",
+      "error": "Case é o núcleo.",
+      "tts": "display case"
+    },
+    {
+      "version": 1,
+      "id": "r-101f918c03594743",
+      "level": "B1",
+      "en": "curator",
+      "pt": "curador",
+      "definition": "Responsável por acervo.",
+      "pronunciation": "quiu-rêi-ter",
+      "ipa": "/kjʊˈreɪtər/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-94082dc1b65845b9",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "curator"
+      ],
+      "collocation": "ask the curator",
+      "usage": "Responsável por acervo.",
+      "error": "Destaque ra.",
+      "tts": "curator"
+    },
+    {
+      "version": 1,
+      "id": "r-6e0a2f36317f4a7d",
+      "level": "B1",
+      "en": "witness",
+      "pt": "testemunha",
+      "definition": "Pessoa que presenciou algo.",
+      "pronunciation": "uít-nas",
+      "ipa": "/ˈwɪtnəs/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-0f93a1a9992249b4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "witness"
+      ],
+      "collocation": "interview a witness",
+      "usage": "Pessoa que presenciou algo.",
+      "error": "Plural witnesses.",
+      "tts": "witness"
+    },
+    {
+      "version": 1,
+      "id": "r-faa1004a89ed4272",
+      "level": "B1",
+      "en": "clue",
+      "pt": "pista",
+      "definition": "Detalhe útil numa investigação.",
+      "pronunciation": "clú",
+      "ipa": "/kluː/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-1748e5f16195442c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "clue"
+      ],
+      "collocation": "find a clue",
+      "usage": "Detalhe útil numa investigação.",
+      "error": "Não confunda com glue.",
+      "tts": "clue"
+    },
+    {
+      "version": 1,
+      "id": "r-ee2a18c7c2ae42a0",
+      "level": "B1",
+      "en": "footprint",
+      "pt": "pegada",
+      "definition": "Marca deixada pelo pé.",
+      "pronunciation": "fút-print",
+      "ipa": "/ˈfʊtprɪnt/",
+      "pos": "substantivo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-76f62b7390764e9d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "footprint"
+      ],
+      "collocation": "leave a footprint",
+      "usage": "Marca deixada pelo pé.",
+      "error": "Escreva junto.",
+      "tts": "footprint"
+    },
+    {
+      "version": 1,
+      "id": "r-a4110ce6c16746c3",
+      "level": "B1",
+      "en": "sign in",
+      "pt": "registrar entrada",
+      "definition": "Anotar a chegada.",
+      "pronunciation": "sáin in",
+      "ipa": "/saɪn ɪn/",
+      "pos": "expressão",
+      "category": "Past Perfect interrogativo",
+      "example": "r-c9109e9d66794846",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sign in"
+      ],
+      "collocation": "sign in at reception",
+      "usage": "Anotar a chegada.",
+      "error": "Flexione sign.",
+      "tts": "sign in"
+    },
+    {
+      "version": 1,
+      "id": "r-a5ef54b5a96d4201",
+      "level": "B1",
+      "en": "notice",
+      "pt": "perceber",
+      "definition": "Observar algo diferente.",
+      "pronunciation": "nôu-tis",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "verbo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-52b1e8678bb8478a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "notice"
+      ],
+      "collocation": "notice a change",
+      "usage": "Observar algo diferente.",
+      "error": "Noticed recebe d.",
+      "tts": "notice"
+    },
+    {
+      "version": 1,
+      "id": "r-bdff91602c8d4ff8",
+      "level": "B1",
+      "en": "misplace",
+      "pt": "guardar no lugar errado",
+      "definition": "Perder por guardar mal.",
+      "pronunciation": "mis-plêis",
+      "ipa": "/mɪsˈpleɪs/",
+      "pos": "verbo",
+      "category": "Past Perfect interrogativo",
+      "example": "r-70cd9247538d4597",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "misplace"
+      ],
+      "collocation": "misplace a key",
+      "usage": "Perder por guardar mal.",
+      "error": "Mis indica erro.",
+      "tts": "misplace"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-ad0c50f0ce9444c1",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-d96261f4bccf4a34",
+      "example": "r-972f03fa34b045e2",
+      "front": "exhibit",
+      "back": "peça em exposição",
+      "category": "Past Perfect interrogativo",
+      "why": "Objeto mostrado ao público."
+    },
+    {
+      "version": 1,
+      "id": "r-5a8c8ba14eab412a",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-1fd78de3af364417",
+      "example": "r-e00ac1d7f75f45f5",
+      "front": "gallery",
+      "back": "galeria",
+      "category": "Past Perfect interrogativo",
+      "why": "Sala de exposição."
+    },
+    {
+      "version": 1,
+      "id": "r-20d1ef27c329484b",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-cbfe9d6fe5334831",
+      "example": "r-e080a604b7234bc9",
+      "front": "display case",
+      "back": "vitrine",
+      "category": "Past Perfect interrogativo",
+      "why": "Caixa de exposição."
+    },
+    {
+      "version": 1,
+      "id": "r-e6df368158fd4f75",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-101f918c03594743",
+      "example": "r-94082dc1b65845b9",
+      "front": "curator",
+      "back": "curador",
+      "category": "Past Perfect interrogativo",
+      "why": "Responsável por acervo."
+    },
+    {
+      "version": 1,
+      "id": "r-0c78cf249de24220",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-6e0a2f36317f4a7d",
+      "example": "r-0f93a1a9992249b4",
+      "front": "witness",
+      "back": "testemunha",
+      "category": "Past Perfect interrogativo",
+      "why": "Pessoa que presenciou algo."
+    },
+    {
+      "version": 1,
+      "id": "r-1915bd377faf431b",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-faa1004a89ed4272",
+      "example": "r-1748e5f16195442c",
+      "front": "clue",
+      "back": "pista",
+      "category": "Past Perfect interrogativo",
+      "why": "Detalhe útil numa investigação."
+    },
+    {
+      "version": 1,
+      "id": "r-4cb2ec99da7f4b91",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-ee2a18c7c2ae42a0",
+      "example": "r-76f62b7390764e9d",
+      "front": "footprint",
+      "back": "pegada",
+      "category": "Past Perfect interrogativo",
+      "why": "Marca deixada pelo pé."
+    },
+    {
+      "version": 1,
+      "id": "r-73354b969f4a432d",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-a4110ce6c16746c3",
+      "example": "r-c9109e9d66794846",
+      "front": "sign in",
+      "back": "registrar entrada",
+      "category": "Past Perfect interrogativo",
+      "why": "Anotar a chegada."
+    },
+    {
+      "version": 1,
+      "id": "r-59b96c83a9cc4f56",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-a5ef54b5a96d4201",
+      "example": "r-52b1e8678bb8478a",
+      "front": "notice",
+      "back": "perceber",
+      "category": "Past Perfect interrogativo",
+      "why": "Observar algo diferente."
+    },
+    {
+      "version": 1,
+      "id": "r-45561f4ef59c4e43",
+      "level": "B1",
+      "lesson": "b1-u04-questions",
+      "word": "r-bdff91602c8d4ff8",
+      "example": "r-70cd9247538d4597",
+      "front": "misplace",
+      "back": "guardar no lugar errado",
+      "category": "Past Perfect interrogativo",
+      "why": "Perder por guardar mal."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6763650b7fd24e17",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escolha",
+      "prompt": "___ she seen the map before then?",
+      "difficulty": 2,
+      "options": [
+        "Did",
+        "Had",
+        "Was"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2a671ff51fdb4453",
+        "value": "Had",
+        "variants": [],
+        "why": "Auxiliar do passado anterior."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3aed0aa651014d7e",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escolha",
+      "prompt": "Where had Tom ___ the box?",
+      "difficulty": 2,
+      "options": [
+        "putted",
+        "put",
+        "puts"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2f43eedf50354c46",
+        "value": "put",
+        "variants": [],
+        "why": "Put não muda."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-4c39ada72cab4df9",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escolha",
+      "prompt": "Had they signed in? Responda afirmativamente.",
+      "difficulty": 2,
+      "options": [
+        "Yes, they did.",
+        "Yes, they had.",
+        "Yes, they have."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d4b829fb2e254c12",
+        "value": "Yes, they had.",
+        "variants": [],
+        "why": "Repita o auxiliar."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f8c227d7977e48db",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escolha",
+      "prompt": "Em Who had Leo called?, quem fez a ligação?",
+      "difficulty": 2,
+      "options": [
+        "Leo",
+        "Who",
+        "Ninguém"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-84d03fa6b9e24933",
+        "value": "Leo",
+        "variants": [],
+        "why": "Leo é sujeito."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8af628a61a4849ca",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escolha",
+      "prompt": "What had the guide ___?",
+      "difficulty": 2,
+      "options": [
+        "see",
+        "saw",
+        "seen"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-cd8d837b2a384212",
+        "value": "seen",
+        "variants": [],
+        "why": "Use particípio."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "questions",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1efcd247d9a94287",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Lacuna",
+      "prompt": "Had you ___ (hear) that noise before?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-70b68275f76949e7",
+        "value": "heard",
+        "variants": [],
+        "why": "Hear vira heard."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1f788fef7d54480e",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Lacuna",
+      "prompt": "Why ___ (have, Past Perfect) she left early?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f9dec77e38494282",
+        "value": "had",
+        "variants": [],
+        "why": "Had depois de why."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-374c59acb52544d6",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Lacuna",
+      "prompt": "Had they ___ (find) the label by noon?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e70c8e6a24fd4513",
+        "value": "found",
+        "variants": [],
+        "why": "Find vira found."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-409f9ee3c71542ab",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Lacuna",
+      "prompt": "Who had ___ (take) the photo?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-7546c0fa46774ce2",
+        "value": "taken",
+        "variants": [],
+        "why": "Particípio de take."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "questions",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-840a281ebf1c4426",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escrita",
+      "prompt": "Pergunte — He had locked the case.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-63b8e58317cc466a",
+        "value": "Had he locked the case?",
+        "variants": [],
+        "why": "Inverta he e had."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-db71f80d71254536",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escrita",
+      "prompt": "Pergunte pelo lugar de They had waited outside usando Where.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fa94cb9baa464a8d",
+        "value": "Where had they waited?",
+        "variants": [],
+        "why": "Where substitui outside."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-54563bf48d9f4173",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Escrita",
+      "prompt": "Responda negativamente com contração — Had Jo arrived?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-efcac61591b44d85",
+        "value": "No, she hadn't.",
+        "variants": [
+          "No, he hadn't.",
+          "No, they hadn't."
+        ],
+        "why": "Use hadn't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "questions",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2a84df65574c49f3",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza — What had you noticed?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b5445412141b4cbc",
+        "value": "O que você tinha percebido?",
+        "variants": [
+          "O que você tinha notado?"
+        ],
+        "why": "What pede o detalhe."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76179c22da9d495e",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza com leave — Quem tinha saído antes do almoço?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-e8d46aa2d9f04d3e",
+        "value": "Who had left before lunch?",
+        "variants": [],
+        "why": "Who é sujeito."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-f35459ab136147a3",
+      "level": "B1",
+      "unit": "b1-u04",
+      "lesson": "b1-u04-questions",
+      "kind": "Tradução",
+      "prompt": "Traduza usando see — Eles tinham visto a pintura?",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-0cbc3a1229864882",
+        "value": "Had they seen the painting?",
+        "variants": [],
+        "why": "Use seen."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "questions",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-7d58a5a4500b4c56",
+    "en": "Had the curator told the guards about the change before the museum opened?",
+    "pt": "O curador tinha avisado os guardas da mudança antes de o museu abrir?"
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-d5948daf29b14af9",
+    "level": "B1",
+    "title": "A harmless mystery",
+    "en": "The guide asked who had moved the portrait before her tour. The curator explained that a photographer had borrowed it for a catalog and had returned it to a different room.",
+    "pt": "A guia perguntou quem tinha movido o retrato antes da visita. O curador explicou que um fotógrafo o pegara emprestado para um catálogo e o devolvera em outra sala.",
+    "question": "Quem pegou o retrato emprestado?",
+    "answer": {
+      "version": 1,
+      "id": "r-218b57b551344410",
+      "value": "Um fotógrafo.",
+      "variants": [
+        "O fotógrafo.",
+        "Fotógrafo."
+      ],
+      "why": "A photographer é sujeito de had borrowed."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "A photographer é sujeito de had borrowed.",
+    "minutes": 1,
+    "vocabulary": [
+      "exhibit",
+      "gallery",
+      "display case",
+      "curator",
+      "witness",
+      "clue",
+      "footprint",
+      "sign in",
+      "notice",
+      "misplace"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-913bcc8f37e0476a",
+    "level": "B1",
+    "en": "Had the cleaners left before nine? No, they had stayed until ten to finish the gallery.",
+    "pt": "A equipe de limpeza tinha saído antes das nove? Não, ficou até as dez para terminar a galeria.",
+    "question": "Até que horas ficaram?",
+    "answer": {
+      "version": 1,
+      "id": "r-f263e5d292a54774",
+      "value": "Até as dez.",
+      "variants": [
+        "Dez.",
+        "10"
+      ],
+      "why": "Until ten dá o limite."
+    },
+    "seconds": 10,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-2c8f1b115f6d400c",
+    "level": "B1",
+    "prompt": "Pergunte pelo local de uma chave antes da visita.",
+    "en": "Where had you put the key before the tour?",
+    "pt": "Onde tinha colocado a chave antes da visita?",
+    "criteria": [
+      "Comece com Where",
+      "Use had put"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "exhibit",
+      "gallery",
+      "display case",
+      "curator",
+      "witness",
+      "clue",
+      "footprint",
+      "sign in",
+      "notice",
+      "misplace"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-a33c8e5ef54b4ff7",
+    "level": "B1",
+    "context": "No museu",
+    "objective": "Perguntar sobre o passado anterior;Responder com auxiliar",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-767bb6a662a241af",
+        "en": "Had anyone checked the label?",
+        "pt": "Alguém tinha conferido a etiqueta?",
+        "speaker": "A",
+        "next": [
+          "r-21d3d37dfb474d5f"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-21d3d37dfb474d5f",
+        "en": "Yes, the guide had.",
+        "pt": "Sim, a guia.",
+        "speaker": "B",
+        "next": [
+          "r-4e2bfa9014fc4b1c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-4e2bfa9014fc4b1c",
+        "en": "What had she noticed?",
+        "pt": "O que ela tinha notado?",
+        "speaker": "A",
+        "next": [
+          "r-141c3ccc1276483c"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-141c3ccc1276483c",
+        "en": "The date was wrong.",
+        "pt": "A data estava errada.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u04-questions-exam",
+    "level": "B1",
+    "target": "b1-u04-questions",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-53e27ead4fe8430e",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Corrija — Had you saw the sign?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-68b2181ff5934d8d",
+          "value": "Had you seen the sign?",
+          "variants": [],
+          "why": "Use seen."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fa6f8e19910e42f7",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Diga testemunha em inglês.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-30df908a51494831",
+          "value": "witness",
+          "variants": [],
+          "why": "Quem presencia algo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-fa417e3a087f40eb",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Had he entered? No, he hadn't. Ele tinha entrado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-6d99008e535d4991",
+          "value": "Não.",
+          "variants": [
+            "Não"
+          ],
+          "why": "A negativa retoma had."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-dbab14c845a14446",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Pergunte quem tinha encontrado a pista.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-d0196437c7324509",
+          "value": "Who had found the clue?",
+          "variants": [],
+          "why": "Who é sujeito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-769ae27e08ad4c89",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Why had she left?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7063914f096e4922",
+          "value": "Por que ela tinha saído?",
+          "variants": [
+            "Por que ela havia saído?"
+          ],
+          "why": "Why pede motivo."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-321f6d5a38e4443c",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem já tinha entrado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-d1ea83f2df734f47",
+          "value": "Sam.",
+          "variants": [],
+          "why": "Sam é confirmado na resposta."
+        },
+        "source": "Had anyone entered before the guide? Yes, Sam had."
+      },
+      {
+        "version": 1,
+        "id": "r-8c29485fd3c2461c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte e responda sobre uma visita anterior.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-a345fd6a579a4bd1",
+          "value": "Had you visited before? Yes, I had.",
+          "variants": [],
+          "why": "Use had duas vezes."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1082 @@
+{
+  "version": 1,
+  "id": "b1-u09-focus",
+  "level": "B1",
+  "unit": "b1-u09",
+  "title": "Introduction to the Passive Voice",
+  "pt": "Foco na obra",
+  "objectives": [
+    "Escolher o sujeito",
+    "Identificar o agente"
+  ],
+  "requires": [
+    "b1-u08-certainty"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-db9d2cfb6b5d4217",
+      "title": "Para que serve",
+      "body": "A guide says Local artists painted the wall. A placa ao lado da obra começa The wall was painted by local artists. O evento é o mesmo, mas a placa apresenta a parede como assunto da mensagem."
+    },
+    {
+      "version": 1,
+      "id": "r-39ab4c9395ae44fe",
+      "title": "Como usar",
+      "body": "Na passagem da ativa para a passiva, leve o objeto ao início. Ajuste be ao tempo original e ao novo sujeito, depois use o particípio. They built two halls vira Two halls were built. Acrescente by e o autor quando ele importar."
+    },
+    {
+      "version": 1,
+      "id": "r-638182c9933a48ea",
+      "title": "Compare e pratique",
+      "body": "Em Was the wall painted yesterday? o auxiliar vem antes do sujeito. Em It wasn't painted yesterday, not nega a ação. Verbos como arrive não recebem objeto direto nesse sentido. Diga The artists arrived, sem formar uma passiva."
+    }
+  ],
+  "table": [
+    [
+      "artists painted it",
+      "artistas pintaram isso"
+    ],
+    [
+      "it was painted",
+      "isso foi pintado"
+    ],
+    [
+      "by local artists",
+      "por artistas locais"
+    ]
+  ],
+  "summary": "O objeto da ativa vira o assunto da passiva.",
+  "mistakes": [
+    "Evite was paint.",
+    "Não confunda by com o local da obra."
+  ],
+  "expressions": [
+    "created by",
+    "on display",
+    "open to visitors"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-56de09ed4d924986",
+      "en": "The mural was painted in May.",
+      "pt": "O mural foi pintado em maio."
+    },
+    {
+      "version": 1,
+      "id": "r-643d32ae40394f35",
+      "en": "It was made by a sculptor.",
+      "pt": "Foi feito por um escultor."
+    },
+    {
+      "version": 1,
+      "id": "r-c9608249934f410c",
+      "en": "The bird was carved by hand.",
+      "pt": "O pássaro foi entalhado à mão."
+    },
+    {
+      "version": 1,
+      "id": "r-805a7be36e26472e",
+      "en": "The bell was cast in bronze.",
+      "pt": "O sino foi fundido em bronze."
+    },
+    {
+      "version": 1,
+      "id": "r-ebba4d555f8d497d",
+      "en": "The prints were framed.",
+      "pt": "As gravuras foram emolduradas."
+    },
+    {
+      "version": 1,
+      "id": "r-40c2bd68b2c44510",
+      "en": "It was donated to the city.",
+      "pt": "Foi doado à cidade."
+    },
+    {
+      "version": 1,
+      "id": "r-44fee0e14a5d4fb7",
+      "en": "Was the portrait sold?",
+      "pt": "O retrato foi vendido?"
+    },
+    {
+      "version": 1,
+      "id": "r-2fc6bcb50e454d29",
+      "en": "Two sketches were lost.",
+      "pt": "Dois esboços se perderam."
+    },
+    {
+      "version": 1,
+      "id": "r-f386db18df734e5a",
+      "en": "The statue wasn't restored.",
+      "pt": "A estátua não foi restaurada."
+    },
+    {
+      "version": 1,
+      "id": "r-be9ac88c6339460e",
+      "en": "A plaque was added.",
+      "pt": "Uma placa foi acrescentada."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-6b99c3a621e34d13",
+      "level": "B1",
+      "en": "mural",
+      "pt": "pintura de parede",
+      "definition": "Pintura integrada à parede.",
+      "pronunciation": "miú-ral",
+      "ipa": "/ˈmjʊrəl/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-56de09ed4d924986",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "mural"
+      ],
+      "collocation": "paint a mural",
+      "usage": "Pintura integrada à parede.",
+      "error": "Não é quadro de avisos aqui.",
+      "tts": "mural"
+    },
+    {
+      "version": 1,
+      "id": "r-d560294759ec4da9",
+      "level": "B1",
+      "en": "sculptor",
+      "pt": "escultor",
+      "definition": "Artista de formas tridimensionais.",
+      "pronunciation": "scâlp-ter",
+      "ipa": "/ˈskʌlptɚ/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-643d32ae40394f35",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sculptor"
+      ],
+      "collocation": "local sculptor",
+      "usage": "Artista de formas tridimensionais.",
+      "error": "Sculpture é a obra.",
+      "tts": "sculptor"
+    },
+    {
+      "version": 1,
+      "id": "r-7989dee0a936417e",
+      "level": "B1",
+      "en": "carve",
+      "pt": "entalhar",
+      "definition": "Cortar para dar forma.",
+      "pronunciation": "cárv",
+      "ipa": "/kɑrv/",
+      "pos": "verbo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-c9608249934f410c",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "carve"
+      ],
+      "collocation": "carve wood",
+      "usage": "Cortar para dar forma.",
+      "error": "Conserve e em carved.",
+      "tts": "carve"
+    },
+    {
+      "version": 1,
+      "id": "r-79bff829db04423d",
+      "level": "B1",
+      "en": "bronze",
+      "pt": "bronze",
+      "definition": "Liga metálica.",
+      "pronunciation": "brónz",
+      "ipa": "/brɑnz/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-805a7be36e26472e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "bronze"
+      ],
+      "collocation": "cast in bronze",
+      "usage": "Liga metálica.",
+      "error": "Material sem artigo aqui.",
+      "tts": "bronze"
+    },
+    {
+      "version": 1,
+      "id": "r-4ffdc288d6494599",
+      "level": "B1",
+      "en": "frame",
+      "pt": "emoldurar",
+      "definition": "Colocar em moldura.",
+      "pronunciation": "frêim",
+      "ipa": "/freɪm/",
+      "pos": "verbo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-ebba4d555f8d497d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "frame"
+      ],
+      "collocation": "frame a print",
+      "usage": "Colocar em moldura.",
+      "error": "Também pode ser substantivo.",
+      "tts": "frame"
+    },
+    {
+      "version": 1,
+      "id": "r-7946b9ddf3c54ce8",
+      "level": "B1",
+      "en": "donate",
+      "pt": "doar",
+      "definition": "Dar sem cobrar.",
+      "pronunciation": "dôu-neit",
+      "ipa": "/ˈdoʊneɪt/",
+      "pos": "verbo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-40c2bd68b2c44510",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "donate"
+      ],
+      "collocation": "donate a work",
+      "usage": "Dar sem cobrar.",
+      "error": "Use to antes do destinatário.",
+      "tts": "donate"
+    },
+    {
+      "version": 1,
+      "id": "r-73155c263bdf4b33",
+      "level": "B1",
+      "en": "portrait",
+      "pt": "retrato",
+      "definition": "Representação de pessoa.",
+      "pronunciation": "pór-trat",
+      "ipa": "/ˈpɔrtrət/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-44fee0e14a5d4fb7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "portrait"
+      ],
+      "collocation": "family portrait",
+      "usage": "Representação de pessoa.",
+      "error": "Não significa paisagem.",
+      "tts": "portrait"
+    },
+    {
+      "version": 1,
+      "id": "r-c10c60249b5d40ae",
+      "level": "B1",
+      "en": "sketch",
+      "pt": "esboço",
+      "definition": "Desenho preliminar.",
+      "pronunciation": "skétch",
+      "ipa": "/skɛtʃ/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-2fc6bcb50e454d29",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sketch"
+      ],
+      "collocation": "pencil sketch",
+      "usage": "Desenho preliminar.",
+      "error": "Plural sketches.",
+      "tts": "sketch"
+    },
+    {
+      "version": 1,
+      "id": "r-1bdf47ecbb80444e",
+      "level": "B1",
+      "en": "restore",
+      "pt": "restaurar",
+      "definition": "Recuperar uma obra.",
+      "pronunciation": "ri-stór",
+      "ipa": "/rɪˈstɔr/",
+      "pos": "verbo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-f386db18df734e5a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "restore"
+      ],
+      "collocation": "restore a statue",
+      "usage": "Recuperar uma obra.",
+      "error": "Não confunda com store.",
+      "tts": "restore"
+    },
+    {
+      "version": 1,
+      "id": "r-ae2681aada8d48f4",
+      "level": "B1",
+      "en": "plaque",
+      "pt": "placa comemorativa",
+      "definition": "Placa com inscrição.",
+      "pronunciation": "plék",
+      "ipa": "/plæk/",
+      "pos": "substantivo",
+      "category": "Introduction to the Passive Voice",
+      "example": "r-be9ac88c6339460e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "plaque"
+      ],
+      "collocation": "metal plaque",
+      "usage": "Placa com inscrição.",
+      "error": "Final ue mudo.",
+      "tts": "plaque"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-3f30d2da7cde4c74",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-6b99c3a621e34d13",
+      "example": "r-56de09ed4d924986",
+      "front": "mural",
+      "back": "pintura de parede",
+      "category": "Introduction to the Passive Voice",
+      "why": "Pintura integrada à parede."
+    },
+    {
+      "version": 1,
+      "id": "r-f384fc4fc37e4393",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-d560294759ec4da9",
+      "example": "r-643d32ae40394f35",
+      "front": "sculptor",
+      "back": "escultor",
+      "category": "Introduction to the Passive Voice",
+      "why": "Artista de formas tridimensionais."
+    },
+    {
+      "version": 1,
+      "id": "r-d4709a5b96364c58",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-7989dee0a936417e",
+      "example": "r-c9608249934f410c",
+      "front": "carve",
+      "back": "entalhar",
+      "category": "Introduction to the Passive Voice",
+      "why": "Cortar para dar forma."
+    },
+    {
+      "version": 1,
+      "id": "r-bcf7f78d14d74769",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-79bff829db04423d",
+      "example": "r-805a7be36e26472e",
+      "front": "bronze",
+      "back": "bronze",
+      "category": "Introduction to the Passive Voice",
+      "why": "Liga metálica."
+    },
+    {
+      "version": 1,
+      "id": "r-b3d69af6fb3445a9",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-4ffdc288d6494599",
+      "example": "r-ebba4d555f8d497d",
+      "front": "frame",
+      "back": "emoldurar",
+      "category": "Introduction to the Passive Voice",
+      "why": "Colocar em moldura."
+    },
+    {
+      "version": 1,
+      "id": "r-ca0ac58b39754304",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-7946b9ddf3c54ce8",
+      "example": "r-40c2bd68b2c44510",
+      "front": "donate",
+      "back": "doar",
+      "category": "Introduction to the Passive Voice",
+      "why": "Dar sem cobrar."
+    },
+    {
+      "version": 1,
+      "id": "r-98726209d1f54b02",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-73155c263bdf4b33",
+      "example": "r-44fee0e14a5d4fb7",
+      "front": "portrait",
+      "back": "retrato",
+      "category": "Introduction to the Passive Voice",
+      "why": "Representação de pessoa."
+    },
+    {
+      "version": 1,
+      "id": "r-1028838e7b9d4e18",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-c10c60249b5d40ae",
+      "example": "r-2fc6bcb50e454d29",
+      "front": "sketch",
+      "back": "esboço",
+      "category": "Introduction to the Passive Voice",
+      "why": "Desenho preliminar."
+    },
+    {
+      "version": 1,
+      "id": "r-286d88bfe8104408",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-1bdf47ecbb80444e",
+      "example": "r-f386db18df734e5a",
+      "front": "restore",
+      "back": "restaurar",
+      "category": "Introduction to the Passive Voice",
+      "why": "Recuperar uma obra."
+    },
+    {
+      "version": 1,
+      "id": "r-4ea81fdcbb9d4804",
+      "level": "B1",
+      "lesson": "b1-u09-focus",
+      "word": "r-ae2681aada8d48f4",
+      "example": "r-be9ac88c6339460e",
+      "front": "plaque",
+      "back": "placa comemorativa",
+      "category": "Introduction to the Passive Voice",
+      "why": "Placa com inscrição."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-861febe3d04b4d1d",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escolha",
+      "prompt": "The mural ___ painted in June.",
+      "difficulty": 2,
+      "options": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2e0d25f9ed10450b",
+        "value": "was",
+        "variants": [],
+        "why": "Singular passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "focus",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8cb9ceb7272e4dee",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escolha",
+      "prompt": "The masks were made ___ Lia.",
+      "difficulty": 2,
+      "options": [
+        "by",
+        "at",
+        "from"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-2be6b920ae8b4418",
+        "value": "by",
+        "variants": [],
+        "why": "Introduz agente."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "focus",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-240b17774bdc456c",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escolha",
+      "prompt": "Qual destaca a obra?",
+      "difficulty": 2,
+      "options": [
+        "Workers restored it.",
+        "The gate was restored.",
+        "Workers arrived."
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-27b2a15e90bd47b3",
+        "value": "The gate was restored.",
+        "variants": [],
+        "why": "Gate recebe a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "focus",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-76c72381ca854dd9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escolha",
+      "prompt": "Two portraits ___ sold yesterday.",
+      "difficulty": 2,
+      "options": [
+        "was",
+        "did",
+        "were"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-befc66a83a6e45e5",
+        "value": "were",
+        "variants": [],
+        "why": "Plural passado."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "focus",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-959383f2da654a8b",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escolha",
+      "prompt": "Qual verbo dispensa objeto em The guests arrived?",
+      "difficulty": 2,
+      "options": [
+        "guests",
+        "arrived",
+        "the"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-967ea96803af403e",
+        "value": "arrived",
+        "variants": [],
+        "why": "Não há algo que recebeu a ação."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "focus",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0559e60ff9bb49c9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Lacuna",
+      "prompt": "Use particípio de make — It was ___ locally.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-b73be34a1e214ad6",
+        "value": "made",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "focus",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-619f9ed82aa844da",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Lacuna",
+      "prompt": "The print was ___ (frame) in July.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-437055f5153e4eff",
+        "value": "framed",
+        "variants": [],
+        "why": "Acrescente d."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "focus",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-27e35d050ba940d9",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Lacuna",
+      "prompt": "___ the mural painted last year? Use be.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-61e18f8113cf40c8",
+        "value": "Was",
+        "variants": [],
+        "why": "Sujeito singular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "focus",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e5d4cbf21112421f",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Lacuna",
+      "prompt": "The works were donated ___ Leo. Indique o doador.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-342e10545f1a4c6b",
+        "value": "by",
+        "variants": [],
+        "why": "Agente após by."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "focus",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0e2075af9ada487a",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escrita",
+      "prompt": "Passe para a passiva mantendo o agente — Mia painted the door.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-386997b3ed7c42b1",
+        "value": "The door was painted by Mia.",
+        "variants": [],
+        "why": "Use was e painted."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "focus",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-41ef835d110842ee",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escrita",
+      "prompt": "Negue The plaque was added sem contração.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-ec0ce0444ac14e68",
+        "value": "The plaque was not added.",
+        "variants": [],
+        "why": "Not após was."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "focus",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6384a7246d5642ec",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Escrita",
+      "prompt": "Pergunte a partir de The masks were sold.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-dee01c6c2d4645cb",
+        "value": "Were the masks sold?",
+        "variants": [],
+        "why": "Inverta were."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "focus",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-cc3fb9f977864431",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Tradução",
+      "prompt": "Traduza — It was carved by hand.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-49f60ecb3e094a4e",
+        "value": "Foi entalhado à mão.",
+        "variants": [
+          "Foi esculpido à mão."
+        ],
+        "why": "By hand indica método."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "focus",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-398c59a37f1d4cc4",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Tradução",
+      "prompt": "Traduza na passiva — A torre foi restaurada.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6e5b711cad9045f1",
+        "value": "The tower was restored.",
+        "variants": [],
+        "why": "Use past participle."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "focus",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-8f1e720e4bb44550",
+      "level": "B1",
+      "unit": "b1-u09",
+      "lesson": "b1-u09-focus",
+      "kind": "Tradução",
+      "prompt": "Traduza — Two sketches were found.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e73e22e4e394d55",
+        "value": "Dois esboços foram encontrados.",
+        "variants": [
+          "Foram encontrados dois esboços."
+        ],
+        "why": "Were concorda com sketches."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "focus",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-69320763ef354d05",
+    "en": "The mural was designed by students, but the final lines were painted by a local artist.",
+    "pt": "O mural foi projetado por alunos, mas as linhas finais foram pintadas por um artista local."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-fd7e6f1c54494ddc",
+    "level": "B1",
+    "title": "Hidden names",
+    "en": "A bronze bell was donated to our school in May. Nobody knew who made it until a name was discovered inside. The sculptor had been a pupil here.",
+    "pt": "Um sino de bronze foi doado à nossa escola em maio. Ninguém sabia quem o fez até descobrirem um nome dentro dele. O escultor tinha sido aluno daqui.",
+    "question": "Onde estava o nome?",
+    "answer": {
+      "version": 1,
+      "id": "r-77e85af8c4634891",
+      "value": "Dentro do sino.",
+      "variants": [
+        "No interior do sino."
+      ],
+      "why": "Inside retoma bell."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Inside retoma bell.",
+    "minutes": 1,
+    "vocabulary": [
+      "mural",
+      "sculptor",
+      "carve",
+      "bronze",
+      "frame",
+      "donate",
+      "portrait",
+      "sketch",
+      "restore",
+      "plaque"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-5bd2c2d6805a4248",
+    "level": "B1",
+    "en": "The portrait was painted by Lee and donated by Jo.",
+    "pt": "O retrato foi pintado por Lee e doado por Jo.",
+    "question": "Quem doou o retrato?",
+    "answer": {
+      "version": 1,
+      "id": "r-fe1dda42aaf048d1",
+      "value": "Jo",
+      "variants": [],
+      "why": "Donated indica a doação."
+    },
+    "seconds": 6,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-74ae112ee8e340dd",
+    "level": "B1",
+    "prompt": "Apresente uma obra e mencione o autor.",
+    "en": "This mask was carved by my uncle. It was donated last year.",
+    "pt": "Esta máscara foi entalhada pelo meu tio. Foi doada no ano passado.",
+    "criteria": [
+      "Use by",
+      "Indique uma data"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "mural",
+      "sculptor",
+      "carve",
+      "bronze",
+      "frame",
+      "donate",
+      "portrait",
+      "sketch",
+      "restore",
+      "plaque"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-dea9c171d135415d",
+    "level": "B1",
+    "context": "Na galeria",
+    "objective": "Escolher o sujeito;Identificar o agente",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-1159fbddbe844a83",
+        "en": "Who made these?",
+        "pt": "Quem fez estas peças?",
+        "speaker": "A",
+        "next": [
+          "r-73cb9a1cdcf64f86"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-73cb9a1cdcf64f86",
+        "en": "They were made by children.",
+        "pt": "Foram feitas por crianças.",
+        "speaker": "B",
+        "next": [
+          "r-5d577ef243004ff9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-5d577ef243004ff9",
+        "en": "Were they sold?",
+        "pt": "Foram vendidas?",
+        "speaker": "A",
+        "next": [
+          "r-db02e66bbbf74a4d"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-db02e66bbbf74a4d",
+        "en": "No, they were donated.",
+        "pt": "Não, foram doadas.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u09-focus-exam",
+    "level": "B1",
+    "target": "b1-u09-focus",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-6edb9578ea9a4c35",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Complete The statues ___ restored yesterday com be.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-3174cd9c71e34def",
+          "value": "were",
+          "variants": [],
+          "why": "Plural passado."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-bde76dde93ef4a8f",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Como dizer esboço com uma palavra iniciada por s?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-b8e43a7d0b944b62",
+          "value": "sketch",
+          "variants": [],
+          "why": "Desenho preliminar."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-8e5412352a6e41ec",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "The frame was made by Rita. Quem fez a moldura?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ea793cb765224d32",
+          "value": "Rita",
+          "variants": [],
+          "why": "By introduz a autora."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e603654790d44dee",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Descreva a origem de uma peça de museu.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-7aa5c8ed12164e23",
+          "value": "This vase was made by local artists.",
+          "variants": [],
+          "why": "Comece pela peça."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a8e66a847db14fe7",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — The bell was sold.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-bfe09d0b27094e35",
+          "value": "O sino foi vendido.",
+          "variants": [
+            "Venderam o sino."
+          ],
+          "why": "Bell é sino."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-6a6c55aa32da4691",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quem pintou a ponte?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c1f6f74f7c9b4364",
+          "value": "Dan",
+          "variants": [],
+          "why": "Segundo agente."
+        },
+        "source": "The bridge was designed by Sue and painted by Dan."
+      },
+      {
+        "version": 1,
+        "id": "r-888d5b3f4cf04c10",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Pergunte quem fez um vaso usando a passiva.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4f89701355134e75",
+          "value": "Who was this vase made by?",
+          "variants": [],
+          "why": "Use was e made."
+        }
+      }
+    ]
+  }
+}

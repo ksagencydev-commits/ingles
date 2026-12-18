@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "id": "b1-u07-limits",
+  "level": "B1",
+  "unit": "b1-u07",
+  "title": "Unless e As Long As",
+  "pt": "Empréstimo de equipamentos",
+  "objectives": [
+    "Interpretar exceções",
+    "Definir requisitos"
+  ],
+  "requires": [
+    "b1-u07-stance"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-06eeb26a7cd14e51",
+      "title": "Para que serve",
+      "body": "You can't borrow a camera unless you show ID significa que sem identificação o empréstimo não acontece. Unless introduz uma exceção e, nesse contexto, equivale a if you don't. Não acrescente outra negativa ao fazer essa troca."
+    },
+    {
+      "version": 1,
+      "id": "r-5447bdfe5aa14965",
+      "title": "Como usar",
+      "body": "You can borrow a camera as long as you show ID destaca o requisito para a permissão. Use presente simples na condição futura. We'll lend it to you as long as you return it today. Em as long as I live, porém, a expressão tem sentido de duração."
+    },
+    {
+      "version": 1,
+      "id": "r-668777982496467e",
+      "title": "Compare e pratique",
+      "body": "Teste a lógica perguntando What happens without ID? A resposta continua No loan. Compare Unless you pay, we'll cancel com If you don't pay, we'll cancel. Mantenha a negativa da consequência quando houver uma."
+    }
+  ],
+  "table": [
+    [
+      "unless you pay",
+      "se você não pagar"
+    ],
+    [
+      "as long as you pay",
+      "contanto que pague"
+    ],
+    [
+      "no loan",
+      "sem empréstimo"
+    ]
+  ],
+  "summary": "Leia a regra sem o requisito para conferir o sentido.",
+  "mistakes": [
+    "Evite unless you don't pay para se não pagar.",
+    "Não reduza as long as a long as em escrita formal."
+  ],
+  "expressions": [
+    "on loan",
+    "valid ID",
+    "subject to approval"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-8695eb6de4994afa",
+      "en": "Each borrower signs here.",
+      "pt": "Quem pega emprestado assina aqui."
+    },
+    {
+      "version": 1,
+      "id": "r-dedd5557639f4eb3",
+      "en": "We'll need a deposit.",
+      "pt": "Precisaremos de caução."
+    },
+    {
+      "version": 1,
+      "id": "r-f606aa85ac7945f6",
+      "en": "You can take the tripod.",
+      "pt": "Você pode levar o tripé."
+    },
+    {
+      "version": 1,
+      "id": "r-8352a36b43e549b6",
+      "en": "Don't touch the lens.",
+      "pt": "Não toque na lente."
+    },
+    {
+      "version": 1,
+      "id": "r-7f32b45103ac4c12",
+      "en": "Keep the strap attached.",
+      "pt": "Mantenha a alça presa."
+    },
+    {
+      "version": 1,
+      "id": "r-72b0901b59e8449e",
+      "en": "The camera is overdue.",
+      "pt": "A devolução da câmera está atrasada."
+    },
+    {
+      "version": 1,
+      "id": "r-e03c568d1d0942a8",
+      "en": "We'll waive the fee.",
+      "pt": "Dispensaremos a taxa."
+    },
+    {
+      "version": 1,
+      "id": "r-e2710f7b60134428",
+      "en": "Bring a valid pass.",
+      "pt": "Traga um passe válido."
+    },
+    {
+      "version": 1,
+      "id": "r-fdd530fbde7f4dbe",
+      "en": "Renewal requires approval.",
+      "pt": "A renovação exige aprovação."
+    },
+    {
+      "version": 1,
+      "id": "r-98b2100cdb184545",
+      "en": "You'll need the receipt.",
+      "pt": "Precisará do recibo."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-5a0915fd7f7341ef",
+      "level": "B1",
+      "en": "borrower",
+      "pt": "quem pega emprestado",
+      "definition": "Pessoa que recebe o item.",
+      "pronunciation": "bó-rou-er",
+      "ipa": "/ˈbɑroʊər/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-8695eb6de4994afa",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "borrower"
+      ],
+      "collocation": "registered borrower",
+      "usage": "Pessoa que recebe o item.",
+      "error": "Lender é quem empresta.",
+      "tts": "borrower"
+    },
+    {
+      "version": 1,
+      "id": "r-bbc770bbf9264009",
+      "level": "B1",
+      "en": "deposit",
+      "pt": "caução",
+      "definition": "Valor de garantia.",
+      "pronunciation": "di-pó-zit",
+      "ipa": "/dɪˈpɑzɪt/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-dedd5557639f4eb3",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "deposit"
+      ],
+      "collocation": "refundable deposit",
+      "usage": "Valor de garantia.",
+      "error": "Não é taxa definitiva.",
+      "tts": "deposit"
+    },
+    {
+      "version": 1,
+      "id": "r-e4e11372a8644d44",
+      "level": "B1",
+      "en": "tripod",
+      "pt": "tripé",
+      "definition": "Suporte de três pés.",
+      "pronunciation": "trái-pod",
+      "ipa": "/ˈtraɪpɑd/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-f606aa85ac7945f6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "tripod"
+      ],
+      "collocation": "fold a tripod",
+      "usage": "Suporte de três pés.",
+      "error": "Sem acento inglês.",
+      "tts": "tripod"
+    },
+    {
+      "version": 1,
+      "id": "r-34fcc206b9fd42b8",
+      "level": "B1",
+      "en": "lens",
+      "pt": "lente",
+      "definition": "Peça óptica.",
+      "pronunciation": "lénz",
+      "ipa": "/lɛnz/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-8352a36b43e549b6",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "lens"
+      ],
+      "collocation": "camera lens",
+      "usage": "Peça óptica.",
+      "error": "Plural lenses.",
+      "tts": "lens"
+    },
+    {
+      "version": 1,
+      "id": "r-d891bda0c3a24acc",
+      "level": "B1",
+      "en": "strap",
+      "pt": "alça",
+      "definition": "Faixa de sustentação.",
+      "pronunciation": "strép",
+      "ipa": "/stræp/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-7f32b45103ac4c12",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "strap"
+      ],
+      "collocation": "shoulder strap",
+      "usage": "Faixa de sustentação.",
+      "error": "Não confunda com stripe.",
+      "tts": "strap"
+    },
+    {
+      "version": 1,
+      "id": "r-a906ce383b72459a",
+      "level": "B1",
+      "en": "overdue",
+      "pt": "em atraso",
+      "definition": "Além do prazo.",
+      "pronunciation": "ou-ver-dú",
+      "ipa": "/ˌoʊvərˈduː/",
+      "pos": "adjetivo",
+      "category": "Unless e As Long As",
+      "example": "r-72b0901b59e8449e",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overdue"
+      ],
+      "collocation": "overdue equipment",
+      "usage": "Além do prazo.",
+      "error": "Uma palavra.",
+      "tts": "overdue"
+    },
+    {
+      "version": 1,
+      "id": "r-179436e742c04bad",
+      "level": "B1",
+      "en": "waive",
+      "pt": "dispensar",
+      "definition": "Abrir mão da cobrança.",
+      "pronunciation": "uêiv",
+      "ipa": "/weɪv/",
+      "pos": "verbo",
+      "category": "Unless e As Long As",
+      "example": "r-e03c568d1d0942a8",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "waive"
+      ],
+      "collocation": "waive a fee",
+      "usage": "Abrir mão da cobrança.",
+      "error": "Não escreva wave.",
+      "tts": "waive"
+    },
+    {
+      "version": 1,
+      "id": "r-bad01812a9914871",
+      "level": "B1",
+      "en": "valid",
+      "pt": "válido",
+      "definition": "Em vigor.",
+      "pronunciation": "vé-lid",
+      "ipa": "/ˈvælɪd/",
+      "pos": "adjetivo",
+      "category": "Unless e As Long As",
+      "example": "r-e2710f7b60134428",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "valid"
+      ],
+      "collocation": "valid pass",
+      "usage": "Em vigor.",
+      "error": "Antes do nome.",
+      "tts": "valid"
+    },
+    {
+      "version": 1,
+      "id": "r-9bc126c8a7b4449a",
+      "level": "B1",
+      "en": "renewal",
+      "pt": "renovação",
+      "definition": "Extensão de prazo.",
+      "pronunciation": "ri-nú-al",
+      "ipa": "/rɪˈnuːəl/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-fdd530fbde7f4dbe",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "renewal"
+      ],
+      "collocation": "request renewal",
+      "usage": "Extensão de prazo.",
+      "error": "Renew é verbo.",
+      "tts": "renewal"
+    },
+    {
+      "version": 1,
+      "id": "r-df1b7b014ba8498c",
+      "level": "B1",
+      "en": "receipt",
+      "pt": "recibo",
+      "definition": "Prova de pagamento.",
+      "pronunciation": "ri-sít",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "substantivo",
+      "category": "Unless e As Long As",
+      "example": "r-98b2100cdb184545",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "receipt"
+      ],
+      "collocation": "keep a receipt",
+      "usage": "Prova de pagamento.",
+      "error": "P silencioso.",
+      "tts": "receipt"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-dbaeb64ff2d34f5d",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-5a0915fd7f7341ef",
+      "example": "r-8695eb6de4994afa",
+      "front": "borrower",
+      "back": "quem pega emprestado",
+      "category": "Unless e As Long As",
+      "why": "Pessoa que recebe o item."
+    },
+    {
+      "version": 1,
+      "id": "r-c4ec3e17520a46f2",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-bbc770bbf9264009",
+      "example": "r-dedd5557639f4eb3",
+      "front": "deposit",
+      "back": "caução",
+      "category": "Unless e As Long As",
+      "why": "Valor de garantia."
+    },
+    {
+      "version": 1,
+      "id": "r-f3d7afba5b8249c1",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-e4e11372a8644d44",
+      "example": "r-f606aa85ac7945f6",
+      "front": "tripod",
+      "back": "tripé",
+      "category": "Unless e As Long As",
+      "why": "Suporte de três pés."
+    },
+    {
+      "version": 1,
+      "id": "r-898715fe112f4529",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-34fcc206b9fd42b8",
+      "example": "r-8352a36b43e549b6",
+      "front": "lens",
+      "back": "lente",
+      "category": "Unless e As Long As",
+      "why": "Peça óptica."
+    },
+    {
+      "version": 1,
+      "id": "r-00d8989f1f7448da",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-d891bda0c3a24acc",
+      "example": "r-7f32b45103ac4c12",
+      "front": "strap",
+      "back": "alça",
+      "category": "Unless e As Long As",
+      "why": "Faixa de sustentação."
+    },
+    {
+      "version": 1,
+      "id": "r-a38f77bed1e24d93",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-a906ce383b72459a",
+      "example": "r-72b0901b59e8449e",
+      "front": "overdue",
+      "back": "em atraso",
+      "category": "Unless e As Long As",
+      "why": "Além do prazo."
+    },
+    {
+      "version": 1,
+      "id": "r-80cdd334acd44bda",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-179436e742c04bad",
+      "example": "r-e03c568d1d0942a8",
+      "front": "waive",
+      "back": "dispensar",
+      "category": "Unless e As Long As",
+      "why": "Abrir mão da cobrança."
+    },
+    {
+      "version": 1,
+      "id": "r-811885bd5a494e89",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-bad01812a9914871",
+      "example": "r-e2710f7b60134428",
+      "front": "valid",
+      "back": "válido",
+      "category": "Unless e As Long As",
+      "why": "Em vigor."
+    },
+    {
+      "version": 1,
+      "id": "r-a99c7117a00b4246",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-9bc126c8a7b4449a",
+      "example": "r-fdd530fbde7f4dbe",
+      "front": "renewal",
+      "back": "renovação",
+      "category": "Unless e As Long As",
+      "why": "Extensão de prazo."
+    },
+    {
+      "version": 1,
+      "id": "r-d2ea5ee795824402",
+      "level": "B1",
+      "lesson": "b1-u07-limits",
+      "word": "r-df1b7b014ba8498c",
+      "example": "r-98b2100cdb184545",
+      "front": "receipt",
+      "back": "recibo",
+      "category": "Unless e As Long As",
+      "why": "Prova de pagamento."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-6e3e632f41ec44bf",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escolha",
+      "prompt": "Unless you sign means…",
+      "difficulty": 2,
+      "options": [
+        "If you sign",
+        "If you don't sign",
+        "After you sign"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d09e99a31d654290",
+        "value": "If you don't sign",
+        "variants": [],
+        "why": "Exceção negativa."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-14f9d2d455334ff4",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escolha",
+      "prompt": "You may film ___ you ask first. Use contanto que.",
+      "difficulty": 2,
+      "options": [
+        "unless",
+        "as long as",
+        "despite"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-f103bdacbb264661",
+        "value": "as long as",
+        "variants": [],
+        "why": "Requisito positivo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-c258bdfd3bfe464e",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escolha",
+      "prompt": "We won't lend it unless he ___ ID.",
+      "difficulty": 2,
+      "options": [
+        "shows",
+        "will show",
+        "show"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fe014924075e402d",
+        "value": "shows",
+        "variants": [],
+        "why": "Presente singular."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-88d67a81dfab4d00",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escolha",
+      "prompt": "As long as it ___ dry, you can use it.",
+      "difficulty": 2,
+      "options": [
+        "stay",
+        "stays",
+        "will stay"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-6e5aca677aff4708",
+        "value": "stays",
+        "variants": [],
+        "why": "It pede s."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-93cb187427cb4b78",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escolha",
+      "prompt": "No entry unless invited. Who can enter?",
+      "difficulty": 2,
+      "options": [
+        "Everyone",
+        "Nobody",
+        "Invited guests"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-eaa1e742cf634fd0",
+        "value": "Invited guests",
+        "variants": [],
+        "why": "Convite necessário."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "limits",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-52c2f82acddc4e07",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Lacuna",
+      "prompt": "Unless Jo ___ (return) it, we'll call.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-62cd4f281f004131",
+        "value": "returns",
+        "variants": [],
+        "why": "Terceira pessoa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-ed07bf43a95d4502",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Lacuna",
+      "prompt": "You can stay as ___ as you keep quiet.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-93e4552816a147d2",
+        "value": "long",
+        "variants": [],
+        "why": "Expressão fixa."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-eb396b3d399a4e0f",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Lacuna",
+      "prompt": "We'll cancel ___ you pay. Use a menos que.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f3685e00f81e454f",
+        "value": "unless",
+        "variants": [],
+        "why": "Exceção."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-e2d789b6ad014a35",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Lacuna",
+      "prompt": "As long as they ___ (agree), we can film.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-c775941fd6ed495f",
+        "value": "agree",
+        "variants": [],
+        "why": "Plural presente."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "limits",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7b2015df384b419b",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escrita",
+      "prompt": "Use unless — If you don't call, I'll leave.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-be5bc7b2745c46bd",
+        "value": "Unless you call, I'll leave.",
+        "variants": [
+          "Unless you call, I will leave."
+        ],
+        "why": "Retire don't."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a8ab76cf80954990",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escrita",
+      "prompt": "Use if — Unless he pays, we won't ship.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-8e743daf47af496c",
+        "value": "If he doesn't pay, we won't ship.",
+        "variants": [
+          "If he does not pay, we will not ship."
+        ],
+        "why": "Negue pays."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1b2cf480aead4dbe",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Escrita",
+      "prompt": "Comece com You — As long as you sign, you can enter.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-22057a7df4b347e0",
+        "value": "You can enter as long as you sign.",
+        "variants": [],
+        "why": "Mova a condição."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "limits",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1448e0d4dd2744d2",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza — Unless it rains, we'll film.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-eef6f9ab44ef4b18",
+        "value": "A menos que chova, vamos filmar.",
+        "variants": [
+          "Se não chover, vamos filmar.",
+          "A menos que chova, filmaremos."
+        ],
+        "why": "Exceção à filmagem."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-a4f14daff9af4f3a",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza com as long as — Pode entrar contanto que pague.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-f31d6ecef89d4e0a",
+        "value": "You can enter as long as you pay.",
+        "variants": [
+          "You may enter as long as you pay."
+        ],
+        "why": "Permissão condicionada."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-2cdbf311c6584da9",
+      "level": "B1",
+      "unit": "b1-u07",
+      "lesson": "b1-u07-limits",
+      "kind": "Tradução",
+      "prompt": "Traduza com unless — Não vá a menos que eu ligue.",
+      "difficulty": 3,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d3c80abba6454494",
+        "value": "Don't go unless I call.",
+        "variants": [
+          "Do not go unless I call."
+        ],
+        "why": "Mantenha a negativa principal."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "limits",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-b8339d77404c418e",
+    "en": "Students can keep the equipment overnight as long as they bring it back before the first class begins.",
+    "pt": "Os alunos podem ficar com o equipamento durante a noite contanto que o devolvam antes do início da primeira aula."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-aeabd5880f44468d",
+    "level": "B1",
+    "title": "One condition",
+    "en": "The club lends cameras free of charge as long as users attend a short workshop. Unless you bring your own memory card, you'll have to buy one at reception.",
+    "pt": "O clube empresta câmeras gratuitamente contanto que os usuários participem de uma oficina curta. Se não trouxer seu cartão de memória, terá de comprar um na recepção.",
+    "question": "O que evita a compra na recepção?",
+    "answer": {
+      "version": 1,
+      "id": "r-281a9ac28979417e",
+      "value": "Trazer um cartão de memória.",
+      "variants": [
+        "Trazer o próprio cartão de memória.",
+        "Um cartão de memória."
+      ],
+      "why": "Unless introduz a exceção."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Unless introduz a exceção.",
+    "minutes": 1,
+    "vocabulary": [
+      "borrower",
+      "deposit",
+      "tripod",
+      "lens",
+      "strap",
+      "overdue",
+      "waive",
+      "valid",
+      "renewal",
+      "receipt"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-72da07842953466d",
+    "level": "B1",
+    "en": "You can borrow both lenses as long as you return them by Friday. The tripod is already booked.",
+    "pt": "Pode pegar as duas lentes contanto que as devolva até sexta. O tripé já está reservado.",
+    "question": "Qual item já está reservado?",
+    "answer": {
+      "version": 1,
+      "id": "r-ba5ed780a1834b84",
+      "value": "O tripé.",
+      "variants": [
+        "Tripé."
+      ],
+      "why": "Already booked qualifica tripod."
+    },
+    "seconds": 12,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a4f20dc4137444de",
+    "level": "B1",
+    "prompt": "Dê uma permissão e uma restrição ao fotógrafo.",
+    "en": "You may film as long as you ask. Don't enter unless invited.",
+    "pt": "Pode filmar se pedir. Não entre sem convite.",
+    "criteria": [
+      "Use as long as",
+      "Inclua unless"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "borrower",
+      "deposit",
+      "tripod",
+      "lens",
+      "strap",
+      "overdue",
+      "waive",
+      "valid",
+      "renewal",
+      "receipt"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-d60fbb48bc6b488b",
+    "level": "B1",
+    "context": "No balcão",
+    "objective": "Interpretar exceções;Definir requisitos",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-df295a3fd328450b",
+        "en": "Can I keep this overnight?",
+        "pt": "Posso ficar com isto até amanhã?",
+        "speaker": "A",
+        "next": [
+          "r-6c88a9a150c645b3"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-6c88a9a150c645b3",
+        "en": "Yes, as long as you sign here.",
+        "pt": "Sim, contanto que assine aqui.",
+        "speaker": "B",
+        "next": [
+          "r-739135ca77ea4ada"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-739135ca77ea4ada",
+        "en": "What if I forget?",
+        "pt": "E se eu esquecer?",
+        "speaker": "A",
+        "next": [
+          "r-baacff964ce545f9"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-baacff964ce545f9",
+        "en": "We can't lend it unless you sign.",
+        "pt": "Não podemos emprestar sem assinatura.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b1-u07-limits-exam",
+    "level": "B1",
+    "target": "b1-u07-limits",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-c7602732cda44b7a",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Use unless — If you don't hurry, we'll miss it.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-7a04e008e7b9426c",
+          "value": "Unless you hurry, we'll miss it.",
+          "variants": [],
+          "why": "Troque a condição negativa."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-df050f82cd64409d",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Qual palavra significa caução em dinheiro?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-1a858ebaa1f7449e",
+          "value": "deposit",
+          "variants": [],
+          "why": "Garantia financeira."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-1c05e50d6d944d67",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "Free entry as long as you register. Qual a condição?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-ae6e80ef39cf4b13",
+          "value": "Fazer inscrição.",
+          "variants": [
+            "Inscrição.",
+            "Registrar-se.",
+            "Se inscrever."
+          ],
+          "why": "Register é o requisito."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-66d4367eb3274f1e",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Crie uma condição positiva de empréstimo.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-b83950d9f87346b5",
+          "value": "You can borrow it as long as you return it clean.",
+          "variants": [],
+          "why": "Use as long as mais presente."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-aa5e11fdd0f94636",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — Unless you ask, we won't know.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-73f804752a324d59",
+          "value": "Se você não perguntar, não saberemos.",
+          "variants": [
+            "A menos que você pergunte, não saberemos."
+          ],
+          "why": "Preserve as duas negativas na versão com se."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-a579ad7a23244e68",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Quando o passe perde a validade se não for renovado?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-c66860f926014b05",
+          "value": "Domingo.",
+          "variants": [
+            "No domingo."
+          ],
+          "why": "Sunday indica o término."
+        },
+        "source": "Unless you renew it, your pass expires on Sunday."
+      },
+      {
+        "version": 1,
+        "id": "r-93bba8b407c54122",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explique uma exceção à regra de silêncio.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-4d6a1fd8b2224be1",
+          "value": "Please stay quiet unless the guide asks a question.",
+          "variants": [],
+          "why": "Nomeie a regra e sua exceção."
+        }
+      }
+    ]
+  }
+}

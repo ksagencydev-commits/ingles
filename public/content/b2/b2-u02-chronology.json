@@ -1,0 +1,1101 @@
+{
+  "version": 1,
+  "id": "b2-u02-chronology",
+  "level": "B2",
+  "unit": "b2-u02",
+  "title": "Cronologia narrativa",
+  "pt": "Reconstrução de uma viagem",
+  "objectives": [
+    "Order events from clues",
+    "Distinguish time from cause"
+  ],
+  "requires": [
+    "b2-u02-narrative"
+  ],
+  "minutes": 35,
+  "theory": [
+    {
+      "version": 1,
+      "id": "r-213bc34599904079",
+      "title": "Para que serve",
+      "body": "The order of sentences need not match the order of events. We missed the ferry. Our taxi had broken down. O segundo fato narrado ocorreu primeiro. Trace a timeline and place the breakdown before the missed departure."
+    },
+    {
+      "version": 1,
+      "id": "r-7f96b7da41b84afd",
+      "title": "Como usar",
+      "body": "Before and after can make the order explicit enough for two simple past forms. After the bus arrived, we boarded. By the time the bus arrived, we had bought tickets marks completion by a deadline. Until emphasises duration up to a boundary. We waited until noon."
+    },
+    {
+      "version": 1,
+      "id": "r-75815ac5f3d743c5",
+      "title": "Compare e pratique",
+      "body": "When can describe overlap or sequence. When I arrived, they were eating mostra sobreposição. When I arrived, they had eaten indica que já haviam comido. Uma sequência por si só não prova causa. Use because se houver base para explicar o motivo."
+    }
+  ],
+  "table": [
+    [
+      "before noon",
+      "antes do meio-dia"
+    ],
+    [
+      "by noon",
+      "até o meio-dia"
+    ],
+    [
+      "until noon",
+      "até o meio-dia, em continuidade"
+    ],
+    [
+      "meanwhile",
+      "enquanto isso"
+    ]
+  ],
+  "summary": "Map the reference point and then place each event around it.",
+  "mistakes": [
+    "Evite until para uma entrega única com prazo.",
+    "Não leia ordem textual como cronologia automática."
+  ],
+  "expressions": [
+    "by the time",
+    "shortly afterwards",
+    "in the meantime"
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "id": "r-477d3e388e7148b4",
+      "en": "We reconstructed the sequence.",
+      "pt": "Reconstruímos a sequência."
+    },
+    {
+      "version": 1,
+      "id": "r-c45d29cd51344439",
+      "en": "A warning preceded the storm.",
+      "pt": "Um aviso precedeu a tempestade."
+    },
+    {
+      "version": 1,
+      "id": "r-e2c15a078bc047b0",
+      "en": "Our shifts overlapped.",
+      "pt": "Nossos turnos coincidiram em parte."
+    },
+    {
+      "version": 1,
+      "id": "r-24fac9076709447f",
+      "en": "The story was subsequently confirmed.",
+      "pt": "A história foi confirmada depois."
+    },
+    {
+      "version": 1,
+      "id": "r-5e6db7dd8cc34717",
+      "en": "We paid prior to departure.",
+      "pt": "Pagamos antes da partida."
+    },
+    {
+      "version": 1,
+      "id": "r-6cd41a5447f545e7",
+      "en": "We arrived shortly afterwards.",
+      "pt": "Chegamos pouco depois."
+    },
+    {
+      "version": 1,
+      "id": "r-c3d6a98772f54e99",
+      "en": "In the meantime, I called Jo.",
+      "pt": "Nesse meio-tempo, liguei para Jo."
+    },
+    {
+      "version": 1,
+      "id": "r-1166386bce844b4a",
+      "en": "The ferry eventually arrived.",
+      "pt": "A balsa finalmente chegou."
+    },
+    {
+      "version": 1,
+      "id": "r-e504f1f1226a403d",
+      "en": "A breakdown delayed us.",
+      "pt": "Uma pane nos atrasou."
+    },
+    {
+      "version": 1,
+      "id": "r-2090129d021c4db2",
+      "en": "The crossing took an hour.",
+      "pt": "A travessia levou uma hora."
+    }
+  ],
+  "words": [
+    {
+      "version": 1,
+      "id": "r-d9d768327cc641c0",
+      "level": "B2",
+      "en": "sequence",
+      "pt": "sequência",
+      "definition": "Order of events.",
+      "pronunciation": "sí-quans",
+      "ipa": "/ˈsiːkwəns/",
+      "pos": "substantivo",
+      "category": "Cronologia narrativa",
+      "example": "r-477d3e388e7148b4",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "sequence"
+      ],
+      "collocation": "sequence of events",
+      "usage": "Order of events.",
+      "error": "Use of.",
+      "tts": "sequence"
+    },
+    {
+      "version": 1,
+      "id": "r-9b90de403a2a45c2",
+      "level": "B2",
+      "en": "precede",
+      "pt": "preceder",
+      "definition": "Come before.",
+      "pronunciation": "pri-síd",
+      "ipa": "/prɪˈsiːd/",
+      "pos": "verbo",
+      "category": "Cronologia narrativa",
+      "example": "r-c45d29cd51344439",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "precede"
+      ],
+      "collocation": "precede an event",
+      "usage": "Come before.",
+      "error": "Não confunda com proceed.",
+      "tts": "precede"
+    },
+    {
+      "version": 1,
+      "id": "r-da7575e66cfc4e7f",
+      "level": "B2",
+      "en": "overlap",
+      "pt": "coincidir parcialmente",
+      "definition": "Share some time.",
+      "pronunciation": "ou-ver-lép",
+      "ipa": "/ˌoʊvərˈlæp/",
+      "pos": "verbo",
+      "category": "Cronologia narrativa",
+      "example": "r-e2c15a078bc047b0",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "overlap"
+      ],
+      "collocation": "schedules overlap",
+      "usage": "Share some time.",
+      "error": "Dobre p em overlapped.",
+      "tts": "overlap"
+    },
+    {
+      "version": 1,
+      "id": "r-43b4b270425041ba",
+      "level": "B2",
+      "en": "subsequently",
+      "pt": "posteriormente",
+      "definition": "At a later time.",
+      "pronunciation": "sâb-si-quant-li",
+      "ipa": "/ˈsʌbsɪkwəntli/",
+      "pos": "advérbio",
+      "category": "Cronologia narrativa",
+      "example": "r-24fac9076709447f",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "subsequently"
+      ],
+      "collocation": "subsequently confirmed",
+      "usage": "At a later time.",
+      "error": "Não implica causa.",
+      "tts": "subsequently"
+    },
+    {
+      "version": 1,
+      "id": "r-b67e279061134365",
+      "level": "B2",
+      "en": "prior to",
+      "pt": "antes de",
+      "definition": "Before a point in time.",
+      "pronunciation": "prái-er tú",
+      "ipa": "/ˈpraɪər tuː/",
+      "pos": "expressão",
+      "category": "Cronologia narrativa",
+      "example": "r-5e6db7dd8cc34717",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "prior to"
+      ],
+      "collocation": "prior to departure",
+      "usage": "Before a point in time.",
+      "error": "Use nome ou ing.",
+      "tts": "prior to"
+    },
+    {
+      "version": 1,
+      "id": "r-96f2db7b48a34f08",
+      "level": "B2",
+      "en": "shortly afterwards",
+      "pt": "pouco depois",
+      "definition": "A short time later.",
+      "pronunciation": "chórt-li éf-ter-uardz",
+      "ipa": "/ˈʃɔrtli ˈæftərwərdz/",
+      "pos": "expressão",
+      "category": "Cronologia narrativa",
+      "example": "r-6cd41a5447f545e7",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "shortly afterwards"
+      ],
+      "collocation": "arrive shortly afterwards",
+      "usage": "A short time later.",
+      "error": "Afterward também ocorre.",
+      "tts": "shortly afterwards"
+    },
+    {
+      "version": 1,
+      "id": "r-64d53496224f4126",
+      "level": "B2",
+      "en": "in the meantime",
+      "pt": "nesse meio-tempo",
+      "definition": "During the intervening period.",
+      "pronunciation": "in da mín-taim",
+      "ipa": "/ɪn ðə ˈmiːntaɪm/",
+      "pos": "expressão",
+      "category": "Cronologia narrativa",
+      "example": "r-c3d6a98772f54e99",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "in the meantime"
+      ],
+      "collocation": "wait in the meantime",
+      "usage": "During the intervening period.",
+      "error": "Inclua the.",
+      "tts": "in the meantime"
+    },
+    {
+      "version": 1,
+      "id": "r-c84e9a705e19462b",
+      "level": "B2",
+      "en": "eventually",
+      "pt": "finalmente",
+      "definition": "After a period of time.",
+      "pronunciation": "i-vén-tchu-a-li",
+      "ipa": "/ɪˈvɛntʃuəli/",
+      "pos": "advérbio",
+      "category": "Cronologia narrativa",
+      "example": "r-1166386bce844b4a",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "eventually"
+      ],
+      "collocation": "eventually arrive",
+      "usage": "After a period of time.",
+      "error": "Não é ocasionalmente.",
+      "tts": "eventually"
+    },
+    {
+      "version": 1,
+      "id": "r-5dc10e99fef64e1f",
+      "level": "B2",
+      "en": "breakdown",
+      "pt": "pane",
+      "definition": "Failure of a machine.",
+      "pronunciation": "brêik-daun",
+      "ipa": "/ˈbreɪkdaʊn/",
+      "pos": "substantivo",
+      "category": "Cronologia narrativa",
+      "example": "r-e504f1f1226a403d",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "breakdown"
+      ],
+      "collocation": "mechanical breakdown",
+      "usage": "Failure of a machine.",
+      "error": "Verbo break down separado.",
+      "tts": "breakdown"
+    },
+    {
+      "version": 1,
+      "id": "r-fe62933c39ba4be1",
+      "level": "B2",
+      "en": "crossing",
+      "pt": "travessia",
+      "definition": "Journey across water.",
+      "pronunciation": "cró-sing",
+      "ipa": "/ˈkrɔsɪŋ/",
+      "pos": "substantivo",
+      "category": "Cronologia narrativa",
+      "example": "r-2090129d021c4db2",
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        "crossing"
+      ],
+      "collocation": "ferry crossing",
+      "usage": "Journey across water.",
+      "error": "Não confunda com crossroads.",
+      "tts": "crossing"
+    }
+  ],
+  "cards": [
+    {
+      "version": 1,
+      "id": "r-31a0465029414afb",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-d9d768327cc641c0",
+      "example": "r-477d3e388e7148b4",
+      "front": "sequence",
+      "back": "sequência",
+      "category": "Cronologia narrativa",
+      "why": "Order of events."
+    },
+    {
+      "version": 1,
+      "id": "r-2d75694120334de0",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-9b90de403a2a45c2",
+      "example": "r-c45d29cd51344439",
+      "front": "precede",
+      "back": "preceder",
+      "category": "Cronologia narrativa",
+      "why": "Come before."
+    },
+    {
+      "version": 1,
+      "id": "r-c012a796352744e3",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-da7575e66cfc4e7f",
+      "example": "r-e2c15a078bc047b0",
+      "front": "overlap",
+      "back": "coincidir parcialmente",
+      "category": "Cronologia narrativa",
+      "why": "Share some time."
+    },
+    {
+      "version": 1,
+      "id": "r-c9e51070f31b41bb",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-43b4b270425041ba",
+      "example": "r-24fac9076709447f",
+      "front": "subsequently",
+      "back": "posteriormente",
+      "category": "Cronologia narrativa",
+      "why": "At a later time."
+    },
+    {
+      "version": 1,
+      "id": "r-d6ee2ba1762b4037",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-b67e279061134365",
+      "example": "r-5e6db7dd8cc34717",
+      "front": "prior to",
+      "back": "antes de",
+      "category": "Cronologia narrativa",
+      "why": "Before a point in time."
+    },
+    {
+      "version": 1,
+      "id": "r-4d611e54fb8d4be1",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-96f2db7b48a34f08",
+      "example": "r-6cd41a5447f545e7",
+      "front": "shortly afterwards",
+      "back": "pouco depois",
+      "category": "Cronologia narrativa",
+      "why": "A short time later."
+    },
+    {
+      "version": 1,
+      "id": "r-b0f6292ce7404510",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-64d53496224f4126",
+      "example": "r-c3d6a98772f54e99",
+      "front": "in the meantime",
+      "back": "nesse meio-tempo",
+      "category": "Cronologia narrativa",
+      "why": "During the intervening period."
+    },
+    {
+      "version": 1,
+      "id": "r-2dd9393c0cdb47b6",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-c84e9a705e19462b",
+      "example": "r-1166386bce844b4a",
+      "front": "eventually",
+      "back": "finalmente",
+      "category": "Cronologia narrativa",
+      "why": "After a period of time."
+    },
+    {
+      "version": 1,
+      "id": "r-742775d707064e4f",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-5dc10e99fef64e1f",
+      "example": "r-e504f1f1226a403d",
+      "front": "breakdown",
+      "back": "pane",
+      "category": "Cronologia narrativa",
+      "why": "Failure of a machine."
+    },
+    {
+      "version": 1,
+      "id": "r-1c526cec017e41e6",
+      "level": "B2",
+      "lesson": "b2-u02-chronology",
+      "word": "r-fe62933c39ba4be1",
+      "example": "r-2090129d021c4db2",
+      "front": "crossing",
+      "back": "travessia",
+      "category": "Cronologia narrativa",
+      "why": "Journey across water."
+    }
+  ],
+  "exercises": [
+    {
+      "version": 1,
+      "id": "r-c84106b173b44981",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escolha",
+      "prompt": "We waited ___ noon, then left.",
+      "difficulty": 3,
+      "options": [
+        "until",
+        "during",
+        "since tomorrow"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-d78d0fee30c64ce9",
+        "value": "until",
+        "variants": [],
+        "why": "Espera contínua."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "chronology",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-063dc97bc0ce4b18",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escolha",
+      "prompt": "Submit the form ___ Friday at the latest.",
+      "difficulty": 3,
+      "options": [
+        "while",
+        "by",
+        "since"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-fccb5866759d409d",
+        "value": "by",
+        "variants": [],
+        "why": "Prazo máximo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "chronology",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-94d8add63cd04a99",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escolha",
+      "prompt": "When I arrived, they'd eaten. What came first?",
+      "difficulty": 3,
+      "options": [
+        "My arrival",
+        "Both started together",
+        "The meal"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a32142cb69cf4ae6",
+        "value": "The meal",
+        "variants": [],
+        "why": "Had eaten antecede chegada."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "chronology",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-5a4376ac9961449c",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escolha",
+      "prompt": "Which signals simultaneous activity?",
+      "difficulty": 3,
+      "options": [
+        "Meanwhile",
+        "Previously",
+        "Afterwards"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-a3aaa51d73184602",
+        "value": "Meanwhile",
+        "variants": [],
+        "why": "Intervalo paralelo."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "chronology",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-0279d3afc0da453f",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escolha",
+      "prompt": "Prior ___ departure, they checked our bags.",
+      "difficulty": 3,
+      "options": [
+        "of",
+        "to",
+        "by"
+      ],
+      "answer": {
+        "version": 1,
+        "id": "r-c49b8475f2074485",
+        "value": "to",
+        "variants": [],
+        "why": "Prior to."
+      },
+      "skill": "Reconhecimento",
+      "tags": [
+        "chronology",
+        "Escolha"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-6d6852ed21ae4827",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Lacuna",
+      "prompt": "By the ___ I reached the port, the ferry had left.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-96541bed860d409c",
+        "value": "time",
+        "variants": [],
+        "why": "By the time."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "chronology",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7e95e7dda17e4e15",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Lacuna",
+      "prompt": "We'd ___ (buy) tickets before boarding.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-9dab67da6f194661",
+        "value": "bought",
+        "variants": [],
+        "why": "Particípio irregular."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "chronology",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-67b2ca0a645942cc",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Lacuna",
+      "prompt": "Our shifts ___ (overlap, passado simples) briefly.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-532d80ab1eca4bb6",
+        "value": "overlapped",
+        "variants": [],
+        "why": "Dobre p."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "chronology",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-3f0ddcf178554e66",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Lacuna",
+      "prompt": "The warning ___ (precede, passado simples) the closure.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-60061787fdff4f11",
+        "value": "preceded",
+        "variants": [],
+        "why": "Acrescente d."
+      },
+      "skill": "Vocabulário",
+      "tags": [
+        "chronology",
+        "Lacuna"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-d2f0de2c92894e54",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escrita",
+      "prompt": "Use after — We paid. Then we boarded. Begin After we paid.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-5d41f00a9d8e4bd3",
+        "value": "After we paid, we boarded.",
+        "variants": [],
+        "why": "Ordem explícita."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "chronology",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-15af80864dd54f96",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escrita",
+      "prompt": "Change to earlier completion — When I arrived, they were eating.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-fd28fe9a178346d6",
+        "value": "When I arrived, they had eaten.",
+        "variants": [
+          "When I arrived, they'd eaten."
+        ],
+        "why": "Refeição concluída antes."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "chronology",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-7a301da8c7ff4fff",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Escrita",
+      "prompt": "Replace before with prior to — We met before departure.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-6e042952de344df1",
+        "value": "We met prior to departure.",
+        "variants": [],
+        "why": "Prior to mais nome."
+      },
+      "skill": "Produção escrita",
+      "tags": [
+        "chronology",
+        "Escrita"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-9b3abeff6f034f42",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Tradução",
+      "prompt": "Traduza — We waited until nine.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-d068c09b2d8b4cd1",
+        "value": "Esperamos até as nove.",
+        "variants": [
+          "Esperamos até nove.",
+          "Nós esperamos até as nove."
+        ],
+        "why": "Duração."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "chronology",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-79bf84a50c7f4c9f",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Tradução",
+      "prompt": "Traduza com by — Entregue o formulário até sexta.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-3184664d298a43a8",
+        "value": "Submit the form by Friday.",
+        "variants": [
+          "Hand in the form by Friday."
+        ],
+        "why": "Limite de entrega."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "chronology",
+        "Tradução"
+      ]
+    },
+    {
+      "version": 1,
+      "id": "r-1635354cab3d4d5f",
+      "level": "B2",
+      "unit": "b2-u02",
+      "lesson": "b2-u02-chronology",
+      "kind": "Tradução",
+      "prompt": "Traduza — The crossing took an hour.",
+      "difficulty": 4,
+      "options": [],
+      "answer": {
+        "version": 1,
+        "id": "r-4ee727d7272a4071",
+        "value": "A travessia levou uma hora.",
+        "variants": [
+          "A travessia durou uma hora."
+        ],
+        "why": "Tempo gasto."
+      },
+      "skill": "Tradução",
+      "tags": [
+        "chronology",
+        "Tradução"
+      ]
+    }
+  ],
+  "translation": {
+    "version": 1,
+    "id": "r-09b754d58f1d4a47",
+    "en": "By the time we reached the harbour, the ferry had already left. We waited until sunset before booking a room nearby.",
+    "pt": "Quando chegamos ao porto, a balsa já tinha partido. Esperamos até o pôr do sol antes de reservar um quarto perto dali."
+  },
+  "reading": {
+    "version": 1,
+    "id": "r-bfea20786fa642a9",
+    "level": "B2",
+    "title": "A confusing timeline",
+    "en": "The ferry left at eight. I reached the harbour at ten past eight, although my watch still showed seven fifty. It had stopped while I was buying breakfast. I only realised this when I saw the clock above the ticket office.",
+    "pt": "A balsa partiu às oito. Cheguei ao porto às oito e dez, embora meu relógio ainda marcasse sete e cinquenta. Ele parara enquanto eu comprava café da manhã. Só percebi quando vi o relógio acima da bilheteria.",
+    "question": "How many minutes late was the narrator for the ferry?",
+    "answer": {
+      "version": 1,
+      "id": "r-42816d3b452545fd",
+      "value": "Ten.",
+      "variants": [
+        "10",
+        "Ten minutes.",
+        "10 minutes."
+      ],
+      "why": "Compare oito e oito e dez no horário real."
+    },
+    "genre": "Cena cotidiana",
+    "synopsis": "Compare oito e oito e dez no horário real.",
+    "minutes": 1,
+    "vocabulary": [
+      "sequence",
+      "precede",
+      "overlap",
+      "subsequently",
+      "prior to",
+      "shortly afterwards",
+      "in the meantime",
+      "eventually",
+      "breakdown",
+      "crossing"
+    ]
+  },
+  "listening": {
+    "version": 1,
+    "id": "r-28317c50772b435e",
+    "level": "B2",
+    "en": "We had booked online before leaving home. At the terminal we waited until eleven, and shortly afterwards the gates opened.",
+    "pt": "Reservamos online antes de sair de casa. No terminal esperamos até as onze e pouco depois os portões abriram.",
+    "question": "Where were they when they booked?",
+    "answer": {
+      "version": 1,
+      "id": "r-1a53fef729494c33",
+      "value": "At home.",
+      "variants": [
+        "Home."
+      ],
+      "why": "Before leaving home localiza a reserva."
+    },
+    "seconds": 13,
+    "difficulty": "Intermediária"
+  },
+  "speaking": {
+    "version": 1,
+    "id": "r-a141e4e93cd54eed",
+    "level": "B2",
+    "prompt": "Reconstruct a journey starting with its final event.",
+    "en": "We arrived late. Our car had broken down while we were crossing town.",
+    "pt": "Chegamos tarde. O carro tinha quebrado enquanto cruzávamos a cidade.",
+    "criteria": [
+      "Begin at the end",
+      "Explain an earlier event"
+    ],
+    "seconds": 60,
+    "vocabulary": [
+      "sequence",
+      "precede",
+      "overlap",
+      "subsequently",
+      "prior to",
+      "shortly afterwards",
+      "in the meantime",
+      "eventually",
+      "breakdown",
+      "crossing"
+    ]
+  },
+  "dialogue": {
+    "version": 1,
+    "id": "r-3b00acca2b5d4983",
+    "level": "B2",
+    "context": "Looking back",
+    "objective": "Order events from clues;Distinguish time from cause",
+    "nodes": [
+      {
+        "version": 1,
+        "id": "r-f24c57d8f31d4c90",
+        "en": "Had the ship sailed by noon?",
+        "pt": "O navio tinha partido até o meio-dia?",
+        "speaker": "A",
+        "next": [
+          "r-bd3a7892fd614811"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-bd3a7892fd614811",
+        "en": "Yes, it left at eleven.",
+        "pt": "Sim, saiu às onze.",
+        "speaker": "B",
+        "next": [
+          "r-80a6dfa599744f22"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-80a6dfa599744f22",
+        "en": "When did you arrive?",
+        "pt": "Quando chegou?",
+        "speaker": "A",
+        "next": [
+          "r-a767818771964fca"
+        ]
+      },
+      {
+        "version": 1,
+        "id": "r-a767818771964fca",
+        "en": "Shortly afterwards.",
+        "pt": "Pouco depois.",
+        "speaker": "B",
+        "next": []
+      }
+    ]
+  },
+  "assessment": {
+    "version": 1,
+    "id": "b2-u02-chronology-exam",
+    "level": "B2",
+    "target": "b2-u02-chronology",
+    "scope": "lesson",
+    "questions": [
+      {
+        "version": 1,
+        "id": "r-a16eefb87bcc4539",
+        "skill": "Grammar",
+        "weight": 15,
+        "prompt": "Choose by or until — We stayed ___ closing time.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-886cc4ac51ae4d0c",
+          "value": "until",
+          "variants": [],
+          "why": "Estadia contínua."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-2e367be44aa545a5",
+        "skill": "Vocabulary",
+        "weight": 10,
+        "prompt": "Give a formal synonym of before starting with prior.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-4473a5de1f32417f",
+          "value": "prior to",
+          "variants": [],
+          "why": "Use to."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-86409abddc004766",
+        "skill": "Reading",
+        "weight": 15,
+        "prompt": "They had paid when I called. What came first?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-460c41a5584541b1",
+          "value": "Payment.",
+          "variants": [
+            "The payment.",
+            "They paid."
+          ],
+          "why": "Had paid marca anterioridade."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-ba971e4400764a45",
+        "skill": "Writing",
+        "weight": 15,
+        "prompt": "Show two overlapping events in a harbour.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-0d3359e5b399429a",
+          "value": "While I was boarding, my sister was buying coffee.",
+          "variants": [],
+          "why": "Use duas ações contínuas."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-f5d410c3e9cd48b6",
+        "skill": "Translation",
+        "weight": 15,
+        "prompt": "Traduza — We had arrived by noon.",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-491fcad764034eaf",
+          "value": "Tínhamos chegado até o meio-dia.",
+          "variants": [
+            "Havíamos chegado até o meio-dia.",
+            "Ao meio-dia já tínhamos chegado."
+          ],
+          "why": "By define limite."
+        }
+      },
+      {
+        "version": 1,
+        "id": "r-e0102db0214d4bda",
+        "skill": "Listening",
+        "weight": 15,
+        "prompt": "Which came first, the announcement or the delay?",
+        "mode": "auto",
+        "answer": {
+          "version": 1,
+          "id": "r-62957d24fabf439c",
+          "value": "The delay.",
+          "variants": [
+            "Delay."
+          ],
+          "why": "Had already started marca anterioridade."
+        },
+        "source": "When they made the announcement, the delay had already started."
+      },
+      {
+        "version": 1,
+        "id": "r-2bc2eab378c6466c",
+        "skill": "Speaking",
+        "weight": 15,
+        "prompt": "Explain the difference between by six and until six.",
+        "mode": "self",
+        "answer": {
+          "version": 1,
+          "id": "r-38c8eadb28254d01",
+          "value": "By six sets a deadline. Until six shows how long an action continues.",
+          "variants": [],
+          "why": "Compare limite e duração."
+        }
+      }
+    ]
+  }
+}

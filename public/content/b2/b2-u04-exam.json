@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "b2-u04-exam",
+  "level": "B2",
+  "target": "b2-u04",
+  "scope": "unit",
+  "questions": [
+    {
+      "version": 1,
+      "id": "r-bfb5fc3fd0244af1",
+      "skill": "Grammar",
+      "weight": 15,
+      "prompt": "Correct If we had knew, we would have stayed.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-761c365412d641d6",
+        "value": "If we had known, we would have stayed.",
+        "variants": [],
+        "why": "Know exige known."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ba419e5f5e6545cc",
+      "skill": "Vocabulary",
+      "weight": 10,
+      "prompt": "Which verb means to give up the right to charge a fee?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-2321a9e477ea4ee1",
+        "value": "waive",
+        "variants": [],
+        "why": "Waive a fee."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-39baa508b1ab4b67",
+      "skill": "Reading",
+      "weight": 15,
+      "prompt": "If I'd booked earlier, I'd be on the island now. Is the speaker on the island?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-16619ff1d4df4424",
+        "value": "No.",
+        "variants": [
+          "No, the speaker isn't."
+        ],
+        "why": "Consequência presente imaginária."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-2e2c89d681f0484e",
+      "skill": "Writing",
+      "weight": 15,
+      "prompt": "Link a lasting ability to a missed opportunity last month.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-a7b51298fdaf445d",
+        "value": "If I spoke Italian, I'd have joined the tour last month.",
+        "variants": [],
+        "why": "Habilidade geral e consequência passada."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-890402f0ab474586",
+      "skill": "Translation",
+      "weight": 15,
+      "prompt": "Traduza com otherwise — Saia agora. Caso contrário, perderá o ônibus.",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-72991d60b127476c",
+        "value": "Leave now. Otherwise, you'll miss the bus.",
+        "variants": [
+          "Leave now. Otherwise, you will miss the bus."
+        ],
+        "why": "Otherwise recupera uma condição negativa."
+      }
+    },
+    {
+      "version": 1,
+      "id": "r-ff9f573d8cc840df",
+      "skill": "Listening",
+      "weight": 15,
+      "prompt": "How much of the deposit will they keep after the deadline?",
+      "mode": "auto",
+      "answer": {
+        "version": 1,
+        "id": "r-826727deb03c4ca5",
+        "value": "Half.",
+        "variants": [
+          "Half of it.",
+          "50%"
+        ],
+        "why": "Half significa metade."
+      },
+      "source": "Cancel before noon for a full refund. Otherwise, we'll keep half the deposit."
+    },
+    {
+      "version": 1,
+      "id": "r-00fe2d0865f24ce8",
+      "skill": "Speaking",
+      "weight": 15,
+      "prompt": "Compare what you would do now with what you would have done a year ago.",
+      "mode": "self",
+      "answer": {
+        "version": 1,
+        "id": "r-1f12051f052f4b7e",
+        "value": "I'd accept now. A year ago, I'd have refused.",
+        "variants": [],
+        "why": "Diferencie segundo e terceiro condicionais."
+      }
+    }
+  ]
+}
